@@ -1,0 +1,76 @@
+# Research acquisition on GitHub Actions (ported from .gitlab-ci.yml). Runs only when a person dispatches it.
+# The script comes from this repository at the run's commit. ci/run_acquisition.py runs it without a shell, with a
+# scrubbed environment and a hard timeout, and fails unless the output holds only .tsv, .json and .jsonl files.
+# Output is a 7-day artifact: never committed or published automatically. No third-party actions are used.
+name: Acquire
+on:
+  workflow_dispatch:
+    inputs:
+      script:
+        description: "Python script under research/, e.g. research/corpora/wayback_collect.py"
+        required: true
+      arguments_json:
+        description: 'JSON array of string arguments; --output is added by the runner, e.g. ["science","--per-source","10"]'
+        default: "[]"
+      timeout_minutes:
+        description: "Hard timeout for the script, 1-180"
+        default: "30"
+      sharded:
+        description: "Run the script as 8 disjoint shards (script must accept --shard I/N) and merge them"
+        type: boolean
+        default: false
+      merge_min_df:
+        description: "Minimum document frequency for the merged graph, 1-100 (5 for full-text crawls)"
+        default: "2"
+permissions:
+  contents: read
+concurrency:
+  group: acquire-${{ github.run_id }}
+  cancel-in-progress: false
+jobs:
+  acquire:
+    if: ${{ !inputs.sharded }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 190
+    steps:
+      - uses: actions/checkout@v4   # replace with a pinned git clone if third-party actions must be avoided
+      - run: python3 -I ci/run_acquisition.py --root . --script "$SCRIPT" --prefix research/ --arguments-json "$ARGUMENTS_JSON" --timeout-minutes "$TIMEOUT_MINUTES" --output "$GITHUB_WORKSPACE/acquisition-output"
+        env: { SCRIPT: "${{ inputs.script }}", ARGUMENTS_JSON: "${{ inputs.arguments_json }}", TIMEOUT_MINUTES: "${{ inputs.timeout_minutes }}" }
+      - uses: actions/upload-artifact@v4
+        with: { name: acquisition-output, path: acquisition-output/, retention-days: 7 }
+  acquire_sharded:
+    if: ${{ inputs.sharded }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 190
+    strategy:
+      fail-fast: false
+      matrix: { node: [1, 2, 3, 4, 5, 6, 7, 8] }
+    steps:
+      - uses: actions/checkout@v4
+      - id: args
+        run: echo "args=$(python3 -I ci/pipeline_arguments.py shard)" >> "$GITHUB_OUTPUT"
+        env: { ARGUMENTS_JSON: "${{ inputs.arguments_json }}", CI_NODE_INDEX: "${{ matrix.node }}", CI_NODE_TOTAL: "8" }
+      - run: python3 -I ci/run_acquisition.py --root . --script "$SCRIPT" --prefix research/ --arguments-json "$ARGS" --timeout-minutes "$TIMEOUT_MINUTES" --output "$GITHUB_WORKSPACE/shards/${{ matrix.node }}"
+        env: { SCRIPT: "${{ inputs.script }}", ARGS: "${{ steps.args.outputs.args }}", TIMEOUT_MINUTES: "${{ inputs.timeout_minutes }}" }
+      - uses: actions/upload-artifact@v4
+        with: { name: "shard-${{ matrix.node }}", path: "shards/${{ matrix.node }}/", retention-days: 7 }
+  merge:
+    if: ${{ inputs.sharded }}
+    needs: acquire_sharded
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { pattern: "shard-*", path: shards-tmp }
+      - name: Lay shards out as shards/N
+        run: |
+          mkdir shards
+          for d in shards-tmp/shard-*; do mv "$d" "shards/${d##*shard-}"; done
+      - id: args
+        run: echo "args=$(python3 -I ci/pipeline_arguments.py merge "$GITHUB_WORKSPACE/shards")" >> "$GITHUB_OUTPUT"
+        env: { MERGE_MIN_DF: "${{ inputs.merge_min_df }}" }
+      - run: python3 -I ci/run_acquisition.py --root . --script research/corpora/merge_shards.py --prefix research/ --arguments-json "$ARGS" --timeout-minutes 60 --max-mib 95 --output "$GITHUB_WORKSPACE/merged-output"
+        env: { ARGS: "${{ steps.args.outputs.args }}" }
+      - uses: actions/upload-artifact@v4
+        with: { name: merged-output, path: merged-output/, retention-days: 7 }
