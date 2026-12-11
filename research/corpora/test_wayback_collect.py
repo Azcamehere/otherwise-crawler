@@ -4,7 +4,7 @@ from urllib.error import HTTPError, URLError
 
 from archive_collect import collect
 from translate_en import Translator, Unavailable
-from wayback_collect import Archive, ArchiveRedirect, captures, capture_date, cdx_url, parse_cdx, replay_url, sample_captures
+from wayback_collect import Archive, archived_key, ArchiveRedirect, captures, capture_date, cdx_url, parse_cdx, replay_url, sample_captures
 
 SOURCE = dict(host="example.org", path="/science/", sector="science", field="physics",
               subfield="quantum", rights="review_required")
@@ -32,6 +32,20 @@ class WaybackTests(unittest.TestCase):
             row("20150404000000", "http://example.org/science/insecure")]))
         picked = sample_captures(rows, 2)
         self.assertEqual([r["original"][-1] for r in picked], ["a", "c"])
+
+    def test_http_originals_count_as_their_https_equivalent(self):
+        self.assertEqual(archived_key("http://www.noaa.gov:80/"), "https://www.noaa.gov/")
+        self.assertEqual(archived_key("http://noaa.gov/a?x=1"), "https://noaa.gov/a?x=1")
+        self.assertEqual(archived_key("https://noaa.gov/a"), "https://noaa.gov/a")
+        for refused in ("http://noaa.gov:8080/", "http://user:pw@noaa.gov/", "ftp://noaa.gov/", "http://[bad"):
+            self.assertIsNone(archived_key(refused), refused)
+        rows = parse_cdx(json.dumps([HEADER,
+            row("20180101000000", "http://example.org:80/science/a"),
+            row("20190101000000", "https://example.org/science/a"),
+            row("20190202000000", "http://example.org/science/b")]))
+        picked = sample_captures(rows, 5)
+        self.assertEqual([r["original"] for r in picked], ["http://example.org:80/science/a", "http://example.org/science/b"])
+        self.assertEqual(replay_url(picked[0]), "https://web.archive.org/web/20180101000000id_/http://example.org:80/science/a")
 
     def test_replay_is_unmodified_capture(self):
         r = dict(timestamp="20150101000000", original="https://example.org/science/a")
