@@ -18,7 +18,7 @@ import time
 from collections import defaultdict
 from pathlib import Path
 from urllib.error import HTTPError, URLError
-from urllib.parse import quote, urlencode, urlsplit
+from urllib.parse import quote, urlencode, urlsplit, urlunsplit
 from urllib.request import HTTPRedirectHandler, Request, build_opener
 
 from archive_collect import HERE, STOP, collect
@@ -92,12 +92,25 @@ def parse_cdx(body):
     return [dict(zip(rows[0], r)) for r in rows[1:]] if rows else []
 
 
+def archived_key(original):
+    """Canonical https key for a capture. The CDX `original` records how a page was crawled, not what the site
+    serves: large sites were archived under http://host:80/ long after they moved to https. Treat http (port 80
+    or none) as its https equivalent; replay still uses the stored original unchanged."""
+    try:
+        u = urlsplit(original)
+    except ValueError:
+        return None
+    if u.scheme == "http" and u.port in (None, 80) and u.hostname and not (u.username or u.password):
+        original = urlunsplit(("https", u.hostname, u.path, u.query, u.fragment))
+    return canonical(original)
+
+
 def sample_captures(rows, per_source):
     """One capture per original URL, taken evenly across years, deterministic order."""
     by_year = defaultdict(list)
     seen = set()
     for row in sorted(rows, key=lambda r: (r["timestamp"], r["original"])):
-        url = canonical(row["original"])
+        url = archived_key(row["original"])
         if url and url not in seen:
             seen.add(url)
             by_year[row["timestamp"][:4]].append(row)
@@ -181,7 +194,7 @@ def captures(registry, topic, query, fetch, per_source, failures, limit=500, sta
                 count("skipped_short")  # the collector would drop it silently; say so in the stage counts
                 continue
             count("pages_yielded")
-            yield {"warc-target-uri": canonical(row["original"]), "warc-date": capture_date(row["timestamp"]),
+            yield {"warc-target-uri": archived_key(row["original"]), "warc-date": capture_date(row["timestamp"]),
                    "warc-identified-content-language": "eng",
                    "warc-record-id": f"wayback:{row['timestamp']}:{row['digest']}{origin}"}, text
 
@@ -197,7 +210,7 @@ def write_shard(documents, args, selected, registry_sha256):
                         [source_key(r) for r in selected])
 
 
-DEFAULT_FROM = "2018"  # CDX is oldest-first and sampling keeps only https originals; earlier rows are all http
+DEFAULT_FROM = "2018"  # CDX is oldest-first and older rows are 1990s captures that sample poorly
 
 
 def main():
