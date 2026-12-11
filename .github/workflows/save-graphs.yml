@@ -1,0 +1,59 @@
+# Saves a finished crawl from this repository to HereLiesAz/otherwise: downloads the merged-output (or acquisition-output)
+# artifact of an Acquire run here, then pushes branch data/NAME to HereLiesAz/otherwise and opens a draft pull request that
+# adds the graphs and vectors under research/corpora/derived/NAME. Artifacts expire after seven days; this is how a run is kept.
+# Needs the repository secret HERELIESAZ_GITHUB (a token with contents and pull-requests write on HereLiesAz/otherwise).
+# Nothing is merged here: a person merges the pull request. Only graph, vector and provenance files are accepted
+# (ci/save_graphs.py in HereLiesAz/otherwise), so no source text can be committed. No third-party actions are used.
+name: Save graphs
+on:
+  workflow_dispatch:
+    inputs:
+      run_id:
+        description: Acquire run id in this repository (the number in the run URL)
+        required: true
+      name:
+        description: Directory name under research/corpora/derived (lowercase, for example wayback-science-2026-12)
+        required: true
+      artifact:
+        description: Artifact to save
+        default: merged-output
+permissions:
+  actions: read
+  contents: read
+concurrency:
+  group: save-graphs-${{ inputs.name }}
+  cancel-in-progress: false
+jobs:
+  save:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Download, validate and open the pull request
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TARGET_TOKEN: ${{ secrets.HERELIESAZ_GITHUB }}
+          RUN_ID: ${{ inputs.run_id }}
+          NAME: ${{ inputs.name }}
+          ARTIFACT: ${{ inputs.artifact }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          [[ "$RUN_ID" =~ ^[0-9]+$ ]] || { echo "::error::run_id must be a number"; exit 1; }
+          [[ "$NAME" =~ ^[a-z0-9][a-z0-9._-]{0,62}$ ]] || { echo "::error::name must be lowercase letters, digits, dot, dash, underscore"; exit 1; }
+          [[ "$ARTIFACT" =~ ^[A-Za-z0-9_-]+$ ]] || { echo "::error::bad artifact name"; exit 1; }
+          [ -n "$TARGET_TOKEN" ] || { echo "::error::secret HERELIESAZ_GITHUB is not set"; exit 1; }
+          art_id=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$RUN_ID/artifacts?per_page=100" --jq "[.artifacts[] | select(.name == \"$ARTIFACT\" and (.expired | not))][0].id")
+          [ -n "$art_id" ] && [ "$art_id" != null ] || { echo "::error::no live artifact $ARTIFACT in run $RUN_ID"; exit 1; }
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/$art_id/zip" > artifact.zip
+          mkdir artifact
+          python3 -I -c "import zipfile; zipfile.ZipFile('artifact.zip').extractall('artifact')"
+          git clone --quiet --depth 1 "https://x-access-token:${TARGET_TOKEN}@github.com/HereLiesAz/otherwise.git" repo
+          cd repo
+          python3 -I ci/save_graphs.py --source ../artifact --name "$NAME"
+          branch="data/$NAME"
+          git checkout --quiet -b "$branch"
+          git add research/corpora/derived
+          git -c user.name="github-actions" -c user.email="actions@users.noreply.github.com" commit --quiet -m "Save crawler run $RUN_ID graphs as derived/$NAME"
+          git push --quiet origin "$branch"
+          body="Graphs, vectors and provenance from $GITHUB_REPOSITORY run $RUN_ID (artifact $ARTIFACT), saved before the artifact expires. No source text. Document counts are in research/corpora/derived/$NAME/graph-manifest.json."
+          GH_TOKEN="$TARGET_TOKEN" gh api repos/HereLiesAz/otherwise/pulls -f title="Save graphs: $NAME" -f head="$branch" -f base=main -f body="$body" -F draft=true --jq .html_url
