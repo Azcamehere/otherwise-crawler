@@ -1,0 +1,1676 @@
+{"term":"abelian","context":{"non":0.62040106,"symmetries":0.78428472}}
+{"term":"absorption","context":{"black":0.25874669,"black hole":0.42622293,"cross":0.77913495,"hole":0.37991169}}
+{"term":"absorption cross","context":{"schwarzschild":0.66479582,"schwarzschild black":0.74702511}}
+{"term":"acceleration","context":{}}
+{"term":"accretion","context":{}}
+{"term":"accuracy","context":{}}
+{"term":"acting","context":{}}
+{"term":"action","context":{"effective":1}}
+{"term":"adaptive","context":{"quantum":1}}
+{"term":"ads","context":{"black":0.0565428,"black hole":0.0749685,"black holes":0.07956297,"cft":0.30036707,"cfts":0.32870438,"charged":0.22931582,"dual":0.25510142,"gravity":0.12321508,"hole":0.05206292,"holes":0.0577958,"holographic":0.26569824,"holography":0.30354436,"kerr":0.19421503,"loop":0.17229038,"mathrm":0.33803667,"self":0.13586256,"solutions":0.18452719,"spacetimes":0.2546893,"spin":0.23263488,"string":0.18371493,"times":0.31310923}}
+{"term":"ads black","context":{"charged":0.86898151,"holes":0.49484456}}
+{"term":"ads black holes","context":{"charged":1}}
+{"term":"ads cft","context":{"gravity":1}}
+{"term":"advantage","context":{"quantum":1}}
+{"term":"adversarial","context":{}}
+{"term":"affine","context":{"metric":1}}
+{"term":"after","context":{}}
+{"term":"agnostic","context":{}}
+{"term":"algebra","context":{"quantum":0.33414737,"space":0.94252084}}
+{"term":"algebraic","context":{}}
+{"term":"algebras","context":{}}
+{"term":"algorithm","context":{"generation":0.94085883,"quantum":0.33879884}}
+{"term":"algorithms","context":{"quantum":1}}
+{"term":"all","context":{"gluon":1}}
+{"term":"alps","context":{}}
+{"term":"amplification","context":{"quantum":1}}
+{"term":"amplitude","context":{}}
+{"term":"amplitudes","context":{"shell":1}}
+{"term":"analysis","context":{"data":0.54526798,"linear":0.51790746,"matrix":0.52770565,"qcd":0.28253412,"quantum":0.08156859,"strong":0.26363322}}
+{"term":"analytic","context":{}}
+{"term":"analytical","context":{}}
+{"term":"angular","context":{}}
+{"term":"anisotropic","context":{"black":0.14659866,"black holes":0.30626908,"holes":0.2665157,"magnetic":0.4700212,"matter":0.33598931,"quantum":0.07480547,"two":0.38338565,"under":0.57209117}}
+{"term":"anisotropic matter","context":{"black":0.42209409,"black holes":0.67130063,"holes":0.60925531}}
+{"term":"anisotropy","context":{}}
+{"term":"annealing","context":{"landau zener":0.70506465,"quantum":0.21861549,"zener":0.67460441}}
+{"term":"annihilation","context":{"dark":0.36193603,"dark matter":0.42898068,"matter":0.3281836,"neutrino":0.43429792,"semi":0.623425}}
+{"term":"anomalies","context":{}}
+{"term":"anomalous","context":{"gauge":1}}
+{"term":"anomaly","context":{"axial":0.4694557,"chiral":0.31194115,"effect":0.33432422,"evaporation":0.38515758,"form":0.27761909,"qcd":0.2617472,"trace":0.52592876}}
+{"term":"ansatz","context":{"quantum":0.38011852,"variational":0.92493779}}
+{"term":"anti","context":{"sitter":0.52360849,"sitter spacetime":0.64939549,"spacetime":0.55147045}}
+{"term":"any","context":{"dimension":1}}
+{"term":"any dimension","context":{}}
+{"term":"application","context":{"quantum":0.20069219,"theory":0.97965435}}
+{"term":"applications","context":{"quantum":1}}
+{"term":"approach","context":{"black":0.05215922,"black hole":0.14876935,"geometric":0.36787089,"open":0.30508843,"open quantum":0.38164213,"perturbative":0.36096976,"phase":0.1448792,"phase transitions":0.34948335,"quantum":0.11247925,"quantum systems":0.39039813,"systems":0.23533559,"theory":0.16211936,"transitions":0.28448702}}
+{"term":"approaches","context":{}}
+{"term":"approximate","context":{"quantum":1}}
+{"term":"approximation","context":{"classical":0.9442968,"quantum":0.32909505}}
+{"term":"arbitrary","context":{"input":0.37219355,"robust":0.35734179,"robust self":0.41288585,"robust self testing":0.43380458,"self":0.24009458,"self testing":0.41288585,"testing":0.38340257}}
+{"term":"arbitrary input","context":{"robust":0.38582687,"robust self":0.4439746,"robust self testing":0.4658739,"self":0.26308362,"self testing":0.4439746,"testing":0.41310926}}
+{"term":"architecture","context":{"quantum":1}}
+{"term":"architectures","context":{}}
+{"term":"area","context":{}}
+{"term":"around","context":{"black":0.34562937,"black hole":0.47282664,"hole":0.41936407,"rotating":0.69362027}}
+{"term":"array","context":{}}
+{"term":"arrays","context":{}}
+{"term":"aspects","context":{"form":0.46071196,"form symmetries":0.6896778,"quantum":0.16930065,"symmetries":0.53237797}}
+{"term":"assisted","context":{"codes":0.56052774,"entanglement":0.46672054,"qubits":0.68409107}}
+{"term":"astrophysical","context":{}}
+{"term":"asymmetric","context":{"baryons":0.49311658,"cavity":0.56863419,"magnetic":0.38344991,"nonreciprocal":0.53521712}}
+{"term":"asymmetry","context":{"baryon":1}}
+{"term":"asymptotic","context":{"freedom":0.96455277,"quantum":0.26389004}}
+{"term":"asymptotic freedom","context":{}}
+{"term":"asymptotically","context":{"black":0.12917579,"black holes":0.27808121,"flat":0.60686782,"gravity":0.31555712,"holes":0.24100801,"sitter":0.42078047,"solutions":0.45053141}}
+{"term":"asymptotically flat","context":{"black":0.24494213,"black holes":0.43424112,"gravity":0.41780088,"holes":0.38711107,"solutions":0.65347185}}
+{"term":"atlas","context":{}}
+{"term":"atom","context":{}}
+{"term":"atomic","context":{}}
+{"term":"atoms","context":{"entanglement":0.53732988,"giant":0.84337216}}
+{"term":"attractor","context":{}}
+{"term":"aware","context":{"circuit":0.60914841,"quantum":0.2418003,"quantum circuit":0.75529519}}
+{"term":"aware quantum","context":{}}
+{"term":"axial","context":{"anomaly":0.87330925,"matter":0.48716625}}
+{"term":"axial anomaly","context":{}}
+{"term":"axion","context":{"chiral":0.2274032,"chiral magnetic":0.303902,"chiral magnetic effect":0.29103611,"dark":0.14343302,"dark matter":0.16111314,"decay":0.24303449,"effect":0.23895523,"gravitational":0.1021185,"high":0.19762482,"high quality":0.41747533,"magnetic":0.21000281,"magnetic effect":0.28015814,"mass":0.15795965,"matter":0.10401127,"probing":0.22587101,"qcd":0.1713344,"quality":0.36856196,"via":0.10096346}}
+{"term":"axion dark","context":{"chiral magnetic":0.48160131,"chiral magnetic effect":0.46554089,"effect":0.40052868,"magnetic":0.36438756,"magnetic effect":0.45196201,"matter":0.23207903}}
+{"term":"axion dark matter","context":{"chiral magnetic":0.49282217,"chiral magnetic effect":0.47714012,"effect":0.41365951,"magnetic":0.37836983,"magnetic effect":0.46388113}}
+{"term":"axion mass","context":{}}
+{"term":"axions","context":{}}
+{"term":"axis","context":{}}
+{"term":"axisymmetric","context":{}}
+{"term":"axiverse","context":{}}
+{"term":"background","context":{}}
+{"term":"backgrounds","context":{}}
+{"term":"band","context":{"quantum":1}}
+{"term":"bar","context":{"decays":0.39563501,"ell":0.55377972,"molecular":0.64790542,"production":0.34208118}}
+{"term":"bar ell","context":{"ell":1}}
+{"term":"baryon","context":{"asymmetry":0.84099782,"decays":0.5410385}}
+{"term":"baryon asymmetry","context":{}}
+{"term":"baryon decays","context":{}}
+{"term":"baryons","context":{"asymmetric":0.47090831,"light":0.3086614,"magnetic":0.34622087,"medium":0.57761915,"strange":0.47902059}}
+{"term":"base","context":{}}
+{"term":"based","context":{"dark":0.27370339,"learning":0.51747343,"network":0.54427581,"quantum":0.22046316,"space":0.55898796}}
+{"term":"based quantum","context":{"quantum":1}}
+{"term":"baseline","context":{"long":0.50587452,"neutrino":0.37135771,"neutrino oscillation":0.58370663,"oscillation":0.51523877}}
+{"term":"baseline neutrino","context":{"long":0.67640992,"oscillation":0.73652537}}
+{"term":"baseline neutrino oscillation","context":{"long":1}}
+{"term":"battery","context":{"quantum":1}}
+{"term":"baxter","context":{"supergravity":0.75801371,"yang":0.65223862}}
+{"term":"bekenstein","context":{}}
+{"term":"bell","context":{"quantum":0.4401889,"state":0.89790519}}
+{"term":"bell state","context":{"quantum":1}}
+{"term":"benchmarking","context":{"quantum":1}}
+{"term":"between","context":{}}
+{"term":"beyond","context":{"black":0.05090948,"black hole":0.12088246,"correlations":0.45600734,"entanglement":0.21674973,"gravity":0.16176332,"quantum":0.03230473,"scalar":0.19560099,"standard":0.42599313,"strings":0.33807751,"two":0.38058523,"universal":0.470946}}
+{"term":"big","context":{}}
+{"term":"binaries","context":{"compact":0.85255053,"higher":0.5226448}}
+{"term":"binary","context":{"black":0.09139801,"black hole":0.14744753,"black holes":0.10234956,"body":0.22356078,"eccentric":0.2815564,"effective":0.16174473,"effective one":0.36052458,"effective one body":0.41034795,"gravitational":0.09579679,"hole":0.12388923,"holes":0.07996211,"mass":0.13088812,"neutron":0.11665849,"one":0.25972333,"one body":0.36052458,"simulations":0.34246238,"waveforms":0.35955102}}
+{"term":"binary black","context":{"eccentric":0.74311287,"gravitational":0.39122357,"hole":0.40526788,"holes":0.36122753}}
+{"term":"binary black hole","context":{"eccentric":1}}
+{"term":"binary black holes","context":{}}
+{"term":"binary neutron","context":{}}
+{"term":"black","context":{"absorption":0.08723745,"ads":0.03854344,"anisotropic":0.05471812,"anisotropic matter":0.10094283,"approach":0.03048525,"around":0.10094283,"asymptotically":0.05170068,"asymptotically flat":0.07711535,"beyond":0.02558161,"binary":0.06057695,"bounce":0.15328151,"btz":0.10094283,"charged":0.08510419,"charged ads":0.11267318,"cloud":0.07215832,"collapse":0.06496943,"constraints":0.04431673,"corrected":0.10094283,"corrections":0.05009151,"curvature":0.10094283,"dark matter":0.01212223,"dark matter halo":0.0679208,"dimensional":0.04975601,"direct":0.08939742,"dynamical":0.06441623,"dyonic":0.06565946,"dyonic kalb":0.10094283,"dyonic kalb ramond":0.15328151,"eccentric":0.0679208,"effective":0.00953007,"einstein":0.07660673,"emission":0.12235489,"entropy":0.07442469,"evaporation":0.09380553,"extended":0.0679208,"extremal":0.08692229,"field":0.01601278,"flat":0.04963415,"form":0.00139191,"formation":0.10094283,"generic":0.08691373,"geometric":0.07407106,"gravitational":0.01117047,"gravitational wave":0.06715734,"gravitational waves":0.02327608,"gravity":0.01719493,"halo":0.04860415,"hawking":0.07388916,"hawking radiation":0.09359898,"hawking temperatures":0.12025948,"higher":0.00813492,"hole":0.08287136,"hole entropy":0.15328151,"hole formation":0.15328151,"hole ringdown":0.15328151,"hole thermodynamics":0.15328151,"holes":0.0838259,"holes through":0.15328151,"holographic":0.05799353,"horizon":0.10094283,"immersed":0.15328151,"induced":0.05684742,"instability":0.15328151,"interacting":0.04763645,"kalb":0.07428233,"kalb ramond":0.10094283,"kerr":0.06096772,"lensing":0.10094283,"loop":0.03042345,"loop quantum":0.0783268,"loop quantum gravity":0.15328151,"lorentz":0.08322468,"lorentz violating":0.11291563,"mass":0.00999327,"massive":0.11340426,"matter halo":0.06057695,"modes":0.06390803,"near":0.03413518,"nordstr":0.09609083,"one":0.05473213,"orbits":0.15328151,"particle":0.08830519,"photon":0.02454739,"primordial":0.08149193,"properties":0.15328151,"quantization":0.10094283,"quantum corrections":0.15328151,"quantum gravity":0.12025948,"quasi":0.09566423,"quasinormal":0.08723745,"quasinormal modes":0.11291563,"quintessence":0.08723745,"radiation":0.07206608,"ramond":0.08162618,"regular":0.08895639,"reissner":0.08744686,"reissner nordstr":0.10122225,"relativistic":0.09296797,"ringdown":0.09359898,"rotating":0.0541505,"scalar":0.0305986,"scalar field":0.05581054,"schwarzschild":0.08162618,"self":0.00559175,"self interacting":0.07305803,"shadow":0.08723745,"shell":0.05814103,"signals":0.06962972,"sitter":0.05945608,"sitter spacetime":0.07921069,"solutions":0.03876489,"spacetime":0.03745586,"spectrum":0.12025948,"static":0.12089611,"string":0.0394595,"string cloud":0.12025948,"strings":0.0614531,"supermassive":0.10094283,"surfaces":0.12025948,"temperatures":0.10094283,"thermodynamic":0.11291563,"thermodynamics":0.07809196,"through":0.04686234,"time":0.03838259,"universal":0.12401071,"vacuum":0.05749361,"violating":0.08474174,"wave":0.01807215,"waves":0.00812577}}
+{"term":"black bounce","context":{}}
+{"term":"black hole","context":{"absorption":0.17285503,"ads":0.06147084,"approach":0.10458977,"around":0.16610543,"beyond":0.07306502,"binary":0.11755071,"black holes":0.00674928,"btz":0.18934076,"cloud":0.13148154,"collapse":0.1460696,"corrections":0.08795192,"dark":0.00121893,"dark matter":0.03206215,"dark matter halo":0.1496197,"dimensional":0.08804885,"direct":0.17545318,"dyonic":0.12417367,"eccentric":0.1496197,"entropy":0.14419499,"evaporation":0.16368841,"extended":0.1496197,"field":0.06368961,"formation":0.18934076,"geometric":0.15701764,"gravitational":0.05465532,"gravitational wave":0.14870136,"gravity":0.02530065,"halo":0.12638437,"horizon":0.18934076,"kalb":0.14078604,"kalb ramond":0.17285503,"kerr":0.14125609,"loop":0.0812801,"loop quantum":0.13890139,"mass":0.06662421,"massive":0.1800623,"matter halo":0.14078604,"near":0.08471226,"non":0.03453454,"particle":0.17413939,"photon":0.09744732,"primordial":0.13962544,"quasi":0.18299131,"radiation":0.09164953,"ramond":0.1496197,"regular":0.10422977,"ringdown":0.14078604,"rotating":0.10378282,"scalar":0.08174834,"scalar field":0.11232675,"shadow":0.19609037,"signals":0.15167531,"spectra":0.2125761,"supermassive":0.18934076,"theory":0.02355179,"thermodynamics":0.12363472,"wave":0.10614421}}
+{"term":"black hole entropy","context":{}}
+{"term":"black hole formation","context":{}}
+{"term":"black hole ringdown","context":{}}
+{"term":"black hole thermodynamics","context":{}}
+{"term":"black holes","context":{"ads":0.0641166,"anisotropic":0.13514208,"anisotropic matter":0.18978834,"asymptotically":0.13157489,"asymptotically flat":0.1616198,"binary":0.08019419,"black hole":0.00663326,"charged":0.13253099,"charged ads":0.18132055,"constraints":0.12284569,"corrected":0.18978834,"corrections":0.09112196,"curvature":0.16695244,"dark":0.02430533,"dark matter":0.05461833,"dynamical":0.14660706,"einstein":0.16101851,"extremal":0.17321344,"flat":0.12913188,"generic":0.17320332,"gravitational":0.04423967,"gravitational waves":0.0979717,"gravity":0.05794911,"hawking":0.14912403,"hawking radiation":0.16490421,"hawking temperatures":0.21262424,"higher":0.05773674,"holographic":0.13901422,"lensing":0.18978834,"lorentz":0.14600628,"lorentz violating":0.18110654,"mass":0.03269664,"matter":0.03921221,"modes":0.12980395,"nordstr":0.16072026,"phase":0.00970911,"primordial":0.11053079,"quantization":0.18978834,"quasinormal modes":0.18110654,"radiation":0.13281472,"regular":0.14366326,"reissner":0.15050146,"reissner nordstr":0.16678655,"ringdown":0.14206831,"rotating":0.08286532,"scalar":0.04424448,"self":0.05422961,"sitter":0.13067562,"spacetime":0.09189896,"temperatures":0.18978834,"thermodynamic":0.18110654,"thermodynamics":0.12222068,"through":0.12585508,"two":0.0588405,"violating":0.14779972,"waves":0.0800612}}
+{"term":"black holes through","context":{}}
+{"term":"black string","context":{"charged":1}}
+{"term":"bloch","context":{}}
+{"term":"bmn","context":{"matrix":1}}
+{"term":"bmn matrix","context":{}}
+{"term":"body","context":{"binary":0.26074795,"effective":0.22603399,"effective one":0.45787893,"many":0.47177836,"network":0.41195896,"neutrino":0.21500023,"one":0.34031038,"oscillations":0.34197189}}
+{"term":"bohm","context":{}}
+{"term":"boldsymbol","context":{}}
+{"term":"boltzmann","context":{}}
+{"term":"bonnet","context":{"gauss":1}}
+{"term":"boosted","context":{}}
+{"term":"bootstrap","context":{"quantum":1}}
+{"term":"born","context":{"oppenheimer":1}}
+{"term":"born oppenheimer","context":{}}
+{"term":"bose","context":{}}
+{"term":"boson","context":{"fusion":0.58186621,"higgs":0.48390182,"model":0.31707729,"vector":0.51196908,"via":0.25420543}}
+{"term":"boson fusion","context":{"vector":1}}
+{"term":"bosonic","context":{"fermionic":1}}
+{"term":"bosons","context":{}}
+{"term":"bottomonium","context":{}}
+{"term":"bounce","context":{"black":1}}
+{"term":"bouncing","context":{}}
+{"term":"bound","context":{"meson":0.58664589,"quantum":0.27533543,"state":0.48471898,"states":0.58743894}}
+{"term":"bound state","context":{}}
+{"term":"bound states","context":{}}
+{"term":"boundaries","context":{}}
+{"term":"boundary","context":{"conditions":0.56508303,"correlators":0.48221721,"entropy":0.35892742,"value":0.56508303}}
+{"term":"boundary conditions","context":{}}
+{"term":"bounded","context":{"quantum":1}}
+{"term":"bounds","context":{}}
+{"term":"bps","context":{}}
+{"term":"brane","context":{}}
+{"term":"branes","context":{}}
+{"term":"braneworlds","context":{}}
+{"term":"breaking","context":{"symmetry":1}}
+{"term":"btz","context":{"black":0.43013896,"black hole":0.6707495,"hole":0.60421485}}
+{"term":"btz black","context":{"hole":1}}
+{"term":"btz black hole","context":{}}
+{"term":"bulk","context":{}}
+{"term":"calabi","context":{"yau":1}}
+{"term":"calabi yau","context":{}}
+{"term":"calculation","context":{}}
+{"term":"calculations","context":{"force":0.55376658,"numerical":0.47891426,"self":0.3411329,"self force":0.58958634}}
+{"term":"calculus","context":{}}
+{"term":"calibration","context":{}}
+{"term":"cancellation","context":{}}
+{"term":"canonical","context":{}}
+{"term":"carlo","context":{"monte":1}}
+{"term":"carroll","context":{}}
+{"term":"case","context":{"quantum":1}}
+{"term":"catalog","context":{}}
+{"term":"causal","context":{}}
+{"term":"cavity","context":{"asymmetric":0.69094825,"nonreciprocal":0.72290422}}
+{"term":"center","context":{}}
+{"term":"certification","context":{}}
+{"term":"cft","context":{"ads":0.50588396,"correlators":0.77090154,"gravity":0.38703002}}
+{"term":"cft correlators","context":{}}
+{"term":"cfts","context":{"ads":0.61648735,"holographic":0.78736481}}
+{"term":"chain","context":{}}
+{"term":"chains","context":{}}
+{"term":"channel","context":{"coupled":0.59616119,"dynamics":0.59051125,"hadronic":0.54395616}}
+{"term":"channel dynamics","context":{"coupled":1}}
+{"term":"channels","context":{"optimal":0.67926033,"quantum":0.18876402,"unitary":0.70920628}}
+{"term":"chaos","context":{"quantum":1}}
+{"term":"characterization","context":{}}
+{"term":"charge","context":{}}
+{"term":"charged","context":{"ads":0.2696821,"ads black":0.46850352,"ads black holes":0.5107817,"black":0.14682358,"black holes":0.19340872,"black string":0.5107817,"holes":0.16780989,"string":0.31441352}}
+{"term":"charged ads","context":{"black":0.47864672,"black holes":0.65156127,"holes":0.58852802}}
+{"term":"charged ads black","context":{"holes":1}}
+{"term":"charges","context":{"conserved":0.86966912,"production":0.49363511}}
+{"term":"charging","context":{"quantum":1}}
+{"term":"charm","context":{"doubly":0.40258797,"hidden":0.37334624,"pentaquarks":0.42601897,"photoproduction":0.53937558,"strange":0.47551796}}
+{"term":"charm pentaquarks","context":{"hidden":1}}
+{"term":"charmed","context":{}}
+{"term":"charmonium","context":{}}
+{"term":"charting","context":{}}
+{"term":"cherenkov","context":{"matter":1}}
+{"term":"chern","context":{"simons":1}}
+{"term":"chern simons","context":{}}
+{"term":"chiral","context":{"anomaly":0.29628619,"axion":0.23182165,"effect":0.2585009,"field":0.14832656,"lattice":0.36456522,"magnetic":0.26461335,"magnetic effect":0.30050439,"matter":0.12093498,"model":0.19416468,"quantum":0.01380287,"quark":0.20041027,"revisiting":0.44048966,"symmetry":0.19266318,"transfer":0.3906259}}
+{"term":"chiral magnetic","context":{"axion":0.40949548,"axion dark":0.51986016,"axion dark matter":0.54480739,"effect":0.45729428,"matter":0.23690868}}
+{"term":"chiral magnetic effect","context":{"axion":0.41783705,"axion dark":0.5354282,"axion dark matter":0.56200893,"dark":0.26140119,"dark matter":0.31593006,"matter":0.23394959}}
+{"term":"chiral quark","context":{"model":1}}
+{"term":"circuit","context":{"aware":0.61209383,"learning":0.47147414,"quantum":0.26432424,"simulation":0.57722263}}
+{"term":"circuit simulation","context":{"quantum":1}}
+{"term":"circuits","context":{"quantum":0.35803705,"superconducting":0.81225613,"via":0.46048828}}
+{"term":"circular","context":{}}
+{"term":"class","context":{}}
+{"term":"classical","context":{"approximation":0.68720981,"limit":0.54675579,"quantum":0.23998693,"using":0.41377174}}
+{"term":"classifier","context":{"quantum":1}}
+{"term":"clock","context":{"quantum":0.34549528,"time":0.93842049}}
+{"term":"closed","context":{"string":1}}
+{"term":"closed string","context":{}}
+{"term":"cloud","context":{"black":0.18159634,"black hole":0.27508593,"dark":0.26026727,"dark matter":0.32479751,"hole":0.23579111,"matter":0.22778066,"quintessence":0.63049457,"string":0.46164179}}
+{"term":"clouds","context":{}}
+{"term":"cluster","context":{}}
+{"term":"cmb","context":{}}
+{"term":"coalescences","context":{}}
+{"term":"code","context":{"error":0.56909392,"network":0.47101798,"quantum":0.16206861,"surface":0.65422315}}
+{"term":"codes","context":{"assisted":0.33649896,"correction":0.28783855,"entanglement":0.18790078,"entanglement assisted":0.40563969,"error":0.28850986,"error correction":0.33649896,"optimal":0.3183938,"quantum":0.07950876,"quantum error":0.34797329,"quantum error correction":0.40563969,"via":0.11946733}}
+{"term":"coherence","context":{"quantum":0.43167857,"two":0.9020275}}
+{"term":"coherent","context":{"states":1}}
+{"term":"coherent states","context":{}}
+{"term":"cohomology","context":{}}
+{"term":"collapse","context":{"black":0.18512651,"black hole":0.34602091,"field":0.41022556,"hole":0.3015297,"scalar":0.45300446,"scalar field":0.61772121}}
+{"term":"collective","context":{}}
+{"term":"collider","context":{"hadron":0.5348251,"large":0.52455928,"large hadron":0.66241956}}
+{"term":"colliders","context":{"electron":0.5728216,"heavy":0.17282745,"lepton":0.36837679,"muon":0.50423718,"neutrinos":0.41407355,"production":0.28388833}}
+{"term":"collision","context":{}}
+{"term":"collisions","context":{"dependent":0.21572463,"energy":0.02922011,"forward":0.34746683,"framework":0.25020308,"heavy":0.19087788,"heavy ion":0.34746683,"ion":0.29112537,"lhc":0.20182628,"multiplicity":0.28521591,"nucleus":0.29112537,"production":0.22250465,"proton":0.29112537,"quark":0.19700325,"quark production":0.29112537,"within":0.25038021}}
+{"term":"collisions within","context":{"framework":1}}
+{"term":"color","context":{"dipole":0.58849048,"flavor":0.46183271,"gluon":0.55574473,"quark":0.36268071}}
+{"term":"color dipole","context":{}}
+{"term":"colour","context":{}}
+{"term":"comment","context":{}}
+{"term":"communication","context":{"quantum":1}}
+{"term":"compact","context":{"binaries":0.96344158,"quantum":0.26791849}}
+{"term":"compact binaries","context":{}}
+{"term":"comparison","context":{}}
+{"term":"compatible","context":{"quantum":1}}
+{"term":"complete","context":{}}
+{"term":"completion","context":{}}
+{"term":"complex","context":{"phase":1}}
+{"term":"complexity","context":{"quantum":1}}
+{"term":"composite","context":{"operators":1}}
+{"term":"composite operators","context":{}}
+{"term":"composition","context":{}}
+{"term":"computers","context":{"dynamics":0.90731716,"quantum":0.42044687}}
+{"term":"computing","context":{"quantum":1}}
+{"term":"condition","context":{}}
+{"term":"conditions","context":{"boundary":1}}
+{"term":"cone","context":{}}
+{"term":"configuration","context":{}}
+{"term":"configurations","context":{}}
+{"term":"conformal","context":{"field":0.69242983,"non":0.72148522}}
+{"term":"conjecture","context":{}}
+{"term":"connected","context":{}}
+{"term":"connection","context":{"gravitational":1}}
+{"term":"conserved","context":{"charges":1}}
+{"term":"conserved charges","context":{}}
+{"term":"consistent","context":{"self":1}}
+{"term":"constant","context":{"coordinates":0.68693363,"cosmological":0.72672016}}
+{"term":"constants","context":{}}
+{"term":"constrained","context":{}}
+{"term":"constraining","context":{"gravitational":0.59457797,"using":0.80403795}}
+{"term":"constraint","context":{"quantum":1}}
+{"term":"constraints","context":{"black":0.12639922,"black holes":0.29638097,"dark":0.35806345,"dark matter":0.38497656,"gravity":0.28527457,"heavy":0.20715399,"holes":0.25406036,"matter":0.27502455,"ray":0.59605843}}
+{"term":"construction","context":{"vacuum":1}}
+{"term":"contact","context":{}}
+{"term":"continuous","context":{"experimental":0.61653777,"high":0.44782795,"quantum":0.17494688,"variable":0.62347806}}
+{"term":"continuous variable","context":{"experimental":0.94922766,"quantum":0.31458997}}
+{"term":"contributions","context":{"non":0.69744744,"scalar":0.71663594}}
+{"term":"control","context":{"non":0.27990099,"quantum":0.15148313,"qubit":0.44390568,"superconducting":0.40225802,"superconducting qubit":0.6003393,"time":0.42360035}}
+{"term":"controlled","context":{"enhanced":0.9598523,"quantum":0.2805059}}
+{"term":"cooling","context":{}}
+{"term":"coordinates","context":{"constant":0.5110879,"flavor":0.37837855,"hidden":0.38659267,"hidden flavor":0.54452132,"structure":0.38686106}}
+{"term":"copy","context":{"double":1}}
+{"term":"core","context":{}}
+{"term":"corrected","context":{"black":0.42209409,"black holes":0.67130063,"holes":0.60925531}}
+{"term":"correction","context":{"codes":0.46008431,"error":0.55982423,"quantum":0.17436788,"quantum error":0.66671966}}
+{"term":"corrections","context":{"black":0.1171767,"black hole":0.17104303,"black holes":0.18030755,"effective":0.29661937,"entropy":0.32073988,"gravity":0.11303389,"higher":0.41140613,"hole":0.08834949,"holes":0.14559773,"reissner":0.4065551,"reissner nordstr":0.43877922,"symmetry":0.40595039}}
+{"term":"correlated","context":{"matter":0.84092308,"quantum":0.54115467}}
+{"term":"correlated matter","context":{}}
+{"term":"correlation","context":{"functions":0.79427093,"quantum":0.21884672,"spin":0.56678021}}
+{"term":"correlation functions","context":{}}
+{"term":"correlations","context":{"beyond":0.51559706,"hamiltonian":0.59088353,"quantum":0.04633976,"time":0.40131624,"two":0.47097157}}
+{"term":"correlators","context":{"boundary":0.61706616,"cft":0.64393454,"loop":0.45230262}}
+{"term":"correspondence","context":{}}
+{"term":"cosmic","context":{"dark":0.37880255,"gravitational":0.37954048,"gravity":0.39366088,"probing":0.63583444,"via":0.39141197}}
+{"term":"cosmological","context":{"constant":0.53284102,"loop":0.32759967,"signals":0.41795823,"spacetimes":0.4190901,"static":0.50836336}}
+{"term":"cosmological constant","context":{}}
+{"term":"cosmologies","context":{}}
+{"term":"cosmology","context":{}}
+{"term":"coupled","context":{"channel":0.35273652,"channel dynamics":0.41970605,"dynamics":0.27240696,"heavy":0.08230372,"matter":0.11985892,"non":0.14269459,"plasma":0.33538474,"quantum":0.05064698,"quantum systems":0.32505198,"qubits":0.32505198,"strongly":0.35885085,"systems":0.19516337,"transport":0.30081244}}
+{"term":"coupled channel","context":{"dynamics":1}}
+{"term":"coupled channel dynamics","context":{}}
+{"term":"coupling","context":{"gravity":0.29506547,"higgs":0.48343483,"lhc":0.55853756,"non":0.35579556,"through":0.49058377}}
+{"term":"couplings","context":{"dissipative":1}}
+{"term":"covariant","context":{}}
+{"term":"creation","context":{"pair":1}}
+{"term":"critical","context":{"quantum":1}}
+{"term":"criticality","context":{}}
+{"term":"cross","context":{"absorption":0.38839328,"eic":0.40865713,"reduced":0.40865713,"schwarzschild":0.38009684,"schwarzschild black":0.43721743,"sections":0.42369408}}
+{"term":"cross sections","context":{"eic":0.70710678,"reduced":0.70710678}}
+{"term":"cryogenic","context":{}}
+{"term":"cummings","context":{}}
+{"term":"current","context":{}}
+{"term":"curvature","context":{"black":0.26632119,"black holes":0.37259477,"holes":0.33344714,"universe":0.82405046}}
+{"term":"curve","context":{"quantum":1}}
+{"term":"cyclic","context":{}}
+{"term":"dark","context":{"annihilation":0.16924397,"axion":0.11839358,"based":0.12671476,"black hole":0.00123898,"black holes":0.02513727,"chiral magnetic effect":0.15028876,"cloud":0.12644502,"constraints":0.15349214,"cosmic":0.15978628,"detectors":0.15087417,"effect":0.10729977,"energy":0.0757005,"field":0.0380721,"gravitational":0.01604847,"gravitational waves":0.11199411,"halo":0.12667122,"heavy":0.00719346,"high":0.09680205,"high scale":0.19066321,"holes":0.00699557,"interacting":0.12548807,"interferometers":0.19066321,"leptogenesis":0.16090863,"light":0.05560457,"magnetic effect":0.14130979,"matter":0.13432464,"matter halo":0.14130979,"matter via":0.22490062,"matter wave":0.2546552,"model":0.05520704,"neutrino":0.08590758,"neutrino detectors":0.19066321,"new":0.12525302,"non":0.03331052,"phenomenology":0.21428075,"probing":0.14987181,"problem":0.17242591,"radiative":0.15028876,"ray":0.1739063,"rotating":0.1036979,"rotating black":0.15361813,"rotating black hole":0.15028876,"scalar":0.07510481,"scalar field":0.10540783,"scale":0.14648246,"sector":0.2546552,"seesaw":0.13729109,"self":0.05046449,"semi":0.13397036,"semi annihilation":0.19066321,"signatures":0.11749287,"via":0.05944507,"wave":0.07797297,"waves":0.09347056}}
+{"term":"dark energy","context":{}}
+{"term":"dark matter","context":{"annihilation":0.21566239,"axion":0.1429767,"black":0.01593458,"black hole":0.03503755,"black holes":0.06073098,"chiral magnetic effect":0.19528334,"cloud":0.16964855,"constraints":0.17742538,"detectors":0.22130432,"effect":0.14906519,"field":0.05131007,"gravitational waves":0.12437601,"halo":0.16989175,"heavy":0.0414393,"high":0.13777892,"high scale":0.23869056,"hole":0.01451304,"holes":0.04122655,"interferometers":0.23869056,"leptogenesis":0.20670093,"magnetic effect":0.18562991,"matter":0.00392022,"model":0.06766787,"neutrino":0.10805049,"neutrino detectors":0.23869056,"probing":0.16284545,"ray":0.22067494,"rotating":0.14519276,"rotating black":0.1988628,"rotating black hole":0.19528334,"scalar":0.11445188,"scalar field":0.14703114,"scale":0.19119113,"seesaw":0.18130934,"self":0.08796068,"semi":0.17773917,"semi annihilation":0.23869056,"signatures":0.16002396,"via":0.0700143,"wave":0.09214389,"waves":0.10446105}}
+{"term":"dark matter halo","context":{"black":0.1596434,"black hole":0.29236131,"hole":0.25566159,"rotating":0.44392654,"rotating black":0.53989354,"rotating black hole":0.57889567}}
+{"term":"dark matter via","context":{"probing":1}}
+{"term":"dark sector","context":{}}
+{"term":"data","context":{"analysis":0.5727095,"desi":0.8197584}}
+{"term":"decay","context":{"axion":0.39930875,"gravitational":0.23276733,"mass":0.51311653,"strings":0.5016728,"vacuum":0.52096806}}
+{"term":"decays","context":{"bar":0.26530844,"baryon":0.3051325,"effective":0.15832912,"enhanced":0.3068825,"final":0.21266389,"final state":0.25248795,"heavy":0.06104418,"higgs":0.19984341,"leptonic":0.34495656,"mechanism":0.22127746,"radiative":0.24201286,"rescattering":0.247012,"rescattering mechanism":0.26530844,"semi":0.2259169,"semileptonic":0.34495656,"state":0.13069584,"via":0.13990493}}
+{"term":"decoder","context":{}}
+{"term":"decoding","context":{}}
+{"term":"decoherence","context":{"quantum":1}}
+{"term":"decomposition","context":{}}
+{"term":"decoupling","context":{"dynamical":1}}
+{"term":"deep","context":{}}
+{"term":"defect","context":{}}
+{"term":"defects","context":{"topological":1}}
+{"term":"deformation","context":{}}
+{"term":"deformations","context":{"dimensional":0.45478117,"flat":0.51788951,"ricci":0.72454437}}
+{"term":"degeneracies","context":{}}
+{"term":"degenerate","context":{}}
+{"term":"degree","context":{"quantum":1}}
+{"term":"demonstration","context":{}}
+{"term":"dense","context":{"matter":1}}
+{"term":"density","context":{}}
+{"term":"dependence","context":{}}
+{"term":"dependent","context":{"collisions":0.30916676,"multiplicity":0.52868338,"quantum":0.12785446,"spin":0.48416873,"time":0.61167285}}
+{"term":"derivative","context":{"gravity":0.55615218,"higher":0.83108048}}
+{"term":"derivative gravity","context":{"higher":1}}
+{"term":"description","context":{}}
+{"term":"desi","context":{"data":1}}
+{"term":"detecting","context":{}}
+{"term":"detection","context":{"direct":0.66986036,"matter":0.30024482,"physics":0.65865418,"quantum":0.16527198}}
+{"term":"detector","context":{}}
+{"term":"detectors","context":{"dark":0.353798,"dark matter":0.48269751,"matter":0.37217014,"neutrino":0.48852804,"photon":0.514451}}
+{"term":"deterministic","context":{}}
+{"term":"device","context":{"semi":1}}
+{"term":"dewitt","context":{"wheeler":1}}
+{"term":"diabatic","context":{}}
+{"term":"diagrams","context":{}}
+{"term":"diamond","context":{}}
+{"term":"dicke","context":{}}
+{"term":"different","context":{}}
+{"term":"differential","context":{"equations":0.60050413,"integrals":0.69764959,"via":0.39074267}}
+{"term":"differential equations","context":{}}
+{"term":"diffractive","context":{"production":1}}
+{"term":"diffusion","context":{}}
+{"term":"diffusive","context":{}}
+{"term":"dilaton","context":{"gravity":1}}
+{"term":"dilaton gravity","context":{}}
+{"term":"dileptons","context":{}}
+{"term":"dimension","context":{"any":1}}
+{"term":"dimensional","context":{"black":0.09022456,"black hole":0.13273511,"deformations":0.41361313,"field":0.16320258,"five":0.50625735,"higher":0.23623783,"hole":0.10442159,"loop":0.24042671,"model":0.18189317,"quantum":0.05112264,"regular":0.28304328,"regular black":0.32835434,"scalar":0.18008235,"solutions":0.26589665,"two":0.26259649}}
+{"term":"dimensions","context":{"extra":0.70250369,"four":0.60009996,"two":0.38258149}}
+{"term":"dinger","context":{"schr":1}}
+{"term":"dipole","context":{"color":0.48710161,"heavy":0.20785807,"moments":0.5998029,"transverse":0.5998029}}
+{"term":"dipole moments","context":{}}
+{"term":"dirac","context":{"equation":0.9387551,"quantum":0.34458505}}
+{"term":"dirac equation","context":{}}
+{"term":"direct","context":{"black":0.2484351,"black hole":0.40535186,"detection":0.80184438,"hole":0.36196057}}
+{"term":"direct detection","context":{}}
+{"term":"directional","context":{}}
+{"term":"dispersive","context":{}}
+{"term":"dissipative","context":{"couplings":0.73979841,"driven":0.51558018,"systems":0.43229086}}
+{"term":"distance","context":{"long":0.83385541,"via":0.55198293}}
+{"term":"distillation","context":{}}
+{"term":"distributed","context":{"quantum":1}}
+{"term":"distribution","context":{"entanglement":0.23105822,"key":0.39153134,"noise":0.32087312,"quantum":0.09266301,"quantum key":0.44084064,"variable":0.31702687,"variable quantum":0.39902651,"variable quantum key":0.4771799}}
+{"term":"distributions","context":{"parton":1}}
+{"term":"divergences","context":{}}
+{"term":"domain","context":{"walls":1}}
+{"term":"domain walls","context":{}}
+{"term":"double","context":{"copy":0.78419875,"doubly":0.62050972}}
+{"term":"double copy","context":{}}
+{"term":"doubly","context":{"charm":0.36468238,"double":0.43559394,"hadronic":0.29254254,"hadronic molecules":0.48700602,"molecules":0.43968478,"strange":0.40147974}}
+{"term":"dressed","context":{}}
+{"term":"dressing","context":{}}
+{"term":"driven","context":{"dissipative":0.39420902,"entanglement":0.22540025,"floquet":0.39420902,"gates":0.42319744,"parametrically":0.47275347,"quantum":0.10226602,"qubit":0.30578761,"superconducting":0.27452935,"systems":0.23763533}}
+{"term":"driven dissipative","context":{}}
+{"term":"dual","context":{"ads":0.337585,"higher":0.32710837,"higher spin":0.57903232,"self":0.38794403,"unitary":0.54153253}}
+{"term":"dual unitary","context":{}}
+{"term":"dualities","context":{}}
+{"term":"dune","context":{}}
+{"term":"dynamical","context":{"black":0.12923079,"black holes":0.24879365,"decoupling":0.65832748,"holes":0.21902591,"quantum":0.07547131,"scattering":0.39729031,"tidal":0.52583096}}
+{"term":"dynamical black","context":{"holes":1}}
+{"term":"dynamical black holes","context":{}}
+{"term":"dynamical decoupling","context":{}}
+{"term":"dynamics","context":{"channel":0.36992827,"computers":0.37459385,"coupled":0.28841697,"coupled channel":0.44083376,"entanglement":0.19072266,"gravity":0.12516353,"heavy":0.08360148,"light":0.19159092,"quantum":0.09702239,"quantum computers":0.3907252,"systems":0.23240579,"thermal":0.36535526}}
+{"term":"dyonic","context":{"black":0.11248076,"black hole":0.17684525,"hole":0.15009699,"kalb":0.33781531,"kalb ramond":0.38348723,"kalb ramond black":0.47314826,"quasi":0.40011908,"ramond":0.35039601,"ramond black":0.40696582}}
+{"term":"dyonic kalb","context":{"black":0.24952726,"ramond":0.64270726,"ramond black":0.72433661}}
+{"term":"dyonic kalb ramond","context":{"black":1}}
+{"term":"eccentric","context":{"binary":0.37752412,"binary black":0.52599223,"binary black hole":0.67095522,"black":0.13740781,"black hole":0.25164039,"hole":0.22005231}}
+{"term":"effect","context":{"anomaly":0.33718863,"axion":0.25866656,"axion dark":0.34732872,"axion dark matter":0.36737024,"chiral":0.27449118,"chiral magnetic":0.36737024,"dark":0.14071601,"dark matter":0.18183005,"estimation":0.30654514,"induced":0.31639697,"magnetic":0.30355658,"matter":0.12001787}}
+{"term":"effective","context":{"action":0.35770492,"binary":0.15202101,"black":0.01351447,"body":0.18214697,"corrections":0.17981471,"decays":0.1861752,"excited":0.35770492,"factorizing":0.20214531,"factorizing quarkonium":0.20926333,"field":0.16369451,"field theory":0.29121174,"gluon":0.2320564,"gravitational":0.06388168,"gravity":0.06628867,"long":0.18899624,"model":0.13673871,"one":0.21613551,"one body":0.31087681,"photon":0.14893103,"qcd":0.12205741,"quarkonium":0.17475263,"strings":0.22138697,"theory":0.16411821,"using":0.14391009}}
+{"term":"effective action","context":{}}
+{"term":"effective field","context":{"factorizing":0.48178531,"factorizing quarkonium":0.49282422,"quarkonium":0.43930361,"theory":0.42281132,"using":0.39147174}}
+{"term":"effective field theory","context":{"factorizing":0.52768367,"factorizing quarkonium":0.53825423,"quarkonium":0.48700436,"using":0.44120186}}
+{"term":"effective one","context":{"binary":0.67639914,"body":0.73653527}}
+{"term":"effective one body","context":{"binary":1}}
+{"term":"effective qcd","context":{}}
+{"term":"effects","context":{"higgs":0.21414757,"induced":0.23855612,"interference":0.26645064,"kerr":0.20597303,"kerr spacetime":0.38813102,"mass":0.11392259,"memory":0.38813102,"neutrino":0.140822,"neutrino oscillations":0.34038395,"non":0.11997285,"oscillations":0.24514862,"production":0.14224751,"relativistic":0.29263688,"spacetime":0.19272667,"without":0.34109173}}
+{"term":"efficient","context":{"estimation":0.82747458,"quantum":0.22363665,"via":0.51504609}}
+{"term":"eft","context":{}}
+{"term":"eht","context":{}}
+{"term":"eic","context":{"cross":0.52193881,"cross sections":0.64384944,"sections":0.55949779}}
+{"term":"eigensolver","context":{"quantum":0.19393005,"variational":0.60534492,"variational quantum":0.77197711}}
+{"term":"eigenstate","context":{}}
+{"term":"eigenvalue","context":{"quantum":1}}
+{"term":"einstein","context":{"black":0.17300682,"black holes":0.30759966,"gravity":0.25518126,"holes":0.27408988,"maxwell":0.60679034,"stability":0.60581667}}
+{"term":"einstein gravity","context":{}}
+{"term":"einstein maxwell","context":{}}
+{"term":"elastic","context":{"scattering":1}}
+{"term":"electric","context":{}}
+{"term":"electrodynamics","context":{"nonlinear":1}}
+{"term":"electromagnetic","context":{}}
+{"term":"electromagnetism","context":{}}
+{"term":"electron","context":{"colliders":1}}
+{"term":"electroweak","context":{"first":0.32365563,"first order":0.37894884,"order":0.29564834,"phase":0.28471687,"phase transition":0.35366162,"precision":0.60144535,"transition":0.31041928}}
+{"term":"element","context":{}}
+{"term":"elements","context":{"matrix":0.63139447,"operator":0.77546181}}
+{"term":"ell","context":{"bar":0.5031602,"bar ell":0.61107684,"ell bar":0.61107684}}
+{"term":"ell bar","context":{"ell":1}}
+{"term":"ell bar ell","context":{}}
+{"term":"elliptic","context":{}}
+{"term":"embedding","context":{}}
+{"term":"emergent","context":{}}
+{"term":"emission","context":{"black":0.46641576,"photon":0.88456562}}
+{"term":"emt","context":{"near":0.23728671,"near threshold":0.35053675,"near threshold quarkonium":0.39582564,"quarkonium":0.26417579,"quarkonium scattering":0.35053675,"scattering":0.25597667,"threshold":0.33595698,"threshold quarkonium":0.36933334,"threshold quarkonium scattering":0.39582564}}
+{"term":"enabled","context":{"quantum":1}}
+{"term":"encoding","context":{}}
+{"term":"energies","context":{"quantum":1}}
+{"term":"energy","context":{"collisions":0.03598621,"dark":0.13009914,"functions":0.38067874,"high":0.19197584,"inflation":0.36372082,"matter":0.2079542,"multiplicity":0.4271865,"neutron":0.33020744,"states":0.16082739,"symmetry":0.38504127,"systems":0.17464284,"tensor":0.318406,"two":0.1518318,"via":0.06234991}}
+{"term":"engineering","context":{}}
+{"term":"enhanced","context":{"controlled":0.81788837,"decays":0.57537694}}
+{"term":"enhancement","context":{"high":0.80837538,"via":0.58866735}}
+{"term":"ensemble","context":{}}
+{"term":"entangled","context":{"photons":1}}
+{"term":"entangled photons","context":{}}
+{"term":"entanglement","context":{"assisted":0.24139369,"atoms":0.26337864,"beyond":0.12395992,"codes":0.16188662,"distribution":0.17611242,"driven":0.17094456,"dynamics":0.14304998,"exact":0.25954433,"field":0.08706612,"floquet":0.24139369,"generation":0.26302488,"giant":0.26337864,"giant atoms":0.30096216,"gravity":0.06707598,"mediated":0.30096216,"non":0.08098082,"pure":0.25936039,"quantum":0.05018504,"qubits":0.22579513,"states":0.15362916,"systems":0.12264751,"through":0.17350441,"tripartite":0.30096216,"via":0.07753577}}
+{"term":"entanglement assisted","context":{"codes":1}}
+{"term":"entanglement distribution","context":{}}
+{"term":"entanglement generation","context":{}}
+{"term":"entropy","context":{"black":0.12370165,"black hole":0.19924689,"boundary":0.36990138,"corrections":0.22789475,"gravity":0.14415227,"hole":0.17329476,"multi":0.4290395,"production":0.21324519,"pseudo":0.48778898,"stabilizer":0.48778898}}
+{"term":"entropy production","context":{}}
+{"term":"environment","context":{}}
+{"term":"environments","context":{}}
+{"term":"equation","context":{"dirac":0.37883155,"massless":0.41287012,"method":0.34493594,"potential":0.41287012,"solution":0.41287012,"solutions":0.24773163,"spacetime":0.20940965,"spacetimes":0.28338575,"state":0.20146915}}
+{"term":"equations","context":{"differential":0.42713082,"integral":0.51319558,"master":0.5255561,"maxwell":0.43616733,"quantum":0.02936277,"spacetime":0.29474776}}
+{"term":"equilibrium","context":{}}
+{"term":"equivalence","context":{"gravity":1}}
+{"term":"error","context":{"code":0.40401127,"codes":0.34570437,"correction":0.41966953,"estimation":0.33745001,"quantum":0.10094196,"surface":0.39806161,"surface code":0.50855288}}
+{"term":"error correction","context":{"codes":0.90544365,"quantum":0.42446647}}
+{"term":"estimation","context":{"effect":0.27924109,"efficient":0.3907771,"error":0.31137696,"multiparameter":0.38313424,"multiparameter quantum":0.45958033,"parameter":0.42933246,"precision":0.35080427,"quantum":0.08346344}}
+{"term":"euclidean","context":{}}
+{"term":"evaluation","context":{"performance":0.94834212,"quantum":0.31724947}}
+{"term":"evaporation","context":{"anomaly":0.63609191,"black":0.24629316,"black hole":0.3572932,"hole":0.31629748,"time":0.55409768}}
+{"term":"event","context":{}}
+{"term":"events","context":{}}
+{"term":"evolution","context":{"non":1}}
+{"term":"evolutions","context":{}}
+{"term":"evolving","context":{}}
+{"term":"exact","context":{"entanglement":0.65880082,"star":0.75231741}}
+{"term":"exceptional","context":{"points":0.80050824,"signatures":0.59932175}}
+{"term":"exceptional points","context":{"signatures":1}}
+{"term":"exchange","context":{}}
+{"term":"excitation","context":{}}
+{"term":"excited","context":{"effective":1}}
+{"term":"exotic","context":{"spin":0.34422456,"states":0.50706571,"states via":0.68520653,"via":0.39355537}}
+{"term":"expansion","context":{}}
+{"term":"experiment","context":{}}
+{"term":"experimental","context":{"continuous":0.52355751,"continuous variable":0.61674514,"model":0.32781979,"quantum":0.11882339,"variable":0.47321047}}
+{"term":"experiments","context":{}}
+{"term":"explicit","context":{}}
+{"term":"exploring","context":{}}
+{"term":"exponential","context":{}}
+{"term":"expressibility","context":{"quantum":1}}
+{"term":"extended","context":{"black":0.12990002,"black hole":0.23789108,"hole":0.20802893,"kerr":0.39335349,"kerr black":0.57113971,"kerr black hole":0.63429507}}
+{"term":"extension","context":{}}
+{"term":"extra","context":{"dimensions":1}}
+{"term":"extra dimensions","context":{}}
+{"term":"extremal","context":{"black":0.28727052,"black holes":0.48423391,"holes":0.43519564,"near":0.70256524}}
+{"term":"extremal black","context":{"holes":1}}
+{"term":"extremal black holes","context":{}}
+{"term":"extreme","context":{"inspirals":0.35120342,"mass":0.24356832,"mass ratio":0.42894548,"mass ratio inspirals":0.47050713,"ratio":0.38112214,"ratio inspirals":0.40156951,"teukolsky":0.32472649}}
+{"term":"extreme mass","context":{"inspirals":0.48260114,"ratio":0.51855708,"ratio inspirals":0.54313048,"teukolsky":0.45078151}}
+{"term":"extreme mass ratio","context":{"inspirals":0.72727363,"teukolsky":0.68634763}}
+{"term":"factor","context":{"form":0.46341172,"perturbative":0.62918068,"pion":0.62400421}}
+{"term":"factories","context":{}}
+{"term":"factorization","context":{"qcd":0.50008465,"tmd":0.86597652}}
+{"term":"factorizing","context":{"effective":0.23118286,"effective field":0.35528612,"effective field theory":0.40637465,"field":0.18950917,"field theory":0.33534385,"quarkonium":0.30425147,"theory":0.18999373,"using":0.2689785,"using effective":0.37504709,"using effective field":0.40637465}}
+{"term":"factorizing quarkonium","context":{"effective":0.24516256,"effective field":0.3722938,"effective field theory":0.42462882,"field":0.20247208,"field theory":0.35186495,"theory":0.20296847,"using":0.28388037,"using effective":0.39253691,"using effective field":0.42462882}}
+{"term":"factors","context":{"form":0.45359314,"gravity":0.15958833,"greybody":0.54948543,"like":0.36020366,"multiple":0.45551182,"qcd":0.23610709,"space":0.27178362}}
+{"term":"family","context":{"quantum":1}}
+{"term":"fast","context":{}}
+{"term":"feature","context":{}}
+{"term":"femtoscopy","context":{}}
+{"term":"fermi","context":{}}
+{"term":"fermion","context":{"flavor":0.44130026,"gravitational":0.27531852,"hidden":0.45085035,"masses":0.5680143,"structure":0.45116239}}
+{"term":"fermion masses","context":{"flavor":0.5698457,"hidden":0.58088582,"structure":0.58124654}}
+{"term":"fermionic","context":{"bosonic":1}}
+{"term":"fermions","context":{}}
+{"term":"feynman","context":{"integrals":0.69606046,"reduction":0.71798318}}
+{"term":"feynman integrals","context":{"reduction":1}}
+{"term":"fidelity","context":{"quantum":1}}
+{"term":"field","context":{"black":0.02252454,"black hole":0.07448017,"chiral":0.13817415,"collapse":0.2025127,"conformal":0.27312164,"dark":0.04380192,"dark matter":0.05490774,"dimensional":0.12660094,"effective":0.16237547,"entanglement":0.10760803,"factorizing":0.16437077,"factorizing quarkonium":0.17143143,"hole":0.05251656,"interacting":0.19724216,"interacting scalar":0.27222611,"magnetic":0.1460861,"matter":0.00068074,"mean":0.31867688,"model":0.09522884,"modes":0.1760736,"pair":0.21862563,"quarkonium":0.13719881,"scalar":0.17256738,"self":0.13020642,"self interacting":0.23300167,"self interacting scalar":0.31867688,"strong":0.06570462,"symmetry":0.11263355,"theories":0.22446337,"theory":0.16157125,"two":0.08321137,"using":0.13377676,"using effective":0.19860338,"vacuum":0.19555588}}
+{"term":"field modes","context":{}}
+{"term":"field theories","context":{"quantum":1}}
+{"term":"field theory","context":{"effective":0.41282022,"factorizing":0.41567172,"factorizing quarkonium":0.42576218,"quantum":0.0818519,"quarkonium":0.37683999,"using":0.33311777,"using effective":0.46459391}}
+{"term":"fields","context":{"gravitational":0.14244104,"magnetic":0.35677806,"non":0.20623458,"quantum":0.08889675,"scalar":0.2606719,"space":0.28772918,"spin":0.32618754,"strong":0.24696174,"strong magnetic":0.55441351,"theory":0.19709601,"under":0.37099479}}
+{"term":"fifth","context":{}}
+{"term":"film","context":{}}
+{"term":"final","context":{"decays":0.23706096,"interactions":0.29367211,"mechanism":0.28777032,"rescattering":0.31645717,"rescattering mechanism":0.33685259,"state":0.2311898,"state interactions":0.42563805,"state rescattering":0.38124532,"state rescattering mechanism":0.42563805}}
+{"term":"final state","context":{"decays":0.36975907,"interactions":0.44413183,"mechanism":0.43637837,"rescattering":0.47406565,"rescattering mechanism":0.50086008}}
+{"term":"final state interactions","context":{}}
+{"term":"final state rescattering","context":{"mechanism":1}}
+{"term":"finite","context":{"gravity":0.40939122,"temperature":0.91235894}}
+{"term":"finite temperature","context":{}}
+{"term":"first","context":{"electroweak":0.29527912,"gravitational":0.11276403,"gravitational waves":0.24507896,"order":0.27807235,"order phase":0.42379446,"order phase transition":0.48937175,"phase":0.25335564,"phase transition":0.30949576,"strong":0.28838233,"transition":0.27004469,"waves":0.16599675}}
+{"term":"first order","context":{"electroweak":0.40379883,"gravitational":0.15327039,"gravitational waves":0.34516611,"phase":0.3548331,"phase transition":0.42040356,"strong":0.39574353,"transition":0.37432556,"waves":0.30811816}}
+{"term":"first order phase","context":{"transition":1}}
+{"term":"fisher","context":{}}
+{"term":"five","context":{"dimensional":1}}
+{"term":"five dimensional","context":{}}
+{"term":"flat","context":{"asymptotically":0.54014523,"black":0.11037785,"black holes":0.24291174,"deformations":0.57763176,"gravitational":0.22056786,"gravity":0.23140144,"holes":0.20991458,"solutions":0.39640176}}
+{"term":"flavor","context":{"color":0.31837994,"coordinates":0.30313828,"fermion":0.3040901,"fermion masses":0.33967143,"hidden":0.26671719,"lepton":0.30592606,"light":0.18649822,"masses":0.32066702,"phenomenology":0.36645664,"probing":0.23287835,"quark":0.19178266,"structure":0.26693221}}
+{"term":"flavour","context":{"symmetries":1}}
+{"term":"floquet","context":{"driven":0.65164475,"entanglement":0.52614977,"systems":0.5463749}}
+{"term":"flow","context":{"quantum":1}}
+{"term":"flows","context":{}}
+{"term":"flrw","context":{"spacetimes":1}}
+{"term":"fluctuations","context":{}}
+{"term":"fluid","context":{"string":1}}
+{"term":"flux","context":{}}
+{"term":"foliations","context":{}}
+{"term":"force","context":{"calculations":0.66408134,"numerical":0.60479514,"self":0.43956662}}
+{"term":"force calculations","context":{"numerical":0.80195142,"self":0.59738925}}
+{"term":"form","context":{"anomaly":0.278672,"aspects":0.31565331,"black":0.00222125,"factor":0.33752476,"factors":0.38383451,"gravitational":0.11116579,"higher":0.16126095,"like":0.26087646,"non":0.12732906,"perturbative":0.28251213,"pion":0.30956794,"qcd":0.18669094,"quantum aspects":0.33752476,"space":0.18605465,"symmetries":0.2824495}}
+{"term":"form factor","context":{"perturbative":0.70983748,"pion":0.7043655}}
+{"term":"form factors","context":{"like":0.66468023,"qcd":0.50482017,"space":0.55077834}}
+{"term":"form symmetries","context":{"aspects":0.67731019,"quantum":0.19761471,"quantum aspects":0.70866023}}
+{"term":"formalism","context":{}}
+{"term":"formation","context":{"black":0.43013896,"black hole":0.6707495,"hole":0.60421485}}
+{"term":"forms","context":{}}
+{"term":"formulation","context":{}}
+{"term":"forward","context":{"collisions":1}}
+{"term":"foundations","context":{"quantum":1}}
+{"term":"four","context":{"dimensions":0.59933047,"holography":0.60082166,"vacuum":0.52897667}}
+{"term":"four dimensions","context":{}}
+{"term":"frame","context":{}}
+{"term":"framework","context":{"collisions":0.37024547,"collisions within":0.70487753,"mass":0.22607188,"within":0.56121072}}
+{"term":"free","context":{"gravity":0.49287168,"matter":0.42546261,"quantum":0.31573689,"space":0.69019511}}
+{"term":"free space","context":{"quantum":1}}
+{"term":"freedom","context":{"asymptotic":1}}
+{"term":"freeze","context":{}}
+{"term":"frequency","context":{"gravitational":0.31115108,"high":0.46754381,"radio":0.59875835,"time":0.57103085}}
+{"term":"frequency gravitational","context":{"high":0.62848003,"radio":0.77782572}}
+{"term":"front","context":{"light":1}}
+{"term":"fully","context":{"tetraquark":1}}
+{"term":"function","context":{}}
+{"term":"functional","context":{"qcd":1}}
+{"term":"functions","context":{"correlation":0.69861549,"energy":0.39826396,"one":0.59440913}}
+{"term":"fusion","context":{"boson":0.49882653,"higgs":0.40433452,"vector":0.461727,"vector boson":0.61195904}}
+{"term":"future","context":{}}
+{"term":"galactic","context":{}}
+{"term":"gap","context":{}}
+{"term":"gate","context":{"quantum":1}}
+{"term":"gates","context":{"driven":0.72787768,"qubit":0.685707}}
+{"term":"gauge","context":{"anomalous":0.59934196,"gravity":0.22091144,"invariant":0.54804481,"non":0.25748424,"symmetries":0.35827711,"theory":0.31140586}}
+{"term":"gauge invariant","context":{}}
+{"term":"gauge symmetries","context":{}}
+{"term":"gauge theory","context":{}}
+{"term":"gauss","context":{"bonnet":1}}
+{"term":"gauss bonnet","context":{}}
+{"term":"gaussian","context":{"non":0.88894137,"quantum":0.458021}}
+{"term":"general","context":{"relativity":1}}
+{"term":"general relativity","context":{}}
+{"term":"generalized","context":{}}
+{"term":"generation","context":{"algorithm":0.59509074,"entanglement":0.43521088,"next":0.67561713}}
+{"term":"generic","context":{"black":0.22619106,"black holes":0.38129138,"holes":0.34267582,"waveforms":0.82826794}}
+{"term":"genuine","context":{}}
+{"term":"geodesic","context":{}}
+{"term":"geometric","context":{"approach":0.72891419,"black":0.25111398,"black hole":0.44254118,"hole":0.38960691,"quantum":0.24081035}}
+{"term":"geometrical","context":{}}
+{"term":"geometries","context":{"matter":1}}
+{"term":"geometry","context":{"gravitational":0.80318282,"quantum":0.59573262}}
+{"term":"gev","context":{"interactions":0.60020597,"sub":0.79984548}}
+{"term":"ghosts","context":{}}
+{"term":"giant","context":{"atoms":0.84337216,"entanglement":0.53732988}}
+{"term":"giant atoms","context":{"entanglement":1}}
+{"term":"global","context":{"monopole":1}}
+{"term":"globally","context":{}}
+{"term":"gluon","context":{"all":0.5651781,"color":0.4623989,"effective":0.27386367,"higgs":0.36380164,"scattering":0.33926,"through":0.37988247}}
+{"term":"gluonic","context":{}}
+{"term":"gordon","context":{"klein":1}}
+{"term":"graph","context":{"neural":0.92640805,"quantum":0.37652108}}
+{"term":"graph neural","context":{}}
+{"term":"gravitating","context":{"quantum":0.35421358,"self":0.93516455}}
+{"term":"gravitational","context":{"axion":0.07728613,"binary":0.07117747,"binary black":0.15344823,"black":0.01252253,"black hole":0.05093735,"black holes":0.04195141,"connection":0.23377669,"constraining":0.1991791,"cosmic":0.14679215,"dark":0.01471471,"decay":0.10722061,"effective":0.05050036,"fermion":0.15337735,"fields":0.08441112,"first":0.06037868,"first order":0.07026456,"flat":0.11118901,"form":0.07809184,"frequency":0.15468246,"geometry":0.17825854,"gravity":0.0222218,"high":0.09274759,"high frequency":0.19675769,"hole":0.03343342,"holes":0.00995316,"independent":0.15779209,"inference":0.17510296,"kerr":0.08758908,"light":0.0567344,"model":0.05460946,"model independent":0.23377669,"models":0.04382088,"one":0.11847884,"order":0.02957245,"phase":0.03869426,"phase transitions":0.15829086,"pion":0.1338091,"qcd":0.04749036,"radio":0.13808395,"robust":0.13267101,"screening":0.23377669,"search":0.19987322,"searching":0.23377669,"signal":0.17510296,"sources":0.17510296,"stellar":0.1991791,"strong":0.02512968,"transitions":0.13282943,"using":0.075189,"via":0.00465512,"wave":0.17256582,"wave signal":0.23377669,"waveform":0.23377669,"waves":0.17540799}}
+{"term":"gravitational form","context":{"pion":0.80122465,"qcd":0.59836365}}
+{"term":"gravitational wave","context":{"black":0.12087269,"black hole":0.22250132,"high":0.29364406,"hole":0.19439854,"inference":0.4665823,"robust":0.39845726,"signal":0.4665823,"sources":0.4665823}}
+{"term":"gravitational wave signal","context":{}}
+{"term":"gravitational waves","context":{"black":0.05604939,"black holes":0.19956091,"dark":0.22057357,"dark matter":0.22784505,"first":0.2818767,"first order":0.33989627,"gravity":0.19018404,"holes":0.16383063,"model":0.25179485,"order":0.25248844,"phase":0.23305916,"phase transitions":0.47450553,"quantum":0.02101003,"transitions":0.43750303}}
+{"term":"gravitino","context":{}}
+{"term":"graviton","context":{}}
+{"term":"gravitons","context":{}}
+{"term":"gravity","context":{"ads":0.088131,"ads cft":0.21928356,"asymptotically":0.132521,"asymptotically flat":0.13801883,"beyond":0.08529053,"black":0.0180423,"black hole":0.0220702,"black holes":0.05143422,"cft":0.1643656,"constraints":0.10494893,"corrections":0.05070178,"cosmic":0.14250748,"coupling":0.1441486,"derivative":0.16346488,"dilaton":0.21928356,"dynamics":0.08654885,"effective":0.04904877,"einstein":0.11856161,"entanglement":0.06183937,"entropy":0.09100278,"equivalence":0.21928356,"factors":0.08879404,"finite":0.17657577,"flat":0.10918333,"free":0.14819805,"gauge":0.12663821,"gravitational":0.02079936,"gravitational waves":0.08287138,"higher":0.06698406,"higher derivative":0.21928356,"hole":0.00568671,"holes":0.035865,"induced":0.11940696,"loop":0.07010239,"loop quantum":0.12036645,"mass":0.02029436,"metric":0.18395713,"neutrino":0.03981488,"neutrino oscillation":0.14998481,"neutron":0.01503893,"newtonian":0.16480994,"non":0.03067049,"oscillation":0.11446262,"periodic":0.21928356,"phase":0.03034145,"phase space":0.21928356,"photon":0.06480614,"physics":0.14269605,"quadratic":0.21928356,"quantum":0.01607289,"regular black":0.11499576,"signatures":0.11267207,"solutions":0.12520127,"space":0.07587314,"stars":0.10389187,"subregions":0.21928356,"surfaces":0.18463418,"teleparallel":0.21928356,"thermodynamics":0.09838127,"waves":0.06697446}}
+{"term":"gravity induced","context":{}}
+{"term":"greybody","context":{"factors":1}}
+{"term":"greybody factors","context":{}}
+{"term":"ground","context":{"quantum":0.14933356,"state":0.98878688}}
+{"term":"ground state","context":{"quantum":1}}
+{"term":"group","context":{"renormalization":1}}
+{"term":"grover","context":{}}
+{"term":"gup","context":{}}
+{"term":"gut","context":{}}
+{"term":"gwtc","context":{}}
+{"term":"hadron","context":{"collider":0.58603401,"large":0.5688098,"qcd":0.29494695,"state":0.49600992}}
+{"term":"hadron collider","context":{"large":1}}
+{"term":"hadronic","context":{"channel":0.45366005,"doubly":0.41240327,"heavy":0.29355246,"molecules":0.52036979,"quarks":0.39150224,"via":0.33746753}}
+{"term":"hadronic molecules","context":{"doubly":1}}
+{"term":"hagedorn","context":{}}
+{"term":"halo","context":{"black":0.11405675,"black hole":0.24656076,"dark":0.24312118,"dark matter":0.30329261,"hole":0.20992019,"matter":0.21282894,"rotating":0.3978817,"rotating black":0.49369404,"rotating black hole":0.53263331}}
+{"term":"hamiltonian","context":{"correlations":0.93267322,"quantum":0.36072241}}
+{"term":"hamiltonians","context":{}}
+{"term":"handed","context":{"neutrinos":0.69709805,"right":0.7169758}}
+{"term":"handed neutrinos","context":{"right":1}}
+{"term":"harmonic","context":{"oscillator":1}}
+{"term":"harmonic oscillator","context":{}}
+{"term":"hawking","context":{"black":0.12104546,"black holes":0.20664702,"holes":0.16811005,"page":0.45532151,"radiation":0.30804481,"regular":0.25156598,"regular black":0.29250079,"sitter":0.21446872,"sitter black":0.34607085,"sitter black holes":0.40122471,"temperatures":0.36958011}}
+{"term":"hawking page","context":{}}
+{"term":"hawking radiation","context":{"black":0.25538933,"black holes":0.38060728,"holes":0.3401211,"regular":0.54552532,"regular black":0.61370526}}
+{"term":"hawking temperatures","context":{"black":0.55583577,"black holes":0.83129213}}
+{"term":"heat","context":{}}
+{"term":"heavy","context":{"colliders":0.1791553,"collisions":0.19704223,"constraints":0.12792182,"coupled":0.10114443,"dark":0.01036246,"dark matter":0.0555242,"decays":0.08915187,"dipole":0.21989356,"dynamics":0.09703622,"hadronic":0.2559342,"ion":0.27805455,"ion collisions":0.33621554,"light":0.2082026,"local":0.22431135,"model":0.01488058,"muon":0.23109799,"neutrinos":0.17165515,"new":0.14980659,"production":0.19543073,"quark":0.20301314,"quark production":0.27805455,"quarks":0.32442853,"ray":0.16173257,"theory":0.1436294,"via":0.11859092,"within":0.23599354}}
+{"term":"heavy ion","context":{"collisions":1}}
+{"term":"heavy ion collisions","context":{}}
+{"term":"heavy quark","context":{}}
+{"term":"heavy quarks","context":{}}
+{"term":"heisenberg","context":{"limit":0.67060702,"quantum":0.25843267,"under":0.69534077}}
+{"term":"heisenberg limit","context":{}}
+{"term":"helicity","context":{}}
+{"term":"hermitian","context":{"non":0.73707577,"systems":0.67581011}}
+{"term":"heterotic","context":{}}
+{"term":"hidden","context":{"charm":0.3064055,"charm pentaquarks":0.39215209,"coordinates":0.28999315,"fermion":0.29088436,"fermion masses":0.32419952,"flavor":0.24973008,"local":0.30150825,"masses":0.3064055,"pentaquarks":0.32419952,"structure":0.27295223,"symmetries":0.22749158}}
+{"term":"hidden charm","context":{"pentaquarks":1}}
+{"term":"hidden charm pentaquarks","context":{}}
+{"term":"hidden flavor","context":{"coordinates":0.75983358,"structure":0.65011763}}
+{"term":"hierarchical","context":{"quantum":1}}
+{"term":"hierarchy","context":{}}
+{"term":"higgs","context":{"boson":0.34114066,"coupling":0.31937567,"decays":0.23513188,"effects":0.21015208,"fusion":0.33249922,"gluon":0.30844975,"interference":0.31476359,"interference effects":0.38731748,"lhc":0.31305213,"production":0.23973402,"through":0.26815924}}
+{"term":"higgs boson","context":{}}
+{"term":"higgs production","context":{}}
+{"term":"high","context":{"axion":0.17757159,"continuous":0.26175862,"dark":0.10537498,"dark matter":0.139502,"energy":0.12159728,"enhancement":0.32688891,"frequency":0.27594776,"frequency gravitational":0.32590074,"gravitational":0.11011271,"gravitational wave":0.21714123,"matter":0.08819433,"order":0.1020535,"precision":0.30356889,"quality":0.32590074,"quality axion":0.36985081,"radio":0.25624153,"scale":0.22638899,"via":0.11315226,"wave":0.1518122}}
+{"term":"high energy","context":{}}
+{"term":"high frequency","context":{"gravitational":0.50116701,"radio":0.86535058}}
+{"term":"high frequency gravitational","context":{"radio":1}}
+{"term":"high order","context":{}}
+{"term":"high precision","context":{}}
+{"term":"high quality","context":{"axion":1}}
+{"term":"high quality axion","context":{}}
+{"term":"high scale","context":{"dark":0.55926264,"dark matter":0.65122166,"matter":0.51296749}}
+{"term":"higher","context":{"binaries":0.35808055,"black":0.0133212,"black holes":0.07997532,"corrections":0.28799414,"derivative":0.38121702,"derivative gravity":0.41215521,"dimensional":0.21333408,"dual":0.27592091,"form":0.16547514,"gravity":0.10453696,"holes":0.05567762,"loop":0.1720974,"model":0.13072186,"order":0.22404624,"self dual":0.35808055,"spin":0.25084254,"theory":0.10489371,"via":0.07045065}}
+{"term":"higher derivative","context":{"gravity":1}}
+{"term":"higher derivative gravity","context":{}}
+{"term":"higher dimensional","context":{"loop":0.91182382,"quantum":0.41058168}}
+{"term":"higher form","context":{}}
+{"term":"higher order","context":{}}
+{"term":"higher spin","context":{"dual":0.65029396,"self dual":0.75968267}}
+{"term":"hilbert","context":{"quantum":0.39475393,"space":0.91878688}}
+{"term":"hilbert space","context":{"quantum":1}}
+{"term":"hodge","context":{}}
+{"term":"hole","context":{"absorption":0.15091306,"ads":0.04181362,"around":0.14430191,"binary":0.09674316,"binary black":0.16706063,"black":0.09763837,"btz":0.16706063,"btz black":0.22872565,"cloud":0.11038824,"collapse":0.12467706,"corrections":0.04449825,"dark matter":0.01300817,"dark matter halo":0.12815434,"dimensional":0.06784645,"direct":0.15345792,"dyonic":0.10323027,"eccentric":0.12815434,"entropy":0.1228409,"evaporation":0.14193447,"extended":0.12815434,"field":0.04398688,"formation":0.16706063,"geometric":0.13540054,"gravitational":0.0351379,"gravitational wave":0.12725484,"gravity":0.00638537,"halo":0.10539562,"horizon":0.16706063,"kalb":0.11950188,"kalb ramond":0.15091306,"kalb ramond black":0.18981936,"kerr":0.11996229,"kerr black":0.18981936,"loop":0.06121655,"loop quantum":0.11765589,"mass":0.04686128,"massive":0.15797249,"matter halo":0.11950188,"near":0.06457831,"non":0.01542984,"particle":0.15217107,"photon":0.07705214,"primordial":0.11836508,"primordial black":0.18374353,"quasi":0.13808271,"radiation":0.07137327,"ramond":0.12815434,"ramond black":0.14430191,"regular":0.08369546,"regular black":0.11313568,"ringdown":0.11950188,"rotating":0.08325769,"rotating black":0.10860392,"scalar":0.04577875,"scalar field":0.09162635,"shadow":0.17367179,"signals":0.13016778,"spectra":0.18981936,"supermassive":0.16706063,"supermassive black":0.22872565,"theory":0.00467238,"thermodynamics":0.10270238,"wave":0.08557064}}
+{"term":"hole entropy","context":{"black":1}}
+{"term":"hole formation","context":{"black":1}}
+{"term":"hole ringdown","context":{"black":1}}
+{"term":"hole thermodynamics","context":{"black":1}}
+{"term":"holes","context":{"ads":0.0468935,"ads black":0.18406421,"anisotropic":0.11840419,"anisotropic matter":0.17342377,"asymptotically":0.11481263,"asymptotically flat":0.1450628,"binary":0.06308092,"binary black":0.15043187,"black":0.09977491,"charged":0.11577526,"charged ads":0.16489813,"charged ads black":0.23572059,"constraints":0.10602379,"corrected":0.17342377,"corrections":0.07408334,"curvature":0.15043187,"dark":0.00681025,"dark matter":0.03733034,"dynamical":0.1299475,"dynamical black":0.23572059,"einstein":0.1444574,"extremal":0.15673564,"extremal black":0.23572059,"flat":0.11235293,"generic":0.15672544,"gravitational":0.01056776,"gravitational waves":0.08097987,"gravity":0.04068387,"hawking":0.12214312,"hawking radiation":0.14836964,"higher":0.04047005,"holographic":0.12230278,"lensing":0.17342377,"lorentz":0.12934261,"lorentz violating":0.16468265,"mass":0.01525889,"matter":0.02181897,"modes":0.09003769,"nordstr":0.14415711,"primordial":0.09362477,"primordial black":0.15967307,"quantization":0.17342377,"radiation":0.11606093,"regular":0.12698358,"regular black":0.15672544,"reissner":0.1338685,"reissner nordstr":0.15026484,"ringdown":0.12537774,"rotating":0.06577029,"scalar":0.02688561,"self":0.03693896,"sitter":0.11390722,"sitter black":0.19717343,"thermodynamic":0.16468265,"thermodynamics":0.10539451,"through":0.10905374,"two":0.04158135,"violating":0.1311483,"waves":0.06294702}}
+{"term":"holes through","context":{"black":1}}
+{"term":"holographic","context":{"ads":0.36411508,"black":0.11658865,"black holes":0.23640123,"cfts":0.57531714,"holes":0.20657131,"thermodynamics":0.41551414,"transport":0.50162559}}
+{"term":"holography","context":{"ads":0.4256862,"four":0.64266503,"topological":0.63700308}}
+{"term":"horizon","context":{"black":0.43013896,"black hole":0.6707495,"hole":0.60421485}}
+{"term":"horizons","context":{}}
+{"term":"horndeski","context":{}}
+{"term":"hot","context":{}}
+{"term":"hybrid","context":{"qubit":0.4768088,"superconducting":0.47370879,"superconducting qubit":0.67674981,"via":0.30043809}}
+{"term":"hydrodynamic","context":{}}
+{"term":"hydrodynamics","context":{}}
+{"term":"hypernuclei","context":{}}
+{"term":"identification","context":{}}
+{"term":"imaginary","context":{"modes":0.46885173,"purely":0.64211227,"real":0.60652278}}
+{"term":"imaging","context":{}}
+{"term":"immersed","context":{"black":1}}
+{"term":"impact","context":{"spin":1}}
+{"term":"implementation","context":{}}
+{"term":"implications","context":{}}
+{"term":"improved","context":{}}
+{"term":"improving","context":{"resolution":1}}
+{"term":"independent","context":{"gravitational":0.48928662,"model":0.67067799,"order":0.51248079,"quantum":0.21943808}}
+{"term":"independent quantum","context":{}}
+{"term":"induced","context":{"black":0.16657442,"effect":0.57820563,"effects":0.48344291,"gravity":0.33345371,"matter":0.31268908,"non":0.38834377,"quantum":0.21080189}}
+{"term":"inelastic","context":{"scattering":1}}
+{"term":"inelastic scattering","context":{}}
+{"term":"inequality","context":{}}
+{"term":"inference","context":{"gravitational":0.4239177,"gravitational wave":0.70356232,"wave":0.57034537}}
+{"term":"inflation","context":{"energy":0.28366714,"observational":0.57410415,"stochastic":0.510237,"unified":0.57410415}}
+{"term":"information","context":{"non":0.36936255,"quantum":0.21159861,"scrambling":0.79037384,"systems":0.44057522}}
+{"term":"information scrambling","context":{}}
+{"term":"informed","context":{"quantum":1}}
+{"term":"infrared","context":{}}
+{"term":"initial","context":{}}
+{"term":"injection","context":{}}
+{"term":"input","context":{"arbitrary":0.37219355,"robust":0.35734179,"robust self":0.41288585,"robust self testing":0.43380458,"self":0.24009458,"self testing":0.41288585,"testing":0.38340257}}
+{"term":"inspiral","context":{}}
+{"term":"inspirals","context":{"extreme":0.35120342,"extreme mass":0.40156951,"extreme mass ratio":0.47050713,"mass":0.24356832,"mass ratio":0.42894548,"ratio":0.38112214,"teukolsky":0.32472649}}
+{"term":"inspired","context":{"stability":0.74831873,"wormholes":0.66333934}}
+{"term":"instabilities","context":{}}
+{"term":"instability","context":{"black":1}}
+{"term":"instanton","context":{}}
+{"term":"integral","context":{"equations":0.67555547,"path":0.73730917}}
+{"term":"integrals","context":{"differential":0.46008119,"feynman":0.49927389,"iterated":0.53909422,"reduction":0.456217,"via":0.20073452}}
+{"term":"integrals via","context":{}}
+{"term":"integrated","context":{"superconducting":1}}
+{"term":"interacting","context":{"black":0.12508376,"dark":0.26950146,"field":0.36819014,"matter":0.22055852,"quark":0.36219442,"scalar":0.35688986,"scalar field":0.50867865,"self":0.45847993}}
+{"term":"interacting quark","context":{}}
+{"term":"interacting scalar","context":{"field":0.66561205,"self":0.74629793}}
+{"term":"interacting scalar field","context":{"self":1}}
+{"term":"interaction","context":{"matter":0.5431672,"qcd":0.83962456}}
+{"term":"interactions","context":{"final":0.32816,"final state":0.37776606,"gev":0.44334171,"long":0.30472701,"long range":0.49294778,"quantum":0.05651063,"range":0.40360891,"state":0.22605811}}
+{"term":"interference","context":{"effects":0.43939193,"higgs":0.5289313,"photon":0.42957191,"production":0.4103641,"quantum":0.12667048,"two":0.39773142}}
+{"term":"interference effects","context":{"higgs":0.77409168,"production":0.63307351}}
+{"term":"interferometers","context":{"dark":0.55926264,"dark matter":0.65122166,"matter":0.51296749}}
+{"term":"interferometry","context":{"optical":0.93957225,"quantum":0.34235068}}
+{"term":"intermediate","context":{}}
+{"term":"into","context":{}}
+{"term":"invariance","context":{}}
+{"term":"invariant","context":{"gauge":0.84027285,"mass":0.54216376}}
+{"term":"inverse","context":{"seesaw":1}}
+{"term":"inverse seesaw","context":{}}
+{"term":"ion","context":{"collisions":0.73401799,"heavy":0.67913003}}
+{"term":"ion collisions","context":{"heavy":1}}
+{"term":"irrelevant","context":{}}
+{"term":"ising","context":{}}
+{"term":"isospin","context":{}}
+{"term":"isotropic","context":{}}
+{"term":"iterated","context":{"integrals":1}}
+{"term":"iterated integrals","context":{}}
+{"term":"iterative","context":{"quantum":1}}
+{"term":"jet","context":{}}
+{"term":"joint","context":{}}
+{"term":"josephson","context":{}}
+{"term":"juno","context":{"neutrino":0.42032089,"neutrino oscillations":0.70618582,"oscillations":0.56976481}}
+{"term":"kagra","context":{}}
+{"term":"kalb","context":{"black":0.14045755,"black hole":0.22131054,"dyonic":0.37287043,"hole":0.19178661,"ramond":0.44120952,"ramond black":0.47773462,"ramond black hole":0.57669979}}
+{"term":"kalb ramond","context":{"black":0.32351074,"black hole":0.46055149,"dyonic":0.71743602,"hole":0.41051028}}
+{"term":"kalb ramond black","context":{"dyonic":0.86378326,"hole":0.50386356}}
+{"term":"kaluza","context":{"klein":1}}
+{"term":"kaluza klein","context":{}}
+{"term":"kerr","context":{"ads":0.2504971,"black":0.11535771,"black hole":0.22219626,"effects":0.26953432,"extended":0.38915554,"gravitational":0.14783445,"hole":0.19265281,"revisited":0.55066749,"scalar":0.2211169,"spacetime":0.29496324,"spacetimes":0.39036012}}
+{"term":"kerr black","context":{"extended":0.88009064,"hole":0.47480572}}
+{"term":"kerr black hole","context":{"extended":1}}
+{"term":"kerr spacetime","context":{"effects":1}}
+{"term":"key","context":{"distribution":0.55190826,"quantum":0.17127817,"variable":0.51639278,"variable quantum":0.63198066}}
+{"term":"key distribution","context":{"quantum":0.23240957,"variable":0.61980396,"variable quantum":0.74955243}}
+{"term":"kinematic","context":{}}
+{"term":"klein","context":{"gordon":0.70710678,"kaluza":0.70710678}}
+{"term":"klein gordon","context":{}}
+{"term":"lab","context":{}}
+{"term":"ladder","context":{}}
+{"term":"lagrangian","context":{}}
+{"term":"landau","context":{"quantum":0.18876402,"quantum annealing":0.70920628,"zener":0.67926033}}
+{"term":"landau zener","context":{"annealing":0.68664176,"quantum":0.18698892,"quantum annealing":0.70253701}}
+{"term":"landscape","context":{}}
+{"term":"laplace","context":{}}
+{"term":"large","context":{"collider":0.50210483,"hadron":0.49688496,"hadron collider":0.61901757,"models":0.24081558,"qcd":0.2445837}}
+{"term":"large hadron","context":{"collider":1}}
+{"term":"large hadron collider","context":{}}
+{"term":"lattice","context":{"chiral":0.49496054,"synthetic":0.76063302,"two":0.42006127}}
+{"term":"law","context":{}}
+{"term":"leakage","context":{}}
+{"term":"learning","context":{"based":0.29270193,"circuit":0.30641428,"lhc":0.32367167,"machine":0.40717665,"predicting":0.35307933,"quantum":0.0953731,"reinforcement":0.40185535,"using":0.22597374,"using machine":0.45118376}}
+{"term":"lectures","context":{}}
+{"term":"left","context":{"right":1}}
+{"term":"left right","context":{}}
+{"term":"lensing","context":{"black":0.42209409,"black holes":0.67130063,"holes":0.60925531}}
+{"term":"leptogenesis","context":{"dark":0.31109665,"dark matter":0.37170905,"matter":0.28058241,"scale":0.57168902,"seesaw":0.59958021}}
+{"term":"lepton","context":{"colliders":0.28729964,"flavor":0.29235269,"non":0.15325015,"non universality":0.40546554,"number":0.40546554,"probing":0.23405584,"proton":0.36170752,"quark":0.16918669,"signals":0.28229625,"universality":0.33044261,"violating":0.27672462}}
+{"term":"lepton flavor","context":{}}
+{"term":"lepton number","context":{}}
+{"term":"leptonic","context":{"decays":1}}
+{"term":"level","context":{}}
+{"term":"lhc","context":{"collisions":0.21927993,"coupling":0.48205687,"higgs":0.4089768,"learning":0.40165836,"machine":0.46754587,"through":0.41514683}}
+{"term":"lifting","context":{}}
+{"term":"light","context":{"baryons":0.37007092,"dark":0.09008109,"dynamics":0.25008797,"flavor":0.26640196,"front":0.52194321,"gravitational":0.10024241,"heavy":0.23414459,"nuclei":0.52194321,"qcd":0.19279915,"quark":0.16876253,"systems":0.21458088}}
+{"term":"light dark","context":{}}
+{"term":"light front","context":{}}
+{"term":"light nuclei","context":{}}
+{"term":"light quark","context":{}}
+{"term":"ligo","context":{}}
+{"term":"like","context":{"factors":0.37198392,"form":0.31837093,"form factors":0.53285444,"model":0.29170064,"quantum":0.08446875,"space":0.34800189,"vector":0.46522168,"via":0.21580849}}
+{"term":"limit","context":{"classical":0.55226448,"heisenberg":0.58412486,"near":0.58633922,"quantum":0.10004203}}
+{"term":"limits","context":{}}
+{"term":"lindblad","context":{}}
+{"term":"lindbladian","context":{}}
+{"term":"linear","context":{"analysis":0.76628472,"non":0.64250115}}
+{"term":"linearized","context":{"quantum":1}}
+{"term":"lines","context":{}}
+{"term":"lisa","context":{}}
+{"term":"lived","context":{"long":1}}
+{"term":"local","context":{"heavy":0.31318398,"hidden":0.57107401,"quantum":0.1782403,"thermal":0.73757757}}
+{"term":"local hidden","context":{}}
+{"term":"locality","context":{}}
+{"term":"localization","context":{}}
+{"term":"logarithmic","context":{}}
+{"term":"logical","context":{}}
+{"term":"long","context":{"baseline":0.31123403,"baseline neutrino":0.33526961,"baseline neutrino oscillation":0.37635872,"distance":0.33619346,"effective":0.16583387,"interactions":0.25240785,"lived":0.37635872,"neutrino":0.18757064,"neutrino oscillation":0.29418051,"oscillation":0.25205637,"range":0.3257799,"via":0.10867103}}
+{"term":"long baseline","context":{"neutrino":0.44166165,"neutrino oscillation":0.67017216,"oscillation":0.59649331}}
+{"term":"long baseline neutrino","context":{"oscillation":1}}
+{"term":"long distance","context":{}}
+{"term":"long lived","context":{}}
+{"term":"long range","context":{"interactions":1}}
+{"term":"loop","context":{"ads":0.17465355,"black":0.04524302,"black hole":0.1004871,"correlators":0.32591481,"cosmological":0.28561961,"dimensional":0.19717265,"gravity":0.09935377,"higher":0.15628866,"higher dimensional":0.35624489,"hole":0.07726734,"one":0.26401954,"quantum":0.0538259,"quantum gravity":0.35960958,"sitter":0.18350148,"sitter spacetime":0.29198872,"spacetime":0.20116869,"spectral":0.40871698,"two":0.18742004}}
+{"term":"loop quantum","context":{"black":0.19273597,"black hole":0.28414624,"gravity":0.28227097,"hole":0.24572539,"sitter":0.42150697,"sitter spacetime":0.60101666,"spacetime":0.45074022}}
+{"term":"loop quantum gravity","context":{"black":1}}
+{"term":"lorentz","context":{"black":0.21904221,"black holes":0.32505805,"holes":0.28600536,"near":0.49901934,"violating":0.71801003}}
+{"term":"lorentz violating","context":{"black":0.47989725,"black holes":0.65109153,"holes":0.58802929}}
+{"term":"lorentzian","context":{}}
+{"term":"loss","context":{}}
+{"term":"love","context":{}}
+{"term":"low","context":{"quantum":0.38860915,"single":0.9214027}}
+{"term":"machine","context":{"learning":0.54873655,"lhc":0.50775374,"predicting":0.54738533,"using":0.37608993}}
+{"term":"machine learning","context":{"predicting":1}}
+{"term":"machines","context":{"quantum":1}}
+{"term":"macroscopic","context":{"quantum":1}}
+{"term":"magic","context":{"state":1}}
+{"term":"magic state","context":{}}
+{"term":"magnetic","context":{"anisotropic":0.25556343,"asymmetric":0.32288818,"axion":0.20652917,"axion dark":0.28708016,"axion dark matter":0.30528819,"baryons":0.30528819,"chiral":0.25527638,"effect":0.27578599,"field":0.1512864,"fields":0.27473992,"matter":0.08056462,"strong":0.15500548,"structure":0.25341454,"transport":0.30739921,"under":0.30022554}}
+{"term":"magnetic effect","context":{"axion":0.38213189,"axion dark":0.49385026,"axion dark matter":0.51910349,"chiral":0.40207163,"dark":0.23350881,"dark matter":0.28531438,"matter":0.20742821}}
+{"term":"magnetic field","context":{}}
+{"term":"magnetic fields","context":{"strong":0.58155652,"under":0.813506}}
+{"term":"magnetized","context":{"matter":1}}
+{"term":"majorana","context":{"neutrinos":1}}
+{"term":"majorana neutrinos","context":{}}
+{"term":"manifolds","context":{}}
+{"term":"many","context":{"body":0.65477343,"neutrino":0.43902503,"oscillations":0.61524692}}
+{"term":"many body","context":{"neutrino":0.60250967,"oscillations":0.79811158}}
+{"term":"map","context":{}}
+{"term":"mapping","context":{}}
+{"term":"marginal","context":{}}
+{"term":"markovian","context":{"non":0.8869101,"quantum":0.46194206}}
+{"term":"markovianity","context":{}}
+{"term":"mass","context":{"axion":0.1415996,"binary":0.11518888,"black":0.01326927,"black hole":0.07354526,"black holes":0.03672456,"decay":0.27995676,"effects":0.10461805,"extreme":0.18937326,"framework":0.11889534,"gravity":0.02568168,"hole":0.05281263,"holes":0.01702235,"inspirals":0.18937326,"invariant":0.25651976,"model":0.06552714,"networks":0.25176293,"neutrino":0.21701062,"neutron":0.04344489,"neutron star":0.18394209,"non":0.06152386,"ordering":0.23828399,"primordial":0.15573645,"primordial black":0.22941791,"primordial black hole":0.30778041,"radiative":0.19443663,"radiative neutrino":0.26393305,"ratio":0.21263493,"ratio inspirals":0.22853267,"star":0.13364068,"stellar":0.26092877,"teukolsky":0.16878757,"using":0.11406803}}
+{"term":"mass ordering","context":{"neutrino":1}}
+{"term":"mass ratio","context":{"extreme":0.58921895,"inspirals":0.58921895,"teukolsky":0.55284904}}
+{"term":"mass ratio inspirals","context":{"extreme":0.72727363,"teukolsky":0.68634763}}
+{"term":"masses","context":{"fermion":0.57071239,"flavor":0.46756741,"hidden":0.47716286,"structure":0.47747638}}
+{"term":"massive","context":{"black":0.49145499,"black hole":0.6487242,"hole":0.58105844}}
+{"term":"massless","context":{"equation":1}}
+{"term":"master","context":{"equations":1}}
+{"term":"master equations","context":{}}
+{"term":"matching","context":{}}
+{"term":"mathbb","context":{"phase transition":0.60167663,"scalar":0.58542655,"transition":0.54337923}}
+{"term":"mathbf","context":{}}
+{"term":"mathcal","context":{"mechanism":1}}
+{"term":"mathematica","context":{"package":1}}
+{"term":"mathematica package","context":{}}
+{"term":"mathfrak","context":{}}
+{"term":"mathrm","context":{"ads":0.61242249,"times":0.79053064}}
+{"term":"mathrm ads","context":{"times":1}}
+{"term":"matrix","context":{"analysis":0.42401095,"bmn":0.47301567,"elements":0.43448947,"mechanics":0.34921127,"model":0.19637763,"phase":0.12848413,"quantum":0.08321723,"quantum mechanics":0.47301567}}
+{"term":"matrix analysis","context":{}}
+{"term":"matrix elements","context":{}}
+{"term":"matrix model","context":{}}
+{"term":"matrix quantum","context":{"mechanics":1}}
+{"term":"matrix quantum mechanics","context":{}}
+{"term":"matter","context":{"anisotropic":0.13307899,"annihilation":0.13319205,"axial":0.17480109,"axion":0.07451427,"axion dark":0.13319205,"black holes":0.035198,"cherenkov":0.20732222,"chiral":0.08498721,"chiral magnetic":0.12595763,"chiral magnetic effect":0.11674043,"cloud":0.09604595,"constraints":0.10232403,"correlated":0.17306828,"coupled":0.08874578,"dark":0.11658313,"dark matter":0.00316472,"dense":0.20732222,"detection":0.13723858,"detectors":0.13774667,"effect":0.07942939,"energy":0.10502001,"field":0.00051354,"free":0.12937825,"geometries":0.20732222,"halo":0.09624228,"high":0.0703182,"high scale":0.15178225,"holes":0.01945244,"induced":0.11323952,"interacting":0.08913436,"interaction":0.16160978,"interferometers":0.15178225,"leptogenesis":0.12595763,"magnetic":0.05868771,"magnetic effect":0.10894739,"magnetized":0.20732222,"model":0.03421703,"models":0.117971,"mutual":0.20732222,"neutrino":0.06086267,"neutrino detectors":0.15178225,"phase":0.00444112,"photon":0.04371718,"probing":0.09055393,"qcd":0.06602726,"quark":0.01810797,"ray":0.13723858,"rotating":0.07630325,"rotating black":0.11963005,"rotating black hole":0.11674043,"scalar":0.05148672,"scalar field":0.07778734,"scale":0.13063354,"seesaw":0.10545948,"self":0.04662734,"self interacting":0.11611085,"semi":0.10257735,"semi annihilation":0.15178225,"signatures":0.08827619,"spectrum":0.1722804,"supported":0.13723858,"traversable":0.12113926,"traversable wormholes":0.15178225,"traversable wormholes supported":0.20732222,"via":0.01561311,"wave":0.03347791,"wormholes":0.1126939,"wormholes supported":0.1722804}}
+{"term":"matter halo","context":{"black":0.14258157,"black hole":0.27548535,"dark":0.27203539,"hole":0.23873423,"rotating":0.42726284,"rotating black":0.52336424,"rotating black hole":0.56242099}}
+{"term":"matter model","context":{}}
+{"term":"matter via","context":{"dark":0.58759268,"probing":0.80915687}}
+{"term":"matter wave","context":{"dark":1}}
+{"term":"maximal","context":{}}
+{"term":"maxwell","context":{"einstein":0.61624581,"equations":0.58573957,"spacetime":0.52645063}}
+{"term":"maxwell equations","context":{}}
+{"term":"mean","context":{"field":1}}
+{"term":"measurement","context":{"quantum":0.41144988,"state":0.71075084,"via":0.57056309}}
+{"term":"measurements","context":{}}
+{"term":"measures","context":{}}
+{"term":"measuring","context":{}}
+{"term":"mechanical","context":{}}
+{"term":"mechanics","context":{"matrix":0.51668761,"matrix quantum":0.81117285,"quantum":0.27392065}}
+{"term":"mechanism","context":{"decays":0.25332259,"final":0.29554014,"final state":0.34113147,"final state rescattering":0.44699127,"mathcal":0.44699127,"rescattering":0.36153172,"state":0.20170158,"state rescattering":0.40139994}}
+{"term":"mediated","context":{"entanglement":1}}
+{"term":"medium","context":{"baryons":1}}
+{"term":"memory","context":{"effects":1}}
+{"term":"merger","context":{}}
+{"term":"meson","context":{"bound":0.53123628,"non":0.48759757,"states":0.54733353,"via":0.42480894}}
+{"term":"mesons","context":{}}
+{"term":"metastable","context":{"strings":1}}
+{"term":"method","context":{"equation":0.44082504,"quantum":0.18244842,"residue":0.49691071,"rvb":0.4597445,"rvb residue":0.56044678}}
+{"term":"methods","context":{"signals":1}}
+{"term":"metric","context":{"affine":0.90940901,"gravity":0.41590294}}
+{"term":"metric affine","context":{}}
+{"term":"millicharged","context":{}}
+{"term":"mills","context":{"theory":0.46936705,"yang":0.88300315}}
+{"term":"mills theory","context":{"yang":1}}
+{"term":"minimal","context":{"model":0.53259862,"string":0.68162811,"theory":0.50171888}}
+{"term":"minkowski","context":{}}
+{"term":"mirror","context":{"symmetry":1}}
+{"term":"mirror symmetry","context":{}}
+{"term":"missing","context":{"two":1}}
+{"term":"mixed","context":{}}
+{"term":"mixing","context":{}}
+{"term":"mode","context":{}}
+{"term":"model","context":{"boson":0.18070674,"chiral":0.14749777,"chiral quark":0.27973822,"dark":0.05179502,"dark matter":0.05905013,"dimensional":0.11506245,"effective":0.11060764,"experimental":0.19447371,"field":0.07765614,"gravitational":0.05587832,"gravitational waves":0.11994501,"heavy":0.00969144,"higher":0.09157031,"independent":0.22131529,"like":0.17181016,"mass":0.05660802,"matrix":0.13893004,"matter":0.03698758,"minimal":0.21249719,"neutrino":0.08354072,"neutrino mass":0.21970119,"off shell":0.27973822,"phase":0.03937604,"phase transitions":0.17654932,"qcd":0.08912349,"quark":0.09736122,"radiative neutrino":0.24185907,"radiative neutrino mass":0.27973822,"scalar":0.06781299,"scalars":0.27973822,"shell":0.16567171,"soliton":0.27973822,"standard":0.26135067,"transitions":0.13297367,"two":0.08917965,"via":0.05568116,"within":0.11108941}}
+{"term":"model independent","context":{"gravitational":1}}
+{"term":"models","context":{"gravitational":0.08134107,"large":0.22433407,"matter":0.23133543,"neutron":0.28909712,"neutron star":0.50927706,"operators":0.448304,"star":0.43044729,"symmetry":0.34784865,"systems":0.19834685}}
+{"term":"modern","context":{}}
+{"term":"modes","context":{"black":0.10336808,"black holes":0.17759578,"field":0.20245855,"holes":0.12235233,"imaginary":0.39117899,"purely":0.42312006,"purely imaginary":0.47653156,"quasinormal":0.42312006,"ringdown":0.32658652,"sitter":0.2387299}}
+{"term":"modified","context":{}}
+{"term":"modular","context":{}}
+{"term":"modulated","context":{}}
+{"term":"molecular","context":{"bar":1}}
+{"term":"molecules","context":{"doubly":0.76588113,"hadronic":0.64298218}}
+{"term":"moment","context":{}}
+{"term":"moments","context":{"dipole":1}}
+{"term":"momentum","context":{"quantum":1}}
+{"term":"monitored","context":{}}
+{"term":"monodromy","context":{}}
+{"term":"monopole","context":{"global":1}}
+{"term":"monotonicity","context":{}}
+{"term":"monte","context":{"carlo":1}}
+{"term":"monte carlo","context":{}}
+{"term":"more","context":{}}
+{"term":"motion","context":{}}
+{"term":"multi","context":{"entropy":0.92260621,"quantum":0.38574315}}
+{"term":"multi entropy","context":{}}
+{"term":"multimode","context":{}}
+{"term":"multiparameter","context":{"estimation":0.56137202,"quantum":0.18488622,"quantum estimation":0.80664648}}
+{"term":"multiparameter quantum","context":{"estimation":1}}
+{"term":"multiparameter quantum estimation","context":{}}
+{"term":"multipartite","context":{"quantum":1}}
+{"term":"multiple","context":{"factors":0.58625776,"operator":0.78594308,"quantum":0.19645691}}
+{"term":"multiplication","context":{}}
+{"term":"multiplicity","context":{"collisions":0.49076896,"dependent":0.63475473,"energy":0.59685196}}
+{"term":"multiplicity dependent","context":{}}
+{"term":"muon","context":{"colliders":0.60615381,"heavy":0.26799533,"tau":0.74883647}}
+{"term":"muon colliders","context":{}}
+{"term":"mutual","context":{"matter":1}}
+{"term":"naked","context":{"singularities":1}}
+{"term":"naked singularities","context":{}}
+{"term":"native","context":{}}
+{"term":"natural","context":{}}
+{"term":"near","context":{"black":0.05181429,"black hole":0.10689971,"emt":0.26262304,"extremal":0.32268152,"hole":0.08319897,"limit":0.38891069,"lorentz":0.28779883,"quarkonium":0.22568292,"quarkonium scattering":0.32126509,"scalar":0.15061136,"scattering":0.21660834,"threshold":0.30512857,"threshold quarkonium":0.34206869,"threshold quarkonium scattering":0.37138971}}
+{"term":"near extremal","context":{}}
+{"term":"near threshold","context":{"emt":0.50503469,"quarkonium":0.45694782,"quarkonium scattering":0.5813721,"scattering":0.44513496}}
+{"term":"near threshold quarkonium","context":{"emt":0.74515676,"scattering":0.66688935}}
+{"term":"negative","context":{}}
+{"term":"network","context":{"based":0.41640373,"body":0.47298866,"code":0.42681825,"neural":0.49758168,"quantum":0.09471278,"tensor":0.40516392}}
+{"term":"network quantum","context":{}}
+{"term":"networks","context":{"mass":0.57788263,"neural":0.81611989}}
+{"term":"neural","context":{"graph":0.457191,"network":0.43290054,"networks":0.47069715,"quantum":0.082334,"quantum states":0.51523789,"states":0.21715651,"using":0.25022346}}
+{"term":"neural network","context":{"quantum":1}}
+{"term":"neural networks","context":{}}
+{"term":"neutral","context":{"systems":1}}
+{"term":"neutrino","context":{"annihilation":0.22091749,"baseline":0.24421797,"body":0.16249802,"dark":0.09345283,"dark matter":0.10932825,"detectors":0.22662613,"effects":0.12953627,"gravity":0.05046817,"juno":0.26990984,"long":0.20049602,"long baseline":0.26990984,"many":0.2390812,"many body":0.2956017,"mass":0.21737274,"mass ordering":0.33952223,"matter":0.07628373,"model":0.09686471,"ordering":0.26990984,"oscillation":0.25488884,"oscillations":0.27697426,"radiative":0.22598931}}
+{"term":"neutrino detectors","context":{"dark":0.55926264,"dark matter":0.65122166,"matter":0.51296749}}
+{"term":"neutrino mass","context":{"model":0.40519584,"ordering":0.68044412,"radiative":0.61058344}}
+{"term":"neutrino mass ordering","context":{}}
+{"term":"neutrino oscillation","context":{"baseline":0.57216046,"gravity":0.28337235,"long":0.46869772,"long baseline":0.61045472}}
+{"term":"neutrino oscillations","context":{"effects":0.56817699,"juno":0.82290638}}
+{"term":"neutrinos","context":{"colliders":0.36084382,"handed":0.44398532,"heavy":0.1443051,"majorana":0.49287944,"right":0.36719892,"right handed":0.49287944,"via":0.17649213}}
+{"term":"neutron","context":{"binary":0.16178798,"energy":0.32882707,"gravity":0.02999055,"mass":0.06846336,"models":0.29070549,"order":0.28665122,"star":0.39345568,"stars":0.43897423,"symmetry energy":0.46528661,"tidal":0.32709139,"using":0.14981984}}
+{"term":"neutron star","context":{"mass":0.49259109,"models":0.87026089}}
+{"term":"neutron stars","context":{"tidal":1}}
+{"term":"new","context":{"dark":0.18977505,"heavy":0.15756387,"photon":0.29903624,"physics":0.51302458,"quantum":0.05824577,"solutions":0.33780853,"string":0.34144695,"window":0.59367413}}
+{"term":"new physics","context":{}}
+{"term":"newtonian","context":{"gravity":0.30821541,"post":0.62875261,"tests":0.71391415}}
+{"term":"next","context":{"generation":1}}
+{"term":"next generation","context":{}}
+{"term":"ngc","context":{}}
+{"term":"nlo","context":{}}
+{"term":"nnlo","context":{"production":1}}
+{"term":"noise","context":{"distribution":0.38331278,"photon":0.29001777,"quantum":0.09520066,"single":0.37496699,"single photon":0.52008489,"spin":0.3180066,"state":0.256814,"under":0.42629528}}
+{"term":"noisy","context":{"quantum":1}}
+{"term":"non","context":{"abelian":0.22835825,"black hole":0.03196162,"conformal":0.22522204,"contributions":0.22594037,"control":0.15583976,"coupled":0.11083942,"coupling":0.1844137,"dark":0.03032989,"effects":0.09237028,"entanglement":0.07921014,"evolution":0.26270211,"fields":0.12136606,"form":0.08882461,"gauge":0.15660218,"gaussian":0.22676692,"gravity":0.03254028,"hermitian":0.24820773,"hole":0.01457934,"induced":0.14754042,"information":0.18241126,"lepton":0.12874763,"linear":0.2395638,"markovian":0.22594037,"mass":0.05158176,"meson":0.2018347,"perturbative":0.17148702,"problem":0.19418115,"quantum":0.00006565,"renormalization":0.1962606,"scalar":0.06245618,"singular":0.26270211,"strong":0.06249661,"symmetric":0.16821837,"symmetries":0.11280459,"systems":0.08828639,"universality":0.19967428,"vector":0.1727674,"via":0.06205241}}
+{"term":"non abelian","context":{"symmetries":1}}
+{"term":"non gaussian","context":{}}
+{"term":"non hermitian","context":{"systems":1}}
+{"term":"non linear","context":{}}
+{"term":"non markovian","context":{}}
+{"term":"non perturbative","context":{}}
+{"term":"non singular","context":{}}
+{"term":"non universality","context":{"lepton":1}}
+{"term":"nonlinear","context":{"electrodynamics":0.95030156,"quantum":0.31133093}}
+{"term":"nonlocal","context":{}}
+{"term":"nonlocality","context":{"without":1}}
+{"term":"nonreciprocal","context":{"asymmetric":0.60654111,"cavity":0.67421506,"photon":0.42135724}}
+{"term":"nonreciprocal photon","context":{}}
+{"term":"nordstr","context":{"black":0.28104681,"black holes":0.39763174,"holes":0.35423352,"reissner":0.79838606}}
+{"term":"normal","context":{}}
+{"term":"note","context":{}}
+{"term":"notes","context":{"symmetries":1}}
+{"term":"nuclear","context":{}}
+{"term":"nuclei","context":{"light":1}}
+{"term":"nucleon","context":{}}
+{"term":"nucleus","context":{"collisions":0.60727002,"production":0.79449552}}
+{"term":"nucleus collisions","context":{"production":1}}
+{"term":"null","context":{"symmetry":1}}
+{"term":"number","context":{"lepton":1}}
+{"term":"numbers","context":{}}
+{"term":"numerical","context":{"calculations":0.3637466,"force":0.38304952,"force calculations":0.41025547,"relativity":0.35584358,"self":0.22154926,"self force":0.41025547,"self force calculations":0.45676433}}
+{"term":"numerical relativity","context":{}}
+{"term":"objects","context":{}}
+{"term":"observable","context":{}}
+{"term":"observables","context":{}}
+{"term":"observational","context":{"inflation":1}}
+{"term":"observations","context":{}}
+{"term":"observers","context":{}}
+{"term":"odd","context":{"parity":1}}
+{"term":"odd parity","context":{}}
+{"term":"off","context":{"shell":1}}
+{"term":"off shell","context":{"model":1}}
+{"term":"one","context":{"binary":0.3093412,"black":0.09835546,"body":0.34751753,"effective":0.27389206,"functions":0.48590425,"gravitational":0.18992231,"loop":0.31904287,"point":0.56998874}}
+{"term":"one body","context":{"binary":0.73686844,"effective":0.67603617}}
+{"term":"one loop","context":{}}
+{"term":"onto","context":{}}
+{"term":"open","context":{"approach":0.31777954,"quantum":0.14590844,"quantum system":0.55577594,"quantum systems":0.4969261,"system":0.44309636,"systems":0.35435866}}
+{"term":"open quantum","context":{"approach":0.519729,"system":0.63856431,"systems":0.56755387}}
+{"term":"open quantum system","context":{}}
+{"term":"open quantum systems","context":{}}
+{"term":"operational","context":{}}
+{"term":"operator","context":{"elements":0.70154902,"multiple":0.69024715,"quantum":0.17716615}}
+{"term":"operators","context":{"composite":0.87252653,"models":0.48856673}}
+{"term":"oppenheimer","context":{"born":1}}
+{"term":"optical","context":{"interferometry":0.81895583,"phase":0.37853993,"quantum":0.22535607,"via":0.36774108}}
+{"term":"optimal","context":{"channels":0.50213014,"codes":0.38929636,"unitary":0.50213014,"unitary channels":0.5866677}}
+{"term":"optimization","context":{"quantum":1}}
+{"term":"optomechanical","context":{}}
+{"term":"orbit","context":{}}
+{"term":"orbits","context":{"black":1}}
+{"term":"order","context":{"electroweak":0.28560826,"first":0.29444458,"gravitational":0.05848172,"gravitational waves":0.23245243,"high":0.16999096,"higher":0.30332022,"independent":0.32683776,"neutron":0.30370244,"phase":0.24121643,"phase transition":0.30066194,"strong":0.27830541,"strong first":0.34471295,"transition":0.25888809,"via":0.05369934,"waves":0.19886514}}
+{"term":"order phase","context":{"first":0.72341013,"transition":0.69041855}}
+{"term":"order phase transition","context":{"first":1}}
+{"term":"ordering","context":{"mass":0.42674708,"neutrino":0.48258109,"neutrino mass":0.76485451}}
+{"term":"origin","context":{}}
+{"term":"oscillation","context":{"baseline":0.39202729,"baseline neutrino":0.45147679,"gravity":0.16786433,"long":0.3117175,"long baseline":0.42175204,"long baseline neutrino":0.50229158,"neutrino":0.29489908}}
+{"term":"oscillations","context":{"body":0.33540825,"effects":0.29263379,"juno":0.47479651,"many":0.4347902,"many body":0.50813683,"neutrino":0.35942938}}
+{"term":"oscillator","context":{"harmonic":1}}
+{"term":"over","context":{}}
+{"term":"package","context":{"mathematica":1}}
+{"term":"page","context":{"hawking":1}}
+{"term":"pair","context":{"creation":0.68101123,"field":0.30826184,"photon":0.3780086,"probing":0.42445101,"production":0.34372835}}
+{"term":"pair creation","context":{}}
+{"term":"pair production","context":{}}
+{"term":"pairs","context":{}}
+{"term":"parameter","context":{"estimation":0.7946427,"rotating":0.60707741}}
+{"term":"parameter estimation","context":{}}
+{"term":"parameters","context":{}}
+{"term":"parametrically","context":{"driven":1}}
+{"term":"parametrically driven","context":{}}
+{"term":"parity","context":{"odd":1}}
+{"term":"parity odd","context":{}}
+{"term":"partial","context":{}}
+{"term":"particle","context":{"black":0.39395061,"black hole":0.64585567,"hole":0.57619781,"quantum":0.30930479}}
+{"term":"particles","context":{}}
+{"term":"parton","context":{"distributions":1}}
+{"term":"parton distributions","context":{}}
+{"term":"parts","context":{"summation":1}}
+{"term":"path","context":{"integral":1}}
+{"term":"path integral","context":{}}
+{"term":"pauli","context":{"quantum":0.37791401,"strings":0.9258407}}
+{"term":"pauli strings","context":{}}
+{"term":"peak","context":{}}
+{"term":"pentaquarks","context":{"charm":0.4985651,"hidden":0.46229642,"hidden charm":0.65659865,"quark":0.32648595}}
+{"term":"performance","context":{"evaluation":0.94834212,"quantum":0.31724947}}
+{"term":"performance evaluation","context":{"quantum":1}}
+{"term":"periodic","context":{"gravity":1}}
+{"term":"perspective","context":{}}
+{"term":"perturbations","context":{}}
+{"term":"perturbative","context":{"approach":0.38138112,"factor":0.5191074,"form":0.32002236,"form factor":0.55402638,"non":0.2784638,"qcd":0.31332781}}
+{"term":"perturbative qcd","context":{}}
+{"term":"phase","context":{"approach":0.15333258,"black holes":0.01487177,"complex":0.3925285,"electroweak":0.22465937,"first":0.21912522,"first order":0.26275501,"gravitational":0.0625022,"gravitational waves":0.17525676,"gravity":0.05236178,"matrix":0.14349175,"matter":0.00757844,"model":0.06215918,"optical":0.26277525,"order":0.19702571,"primordial":0.17635227,"qcd":0.10299551,"scale":0.19734178,"space":0.19993904,"strong":0.22496622,"strong first":0.27293612,"strong first order":0.29775378,"structure":0.17915812,"theory":0.04271006,"transition":0.20989068,"transitions":0.22516868,"waves":0.14782264}}
+{"term":"phase space","context":{"gravity":1}}
+{"term":"phase transition","context":{"electroweak":0.32516954,"first":0.31190839,"first order":0.36274701,"mathbb":0.41034113,"order":0.28615745,"strong":0.31821899,"strong first":0.38142291,"strong first order":0.41034113}}
+{"term":"phase transitions","context":{"approach":0.45186093,"gravitational":0.31235936,"gravitational waves":0.43591297,"model":0.34047815,"primordial":0.47998314,"waves":0.40239784}}
+{"term":"phases","context":{"quantum":0.23315148,"two":0.5935065,"yang":0.77031839}}
+{"term":"phenomena","context":{"transport":1}}
+{"term":"phenomenological","context":{}}
+{"term":"phenomenology","context":{"dark":0.55267769,"flavor":0.83339509}}
+{"term":"phonon","context":{}}
+{"term":"photon","context":{"black":0.03511522,"black hole":0.1158892,"detectors":0.25667932,"effective":0.15023549,"emission":0.33194667,"gravity":0.08835166,"hole":0.09355324,"interference":0.2577198,"matter":0.05893312,"new":0.23091931,"noise":0.23257861,"nonreciprocal":0.30744948,"pair":0.27263651,"quantum":0.02625236,"scattering":0.18713779,"single":0.28115096,"space":0.17677445,"spheres":0.38232036,"state":0.12395305,"superconducting":0.1933673,"two":0.13361915,"vacuum":0.24735967}}
+{"term":"photon interference","context":{}}
+{"term":"photon spheres","context":{}}
+{"term":"photonic","context":{"qubit":1}}
+{"term":"photons","context":{"entangled":1}}
+{"term":"photoproduction","context":{"charm":1}}
+{"term":"physical","context":{}}
+{"term":"physics","context":{"detection":0.67022362,"gravity":0.321266,"new":0.65422765,"quantum":0.13990941}}
+{"term":"pion","context":{"factor":0.48334273,"form":0.3292191,"form factor":0.51612562,"gravitational":0.20257237,"gravitational form":0.51612562,"qcd":0.29015118}}
+{"term":"pipeline","context":{}}
+{"term":"plane","context":{}}
+{"term":"plasma","context":{"coupled":0.42856489,"strongly":0.61543643,"strongly coupled":0.66149084}}
+{"term":"plunge","context":{}}
+{"term":"poincar","context":{"theory":1}}
+{"term":"point","context":{"one":1}}
+{"term":"points","context":{"exceptional":0.80050824,"signatures":0.59932175}}
+{"term":"polarization","context":{}}
+{"term":"pole","context":{}}
+{"term":"polyakov","context":{}}
+{"term":"polynomials","context":{}}
+{"term":"positivity","context":{}}
+{"term":"possibility","context":{}}
+{"term":"post","context":{"newtonian":0.94193784,"quantum":0.33578729}}
+{"term":"post newtonian","context":{}}
+{"term":"potential","context":{"equation":1}}
+{"term":"potentials","context":{}}
+{"term":"power","context":{"quantum":1}}
+{"term":"precision","context":{"electroweak":0.58913545,"estimation":0.53989561,"high":0.51271834,"via":0.31393002}}
+{"term":"predicting","context":{"learning":0.45826212,"machine":0.52717377,"machine learning":0.70202195,"quantum":0.13874014}}
+{"term":"preparation","context":{"quantum":0.4401889,"state":0.89790519}}
+{"term":"presence","context":{}}
+{"term":"prime","context":{}}
+{"term":"primordial","context":{"black":0.21219358,"black hole":0.30224914,"black holes":0.24345272,"hole":0.26159244,"holes":0.20481666,"mass":0.30539942,"phase":0.25358814,"phase transitions":0.56496814,"transitions":0.46605247}}
+{"term":"primordial black","context":{"hole":0.58052156,"holes":0.49935674,"mass":0.64314661}}
+{"term":"primordial black hole","context":{"mass":1}}
+{"term":"primordial black holes","context":{}}
+{"term":"principle","context":{}}
+{"term":"probe","context":{}}
+{"term":"probes","context":{}}
+{"term":"probing","context":{"axion":0.24649832,"cosmic":0.3546052,"dark":0.19815015,"dark matter":0.20026026,"dark matter via":0.48003432,"flavor":0.27148331,"lepton":0.28552416,"matter":0.13794365,"matter via":0.4094694,"pair":0.34593702,"via":0.20518243}}
+{"term":"probing lepton","context":{}}
+{"term":"probing pair","context":{}}
+{"term":"problem","context":{"dark":0.57047477,"non":0.70558866,"quantum":0.42036077}}
+{"term":"problems","context":{}}
+{"term":"process","context":{}}
+{"term":"processes","context":{}}
+{"term":"processing","context":{"quantum":1}}
+{"term":"product","context":{}}
+{"term":"production","context":{"bar":0.24897338,"charges":0.29219619,"colliders":0.21869842,"collisions":0.17069625,"diffractive":0.335419,"effects":0.12876888,"entropy":0.16793064,"heavy":0.14523591,"higgs":0.22114411,"interference":0.22526842,"interference effects":0.29219619,"nnlo":0.335419,"nucleus":0.29219619,"nucleus collisions":0.335419,"pair":0.22683847,"quark":0.22452313}}
+{"term":"profiles","context":{}}
+{"term":"program","context":{}}
+{"term":"programming","context":{}}
+{"term":"projected","context":{}}
+{"term":"projection","context":{}}
+{"term":"projective","context":{}}
+{"term":"proof","context":{}}
+{"term":"propagator","context":{}}
+{"term":"proper","context":{}}
+{"term":"properties","context":{"black":1}}
+{"term":"proton","context":{"collisions":0.53006223,"lepton":0.84795875}}
+{"term":"pseudo","context":{"entropy":1}}
+{"term":"pseudo entropy","context":{}}
+{"term":"pseudoscalar","context":{}}
+{"term":"pulsar","context":{"timing":1}}
+{"term":"pulsar timing","context":{}}
+{"term":"pulses","context":{}}
+{"term":"pure","context":{"entanglement":0.50960798,"spinor":0.86040671}}
+{"term":"pure spinor","context":{}}
+{"term":"purely","context":{"imaginary":0.78476131,"modes":0.6197981}}
+{"term":"purely imaginary","context":{"modes":1}}
+{"term":"qaoa","context":{}}
+{"term":"qcd","context":{"analysis":0.1581122,"anomaly":0.18592637,"axion":0.13062376,"effective":0.09719921,"factorization":0.25647924,"factors":0.14138441,"form":0.13211075,"form factors":0.23466534,"functional":0.29377034,"gravitational":0.04783942,"gravitational form":0.25647924,"hadron":0.13025518,"interaction":0.26585068,"large":0.12364878,"light":0.10992097,"matter":0.07026545,"model":0.0877399,"perturbative":0.19573598,"phase":0.06423179,"pion":0.19306797,"quark":0.09241072,"rule":0.23466534,"rules":0.21285145,"semi":0.18230206,"structure":0.2058587,"sum":0.23934653,"sum rule":0.29377034,"sum rules":0.25647924}}
+{"term":"qcd axion","context":{}}
+{"term":"qcd factorization","context":{}}
+{"term":"qcd matter","context":{}}
+{"term":"qcd sum","context":{"quark":0.40524258,"rule":0.66613728,"rules":0.62613064}}
+{"term":"qcd sum rule","context":{}}
+{"term":"qcd sum rules","context":{"quark":1}}
+{"term":"qed","context":{"relativistic":1}}
+{"term":"qft","context":{}}
+{"term":"quadratic","context":{"gravity":1}}
+{"term":"quality","context":{"axion":0.71274752,"high":0.70142068}}
+{"term":"quality axion","context":{"high":1}}
+{"term":"quantization","context":{"black":0.42209409,"black holes":0.67130063,"holes":0.60925531}}
+{"term":"quantum","context":{"adaptive":0.08758006,"advantage":0.08758006,"algebra":0.057555,"algorithm":0.07183525,"algorithms":0.08758006,"amplification":0.08758006,"analysis":0.02551817,"anisotropic":0.01762658,"annealing":0.06209722,"ansatz":0.07221676,"application":0.02840966,"applications":0.08758006,"approach":0.04150158,"approximate":0.08758006,"approximation":0.06673336,"architecture":0.08758006,"aspects":0.04588667,"asymptotic":0.06718548,"aware":0.06673336,"band":0.08758006,"based":0.05270038,"based quantum":0.08758006,"battery":0.08758006,"bell":0.06673336,"bell state":0.08758006,"benchmarking":0.08758006,"beyond":0.01024775,"bootstrap":0.08758006,"bound":0.05852607,"bounded":0.08758006,"case":0.08758006,"channels":0.05453883,"chaos":0.08758006,"charging":0.08758006,"chiral":0.00577061,"circuit":0.07259861,"circuit simulation":0.08758006,"circuits":0.06673336,"classical":0.06686956,"classifier":0.08758006,"clock":0.06460657,"code":0.04588667,"codes":0.03799595,"coherence":0.06673336,"communication":0.08758006,"compact":0.06262028,"compatible":0.08758006,"complexity":0.08758006,"computers":0.07221676,"computing":0.08758006,"constraint":0.08758006,"continuous":0.04850357,"continuous variable":0.06673336,"control":0.04782769,"controlled":0.06673336,"correction":0.05213151,"correlated":0.06625723,"correlation":0.05527798,"correlations":0.01300103,"coupled":0.02230907,"critical":0.08758006,"curve":0.08758006,"decoherence":0.08758006,"degree":0.08758006,"dependent":0.03300898,"detection":0.04494181,"dimensional":0.01779785,"dirac":0.05830893,"distributed":0.08758006,"distribution":0.03917553,"driven":0.04302017,"dynamical":0.02374897,"dynamics":0.04036429,"efficient":0.04564765,"eigensolver":0.05453883,"eigenvalue":0.08758006,"enabled":0.08758006,"energies":0.08758006,"entanglement":0.02783647,"equations":0.01085351,"error":0.04025778,"error correction":0.07538553,"estimation":0.03607425,"evaluation":0.07221676,"experimental":0.03879402,"expressibility":0.08758006,"family":0.08758006,"fidelity":0.08758006,"field theories":0.08758006,"field theory":0.02570439,"fields":0.02966627,"flow":0.08758006,"form symmetries":0.05453883,"foundations":0.08758006,"free":0.05711837,"free space":0.08758006,"gate":0.08758006,"gaussian":0.06625723,"geometric":0.04484214,"geometry":0.07445603,"graph":0.06673336,"gravitating":0.05506189,"gravitational waves":0.00550807,"gravity":0.00967021,"ground":0.02313983,"ground state":0.08758006,"hamiltonian":0.06411646,"heisenberg":0.06209722,"hierarchical":0.08758006,"higher dimensional":0.06809694,"hilbert":0.06673336,"hilbert space":0.08758006,"independent":0.03985166,"induced":0.04541616,"information":0.0592588,"informed":0.08758006,"interactions":0.02374831,"interference":0.0335375,"interferometry":0.07221676,"iterative":0.08758006,"key":0.05137007,"key distribution":0.06209722,"landau":0.05453883,"landau zener":0.05453883,"learning":0.04030566,"like":0.0273807,"limit":0.02759749,"linearized":0.08758006,"local":0.04575759,"loop":0.02284976,"low":0.07221676,"machines":0.08758006,"macroscopic":0.08758006,"markovian":0.06673336,"matrix":0.03240071,"measurement":0.06673336,"mechanics":0.0720819,"method":0.05986281,"momentum":0.08758006,"multi":0.06813247,"multiparameter":0.05453883,"multipartite":0.08758006,"multiple":0.05109789,"network":0.02959312,"neural":0.02956906,"neural network":0.08758006,"new":0.01984925,"noise":0.03369213,"noisy":0.08758006,"non":0.00003723,"nonlinear":0.07593738,"open":0.05168594,"operator":0.05246901,"optical":0.05453883,"optimization":0.08758006,"particle":0.0437688,"pauli":0.07221676,"performance":0.07221676,"performance evaluation":0.08758006,"phases":0.05081387,"photon":0.01158542,"physics":0.03738832,"post":0.07210954,"power":0.08758006,"predicting":0.04517526,"preparation":0.06673336,"problem":0.06560228,"processing":0.08758006,"quantum computers":0.06673336,"quantum computing":0.08758006,"qubit":0.03818936,"random":0.08758006,"realization":0.08758006,"reference":0.08758006,"reinforcement":0.06673336,"reinforcement learning":0.08758006,"relevant":0.08758006,"representation":0.06625723,"reservoir":0.08758006,"response":0.08758006,"rotation":0.08758006,"routing":0.08758006,"satellite":0.08758006,"scalable":0.08758006,"sensing":0.08758006,"signatures":0.02343756,"simulation":0.07398642,"simulations":0.05144518,"single":0.02756974,"sitter spacetime":0.03802747,"small":0.08758006,"space":0.02756849,"spaces":0.07010534,"spacetime":0.01010992,"spectroscopy":0.08758006,"spin":0.0231559,"state":0.02303886,"state preparation":0.08758006,"states":0.01930104,"states via":0.02566484,"stochastic":0.07007234,"superposition":0.08758006,"surface":0.04351382,"symmetric":0.03807997,"symmetries":0.03781428,"system":0.05540105,"systems":0.03036649,"teleportation":0.08758006,"tensor":0.03975394,"tensor network":0.08758006,"theories":0.04529786,"thermodynamics":0.01575068,"through":0.02685611,"time":0.01093167,"topology":0.08758006,"toward":0.08758006,"towards":0.08758006,"transfer":0.06673336,"transformation":0.08758006,"transitions":0.02792111,"two":0.00034458,"two qubit":0.08758006,"under":0.03354062,"universe":0.06673336,"using":0.02358427,"variable":0.03206603,"variational":0.06510727,"vector":0.0348677,"wave":0.04105129,"waveguide":0.08758006,"zener":0.04588667}}
+{"term":"quantum advantage","context":{}}
+{"term":"quantum algorithm","context":{}}
+{"term":"quantum algorithms","context":{}}
+{"term":"quantum annealing","context":{"landau":0.5854731,"landau zener":0.5854731,"zener":0.56075173}}
+{"term":"quantum aspects","context":{"form":0.47363646,"form symmetries":0.69377245,"symmetries":0.54253874}}
+{"term":"quantum circuit","context":{"aware":0.72353341,"simulation":0.69028936}}
+{"term":"quantum circuit simulation","context":{}}
+{"term":"quantum circuits","context":{}}
+{"term":"quantum classifier","context":{}}
+{"term":"quantum clock","context":{}}
+{"term":"quantum computers","context":{"dynamics":0.92507931,"quantum":0.37977396}}
+{"term":"quantum computing","context":{"quantum":1}}
+{"term":"quantum corrections","context":{"black":1}}
+{"term":"quantum correlations","context":{}}
+{"term":"quantum critical","context":{}}
+{"term":"quantum dynamics","context":{}}
+{"term":"quantum eigensolver","context":{"variational":1}}
+{"term":"quantum entanglement","context":{}}
+{"term":"quantum error","context":{"codes":0.64059528,"correction":0.76787869}}
+{"term":"quantum error correction","context":{"codes":1}}
+{"term":"quantum estimation","context":{"multiparameter":1}}
+{"term":"quantum field","context":{"theories":0.85534128,"theory":0.51806495}}
+{"term":"quantum field theories","context":{}}
+{"term":"quantum field theory","context":{}}
+{"term":"quantum gravity","context":{"black":0.445289,"loop":0.8953869}}
+{"term":"quantum information","context":{}}
+{"term":"quantum key","context":{"distribution":0.72759293,"variable":0.68600913}}
+{"term":"quantum key distribution","context":{"variable":1}}
+{"term":"quantum mechanics","context":{"matrix":1}}
+{"term":"quantum reservoir","context":{}}
+{"term":"quantum sensing","context":{}}
+{"term":"quantum simulation","context":{}}
+{"term":"quantum state","context":{}}
+{"term":"quantum states","context":{"neural":1}}
+{"term":"quantum symmetries","context":{}}
+{"term":"quantum system","context":{"open":1}}
+{"term":"quantum systems","context":{"approach":0.53594983,"coupled":0.53272742,"open":0.65494982}}
+{"term":"quark","context":{"chiral":0.19356948,"collisions":0.168402,"color":0.26297855,"flavor":0.20171779,"heavy":0.16811028,"interacting":0.20117701,"lepton":0.18621318,"light":0.12426481,"matter":0.02488772,"model":0.1237906,"pentaquarks":0.25720023,"production":0.25017854,"qcd":0.11934908,"qcd sum":0.28537302,"qcd sum rules":0.36170753,"rules":0.25720023,"stars":0.17314336,"sum":0.24325709,"sum rules":0.31354582,"transport":0.24283345,"within":0.14727782}}
+{"term":"quark matter","context":{}}
+{"term":"quark production","context":{"collisions":0.73401799,"heavy":0.67913003}}
+{"term":"quark stars","context":{}}
+{"term":"quarkonium","context":{"effective":0.17331411,"effective field":0.28093621,"effective field theory":0.32524007,"emt":0.27090568,"factorizing":0.26384626,"field":0.13717477,"field theory":0.2636423,"near":0.20910498,"near threshold":0.32524007,"scattering":0.22827107,"theory":0.13759498,"threshold":0.31028888,"using":0.20609041,"using effective":0.29807288,"using effective field":0.32524007}}
+{"term":"quarkonium scattering","context":{"emt":0.48552915,"near":0.40205539,"near threshold":0.55891824,"threshold":0.53872378}}
+{"term":"quarks","context":{"hadronic":0.7248263,"heavy":0.68893166}}
+{"term":"quasi","context":{"black":0.30163835,"black hole":0.47967865,"dyonic":0.73645343,"hole":0.36953896}}
+{"term":"quasinormal","context":{"black":0.25434843,"modes":0.76270872,"sitter":0.59462786}}
+{"term":"quasinormal modes","context":{"black":0.39810133,"black holes":0.54011646,"sitter":0.74147794}}
+{"term":"quasiparticle","context":{}}
+{"term":"qubit","context":{"control":0.33066551,"driven":0.30348955,"gates":0.3956827,"hybrid":0.34649909,"photonic":0.4448663,"quantum":0.09010014,"single":0.30328398,"superconducting":0.29731549,"two":0.23287761,"variational":0.28512152}}
+{"term":"qubits","context":{"assisted":0.63343813,"coupled":0.46212791,"entanglement":0.40423679,"superconducting":0.47094218}}
+{"term":"quintessence","context":{"black":0.18645003,"cloud":0.53545158,"string":0.46556535,"string cloud":0.67954168}}
+{"term":"radial","context":{}}
+{"term":"radiation","context":{"black":0.14142291,"black hole":0.14952094,"black holes":0.22046964,"hawking":0.36900731,"hole":0.1188799,"holes":0.19135147,"regular":0.31218524,"regular black":0.3612211,"sitter":0.26774638,"sitter black":0.42539275,"sitter black holes":0.49146164}}
+{"term":"radiative","context":{"dark":0.27136086,"decays":0.44301679,"mass":0.32326741,"neutrino":0.37510048,"neutrino mass":0.63714684,"via":0.28096464}}
+{"term":"radiative neutrino","context":{"mass":0.68596458,"model":0.72763493}}
+{"term":"radiative neutrino mass","context":{"model":1}}
+{"term":"radio","context":{"frequency":0.41001587,"frequency gravitational":0.46797287,"gravitational":0.19020528,"high":0.2972994,"high frequency":0.46797287,"high frequency gravitational":0.51896511}}
+{"term":"ramond","context":{"black":0.18351145,"black hole":0.27964394,"dyonic":0.45984544,"dyonic kalb":0.58452673,"hole":0.24454061,"kalb":0.52458877}}
+{"term":"ramond black","context":{"dyonic":0.50518616,"dyonic kalb":0.62312099,"hole":0.26045369,"kalb":0.53728115}}
+{"term":"ramond black hole","context":{"kalb":1}}
+{"term":"random","context":{"quantum":1}}
+{"term":"randomness","context":{}}
+{"term":"range","context":{"interactions":0.63288105,"long":0.6167281,"states":0.46808977}}
+{"term":"rank","context":{}}
+{"term":"rate","context":{"string":1}}
+{"term":"ratio","context":{"extreme":0.46311292,"extreme mass":0.52431427,"inspirals":0.46311292,"mass":0.33232229,"teukolsky":0.43094001}}
+{"term":"ratio inspirals","context":{"extreme":0.52165271,"extreme mass":0.58708001,"mass":0.38183098,"teukolsky":0.48725826}}
+{"term":"ray","context":{"constraints":0.61032619,"dark":0.41539603,"dark matter":0.49028063,"heavy":0.26817565,"matter":0.37769671}}
+{"term":"reaction","context":{}}
+{"term":"reactions","context":{}}
+{"term":"real","context":{"imaginary":0.70160124,"scalar":0.41684166,"time":0.57792623}}
+{"term":"real scalar","context":{}}
+{"term":"realization","context":{"quantum":1}}
+{"term":"reconstructing","context":{}}
+{"term":"reconstruction","context":{}}
+{"term":"redshift","context":{}}
+{"term":"reduced","context":{"cross":0.52193881,"cross sections":0.64384944,"sections":0.55949779}}
+{"term":"reduced cross","context":{"sections":1}}
+{"term":"reduced cross sections","context":{}}
+{"term":"reduction","context":{"feynman":0.57139064,"feynman integrals":0.64598939,"integrals":0.50617235}}
+{"term":"reference","context":{"quantum":1}}
+{"term":"reflection","context":{}}
+{"term":"region","context":{"state":1}}
+{"term":"regular","context":{"black":0.22250001,"black hole":0.21673427,"black holes":0.30395713,"dimensional":0.39041503,"hawking":0.38409355,"hawking radiation":0.50007619,"hole":0.17768009,"holes":0.26684396,"radiation":0.39790225}}
+{"term":"regular black","context":{"dimensional":0.41794625,"gravity":0.25295722,"hawking":0.41211284,"hawking radiation":0.51914073,"hole":0.22163608,"holes":0.30391581,"radiation":0.4248554}}
+{"term":"regular black hole","context":{}}
+{"term":"regular black holes","context":{}}
+{"term":"regularity","context":{}}
+{"term":"reheating","context":{}}
+{"term":"reinforcement","context":{"learning":0.93072328,"quantum":0.36572418}}
+{"term":"reinforcement learning","context":{"quantum":1}}
+{"term":"reissner","context":{"black":0.23269814,"black holes":0.33876859,"corrections":0.46247791,"holes":0.29928434,"nordstr":0.72638178}}
+{"term":"reissner nordstr","context":{"black":0.355064,"black holes":0.49488628,"corrections":0.65796016,"holes":0.44283806}}
+{"term":"relative","context":{}}
+{"term":"relativistic","context":{"black":0.19643583,"effects":0.42763526,"qed":0.75368796,"solutions":0.45879791}}
+{"term":"relativistic effects","context":{}}
+{"term":"relativity","context":{"general":0.74496456,"numerical":0.54499412,"self":0.38471966}}
+{"term":"relaxation","context":{}}
+{"term":"relevant","context":{"quantum":1}}
+{"term":"renormalization","context":{"group":0.82510151,"non":0.40997989,"theory":0.38874668}}
+{"term":"renormalization group","context":{}}
+{"term":"representation","context":{"quantum":0.29516035,"simulations":0.95544773}}
+{"term":"representations","context":{}}
+{"term":"rescattering","context":{"decays":0.39711785,"final":0.4564046,"final state":0.5204292,"mechanism":0.5077045,"state":0.32462568}}
+{"term":"rescattering mechanism","context":{"decays":0.46383522,"final":0.5283069,"final state":0.59793077,"state":0.38500325}}
+{"term":"reservoir","context":{"quantum":1}}
+{"term":"residual","context":{}}
+{"term":"residue","context":{"method":0.61439982,"rvb":0.78899484}}
+{"term":"residue method","context":{"rvb":1}}
+{"term":"resolution","context":{"improving":1}}
+{"term":"resolving","context":{}}
+{"term":"resonance","context":{}}
+{"term":"resonances","context":{}}
+{"term":"resonant","context":{}}
+{"term":"resource","context":{}}
+{"term":"response","context":{"quantum":1}}
+{"term":"responses","context":{}}
+{"term":"revealing","context":{}}
+{"term":"revisited","context":{"kerr":1}}
+{"term":"revisiting","context":{"chiral":1}}
+{"term":"rhic","context":{}}
+{"term":"ricci","context":{"deformations":1}}
+{"term":"right","context":{"handed":0.43532936,"handed neutrinos":0.4819411,"left":0.4819411,"neutrinos":0.35005808,"seesaw":0.34644586,"signatures":0.32154081}}
+{"term":"right handed","context":{"neutrinos":1}}
+{"term":"right handed neutrinos","context":{}}
+{"term":"ring","context":{}}
+{"term":"ringdown","context":{"black":0.2973956,"black hole":0.37188267,"black holes":0.38183379,"hole":0.32227166,"holes":0.33468847,"modes":0.64155023}}
+{"term":"rings","context":{}}
+{"term":"robust","context":{"arbitrary":0.38027616,"arbitrary input":0.39220459,"gravitational":0.19222701,"gravitational wave":0.35958898,"input":0.38027616,"self":0.23969902,"self testing":0.42358012,"testing":0.39220459}}
+{"term":"robust self","context":{"arbitrary":0.49325966,"arbitrary input":0.50665067,"input":0.49325966,"testing":0.50665067}}
+{"term":"robust self testing","context":{"arbitrary":0.5723783,"arbitrary input":0.58716792,"input":0.5723783}}
+{"term":"robustness","context":{}}
+{"term":"role","context":{}}
+{"term":"rolling","context":{"using":1}}
+{"term":"rotating","context":{"around":0.3388164,"black":0.09056914,"black hole":0.14430661,"black holes":0.1172369,"dark":0.14185509,"dark matter":0.18474158,"dark matter halo":0.31589353,"halo":0.28358557,"hole":0.11819147,"holes":0.09241969,"matter":0.12026465,"matter halo":0.30361061,"parameter":0.37558762,"traversable":0.32282671,"traversable wormholes":0.37112437,"wormholes":0.30951563}}
+{"term":"rotating black","context":{"dark":0.27659455,"dark matter":0.33304229,"dark matter halo":0.50566619,"halo":0.46314203,"hole":0.20292401,"matter":0.24817693,"matter halo":0.48949925}}
+{"term":"rotating black hole","context":{"dark":0.26293024,"dark matter":0.31777807,"dark matter halo":0.52682814,"halo":0.48550925,"matter":0.23531807,"matter halo":0.51111943}}
+{"term":"rotating traversable","context":{"wormholes":1}}
+{"term":"rotating traversable wormholes","context":{}}
+{"term":"rotation","context":{"quantum":1}}
+{"term":"routing","context":{"quantum":1}}
+{"term":"rule","context":{"qcd":0.43110947,"qcd sum":0.66727288,"sum":0.60736441}}
+{"term":"rules","context":{"qcd":0.3817872,"qcd sum":0.61236568,"quark":0.35720654,"sum":0.59300109}}
+{"term":"rvb","context":{"method":0.43619734,"residue":0.60543554,"residue method":0.66571742}}
+{"term":"rvb residue","context":{"method":1}}
+{"term":"rvb residue method","context":{}}
+{"term":"rydberg","context":{}}
+{"term":"sachs","context":{}}
+{"term":"satellite","context":{"quantum":1}}
+{"term":"scalable","context":{"quantum":1}}
+{"term":"scalable quantum","context":{}}
+{"term":"scalar","context":{"beyond":0.15654992,"black":0.04873648,"black hole":0.10824666,"black holes":0.05961087,"collapse":0.25321858,"contributions":0.33215544,"dark":0.09784026,"dark matter":0.13868116,"dimensional":0.15817746,"field":0.19539896,"fields":0.2194777,"hole":0.06188716,"holes":0.03597738,"interacting":0.21648377,"kerr":0.18613496,"mathbb":0.30138849,"matter":0.07727963,"model":0.09416058,"near":0.15803856,"non":0.0893585,"real":0.29606668,"scattering":0.17750676,"self":0.17134579,"self interacting":0.25697445,"states":0.16391456,"symmetry":0.11931373,"tensor":0.2512263,"theory":0.08390158,"thermal":0.30353763}}
+{"term":"scalar field","context":{"black":0.11998238,"black hole":0.20075545,"collapse":0.46605179,"dark":0.18534091,"dark matter":0.24046531,"hole":0.16718819,"interacting":0.41646952,"matter":0.15758951,"self":0.32608116,"self interacting":0.47112123,"symmetry":0.2853157}}
+{"term":"scalars","context":{"model":1}}
+{"term":"scale","context":{"dark":0.26240844,"dark matter":0.3185698,"high":0.37255853,"leptogenesis":0.52970738,"matter":0.26962913,"phase":0.23869554,"seesaw":0.52970738}}
+{"term":"scales","context":{}}
+{"term":"scaling","context":{}}
+{"term":"scattering","context":{"dynamical":0.22711174,"elastic":0.3340978,"emt":0.21404977,"gluon":0.23248303,"inelastic":0.3340978,"near":0.16365532,"near threshold":0.25835592,"near threshold quarkonium":0.29622686,"photon":0.15002845,"quarkonium":0.18614019,"scalar":0.12780991,"spin":0.16802305,"ssh":0.29622686,"superconducting":0.18261405,"threshold":0.24616421,"threshold quarkonium":0.27407378,"wigner":0.29239594}}
+{"term":"schr","context":{"dinger":1}}
+{"term":"schr dinger","context":{}}
+{"term":"schwarzschild","context":{"absorption cross":0.66142312,"black":0.17285633,"cross":0.54440135,"spacetime":0.48607337}}
+{"term":"schwarzschild black","context":{"absorption cross":0.76474328,"cross":0.64433509}}
+{"term":"schwarzschild spacetime","context":{}}
+{"term":"schwinger","context":{}}
+{"term":"scrambling","context":{"information":1}}
+{"term":"screening","context":{"gravitational":1}}
+{"term":"search","context":{"gravitational":0.710356,"via":0.70384256}}
+{"term":"searches","context":{}}
+{"term":"searching","context":{"gravitational":1}}
+{"term":"second","context":{}}
+{"term":"sections","context":{"cross":0.46534375,"eic":0.48112659,"reduced":0.48112659,"reduced cross":0.56611802}}
+{"term":"sector","context":{"dark":1}}
+{"term":"sectors","context":{}}
+{"term":"seeded","context":{}}
+{"term":"seesaw","context":{"dark":0.19438752,"dark matter":0.23877612,"inverse":0.57182756,"leptogenesis":0.4390938,"matter":0.17204086,"right":0.42488623,"scale":0.4186681}}
+{"term":"selection","context":{}}
+{"term":"selective","context":{}}
+{"term":"self","context":{"ads":0.11395502,"arbitrary":0.19355248,"arbitrary input":0.20258865,"black":0.00688031,"black holes":0.05644307,"calculations":0.22635662,"consistent":0.30761988,"dark":0.05078594,"dark matter":0.08233621,"dual":0.24588523,"field":0.11389475,"force":0.24322027,"force calculations":0.26698825,"gravitating":0.28333543,"holes":0.03818581,"input":0.19355248,"interacting":0.21484202,"interacting scalar":0.26698825,"interacting scalar field":0.30761988,"matter":0.05406524,"numerical":0.19355248,"relativity":0.21945229,"robust":0.18157972,"scalar":0.13236745,"scalar field":0.18663148,"testing":0.20258865}}
+{"term":"self consistent","context":{}}
+{"term":"self dual","context":{"higher":0.53156366,"higher spin":0.84701834}}
+{"term":"self force","context":{"calculations":0.73734448,"numerical":0.67551692}}
+{"term":"self force calculations","context":{"numerical":1}}
+{"term":"self gravitating","context":{}}
+{"term":"self interacting","context":{"black":0.21196143,"field":0.48057241,"matter":0.31745257,"scalar":0.4680866,"scalar field":0.63579974}}
+{"term":"self interacting scalar","context":{"field":1}}
+{"term":"self testing","context":{"arbitrary":0.50097876,"arbitrary input":0.51457933,"input":0.50097876,"robust":0.48295825}}
+{"term":"semi","context":{"annihilation":0.45225947,"dark":0.20784079,"dark matter":0.25647787,"decays":0.35532998,"device":0.62140603,"matter":0.18335531,"qcd":0.30620695,"via":0.2160925}}
+{"term":"semi annihilation","context":{"dark":0.55926264,"dark matter":0.65122166,"matter":0.51296749}}
+{"term":"semiclassical","context":{}}
+{"term":"semileptonic","context":{"decays":1}}
+{"term":"semimetals","context":{"weyl":1}}
+{"term":"sensing","context":{"quantum":1}}
+{"term":"sensitive","context":{}}
+{"term":"sensitivity","context":{}}
+{"term":"seobnrv6ehm","context":{}}
+{"term":"separable","context":{"spacetimes":1}}
+{"term":"sequential","context":{}}
+{"term":"shadow","context":{"black":0.36892883,"black hole":0.68941198,"hole":0.62338001}}
+{"term":"shadows","context":{}}
+{"term":"shape","context":{}}
+{"term":"shaped","context":{}}
+{"term":"shell","context":{"amplitudes":0.54410805,"black":0.09867681,"model":0.24512313,"off":0.54410805,"stability":0.45454725,"thermodynamics":0.36257025}}
+{"term":"short","context":{}}
+{"term":"signal","context":{"gravitational":0.4239177,"gravitational wave":0.70356232,"wave":0.57034537}}
+{"term":"signals","context":{"black":0.13939534,"black hole":0.25243608,"cosmological":0.49055521,"hole":0.22117757,"lepton":0.42648605,"methods":0.66737597}}
+{"term":"signatures","context":{"dark":0.15729036,"dark matter":0.19926008,"exceptional":0.44271197,"exceptional points":0.51416243,"gravity":0.1757592,"matter":0.13616145,"points":0.44271197,"quantum":0.06076764,"right":0.37285328,"spacetime":0.29506081}}
+{"term":"simons","context":{"chern":1}}
+{"term":"simple","context":{}}
+{"term":"simulation","context":{"circuit":0.59854035,"quantum":0.27932563,"quantum circuit":0.75081732}}
+{"term":"simulations","context":{"binary":0.54478927,"quantum":0.19559431,"representation":0.81544314}}
+{"term":"simultaneous","context":{}}
+{"term":"single","context":{"low":0.4987504,"noise":0.38653633,"photon":0.36140296,"quantum":0.08030479,"qubit":0.37443391,"superconducting":0.37165261,"vacuum":0.39090203,"via":0.18342826}}
+{"term":"single photon","context":{"noise":0.74108424,"superconducting":0.67141205}}
+{"term":"single qubit","context":{}}
+{"term":"singlet","context":{}}
+{"term":"singular","context":{"non":1}}
+{"term":"singularities","context":{"naked":1}}
+{"term":"singularity","context":{}}
+{"term":"site","context":{}}
+{"term":"sitter","context":{"anti":0.38266245,"asymptotically":0.28864686,"black":0.10190428,"black holes":0.1894543,"hawking":0.22438423,"holes":0.16402283,"loop":0.21149133,"loop quantum":0.2935949,"modes":0.25297171,"quasinormal":0.34955483,"quasinormal modes":0.36045813,"radiation":0.23384652,"space":0.23063702,"spacetime":0.30299464}}
+{"term":"sitter black","context":{"hawking":0.61223465,"holes":0.48009367,"radiation":0.62823467}}
+{"term":"sitter black holes","context":{"hawking":0.69918261,"radiation":0.71494313}}
+{"term":"sitter space","context":{}}
+{"term":"sitter spacetime","context":{"anti":0.64415101,"black":0.18426771,"loop":0.45676027,"loop quantum":0.56819775,"quantum":0.14012943}}
+{"term":"skin","context":{}}
+{"term":"skyrme","context":{}}
+{"term":"small","context":{"quantum":1}}
+{"term":"soft","context":{}}
+{"term":"solar","context":{"system":1}}
+{"term":"solar system","context":{}}
+{"term":"soliton","context":{"model":1}}
+{"term":"solution","context":{"equation":1}}
+{"term":"solutions","context":{"ads":0.18688224,"asymptotically":0.26790117,"asymptotically flat":0.30566004,"black":0.05759343,"dimensional":0.21785528,"equation":0.24447089,"flat":0.26483091,"gravity":0.17727664,"new":0.27092639,"relativistic":0.32260307,"spherically":0.34232476,"spherically symmetric":0.42072548,"symmetric":0.31060017,"theory":0.14009668}}
+{"term":"sources","context":{"gravitational":0.4239177,"gravitational wave":0.70356232,"wave":0.57034537}}
+{"term":"space","context":{"algebra":0.39299382,"based":0.32346692,"factors":0.2202407,"fields":0.23243989,"form":0.1781711,"form factors":0.34647422,"free":0.30225402,"gravity":0.11050443,"hilbert":0.37599413,"like":0.27307368,"phase":0.1687373,"photon":0.18884808,"quantum":0.06673638,"sitter":0.20564402,"theory":0.13971012,"using":0.19155649}}
+{"term":"space based","context":{}}
+{"term":"spaces","context":{"quantum":0.50897358,"theory":0.86078214}}
+{"term":"spacetime","context":{"anti":0.38390379,"black":0.06115147,"black holes":0.12691456,"effects":0.2176136,"equation":0.22708848,"equations":0.28175877,"kerr":0.25451207,"loop":0.22085354,"loop quantum":0.29906187,"maxwell":0.37474268,"quantum":0.02614576,"schwarzschild":0.37474268,"signatures":0.29431015,"sitter":0.28861967}}
+{"term":"spacetimes","context":{"ads":0.27884986,"cosmological":0.39463474,"equation":0.30232621,"flrw":0.53164977,"kerr":0.33136399,"separable":0.53164977}}
+{"term":"spatial","context":{}}
+{"term":"special","context":{}}
+{"term":"spectra","context":{"black hole":0.73899885,"hole":0.67370669}}
+{"term":"spectral","context":{"loop":1}}
+{"term":"spectroscopy","context":{"quantum":1}}
+{"term":"spectrum","context":{"black":0.59522763,"matter":0.80355714}}
+{"term":"spheres","context":{"photon":1}}
+{"term":"spherically","context":{"solutions":0.57979354,"symmetric":0.81476343}}
+{"term":"spherically symmetric","context":{"solutions":1}}
+{"term":"spin","context":{"ads":0.23165907,"correlation":0.33127951,"dependent":0.28925486,"exotic":0.20182408,"fields":0.25189071,"higher":0.22377544,"impact":0.41334721,"noise":0.26043083,"quantum":0.05358329,"scattering":0.21402663,"strong":0.1414577,"symmetry":0.15419329,"universality":0.34791947,"via":0.09907444,"wigner":0.36966742}}
+{"term":"spin dependent","context":{}}
+{"term":"spinning","context":{}}
+{"term":"spinor","context":{"pure":1}}
+{"term":"splitting","context":{}}
+{"term":"spontaneous","context":{}}
+{"term":"squeezed","context":{}}
+{"term":"ssh","context":{"scattering":0.69914331,"superconducting":0.71498156}}
+{"term":"stability","context":{"einstein":0.53245482,"inspired":0.65870622,"shell":0.53159946}}
+{"term":"stabilizer","context":{"entropy":1}}
+{"term":"stabilizer entropy","context":{}}
+{"term":"standard","context":{"beyond":0.68472303,"model":0.72880338}}
+{"term":"standard model","context":{}}
+{"term":"star","context":{"exact":0.65913533,"mass":0.25474676,"models":0.52357619,"neutron":0.47593347}}
+{"term":"stars","context":{"gravity":0.28940331,"neutron":0.61318757,"quark":0.34699344,"tidal":0.64795238}}
+{"term":"state","context":{"bell":0.2464564,"bound":0.18654473,"decays":0.12386802,"equation":0.15295335,"final":0.19656211,"ground":0.27740305,"hadron":0.22170691,"interactions":0.17199994,"magic":0.28419997,"measurement":0.20871283,"mechanism":0.16698212,"noise":0.16455568,"photon":0.099039,"preparation":0.2464564,"quantum":0.04171255,"region":0.28419997,"rescattering":0.19137224,"rescattering mechanism":0.20871283,"study":0.28419997,"two":0.08377597,"variational":0.16161159,"variational quantum":0.2464564,"variational quantum eigensolver":0.28419997,"via":0.05867568}}
+{"term":"state interactions","context":{"final":1}}
+{"term":"state preparation","context":{"quantum":1}}
+{"term":"state rescattering","context":{"final":0.69825922,"mechanism":0.71584499}}
+{"term":"state rescattering mechanism","context":{"final":1}}
+{"term":"states","context":{"bound":0.36182342,"coherent":0.47230069,"energy":0.14001084,"entanglement":0.24692226,"exotic":0.37228394,"meson":0.37228394,"neural":0.22598411,"quantum":0.05592777,"range":0.36351053,"scalar":0.18825437,"via":0.25782788}}
+{"term":"states via","context":{"exotic":0.98924947,"quantum":0.14623776}}
+{"term":"static","context":{"black":0.37588878,"cosmological":0.92666479}}
+{"term":"stationary","context":{}}
+{"term":"statistical","context":{}}
+{"term":"steady","context":{}}
+{"term":"stellar","context":{"gravitational":0.67066373,"mass":0.74176152}}
+{"term":"stochastic","context":{"inflation":0.9419333,"quantum":0.33580002}}
+{"term":"strange","context":{"baryons":0.57655604,"charm":0.5976945,"doubly":0.55708565}}
+{"term":"stress","context":{"tensor":1}}
+{"term":"stress tensor","context":{}}
+{"term":"string","context":{"ads":0.15540913,"black":0.04896778,"charged":0.22615968,"closed":0.35227937,"cloud":0.22763724,"fluid":0.35227937,"minimal":0.29421381,"new":0.22873276,"quintessence":0.27032113,"rate":0.35227937,"strings":0.22519442,"theory":0.14340022,"topological":0.28425765,"trajectories":0.35227937,"via":0.10023825}}
+{"term":"string cloud","context":{"black":0.35377551,"quintessence":0.93533036}}
+{"term":"string theory","context":{}}
+{"term":"strings","context":{"beyond":0.26188313,"black":0.09473401,"decay":0.31777369,"effective":0.24066413,"metastable":0.49931961,"pauli":0.43202601,"string":0.27974406,"tensionless":0.49931961}}
+{"term":"strong","context":{"analysis":0.27831744,"field":0.09950709,"fields":0.27811245,"first":0.2934323,"first order":0.34476104,"gravitational":0.04775438,"magnetic":0.22668051,"magnetic fields":0.44268661,"non":0.11959456,"order":0.2674331,"phase":0.26466395,"phase transition":0.32128689,"spin":0.20628732,"transition":0.28114498}}
+{"term":"strong first","context":{"order":0.47804979,"phase":0.46340479,"phase transition":0.55577077,"transition":0.49783857}}
+{"term":"strong first order","context":{"phase":0.53151948,"phase transition":0.62863183,"transition":0.5677227}}
+{"term":"strong magnetic","context":{"fields":1}}
+{"term":"strong magnetic fields","context":{}}
+{"term":"strongly","context":{"coupled":0.59747305,"plasma":0.80188899}}
+{"term":"strongly coupled","context":{"plasma":1}}
+{"term":"structure","context":{"coordinates":0.33490486,"fermion":0.33593337,"fermion masses":0.37438142,"flavor":0.28843844,"hidden":0.3150061,"hidden flavor":0.40332466,"magnetic":0.26065547,"masses":0.35384586,"phase":0.14824573,"qcd":0.27313869}}
+{"term":"structures","context":{"systems":1}}
+{"term":"studies","context":{}}
+{"term":"study","context":{"state":1}}
+{"term":"sub","context":{"gev":1}}
+{"term":"sub gev","context":{}}
+{"term":"subregions","context":{"gravity":1}}
+{"term":"subspace","context":{}}
+{"term":"subtraction","context":{}}
+{"term":"sum","context":{"qcd":0.42893667,"quark":0.33754746,"rule":0.5924842,"rules":0.5924842}}
+{"term":"sum rule","context":{"qcd":1}}
+{"term":"sum rules","context":{"qcd":0.72624263,"quark":0.68743846}}
+{"term":"summation","context":{"parts":1}}
+{"term":"super","context":{}}
+{"term":"superconducting","context":{"circuits":0.28969582,"control":0.24302671,"driven":0.22098547,"hybrid":0.2792032,"integrated":0.35898456,"photon":0.16329037,"qubit":0.24113966,"qubits":0.2792032,"scattering":0.19235327,"single":0.2441533,"single photon":0.31909388,"ssh":0.31909388,"tantalum":0.35898456,"via":0.09729636}}
+{"term":"superconducting circuits","context":{}}
+{"term":"superconducting qubit","context":{"control":0.67275901,"hybrid":0.73986168}}
+{"term":"superconducting qubits","context":{}}
+{"term":"supergravity","context":{"baxter":0.591979,"yang":0.47462885,"yang baxter":0.65137417}}
+{"term":"supermassive","context":{"black":0.43013896,"black hole":0.6707495,"hole":0.60421485}}
+{"term":"supermassive black","context":{"hole":1}}
+{"term":"supermassive black hole","context":{}}
+{"term":"supernova","context":{}}
+{"term":"supernovae","context":{}}
+{"term":"superposition","context":{"quantum":1}}
+{"term":"superradiant","context":{}}
+{"term":"superstring","context":{"theory":1}}
+{"term":"superstring theory","context":{}}
+{"term":"supersymmetric","context":{}}
+{"term":"supersymmetry","context":{}}
+{"term":"supported","context":{"matter":0.26011103,"traversable":0.54254387,"traversable wormholes":0.60062215,"wormholes":0.52653721}}
+{"term":"suppression","context":{}}
+{"term":"surface","context":{"code":0.62933238,"error":0.53938011,"quantum":0.1478406,"time":0.53958596}}
+{"term":"surface code","context":{"error":1}}
+{"term":"surfaces","context":{"black":0.56424916,"gravity":0.82560456}}
+{"term":"symmetric","context":{"non":0.36119535,"quantum":0.14418632,"solutions":0.49972171,"spherically":0.77396798}}
+{"term":"symmetries","context":{"abelian":0.34878227,"aspects":0.30742782,"flavour":0.39625839,"form":0.23805814,"gauge":0.26327079,"hidden":0.23567359,"non":0.13628977,"non abelian":0.39625839,"notes":0.39625839,"quantum":0.08056585,"quantum aspects":0.32586183}}
+{"term":"symmetry","context":{"breaking":0.41064452,"chiral":0.20927361,"corrections":0.28463795,"energy":0.30055622,"field":0.13133352,"mirror":0.41064452,"models":0.2741811,"null":0.41064452,"scalar":0.12286685,"scalar field":0.21768143,"spin":0.17312556,"theories":0.30673651}}
+{"term":"symmetry breaking","context":{}}
+{"term":"symmetry energy","context":{"neutron":1}}
+{"term":"synchronization","context":{}}
+{"term":"syndrome","context":{}}
+{"term":"synthetic","context":{"lattice":1}}
+{"term":"system","context":{"open":0.48499891,"open quantum":0.53459731,"quantum":0.17118614,"solar":0.67057966}}
+{"term":"systematic","context":{}}
+{"term":"systems","context":{"approach":0.1708077,"coupled":0.16910403,"dissipative":0.27351102,"driven":0.19664343,"dynamics":0.19019539,"energy":0.10321277,"entanglement":0.13382163,"floquet":0.27351102,"hermitian":0.25386147,"information":0.24271007,"light":0.13453219,"models":0.11836866,"neutral":0.33850662,"non":0.09848332,"non hermitian":0.33850662,"open":0.24692366,"open quantum":0.3024867,"quantum":0.05973409,"structures":0.33850662,"using":0.15571542}}
+{"term":"tachyonic","context":{}}
+{"term":"tantalum","context":{"superconducting":1}}
+{"term":"tau","context":{"muon":1}}
+{"term":"teleparallel","context":{"gravity":1}}
+{"term":"teleparallel gravity","context":{}}
+{"term":"teleportation","context":{"quantum":1}}
+{"term":"temperature","context":{"finite":1}}
+{"term":"temperatures","context":{"black":0.34250727,"black holes":0.54472534,"hawking":0.76548225}}
+{"term":"tension","context":{}}
+{"term":"tensionless","context":{"strings":1}}
+{"term":"tensor","context":{"energy":0.33629808,"network":0.44504205,"quantum":0.13975531,"scalar":0.35005325,"stress":0.73944057}}
+{"term":"tensor network","context":{"quantum":1}}
+{"term":"term","context":{}}
+{"term":"test","context":{}}
+{"term":"testing","context":{"arbitrary":0.4212063,"arbitrary input":0.43352054,"input":0.4212063,"robust":0.40489015,"robust self":0.4659109,"self":0.2760823}}
+{"term":"tests","context":{"newtonian":1}}
+{"term":"tetraquark","context":{"fully":1}}
+{"term":"teukolsky","context":{"extreme":0.29381395,"extreme mass":0.33938542,"extreme mass ratio":0.40176047,"inspirals":0.29381395,"mass":0.19642524,"mass ratio":0.36415531,"mass ratio inspirals":0.40176047,"ratio":0.32088454,"ratio inspirals":0.33938542}}
+{"term":"theorem","context":{}}
+{"term":"theoretical","context":{}}
+{"term":"theories","context":{"field":0.39990653,"quantum":0.17982346,"quantum field":0.76686582,"symmetry":0.46867377}}
+{"term":"theory","context":{"application":0.2767331,"approach":0.11936577,"black hole":0.02466568,"effective":0.14579419,"effective field":0.24219367,"factorizing":0.1475811,"factorizing quarkonium":0.15390439,"field":0.14469756,"fields":0.13125251,"gauge":0.21432259,"heavy":0.10273101,"higher":0.08069483,"hole":0.00499584,"mills":0.2025729,"minimal":0.21983832,"phase":0.02971301,"poincar":0.28577226,"quantum field":0.23347924,"quarkonium":0.12324685,"renormalization":0.21058687,"scalar":0.06635959,"solutions":0.11878994,"space":0.11516775,"spaces":0.23659298,"string":0.14557179,"superstring":0.28577226,"transitions":0.12459232,"using":0.09584792,"using effective":0.17823864,"using effective field":0.2025729,"yang":0.1619819,"yang mills":0.28577226}}
+{"term":"thermal","context":{"dynamics":0.56092015,"local":0.69875544,"scalar":0.44397006}}
+{"term":"thermalization","context":{}}
+{"term":"thermodynamic","context":{"black":0.47989725,"black holes":0.65109153,"holes":0.58802929}}
+{"term":"thermodynamical","context":{}}
+{"term":"thermodynamics","context":{"black":0.20829341,"black hole":0.27415273,"black holes":0.27575768,"gravity":0.25008634,"hole":0.23250572,"holes":0.23618053,"holographic":0.55128761,"quantum":0.06654801,"shell":0.5698086}}
+{"term":"thin","context":{}}
+{"term":"three","context":{}}
+{"term":"threshold","context":{"emt":0.46662313,"near":0.38291823,"quarkonium":0.42026547,"quarkonium scattering":0.54021541,"scattering":0.40887741}}
+{"term":"threshold quarkonium","context":{"emt":0.63400282,"near":0.53055033,"scattering":0.56263378}}
+{"term":"threshold quarkonium scattering","context":{"emt":0.76278652,"near":0.64665039}}
+{"term":"through","context":{"black":0.08997422,"black holes":0.2043989,"coupling":0.43853846,"entanglement":0.29269209,"gluon":0.43581247,"higgs":0.36284688,"holes":0.17591042,"lhc":0.42998207,"quantum":0.08167774,"transitions":0.35784133}}
+{"term":"tidal","context":{"dynamical":0.5087191,"neutron":0.30339781,"neutron stars":0.68119749,"stars":0.43026111}}
+{"term":"time","context":{"black":0.05679781,"clock":0.41133513,"control":0.31349833,"correlations":0.26392138,"dependent":0.37016825,"evaporation":0.31229119,"frequency":0.37471894,"quantum":0.0256242,"real":0.38136028,"surface":0.37226985}}
+{"term":"time dependent","context":{}}
+{"term":"times","context":{"ads":0.42846756,"mathrm":0.5971088,"mathrm ads":0.67814205}}
+{"term":"timing","context":{"pulsar":1}}
+{"term":"tmd","context":{"factorization":1}}
+{"term":"tmd factorization","context":{}}
+{"term":"tomography","context":{}}
+{"term":"top","context":{}}
+{"term":"topological","context":{"defects":0.6894696,"holography":0.58229409,"string":0.43077286}}
+{"term":"topological defects","context":{}}
+{"term":"topology","context":{"quantum":1}}
+{"term":"torsion","context":{}}
+{"term":"toward","context":{"quantum":1}}
+{"term":"towards","context":{"quantum":1}}
+{"term":"trace","context":{"anomaly":1}}
+{"term":"trace anomaly","context":{}}
+{"term":"trajectories","context":{"string":1}}
+{"term":"transfer","context":{"chiral":0.92569657,"quantum":0.37826692}}
+{"term":"transformation","context":{"quantum":1}}
+{"term":"transformations","context":{}}
+{"term":"transition","context":{"electroweak":0.25560238,"first":0.24372624,"first order":0.28925523,"first order phase":0.43077883,"mathbb":0.33187858,"order":0.22066475,"order phase":0.36504784,"phase":0.21902718,"strong":0.24937776,"strong first":0.30598061,"strong first order":0.33187858}}
+{"term":"transitions","context":{"approach":0.36297483,"gravitational":0.25865968,"gravitational waves":0.39662065,"model":0.25306063,"phase":0.27145236,"primordial":0.39072624,"quantum":0.09655052,"theory":0.21590386,"through":0.40686637,"waves":0.36354742}}
+{"term":"transport","context":{"coupled":0.38483911,"holographic":0.45750077,"magnetic":0.38691142,"phenomena":0.6322145,"quark":0.30528067}}
+{"term":"transport phenomena","context":{}}
+{"term":"transverse","context":{"dipole":1}}
+{"term":"trapped","context":{}}
+{"term":"traversable","context":{"matter":0.21366555,"rotating":0.36126352,"supported":0.50489597,"wormholes":0.4977587,"wormholes supported":0.56670277}}
+{"term":"traversable wormholes","context":{"matter":0.35884719,"rotating":0.55668957,"supported":0.74921653}}
+{"term":"traversable wormholes supported","context":{"matter":1}}
+{"term":"treatment","context":{}}
+{"term":"triggered","context":{}}
+{"term":"tripartite","context":{"entanglement":1}}
+{"term":"tripartite entanglement","context":{}}
+{"term":"triple","context":{}}
+{"term":"triplet","context":{}}
+{"term":"twist","context":{}}
+{"term":"two","context":{"anisotropic":0.21116322,"beyond":0.28220346,"black holes":0.07344654,"coherence":0.32594932,"correlations":0.30886344,"dimensional":0.21369334,"dimensions":0.29315202,"energy":0.10662659,"field":0.08729207,"holes":0.05155096,"interference":0.24614609,"lattice":0.30235513,"loop":0.18597482,"missing":0.37467804,"model":0.11472302,"phases":0.30235513,"photon":0.1378351,"quantum":0.00080545,"qubit":0.23072382,"state":0.10815873}}
+{"term":"two dimensional","context":{}}
+{"term":"two dimensions","context":{}}
+{"term":"two loop","context":{}}
+{"term":"two photon","context":{}}
+{"term":"two qubit","context":{"quantum":1}}
+{"term":"type","context":{}}
+{"term":"ultralight","context":{}}
+{"term":"uncertainties","context":{}}
+{"term":"uncertainty","context":{}}
+{"term":"under","context":{"anisotropic":0.36566491,"fields":0.33583675,"heisenberg":0.45321658,"magnetic":0.35292662,"magnetic fields":0.49777705,"noise":0.40924408,"quantum":0.09098177}}
+{"term":"unified","context":{"inflation":1}}
+{"term":"uniform","context":{}}
+{"term":"unifying","context":{}}
+{"term":"unimodular","context":{}}
+{"term":"uniqueness","context":{}}
+{"term":"unitarity","context":{}}
+{"term":"unitary","context":{"channels":0.61360962,"dual":0.52734401,"optimal":0.5877002}}
+{"term":"unitary channels","context":{"optimal":1}}
+{"term":"universal","context":{"beyond":0.88575002,"black":0.46416259}}
+{"term":"universality","context":{"lepton":0.6415665,"non":0.46145508,"spin":0.61274108}}
+{"term":"universe","context":{"curvature":0.94722121,"quantum":0.3205807}}
+{"term":"unruh","context":{}}
+{"term":"using","context":{"classical":0.25795642,"constraining":0.3393663,"effective":0.14333974,"effective field":0.25142504,"effective field theory":0.29591959,"factorizing":0.23426154,"factorizing quarkonium":0.24135134,"field":0.13432898,"field theory":0.23405671,"gravitational":0.09473524,"learning":0.21366964,"machine":0.26387335,"mass":0.12133957,"neural":0.2010625,"neutron":0.10113193,"quantum":0.05276758,"quarkonium":0.20697741,"rolling":0.38920462,"space":0.17704833,"systems":0.17711227,"theory":0.10746688}}
+{"term":"using effective","context":{"factorizing":0.46475863,"factorizing quarkonium":0.47484635,"field":0.28374875,"field theory":0.46446719,"quarkonium":0.4259375,"theory":0.28434922}}
+{"term":"using effective field","context":{"factorizing":0.5501431,"factorizing quarkonium":0.56116357,"quarkonium":0.50773238,"theory":0.35305219}}
+{"term":"using machine","context":{"learning":1}}
+{"term":"using neutron","context":{}}
+{"term":"vacua","context":{}}
+{"term":"vacuum","context":{"black":0.10068166,"construction":0.57256067,"decay":0.37486696,"field":0.24345156,"four":0.48162854,"photon":0.30280953,"single":0.37226862}}
+{"term":"value","context":{"boundary":1}}
+{"term":"variable","context":{"continuous":0.39009184,"distribution":0.30247029,"experimental":0.34865455,"key":0.34951551,"key distribution":0.37372372,"quantum":0.07236415,"quantum key":0.39656073,"quantum key distribution":0.45875112}}
+{"term":"variable quantum","context":{"distribution":0.52186979,"key":0.58635933,"key distribution":0.61954391}}
+{"term":"variable quantum key","context":{"distribution":1}}
+{"term":"variational","context":{"ansatz":0.49117188,"eigensolver":0.47584507,"quantum":0.18198327,"quantum eigensolver":0.56819961,"qubit":0.33779164,"state":0.24949899}}
+{"term":"variational quantum","context":{"eigensolver":0.8472349,"state":0.53121843}}
+{"term":"variational quantum eigensolver","context":{"state":1}}
+{"term":"varying","context":{}}
+{"term":"vector","context":{"boson":0.43908716,"boson fusion":0.58561137,"fusion":0.46191904,"like":0.41235305,"non":0.26789451,"quantum":0.09534194}}
+{"term":"vector boson","context":{"fusion":1}}
+{"term":"vector boson fusion","context":{}}
+{"term":"versus","context":{}}
+{"term":"vertex","context":{}}
+{"term":"via","context":{"axion":0.09070774,"boson":0.16807438,"circuits":0.18092728,"codes":0.12034883,"cosmic":0.17970568,"dark":0.06470189,"dark matter":0.07088145,"decays":0.15438148,"differential":0.21656062,"distance":0.23801548,"efficient":0.22161136,"energy":0.03948765,"enhancement":0.23801548,"entanglement":0.09065932,"exotic":0.21020336,"gravitational":0.00552604,"hadronic":0.22230565,"heavy":0.08960399,"high":0.11313875,"higher":0.05725309,"hybrid":0.19507436,"integrals":0.16869941,"like":0.1474645,"long":0.11622374,"matter":0.0195799,"measurement":0.19507436,"meson":0.21020336,"model":0.0645975,"neutrinos":0.15862675,"non":0.07417719,"optical":0.18760703,"order":0.03223437,"precision":0.18584865,"probing":0.16891446,"radiative":0.16936828,"search":0.23509157,"semi":0.15160682,"single":0.13274797,"spin":0.09025355,"state":0.06831607,"states":0.18756579,"string":0.10749259,"superconducting":0.10718471}}
+{"term":"via differential","context":{}}
+{"term":"via quantum","context":{}}
+{"term":"violating","context":{"black":0.21665647,"black holes":0.31964037,"holes":0.28170455,"lepton":0.53391019,"lorentz":0.69747578}}
+{"term":"violation","context":{}}
+{"term":"viscous","context":{}}
+{"term":"wall","context":{}}
+{"term":"walls","context":{"domain":1}}
+{"term":"warped","context":{}}
+{"term":"wave","context":{"black":0.04073901,"black hole":0.19892064,"dark":0.14376125,"dark matter":0.15801889,"gravitational":0.34700395,"high":0.25712924,"hole":0.16372286,"inference":0.47372847,"matter":0.07111742,"quantum":0.14658648,"signal":0.47372847,"sources":0.47372847}}
+{"term":"wave signal","context":{"gravitational":1}}
+{"term":"waveform","context":{"gravitational":1}}
+{"term":"waveforms","context":{"binary":0.59936876,"generic":0.80047304}}
+{"term":"wavefunction","context":{}}
+{"term":"waveguide","context":{"quantum":1}}
+{"term":"waves","context":{"black":0.02127627,"black holes":0.1773236,"dark":0.20017174,"dark matter":0.20807838,"first":0.20759761,"first order":0.32991735,"gravitational":0.40969355,"gravity":0.16712766,"holes":0.13847227,"order":0.23487439,"phase":0.21374794,"phase transitions":0.4762848,"transitions":0.43605011}}
+{"term":"weak","context":{}}
+{"term":"wedge","context":{}}
+{"term":"weight","context":{}}
+{"term":"weyl","context":{"semimetals":1}}
+{"term":"weyl semimetals","context":{}}
+{"term":"wheeler","context":{"dewitt":1}}
+{"term":"wheeler dewitt","context":{}}
+{"term":"wigner","context":{"scattering":0.70975499,"spin":0.70444862}}
+{"term":"wilson","context":{}}
+{"term":"wimp","context":{}}
+{"term":"window","context":{"new":1}}
+{"term":"within","context":{"collisions":0.44556682,"framework":0.67490351,"heavy":0.4068265,"model":0.2940447,"quark":0.30660295}}
+{"term":"without","context":{"effects":0.61445659,"nonlocality":0.78895064}}
+{"term":"worldsheet","context":{}}
+{"term":"wormhole","context":{}}
+{"term":"wormholes","context":{"inspired":0.4779649,"matter":0.17254822,"rotating":0.30067529,"rotating traversable":0.53266664,"supported":0.42535996,"traversable":0.43209511}}
+{"term":"wormholes supported","context":{"matter":0.47255679,"traversable":0.88130022}}
+{"term":"yang","context":{"baxter":0.43257666,"mills":0.4620824,"mills theory":0.48301705,"phases":0.40621461,"supergravity":0.40307092,"theory":0.19640608}}
+{"term":"yang baxter","context":{"supergravity":1}}
+{"term":"yang mills","context":{"theory":1}}
+{"term":"yang mills theory","context":{}}
+{"term":"yau","context":{"calabi":1}}
+{"term":"yukawa","context":{}}
+{"term":"zener","context":{"annealing":0.56296336,"landau":0.57658398,"quantum":0.13481129,"quantum annealing":0.57658398}}
+{"term":"zero","context":{}}

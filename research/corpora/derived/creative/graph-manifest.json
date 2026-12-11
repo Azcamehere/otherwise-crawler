@@ -1,0 +1,44 @@
+{
+  "documents": 6477,
+  "fields": [
+    {
+      "sector": "creative",
+      "field": "archives_and_libraries",
+      "documents": 569,
+      "nodes": 377,
+      "edges": 309,
+      "nonempty_vectors": 208
+    },
+    {
+      "sector": "creative",
+      "field": "design_and_craft",
+      "documents": 1499,
+      "nodes": 1389,
+      "edges": 3627,
+      "nonempty_vectors": 973
+    },
+    {
+      "sector": "creative",
+      "field": "photography_and_media",
+      "documents": 499,
+      "nodes": 446,
+      "edges": 676,
+      "nonempty_vectors": 269
+    },
+    {
+      "sector": "creative",
+      "field": "visual_art",
+      "documents": 3910,
+      "nodes": 2670,
+      "edges": 5879,
+      "nonempty_vectors": 1617
+    }
+  ],
+  "min_df": 2,
+  "window": 8,
+  "vector_method": "L2-normalized sparse positive-PMI weighted context adjacency",
+  "raw_text_retained": false,
+  "record_kind": "title",
+  "method": "corpus_graph.py local-context count; exact-text deduplication; equal subfield rates; sparse PPMI",
+  "source_revision": "167f6b267236683d3857537c187c7424075c17c6"
+}

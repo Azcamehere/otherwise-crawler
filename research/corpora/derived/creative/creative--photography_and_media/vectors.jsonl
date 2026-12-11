@@ -1,0 +1,446 @@
+{"term": "5th", "context": {}}
+{"term": "adams", "context": {"castle": 0.42059284, "counties": 0.3937689, "curiosities": 0.38231172, "juneau": 0.3937689, "juneau counties": 0.42059284, "series": 0.15730357, "series curiosities": 0.40643422}}
+{"term": "ajas", "context": {"untitled": 1.0}}
+{"term": "alabama", "context": {}}
+{"term": "alfred", "context": {"stieglitz": 1.0}}
+{"term": "alfred stieglitz", "context": {}}
+{"term": "american", "context": {"lake": 0.58753593, "prospects": 0.74625933, "series": 0.31288742}}
+{"term": "american prospects", "context": {"lake": 0.86635493, "series": 0.49942881}}
+{"term": "amoy", "context": {}}
+{"term": "analogue", "context": {"series": 1.0}}
+{"term": "ancient", "context": {}}
+{"term": "animals", "context": {"cantos": 0.35956779, "dead": 0.35956779, "desert": 0.37415628, "desert cantos": 0.39099746, "nevada": 0.33518905, "series": 0.12027929, "series desert": 0.39099746, "series desert cantos": 0.41091634}}
+{"term": "anniversary", "context": {"fiftieth": 0.78903845, "portfolio": 0.61434382}}
+{"term": "anniversary portfolio", "context": {"fiftieth": 1.0}}
+{"term": "anti", "context": {"demonstrators": 0.48692045, "war": 0.5810069, "war demonstrators": 0.65218055}}
+{"term": "anti war", "context": {"demonstrators": 1.0}}
+{"term": "anti war demonstrators", "context": {}}
+{"term": "arizona", "context": {"rock": 1.0}}
+{"term": "army", "context": {}}
+{"term": "augustine", "context": {"church": 1.0}}
+{"term": "augustine church", "context": {}}
+{"term": "augustus", "context": {}}
+{"term": "avenue", "context": {}}
+{"term": "background", "context": {}}
+{"term": "ball", "context": {"charming": 0.21663463, "cinderella": 0.22339313, "hickory": 0.24618366, "hickory hills": 0.26407152, "hickory hills illinois": 0.27407701, "hills": 0.23811622, "hills illinois": 0.24618366, "house": 0.17985416, "house hickory": 0.27407701, "house hickory hills": 0.29686753, "illinois": 0.23053804, "lexington": 0.24618366, "lexington house": 0.27407701, "lexington house hickory": 0.31003779, "prince": 0.22339313, "prince charming": 0.22339313}}
+{"term": "ball lexington", "context": {"charming": 0.25024674, "cinderella": 0.25721856, "hickory": 0.28072842, "hickory hills": 0.29918088, "hickory hills illinois": 0.30950216, "hills": 0.27240636, "hills illinois": 0.28072842, "house": 0.21230538, "house hickory": 0.30950216, "house hickory hills": 0.33301202, "illinois": 0.26458898, "prince": 0.25721856, "prince charming": 0.25721856}}
+{"term": "ball lexington house", "context": {"charming": 0.29233048, "cinderella": 0.29950484, "hickory": 0.32369767, "hickory hills": 0.34268618, "hickory hills illinois": 0.3533073, "hills": 0.31513384, "hills illinois": 0.32369767, "illinois": 0.30708937, "prince": 0.29950484, "prince charming": 0.29950484}}
+{"term": "bank", "context": {"building": 0.47217948, "first": 0.48028162, "first national": 0.55919688, "national": 0.40192555, "untitled": 0.2685718}}
+{"term": "bank building", "context": {"first": 0.54308308, "first national": 0.62739937, "national": 0.45936426, "untitled": 0.31688368}}
+{"term": "bar", "context": {}}
+{"term": "baseball", "context": {"cards": 0.32549711, "photographer": 0.3704409, "photographer trading": 0.43976038, "photographer trading cards": 0.49626105, "series": 0.13968806, "trading": 0.3704409, "trading cards": 0.40052682}}
+{"term": "baseball photographer", "context": {"cards": 0.504167, "series": 0.27027807, "trading": 0.56074042, "trading cards": 0.59861137}}
+{"term": "baseball photographer trading", "context": {"cards": 0.84777646, "series": 0.53035373}}
+{"term": "bay", "context": {"provincetown": 0.74044813, "sky": 0.67211351}}
+{"term": "bed", "context": {}}
+{"term": "below", "context": {}}
+{"term": "black", "context": {"panthers": 0.91545966, "series": 0.40240976}}
+{"term": "black panthers", "context": {"series": 1.0}}
+{"term": "blind", "context": {"section": 1.0}}
+{"term": "blue", "context": {}}
+{"term": "books", "context": {}}
+{"term": "boy", "context": {}}
+{"term": "bridge", "context": {"series": 1.0}}
+{"term": "broke", "context": {"police": 0.62222588, "thousands": 0.78283776}}
+{"term": "brothers", "context": {}}
+{"term": "brown", "context": {}}
+{"term": "building", "context": {"bank": 0.38700357, "first": 0.34528379, "first national": 0.40996362, "first national bank": 0.48128406, "national": 0.28106228, "national bank": 0.43956428, "untitled": 0.2430845}}
+{"term": "california", "context": {"landscape": 0.74714155, "series": 0.24488463, "valley": 0.61790859}}
+{"term": "camera", "context": {"life": 0.44529067, "obscura": 0.61466745, "raftman": 0.44529067, "series": 0.16532572, "story": 0.44529067}}
+{"term": "camera obscura", "context": {}}
+{"term": "camp", "context": {}}
+{"term": "canal", "context": {}}
+{"term": "cantos", "context": {"animals": 0.36731641, "dead": 0.36731641, "dead animals": 0.38221928, "desert": 0.38221928, "nevada": 0.34241231, "pit": 0.38221928, "series": 0.12287128, "series desert": 0.39942338}}
+{"term": "captain", "context": {}}
+{"term": "cards", "context": {"baseball": 0.32549711, "baseball photographer": 0.40052682, "baseball photographer trading": 0.49626105, "photographer": 0.3704409, "photographer trading": 0.43976038, "series": 0.13968806, "trading": 0.3704409}}
+{"term": "carson", "context": {}}
+{"term": "castle", "context": {"adams": 0.5283729, "curiosities": 0.55360039, "series": 0.27093222, "series curiosities": 0.58390446}}
+{"term": "cathedral", "context": {}}
+{"term": "cave", "context": {}}
+{"term": "cellar", "context": {"door": 0.7311282, "emma": 0.6822401}}
+{"term": "cellar door", "context": {"emma": 1.0}}
+{"term": "cemetery", "context": {}}
+{"term": "center", "context": {}}
+{"term": "central", "context": {"series": 1.0}}
+{"term": "champs", "context": {}}
+{"term": "charming", "context": {"ball": 0.21101168, "ball lexington": 0.23629329, "ball lexington house": 0.26823805, "cinderella": 0.19667074, "cinderella ball": 0.21886972, "cinderella ball lexington": 0.24603907, "hickory": 0.21886972, "hickory hills": 0.23629329, "hickory hills illinois": 0.24603907, "hills": 0.21101168, "hills illinois": 0.21886972, "house": 0.15426187, "house hickory": 0.24603907, "house hickory hills": 0.26823805, "illinois": 0.20363019, "lexington": 0.21886972, "lexington house": 0.24603907, "lexington house hickory": 0.28106646, "prince": 0.19667074}}
+{"term": "chicago", "context": {"woman": 1.0}}
+{"term": "child", "context": {}}
+{"term": "children", "context": {}}
+{"term": "chile", "context": {}}
+{"term": "chinese", "context": {}}
+{"term": "church", "context": {"augustine": 1.0}}
+{"term": "cinderella", "context": {"ball": 0.21960529, "ball lexington": 0.24512049, "ball lexington house": 0.27736041, "charming": 0.19848794, "hickory": 0.22753593, "hickory hills": 0.24512049, "hickory hills illinois": 0.25495632, "hills": 0.21960529, "hills illinois": 0.22753593, "house": 0.16233112, "house hickory": 0.25495632, "house hickory hills": 0.27736041, "illinois": 0.2121556, "lexington": 0.22753593, "lexington house": 0.25495632, "lexington house hickory": 0.29030735, "prince": 0.20513184, "prince charming": 0.20513184}}
+{"term": "cinderella ball", "context": {"charming": 0.22342375, "hickory": 0.25280468, "hickory hills": 0.27059078, "hickory hills illinois": 0.28053934, "hills": 0.24478314, "hills illinois": 0.25280468, "house": 0.18685252, "house hickory": 0.28053934, "house hickory hills": 0.30320021, "illinois": 0.23724806, "lexington": 0.25280468, "lexington house": 0.28053934, "lexington house hickory": 0.31629555, "prince": 0.2301438, "prince charming": 0.2301438}}
+{"term": "cinderella ball lexington", "context": {"charming": 0.260076, "hickory": 0.29050012, "hickory hills": 0.30891773, "hickory hills illinois": 0.31921952, "hills": 0.28219377, "hills illinois": 0.29050012, "house": 0.22220628, "house hickory": 0.31921952, "house hickory hills": 0.34268499, "illinois": 0.27439115, "prince": 0.26703465, "prince charming": 0.26703465}}
+{"term": "city", "context": {"county": 0.36781441, "new": 0.38092187, "new york": 0.65894999, "york": 0.53422466}}
+{"term": "clear", "context": {"sky": 1.0}}
+{"term": "clear sky", "context": {}}
+{"term": "coal", "context": {"mine": 0.71788893, "pennsylvania": 0.69615766}}
+{"term": "coal mine", "context": {}}
+{"term": "colorado", "context": {}}
+{"term": "columbus", "context": {"drive": 0.48299426, "drive view": 0.6187972, "east": 0.46650639, "view": 0.4076498}}
+{"term": "columbus drive", "context": {"east": 0.74615268, "view": 0.66577487}}
+{"term": "columbus drive view", "context": {"east": 1.0}}
+{"term": "condensing", "context": {"points": 0.80622761, "room": 0.59160547}}
+{"term": "connecticut", "context": {}}
+{"term": "construction", "context": {}}
+{"term": "convention", "context": {"march": 0.67013637, "national": 0.4736131, "park": 0.57149617}}
+{"term": "copper", "context": {}}
+{"term": "counties", "context": {"adams": 0.45939695, "curiosities": 0.48282533, "juneau": 0.49619203, "series": 0.22031587, "series curiosities": 0.51096823}}
+{"term": "county", "context": {"city": 0.29241223, "court": 0.4529276, "court house": 0.52982255, "house": 0.30951308, "nebraska": 0.40794693, "webster": 0.40794693}}
+{"term": "county court", "context": {"house": 1.0}}
+{"term": "county court house", "context": {}}
+{"term": "county nebraska", "context": {"webster": 1.0}}
+{"term": "court", "context": {"county": 0.75753724, "house": 0.65279195}}
+{"term": "court house", "context": {"county": 1.0}}
+{"term": "creek", "context": {"near": 1.0}}
+{"term": "crimea", "context": {"taken": 1.0}}
+{"term": "crowd", "context": {}}
+{"term": "curiosities", "context": {"adams": 0.40108913, "castle": 0.46231822, "counties": 0.43417681, "juneau": 0.43417681, "juneau counties": 0.46231822, "series": 0.18609738}}
+{"term": "dark", "context": {}}
+{"term": "day", "context": {"spectators": 1.0}}
+{"term": "dead", "context": {"animals": 0.35956779, "cantos": 0.35956779, "desert": 0.37415628, "desert cantos": 0.39099746, "nevada": 0.33518905, "series": 0.12027929, "series desert": 0.39099746, "series desert cantos": 0.41091634}}
+{"term": "dead animals", "context": {"cantos": 0.38556356, "desert": 0.40059683, "desert cantos": 0.41795146, "nevada": 0.36044156, "series": 0.13897963, "series desert": 0.41795146, "series desert cantos": 0.43847763}}
+{"term": "death", "context": {"valley": 1.0}}
+{"term": "death valley", "context": {}}
+{"term": "demolition", "context": {}}
+{"term": "demonstrators", "context": {"anti": 0.43049776, "anti war": 0.53023357, "march": 0.43049776, "park": 0.36030492, "war": 0.46730728}}
+{"term": "desert", "context": {"animals": 0.40281784, "cantos": 0.40281784, "dead": 0.40281784, "dead animals": 0.41852385, "nevada": 0.3765716, "pit": 0.41852385, "series": 0.14519908}}
+{"term": "desert cantos", "context": {"animals": 0.43930002, "dead": 0.43930002, "dead animals": 0.45569072, "nevada": 0.4119096, "pit": 0.45569072, "series": 0.17045059}}
+{"term": "desiderio", "context": {"settignano": 1.0}}
+{"term": "detroit", "context": {}}
+{"term": "distortion", "context": {"untitled": 1.0}}
+{"term": "door", "context": {"cellar": 0.7311282, "emma": 0.6822401}}
+{"term": "down", "context": {}}
+{"term": "dress", "context": {}}
+{"term": "drive", "context": {"columbus": 0.4894779, "east": 0.41607826, "rodeo": 0.65134889, "view": 0.40377581}}
+{"term": "drive view", "context": {"columbus": 0.74961407, "east": 0.66187517}}
+{"term": "early", "context": {}}
+{"term": "earthquake", "context": {"fire": 0.43988888, "francisco": 0.43119268, "ruins": 0.43988888, "san": 0.40204726, "san francisco": 0.51519552}}
+{"term": "east", "context": {"columbus": 0.36532385, "columbus drive": 0.42786536, "columbus drive view": 0.49040686, "drive": 0.32151729, "drive view": 0.42786536, "street": 0.25897579, "view": 0.29909904}}
+{"term": "edward", "context": {"untitled": 1.0}}
+{"term": "electric", "context": {}}
+{"term": "ellis", "context": {"island": 1.0}}
+{"term": "ellis island", "context": {}}
+{"term": "emma", "context": {"cellar": 0.55384814, "cellar door": 0.62169483, "door": 0.55384814}}
+{"term": "england", "context": {}}
+{"term": "entrance", "context": {}}
+{"term": "expressions", "context": {}}
+{"term": "falls", "context": {"series": 1.0}}
+{"term": "female", "context": {}}
+{"term": "femme", "context": {"woman": 1.0}}
+{"term": "field", "context": {"series": 0.25379664, "series space": 0.7249002, "space": 0.64039594}}
+{"term": "fiftieth", "context": {"anniversary": 0.6019542, "anniversary portfolio": 0.6756939, "portfolio": 0.42554542}}
+{"term": "fiftieth anniversary", "context": {"portfolio": 1.0}}
+{"term": "fiftieth anniversary portfolio", "context": {}}
+{"term": "fire", "context": {"earthquake": 0.38720191, "francisco": 0.36211154, "francisco earthquake": 0.43605308, "san": 0.33645697, "san francisco": 0.43605308, "san francisco earthquake": 0.47482844}}
+{"term": "first", "context": {"bank": 0.39050681, "bank building": 0.41328387, "building": 0.34253186, "national": 0.28540988, "national bank": 0.44264861, "national bank building": 0.48403588, "untitled": 0.21837004}}
+{"term": "first national", "context": {"bank": 0.56041075, "bank building": 0.58848491, "building": 0.50127861, "untitled": 0.29722896}}
+{"term": "first national bank", "context": {"building": 0.83719327, "untitled": 0.54690715}}
+{"term": "florida", "context": {}}
+{"term": "fort", "context": {}}
+{"term": "francisco", "context": {"earthquake": 0.48693802, "fire": 0.46456894, "ruins": 0.46456894, "san": 0.57553693}}
+{"term": "francisco earthquake", "context": {"fire": 0.59203122, "ruins": 0.59203122, "san": 0.54680717}}
+{"term": "frank", "context": {}}
+{"term": "garden", "context": {"middle shoin music": 0.3300992, "music": 0.28740208, "music room": 0.30384557, "new": 0.16337637, "new palace": 0.27759194, "new palace seen": 0.30384557, "palace": 0.26425842, "palace seen": 0.29263199, "room": 0.25614117, "seen": 0.29998773, "shoin music": 0.31624161, "shoin music room": 0.3300992}}
+{"term": "gems", "context": {"imperial": 0.57831169, "rock": 0.43982932, "series": 0.24298042, "series imperial": 0.64270233}}
+{"term": "general", "context": {"sir": 0.77531809, "taken": 0.63157094}}
+{"term": "geo", "context": {}}
+{"term": "georgia", "context": {}}
+{"term": "giant", "context": {}}
+{"term": "glasses", "context": {}}
+{"term": "gloucester", "context": {}}
+{"term": "gold", "context": {"series": 1.0}}
+{"term": "grace", "context": {}}
+{"term": "graham", "context": {}}
+{"term": "grand", "context": {}}
+{"term": "grant", "context": {"park": 0.6728788, "police": 0.73975274}}
+{"term": "grant park", "context": {"police": 1.0}}
+{"term": "great", "context": {}}
+{"term": "group", "context": {}}
+{"term": "guards", "context": {}}
+{"term": "hall", "context": {}}
+{"term": "harbour", "context": {}}
+{"term": "hat", "context": {"man": 0.32319145, "man wearing": 0.37116472, "portrait": 0.30739247, "seated": 0.32896414, "seated man": 0.37116472, "seated man wearing": 0.38940331, "untitled": 0.19751023, "untitled portrait": 0.34959305, "wearing": 0.32319145}}
+{"term": "heron", "context": {}}
+{"term": "hickory", "context": {"ball": 0.25326523, "ball lexington": 0.27996714, "ball lexington house": 0.31370654, "charming": 0.23116571, "cinderella": 0.23811862, "cinderella ball": 0.26156472, "cinderella ball lexington": 0.29026044, "hills": 0.25326523, "hills illinois": 0.26156472, "house": 0.19332724, "illinois": 0.24546905, "lexington": 0.26156472, "lexington house": 0.29026044, "prince": 0.23811862, "prince charming": 0.23811862}}
+{"term": "hickory hills", "context": {"ball": 0.27240636, "ball lexington": 0.29918088, "ball lexington house": 0.33301202, "charming": 0.25024674, "cinderella": 0.25721856, "cinderella ball": 0.28072842, "cinderella ball lexington": 0.30950216, "house": 0.21230538, "illinois": 0.26458898, "lexington": 0.28072842, "lexington house": 0.30950216, "prince": 0.25721856, "prince charming": 0.25721856}}
+{"term": "hickory hills illinois", "context": {"ball": 0.28275744, "ball lexington": 0.30953478, "ball lexington house": 0.34336949, "charming": 0.26059549, "cinderella": 0.26756804, "cinderella ball": 0.29108038, "cinderella ball lexington": 0.31985715, "house": 0.22265013, "lexington": 0.29108038, "lexington house": 0.31985715, "prince": 0.26756804, "prince charming": 0.26756804}}
+{"term": "highway", "context": {}}
+{"term": "hill", "context": {}}
+{"term": "hills", "context": {"ball": 0.23811622, "ball lexington": 0.26407152, "ball lexington house": 0.29686753, "charming": 0.21663463, "cinderella": 0.22339313, "cinderella ball": 0.24618366, "cinderella ball lexington": 0.27407701, "hickory": 0.24618366, "house": 0.17985416, "house hickory": 0.27407701, "illinois": 0.23053804, "lexington": 0.24618366, "lexington house": 0.27407701, "lexington house hickory": 0.31003779, "prince": 0.22339313, "prince charming": 0.22339313}}
+{"term": "hills illinois", "context": {"ball": 0.24519055, "ball lexington": 0.27104115, "ball lexington house": 0.30370486, "charming": 0.22379561, "cinderella": 0.23052685, "cinderella ball": 0.25322544, "cinderella ball lexington": 0.28100627, "hickory": 0.25322544, "house": 0.18716352, "house hickory": 0.28100627, "lexington": 0.25322544, "lexington house": 0.28100627, "lexington house hickory": 0.31682198, "prince": 0.23052685, "prince charming": 0.23052685}}
+{"term": "holding", "context": {"man": 0.47544208, "portrait": 0.42247509, "untitled": 0.31769649, "untitled portrait": 0.47544208, "wearing": 0.51816348}}
+{"term": "hollywood", "context": {"suites": 1.0}}
+{"term": "hollywood suites", "context": {}}
+{"term": "home", "context": {}}
+{"term": "horse", "context": {}}
+{"term": "house", "context": {"ball": 0.1705133, "ball lexington": 0.19512059, "charming": 0.15014737, "cinderella": 0.15655486, "cinderella ball": 0.17816175, "cinderella ball lexington": 0.20460643, "county": 0.33064404, "county court": 0.49909211, "court": 0.41694741, "hickory": 0.17816175, "hickory hills": 0.19512059, "hickory hills illinois": 0.20460643, "hills": 0.1705133, "hills illinois": 0.17816175, "illinois": 0.16332869, "lexington": 0.17816175, "prince": 0.15655486, "prince charming": 0.15655486}}
+{"term": "house hickory", "context": {"ball": 0.28702466, "ball lexington": 0.31420611, "charming": 0.26452826, "cinderella": 0.27160604, "cinderella ball": 0.29547321, "cinderella ball lexington": 0.32468426, "hills": 0.28702466, "hills illinois": 0.29547321, "illinois": 0.27908847, "lexington": 0.29547321, "prince": 0.27160604, "prince charming": 0.27160604}}
+{"term": "house hickory hills", "context": {"ball": 0.31513384, "ball lexington": 0.34268618, "charming": 0.29233048, "cinderella": 0.29950484, "cinderella ball": 0.32369767, "cinderella ball lexington": 0.3533073, "illinois": 0.30708937, "lexington": 0.32369767, "prince": 0.29950484, "prince charming": 0.29950484}}
+{"term": "illinois", "context": {"ball": 0.22529019, "ball lexington": 0.25065465, "ball lexington house": 0.28270411, "charming": 0.20429759, "cinderella": 0.21090224, "cinderella ball": 0.23317398, "cinderella ball lexington": 0.26043238, "hickory": 0.23317398, "hickory hills": 0.25065465, "hills": 0.22529019, "house": 0.16835437, "house hickory": 0.26043238, "house hickory hills": 0.28270411, "lexington": 0.23317398, "lexington house": 0.26043238, "lexington house hickory": 0.29557457, "prince charming": 0.21090224}}
+{"term": "imperial", "context": {"gems": 0.71816332, "rock": 0.59886177, "series": 0.35440941}}
+{"term": "imperial gems", "context": {"rock": 0.84231409, "series": 0.53898699}}
+{"term": "interior", "context": {}}
+{"term": "iowa", "context": {}}
+{"term": "island", "context": {"ellis": 1.0}}
+{"term": "john", "context": {"public": 1.0}}
+{"term": "joseph", "context": {}}
+{"term": "juneau", "context": {"adams": 0.45939695, "counties": 0.49619203, "curiosities": 0.48282533, "series": 0.22031587, "series curiosities": 0.51096823}}
+{"term": "juneau counties", "context": {"adams": 0.5283729, "curiosities": 0.55360039, "series": 0.27093222, "series curiosities": 0.58390446}}
+{"term": "kazakhstan", "context": {"nuclear": 0.33404774, "nuclear test": 0.36572539, "nuclear test site": 0.38515576, "opytnoe": 0.29778602, "opytnoe pole": 0.33404774, "pole": 0.32076727, "site": 0.29778602, "test": 0.32076727, "test site": 0.33404774}}
+{"term": "kazakhstan nuclear", "context": {"opytnoe": 0.38606038, "opytnoe pole": 0.42618492, "pole": 0.41148973, "site": 0.38606038, "test": 0.41148973, "test site": 0.42618492}}
+{"term": "kazakhstan nuclear test", "context": {"opytnoe": 0.48180982, "opytnoe pole": 0.52548773, "pole": 0.50949116, "site": 0.48180982}}
+{"term": "kelly", "context": {}}
+{"term": "kelmscott", "context": {"manor": 0.72893944, "thames": 0.68457818}}
+{"term": "kelmscott manor", "context": {}}
+{"term": "king", "context": {}}
+{"term": "kitchen", "context": {}}
+{"term": "knoxville", "context": {"tennessee": 1.0}}
+{"term": "knoxville tennessee", "context": {}}
+{"term": "lady", "context": {}}
+{"term": "lake", "context": {"american": 0.31397856, "american prospects": 0.34654531, "prospects": 0.29087208, "series": 0.0592786, "series american": 0.34654531, "series american prospects": 0.40221854, "south": 0.30159725, "street": 0.19620311, "street view": 0.32862253, "view": 0.23192005, "view south": 0.34654531}}
+{"term": "lake street", "context": {"street": 0.70380666, "view": 0.71039157}}
+{"term": "landscape", "context": {"california": 1.0}}
+{"term": "las", "context": {}}
+{"term": "lexington", "context": {"ball": 0.25326523, "charming": 0.23116571, "cinderella": 0.23811862, "cinderella ball": 0.26156472, "hickory": 0.26156472, "hickory hills": 0.27996714, "hickory hills illinois": 0.29026044, "hills": 0.25326523, "hills illinois": 0.26156472, "house": 0.19332724, "house hickory": 0.29026044, "house hickory hills": 0.31370654, "illinois": 0.24546905, "prince": 0.23811862, "prince charming": 0.23811862}}
+{"term": "lexington house", "context": {"ball": 0.28702466, "charming": 0.26452826, "cinderella": 0.27160604, "cinderella ball": 0.29547321, "hickory": 0.29547321, "hickory hills": 0.31420611, "hickory hills illinois": 0.32468426, "hills": 0.28702466, "hills illinois": 0.29547321, "illinois": 0.27908847, "prince": 0.27160604, "prince charming": 0.27160604}}
+{"term": "lexington house hickory", "context": {"ball": 0.34010432, "charming": 0.31653951, "cinderella": 0.32395343, "cinderella ball": 0.34895411, "hills": 0.34010432, "hills illinois": 0.34895411, "illinois": 0.33179123, "prince": 0.32395343, "prince charming": 0.32395343}}
+{"term": "library", "context": {}}
+{"term": "life", "context": {"camera": 0.47706332, "raftman": 0.47706332, "series": 0.17712214, "story": 0.47706332, "wisonsin": 0.53465832}}
+{"term": "little", "context": {}}
+{"term": "lived", "context": {}}
+{"term": "london", "context": {}}
+{"term": "looking", "context": {"west": 1.0}}
+{"term": "looking west", "context": {}}
+{"term": "los", "context": {}}
+{"term": "lot", "context": {}}
+{"term": "man", "context": {"hat": 0.3609394, "holding": 0.42304367, "portrait": 0.3609394, "seated": 0.42304367, "untitled": 0.26770843, "untitled portrait": 0.4080689, "wearing": 0.37858366}}
+{"term": "man wearing", "context": {"hat": 0.47209433, "portrait": 0.43851344, "seated": 0.48180674, "untitled": 0.33233218, "untitled portrait": 0.49218949}}
+{"term": "manor", "context": {"kelmscott": 0.72893944, "thames": 0.68457818}}
+{"term": "march", "context": {"convention": 0.62717928, "demonstrators": 0.56618783, "park": 0.53486212}}
+{"term": "massachusetts", "context": {}}
+{"term": "meadows", "context": {}}
+{"term": "men", "context": {}}
+{"term": "mexico", "context": {"new": 1.0}}
+{"term": "michael", "context": {}}
+{"term": "michigan", "context": {}}
+{"term": "middle", "context": {"music": 0.28410098, "music room": 0.30136707, "new": 0.20396165, "new palace": 0.32389093, "new palace seen": 0.30136707, "palace": 0.30989039, "palace seen": 0.28959252, "room": 0.20118537, "seen": 0.24722539, "shoin": 0.29339403, "shoin music": 0.31438322, "shoin music room": 0.32893405, "untitled": 0.12857066}}
+{"term": "middle shoin", "context": {"music": 0.34123697, "music room": 0.35919086, "new": 0.25790524, "new palace": 0.38261198, "new palace seen": 0.35919086, "palace": 0.36805372, "palace seen": 0.34694727, "room": 0.25501837, "seen": 0.30289242}}
+{"term": "middle shoin music", "context": {"garden": 0.37097266, "new": 0.24780054, "new palace": 0.37615848, "new palace seen": 0.40566288, "palace": 0.36117398, "palace seen": 0.39306082, "room": 0.29844039, "seen": 0.34771611}}
+{"term": "milwaukee", "context": {"wegman": 1.0}}
+{"term": "mine", "context": {"coal": 0.71788893, "pennsylvania": 0.69615766}}
+{"term": "montana", "context": {}}
+{"term": "monument", "context": {"national": 0.49011025, "portfolio": 0.52808987, "valley": 0.69347893}}
+{"term": "monuments", "context": {"national": 0.31943319, "national parks": 0.45197352, "parks": 0.42836529, "portfolio": 0.3498695, "portfolio two": 0.45197352, "two": 0.42836529}}
+{"term": "morning", "context": {}}
+{"term": "mother", "context": {}}
+{"term": "music", "context": {"garden": 0.3104366, "middle": 0.29225089, "middle shoin": 0.33757827, "new": 0.19205124, "new palace": 0.31542089, "new palace seen": 0.34377868, "palace": 0.30101872, "palace seen": 0.33166636, "room": 0.29225089, "seen": 0.28808386, "shoin": 0.28404913}}
+{"term": "music room", "context": {"garden": 0.32430026, "middle": 0.30633053, "middle shoin": 0.35111959, "new": 0.20732087, "new palace": 0.32922536, "new palace seen": 0.35724637, "palace": 0.31499423, "palace seen": 0.34527789, "seen": 0.30221298, "shoin": 0.29822618}}
+{"term": "national", "context": {"bank": 0.28432429, "bank building": 0.30414108, "building": 0.2425845, "convention": 0.32968937, "first": 0.248316, "monument": 0.32968937, "monuments": 0.26813279, "park": 0.2970327, "parks": 0.28432429, "portfolio": 0.25444307, "portfolio two": 0.30414108, "two": 0.28432429, "untitled": 0.09855134}}
+{"term": "national bank", "context": {"building": 0.64345203, "first": 0.65317281, "untitled": 0.39916759}}
+{"term": "national bank building", "context": {"first": 0.84059881, "untitled": 0.54165824}}
+{"term": "national monument", "context": {"portfolio": 1.0}}
+{"term": "national parks", "context": {"monuments": 0.49744608, "portfolio": 0.43228292, "portfolio two": 0.54465952, "two": 0.51867609}}
+{"term": "near", "context": {"creek": 0.57735027, "water": 0.57735027, "wisconsin": 0.57735027}}
+{"term": "nebraska", "context": {"county": 0.43225255, "webster": 0.56978926, "webster county": 0.69892627}}
+{"term": "nevada", "context": {"animals": 0.31510819, "cantos": 0.31510819, "dead": 0.31510819, "dead animals": 0.3288227, "desert": 0.3288227, "desert cantos": 0.34465493, "pit": 0.3288227, "series": 0.09015523, "series desert": 0.34465493, "series desert cantos": 0.36338049}}
+{"term": "new", "context": {"city": 0.26151456, "garden": 0.13303007, "mexico": 0.37875226, "middle": 0.15816457, "middle shoin": 0.19233404, "middle shoin music": 0.17954173, "music": 0.14477538, "music room": 0.15816457, "new york": 0.23466162, "palace": 0.16477409, "palace seen": 0.14903386, "room": 0.08047745, "seen": 0.11617974, "shoin": 0.15198178, "shoin music": 0.16825811, "shoin music room": 0.17954173, "street": 0.13303007, "untitled": 0.02416747, "year": 0.37875226, "york": 0.3420616, "york city": 0.37875226}}
+{"term": "new mexico", "context": {}}
+{"term": "new palace", "context": {"garden": 0.27699064, "middle": 0.30779186, "middle shoin": 0.34966503, "middle shoin music": 0.33398862, "music": 0.29138399, "music room": 0.30779186, "room": 0.21258972, "seen": 0.25634131, "shoin": 0.30021512, "shoin music": 0.32016105, "shoin music room": 0.33398862}}
+{"term": "new palace seen", "context": {"garden": 0.30193895, "middle": 0.28520828, "middle shoin": 0.32690902, "middle shoin music": 0.35870222, "music": 0.31627303, "music room": 0.33261334, "room": 0.23780322, "shoin": 0.27766274, "shoin music": 0.34493159, "shoin music room": 0.35870222}}
+{"term": "new year", "context": {}}
+{"term": "new york", "context": {"city": 0.74917326, "new": 0.38860816, "street": 0.53639829}}
+{"term": "new york city", "context": {}}
+{"term": "north", "context": {"view": 1.0}}
+{"term": "nuclear", "context": {"kazakhstan": 0.33404774, "opytnoe": 0.29778602, "opytnoe pole": 0.33404774, "opytnoe pole kazakhstan": 0.38515576, "pole": 0.32076727, "pole kazakhstan": 0.36572539, "site": 0.29778602, "test": 0.32076727, "test site": 0.33404774}}
+{"term": "nuclear test", "context": {"kazakhstan": 0.37711677, "opytnoe": 0.33972559, "opytnoe pole": 0.37711677, "opytnoe pole kazakhstan": 0.42981667, "pole": 0.36342265, "pole kazakhstan": 0.40978109, "site": 0.33972559}}
+{"term": "nuclear test site", "context": {"kazakhstan": 0.40138157, "opytnoe": 0.36359222, "opytnoe pole": 0.40138157, "opytnoe pole kazakhstan": 0.45464266, "pole": 0.38754162, "pole kazakhstan": 0.43439373}}
+{"term": "obscura", "context": {"camera": 1.0}}
+{"term": "old", "context": {"san": 1.0}}
+{"term": "one", "context": {}}
+{"term": "opposite", "context": {"seen": 1.0}}
+{"term": "opytnoe", "context": {"kazakhstan": 0.26353144, "kazakhstan nuclear": 0.30876046, "kazakhstan nuclear test": 0.35398948, "nuclear": 0.26353144, "nuclear test": 0.29156519, "nuclear test site": 0.30876046, "pole": 0.25177863, "pole kazakhstan": 0.29156519, "pole kazakhstan nuclear": 0.35398948, "site": 0.23144094, "test": 0.25177863, "test site": 0.26353144}}
+{"term": "opytnoe pole", "context": {"kazakhstan": 0.31189424, "kazakhstan nuclear": 0.35961286, "kazakhstan nuclear test": 0.40733147, "nuclear": 0.31189424, "nuclear test": 0.34147108, "nuclear test site": 0.35961286, "site": 0.27803734, "test": 0.2994945, "test site": 0.31189424}}
+{"term": "opytnoe pole kazakhstan", "context": {"nuclear": 0.40138157, "nuclear test": 0.43439373, "nuclear test site": 0.45464266, "site": 0.36359222, "test": 0.38754162, "test site": 0.40138157}}
+{"term": "orleans", "context": {}}
+{"term": "outside", "context": {"place": 0.52541632, "resting": 0.56597293, "resting place": 0.63530491}}
+{"term": "outside resting", "context": {"place": 1.0}}
+{"term": "outside resting place", "context": {}}
+{"term": "palace", "context": {"garden": 0.26980559, "middle": 0.30132164, "middle shoin": 0.34416659, "middle shoin music": 0.32812637, "music": 0.28453298, "music room": 0.30132164, "new": 0.20660957, "room": 0.20391006, "seen": 0.24867703, "shoin": 0.29356906, "shoin music": 0.31397789, "shoin music room": 0.32812637}}
+{"term": "palace seen", "context": {"garden": 0.29612555, "middle": 0.27908823, "middle shoin": 0.32155329, "middle shoin music": 0.35392921, "music": 0.31072236, "music room": 0.32736215, "new": 0.18521597, "room": 0.23081431, "shoin": 0.2714044, "shoin music": 0.33990618, "shoin music room": 0.35392921}}
+{"term": "panthers", "context": {"black": 0.64612111, "series": 0.23771639, "series black": 0.72527128}}
+{"term": "par", "context": {"versailles": 1.0}}
+{"term": "paris", "context": {}}
+{"term": "park", "context": {"convention": 0.43004056, "demonstrators": 0.38100213, "grant": 0.46896455, "march": 0.43004056, "national": 0.32108433, "police": 0.40242355}}
+{"term": "parks", "context": {"monuments": 0.46272829, "national": 0.36589448, "portfolio": 0.39877235, "portfolio two": 0.50906705, "two": 0.48356499}}
+{"term": "path", "context": {"stone": 1.0}}
+{"term": "pencil", "context": {}}
+{"term": "pennsylvania", "context": {"coal": 0.70710678, "mine": 0.70710678}}
+{"term": "photographer", "context": {"baseball": 0.44938079, "cards": 0.44938079, "series": 0.22397637, "trading": 0.50390197, "trading cards": 0.54039912}}
+{"term": "photographer trading", "context": {"baseball": 0.65463321, "cards": 0.65463321, "series": 0.37803536}}
+{"term": "photographer trading cards", "context": {"baseball": 0.84777646, "series": 0.53035373}}
+{"term": "picture", "context": {}}
+{"term": "pit", "context": {"cantos": 0.38556356, "desert": 0.40059683, "desert cantos": 0.41795146, "nevada": 0.36044156, "series": 0.13897963, "series desert": 0.41795146, "series desert cantos": 0.43847763}}
+{"term": "place", "context": {"outside": 0.52541632, "outside resting": 0.63530491, "resting": 0.56597293}}
+{"term": "plaza", "context": {"untitled": 1.0}}
+{"term": "point", "context": {}}
+{"term": "points", "context": {"condensing": 0.60589711, "room": 0.39512536, "room condensing": 0.69048145}}
+{"term": "pole", "context": {"kazakhstan": 0.29979236, "kazakhstan nuclear": 0.34755844, "kazakhstan nuclear test": 0.39532452, "nuclear": 0.29979236, "nuclear test": 0.32939862, "nuclear test site": 0.34755844, "opytnoe": 0.26590179, "site": 0.26590179, "test": 0.2873803, "test site": 0.29979236}}
+{"term": "pole kazakhstan", "context": {"nuclear": 0.37711677, "nuclear test": 0.40978109, "nuclear test site": 0.42981667, "opytnoe": 0.33972559, "site": 0.33972559, "test": 0.36342265, "test site": 0.37711677}}
+{"term": "pole kazakhstan nuclear", "context": {"opytnoe": 0.48180982, "site": 0.48180982, "test": 0.50949116, "test site": 0.52548773}}
+{"term": "police", "context": {"broke": 0.50741028, "grant": 0.50741028, "grant park": 0.57289784, "park": 0.39605262}}
+{"term": "pond", "context": {}}
+{"term": "port", "context": {}}
+{"term": "portfolio", "context": {"anniversary": 0.34755138, "fiftieth": 0.31556451, "fiftieth anniversary": 0.40223328, "monument": 0.31556451, "monuments": 0.26088261, "national": 0.22602672, "national monument": 0.40223328, "national parks": 0.29286947, "parks": 0.27526583, "two": 0.27526583}}
+{"term": "portfolio two", "context": {"monuments": 0.50451841, "national": 0.40445409, "national parks": 0.5524031, "parks": 0.52605026}}
+{"term": "portrait", "context": {"hat": 0.26850695, "holding": 0.2940198, "man": 0.28230735, "man wearing": 0.30115018, "seated": 0.26428802, "seated man": 0.30115018, "seated man wearing": 0.31708157, "self": 0.46035432, "untitled": 0.24416133, "wearing": 0.25924559, "woman": 0.2669046}}
+{"term": "prince", "context": {"ball": 0.21641648, "ball lexington": 0.24156119, "ball lexington house": 0.27333297, "charming": 0.19560577, "cinderella": 0.2021532, "cinderella ball": 0.22423197, "cinderella ball lexington": 0.2512542, "hickory": 0.22423197, "hickory hills": 0.24156119, "hickory hills illinois": 0.2512542, "hills": 0.21641648, "hills illinois": 0.22423197, "house": 0.15997397, "house hickory": 0.2512542, "house hickory hills": 0.27333297, "lexington": 0.22423197, "lexington house": 0.2512542, "lexington house hickory": 0.28609191}}
+{"term": "prince charming", "context": {"ball": 0.21582907, "ball lexington": 0.24090553, "ball lexington house": 0.27259107, "cinderella": 0.2016045, "cinderella ball": 0.22362334, "cinderella ball lexington": 0.25057223, "hickory": 0.22362334, "hickory hills": 0.24090553, "hickory hills illinois": 0.25057223, "hills": 0.21582907, "hills illinois": 0.22362334, "house": 0.15953975, "house hickory": 0.25057223, "house hickory hills": 0.27259107, "illinois": 0.20850748, "lexington": 0.22362334, "lexington house": 0.25057223, "lexington house hickory": 0.28531538}}
+{"term": "profile", "context": {}}
+{"term": "prospects", "context": {"american": 0.5941725, "lake": 0.4333704, "series": 0.21469496, "series american": 0.64269371}}
+{"term": "provincetown", "context": {"bay": 0.74044813, "sky": 0.67211351}}
+{"term": "public", "context": {"john": 0.70710678, "visits": 0.70710678}}
+{"term": "rachel", "context": {}}
+{"term": "raftman", "context": {"camera": 0.47706332, "life": 0.47706332, "series": 0.17712214, "story": 0.47706332, "wisonsin": 0.53465832}}
+{"term": "rain", "context": {}}
+{"term": "rainier", "context": {}}
+{"term": "resting", "context": {"outside": 0.70710678, "place": 0.70710678}}
+{"term": "resting place", "context": {"outside": 1.0}}
+{"term": "river", "context": {}}
+{"term": "road", "context": {}}
+{"term": "rock", "context": {"arizona": 0.48425592, "gems": 0.31088188, "imperial": 0.34086042, "imperial gems": 0.38637327, "series": 0.13996584, "series imperial": 0.38637327, "series imperial gems": 0.48425592}}
+{"term": "rodeo", "context": {"drive": 1.0}}
+{"term": "rodeo drive", "context": {}}
+{"term": "room", "context": {"condensing": 0.37076679, "garden": 0.22154723, "middle": 0.16572325, "middle shoin": 0.20201974, "middle shoin music": 0.22969266, "music": 0.23402367, "new": 0.08548709, "new palace": 0.18427693, "new palace seen": 0.20698479, "palace": 0.17274421, "palace seen": 0.1972857, "points": 0.32950525, "seen": 0.20364799, "shoin": 0.20041713, "shoin music": 0.21770665, "untitled": 0.10590804, "untitled variant": 0.37076679, "variant": 0.31381834}}
+{"term": "room condensing", "context": {"points": 1.0}}
+{"term": "ruins", "context": {"earthquake": 0.38720191, "francisco": 0.36211154, "francisco earthquake": 0.43605308, "san": 0.33645697, "san francisco": 0.43605308, "san francisco earthquake": 0.47482844}}
+{"term": "san", "context": {"earthquake": 0.35877587, "fire": 0.34109955, "francisco": 0.45479639, "francisco earthquake": 0.40830112, "old": 0.51481309, "ruins": 0.34109955}}
+{"term": "san francisco", "context": {"earthquake": 0.59243572, "fire": 0.56965775, "ruins": 0.56965775}}
+{"term": "san francisco earthquake", "context": {"fire": 0.70710678, "ruins": 0.70710678}}
+{"term": "santa", "context": {}}
+{"term": "sculpture", "context": {}}
+{"term": "sea", "context": {}}
+{"term": "seat", "context": {}}
+{"term": "seated", "context": {"hat": 0.37659365, "man": 0.43364586, "man wearing": 0.43364586, "portrait": 0.34636946, "untitled": 0.25080197, "untitled portrait": 0.39468011, "wearing": 0.37872672}}
+{"term": "seated man", "context": {"hat": 0.47376048, "portrait": 0.44006107, "untitled": 0.33350508, "untitled portrait": 0.49392656, "wearing": 0.47613882}}
+{"term": "seated man wearing", "context": {"hat": 0.53705636, "portrait": 0.50064387, "untitled": 0.38550924, "untitled portrait": 0.55884597}}
+{"term": "sebastopol", "context": {}}
+{"term": "section", "context": {"blind": 1.0}}
+{"term": "seen", "context": {"garden": 0.26977458, "middle": 0.21173405, "middle shoin": 0.24947172, "middle shoin music": 0.27824342, "music": 0.23984653, "music room": 0.25463392, "new": 0.12831202, "new palace": 0.23102442, "opposite": 0.49825688, "palace": 0.21903378, "room": 0.21173405, "shoin": 0.24780548, "shoin music": 0.2657815, "shoin music room": 0.27824342}}
+{"term": "self", "context": {"portrait": 1.0}}
+{"term": "self portrait", "context": {}}
+{"term": "selma", "context": {}}
+{"term": "series", "context": {"adams": 0.09428631, "american": 0.14999649, "american prospects": 0.17921122, "analogue": 0.22915413, "animals": 0.0793254, "baseball": 0.07754624, "baseball photographer": 0.11919813, "baseball photographer trading": 0.1723439, "black": 0.17921122, "black panthers": 0.22915413, "bridge": 0.22915413, "california": 0.14999649, "camera": 0.11319029, "cantos": 0.0793254, "cards": 0.07754624, "castle": 0.12926831, "central": 0.22915413, "counties": 0.11319029, "curiosities": 0.10632296, "dead": 0.0793254, "dead animals": 0.08894666, "desert": 0.08894666, "desert cantos": 0.10005358, "falls": 0.22915413, "field": 0.14999649, "gems": 0.13888957, "gold": 0.22915413, "imperial": 0.1631332, "imperial gems": 0.1999394, "juneau": 0.11319029, "juneau counties": 0.12926831, "lake": 0.05317719, "life": 0.11319029, "nevada": 0.06324737, "panthers": 0.14999649, "photographer": 0.10249627, "photographer trading": 0.14097819, "photographer trading cards": 0.1723439, "pit": 0.08894666, "prospects": 0.12926831, "raftman": 0.11319029, "rock": 0.11319029, "space": 0.17921122, "space field": 0.22915413, "story": 0.11319029, "trading": 0.10249627, "trading cards": 0.11919813}}
+{"term": "series american", "context": {"lake": 0.62629356, "prospects": 0.77958731}}
+{"term": "series american prospects", "context": {"lake": 1.0}}
+{"term": "series analogue", "context": {}}
+{"term": "series black", "context": {"panthers": 1.0}}
+{"term": "series black panthers", "context": {}}
+{"term": "series curiosities", "context": {"adams": 0.41037188, "castle": 0.4692999, "counties": 0.44221608, "juneau": 0.44221608, "juneau counties": 0.4692999}}
+{"term": "series desert", "context": {"animals": 0.40719045, "cantos": 0.40719045, "dead": 0.40719045, "dead animals": 0.42238312, "nevada": 0.38180207, "pit": 0.42238312}}
+{"term": "series desert cantos", "context": {"animals": 0.4459048, "dead": 0.4459048, "dead animals": 0.46173547, "nevada": 0.41945027, "pit": 0.46173547}}
+{"term": "series imperial", "context": {"gems": 0.76174276, "rock": 0.64787959}}
+{"term": "series imperial gems", "context": {"rock": 1.0}}
+{"term": "series space", "context": {"field": 1.0}}
+{"term": "series space field", "context": {}}
+{"term": "settignano", "context": {"desiderio": 1.0}}
+{"term": "shadow", "context": {}}
+{"term": "shadows", "context": {}}
+{"term": "shoin", "context": {"middle": 0.26541849, "music": 0.24979876, "music room": 0.26541849, "new": 0.17730082, "new palace": 0.28579468, "new palace seen": 0.26541849, "palace": 0.27312911, "palace seen": 0.25476667, "room": 0.22010388, "seen": 0.26175392, "untitled": 0.10909847, "untitled variant": 0.44528862, "variant": 0.38274619}}
+{"term": "shoin music", "context": {"garden": 0.35054008, "middle": 0.33187775, "new": 0.229052, "new palace": 0.35565501, "new palace seen": 0.38475601, "palace": 0.34087538, "palace seen": 0.37232625, "room": 0.27899949, "seen": 0.32760151}}
+{"term": "shoin music room", "context": {"garden": 0.36466848, "middle": 0.34606899, "new": 0.2435895, "new palace": 0.36976618, "new palace seen": 0.39876919, "palace": 0.35503632, "palace seen": 0.38638128, "seen": 0.34180715}}
+{"term": "show", "context": {}}
+{"term": "side", "context": {}}
+{"term": "sir", "context": {"general": 1.0}}
+{"term": "site", "context": {"kazakhstan": 0.26353144, "kazakhstan nuclear": 0.30876046, "kazakhstan nuclear test": 0.35398948, "nuclear": 0.26353144, "nuclear test": 0.29156519, "opytnoe": 0.23144094, "opytnoe pole": 0.26353144, "opytnoe pole kazakhstan": 0.30876046, "pole": 0.25177863, "pole kazakhstan": 0.29156519, "pole kazakhstan nuclear": 0.35398948, "test": 0.25177863}}
+{"term": "sky", "context": {"bay": 0.55319405, "clear": 0.62285849, "provincetown": 0.55319405}}
+{"term": "small", "context": {}}
+{"term": "south", "context": {"lake": 0.56662248, "street": 0.54812186, "view": 0.61522467}}
+{"term": "southern", "context": {}}
+{"term": "space", "context": {"field": 0.9038017, "series": 0.4279515}}
+{"term": "space field", "context": {"series": 1.0}}
+{"term": "spain", "context": {}}
+{"term": "spectators", "context": {"day": 1.0}}
+{"term": "square", "context": {}}
+{"term": "stairs", "context": {}}
+{"term": "standing", "context": {"woman": 1.0}}
+{"term": "state", "context": {}}
+{"term": "steam", "context": {}}
+{"term": "stieglitz", "context": {"alfred": 1.0}}
+{"term": "stone", "context": {"path": 1.0}}
+{"term": "stone path", "context": {}}
+{"term": "store", "context": {"window": 1.0}}
+{"term": "store window", "context": {}}
+{"term": "story", "context": {"camera": 0.47706332, "life": 0.47706332, "raftman": 0.47706332, "series": 0.17712214, "wisonsin": 0.53465832}}
+{"term": "street", "context": {"east": 0.26958251, "lake": 0.22943536, "lake street": 0.39372677, "new": 0.13042465, "new york": 0.31756116, "south": 0.34116556, "street view": 0.4108511, "untitled": 0.11118959, "view": 0.30766531, "view south": 0.39372677, "york": 0.23361044}}
+{"term": "street view", "context": {"lake": 0.68309929, "street": 0.73032552}}
+{"term": "studio", "context": {}}
+{"term": "study", "context": {}}
+{"term": "suites", "context": {"hollywood": 1.0}}
+{"term": "taken", "context": {"crimea": 0.74768222, "general": 0.6640567}}
+{"term": "tennessee", "context": {"knoxville": 1.0}}
+{"term": "test", "context": {"kazakhstan": 0.29979236, "kazakhstan nuclear": 0.34755844, "nuclear": 0.29979236, "opytnoe": 0.26590179, "opytnoe pole": 0.29979236, "opytnoe pole kazakhstan": 0.34755844, "pole": 0.2873803, "pole kazakhstan": 0.32939862, "pole kazakhstan nuclear": 0.39532452, "site": 0.26590179}}
+{"term": "test site", "context": {"kazakhstan": 0.31189424, "kazakhstan nuclear": 0.35961286, "nuclear": 0.31189424, "opytnoe": 0.27803734, "opytnoe pole": 0.31189424, "opytnoe pole kazakhstan": 0.35961286, "pole": 0.2994945, "pole kazakhstan": 0.34147108, "pole kazakhstan nuclear": 0.40733147}}
+{"term": "thames", "context": {"kelmscott": 0.70710678, "manor": 0.70710678}}
+{"term": "theatre", "context": {}}
+{"term": "things", "context": {}}
+{"term": "thousands", "context": {"broke": 1.0}}
+{"term": "three", "context": {}}
+{"term": "threshold", "context": {}}
+{"term": "time", "context": {}}
+{"term": "tip", "context": {}}
+{"term": "tokyo", "context": {}}
+{"term": "top", "context": {}}
+{"term": "tower", "context": {}}
+{"term": "town", "context": {}}
+{"term": "trading", "context": {"baseball": 0.44938079, "baseball photographer": 0.54039912, "cards": 0.44938079, "photographer": 0.50390197, "series": 0.22397637}}
+{"term": "trading cards", "context": {"baseball": 0.504167, "baseball photographer": 0.59861137, "photographer": 0.56074042, "series": 0.27027807}}
+{"term": "tree", "context": {}}
+{"term": "two", "context": {"monuments": 0.46272829, "national": 0.36589448, "national parks": 0.50906705, "parks": 0.48356499, "portfolio": 0.39877235}}
+{"term": "under", "context": {}}
+{"term": "untitled", "context": {"ajas": 0.2906858, "bank": 0.16588758, "bank building": 0.18319047, "building": 0.18319047, "distortion": 0.2906858, "edward": 0.2906858, "first": 0.16588758, "first national": 0.18319047, "first national bank": 0.23693813, "hat": 0.1294428, "holding": 0.16588758, "man": 0.15709991, "man wearing": 0.17123739, "middle": 0.08069955, "national": 0.08604936, "national bank": 0.20549776, "national bank building": 0.23693813, "new": 0.01956139, "plaza": 0.2906858, "portrait": 0.18319047, "room": 0.08069955, "seated": 0.14358029, "seated man": 0.17123739, "seated man wearing": 0.18319047, "shoin": 0.07569514, "street": 0.0917958, "variant": 0.22498506, "wearing": 0.13979703, "woman": 0.17698384}}
+{"term": "untitled distortion", "context": {}}
+{"term": "untitled portrait", "context": {"hat": 0.31681851, "holding": 0.34328793, "man": 0.33113633, "man wearing": 0.35068565, "seated": 0.3124414, "seated man": 0.35068565, "seated man wearing": 0.36721437, "wearing": 0.3072099, "woman": 0.31515608}}
+{"term": "untitled variant", "context": {"room": 0.67482858, "shoin": 0.73797452}}
+{"term": "utah", "context": {}}
+{"term": "valencia", "context": {}}
+{"term": "valley", "context": {"california": 0.53744543, "death": 0.64984985, "monument": 0.53744543}}
+{"term": "van", "context": {}}
+{"term": "variant", "context": {"room": 0.56626731, "shoin": 0.62887043, "untitled": 0.53278826}}
+{"term": "veere", "context": {}}
+{"term": "versailles", "context": {"par": 1.0}}
+{"term": "view", "context": {"columbus": 0.30887426, "columbus drive": 0.36938638, "drive": 0.30188648, "east": 0.2893937, "lake": 0.25207761, "lake street": 0.36938638, "north": 0.4298985, "south": 0.35592894, "street": 0.28596971}}
+{"term": "view north", "context": {}}
+{"term": "view south", "context": {"lake": 0.71722359, "street": 0.69684312}}
+{"term": "virginia", "context": {"west": 1.0}}
+{"term": "visits", "context": {"public": 1.0}}
+{"term": "walking", "context": {}}
+{"term": "wall", "context": {}}
+{"term": "war", "context": {"anti": 0.73970792, "demonstrators": 0.67292807}}
+{"term": "war demonstrators", "context": {"anti": 1.0}}
+{"term": "washington", "context": {}}
+{"term": "water", "context": {"near": 1.0}}
+{"term": "way", "context": {}}
+{"term": "wearing", "context": {"hat": 0.34318066, "holding": 0.43837209, "man": 0.3599568, "portrait": 0.31514614, "seated": 0.35128892, "seated man": 0.39609958, "untitled": 0.22650227, "untitled portrait": 0.3599568}}
+{"term": "webster", "context": {"county": 0.43225255, "county nebraska": 0.69892627, "nebraska": 0.56978926}}
+{"term": "webster county", "context": {"nebraska": 1.0}}
+{"term": "webster county nebraska", "context": {}}
+{"term": "wegman", "context": {"milwaukee": 1.0}}
+{"term": "west", "context": {"looking": 0.70710678, "virginia": 0.70710678}}
+{"term": "west virginia", "context": {}}
+{"term": "wheel", "context": {}}
+{"term": "window", "context": {"store": 1.0}}
+{"term": "windows", "context": {}}
+{"term": "winter", "context": {}}
+{"term": "wisconsin", "context": {"near": 1.0}}
+{"term": "wisonsin", "context": {"life": 0.57735027, "raftman": 0.57735027, "story": 0.57735027}}
+{"term": "woman", "context": {"chicago": 0.52275255, "femme": 0.52275255, "portrait": 0.24201594, "standing": 0.52275255, "untitled": 0.21389248, "untitled portrait": 0.27544073}}
+{"term": "women", "context": {}}
+{"term": "year", "context": {"new": 1.0}}
+{"term": "york", "context": {"city": 0.66054101, "new": 0.61605603, "street": 0.4291393}}
+{"term": "york city", "context": {"new": 1.0}}
+{"term": "yosemite", "context": {}}
+{"term": "young", "context": {}}
+{"term": "yvonne", "context": {}}

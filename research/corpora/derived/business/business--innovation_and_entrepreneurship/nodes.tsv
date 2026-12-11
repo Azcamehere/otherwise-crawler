@@ -1,0 +1,631 @@
+term	document_frequency	balanced_rate
+abatement	2	0.00400000
+academic	14	0.02800000
+academic science	3	0.00600000
+academic science driving	2	0.00400000
+access	4	0.00800000
+accounting	6	0.01200000
+across	6	0.01200000
+activity	2	0.00400000
+adjustment	2	0.00400000
+adoption	7	0.01400000
+advanced	4	0.00800000
+advanced technology	3	0.00600000
+advanced technology program	3	0.00600000
+advantage	2	0.00400000
+advertising	2	0.00400000
+after	2	0.00400000
+age	5	0.01000000
+agglomeration	3	0.00600000
+aggregation	2	0.00400000
+agricultural	3	0.00600000
+allocation	3	0.00600000
+american	4	0.00800000
+among	3	0.00600000
+analysis	14	0.02800000
+analyzing	2	0.00400000
+application	12	0.02400000
+approach	4	0.00800000
+approaches	3	0.00600000
+appropriability	4	0.00800000
+artificial	7	0.01400000
+artificial intelligence	6	0.01200000
+assessing	2	0.00400000
+assets	3	0.00600000
+auto	2	0.00400000
+automobile	3	0.00600000
+automobile industry	2	0.00400000
+banking	2	0.00400000
+based	5	0.01000000
+basic	2	0.00400000
+behavior	4	0.00800000
+bell	3	0.00600000
+bell system	3	0.00600000
+best	3	0.00600000
+better	2	0.00400000
+between	6	0.01200000
+beyond	2	0.00400000
+biotechnology	7	0.01400000
+biotechnology enterprises	3	0.00600000
+black	3	0.00600000
+boundaries	2	0.00400000
+breakthrough	3	0.00600000
+burden	2	0.00400000
+business	3	0.00600000
+buyouts	2	0.00400000
+canada	3	0.00600000
+canadian	5	0.01000000
+canadian life	2	0.00400000
+canadian life insurance	2	0.00400000
+capacity	5	0.01000000
+capacity utilization	4	0.00800000
+capital	32	0.06400000
+capital utilization	3	0.00600000
+case	3	0.00600000
+century	3	0.00600000
+ceo	2	0.00400000
+challenges	2	0.00400000
+change	15	0.03000000
+changing	2	0.00400000
+characteristics	2	0.00400000
+chinese	2	0.00400000
+choice	2	0.00400000
+choosing	2	0.00400000
+citations	8	0.01600000
+clinical	2	0.00400000
+clusters	4	0.00800000
+collaboration	5	0.01000000
+collaborations	2	0.00400000
+collaborative	2	0.00400000
+commercial	3	0.00600000
+commercialization	4	0.00800000
+comparative	3	0.00600000
+comparing	3	0.00600000
+comparison	6	0.01200000
+comparisons	2	0.00400000
+competition	10	0.02000000
+complementarities	2	0.00400000
+computer	6	0.01200000
+computers	4	0.00800000
+conditions	3	0.00600000
+consequences	3	0.00600000
+constraints	2	0.00400000
+consumer	2	0.00400000
+consumption	2	0.00400000
+contracts	3	0.00600000
+contribution	5	0.01000000
+contributions	2	0.00400000
+convergence	3	0.00600000
+corporate	5	0.01000000
+cost	7	0.01400000
+costs	7	0.01400000
+countries	9	0.01800000
+country	2	0.00400000
+covid	2	0.00400000
+cpi	3	0.00600000
+creation	2	0.00400000
+creative	2	0.00400000
+creative destruction	2	0.00400000
+credit	2	0.00400000
+cross	3	0.00600000
+crowd	2	0.00400000
+crowdfunding	2	0.00400000
+crowds	2	0.00400000
+cycle	3	0.00600000
+data	25	0.05000000
+data evidence	2	0.00400000
+database	2	0.00400000
+death	3	0.00600000
+decision	3	0.00600000
+decline	2	0.00400000
+declining	2	0.00400000
+decomposition	2	0.00400000
+deflators	2	0.00400000
+demand	13	0.02600000
+demand models	2	0.00400000
+depreciation	4	0.00800000
+depreciation rate	2	0.00400000
+design	4	0.00800000
+destruction	2	0.00400000
+detailed	2	0.00400000
+determinants	6	0.01200000
+developing	3	0.00600000
+developing countries	2	0.00400000
+development	10	0.02000000
+differentiation	2	0.00400000
+diffusion	5	0.01000000
+digital	6	0.01200000
+direction	2	0.00400000
+disclosure	5	0.01000000
+dispersion	2	0.00400000
+distribution	7	0.01400000
+doing	3	0.00600000
+drive	2	0.00400000
+driven	2	0.00400000
+driving	3	0.00600000
+drugs	2	0.00400000
+durable	2	0.00400000
+during	2	0.00400000
+dynamic	11	0.02200000
+dynamic factor	2	0.00400000
+dynamic factor demand	2	0.00400000
+dynamics	5	0.01000000
+early	4	0.00800000
+econometric	6	0.01200000
+economic	14	0.02800000
+economic growth	3	0.00600000
+economic performance	2	0.00400000
+economics	3	0.00600000
+economies	3	0.00600000
+economy	4	0.00800000
+education	2	0.00400000
+effect	3	0.00600000
+effective	2	0.00400000
+effects	18	0.03600000
+efficiency	3	0.00600000
+effort	2	0.00400000
+elasticities	2	0.00400000
+embodied	2	0.00400000
+empirical	15	0.03000000
+empirical analysis	2	0.00400000
+empirical application	2	0.00400000
+empirical evidence	3	0.00600000
+employee	6	0.01200000
+employee spinoffs	2	0.00400000
+endogenous	5	0.01000000
+energy	3	0.00600000
+engineers	2	0.00400000
+enhancing	2	0.00400000
+enough	2	0.00400000
+enterprises	4	0.00800000
+entrepreneurial	5	0.01000000
+entrepreneurial strategy	2	0.00400000
+entrepreneurs	4	0.00800000
+entrepreneurship	14	0.02800000
+entrepreneurship evidence	3	0.00600000
+entry	7	0.01400000
+equipment	2	0.00400000
+errors	2	0.00400000
+estimates	7	0.01400000
+estimating	7	0.01400000
+estimation	5	0.01000000
+ethnic	2	0.00400000
+ethnic inventors	2	0.00400000
+european	6	0.01200000
+european countries	3	0.00600000
+evaluating	2	0.00400000
+evaluation	2	0.00400000
+evidence	49	0.09800000
+evolution	6	0.01200000
+examination	3	0.00600000
+exit	4	0.00800000
+expectations	3	0.00600000
+expenditure	2	0.00400000
+experiment	3	0.00600000
+experimental	2	0.00400000
+experimental evidence	2	0.00400000
+experimentation	3	0.00600000
+exploration	7	0.01400000
+exploratory	2	0.00400000
+exploring	5	0.01000000
+externalities	2	0.00400000
+factor	9	0.01800000
+factor demand	3	0.00600000
+factor demand models	2	0.00400000
+factor productivity	3	0.00600000
+facts	2	0.00400000
+failure	2	0.00400000
+federal	3	0.00600000
+field	2	0.00400000
+financial	3	0.00600000
+financing	2	0.00400000
+financing constraints	2	0.00400000
+firm	36	0.07200000
+firm entry	3	0.00600000
+firm growth	2	0.00400000
+firm innovation	2	0.00400000
+firm level	12	0.02400000
+firm size	2	0.00400000
+firms	24	0.04800000
+flow	2	0.00400000
+flows	3	0.00600000
+formation	2	0.00400000
+framework	3	0.00600000
+france	4	0.00800000
+french	12	0.02400000
+french manufacturing	5	0.01000000
+function	2	0.00400000
+functions	3	0.00600000
+funding	7	0.01400000
+funds	2	0.00400000
+game	2	0.00400000
+gap	3	0.00600000
+gdp	2	0.00400000
+general	4	0.00800000
+general purpose	2	0.00400000
+general purpose technologies	2	0.00400000
+geographic	4	0.00800000
+geography	3	0.00600000
+german	3	0.00600000
+germany	2	0.00400000
+global	3	0.00600000
+goods	4	0.00800000
+government	4	0.00800000
+grant	2	0.00400000
+great	2	0.00400000
+growing	3	0.00600000
+growth	39	0.07800000
+growth accounting	2	0.00400000
+growth entrepreneurship	2	0.00400000
+hedonic	4	0.00800000
+hedonic price	3	0.00600000
+hedonic price indexes	3	0.00600000
+high	10	0.02000000
+high growth	2	0.00400000
+high growth entrepreneurship	2	0.00400000
+high tech	6	0.01200000
+household	2	0.00400000
+human	5	0.01000000
+human capital	4	0.00800000
+ict	2	0.00400000
+ideas	2	0.00400000
+impact	21	0.04200000
+impacts	2	0.00400000
+implications	3	0.00600000
+implicit	2	0.00400000
+importance	3	0.00600000
+incentive	2	0.00400000
+incentives	4	0.00800000
+income	2	0.00400000
+increase	3	0.00600000
+index	3	0.00600000
+indexes	9	0.01800000
+india	2	0.00400000
+indicators	4	0.00800000
+industrial	12	0.02400000
+industrial innovation	2	0.00400000
+industrial research	3	0.00600000
+industries	14	0.02800000
+industry	24	0.04800000
+inequality	3	0.00600000
+influence	3	0.00600000
+information	10	0.02000000
+information technology	4	0.00800000
+infrastructure	5	0.01000000
+initial	2	0.00400000
+innovate	2	0.00400000
+innovation	53	0.10600000
+innovation evidence	4	0.00800000
+innovations	5	0.01000000
+inside	3	0.00600000
+institutional	3	0.00600000
+institutions	2	0.00400000
+insurance	2	0.00400000
+intellectual	8	0.01600000
+intellectual capital	2	0.00400000
+intellectual property	4	0.00800000
+intellectual property rights	2	0.00400000
+intelligence	7	0.01400000
+intensity	7	0.01400000
+interaction	2	0.00400000
+international	6	0.01200000
+international knowledge	2	0.00400000
+internet	5	0.01000000
+internet access	3	0.00600000
+interpretation	2	0.00400000
+into	2	0.00400000
+introduction	2	0.00400000
+invention	4	0.00800000
+inventions	5	0.01000000
+inventive	2	0.00400000
+inventive activity	2	0.00400000
+inventor	2	0.00400000
+inventors	3	0.00600000
+investment	12	0.02400000
+investments	2	0.00400000
+italian	2	0.00400000
+japan	5	0.01000000
+japanese	10	0.02000000
+japanese firms	2	0.00400000
+joint	4	0.00800000
+joint ventures	3	0.00600000
+judgment	2	0.00400000
+knowledge	22	0.04400000
+knowledge flows	2	0.00400000
+knowledge management	2	0.00400000
+knowledge spillovers	4	0.00800000
+korean	2	0.00400000
+labor	7	0.01400000
+labor market	3	0.00600000
+laboratory	2	0.00400000
+lags	2	0.00400000
+large	4	0.00800000
+law	2	0.00400000
+learning	8	0.01600000
+lessons	2	0.00400000
+level	21	0.04200000
+level data	2	0.00400000
+level productivity	3	0.00600000
+levels	2	0.00400000
+licensing	7	0.01400000
+life	8	0.01600000
+life cycle	3	0.00600000
+life insurance	2	0.00400000
+local	2	0.00400000
+localization	3	0.00600000
+long	4	0.00800000
+long run	3	0.00600000
+low	2	0.00400000
+mainframe	3	0.00600000
+mainframe computers	2	0.00400000
+making	2	0.00400000
+management	5	0.01000000
+management practices	2	0.00400000
+managing	2	0.00400000
+manufacturing	29	0.05800000
+manufacturing firms	6	0.01200000
+manufacturing industries	6	0.01200000
+manufacturing sectors	2	0.00400000
+margins	3	0.00600000
+market	22	0.04400000
+market regulations	3	0.00600000
+market value	3	0.00600000
+markets	5	0.01000000
+markup	2	0.00400000
+markup behavior	2	0.00400000
+matter	2	0.00400000
+measurement	14	0.02800000
+measures	4	0.00800000
+measuring	12	0.02400000
+media	2	0.00400000
+methods	3	0.00600000
+micro	4	0.00800000
+micro evidence	3	0.00600000
+missing	2	0.00400000
+missing data	2	0.00400000
+model	9	0.01800000
+modeling	3	0.00600000
+models	7	0.01400000
+models theory	2	0.00400000
+monopoly	2	0.00400000
+moore	2	0.00400000
+more	4	0.00800000
+movement	2	0.00400000
+multi	2	0.00400000
+multi product	2	0.00400000
+multi product firms	2	0.00400000
+multiple	3	0.00600000
+multiple indicators	2	0.00400000
+nanobank	2	0.00400000
+national	3	0.00600000
+nature	2	0.00400000
+network	4	0.00800000
+network externalities	2	0.00400000
+networks	2	0.00400000
+new	11	0.02200000
+new evidence	2	0.00400000
+news	2	0.00400000
+nowcasting	2	0.00400000
+number	2	0.00400000
+obsolescence	2	0.00400000
+oecd	2	0.00400000
+oecd countries	2	0.00400000
+oil	2	0.00400000
+open	2	0.00400000
+operating	2	0.00400000
+operating systems	2	0.00400000
+opportunity	5	0.01000000
+optimal	3	0.00600000
+organization	3	0.00600000
+organizational	6	0.01200000
+organizational change	2	0.00400000
+other	2	0.00400000
+out	3	0.00600000
+outcomes	2	0.00400000
+output	9	0.01800000
+output deflators	2	0.00400000
+outsourcing	2	0.00400000
+over	2	0.00400000
+panel	7	0.01400000
+panel data	5	0.01000000
+panel data evidence	2	0.00400000
+patent	32	0.06400000
+patent citations	6	0.01200000
+patent data	2	0.00400000
+patent protection	4	0.00800000
+patent renewal	2	0.00400000
+patenting	9	0.01800000
+patents	19	0.03800000
+patterns	2	0.00400000
+performance	12	0.02400000
+personal	2	0.00400000
+pharmaceutical	6	0.01200000
+pharmaceutical preparations	2	0.00400000
+physical	4	0.00800000
+pink	2	0.00400000
+plant	5	0.01000000
+plant level	3	0.00600000
+plant level productivity	2	0.00400000
+platforms	2	0.00400000
+policy	4	0.00800000
+pollution	2	0.00400000
+pollution abatement	2	0.00400000
+poor	2	0.00400000
+post	2	0.00400000
+practices	4	0.00800000
+prediction	3	0.00600000
+preparations	2	0.00400000
+price	17	0.03400000
+price cost	2	0.00400000
+price elasticities	2	0.00400000
+price index	2	0.00400000
+price indexes	7	0.01400000
+prices	9	0.01800000
+pricing	2	0.00400000
+private	6	0.01200000
+problems	2	0.00400000
+process	2	0.00400000
+producer	2	0.00400000
+producer price	2	0.00400000
+product	13	0.02600000
+product differentiation	2	0.00400000
+product firms	2	0.00400000
+product market	2	0.00400000
+product market regulations	2	0.00400000
+production	18	0.03600000
+production functions	2	0.00400000
+production structure	2	0.00400000
+productive	2	0.00400000
+productivity	82	0.16400000
+productivity growth	17	0.03400000
+productivity measurement	5	0.01000000
+productivity slowdown	2	0.00400000
+products	4	0.00800000
+professional	2	0.00400000
+program	6	0.01200000
+promotion	2	0.00400000
+property	4	0.00800000
+property rights	2	0.00400000
+protection	5	0.01000000
+provision	2	0.00400000
+public	10	0.02000000
+public private	3	0.00600000
+public research	2	0.00400000
+publication	2	0.00400000
+purpose	2	0.00400000
+purpose technologies	2	0.00400000
+quality	14	0.02800000
+quasi	2	0.00400000
+rate	7	0.01400000
+rates	4	0.00800000
+real	3	0.00600000
+recent	2	0.00400000
+reform	3	0.00600000
+regulation	4	0.00800000
+regulations	4	0.00800000
+related	3	0.00600000
+renewal	2	0.00400000
+rent	2	0.00400000
+research	39	0.07800000
+resources	2	0.00400000
+restructuring	2	0.00400000
+results	5	0.01000000
+retirement	2	0.00400000
+return	6	0.01200000
+returns	2	0.00400000
+review	2	0.00400000
+revisited	2	0.00400000
+revisiting	2	0.00400000
+revolution	3	0.00600000
+rights	3	0.00600000
+risk	6	0.01200000
+role	12	0.02400000
+run	3	0.00600000
+saving	2	0.00400000
+sbir	2	0.00400000
+sbir program	2	0.00400000
+scale	5	0.01000000
+science	14	0.02800000
+science driving	2	0.00400000
+scientific	13	0.02600000
+scientific knowledge	4	0.00800000
+scientific research	3	0.00600000
+scientists	5	0.01000000
+scope	2	0.00400000
+search	2	0.00400000
+sector	5	0.01000000
+sectors	5	0.01000000
+selection	3	0.00600000
+series	2	0.00400000
+service	4	0.00800000
+services	3	0.00600000
+sharing	4	0.00800000
+short	2	0.00400000
+size	4	0.00800000
+skilled	2	0.00400000
+slowdown	2	0.00400000
+small	2	0.00400000
+social	7	0.01400000
+social networks	2	0.00400000
+software	3	0.00600000
+some	5	0.01000000
+source	2	0.00400000
+sourcing	2	0.00400000
+specific	2	0.00400000
+spillovers	21	0.04200000
+spinoffs	2	0.00400000
+star	4	0.00800000
+star scientists	3	0.00600000
+stars	2	0.00400000
+startup	4	0.00800000
+startup performance	2	0.00400000
+startups	2	0.00400000
+states	6	0.01200000
+stock	3	0.00600000
+strategy	2	0.00400000
+structure	11	0.02200000
+studies	2	0.00400000
+study	9	0.01800000
+success	2	0.00400000
+surge	2	0.00400000
+survey	5	0.01000000
+system	7	0.01400000
+systems	2	0.00400000
+taiwan	2	0.00400000
+tax	2	0.00400000
+teams	2	0.00400000
+tech	6	0.01200000
+technical	8	0.01600000
+technical change	6	0.01200000
+technological	9	0.01800000
+technological change	2	0.00400000
+technological opportunity	4	0.00800000
+technologies	2	0.00400000
+technology	24	0.04800000
+technology adoption	2	0.00400000
+technology program	3	0.00600000
+testing	3	0.00600000
+tfp	2	0.00400000
+theory	11	0.02200000
+there	2	0.00400000
+through	2	0.00400000
+time	8	0.01600000
+time series	2	0.00400000
+timing	2	0.00400000
+total	3	0.00600000
+total factor	2	0.00400000
+total factor productivity	2	0.00400000
+trade	2	0.00400000
+transformation	3	0.00600000
+transition	2	0.00400000
+trends	2	0.00400000
+twentieth	2	0.00400000
+twentieth century	2	0.00400000
+under	4	0.00800000
+united	6	0.01200000
+united states	6	0.01200000
+universities	7	0.01400000
+university	13	0.02600000
+university industry	2	0.00400000
+university patenting	2	0.00400000
+unobserved	2	0.00400000
+upstream	3	0.00600000
+use	4	0.00800000
+using	10	0.02000000
+using patent	2	0.00400000
+utility	2	0.00400000
+utilization	8	0.01600000
+valuation	4	0.00800000
+value	11	0.02200000
+values	2	0.00400000
+venture	3	0.00600000
+ventures	3	0.00600000
+versus	2	0.00400000
+vintage	2	0.00400000
+wealth	2	0.00400000
+welfare	7	0.01400000
+welfare effects	2	0.00400000
+why	6	0.01200000
+within	2	0.00400000
+work	3	0.00600000
+years	2	0.00400000

@@ -1,0 +1,31 @@
+{
+  "documents": 2059,
+  "fields": [
+    {
+      "field": "science--computer_science",
+      "documents": 983,
+      "nodes": 1532,
+      "edges": 2339,
+      "nonempty_vectors": 807
+    },
+    {
+      "field": "science--physics",
+      "documents": 1057,
+      "nodes": 1676,
+      "edges": 2318,
+      "nonempty_vectors": 958
+    },
+    {
+      "field": "science--statistics",
+      "documents": 19,
+      "nodes": 14,
+      "edges": 1,
+      "nonempty_vectors": 2
+    }
+  ],
+  "min_df": 2,
+  "window": 8,
+  "record_kind": "title",
+  "method": "connector-side local-context count; ID deduplication; equal subfield rates; sparse PPMI",
+  "source_revision": "39eb48d769389c8b421290adf70ce50b8961106b"
+}

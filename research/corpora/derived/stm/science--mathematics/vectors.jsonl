@@ -1,0 +1,1686 @@
+{"term": "1id", "context": {}}
+{"term": "1xi", "context": {}}
+{"term": "2t2", "context": {}}
+{"term": "2t2k", "context": {}}
+{"term": "abelian", "context": {"category": 0.58858387, "group": 0.3405791, "groups": 0.62115839, "let": 0.28007712, "there": 0.27072859}}
+{"term": "abelian group", "context": {"let": 1.0}}
+{"term": "abelian groups", "context": {}}
+{"term": "able", "context": {}}
+{"term": "about", "context": {"facts": 0.58909611, "information": 0.58909611, "more": 0.28386248, "sets": 0.27490474, "theorem": 0.17170378, "values": 0.34684124}}
+{"term": "above", "context": {"bound": 0.17196384, "bounded": 0.13801553, "case": 0.04183094, "condition": 0.08081254, "defined": 0.07853928, "discussion": 0.30108718, "equation": 0.31159893, "equivalent": 0.1512553, "following": 0.0731671, "follows": 0.09394233, "given": 0.08877214, "holds": 0.10238403, "holds true": 0.35886562, "ideal": 0.13669138, "ideals": 0.12253216, "left": 0.18138451, "lemma": 0.07351238, "more": 0.13582269, "non": 0.08748547, "non trivial": 0.35886562, "now": 0.12769506, "obtain": 0.13801553, "only": 0.04150544, "polynomial": 0.09074884, "remark": 0.20184907, "result": 0.10238403, "results": 0.1894163, "rings": 0.16770049, "sets": 0.10081635, "there": 0.0256426, "trivial": 0.24261642, "true": 0.22146652, "using": 0.10817345, "way": 0.21706554}}
+{"term": "absolute", "context": {"relative": 1.0}}
+{"term": "abstract", "context": {"group": 0.5174672, "theory": 0.85570304}}
+{"term": "abstract theory", "context": {}}
+{"term": "according", "context": {}}
+{"term": "account", "context": {"into": 0.45270566, "taking": 0.55417989, "taking into": 0.69852862}}
+{"term": "achieve", "context": {}}
+{"term": "achieved", "context": {}}
+{"term": "acknowledgments", "context": {}}
+{"term": "act", "context": {}}
+{"term": "acting", "context": {"group": 1.0}}
+{"term": "action", "context": {"algebra": 0.23197217, "consider": 0.16529204, "consisting": 0.4009358, "extended": 0.25851868, "following": 0.12212266, "follows": 0.11541431, "formula": 0.22531182, "group": 0.16292354, "indeed": 0.2547149, "induces": 0.30868069, "invariant": 0.19676302, "invariant under": 0.4009358, "moreover": 0.23557024, "operators": 0.2547149, "representation": 0.27637111, "under": 0.17134603}}
+{"term": "actions", "context": {}}
+{"term": "acts", "context": {"since": 1.0}}
+{"term": "actually", "context": {"result": 0.76224973, "some": 0.64728305}}
+{"term": "adapted", "context": {"proof": 1.0}}
+{"term": "add", "context": {}}
+{"term": "adding", "context": {"order": 0.33672245, "order terms": 0.78276395, "terms": 0.52335321}}
+{"term": "addition", "context": {"following": 1.0}}
+{"term": "additional", "context": {"some": 1.0}}
+{"term": "additionally", "context": {}}
+{"term": "adic", "context": {"valuation": 1.0}}
+{"term": "adic valuation", "context": {}}
+{"term": "admissible", "context": {}}
+{"term": "admits", "context": {}}
+{"term": "adopted", "context": {}}
+{"term": "affine", "context": {"group": 0.46356164, "preserve": 0.88606467}}
+{"term": "after", "context": {"see": 1.0}}
+{"term": "again", "context": {"each": 0.3506584, "equivalent": 0.46278895, "exists": 0.37466772, "lemma": 0.26960041, "one": 0.24132781, "second": 0.43609263, "there": 0.23253527, "using": 0.38381799}}
+{"term": "against", "context": {}}
+{"term": "agree", "context": {"definitions": 1.0}}
+{"term": "aim", "context": {}}
+{"term": "algebra", "context": {"action": 0.24334918, "any": 0.10110738, "central": 0.36646852, "commuting": 0.36646852, "define": 0.22129891, "division": 0.36646852, "elements": 0.13901485, "get": 0.28977239, "let": 0.10778716, "matrix": 0.24435368, "number": 0.15392485, "operators": 0.26146613, "order": 0.08421572, "prime": 0.17290904, "quotient": 0.24435368, "ring": 0.17182666, "some": 0.13199588, "unique": 0.26146613}}
+{"term": "algebraic", "context": {"between": 0.25867165, "coefficients": 0.39423493, "corollary": 0.34497228, "field": 0.2465913, "integers": 0.29885911, "let": 0.13885026, "number": 0.22671919, "number field": 0.38706507, "possibly": 0.4107705, "prove": 0.24057393, "ring": 0.24784937}}
+{"term": "algebraic integers", "context": {"corollary": 0.46840902, "field": 0.34784245, "let": 0.21580504, "number": 0.32348904, "number field": 0.51999403, "prove": 0.34046811, "ring": 0.34938421}}
+{"term": "algebras", "context": {"commutative": 0.65735767, "ideals": 0.58977616, "section": 0.46908951}}
+{"term": "all", "context": {"almost": 0.19783657, "any": 0.01557513, "associated": 0.17405858, "assumption": 0.13340985, "between": 0.06581242, "bounded": 0.04855712, "case": 0.01957435, "clear": 0.2384853, "coincide": 0.12436988, "components": 0.17405858, "constant": 0.10646116, "defined": 0.02118632, "denote": 0.06790707, "derived": 0.19783657, "dimension": 0.00848617, "each": 0.00733625, "element": 0.04817508, "elements": 0.03054763, "empty": 0.1165391, "equal": 0.16501861, "equals": 0.2384853, "equivalent": 0.08372114, "equivalently": 0.1887966, "exists": 0.05924914, "fields": 0.10963186, "first": 0.03968165, "following": 0.01656632, "follows": 0.0275255, "forms": 0.18096582, "function": 0.01976171, "functions": 0.03616517, "generated": 0.12032388, "get": 0.13340985, "given": 0.00620845, "groups": 0.13340985, "hand": 0.10963186, "hence": 0.05994316, "holds": 0.07164921, "implies": 0.07302913, "integer": 0.03255519, "integers": 0.07063517, "integral": 0.01524842, "intersection": 0.1622905, "into": 0.07775223, "left": 0.08585388, "max": 0.13340985, "maximal": 0.05090319, "moreover": 0.09276111, "needed": 0.2384853, "non": 0.02887992, "note": 0.07967514, "number": 0.01929442, "obtain": 0.04855712, "obtained": 0.07063517, "only": 0.01929442, "other": 0.04203444, "otherwise": 0.13340985, "over": 0.03805707, "particular": 0.05211238, "plane": 0.13340985, "polynomial": 0.00790839, "positive": 0.06050435, "prime": 0.03524163, "properties": 0.08806711, "property": 0.11184509, "proposition": 0.00036579, "prove": 0.0291546, "results": 0.09276111, "ring": 0.03433241, "same": 0.01723654, "satisfies": 0.12436988, "satisfy": 0.17405858, "set": 0.01710188, "sets": 0.01656632, "show": 0.03226415, "since": 0.01656632, "some": 0.00087353, "space": 0.04001204, "subsets": 0.19783657, "suppose": 0.09786378, "taken": 0.19783657, "there": 0.00565258, "there exists": 0.05633317, "three": 0.1887966, "thus": 0.03388303, "type": 0.08806711, "valid": 0.17405858, "vanishes": 0.13340985, "while": 0.13023914}}
+{"term": "all elements", "context": {}}
+{"term": "all other", "context": {}}
+{"term": "all three", "context": {}}
+{"term": "allow", "context": {"more": 0.65948658, "terms": 0.75171634}}
+{"term": "allowed", "context": {}}
+{"term": "allows", "context": {"conclusions": 1.0}}
+{"term": "almost", "context": {"all": 0.60256236, "every": 0.7980718}}
+{"term": "almost all", "context": {}}
+{"term": "along", "context": {"any": 0.23875966, "case": 0.22363982, "extension": 0.47439519, "lines": 0.67730678, "one": 0.2073387, "second": 0.31981699, "section": 0.25280732}}
+{"term": "already", "context": {"checked": 0.65549301, "fact": 0.37504377, "know": 0.65549301}}
+{"term": "already know", "context": {}}
+{"term": "alternative", "context": {}}
+{"term": "alternatively", "context": {}}
+{"term": "although", "context": {}}
+{"term": "always", "context": {"hence": 0.43894, "integer": 0.46697927, "over": 0.39266288, "take": 0.58922001, "there": 0.29647542}}
+{"term": "among", "context": {}}
+{"term": "analogous", "context": {"case": 0.33889589, "hold": 0.86672974, "one": 0.36596329}}
+{"term": "analogously", "context": {"defined": 0.63286696, "maximal": 0.77426056}}
+{"term": "analogue", "context": {}}
+{"term": "analysis", "context": {"one": 0.35273516, "section": 0.40803651, "standard": 0.84207132}}
+{"term": "analytic", "context": {"real": 1.0}}
+{"term": "another", "context": {"let": 0.30320074, "representation": 0.63288834, "ring": 0.45192923, "write": 0.55071011}}
+{"term": "answer", "context": {"question": 1.0}}
+{"term": "anti", "context": {}}
+{"term": "any", "context": {"algebra": 0.10062891, "all": 0.01845351, "along": 0.17000815, "bounded": 0.10835703, "coefficients": 0.21493675, "commutative": 0.0988241, "contained": 0.14878979, "defined": 0.04775562, "dimension": 0.06088071, "dimensional": 0.14522586, "each": 0.03134598, "element": 0.07973208, "elements": 0.03067465, "empty": 0.1607302, "exist": 0.1607302, "exists": 0.09285269, "extended": 0.15651791, "extends": 0.22887964, "field": 0.09044269, "fixed": 0.18071877, "follows": 0.03527776, "function": 0.01789543, "given": 0.07817063, "group": 0.00854802, "holds": 0.07205147, "ideal": 0.10700784, "infinite": 0.22887964, "integer": 0.06122553, "integers": 0.10634294, "integral": 0.04072037, "invariant": 0.09204004, "large": 0.15254646, "lemma": 0.01446131, "let": 0.01958332, "local": 0.18071877, "moreover": 0.13255789, "non": 0.05687105, "nonzero": 0.30521282, "now": 0.06966901, "number": 0.04551409, "over": 0.04775562, "particular": 0.08439701, "point": 0.15651791, "polynomial": 0.03202385, "positive": 0.07883553, "possibly": 0.20070734, "prime": 0.06440844, "prove": 0.10535737, "real": 0.12972152, "same": 0.0430759, "section": 0.00294917, "see": 0.03769896, "set": 0.04291635, "sets": 0.04228181, "smooth": 0.1889025, "space": 0.11822133, "subset": 0.11403214, "surjective": 0.30521282, "take": 0.12972152, "there": 0.02935116, "there exist": 0.25705195, "there exists": 0.10938641, "under": 0.06550266, "zero": 0.04228181}}
+{"term": "any element", "context": {}}
+{"term": "any fixed", "context": {}}
+{"term": "any ideal", "context": {}}
+{"term": "any integral", "context": {"over": 1.0}}
+{"term": "any nonzero", "context": {}}
+{"term": "any number", "context": {}}
+{"term": "any point", "context": {}}
+{"term": "any positive", "context": {}}
+{"term": "any possibly", "context": {}}
+{"term": "any set", "context": {}}
+{"term": "any space", "context": {"dimension": 0.61440074, "dimensional": 0.78899413}}
+{"term": "any subset", "context": {}}
+{"term": "anything", "context": {}}
+{"term": "aok", "context": {}}
+{"term": "appealing", "context": {}}
+{"term": "appear", "context": {}}
+{"term": "appearing", "context": {}}
+{"term": "appears", "context": {}}
+{"term": "appendix", "context": {"see": 1.0}}
+{"term": "applicable", "context": {}}
+{"term": "application", "context": {"theorem": 1.0}}
+{"term": "applications", "context": {}}
+{"term": "applied", "context": {"follows": 0.65041358, "lemma": 0.59651987, "there": 0.4702406}}
+{"term": "applies", "context": {"case": 1.0}}
+{"term": "apply", "context": {"results": 0.858592, "theorem": 0.51265952}}
+{"term": "applying", "context": {"lemma": 0.6571669, "proposition": 0.7537451}}
+{"term": "applying lemma", "context": {}}
+{"term": "applying proposition", "context": {}}
+{"term": "approach", "context": {"examples": 0.57346993, "further": 0.60822795, "study": 0.54880872}}
+{"term": "approaches", "context": {}}
+{"term": "appropriate", "context": {"dimension": 0.53052417, "more": 0.56423411, "particular": 0.63260096}}
+{"term": "appropriate dimension", "context": {}}
+{"term": "approximations", "context": {"invariant": 1.0}}
+{"term": "arbitrarily", "context": {"dimension": 0.49007146, "large": 0.70868705, "sets": 0.50753584}}
+{"term": "arbitrarily large", "context": {}}
+{"term": "arbitrary", "context": {"degree": 0.56853573, "dimension": 0.41442427, "field": 0.46697103, "now": 0.43004558, "set": 0.31940336}}
+{"term": "area", "context": {}}
+{"term": "argument", "context": {"show": 0.37351512, "shows": 0.52893477, "similar": 0.59347588, "using": 0.47801761}}
+{"term": "argument shows", "context": {}}
+{"term": "arguments", "context": {"section": 0.77179379, "theorem": 0.63587291}}
+{"term": "arise", "context": {}}
+{"term": "arises", "context": {}}
+{"term": "arising", "context": {}}
+{"term": "arrows", "context": {}}
+{"term": "article", "context": {}}
+{"term": "ask", "context": {}}
+{"term": "associated", "context": {"all": 0.38432649, "polynomial": 0.49937005, "reduced": 0.77648097}}
+{"term": "assume", "context": {"case": 0.1698999, "closed": 0.38156031, "dimension": 0.25603507, "holds": 0.32310343, "integral": 0.26969312, "let": 0.19958602, "lower": 0.3885297, "now": 0.31904205, "one": 0.1501131, "order": 0.1595938, "prime": 0.31007433, "since": 0.19025479, "theorem": 0.12513018, "there": 0.14178147, "zero": 0.27235493}}
+{"term": "assume now", "context": {}}
+{"term": "assumed", "context": {}}
+{"term": "assuming", "context": {}}
+{"term": "assumption", "context": {"all": 0.22132529, "exist": 0.48797947, "make": 0.62285097, "therefore": 0.38314461, "under": 0.42207587}}
+{"term": "assumptions", "context": {"global": 0.83450048, "theorem": 0.29585347, "under": 0.4648437}}
+{"term": "asymptotic", "context": {}}
+{"term": "atiyah", "context": {"theorem": 1.0}}
+{"term": "attractive", "context": {}}
+{"term": "austrian", "context": {"fwf": 0.56870613, "n18": 0.56870613, "science": 0.59426145}}
+{"term": "austrian science", "context": {"fwf": 0.70710678, "n18": 0.70710678}}
+{"term": "authors", "context": {"work": 1.0}}
+{"term": "automatically", "context": {}}
+{"term": "available", "context": {}}
+{"term": "back", "context": {"pull": 1.0}}
+{"term": "base", "context": {}}
+{"term": "based", "context": {"proof": 1.0}}
+{"term": "basic", "context": {"properties": 0.80543528, "some": 0.59268373}}
+{"term": "basic properties", "context": {"some": 1.0}}
+{"term": "basis", "context": {"dimension": 0.24155539, "form": 0.33190108, "free": 0.41988764, "implies": 0.25858911, "module": 0.48824916, "respect": 0.36697427, "same": 0.2553459, "set": 0.17044825, "since": 0.19022759, "space": 0.2912399}}
+{"term": "because", "context": {"case": 0.1330026, "class": 0.23837794, "condition": 0.14703457, "every": 0.1767429, "finally": 0.43279917, "finite": 0.13885695, "function": 0.1421686, "general": 0.20847307, "group": 0.13080934, "lemma": 0.13799535, "only": 0.13259957, "order": 0.09141983, "prime": 0.19869269, "same": 0.1727687, "since": 0.11327709, "there": 0.07872198, "therefore": 0.2247611, "true": 0.32119531, "used": 0.23837794, "very": 0.49132579}}
+{"term": "because every", "context": {}}
+{"term": "become", "context": {}}
+{"term": "becomes", "context": {}}
+{"term": "before", "context": {"note": 0.79806111, "some": 0.60257652}}
+{"term": "begin", "context": {}}
+{"term": "beginning", "context": {"section": 1.0}}
+{"term": "behavior", "context": {"integral": 1.0}}
+{"term": "belong", "context": {}}
+{"term": "belonging", "context": {}}
+{"term": "belongs", "context": {"whenever": 1.0}}
+{"term": "below", "context": {"introduced": 0.87720692, "lemma": 0.48011251}}
+{"term": "best", "context": {}}
+{"term": "better", "context": {}}
+{"term": "between", "context": {"algebraic": 0.18827599, "all": 0.06730812, "connection": 0.29052081, "corollary": 0.19399236, "corresponding": 0.16770736, "dimension": 0.09686712, "distinguish": 0.33209335, "establishes": 0.29052081, "following": 0.08081253, "gives": 0.16042856, "integer": 0.12148315, "integers": 0.16042856, "integral": 0.10378306, "lemma": 0.05679783, "lying": 0.29052081, "now": 0.1044532, "only": 0.07728348, "pairs": 0.33209335, "relation": 0.17381193, "relations": 0.26620243, "relationship": 0.33209335, "same": 0.10581636, "section": 0.07117891, "three": 0.25695701, "two": 0.11750056}}
+{"term": "between two", "context": {}}
+{"term": "bigger", "context": {"strictly": 1.0}}
+{"term": "bijection", "context": {"there": 1.0}}
+{"term": "bijectively", "context": {"correspond": 1.0}}
+{"term": "both", "context": {"case": 0.08918964, "clearly": 0.28337325, "compare": 0.30840725, "condition": 0.09945012, "establish": 0.23563539, "functions": 0.13819595, "hand": 0.24057734, "however": 0.24057734, "max": 0.24057734, "order": 0.05878344, "other": 0.14437525, "other hand": 0.35120315, "periodic": 0.35120315, "principal": 0.21907238, "right": 0.16780548, "same": 0.14330146, "sets": 0.11756183, "sides": 0.35120315, "since": 0.13133904, "terms": 0.16322995, "two": 0.09875638}}
+{"term": "both sides", "context": {}}
+{"term": "bound", "context": {"above": 0.18412403, "first": 0.1716279, "hence": 0.17584951, "immediately": 0.3242802, "lemma": 0.11361377, "lower": 0.24406668, "magnitude": 0.33123913, "one": 0.09709924, "order": 0.10294344, "range": 0.4487498, "theorem": 0.08169898, "there": 0.09196336, "upper": 0.35388462, "weaker": 0.36853629, "yields": 0.34753161}}
+{"term": "boundary", "context": {"conditions": 0.54504165, "function": 0.40183293, "neumann": 0.73583959}}
+{"term": "boundary conditions", "context": {"neumann": 1.0}}
+{"term": "bounded", "context": {"above": 0.17140093, "all": 0.07012072, "any": 0.13206969, "constant": 0.28767987, "enough": 0.27526451, "following": 0.1235264, "function": 0.12814082, "lemma": 0.08961771, "number": 0.1618035, "only": 0.08420591, "order": 0.07724144, "positive": 0.17805411, "possibly": 0.38529644, "rings": 0.24092703, "set": 0.08103968, "sets": 0.15786388, "since": 0.13350105, "small": 0.2040614, "small enough": 0.38529644, "still": 0.36093361, "subset": 0.21097843, "terms": 0.22050382, "there": 0.09884339}}
+{"term": "bounded there", "context": {}}
+{"term": "boundedness", "context": {"equivalent": 1.0}}
+{"term": "bounds", "context": {"case": 0.27918481, "lower": 0.50403524, "over": 0.34475974, "sets": 0.38455496, "theorem": 0.23314127, "thus": 0.33608936, "type": 0.48368545}}
+{"term": "bundle", "context": {"denote": 0.40186616, "let": 0.25885484, "tangent": 0.58692715, "tangent bundle": 0.6534633}}
+{"term": "bundles", "context": {"vector": 1.0}}
+{"term": "calculated", "context": {"using": 1.0}}
+{"term": "calculations", "context": {}}
+{"term": "call", "context": {"defined": 0.77052518, "one": 0.63740955}}
+{"term": "called", "context": {"complete": 0.48381442, "elements": 0.25926637, "integral": 0.27430026, "maximal": 0.33752036, "number": 0.28147429, "order": 0.17764501, "over": 0.24266767, "polynomial": 0.30344669, "property": 0.40341639, "see": 0.2276174, "set": 0.18230867}}
+{"term": "called maximal", "context": {}}
+{"term": "called polynomial", "context": {}}
+{"term": "cannot", "context": {"case": 0.42793922, "since": 0.45372985, "there": 0.39231181, "used": 0.67608335}}
+{"term": "canonical", "context": {"group": 1.0}}
+{"term": "carry", "context": {}}
+{"term": "case", "context": {"above": 0.03618248, "all": 0.01968775, "along": 0.13518217, "analogous": 0.17606641, "applies": 0.24995874, "assume": 0.08460677, "because": 0.09291003, "both": 0.08520559, "bounds": 0.13518217, "cannot": 0.16819026, "coincide": 0.13518217, "commutative": 0.07475334, "components": 0.18515875, "consider": 0.08198485, "define": 0.08642179, "dimension": 0.04254283, "either": 0.17606641, "equality": 0.1059006, "exists": 0.02879992, "fact": 0.0534137, "first": 0.02608756, "follows": 0.02080823, "form": 0.07628546, "free": 0.10852252, "function": 0.0060522, "general": 0.10641574, "generalized": 0.16819026, "given": 0.01633617, "gives": 0.1050519, "hence": 0.02949796, "here": 0.08113615, "ideals": 0.04553755, "indeed": 0.12035877, "integral": 0.02542852, "integrally": 0.15502848, "integrally closed": 0.16819026, "lemma": 0.00313695, "lower": 0.10852252, "more": 0.05703346, "need": 0.12035877, "non": 0.01522324, "note": 0.0902285, "now": 0.0500033, "now consider": 0.24995874, "number": 0.0534137, "obtained": 0.08113615, "operator": 0.13518217, "operators": 0.12035877, "out": 0.2090745, "part": 0.1171697, "positive": 0.01690061, "principal": 0.12373018, "proceed": 0.18515875, "proof": 0.06501636, "proposition": 0.01045966, "prove": 0.03941526, "relation": 0.09429794, "remark": 0.11414424, "result": 0.02811005, "same": 0.02742815, "second": 0.05778485, "second order": 0.2090745, "section": 0.01727993, "see": 0.02286361, "since": 0.02675404, "single": 0.2090745, "small": 0.08284594, "special": 0.19998215, "takes": 0.14427452, "terms": 0.09429794, "theory": 0.14940675, "there": 0.0026153, "there exists": 0.04283555, "thus": 0.04417108, "use": 0.06631275, "used": 0.09717575, "valid": 0.18515875, "well": 0.10098246, "write": 0.12035877, "zero": 0.02675404}}
+{"term": "case there", "context": {}}
+{"term": "cases", "context": {"consider": 0.25117092, "considered": 0.36354927, "each": 0.16706929, "even": 0.36354927, "first": 0.17830257, "here": 0.25006455, "lead": 0.47014358, "many": 0.25229344, "most": 0.34639142, "only": 0.1122934, "other": 0.2125643, "prove": 0.19567672, "some": 0.1585956, "there": 0.09440672, "two": 0.12457465}}
+{"term": "category", "context": {"abelian": 0.41978111, "denote": 0.28211091, "finite": 0.21264371, "let": 0.16179643, "morphisms": 0.49377792, "objects": 0.49377792, "section": 0.19843933, "without": 0.38182507}}
+{"term": "cauchy", "context": {}}
+{"term": "cayley", "context": {"hamilton": 1.0}}
+{"term": "center", "context": {"element": 1.0}}
+{"term": "centered", "context": {}}
+{"term": "central", "context": {"algebra": 0.74303785, "prime": 0.66924939}}
+{"term": "certain", "context": {"ideals": 0.59949168, "order": 0.42329465, "results": 0.67928739}}
+{"term": "certainly", "context": {}}
+{"term": "challenge", "context": {}}
+{"term": "change", "context": {"under": 1.0}}
+{"term": "changes", "context": {}}
+{"term": "chapter", "context": {}}
+{"term": "character", "context": {"local": 1.0}}
+{"term": "characteristic", "context": {"classes": 0.44501517, "integer": 0.33262666, "integral": 0.30284372, "let": 0.20219125, "over": 0.272143, "polynomial": 0.29021238, "roots": 0.50618581, "terms": 0.37975817}}
+{"term": "characteristic polynomial", "context": {"roots": 1.0}}
+{"term": "characterization", "context": {}}
+{"term": "characterizations", "context": {}}
+{"term": "characterize", "context": {}}
+{"term": "characterized", "context": {}}
+{"term": "characterizes", "context": {}}
+{"term": "check", "context": {"defined": 0.49799288, "function": 0.49405401, "let": 0.38560468, "one": 0.44936617, "order": 0.39660157}}
+{"term": "checked", "context": {"already": 1.0}}
+{"term": "checks", "context": {"left": 0.85594249, "one": 0.51707103}}
+{"term": "choice", "context": {"depend": 0.73973026, "order": 0.30568637, "parameters": 0.59946224}}
+{"term": "choices", "context": {}}
+{"term": "choose", "context": {"condition": 0.28603383, "fix": 0.56839563, "invariant": 0.3817193, "prime": 0.34402434, "smooth": 0.47542628, "using": 0.32406564}}
+{"term": "choosing", "context": {"enough": 0.55448344, "small": 0.46799716, "small enough": 0.68813282}}
+{"term": "choosing small", "context": {"enough": 1.0}}
+{"term": "choosing small enough", "context": {}}
+{"term": "chosen", "context": {"integral": 0.46869983, "parameters": 0.67201769, "values": 0.57333472}}
+{"term": "claim", "context": {"follows": 0.56106763, "one": 0.47673133, "prove": 0.67670552}}
+{"term": "claim follows", "context": {}}
+{"term": "claimed", "context": {}}
+{"term": "class", "context": {"because": 0.21700344, "denote": 0.19808443, "equivalence": 0.30325693, "every": 0.16645392, "fact": 0.19669944, "function": 0.13497977, "group": 0.12463906, "ideal": 0.20239575, "integer": 0.1829144, "line": 0.39955054, "over": 0.13684703, "points": 0.36838447, "property": 0.25567449, "relation": 0.21881212, "respect": 0.25567449, "same": 0.16283607, "set": 0.0922289, "sets": 0.16195761, "show": 0.15136687, "whose": 0.26509832}}
+{"term": "classes", "context": {"characteristic": 0.36429485, "equivalence": 0.37532635, "finite": 0.19122392, "functions": 0.25106916, "given": 0.20886804, "modules": 0.42155821, "modulo": 0.42155821, "relation": 0.28456608, "set": 0.14851596, "take": 0.32742548, "there": 0.13238692}}
+{"term": "classical", "context": {"generalizes": 0.89828719, "one": 0.43940882}}
+{"term": "clear", "context": {"all": 1.0}}
+{"term": "clearly", "context": {"both": 0.67368569, "order": 0.44800338, "zero": 0.58774192}}
+{"term": "close", "context": {}}
+{"term": "closed", "context": {"assume": 0.25748999, "closure": 0.39375232, "domain": 0.30593907, "finite": 0.14790235, "integral": 0.17729499, "integrally": 0.35292148, "interval": 0.3777125, "intervals": 0.3105078, "into": 0.26248731, "lemma": 0.11467747, "let": 0.09757506, "only": 0.10956957, "ring": 0.20330634, "some": 0.15770209, "theorem": 0.07973895, "thus": 0.14728985, "union": 0.26510823}}
+{"term": "closed interval", "context": {}}
+{"term": "closed intervals", "context": {"union": 1.0}}
+{"term": "closure", "context": {"closed": 0.69959895, "hence": 0.57526714, "let": 0.42382666}}
+{"term": "closures", "context": {}}
+{"term": "codimension", "context": {}}
+{"term": "coefficient", "context": {}}
+{"term": "coefficients", "context": {"algebraic": 0.44882737, "any": 0.2902024, "denominator": 0.57071595, "polynomial": 0.30492602, "series": 0.54372786}}
+{"term": "coherent", "context": {}}
+{"term": "coincide", "context": {"all": 0.19106, "case": 0.20647388, "integral": 0.28237684, "note": 0.38135072, "notions": 0.56287314, "relations": 0.48981651, "rings": 0.37276423}}
+{"term": "coincides", "context": {"ideal": 1.0}}
+{"term": "collection", "context": {}}
+{"term": "column", "context": {}}
+{"term": "combination", "context": {"elements": 0.48329761, "implies": 0.51019805, "linear": 0.71142208}}
+{"term": "combinatorics", "context": {}}
+{"term": "combine", "context": {}}
+{"term": "combining", "context": {}}
+{"term": "comment", "context": {}}
+{"term": "common", "context": {"denominator": 1.0}}
+{"term": "common denominator", "context": {}}
+{"term": "commutative", "context": {"algebras": 0.32908386, "any": 0.09714927, "case": 0.08656569, "containing": 0.40412338, "diagram": 0.35677872, "example": 0.25404434, "gives": 0.20862385, "group": 0.11248632, "homomorphism": 0.26208938, "ideals": 0.16740004, "isomorphic": 0.35677872, "let": 0.10368478, "obtain": 0.18290895, "quotient": 0.23730151, "recall": 0.25404434, "rings": 0.21264288, "section": 0.10698235, "theorem": 0.06074834, "thus": 0.11847297}}
+{"term": "commutator", "context": {}}
+{"term": "commute", "context": {"since": 1.0}}
+{"term": "commutes", "context": {}}
+{"term": "commuting", "context": {"algebra": 0.65867226, "operators": 0.75242996}}
+{"term": "compact", "context": {}}
+{"term": "companion", "context": {"matrix": 1.0}}
+{"term": "companion matrix", "context": {}}
+{"term": "compare", "context": {"both": 0.82223522, "order": 0.56914781}}
+{"term": "comparing", "context": {}}
+{"term": "comparison", "context": {"useful": 1.0}}
+{"term": "compatibility", "context": {}}
+{"term": "compatible", "context": {}}
+{"term": "complement", "context": {}}
+{"term": "complete", "context": {"called": 0.49939435, "explicit": 0.6000995, "lemma": 0.26887913, "proof": 0.3814795, "proposition": 0.32572294, "set": 0.25800746}}
+{"term": "complete set", "context": {}}
+{"term": "completely", "context": {"determined": 0.78081144, "other": 0.62476676}}
+{"term": "completely determined", "context": {}}
+{"term": "completeness", "context": {}}
+{"term": "completes", "context": {"proof": 1.0}}
+{"term": "complex", "context": {"let": 0.30922511, "several": 0.71205736, "variables": 0.63036033}}
+{"term": "complicated", "context": {}}
+{"term": "component", "context": {}}
+{"term": "components", "context": {"all": 0.56601721, "case": 0.59864531, "one": 0.56678772}}
+{"term": "composition", "context": {"defined": 0.31433354, "law": 0.64266562, "polynomial": 0.33153423, "series": 0.61502876}}
+{"term": "composition series", "context": {}}
+{"term": "computation", "context": {}}
+{"term": "computational", "context": {}}
+{"term": "compute", "context": {}}
+{"term": "computed", "context": {}}
+{"term": "computing", "context": {}}
+{"term": "concept", "context": {}}
+{"term": "concepts", "context": {}}
+{"term": "conclude", "context": {"integral": 0.63416725, "now": 0.63594683, "theorem": 0.43977668}}
+{"term": "concludes", "context": {}}
+{"term": "conclusion", "context": {"same": 1.0}}
+{"term": "conclusions", "context": {"allows": 0.93276529, "theorem": 0.36048428}}
+{"term": "condition", "context": {"above": 0.07633632, "because": 0.11216921, "both": 0.10375541, "choose": 0.19438075, "definition": 0.12542903, "due": 0.20612486, "equivalent": 0.18445124, "every": 0.06980777, "first": 0.09142967, "follows": 0.05954652, "function": 0.04343185, "functions": 0.08756717, "hence": 0.11368491, "holds": 0.12654285, "ideals": 0.08655275, "implies": 0.11368491, "inequality": 0.22049849, "last": 0.17194482, "left": 0.14214526, "lemma": 0.04024818, "means": 0.19806257, "new": 0.22049849, "only": 0.01001412, "order": 0.04936539, "particular": 0.14973217, "point": 0.17194482, "replace": 0.23902933, "satisfied": 0.25900774, "satisfies": 0.18445124, "satisfying": 0.23902933, "say": 0.20612486, "second": 0.07380994, "set": 0.00760583, "shows": 0.14710265, "sufficient": 0.20612486, "theorem": 0.01209218, "therefore": 0.10643972, "thus": 0.04041188, "under": 0.08756717, "used": 0.1168277, "vanishing": 0.26514708, "verify": 0.26514708, "write": 0.14214526}}
+{"term": "condition above", "context": {}}
+{"term": "condition holds", "context": {}}
+{"term": "condition implies", "context": {}}
+{"term": "conditions", "context": {"boundary": 0.32382241, "equivalent": 0.223153, "following": 0.12182014, "imposed": 0.39561766, "introduced": 0.29043951, "let": 0.08167077, "neumann": 0.32382241, "neumann boundary": 0.39561766, "proposition": 0.13026423, "satisfy": 0.32382241, "satisfying": 0.29732491, "section": 0.11132327, "some": 0.13083004, "terms": 0.19665551, "theorem": 0.06708815, "under": 0.19665551}}
+{"term": "confirm", "context": {}}
+{"term": "conjecture", "context": {"more": 0.81885788, "theorem": 0.57399632}}
+{"term": "conjugate", "context": {}}
+{"term": "conjugation", "context": {}}
+{"term": "connected", "context": {}}
+{"term": "connection", "context": {"between": 0.64697657, "polynomials": 0.76250988}}
+{"term": "connection between", "context": {}}
+{"term": "consequence", "context": {"immediate": 0.85103741, "lemma": 0.37324014, "theorem": 0.36936042}}
+{"term": "consequences", "context": {"section": 0.68020077, "some": 0.73302586}}
+{"term": "consequently", "context": {}}
+{"term": "consider", "context": {"action": 0.17158073, "case": 0.09601846, "cases": 0.22565365, "corresponding": 0.17996432, "expression": 0.36930121, "first": 0.10710928, "following": 0.10788986, "further": 0.32141869, "given": 0.09568872, "here": 0.17158073, "ideal": 0.1442323, "ideals": 0.1298886, "indeed": 0.21751721, "integer": 0.12672408, "let": 0.08532255, "many": 0.17358318, "now": 0.18300129, "only": 0.0478062, "plane": 0.24552669, "polynomial": 0.09769118, "ring": 0.12881757, "sections": 0.32141869, "series": 0.30154565, "set": 0.04522348, "space": 0.16351743, "subset": 0.15121601, "sufficient": 0.25812144, "two": 0.05883976}}
+{"term": "consider now", "context": {}}
+{"term": "consideration", "context": {}}
+{"term": "considered", "context": {"cases": 0.39199693, "derived": 0.56439986, "hamiltonian": 0.62186751, "type": 0.37559553}}
+{"term": "considers", "context": {}}
+{"term": "consist", "context": {}}
+{"term": "consistent", "context": {}}
+{"term": "consisting", "context": {"action": 1.0}}
+{"term": "consists", "context": {"defined": 1.0}}
+{"term": "constant", "context": {"all": 0.17661788, "bounded": 0.33049093, "every": 0.28310959, "exists": 0.28079307, "function": 0.24327224, "number": 0.32139185, "there": 0.1701675, "there exists": 0.3039439, "uniformly": 0.64557967}}
+{"term": "constant function", "context": {}}
+{"term": "constants", "context": {"depending": 0.87863335, "two": 0.47749706}}
+{"term": "construct", "context": {"functions": 0.67923467, "invariant": 0.73392115}}
+{"term": "constructed", "context": {"section": 0.51472258, "symmetric": 0.85735679}}
+{"term": "construction", "context": {"obtain": 0.46835856, "original": 0.80175909, "thus": 0.37124469}}
+{"term": "constructions", "context": {}}
+{"term": "contain", "context": {"set": 1.0}}
+{"term": "contained", "context": {"any": 0.18555943, "maximal": 0.29782284, "maximal order": 0.57499441, "only": 0.17171922, "order": 0.16459312, "particular": 0.29960954, "properly": 0.57499441, "there": 0.1866964, "two": 0.18555943}}
+{"term": "containing", "context": {"commutative": 1.0}}
+{"term": "contains", "context": {"element": 0.34366107, "elements": 0.30967067, "fact": 0.37967203, "non": 0.30645489, "non zero": 0.51447982, "set": 0.2259792, "since": 0.25017972, "two": 0.24826845, "zero": 0.32856126}}
+{"term": "context", "context": {}}
+{"term": "continue", "context": {}}
+{"term": "continues", "context": {}}
+{"term": "continuity", "context": {}}
+{"term": "continuous", "context": {"convex": 0.82589368, "function": 0.42240187, "thus": 0.37346524}}
+{"term": "contraction", "context": {}}
+{"term": "contradiction", "context": {"prime": 1.0}}
+{"term": "contradicts", "context": {}}
+{"term": "contrast", "context": {}}
+{"term": "control", "context": {}}
+{"term": "controlling", "context": {}}
+{"term": "convenience", "context": {}}
+{"term": "convenient", "context": {"polynomial": 1.0}}
+{"term": "conversely", "context": {"let": 1.0}}
+{"term": "conversely let", "context": {}}
+{"term": "convex", "context": {"continuous": 1.0}}
+{"term": "coordinate", "context": {}}
+{"term": "coordinates", "context": {"defined": 0.32637306, "form": 0.44659251, "given": 0.34183918, "respect": 0.48570487, "system": 0.58418534}}
+{"term": "corollary", "context": {"algebraic": 0.34899823, "algebraic integers": 0.38667712, "between": 0.26963579, "equality": 0.34529259, "establishes": 0.49111137, "follows": 0.19122815, "formula": 0.3288942, "integers": 0.31029226, "see": 0.19413308, "theorem": 0.1298141}}
+{"term": "correspond", "context": {"bijectively": 0.70495859, "exactly": 0.59156538, "ideals": 0.39125924}}
+{"term": "correspondence", "context": {"gives": 1.0}}
+{"term": "corresponding", "context": {"between": 0.24550269, "consider": 0.2287284, "degree": 0.30483275, "denote": 0.24863867, "elements": 0.1927062, "factor": 0.40756281, "following": 0.17177416, "function": 0.17655812, "group": 0.20034563, "introduced": 0.39831236, "one": 0.11676104, "rings": 0.2934882, "some": 0.18387887, "under": 0.23671555, "values": 0.28344319}}
+{"term": "corresponds", "context": {"one": 1.0}}
+{"term": "cos", "context": {}}
+{"term": "counterpart", "context": {"result": 1.0}}
+{"term": "course", "context": {}}
+{"term": "covered", "context": {}}
+{"term": "covers", "context": {}}
+{"term": "criteria", "context": {}}
+{"term": "criterion", "context": {"section": 1.0}}
+{"term": "crucial", "context": {}}
+{"term": "currently", "context": {}}
+{"term": "curve", "context": {"sufficiently": 1.0}}
+{"term": "curves", "context": {"surfaces": 1.0}}
+{"term": "cycle", "context": {}}
+{"term": "cyclic", "context": {"group": 1.0}}
+{"term": "cyclic group", "context": {}}
+{"term": "data", "context": {}}
+{"term": "decomposed", "context": {}}
+{"term": "decomposition", "context": {}}
+{"term": "decompositions", "context": {}}
+{"term": "decreasing", "context": {}}
+{"term": "dedekind", "context": {"domain": 0.59058158, "domains": 0.80697794}}
+{"term": "dedekind domain", "context": {}}
+{"term": "dedekind domains", "context": {}}
+{"term": "deduce", "context": {}}
+{"term": "define", "context": {"algebra": 0.28250155, "case": 0.13057601, "following": 0.1715291, "follows": 0.16254548, "function": 0.2125197, "ideals": 0.23604406, "notation": 0.37148949, "now": 0.24279142, "one": 0.11568831, "operation": 0.38522725, "operators": 0.34909259, "set": 0.16295334, "space": 0.27942817, "subspace": 0.40147558}}
+{"term": "define now", "context": {}}
+{"term": "defined", "context": {"above": 0.06909486, "all": 0.02167317, "analogously": 0.24494109, "any": 0.04123293, "call": 0.24494109, "check": 0.1842538, "composition": 0.1962923, "consists": 0.28652392, "coordinates": 0.18997159, "dimension": 0.07556389, "element": 0.06751605, "elements": 0.07380792, "enough": 0.14267097, "extended": 0.15813849, "finite": 0.03609684, "follows": 0.05345791, "formula": 0.12820334, "function": 0.09341925, "functions": 0.13452406, "group": 0.05470345, "ideals": 0.07860979, "lemma": 0.01116029, "let": 0.02264866, "map": 0.09223127, "matrix": 0.14000425, "maximal": 0.09463124, "norm": 0.28652392, "number": 0.06229612, "operation": 0.17903387, "operator": 0.16978617, "order": 0.00239304, "product": 0.12820334, "real": 0.13500208, "relation": 0.12820334, "respectively": 0.174232, "right": 0.10832478, "same": 0.06019094, "section": 0.09145215, "see": 0.03122402, "set": 0.02940808, "sets": 0.05950532, "similarly": 0.20335827, "system": 0.18997159, "terms": 0.10387894, "tuples": 0.28652392, "using": 0.06597772, "way": 0.13745104, "well": 0.18997159, "while": 0.15146591, "write": 0.13038508}}
+{"term": "defined above", "context": {}}
+{"term": "defined analogously", "context": {}}
+{"term": "defined using", "context": {}}
+{"term": "defines", "context": {}}
+{"term": "defining", "context": {}}
+{"term": "definite", "context": {"eigenvalues": 0.64254055, "positive": 0.3880615, "since": 0.33335346, "symmetric": 0.57046068}}
+{"term": "definition", "context": {"condition": 0.21251697, "following": 0.24453249, "follows": 0.23353082, "function": 0.20622741, "given": 0.2695079, "group": 0.19154492, "integral": 0.24207984, "one": 0.13189599, "ring": 0.27759593, "second": 0.25769764, "see": 0.19308211, "sense": 0.44515945, "set": 0.14552665, "statement": 0.3958305, "there": 0.12421903, "thus": 0.20111061}}
+{"term": "definitions", "context": {"agree": 0.90130104, "see": 0.4331933}}
+{"term": "definitions see", "context": {}}
+{"term": "deg", "context": {}}
+{"term": "degenerate", "context": {}}
+{"term": "degree", "context": {"arbitrary": 0.34287747, "corresponding": 0.2586062, "fields": 0.29909681, "function": 0.18495192, "generator": 0.4111264, "homogeneous": 0.38092576, "integer": 0.20120104, "integral": 0.17921956, "map": 0.22152524, "number": 0.18435842, "part": 0.29506967, "polynomial": 0.16989692, "since": 0.1292651, "valued": 0.29909681}}
+{"term": "demonstrate", "context": {}}
+{"term": "denominator", "context": {"coefficients": 0.57384302, "common": 0.73464542, "positive": 0.36193962}}
+{"term": "denote", "context": {"all": 0.07605648, "bundle": 0.27497425, "category": 0.22944733, "class": 0.16926401, "corresponding": 0.18600571, "elements": 0.15203154, "equivalence": 0.23821787, "function": 0.0944243, "functions": 0.13942786, "given": 0.13250763, "group": 0.11221965, "integer": 0.13538465, "integers": 0.17803455, "let": 0.05049295, "order": 0.08157918, "orthogonal": 0.27497425, "orthogonal projection": 0.3660281, "projection": 0.24308539, "relation": 0.1660594, "set": 0.08452504, "space": 0.14373639, "tangent": 0.27497425, "tangent bundle": 0.32050118, "units": 0.32050118}}
+{"term": "denoted", "context": {"set": 1.0}}
+{"term": "denotes", "context": {"euclidean": 0.82116494, "positive": 0.44408837, "set": 0.35843224}}
+{"term": "denoting", "context": {}}
+{"term": "dense", "context": {"subset": 1.0}}
+{"term": "depend", "context": {"choice": 0.81205885, "number": 0.44248808, "only": 0.3804796}}
+{"term": "dependence", "context": {}}
+{"term": "depending", "context": {"constants": 0.82215482, "only": 0.39276992, "two": 0.41205976}}
+{"term": "depending only", "context": {"two": 1.0}}
+{"term": "depends", "context": {"only": 1.0}}
+{"term": "depth", "context": {}}
+{"term": "derivative", "context": {}}
+{"term": "derivatives", "context": {}}
+{"term": "derive", "context": {}}
+{"term": "derived", "context": {"all": 0.44402796, "considered": 0.89601293}}
+{"term": "describe", "context": {"explicitly": 0.55705628, "lower": 0.45080103, "now": 0.34659108, "section": 0.28831788, "some": 0.31967061, "terms": 0.42547016}}
+{"term": "described", "context": {}}
+{"term": "describes", "context": {}}
+{"term": "describing", "context": {}}
+{"term": "description", "context": {"explicit": 0.48175991, "provides": 0.51386866, "simple": 0.45897839, "theorem": 0.17065818, "thorough": 0.51386866}}
+{"term": "det", "context": {}}
+{"term": "detail", "context": {}}
+{"term": "details", "context": {"more": 0.6042312, "section": 0.4977461, "see": 0.62221659}}
+{"term": "determinant", "context": {}}
+{"term": "determine", "context": {"first": 0.54840352, "function": 0.50175018, "values": 0.66895466}}
+{"term": "determined", "context": {"completely": 0.57079921, "element": 0.29193977, "follows": 0.23161384, "function": 0.24625618, "number": 0.28373559, "only": 0.19733986, "since": 0.21399344, "uniquely": 0.55626456}}
+{"term": "determines", "context": {}}
+{"term": "develop", "context": {}}
+{"term": "developed", "context": {"one": 0.42745526, "theory": 0.90403651}}
+{"term": "diagram", "context": {"commutative": 0.79363914, "following": 0.60838878}}
+{"term": "difference", "context": {}}
+{"term": "different", "context": {"field": 0.31539741, "one": 0.18733869, "over": 0.25578314, "polynomial": 0.27315686, "previously": 0.58741802, "there": 0.219857, "three": 0.53311639, "two": 0.21858381}}
+{"term": "differential", "context": {"equations": 1.0}}
+{"term": "differential equations", "context": {}}
+{"term": "differentiation", "context": {}}
+{"term": "dimension", "context": {"all": 0.00804317, "any": 0.04870217, "any space": 0.23743935, "appropriate": 0.21490261, "arbitrarily": 0.21490261, "arbitrary": 0.18650968, "assume": 0.12014856, "basis": 0.145271, "between": 0.08977033, "case": 0.04008976, "defined": 0.07001052, "dimensional": 0.14798287, "enough": 0.16522204, "extends": 0.21490261, "finite": 0.08247036, "found": 0.23743935, "group": 0.03864598, "instead": 0.18650968, "into": 0.1236236, "invariant": 0.10543631, "large": 0.15383907, "lemma": 0.02083964, "let": 0.00894697, "manifold": 0.19891254, "need": 0.15383907, "one": 0.04679456, "only": 0.01728771, "over": 0.04747378, "particular": 0.09932219, "problem": 0.23743935, "real": 0.13558001, "relative": 0.23743935, "right": 0.11086329, "same": 0.06626692, "simple": 0.19891254, "smooth": 0.18292247, "space": 0.12638032, "structure": 0.17192684, "thorough": 0.23743935, "under": 0.08420745, "von": 0.23743935, "whose": 0.14021457, "work": 0.18650968}}
+{"term": "dimension one", "context": {}}
+{"term": "dimensional", "context": {"any": 0.17707106, "any space": 0.46473965, "dimension": 0.22555188, "finite": 0.20416803, "let": 0.11647716, "manifold": 0.40601803, "one": 0.14979184, "positive": 0.18872222, "result": 0.20482222, "space": 0.29546618, "subspaces": 0.52346127, "two": 0.14272111}}
+{"term": "dimensional manifold", "context": {}}
+{"term": "dimensions", "context": {}}
+{"term": "direct", "context": {"group": 1.0}}
+{"term": "direction", "context": {}}
+{"term": "directly", "context": {"fact": 0.74303965, "follows": 0.52778596, "theorem": 0.41150219}}
+{"term": "discrete", "context": {}}
+{"term": "discriminant", "context": {}}
+{"term": "discuss", "context": {}}
+{"term": "discussed", "context": {}}
+{"term": "discussion", "context": {"above": 0.69658676, "lemma": 0.48026141, "see": 0.53302519}}
+{"term": "discussion above", "context": {}}
+{"term": "discussions", "context": {"stimulating": 1.0}}
+{"term": "disjoint", "context": {"intervals": 0.74101406, "union": 0.67148951}}
+{"term": "distance", "context": {}}
+{"term": "distances", "context": {}}
+{"term": "distinct", "context": {"there": 1.0}}
+{"term": "distinguish", "context": {"between": 1.0}}
+{"term": "distinguish between", "context": {}}
+{"term": "divergence", "context": {}}
+{"term": "divides", "context": {}}
+{"term": "divisible", "context": {}}
+{"term": "division", "context": {"algebra": 0.7763404, "polynomial": 0.63031387}}
+{"term": "division algebra", "context": {}}
+{"term": "divisor", "context": {}}
+{"term": "domain", "context": {"closed": 0.28565603, "dedekind": 0.44753646, "field": 0.23831657, "integrally": 0.37915202, "integrally closed": 0.39580563, "only": 0.15193376, "over": 0.19246529, "quotient": 0.31699049, "quotient field": 0.44753646}}
+{"term": "domains", "context": {"dedekind": 1.0}}
+{"term": "dominant", "context": {}}
+{"term": "dominated", "context": {}}
+{"term": "dominates", "context": {}}
+{"term": "done", "context": {}}
+{"term": "drop", "context": {}}
+{"term": "dual", "context": {}}
+{"term": "due", "context": {"condition": 0.2795877, "equality": 0.36189545, "exists": 0.24768715, "last": 0.38830619, "last equality": 0.57528702, "lemma": 0.1742468, "property": 0.3511835, "there": 0.14833887, "there exists": 0.26847796}}
+{"term": "each", "context": {"again": 0.18255774, "all": 0.00814088, "any": 0.02935835, "cases": 0.1413959, "either": 0.2402996, "element": 0.08425492, "elements": 0.06469411, "exists": 0.10420838, "finite": 0.07655881, "first": 0.07482995, "following": 0.04917935, "following two": 0.32182401, "follows": 0.04261942, "holds": 0.07706133, "hypothesis": 0.21088636, "ideal": 0.10980114, "integer": 0.09330778, "into": 0.16984788, "lemma": 0.02312293, "map": 0.11106479, "max": 0.20522403, "maximal": 0.11366816, "number": 0.0785926, "one": 0.00840381, "only": 0.04535027, "other": 0.13021262, "parallel": 0.32182401, "possibilities": 0.2402996, "projective": 0.17883811, "remark": 0.1719817, "root": 0.22394514, "section": 0.03872669, "see": 0.04488709, "set": 0.04291725, "sets": 0.07556527, "since": 0.03045825, "some": 0.05815133, "square": 0.32182401, "system": 0.21708873, "there": 0.04893332, "there exists": 0.1196937, "thus": 0.04967423, "two": 0.07446538, "union": 0.14559578, "vertical": 0.25033106, "zero": 0.07556527}}
+{"term": "each other", "context": {}}
+{"term": "each set", "context": {}}
+{"term": "earlier", "context": {}}
+{"term": "easily", "context": {}}
+{"term": "easy", "context": {"following": 0.41341721, "see": 0.40583998, "verify": 0.81509516}}
+{"term": "effect", "context": {}}
+{"term": "effectively", "context": {}}
+{"term": "efficient", "context": {"properties": 1.0}}
+{"term": "eigenvalues", "context": {"definite": 0.68451181, "matrix": 0.59224053, "positive": 0.42508203}}
+{"term": "either", "context": {"case": 0.50372678, "each": 0.62313659, "two": 0.59829769}}
+{"term": "either case", "context": {}}
+{"term": "element", "context": {"all": 0.04969067, "any": 0.06941258, "center": 0.31673703, "contains": 0.18382985, "defined": 0.06807575, "determined": 0.18728728, "each": 0.07831601, "elements": 0.07773157, "every": 0.09137481, "exists": 0.08993453, "identity": 0.23288193, "infinite": 0.25028344, "integral": 0.08647709, "least": 0.17450548, "lemma": 0.06361668, "maximal": 0.1477796, "mean": 0.31673703, "monoid": 0.23288193, "morphism": 0.31673703, "non": 0.0760114, "non zero": 0.18728728, "note": 0.15293069, "only": 0.03522518, "proof": 0.10254912, "semigroup": 0.23288193, "set": 0.0574897, "show": 0.10402814, "there": 0.07657937, "there exists": 0.10432833, "therefore": 0.12577429, "under": 0.10805189, "uniquely": 0.24095907, "uniquely determined": 0.31673703, "zero": 0.08783645}}
+{"term": "elements", "context": {"algebra": 0.13782419, "all": 0.03605365, "any": 0.03055653, "called": 0.17257593, "combination": 0.26558104, "contains": 0.18954181, "corresponding": 0.15191607, "defined": 0.08515451, "denote": 0.16020798, "each": 0.06880806, "element": 0.08894401, "family": 0.23751722, "form": 0.13782419, "generated": 0.20216099, "group": 0.07416171, "hence": 0.11098543, "integral": 0.07814635, "lemma": 0.0239246, "let": 0.05709069, "linear": 0.19349797, "linear combination": 0.34162027, "many": 0.14552255, "maximal": 0.14829148, "must": 0.21760563, "non": 0.06617102, "number": 0.08292161, "obtained": 0.14351621, "one": 0.0363333, "only": 0.01950157, "order": 0.04187336, "pairwise": 0.29364486, "particular": 0.1216548, "polynomial": 0.06948332, "product": 0.15896085, "relation": 0.13089703, "relations": 0.23751722, "representation": 0.21206556, "set": 0.08033388, "since": 0.03172637, "subgroup": 0.21206556, "subset": 0.15117581, "there": 0.00340087, "thus": 0.08022813, "type": 0.13602633}}
+{"term": "embed", "context": {}}
+{"term": "embedded", "context": {}}
+{"term": "embedding", "context": {}}
+{"term": "embeds", "context": {"into": 1.0}}
+{"term": "embeds into", "context": {}}
+{"term": "emphasize", "context": {}}
+{"term": "employed", "context": {}}
+{"term": "empty", "context": {"all": 0.22449137, "any": 0.26132329, "interval": 0.57644219, "non": 0.39775337, "positive": 0.32266351, "sets": 0.34153502, "subset": 0.41238637}}
+{"term": "end", "context": {}}
+{"term": "ending", "context": {}}
+{"term": "endowment", "context": {}}
+{"term": "enough", "context": {"bounded": 0.28019258, "choosing": 0.46467227, "choosing small": 0.55937573, "defined": 0.20500689, "dimension": 0.25624287, "following": 0.19821576, "integral": 0.23123076, "prove": 0.25167201, "small": 0.3151448, "two": 0.17195977}}
+{"term": "entire", "context": {"represent": 0.89669719, "set": 0.44264449}}
+{"term": "entire set", "context": {}}
+{"term": "entirely", "context": {}}
+{"term": "entries", "context": {"matrices": 0.77502869, "matrix": 0.63192604}}
+{"term": "envelope", "context": {}}
+{"term": "epimorphism", "context": {"ideals": 0.81942916, "there": 0.57318047}}
+{"term": "epsrc", "context": {"grant": 1.0}}
+{"term": "eqs", "context": {}}
+{"term": "equal", "context": {"all": 0.3578205, "less": 0.8310716, "set": 0.42577517}}
+{"term": "equality", "context": {"case": 0.15408743, "corollary": 0.35547779, "due": 0.35547779, "established": 0.49360316, "first": 0.28684095, "follows": 0.21967207, "last": 0.36942551, "previous": 0.34729806, "second": 0.23867589, "see": 0.18786482}}
+{"term": "equals", "context": {"all": 1.0}}
+{"term": "equation", "context": {"above": 0.59032793, "satisfies": 0.80716351}}
+{"term": "equation above", "context": {}}
+{"term": "equations", "context": {"differential": 0.59828432, "order": 0.20892206, "second": 0.29710339, "second order": 0.54130078, "system": 0.46597263}}
+{"term": "equivalence", "context": {"class": 0.39529891, "classes": 0.45519882, "denote": 0.36339163, "given": 0.29860321, "relation": 0.43103573, "respect": 0.47908627}}
+{"term": "equivalence classes", "context": {}}
+{"term": "equivalence relation", "context": {"respect": 1.0}}
+{"term": "equivalent", "context": {"above": 0.17984169, "again": 0.30018552, "all": 0.11575056, "boundedness": 0.47370041, "condition": 0.2321715, "conditions": 0.27686049, "every": 0.20449891, "fact": 0.20352789, "first": 0.16596513, "following": 0.1340065, "function": 0.13842435, "latter": 0.41750058, "only": 0.09636096, "order": 0.12256795, "since": 0.11068146, "turn": 0.37212737, "two": 0.10931107}}
+{"term": "equivalently", "context": {"all": 0.59673887, "only": 0.55241159, "two": 0.58201732}}
+{"term": "essentially", "context": {}}
+{"term": "establish", "context": {"both": 0.42453195, "explicitly": 0.58103186, "now": 0.35814433, "section": 0.34153412, "theorem": 0.22113728, "use": 0.4340046}}
+{"term": "established", "context": {"equality": 0.83143429, "section": 0.5556231}}
+{"term": "establishes", "context": {"between": 0.63510624, "corollary": 0.7724248}}
+{"term": "establishing", "context": {}}
+{"term": "estimate", "context": {}}
+{"term": "estimated", "context": {}}
+{"term": "estimates", "context": {"terms": 1.0}}
+{"term": "euclidean", "context": {"denotes": 0.88670109, "two": 0.46234314}}
+{"term": "euler", "context": {}}
+{"term": "evaluated", "context": {}}
+{"term": "even", "context": {"cases": 0.55335149, "large": 0.62068932, "theorem": 0.28948683, "under": 0.47407201}}
+{"term": "even under", "context": {}}
+{"term": "every", "context": {"almost": 0.30017582, "because": 0.14062571, "class": 0.14548433, "condition": 0.07280686, "constant": 0.19549708, "element": 0.10148531, "equivalent": 0.16944635, "finite": 0.06630033, "function": 0.06893524, "gives": 0.15445519, "gives rise": 0.3467426, "group": 0.05989723, "holds": 0.12129875, "ideal": 0.12785826, "induced": 0.21601312, "integer": 0.11083114, "integral": 0.09100469, "kernel": 0.30017582, "lemma": 0.03837498, "moreover": 0.17980244, "non": 0.07938098, "non zero": 0.2029694, "number": 0.09563975, "only": 0.03408181, "polynomial": 0.08259602, "positive": 0.08129148, "prime": 0.1139087, "represented": 0.25360904, "ring": 0.11286711, "rise": 0.272936, "same": 0.09328225, "say": 0.23861789, "show": 0.08325792, "shows": 0.17705995, "since": 0.04594767, "structure": 0.22099182, "theorem": 0.00900933, "there": 0.01845386, "two": 0.04481218, "zero": 0.11975427}}
+{"term": "every element", "context": {}}
+{"term": "every non", "context": {"zero": 1.0}}
+{"term": "every non zero", "context": {}}
+{"term": "everywhere", "context": {"smooth": 1.0}}
+{"term": "exact", "context": {}}
+{"term": "exactly", "context": {"correspond": 0.84761712, "theorem": 0.33811303, "there": 0.40893128}}
+{"term": "examine", "context": {}}
+{"term": "example", "context": {"commutative": 0.36677538, "field": 0.31489551, "fig": 0.59134463, "following": 0.24654186, "proposition": 0.25928387, "see": 0.28002184, "shows": 0.4106274, "theorem": 0.20393642}}
+{"term": "examples", "context": {"approach": 0.58614047, "include": 0.68239852, "rings": 0.43677409}}
+{"term": "exceed", "context": {}}
+{"term": "except", "context": {}}
+{"term": "exhibit", "context": {}}
+{"term": "exist", "context": {"any": 0.26790665, "assumption": 0.58088716, "order": 0.23988471, "other": 0.40043474, "polynomials": 0.50061214, "there": 0.34970125}}
+{"term": "existence", "context": {"prove": 0.73454424, "show": 0.6785608}}
+{"term": "existing", "context": {}}
+{"term": "exists", "context": {"again": 0.23544138, "all": 0.07935965, "any": 0.10496992, "case": 0.03835307, "constant": 0.22670474, "due": 0.22267572, "each": 0.12578335, "element": 0.11678626, "finite": 0.075648, "ideal": 0.14762149, "implies": 0.16439747, "integer": 0.1277134, "least": 0.21884331, "least one": 0.29464921, "lemma": 0.07484647, "maximal": 0.15228912, "one": 0.02523118, "only": 0.06982691, "otherwise": 0.26280043, "points": 0.31724628, "positive": 0.12502442, "prime": 0.16316045, "projective": 0.23095165, "second": 0.11577271, "show": 0.14992064, "since": 0.05185169, "small": 0.18099553, "theorem": 0.00866341, "there": 0.12859763, "unique": 0.26280043, "whenever": 0.34909505, "zero": 0.10629753}}
+{"term": "exp", "context": {}}
+{"term": "expansion", "context": {"taylor": 1.0}}
+{"term": "expect", "context": {}}
+{"term": "explain", "context": {}}
+{"term": "explained", "context": {}}
+{"term": "explicit", "context": {"complete": 0.57078501, "description": 0.62106079, "gives": 0.46150613, "set": 0.27477275}}
+{"term": "explicit description", "context": {}}
+{"term": "explicitly", "context": {"describe": 0.46729807, "establish": 0.46024533, "given": 0.27617796, "stated": 0.51479024, "theorem": 0.18221939, "without": 0.44194977}}
+{"term": "explicitly describe", "context": {}}
+{"term": "exponential", "context": {}}
+{"term": "express", "context": {"terms": 0.81212581, "two": 0.58348237}}
+{"term": "expressed", "context": {"factor": 0.79243272, "terms": 0.60995933}}
+{"term": "expression", "context": {"consider": 1.0}}
+{"term": "expressions", "context": {}}
+{"term": "extend", "context": {"order": 0.41079961, "over": 0.507858, "section": 0.5336328, "show": 0.53717778}}
+{"term": "extended", "context": {"action": 0.33673594, "any": 0.19526646, "defined": 0.22849756, "general": 0.2944605, "general setting": 0.5848393, "non": 0.23986966, "setting": 0.42258639, "type": 0.36250251}}
+{"term": "extending", "context": {}}
+{"term": "extends", "context": {"any": 0.56978089, "dimension": 0.66876535, "theorem": 0.47760093}}
+{"term": "extension", "context": {"along": 0.4699899, "field": 0.3200879, "fields": 0.4456944, "finite": 0.25455475, "function": 0.25834636, "let": 0.19368572, "proper": 0.50251792, "section": 0.23755075}}
+{"term": "extensions", "context": {}}
+{"term": "extra", "context": {}}
+{"term": "extreme", "context": {}}
+{"term": "fact", "context": {"already": 0.37649473, "case": 0.07651063, "class": 0.21620918, "contains": 0.2836742, "directly": 0.397728, "equivalent": 0.21208695, "following": 0.11533601, "follows": 0.18423551, "given": 0.13467058, "lemma": 0.1157638, "non": 0.19163963, "non zero": 0.28850345, "obtained": 0.2274911, "one": 0.06239642, "only": 0.11036464, "order": 0.06915914, "polynomial": 0.17137699, "proposition": 0.12625296, "used": 0.21620918, "using": 0.2361251, "valued": 0.2836742, "zero": 0.1495933}}
+{"term": "factor", "context": {"corresponding": 0.46027666, "expressed": 0.66331332, "first": 0.39590756, "right": 0.43751347}}
+{"term": "factor corresponding", "context": {}}
+{"term": "factorial", "context": {"since": 1.0}}
+{"term": "factorization", "context": {}}
+{"term": "factors", "context": {"into": 0.46857394, "product": 0.47908662, "there": 0.24694972, "through": 0.63819235, "two": 0.28747319}}
+{"term": "factors through", "context": {}}
+{"term": "facts", "context": {"about": 1.0}}
+{"term": "facts about", "context": {}}
+{"term": "fail", "context": {}}
+{"term": "faithful", "context": {}}
+{"term": "false", "context": {}}
+{"term": "familiar", "context": {"two": 1.0}}
+{"term": "families", "context": {}}
+{"term": "family", "context": {"elements": 0.51629725, "integral": 0.53804979, "let": 0.44899823, "over": 0.49228058}}
+{"term": "far", "context": {}}
+{"term": "feature", "context": {}}
+{"term": "few", "context": {}}
+{"term": "field", "context": {"algebraic": 0.2030017, "algebraic integers": 0.23366233, "any": 0.08830016, "arbitrary": 0.25648709, "different": 0.22049166, "domain": 0.2166143, "example": 0.2166143, "extension": 0.22460417, "function": 0.08515306, "integers": 0.19901023, "integral": 0.1074373, "let": 0.06728592, "local": 0.24411922, "notice": 0.36566409, "number": 0.11211746, "only": 0.04996044, "order": 0.04438177, "over": 0.13382094, "prime": 0.13056422, "quotient": 0.1999863, "quotient field": 0.31864411, "ring": 0.12951248, "same": 0.10973702, "section": 0.07056088, "see": 0.07698254, "singular": 0.31864411, "subset": 0.15150744, "theorem": 0.05214887, "two": 0.06079524, "under": 0.13163251}}
+{"term": "field extension", "context": {"let": 1.0}}
+{"term": "fields", "context": {"all": 0.18179213, "degree": 0.39048926, "extension": 0.44832057, "finite": 0.28402983, "number": 0.28706893, "over": 0.29020609, "residue": 0.58312846, "theorem": 0.16167414}}
+{"term": "fig", "context": {"example": 0.8510644, "two": 0.52506132}}
+{"term": "figs", "context": {}}
+{"term": "figure", "context": {}}
+{"term": "filtration", "context": {}}
+{"term": "final", "context": {}}
+{"term": "finally", "context": {"because": 0.83410101, "let": 0.55161174}}
+{"term": "finally let", "context": {}}
+{"term": "find", "context": {"theorem": 0.61495904, "using": 0.78855905}}
+{"term": "finding", "context": {}}
+{"term": "finite", "context": {"because": 0.09548053, "category": 0.15287906, "classes": 0.13438972, "closed": 0.10743225, "defined": 0.03493461, "dimension": 0.08614608, "dimensional": 0.1399234, "each": 0.06830486, "every": 0.05729809, "exists": 0.05591565, "extension": 0.15287906, "fields": 0.16958181, "general": 0.10265753, "group": 0.0659573, "groups": 0.16958181, "hence": 0.05660275, "intervals": 0.14935921, "krull": 0.27361092, "length": 0.17463367, "limit": 0.22441702, "more": 0.08370702, "more general": 0.20982577, "non": 0.0660928, "number": 0.08014396, "only": 0.00340314, "open": 0.19312302, "order": 0.02216962, "over": 0.07517856, "power": 0.18016736, "prime": 0.07239116, "projective": 0.16958181, "residue": 0.23336697, "residue fields": 0.27361092, "result": 0.05523658, "set": 0.04147638, "sets": 0.07744301, "subset": 0.09031626, "sum": 0.16063186, "takes": 0.16958181, "theorem": 0.0052762, "there exists": 0.06973147, "thus": 0.03080213, "total": 0.27361092, "two": 0.01267654, "type": 0.1011494, "union": 0.1399234, "valid": 0.20982577, "values": 0.10420588, "von": 0.23336697, "whose": 0.15535006, "zero": 0.05390181}}
+{"term": "finite dimensional", "context": {}}
+{"term": "finite limit", "context": {}}
+{"term": "finite number", "context": {}}
+{"term": "finite set", "context": {}}
+{"term": "finite union", "context": {}}
+{"term": "finitely", "context": {"many": 0.70552896, "only": 0.44628489, "show": 0.55050766}}
+{"term": "finitely many", "context": {"only": 0.63805299, "show": 0.76999245}}
+{"term": "first", "context": {"all": 0.04817822, "bound": 0.16736604, "case": 0.03149093, "cases": 0.16510552, "condition": 0.10106191, "consider": 0.11039721, "determine": 0.28429335, "each": 0.08187273, "equality": 0.23797124, "equivalent": 0.14574373, "factor": 0.28429335, "follows": 0.08590178, "groups": 0.23494098, "ideals": 0.11575315, "immediate": 0.31316264, "implies": 0.12526064, "inequality": 0.26381027, "into": 0.16736604, "let": 0.04933598, "note": 0.16970069, "obtain": 0.13191974, "one": 0.01959661, "only": 0.03115107, "order": 0.07464806, "part": 0.20222208, "product": 0.17461302, "proof": 0.11039721, "right": 0.15102025, "second": 0.10166788, "show": 0.08326886, "since": 0.04372674, "some": 0.07402622, "suppose": 0.19178386, "theorem": 0.03344806, "therefore": 0.13773525, "trivially": 0.31316264, "two": 0.04252333, "use": 0.14083141, "used": 0.14921761}}
+{"term": "first condition", "context": {}}
+{"term": "first determine", "context": {}}
+{"term": "first equality", "context": {}}
+{"term": "first factor", "context": {"right": 1.0}}
+{"term": "first order", "context": {"order": 1.0}}
+{"term": "first part", "context": {}}
+{"term": "first show", "context": {}}
+{"term": "five", "context": {}}
+{"term": "fix", "context": {"choose": 0.75222119, "let": 0.37435862, "prime": 0.5422351}}
+{"term": "fixed", "context": {"any": 0.32716242, "function": 0.37232832, "let": 0.28819642, "one": 0.28665931, "space": 0.46676477, "while": 0.60929163}}
+{"term": "focus", "context": {}}
+{"term": "follow", "context": {"immediately": 0.74813963, "lemma": 0.37570286, "proposition": 0.44406558, "theorem": 0.31928077}}
+{"term": "follow immediately", "context": {}}
+{"term": "following", "context": {"above": 0.07187204, "action": 0.12292355, "addition": 0.31464644, "all": 0.01892249, "between": 0.09025503, "bounded": 0.09770542, "conditions": 0.12486527, "consider": 0.10461715, "corresponding": 0.13105284, "define": 0.12892617, "definition": 0.1500834, "diagram": 0.26821637, "each": 0.05062184, "easy": 0.24105652, "enough": 0.1540248, "equivalent": 0.11071085, "example": 0.16746661, "fact": 0.09144063, "functions": 0.11071085, "gives": 0.12292355, "group": 0.0286432, "holds": 0.12408181, "implies": 0.06428078, "integer": 0.07942758, "integral": 0.05965933, "lemma": 0.0536142, "map": 0.09770542, "means": 0.17129533, "need": 0.14030676, "notation": 0.21146061, "obtain": 0.09770542, "one": 0.01919313, "only": 0.00290357, "order": 0.02455475, "proof": 0.07745731, "properties": 0.16999462, "property": 0.14283477, "proposition": 0.06981984, "prove": 0.07554334, "result": 0.12408181, "results": 0.12103654, "see": 0.02958666, "set": 0.00039919, "small": 0.09770542, "small enough": 0.24105652, "statement": 0.18118464, "statements": 0.31464644, "still": 0.2217863, "subset": 0.10317657, "take": 0.14546195, "theorem": 0.05149461, "thus": 0.03451421, "two": 0.04076229, "use": 0.13324925}}
+{"term": "following definition", "context": {}}
+{"term": "following diagram", "context": {}}
+{"term": "following lemma", "context": {}}
+{"term": "following properties", "context": {}}
+{"term": "following proposition", "context": {}}
+{"term": "following result", "context": {}}
+{"term": "following statement", "context": {}}
+{"term": "following theorem", "context": {}}
+{"term": "following two", "context": {"each": 1.0}}
+{"term": "follows", "context": {"above": 0.09311623, "action": 0.11722452, "all": 0.03172543, "any": 0.03431831, "applied": 0.24438975, "case": 0.02384507, "claim": 0.23642859, "condition": 0.06248387, "corollary": 0.15504994, "define": 0.12328156, "defined": 0.06023061, "definition": 0.14463062, "determined": 0.16603488, "directly": 0.22600927, "each": 0.04426725, "equality": 0.17300928, "fact": 0.14738985, "first": 0.08154801, "formula": 0.13230718, "function": 0.03118252, "given": 0.04296737, "group": 0.02208934, "hence": 0.05805004, "holds": 0.05645957, "ideal": 0.09046523, "immediately": 0.1954588, "induction": 0.23642859, "integral": 0.08079279, "last": 0.16603488, "lemma": 0.07469285, "levi": 0.23642859, "map": 0.09177773, "now": 0.08154801, "operator": 0.17915823, "polynomial": 0.04492669, "previous": 0.14860775, "previous lemma": 0.26383469, "proof": 0.11819708, "proposition": 0.06363932, "ring": 0.07538256, "same": 0.05567815, "same way": 0.31068573, "satisfies": 0.17915823, "second": 0.12499284, "section": 0.01664276, "see": 0.05044745, "sense": 0.17915823, "show": 0.04559262, "since": 0.03546073, "small": 0.09177773, "statement": 0.14860775, "theorem": 0.0328245, "there": 0.00779908, "two": 0.0069122, "way": 0.1427265, "while": 0.15851694}}
+{"term": "follows directly", "context": {}}
+{"term": "form", "context": {"basis": 0.27402751, "case": 0.0986898, "coordinates": 0.33064207, "elements": 0.15194733, "free": 0.27047774, "function": 0.13791284, "gives": 0.26598783, "into": 0.24430886, "only": 0.09832556, "positive": 0.15194733, "restriction": 0.29970249, "section": 0.12149847, "set": 0.14836421, "some": 0.17521497, "studied": 0.33064207, "suitable": 0.40056091, "takes": 0.31672977}}
+{"term": "formal", "context": {}}
+{"term": "former", "context": {}}
+{"term": "forms", "context": {"all": 0.51421486, "ring": 0.66978258, "set": 0.53569989}}
+{"term": "formula", "context": {"action": 0.30589468, "corollary": 0.35645537, "defined": 0.19307843, "follows": 0.17685307, "generalized": 0.43924124, "given": 0.20663625, "gives": 0.30589468, "obtain": 0.27188034, "obtained": 0.30589468, "one": 0.12934926, "prove": 0.24198802, "same": 0.22362657, "thus": 0.18664773, "using": 0.23234165}}
+{"term": "formulas", "context": {}}
+{"term": "formulate", "context": {}}
+{"term": "formulated", "context": {}}
+{"term": "formulation", "context": {}}
+{"term": "forward", "context": {}}
+{"term": "found", "context": {"dimension": 0.71793079, "some": 0.69611449}}
+{"term": "four", "context": {}}
+{"term": "fourth", "context": {}}
+{"term": "fractions", "context": {}}
+{"term": "framework", "context": {}}
+{"term": "free", "context": {"basis": 0.3461014, "case": 0.14016355, "form": 0.27003265, "group": 0.16907338, "locally": 0.44153791, "module": 0.42979459, "modules": 0.38873339, "non": 0.19116702, "rank": 0.41064925, "two": 0.15196765}}
+{"term": "frisch", "context": {}}
+{"term": "full", "context": {"obtained": 1.0}}
+{"term": "function", "context": {"all": 0.01962294, "any": 0.01499803, "because": 0.09804758, "boundary": 0.21273192, "bounded": 0.08811173, "case": 0.00597509, "check": 0.17743546, "class": 0.10225895, "condition": 0.03926335, "constant": 0.14560916, "continuous": 0.22736644, "corresponding": 0.11710182, "define": 0.13886405, "defined": 0.09067948, "definition": 0.11003474, "degree": 0.14459641, "denote": 0.08371478, "determine": 0.21273192, "determined": 0.15208604, "equivalent": 0.09941781, "every": 0.05975191, "extension": 0.15561633, "field": 0.07309784, "fixed": 0.17236862, "follows": 0.02686449, "form": 0.10524586, "given": 0.04606043, "homogeneous": 0.21273192, "identically": 0.24695987, "identically zero": 0.27670623, "invariant": 0.09804758, "let": 0.02056982, "moreover": 0.13200532, "need": 0.12514658, "note": 0.11901124, "one": 0.01985822, "order": 0.00090825, "points": 0.21273192, "polynomial": 0.04774843, "proposition": 0.04025879, "represented": 0.19597963, "respectively": 0.16770757, "see": 0.06925698, "set": 0.00351998, "show": 0.04832215, "since": 0.03959328, "smooth": 0.15561633, "still": 0.19597963, "suppose": 0.13707216, "thus": 0.03317737, "two": 0.01499803, "uniquely": 0.20375542, "vanishes": 0.17236862, "vanishing": 0.23634293, "zero": 0.09670886}}
+{"term": "function defined", "context": {}}
+{"term": "function field", "context": {}}
+{"term": "functions", "context": {"all": 0.04269953, "both": 0.15497895, "classes": 0.21042444, "condition": 0.09412679, "construct": 0.32846041, "defined": 0.15526214, "denote": 0.1469809, "following": 0.11443806, "generally": 0.28971287, "group": 0.08082172, "holomorphic": 0.3764536, "ideals": 0.13648765, "induced": 0.24171968, "invariant": 0.16402304, "lemma": 0.05864021, "let": 0.07189962, "number": 0.11765909, "operators": 0.22431879, "polynomial": 0.10421581, "polynomials": 0.20439981, "positive": 0.10287131, "set": 0.05162684, "sets": 0.11443806, "space": 0.14211998, "there": 0.03810888, "two": 0.11326779, "useful": 0.3003862, "vanish": 0.3764536}}
+{"term": "functions defined", "context": {}}
+{"term": "functor", "context": {}}
+{"term": "fundamental", "context": {}}
+{"term": "further", "context": {"approach": 0.83623012, "consider": 0.54837869}}
+{"term": "furthermore", "context": {}}
+{"term": "fwf", "context": {"austrian": 0.49734469, "austrian science": 0.52884331, "n18": 0.47499607, "science": 0.49734469}}
+{"term": "gains", "context": {"one": 1.0}}
+{"term": "gave", "context": {}}
+{"term": "gcd", "context": {}}
+{"term": "general", "context": {"because": 0.2032391, "case": 0.14851172, "extended": 0.27962744, "finite": 0.14554621, "however": 0.30829872, "lie": 0.39873231, "more": 0.24360404, "need": 0.24154603, "obtained": 0.22018406, "only": 0.07269323, "order": 0.06592371, "over": 0.11739805, "proper": 0.32330674, "prove": 0.16195919, "result": 0.14618186, "rings": 0.22502758, "see": 0.13886004, "setting": 0.33508626, "since": 0.08723221, "small": 0.18919386, "theorem": 0.07534883, "there": 0.05354465, "two": 0.08584092}}
+{"term": "general case", "context": {}}
+{"term": "general setting", "context": {"extended": 1.0}}
+{"term": "generality", "context": {"loss": 0.56145835, "without": 0.51875059, "without loss": 0.64471881}}
+{"term": "generalization", "context": {}}
+{"term": "generalizations", "context": {}}
+{"term": "generalize", "context": {}}
+{"term": "generalized", "context": {"case": 0.33776331, "formula": 0.57586701, "invariant": 0.52505166, "terms": 0.52783889}}
+{"term": "generalizes", "context": {"classical": 0.75873982, "operator": 0.6513938}}
+{"term": "generally", "context": {"functions": 0.6513597, "more": 0.75876909}}
+{"term": "generate", "context": {}}
+{"term": "generated", "context": {"all": 0.22109568, "elements": 0.31474157, "let": 0.26654005, "subgroup": 0.61351052, "type": 0.42043389, "whose": 0.47733744}}
+{"term": "generates", "context": {}}
+{"term": "generator", "context": {"degree": 0.84176778, "only": 0.53983979}}
+{"term": "generators", "context": {"ideals": 1.0}}
+{"term": "generic", "context": {"let": 0.41476169, "point": 0.78499785, "since": 0.46016423}}
+{"term": "generic point", "context": {"let": 1.0}}
+{"term": "geometric", "context": {}}
+{"term": "geometry", "context": {}}
+{"term": "get", "context": {"algebra": 0.57479429, "all": 0.31502917, "one": 0.31558868, "proposition": 0.42025098, "since": 0.36251987, "thus": 0.40341093}}
+{"term": "gets", "context": {"one": 1.0}}
+{"term": "give", "context": {"lower": 0.46836413, "now": 0.36450616, "result": 0.36809561, "rise": 0.64682046, "section": 0.3064298}}
+{"term": "give rise", "context": {}}
+{"term": "given", "context": {"above": 0.0928513, "all": 0.00755097, "any": 0.08024459, "case": 0.01975427, "classes": 0.18032739, "consider": 0.09879848, "coordinates": 0.23656402, "definition": 0.1761306, "denote": 0.14389282, "equivalence": 0.21256518, "explicitly": 0.22355996, "fact": 0.1136879, "follows": 0.04534047, "formula": 0.16312654, "function": 0.05641672, "holds": 0.08308983, "ideal": 0.11897364, "induces": 0.25247971, "invariant": 0.13252848, "law": 0.30191835, "map": 0.16979727, "more": 0.08914528, "moreover": 0.17412132, "next": 0.21256518, "next theorem": 0.351357, "number": 0.08476814, "order": 0.01354819, "over": 0.05814939, "polynomial": 0.13627432, "power": 0.23656402, "proof": 0.09879848, "relation": 0.13420679, "section": 0.09051257, "set": 0.0456669, "since": 0.03201147, "some": 0.0623639, "subspace": 0.23656402, "terms": 0.13420679, "theorem": 0.05814939, "there": 0.03174181, "two": 0.03080595, "under": 0.10528703, "well": 0.20012945, "zero": 0.08145011}}
+{"term": "given any", "context": {}}
+{"term": "gives", "context": {"between": 0.19301025, "case": 0.12851483, "commutative": 0.22039316, "correspondence": 0.43473001, "every": 0.16589433, "explicit": 0.32619997, "following": 0.13241618, "form": 0.25152472, "formula": 0.24430297, "lemma": 0.10352429, "new": 0.33469886, "order": 0.0929791, "proposition": 0.17099697, "rise": 0.3554572, "turn": 0.34433412, "using": 0.16945838}}
+{"term": "gives rise", "context": {"every": 1.0}}
+{"term": "giving", "context": {"lower": 0.67186447, "part": 0.74067411}}
+{"term": "global", "context": {"assumptions": 1.0}}
+{"term": "going", "context": {}}
+{"term": "good", "context": {}}
+{"term": "gradient", "context": {}}
+{"term": "grant", "context": {"epsrc": 1.0}}
+{"term": "greater", "context": {}}
+{"term": "greatest", "context": {"integer": 1.0}}
+{"term": "greatest integer", "context": {}}
+{"term": "group", "context": {"abelian": 0.15439867, "abstract": 0.20143398, "acting": 0.23701482, "action": 0.1256723, "affine": 0.20143398, "any": 0.00631521, "because": 0.0795246, "canonical": 0.23701482, "class": 0.08323699, "commutative": 0.08453661, "corresponding": 0.11713465, "cyclic": 0.23701482, "defined": 0.04680766, "definition": 0.09009146, "denote": 0.08770348, "dimension": 0.0356909, "direct": 0.23701482, "elements": 0.05500184, "every": 0.0457664, "finite": 0.05831475, "following": 0.0219502, "follows": 0.01677566, "free": 0.11392534, "functions": 0.05991902, "groups": 0.14503968, "hence": 0.04515164, "homomorphism": 0.1302723, "induces": 0.16585314, "lattice": 0.23701482, "left": 0.10341277, "let": 0.03744867, "limit": 0.17270762, "map": 0.070766, "maximal": 0.07281957, "monoid": 0.16585314, "natural": 0.13358521, "normal": 0.20143398, "normal subgroup": 0.23701482, "one": 0.01059953, "other": 0.06505653, "over": 0.04680766, "pairwise": 0.20143398, "polynomial": 0.03518516, "projective": 0.12422623, "quotient": 0.13245698, "recall": 0.12422623, "restriction": 0.13358521, "section": 0.01370504, "see": 0.03937788, "since": 0.04276366, "small": 0.070766, "structure": 0.16174437, "subgroup": 0.16174437, "sum": 0.13712677, "there": 0.0332106, "two": 0.00631521, "under": 0.05991902, "units": 0.20143398, "whose": 0.13245698}}
+{"term": "group see", "context": {}}
+{"term": "group structure", "context": {}}
+{"term": "groups", "context": {"abelian": 0.55755362, "all": 0.23121488, "finite": 0.29686129, "first": 0.33537114, "group": 0.2871743, "limit": 0.5938048}}
+{"term": "guarantees", "context": {}}
+{"term": "guide", "context": {}}
+{"term": "hamilton", "context": {"cayley": 1.0}}
+{"term": "hamiltonian", "context": {"considered": 1.0}}
+{"term": "hand", "context": {"all": 0.19488199, "both": 0.40619489, "other": 0.44368094, "right": 0.42998978, "second": 0.31546461, "side": 0.56192955}}
+{"term": "hand side", "context": {"right": 0.7821001, "second": 0.62315282}}
+{"term": "happens", "context": {}}
+{"term": "hausdorff", "context": {"measure": 1.0}}
+{"term": "help", "context": {}}
+{"term": "hence", "context": {"all": 0.0818257, "always": 0.28337209, "bound": 0.1928012, "case": 0.04003438, "closure": 0.32426465, "condition": 0.14128378, "elements": 0.12836433, "finite": 0.07804301, "follows": 0.06875121, "group": 0.07041325, "implies": 0.18635391, "integer": 0.13110476, "integral": 0.10748008, "lemma": 0.11811871, "linear": 0.24089429, "maximal": 0.15615079, "non": 0.12608782, "non zero": 0.24089429, "note": 0.19542608, "only": 0.03965227, "order": 0.03306896, "proposition": 0.11962272, "set": 0.06911758, "small": 0.15294828, "some": 0.12031581, "theorem": 0.00977656, "there": 0.05348867, "there exists": 0.13110476, "therefore": 0.15948677, "unique": 0.23631865, "upper": 0.27574233, "upper bound": 0.32426465, "yields": 0.30123516, "zero": 0.10927908}}
+{"term": "here", "context": {"case": 0.10080261, "cases": 0.23832047, "consider": 0.18201397, "let": 0.08945631, "lies": 0.40406335, "means": 0.28467197, "other": 0.22572721, "presented": 0.44149685, "product": 0.2481057, "results": 0.22968928, "space": 0.19348741, "study": 0.33990866, "theorem": 0.07310427, "use": 0.21333723, "used": 0.28911456}}
+{"term": "high", "context": {"order": 1.0}}
+{"term": "higher", "context": {}}
+{"term": "highly", "context": {}}
+{"term": "hold", "context": {"analogous": 1.0}}
+{"term": "holds", "context": {"above": 0.12327631, "all": 0.10031526, "any": 0.08514341, "assume": 0.22397538, "condition": 0.16129933, "each": 0.0972288, "every": 0.14824591, "following": 0.15209377, "follows": 0.0685837, "given": 0.09564978, "indeed": 0.24045174, "inequality": 0.30703432, "integral": 0.10830654, "lemma": 0.10089669, "only": 0.09564978, "order": 0.03198566, "previous": 0.22397538, "previous lemma": 0.36394616, "principal": 0.24514481, "property": 0.24355046, "proposition": 0.08746953, "result": 0.14533059, "same": 0.14438137, "say": 0.2887128, "see": 0.07144484, "set": 0.03566818, "theorem": 0.06500731, "therefore": 0.16164797, "thus": 0.0774848, "true": 0.2887128, "two": 0.05185212, "vanishes": 0.27374303}}
+{"term": "holds true", "context": {"above": 1.0}}
+{"term": "holomorphic", "context": {"functions": 1.0}}
+{"term": "homogeneous", "context": {"degree": 0.59249024, "function": 0.42322845, "respectively": 0.68544365}}
+{"term": "homomorphism", "context": {"commutative": 0.32649485, "group": 0.21594038, "ideal": 0.30201632, "image": 0.44229874, "kernel": 0.52026484, "map": 0.30366858, "onto": 0.39714821, "since": 0.19827259}}
+{"term": "homomorphisms", "context": {}}
+{"term": "horizontal", "context": {"natural": 0.65673356, "vertical": 0.75412269}}
+{"term": "however", "context": {"both": 0.42270711, "general": 0.40630113, "order": 0.25591179, "partial": 0.63380524, "proposition": 0.32921975, "since": 0.28399387}}
+{"term": "however both", "context": {}}
+{"term": "hyperplane", "context": {}}
+{"term": "hypothesis", "context": {"each": 0.34809449, "induction": 0.6534738, "proposition": 0.33532694, "under": 0.44445267, "using": 0.37658982}}
+{"term": "idea", "context": {}}
+{"term": "ideal", "context": {"above": 0.1410113, "any": 0.10834009, "class": 0.18523173, "coincides": 0.39597103, "consider": 0.14687691, "each": 0.11869451, "every": 0.13388151, "exists": 0.13220651, "follows": 0.09415219, "given": 0.11734166, "homomorphism": 0.24968958, "indeed": 0.24140395, "itself": 0.39597103, "maximal": 0.17095555, "module": 0.30784353, "moreover": 0.22116653, "non": 0.11601432, "non zero": 0.24542485, "only": 0.06858117, "prime": 0.15216861, "quotient": 0.22416045, "theorem": 0.04232756, "there": 0.05221701, "there exists": 0.14894607, "union": 0.23399221}}
+{"term": "ideals", "context": {"above": 0.11142538, "algebras": 0.26804655, "case": 0.04787437, "certain": 0.26804655, "commutative": 0.15197555, "condition": 0.08332253, "consider": 0.1165959, "correspond": 0.26804655, "define": 0.16424278, "defined": 0.08125533, "epimorphism": 0.29318956, "first": 0.10081243, "functions": 0.12223708, "generators": 0.33617182, "induced": 0.21550536, "infinitely": 0.27935237, "infinitely many": 0.33617182, "many": 0.16048343, "obtain": 0.13534042, "other": 0.12844329, "polynomial": 0.09235816, "principal": 0.20346569, "see": 0.07228003, "sets": 0.10151311, "show": 0.09296911, "some": 0.08491945, "symmetric": 0.22506429, "terms": 0.14738009, "theorem": 0.02443587, "there": 0.0331534, "two": 0.05748277, "using": 0.10820334}}
+{"term": "ideas", "context": {}}
+{"term": "identical", "context": {}}
+{"term": "identically", "context": {"function": 0.71166375, "zero": 0.70252026}}
+{"term": "identically zero", "context": {"function": 1.0}}
+{"term": "identification", "context": {}}
+{"term": "identified", "context": {}}
+{"term": "identify", "context": {"plane": 0.77170759, "values": 0.63597752}}
+{"term": "identifying", "context": {}}
+{"term": "identity", "context": {"element": 0.37425968, "identity element": 0.66175954, "let": 0.26214121, "semigroup": 0.59437866}}
+{"term": "identity element", "context": {"identity": 0.70710678, "semigroup": 0.70710678}}
+{"term": "ifa", "context": {}}
+{"term": "ignored", "context": {}}
+{"term": "iii", "context": {"order": 0.659767, "see": 0.75147023}}
+{"term": "illustrating", "context": {}}
+{"term": "image", "context": {"homomorphism": 0.51963508, "inverse": 0.60227539, "map": 0.40375001, "under": 0.45191776}}
+{"term": "images", "context": {"under": 1.0}}
+{"term": "immediate", "context": {"consequence": 0.84469109, "first": 0.5352541}}
+{"term": "immediate consequence", "context": {}}
+{"term": "immediately", "context": {"bound": 0.50294326, "follow": 0.65633264, "follows": 0.32746363, "proposition": 0.3535108, "theorem": 0.28995385}}
+{"term": "implies", "context": {"all": 0.0917829, "basis": 0.20621588, "combination": 0.29854871, "condition": 0.13007921, "exists": 0.15425637, "first": 0.12966398, "following": 0.07072852, "hence": 0.17157504, "lemma": 0.09230483, "linear": 0.22179007, "necessarily": 0.37952012, "one": 0.024547, "order": 0.03044641, "over": 0.07653493, "part": 0.24347651, "particular": 0.17517103, "proposition": 0.08025185, "result": 0.10230706, "same": 0.10145499, "sense": 0.23610002, "sets": 0.10061265, "shows": 0.19336545, "similarly": 0.27734558, "since": 0.11705908, "some": 0.08088998, "theorem": 0.00900123, "theoretic": 0.32843285, "there": 0.100334, "there exists": 0.15059158, "turn": 0.31707143}}
+{"term": "imply", "context": {"lemma": 0.51384561, "proof": 0.69093127, "theorem": 0.50850434}}
+{"term": "implying", "context": {}}
+{"term": "importance", "context": {}}
+{"term": "important", "context": {}}
+{"term": "impose", "context": {}}
+{"term": "imposed", "context": {"conditions": 1.0}}
+{"term": "impossible", "context": {}}
+{"term": "include", "context": {"examples": 1.0}}
+{"term": "included", "context": {}}
+{"term": "includes", "context": {}}
+{"term": "including", "context": {}}
+{"term": "incompressibility", "context": {}}
+{"term": "incompressible", "context": {}}
+{"term": "increasing", "context": {}}
+{"term": "indeed", "context": {"action": 0.41162436, "case": 0.21944669, "consider": 0.33862871, "holds": 0.31494338, "ideal": 0.36904859, "integral": 0.31005422, "operators": 0.48313784, "set": 0.2149126, "since": 0.23792797}}
+{"term": "indeed consider", "context": {}}
+{"term": "indeed since", "context": {"set": 1.0}}
+{"term": "independent", "context": {}}
+{"term": "independently", "context": {}}
+{"term": "index", "context": {}}
+{"term": "indicated", "context": {}}
+{"term": "individual", "context": {}}
+{"term": "induce", "context": {}}
+{"term": "induced", "context": {"every": 0.32179993, "functions": 0.34939316, "ideals": 0.34781703, "operation": 0.51535217, "power": 0.5335993, "since": 0.24657386, "there": 0.20561566}}
+{"term": "induces", "context": {"action": 0.46212815, "given": 0.35267395, "group": 0.32189996, "transfer": 0.74728781}}
+{"term": "induction", "context": {"follows": 0.43005781, "hypothesis": 0.74796525, "using": 0.50556726}}
+{"term": "induction hypothesis", "context": {}}
+{"term": "inequality", "context": {"condition": 0.44833171, "first": 0.48527193, "holds": 0.48976281, "therefore": 0.56889561}}
+{"term": "inf", "context": {}}
+{"term": "infinite", "context": {"any": 0.47863286, "element": 0.60120471, "space": 0.63989333}}
+{"term": "infinitely", "context": {"ideals": 0.63070313, "many": 0.7760242}}
+{"term": "infinitely many", "context": {"ideals": 1.0}}
+{"term": "information", "context": {"about": 1.0}}
+{"term": "information about", "context": {}}
+{"term": "initial", "context": {}}
+{"term": "injective", "context": {}}
+{"term": "insensitive", "context": {}}
+{"term": "insert", "context": {}}
+{"term": "instance", "context": {}}
+{"term": "instead", "context": {"dimension": 0.42762424, "one": 0.31366065, "theorem": 0.28678102, "use": 0.53065241, "write": 0.59575093}}
+{"term": "integer", "context": {"all": 0.03965993, "always": 0.26904888, "any": 0.06295308, "between": 0.14470657, "characteristic": 0.2354709, "class": 0.1700093, "consider": 0.13105721, "degree": 0.19298386, "denote": 0.14725834, "each": 0.10243596, "every": 0.11785945, "exists": 0.11615837, "following": 0.08471315, "greatest": 0.38403027, "hence": 0.11700385, "integral": 0.11207486, "let": 0.04082162, "over": 0.09034141, "polynomials": 0.20650368, "positive": 0.15126549, "prime": 0.13643132, "same": 0.11449685, "set": 0.04887121, "sets": 0.11368037, "some": 0.12353005, "strict": 0.38403027, "take": 0.20358728, "there": 0.03492325, "there exists": 0.1331586, "valued": 0.22705625, "valued polynomials": 0.33451048, "zero": 0.11368037}}
+{"term": "integer valued", "context": {"polynomials": 1.0}}
+{"term": "integer valued polynomials", "context": {}}
+{"term": "integers", "context": {"algebraic": 0.30854958, "all": 0.1024691, "any": 0.13020666, "between": 0.22755901, "corollary": 0.31665793, "denote": 0.23059767, "field": 0.24958124, "let": 0.10385243, "negative": 0.35330607, "non": 0.17398174, "non negative": 0.41908392, "number": 0.19457051, "number field": 0.36011557, "polynomial": 0.17805301, "ring": 0.21638582, "set": 0.11343792, "there": 0.09682864}}
+{"term": "integral", "context": {"all": 0.01792404, "any": 0.04039944, "assume": 0.15695819, "behavior": 0.35020461, "between": 0.11928282, "called": 0.18184423, "case": 0.02971824, "characteristic": 0.2068607, "chosen": 0.27447304, "closed": 0.15290208, "coincide": 0.21606553, "conclude": 0.27447304, "definition": 0.15290208, "degree": 0.16586525, "element": 0.09855068, "elements": 0.07783017, "enough": 0.18490846, "every": 0.09337822, "family": 0.24652277, "field": 0.10917688, "following": 0.06139558, "follows": 0.08239699, "hence": 0.09255265, "holds": 0.0909306, "indeed": 0.19874146, "integer": 0.10814026, "let": 0.01904494, "moreover": 0.17891043, "one": 0.06598387, "only": 0.0293892, "prime": 0.11129809, "projective": 0.19874146, "proposition": 0.07030264, "result": 0.0909306, "same": 0.09013367, "set": 0.02681194, "show": 0.07984789, "showing": 0.30242331, "since": 0.04156454, "some": 0.07089947, "sufficient": 0.23925986, "there": 0.01335365, "two": 0.06834971}}
+{"term": "integral elements", "context": {}}
+{"term": "integrality", "context": {"some": 0.61750503, "values": 0.78656693}}
+{"term": "integrally", "context": {"case": 0.30655974, "closed": 0.51498735, "domain": 0.59254779, "only": 0.306003, "ring": 0.44278486}}
+{"term": "integrally closed", "context": {"case": 0.36654876, "domain": 0.68174074, "only": 0.36593517, "ring": 0.51668463}}
+{"term": "integrals", "context": {}}
+{"term": "integration", "context": {}}
+{"term": "interaction", "context": {}}
+{"term": "interest", "context": {}}
+{"term": "interesting", "context": {}}
+{"term": "interior", "context": {}}
+{"term": "intersect", "context": {}}
+{"term": "intersection", "context": {"all": 0.38757192, "obtain": 0.55228916, "over": 0.43013885, "ring": 0.51831858, "theorem": 0.30181303}}
+{"term": "intersections", "context": {}}
+{"term": "interval", "context": {"closed": 0.45486462, "empty": 0.49118217, "non": 0.30826904, "non empty": 0.58559474, "using": 0.33747186}}
+{"term": "intervals", "context": {"closed": 0.31420854, "disjoint": 0.48964965, "finite": 0.20807404, "length": 0.44062314, "note": 0.32667682, "open": 0.43358533, "there": 0.15046903, "union": 0.32667682}}
+{"term": "into", "context": {"account": 0.32182559, "all": 0.08453463, "closed": 0.20938045, "dimension": 0.14181012, "each": 0.16641206, "embeds": 0.39187232, "factors": 0.28925572, "first": 0.14987466, "form": 0.20413701, "irreducible": 0.32182559, "monoids": 0.39187232, "other": 0.17828485, "remaining": 0.32182559, "show": 0.14181012, "taking": 0.28925572}}
+{"term": "into account", "context": {"taking": 1.0}}
+{"term": "into irreducible", "context": {}}
+{"term": "intrinsic", "context": {}}
+{"term": "introduce", "context": {"notations": 0.39103719, "notion": 0.49727212, "now": 0.23748677, "order": 0.16539806, "section": 0.19497204, "sets": 0.20728096, "some": 0.18677452, "some notations": 0.49727212, "study": 0.39103719}}
+{"term": "introduce some", "context": {"notations": 1.0}}
+{"term": "introduce some notations", "context": {}}
+{"term": "introduced", "context": {"below": 0.61513528, "conditions": 0.41520289, "corresponding": 0.42383273, "terms": 0.39546167, "using": 0.33643876}}
+{"term": "introduction", "context": {}}
+{"term": "invariance", "context": {}}
+{"term": "invariant", "context": {"action": 0.20848594, "any": 0.0934063, "approximations": 0.4103079, "choose": 0.28396583, "construct": 0.36143212, "dimension": 0.13375836, "function": 0.1187255, "functions": 0.16703943, "generalized": 0.31255633, "given": 0.13101965, "let": 0.07156266, "one": 0.07070098, "onto": 0.25940573, "operator": 0.27309622, "operators": 0.25537532, "show": 0.13375836, "some": 0.12460497, "subspace": 0.29682184, "theorem": 0.05582817, "thus": 0.1154196, "under": 0.19562993}}
+{"term": "invariant under", "context": {"action": 1.0}}
+{"term": "invariants", "context": {}}
+{"term": "inverse", "context": {"image": 0.65477523, "left": 0.54682794, "map": 0.52177447}}
+{"term": "inverse image", "context": {}}
+{"term": "invertible", "context": {}}
+{"term": "investigate", "context": {}}
+{"term": "investigated", "context": {}}
+{"term": "investigation", "context": {}}
+{"term": "involution", "context": {}}
+{"term": "involves", "context": {"only": 1.0}}
+{"term": "involving", "context": {"type": 1.0}}
+{"term": "irreducible", "context": {"into": 0.5872547, "let": 0.34721301, "root": 0.73114639}}
+{"term": "isolated", "context": {}}
+{"term": "isomorphic", "context": {"commutative": 0.81480353, "since": 0.57973718}}
+{"term": "isomorphism", "context": {"map": 0.57256975, "rank": 0.81985601}}
+{"term": "isomorphisms", "context": {}}
+{"term": "itself", "context": {"ideal": 1.0}}
+{"term": "ivi", "context": {}}
+{"term": "jordan", "context": {"see": 0.77931338, "theorem": 0.62663439}}
+{"term": "just", "context": {"measures": 0.66010301, "one": 0.26573594, "rather": 0.66010301, "set": 0.24065004}}
+{"term": "justified", "context": {}}
+{"term": "keeping", "context": {}}
+{"term": "ker", "context": {}}
+{"term": "kernel", "context": {"every": 0.59001018, "homomorphism": 0.80739581}}
+{"term": "key", "context": {}}
+{"term": "know", "context": {"already": 1.0}}
+{"term": "known", "context": {"well": 1.0}}
+{"term": "koch", "context": {}}
+{"term": "krull", "context": {"finite": 1.0}}
+{"term": "lack", "context": {}}
+{"term": "laplacian", "context": {}}
+{"term": "large", "context": {"any": 0.18315184, "arbitrarily": 0.46642013, "dimension": 0.23089107, "even": 0.44242125, "prove": 0.26029221, "results": 0.31694884, "space": 0.27573707, "sufficiently": 0.39573726, "values": 0.31466317}}
+{"term": "larger", "context": {"quadratic": 1.0}}
+{"term": "last", "context": {"condition": 0.27544081, "due": 0.4585913, "equality": 0.4441698, "follows": 0.25347021, "one": 0.19921682, "proof": 0.33080824, "proposition": 0.3190431, "statement": 0.44875661}}
+{"term": "last equality", "context": {"due": 1.0}}
+{"term": "last one", "context": {}}
+{"term": "last statement", "context": {}}
+{"term": "later", "context": {"result": 1.0}}
+{"term": "latter", "context": {"equivalent": 0.73769695, "ring": 0.67513199}}
+{"term": "lattice", "context": {"group": 1.0}}
+{"term": "lattices", "context": {}}
+{"term": "law", "context": {"composition": 0.84503781, "given": 0.53470656}}
+{"term": "lder", "context": {}}
+{"term": "lead", "context": {"cases": 1.0}}
+{"term": "leading", "context": {}}
+{"term": "leads", "context": {}}
+{"term": "least", "context": {"element": 0.34228252, "exists": 0.33055495, "one": 0.28623036, "say": 0.58446323, "since": 0.29230763, "there": 0.27788469, "there exists": 0.35878757, "two": 0.24219588}}
+{"term": "least one", "context": {"exists": 0.5863906, "there": 0.51699421, "there exists": 0.62358885}}
+{"term": "least two", "context": {}}
+{"term": "leaves", "context": {}}
+{"term": "led", "context": {}}
+{"term": "left", "context": {"above": 0.23877015, "all": 0.13141591, "checks": 0.50189031, "condition": 0.19808873, "group": 0.18083938, "inverse": 0.4516561, "prove": 0.24369004, "right": 0.333867, "since": 0.16220052, "some": 0.20040041, "there": 0.12546436, "thus": 0.18870709, "write": 0.33047922}}
+{"term": "lemma", "context": {"above": 0.06989046, "again": 0.13983148, "any": 0.01349354, "applied": 0.21498674, "applying": 0.23363765, "because": 0.10595553, "below": 0.23363765, "between": 0.06139568, "bound": 0.10088231, "bounded": 0.06860662, "case": 0.00344798, "closed": 0.09301429, "complete": 0.16241279, "condition": 0.04050897, "consequence": 0.19735683, "defined": 0.01206074, "dimension": 0.02430748, "discussion": 0.19735683, "due": 0.12929511, "each": 0.02303623, "element": 0.06818426, "elements": 0.02240983, "every": 0.03703263, "exists": 0.06177592, "fact": 0.08883015, "follow": 0.18869977, "following": 0.05189113, "follows": 0.07164277, "functions": 0.0549071, "gives": 0.09301429, "hence": 0.09566085, "holds": 0.07966856, "implies": 0.08119408, "imply": 0.19735683, "maximal": 0.07120023, "need": 0.10983883, "now": 0.03250765, "obtain": 0.11354451, "one": 0.01126849, "otherwise": 0.16241279, "positive": 0.02240983, "previous": 0.14940297, "prime": 0.05388611, "proof": 0.12023411, "proposition": 0.01533026, "prove": 0.07344377, "proved": 0.14376188, "recall": 0.13612581, "remark": 0.12929511, "result": 0.03473067, "second": 0.04106074, "see": 0.07390194, "sets": 0.03324022, "simpler": 0.23363765, "suffices": 0.20735067, "technical": 0.27857554, "there": 0.03299511, "there exists": 0.0509162, "therefore": 0.07390194, "thus": 0.06685092, "thus using": 0.27857554, "under": 0.0549071, "use": 0.13612581, "used": 0.08435723, "using": 0.0996395, "way": 0.1174749, "yields": 0.18869977}}
+{"term": "lemma implies", "context": {}}
+{"term": "lemmas", "context": {"start": 0.87551724, "theorem": 0.31039505, "two": 0.37030323}}
+{"term": "length", "context": {"finite": 0.26090841, "intervals": 0.47254319, "open": 0.50275641, "open intervals": 0.62300798, "thus": 0.26024371}}
+{"term": "lengths", "context": {}}
+{"term": "less", "context": {"equal": 0.80551843, "over": 0.45325304, "set": 0.38170897}}
+{"term": "let", "context": {"abelian": 0.11475033, "abelian group": 0.1894151, "algebra": 0.07162746, "algebraic": 0.07817235, "algebraic integers": 0.09914077, "another": 0.12510237, "any": 0.01307552, "assume": 0.07817235, "bundle": 0.12510237, "category": 0.092946, "characteristic": 0.092946, "check": 0.11032872, "closed": 0.05663237, "closure": 0.13844846, "commutative": 0.07042241, "complex": 0.13844846, "conditions": 0.05797715, "consider": 0.05729989, "conversely": 0.1894151, "defined": 0.01751441, "denote": 0.03566395, "dimension": 0.00746758, "dimensional": 0.0637837, "elements": 0.03826604, "extension": 0.092946, "family": 0.13844846, "field": 0.04601599, "field extension": 0.1894151, "finally": 0.15725873, "first": 0.03214568, "fix": 0.13844846, "fixed": 0.1062921, "function": 0.01638743, "functions": 0.04817414, "generated": 0.11475033, "generic": 0.13844846, "generic point": 0.1894151, "group": 0.03384443, "here": 0.05663237, "identity": 0.12510237, "integer": 0.02650808, "integers": 0.05663237, "integral": 0.01281706, "invariant": 0.04708251, "irreducible": 0.13844846, "local": 0.1062921, "matrix": 0.07611015, "maximal": 0.0410228, "measure": 0.09914077, "mention": 0.1894151, "monoid": 0.12510237, "more": 0.03767506, "more specifically": 0.1894151, "mutually": 0.1894151, "non": 0.02360066, "non zero": 0.09013352, "now": 0.05584382, "number": 0.04817414, "obtain": 0.03916688, "order": 0.00185056, "over": 0.01751441, "path": 0.1894151, "point": 0.10894378, "polynomial": 0.00701052, "positive": 0.04861808, "prime": 0.06078964, "principal": 0.10894378, "projection": 0.10257877, "projective": 0.1062921, "quotient": 0.07611015, "quotient ring": 0.1894151, "reduced": 0.1062921, "respect": 0.07042241, "restriction": 0.09594006, "ring": 0.04672427, "section": 0.00640802, "see": 0.01079971, "set": 0.01428329, "show": 0.02627785, "simple": 0.12510237, "smooth": 0.092946, "space": 0.05121731, "specifically": 0.15725873, "subgroup": 0.10257877, "subset": 0.06176634, "sum": 0.09914077, "sup": 0.1894151, "suppose": 0.11032872, "symmetric": 0.1062921, "take": 0.07224193, "term": 0.1894151, "totally": 0.15725873, "zero": 0.01385962}}
+{"term": "letters", "context": {}}
+{"term": "letting", "context": {}}
+{"term": "level", "context": {}}
+{"term": "levi", "context": {"follows": 0.38203343, "particular": 0.50352841, "problem": 0.77492554}}
+{"term": "lie", "context": {"general": 0.81035458, "set": 0.58593981}}
+{"term": "lies", "context": {"here": 0.5689155, "outside": 0.82239598}}
+{"term": "like", "context": {"surfaces": 1.0}}
+{"term": "lim", "context": {}}
+{"term": "limit", "context": {"finite": 0.49737334, "group": 0.43293493, "groups": 0.75178927}}
+{"term": "line", "context": {"class": 0.61963623, "power": 0.78488913}}
+{"term": "linear", "context": {"combination": 0.49813745, "elements": 0.24655615, "hence": 0.26539183, "implies": 0.26539183, "map": 0.30939921, "possible": 0.48454248, "set": 0.18128435, "while": 0.43223859}}
+{"term": "linear combination", "context": {"elements": 1.0}}
+{"term": "linear map", "context": {}}
+{"term": "linearly", "context": {}}
+{"term": "lines", "context": {"along": 1.0}}
+{"term": "lipschitz", "context": {}}
+{"term": "literature", "context": {}}
+{"term": "local", "context": {"any": 0.25667532, "character": 0.70018787, "field": 0.3551361, "let": 0.22610454, "property": 0.44706663, "since": 0.25834327}}
+{"term": "locally", "context": {"free": 0.64826684, "modules": 0.76141323}}
+{"term": "locally free", "context": {"modules": 1.0}}
+{"term": "log", "context": {"well": 1.0}}
+{"term": "long", "context": {"non": 1.0}}
+{"term": "look", "context": {}}
+{"term": "loss", "context": {"generality": 0.69693907, "there": 0.26968188, "without": 0.6644905}}
+{"term": "low", "context": {}}
+{"term": "lower", "context": {"assume": 0.24975157, "bound": 0.25451176, "bounds": 0.31503626, "case": 0.14008508, "describe": 0.32677302, "give": 0.34065465, "giving": 0.41041935, "matrix": 0.27723847, "obtained": 0.24527156, "only": 0.10885027, "order": 0.10258882, "part": 0.29178506, "real": 0.27088994, "set": 0.10600366, "show": 0.16458243, "theorem": 0.08043519}}
+{"term": "lower bound", "context": {}}
+{"term": "lower bounds", "context": {}}
+{"term": "lying", "context": {"between": 0.79472113, "two": 0.60697473}}
+{"term": "made", "context": {"observation": 1.0}}
+{"term": "magnitude", "context": {"bound": 0.42662382, "order": 0.23898293, "particular": 0.38550881, "upper": 0.52405655, "upper bound": 0.58105676}}
+{"term": "main", "context": {"now": 0.32508266, "paper": 0.55536732, "present": 0.5011235, "result": 0.42978426, "section": 0.30863541, "theorem": 0.23407973}}
+{"term": "main result", "context": {"present": 0.75717847, "section": 0.50767335, "theorem": 0.41103349}}
+{"term": "make", "context": {"assumption": 0.78333042, "use": 0.62160555}}
+{"term": "make use", "context": {}}
+{"term": "makes", "context": {}}
+{"term": "making", "context": {"set": 1.0}}
+{"term": "manifold", "context": {"dimension": 0.41647169, "dimensional": 0.55774239, "one": 0.31240099, "sufficiently": 0.64643668}}
+{"term": "manifolds", "context": {"provide": 0.89684161, "two": 0.44235181}}
+{"term": "manner", "context": {}}
+{"term": "many", "context": {"cases": 0.25731064, "consider": 0.19705453, "elements": 0.16487977, "finitely": 0.38858494, "ideals": 0.2029536, "infinitely": 0.43467954, "more": 0.18644098, "only": 0.14156912, "only finitely": 0.47473881, "order": 0.10332312, "show": 0.16717517, "since": 0.12362322, "there": 0.14588694, "two": 0.12229777, "variables": 0.34105138}}
+{"term": "map", "context": {"defined": 0.10765608, "degree": 0.20826179, "each": 0.11951064, "following": 0.1021395, "follows": 0.09508072, "given": 0.16670114, "group": 0.09653456, "homomorphism": 0.24990576, "image": 0.28281744, "inverse": 0.33618579, "isomorphism": 0.34698008, "linear": 0.24566056, "moreover": 0.22151334, "moreover since": 0.39551725, "one": 0.05826321, "onto": 0.24566056, "rank": 0.31858766, "set": 0.06700878, "sets": 0.13053192, "since": 0.08199476, "theorem": 0.04349344, "there": 0.05333759, "thus": 0.10267201, "under": 0.1539342}}
+{"term": "mapped", "context": {}}
+{"term": "mapping", "context": {}}
+{"term": "maps", "context": {"there": 1.0}}
+{"term": "match", "context": {}}
+{"term": "mathematical", "context": {}}
+{"term": "matrices", "context": {"entries": 0.86291235, "polynomial": 0.50535362}}
+{"term": "matrix", "context": {"algebra": 0.25313736, "companion": 0.46608308, "defined": 0.16877925, "eigenvalues": 0.38662999, "entries": 0.4291395, "let": 0.11864992, "lower": 0.26334035, "max": 0.33650067, "polynomial": 0.18172825, "positive": 0.18032391, "valued": 0.30717689}}
+{"term": "matter", "context": {}}
+{"term": "max", "context": {"all": 0.26860902, "both": 0.46007882, "each": 0.37236062, "matrix": 0.54938126, "non": 0.36786202, "show": 0.37467587}}
+{"term": "maximal", "context": {"all": 0.07918247, "analogously": 0.45567318, "called": 0.29610544, "contained": 0.31353413, "defined": 0.14389696, "each": 0.15934034, "element": 0.22286719, "elements": 0.1954468, "exists": 0.1768623, "group": 0.12940856, "hence": 0.17794188, "ideal": 0.2216901, "lemma": 0.10018435, "let": 0.08066581, "order": 0.12384066, "particular": 0.22899186, "respect": 0.28492126, "set": 0.09094422, "since": 0.11046701, "there": 0.07313427, "there exists": 0.19856966, "thus": 0.13740403, "whose": 0.29610544}}
+{"term": "maximal elements", "context": {}}
+{"term": "maximal ideal", "context": {}}
+{"term": "maximal order", "context": {"contained": 1.0}}
+{"term": "maximality", "context": {}}
+{"term": "maximum", "context": {}}
+{"term": "mean", "context": {"element": 1.0}}
+{"term": "meaning", "context": {}}
+{"term": "means", "context": {"condition": 0.35520038, "following": 0.29540981, "here": 0.44875588, "proved": 0.53917942, "section": 0.27685478, "theorem": 0.19866155, "zero": 0.42232034}}
+{"term": "measure", "context": {"hausdorff": 0.5519273, "let": 0.16992895, "negligible": 0.49681075, "one": 0.16895725, "preserving": 0.5519273, "since": 0.1959057, "thus": 0.21938582}}
+{"term": "measure preserving", "context": {}}
+{"term": "measures", "context": {"just": 1.0}}
+{"term": "mention", "context": {"let": 1.0}}
+{"term": "mentioned", "context": {}}
+{"term": "method", "context": {}}
+{"term": "methods", "context": {"number": 0.49351407, "other": 0.54075744, "present": 0.68119399}}
+{"term": "metric", "context": {}}
+{"term": "middle", "context": {"removing": 1.0}}
+{"term": "min", "context": {}}
+{"term": "minimal", "context": {"one": 0.38065235, "over": 0.48974168, "polynomial": 0.51743258, "set": 0.39996785, "since": 0.43306596}}
+{"term": "minimal polynomial", "context": {"over": 1.0}}
+{"term": "mode", "context": {}}
+{"term": "model", "context": {"small": 0.77720929, "thus": 0.62924218}}
+{"term": "modeled", "context": {}}
+{"term": "modified", "context": {}}
+{"term": "module", "context": {"basis": 0.59478567, "free": 0.63519879, "ideal": 0.4926992}}
+{"term": "modules", "context": {"classes": 0.41028971, "free": 0.41028971, "locally": 0.54736042, "locally free": 0.60309309}}
+{"term": "modulo", "context": {"classes": 0.75656171, "set": 0.47663955, "there": 0.4476931}}
+{"term": "moment", "context": {}}
+{"term": "monoid", "context": {"element": 0.46042994, "group": 0.38639786, "let": 0.32249709, "semigroup": 0.73122951}}
+{"term": "monoids", "context": {"into": 1.0}}
+{"term": "monomorphism", "context": {}}
+{"term": "more", "context": {"about": 0.19395458, "above": 0.11299415, "allow": 0.25627894, "appropriate": 0.23327687, "case": 0.05485455, "conjecture": 0.25627894, "details": 0.21695664, "finite": 0.08178998, "general": 0.16788527, "generally": 0.27651314, "given": 0.07090399, "let": 0.04607081, "many": 0.13487282, "namely": 0.25627894, "natural": 0.18129562, "need": 0.14795044, "one": 0.04537756, "order": 0.02691632, "polynomial": 0.07254845, "precise": 0.25627894, "precisely": 0.29560123, "proper": 0.20429769, "result": 0.08222805, "rings": 0.13656638, "see": 0.07718205, "set": 0.0294607, "specifically": 0.25627894, "specifically let": 0.29560123, "theorem": 0.03341185, "there": 0.04138708, "topological": 0.25627894}}
+{"term": "more details", "context": {}}
+{"term": "more general", "context": {"finite": 0.49121263, "result": 0.54737336, "rings": 0.67756369}}
+{"term": "more generally", "context": {}}
+{"term": "more precise", "context": {"need": 1.0}}
+{"term": "more precisely", "context": {}}
+{"term": "more specifically", "context": {"let": 1.0}}
+{"term": "more specifically let", "context": {}}
+{"term": "moreover", "context": {"action": 0.35883088, "all": 0.16034255, "any": 0.19339314, "every": 0.27129966, "function": 0.22979185, "given": 0.24746584, "ideal": 0.3186994, "integral": 0.26309192, "map": 0.32066779, "shows": 0.39293867, "since": 0.19510645, "take": 0.39293867}}
+{"term": "moreover since", "context": {"map": 1.0}}
+{"term": "morphism", "context": {"element": 1.0}}
+{"term": "morphisms", "context": {"category": 0.63184175, "objects": 0.77509742}}
+{"term": "most", "context": {"cases": 0.42312103, "natural": 0.49428581, "set": 0.24290371, "there": 0.22456651, "time": 0.68353332}}
+{"term": "motivates", "context": {}}
+{"term": "motivation", "context": {}}
+{"term": "much", "context": {"result": 1.0}}
+{"term": "multi", "context": {}}
+{"term": "multiple", "context": {}}
+{"term": "multiplication", "context": {}}
+{"term": "multiplicative", "context": {}}
+{"term": "must", "context": {"elements": 0.37972823, "one": 0.2752536, "order": 0.28492118, "same": 0.40128543, "tangent": 0.68952353, "theorem": 0.24977821}}
+{"term": "mutually", "context": {"let": 1.0}}
+{"term": "n18", "context": {"austrian": 0.49734469, "austrian science": 0.52884331, "fwf": 0.47499607, "science": 0.49734469}}
+{"term": "namely", "context": {"more": 0.71469589, "same": 0.69943534}}
+{"term": "natural", "context": {"group": 0.21470406, "horizontal": 0.50978215, "more": 0.2636614, "most": 0.43418491, "structure": 0.41253893, "there": 0.19726116, "vertical": 0.47632984}}
+{"term": "near", "context": {}}
+{"term": "necessarily", "context": {"implies": 1.0}}
+{"term": "necessary", "context": {}}
+{"term": "need", "context": {"case": 0.17120416, "dimension": 0.2322181, "following": 0.17574045, "function": 0.18031206, "general": 0.24619634, "lemma": 0.14214635, "more": 0.21881135, "more precise": 0.52725655, "now": 0.20881132, "only": 0.17080367, "precise": 0.46910083, "work": 0.39222315}}
+{"term": "need only", "context": {}}
+{"term": "needed", "context": {"all": 1.0}}
+{"term": "negative", "context": {"integers": 0.47155722, "non": 0.44871264, "positive": 0.34789936, "thus": 0.32169192, "vanishes": 0.59310294}}
+{"term": "negative integers", "context": {"non": 1.0}}
+{"term": "negligible", "context": {"measure": 0.87228926, "set": 0.48899023}}
+{"term": "neither", "context": {"nor": 1.0}}
+{"term": "neumann", "context": {"boundary": 0.58680924, "boundary conditions": 0.68317713, "conditions": 0.4346538}}
+{"term": "neumann boundary", "context": {"conditions": 1.0}}
+{"term": "neumann boundary conditions", "context": {}}
+{"term": "nevertheless", "context": {}}
+{"term": "new", "context": {"condition": 0.34791724, "gives": 0.47144059, "other": 0.42187182, "provide": 0.69189705}}
+{"term": "next", "context": {"given": 0.25719979, "proposition": 0.24860157, "proposition shows": 0.59902487, "section": 0.22358831, "shows": 0.38105009, "subsection": 0.53920506, "theorem": 0.16517181}}
+{"term": "next proposition", "context": {"shows": 1.0}}
+{"term": "next proposition shows", "context": {}}
+{"term": "next section", "context": {}}
+{"term": "next subsection", "context": {}}
+{"term": "next theorem", "context": {"given": 1.0}}
+{"term": "non", "context": {"above": 0.08181007, "all": 0.03140328, "any": 0.05219428, "case": 0.01645801, "contains": 0.17281396, "element": 0.08013187, "elements": 0.06096424, "empty": 0.22452509, "every": 0.07534705, "extended": 0.17645882, "fact": 0.14463931, "finite": 0.07259046, "free": 0.16001766, "hence": 0.10043893, "ideal": 0.10516462, "integers": 0.13040997, "interval": 0.20421804, "let": 0.03244018, "long": 0.31292586, "max": 0.19866953, "negative": 0.25199512, "negative integers": 0.31292586, "one": 0.00580536, "only": 0.0420092, "other": 0.09931027, "positive": 0.0868198, "prime": 0.09192394, "product": 0.14463931, "properties": 0.149365, "proposition": 0.05400085, "relation": 0.11878374, "respect": 0.149365, "sets": 0.07161689, "some": 0.05455296, "there": 0.02717541, "thus": 0.07210181, "trivial": 0.26264777, "type": 0.12350944, "using": 0.07849671, "version": 0.31292586, "zero": 0.14167284, "zero element": 0.31292586}}
+{"term": "non empty", "context": {"interval": 0.77338611, "one": 0.37783333, "sets": 0.50903428}}
+{"term": "non negative", "context": {"integers": 0.68316204, "positive": 0.53213276, "thus": 0.50012435}}
+{"term": "non negative integers", "context": {}}
+{"term": "non trivial", "context": {"above": 1.0}}
+{"term": "non zero", "context": {"contains": 0.50145603, "element": 0.34126136, "every": 0.33299113, "fact": 0.37636072, "hence": 0.33167113, "ideal": 0.38452876, "let": 0.21413993, "only": 0.27536892}}
+{"term": "non zero element", "context": {}}
+{"term": "noncommutative", "context": {}}
+{"term": "none", "context": {}}
+{"term": "nonnegative", "context": {}}
+{"term": "nonzero", "context": {"any": 1.0}}
+{"term": "nor", "context": {"neither": 1.0}}
+{"term": "norm", "context": {"defined": 1.0}}
+{"term": "normal", "context": {"group": 0.52737349, "subgroup": 0.84963357}}
+{"term": "normal subgroup", "context": {"group": 1.0}}
+{"term": "normally", "context": {}}
+{"term": "notation", "context": {"define": 0.40461483, "following": 0.30642307, "section": 0.25147531, "simplify": 0.67373812, "two": 0.23750166, "use": 0.41087931}}
+{"term": "notations", "context": {"introduce": 0.48341705, "introduce some": 0.67217222, "section": 0.29845582, "some": 0.28832169, "use": 0.37720975}}
+{"term": "note", "context": {"all": 0.12387149, "before": 0.50015801, "case": 0.13947082, "coincide": 0.38593885, "element": 0.23051049, "first": 0.2173057, "function": 0.18633602, "hence": 0.22257733, "intervals": 0.36823691, "particular": 0.27359963, "second": 0.22933404, "since": 0.21833592, "some": 0.19393824, "thus": 0.18206147}}
+{"term": "noted", "context": {}}
+{"term": "notice", "context": {"field": 1.0}}
+{"term": "noticing", "context": {}}
+{"term": "noting", "context": {}}
+{"term": "notion", "context": {"introduce": 1.0}}
+{"term": "notions", "context": {"coincide": 0.64002408, "theoretic": 0.76835485}}
+{"term": "now", "context": {"above": 0.13033525, "any": 0.06978921, "arbitrary": 0.24235428, "assume": 0.18747659, "between": 0.12121551, "case": 0.05900459, "conclude": 0.27790842, "consider": 0.18438269, "define": 0.18961834, "describe": 0.22966446, "establish": 0.22409338, "follows": 0.08397251, "give": 0.24235428, "introduce": 0.21569751, "lemma": 0.03489924, "let": 0.08378209, "main": 0.20542184, "need": 0.17322263, "only": 0.03045145, "order": 0.02472757, "proof": 0.13613872, "proposition": 0.07176105, "prove": 0.10592907, "ready": 0.35437331, "second": 0.12760544, "section": 0.07980907, "since": 0.04274469, "some": 0.07236367, "state": 0.30612934, "suppose": 0.21569751, "theorem": 0.068251, "trivial": 0.23572056, "used": 0.14586634, "using": 0.09849787}}
+{"term": "now conclude", "context": {}}
+{"term": "now consider", "context": {"case": 1.0}}
+{"term": "now follows", "context": {}}
+{"term": "now introduce", "context": {}}
+{"term": "now let", "context": {}}
+{"term": "number", "context": {"algebra": 0.16786642, "algebraic": 0.2094775, "algebraic integers": 0.24388937, "all": 0.02504923, "any": 0.04987249, "bounded": 0.14546451, "called": 0.20609317, "case": 0.06894557, "constant": 0.25150922, "defined": 0.07905995, "degree": 0.18844496, "depend": 0.27752829, "determined": 0.22910731, "each": 0.091949, "elements": 0.09121339, "every": 0.10838565, "field": 0.1258347, "fields": 0.22475556, "finite": 0.10509443, "functions": 0.1293765, "given": 0.09048482, "integers": 0.17412762, "let": 0.07905995, "methods": 0.30839836, "one": 0.02535684, "only": 0.03771209, "order": 0.03145089, "over": 0.07905995, "polynomial": 0.09269178, "positive": 0.09121339, "ring": 0.12699709, "set": 0.03486559, "subsequent": 0.39204116, "subset": 0.18255313, "theorem": 0.0092982, "there": 0.0200014, "thus": 0.07364095, "union": 0.18586387, "values": 0.16989681}}
+{"term": "number field", "context": {"algebraic": 0.48776529, "algebraic integers": 0.53469913, "integers": 0.43955211, "over": 0.30989073, "ring": 0.37527148, "theorem": 0.2147437}}
+{"term": "number fields", "context": {}}
+{"term": "numbers", "context": {}}
+{"term": "numerical", "context": {}}
+{"term": "object", "context": {}}
+{"term": "objects", "context": {"category": 0.63184175, "morphisms": 0.77509742}}
+{"term": "observation", "context": {"made": 0.81640181, "previous": 0.57748427}}
+{"term": "observe", "context": {}}
+{"term": "obtain", "context": {"above": 0.16145192, "all": 0.06605055, "commutative": 0.21361629, "construction": 0.36293182, "first": 0.14779926, "following": 0.11635628, "formula": 0.24004898, "ideals": 0.174104, "intersection": 0.31457976, "lemma": 0.13970887, "let": 0.06734766, "operator": 0.29534202, "proposition": 0.15900798, "relation": 0.20770462, "system": 0.32218275, "taking": 0.32218275, "theorem": 0.08189164, "therefore": 0.19873214, "thus": 0.1169629, "used": 0.21159666, "using": 0.21260008, "zero": 0.18104499}}
+{"term": "obtain proposition", "context": {}}
+{"term": "obtained", "context": {"all": 0.08588143, "case": 0.09808076, "elements": 0.1478453, "fact": 0.19198384, "formula": 0.24140641, "full": 0.42957566, "general": 0.19072183, "lower": 0.22969132, "order": 0.0918767, "order terms": 0.38015309, "particular": 0.20297504, "previously": 0.38015309, "representation": 0.32502334, "result": 0.16139573, "results": 0.25239761, "terms": 0.24140641}}
+{"term": "obtains", "context": {"one": 1.0}}
+{"term": "obvious", "context": {"right": 0.6694654, "statement": 0.74284324}}
+{"term": "obviously", "context": {"set": 1.0}}
+{"term": "occur", "context": {}}
+{"term": "odd", "context": {}}
+{"term": "off", "context": {}}
+{"term": "often", "context": {}}
+{"term": "omit", "context": {"write": 1.0}}
+{"term": "one", "context": {"again": 0.09219559, "along": 0.10146723, "analogous": 0.15392985, "analysis": 0.1419287, "assume": 0.06052095, "bound": 0.06350652, "call": 0.1612911, "check": 0.13234597, "checks": 0.1612911, "claim": 0.1419287, "classical": 0.16999759, "components": 0.1419287, "corresponding": 0.06350652, "corresponds": 0.19439133, "define": 0.0619904, "definition": 0.05771111, "developed": 0.1506352, "different": 0.09219559, "dimension": 0.04020345, "dimensional": 0.08443474, "each": 0.00616685, "elements": 0.02506785, "exists": 0.01533924, "fact": 0.03526677, "first": 0.01314329, "fixed": 0.10882847, "following": 0.01368288, "formula": 0.068367, "function": 0.01628488, "gains": 0.19439133, "get": 0.10882847, "gets": 0.19439133, "group": 0.00986056, "implies": 0.01590438, "instead": 0.11753497, "integral": 0.04570995, "invariant": 0.04788094, "just": 0.1419287, "last": 0.09219559, "least": 0.11520507, "lemma": 0.00830011, "manifold": 0.12819086, "map": 0.03973297, "measure": 0.10146723, "minimal": 0.11753497, "more": 0.03819735, "must": 0.10882847, "non": 0.00434745, "non empty": 0.1419287, "number": 0.01590438, "obtains": 0.19439133, "only": 0.02461088, "operation": 0.10882847, "operator": 0.10146723, "order": 0.00132132, "other": 0.03442155, "parameter": 0.1612911, "parameters": 0.09509063, "partial": 0.13456746, "point": 0.09219559, "polynomial": 0.00663274, "positions": 0.19439133, "positive": 0.00570546, "prime": 0.02889017, "proceed": 0.1419287, "product": 0.08772939, "proof": 0.02529799, "prove": 0.02393351, "reason": 0.1419287, "replace": 0.1419287, "right": 0.05254352, "roots": 0.10882847, "second": 0.03880569, "show": 0.02646562, "similarly": 0.12819086, "simpler": 0.1612911, "small": 0.03973297, "some": 0.02026665, "space": 0.03277472, "starting": 0.1612911, "strongly": 0.19439133, "sufficiently": 0.12082962, "takes": 0.10882847, "taking": 0.11753497, "there": 0.01350234, "there exists": 0.02670261, "therefore": 0.06299578, "used": 0.0706969, "uses": 0.19439133, "way": 0.07572824, "while": 0.08688418, "zero": 0.01368288}}
+{"term": "one checks", "context": {}}
+{"term": "one dimensional", "context": {}}
+{"term": "one gets", "context": {}}
+{"term": "one obtains", "context": {}}
+{"term": "one uses", "context": {}}
+{"term": "ones", "context": {"two": 1.0}}
+{"term": "only", "context": {"above": 0.03715303, "all": 0.02008303, "because": 0.09585904, "between": 0.07865467, "bounded": 0.06069411, "cases": 0.08914451, "closed": 0.08367453, "condition": 0.00948963, "consider": 0.0422427, "contained": 0.1209648, "depend": 0.19132508, "depending": 0.19851463, "depends": 0.25838505, "determined": 0.12775408, "dimension": 0.01898536, "domain": 0.1242651, "each": 0.04253829, "element": 0.03554661, "elements": 0.01719868, "equivalent": 0.07254551, "equivalently": 0.18191562, "every": 0.03096641, "exists": 0.05426284, "fact": 0.07973506, "field": 0.04495606, "finite": 0.00357786, "finitely": 0.19132508, "finitely many": 0.21607492, "first": 0.02670603, "following": 0.00264592, "form": 0.07865467, "general": 0.05390483, "generator": 0.21607492, "hence": 0.03023538, "holds": 0.0711092, "ideal": 0.05950882, "integral": 0.02602401, "integrally": 0.16014396, "integrally closed": 0.17376478, "involves": 0.25838505, "lower": 0.08726619, "many": 0.11019379, "need": 0.1242651, "non": 0.04021265, "non zero": 0.15250393, "now": 0.02670603, "number": 0.03023538, "one": 0.03145868, "operation": 0.14901494, "over": 0.00745476, "particular": 0.06439467, "positive": 0.01719868, "possibilities": 0.18191562, "possible": 0.20666546, "presence": 0.25838505, "prime": 0.04683438, "principal": 0.12775408, "proof": 0.0422427, "proposition": 0.01053309, "reduced": 0.14901494, "relation": 0.07254551, "respectively": 0.14412908, "ring": 0.04588799, "roots": 0.14901494, "show": 0.01898536, "since": 0.02739577, "single": 0.21607492, "small": 0.06069411, "some": 0.05337172, "there": 0.00241515, "there exists": 0.04403814, "therefore": 0.09042963, "thus": 0.04542025, "two": 0.06052336, "type": 0.10181895, "used": 0.10027354, "values": 0.08028251, "without": 0.13145465, "zero": 0.08332672}}
+{"term": "only finitely", "context": {"many": 1.0}}
+{"term": "only finitely many", "context": {}}
+{"term": "only involves", "context": {}}
+{"term": "only one", "context": {}}
+{"term": "only two", "context": {"there": 1.0}}
+{"term": "onto", "context": {"homomorphism": 0.36833769, "invariant": 0.29032025, "map": 0.27685513, "orthogonal": 0.42303822, "projection": 0.41672155, "projections": 0.53243928, "set": 0.162216, "thus": 0.20240784}}
+{"term": "open", "context": {"finite": 0.36893788, "intervals": 0.59457674, "length": 0.6428605, "set": 0.31159865}}
+{"term": "open intervals", "context": {"length": 1.0}}
+{"term": "operation", "context": {"define": 0.49277194, "defined": 0.3402093, "induced": 0.58701214, "one": 0.25979842, "only": 0.2782982, "using": 0.38975004}}
+{"term": "operations", "context": {"set": 0.65767179, "thus": 0.7533046}}
+{"term": "operator", "context": {"case": 0.23823622, "defined": 0.29419314, "follows": 0.27552547, "generalizes": 0.64946116, "invariant": 0.40259295, "obtain": 0.38485666, "one": 0.22087117}}
+{"term": "operators", "context": {"action": 0.30868336, "algebra": 0.30205102, "case": 0.16456641, "commuting": 0.48361331, "define": 0.31591041, "functions": 0.26127951, "indeed": 0.3623124, "invariant": 0.29208179, "studied": 0.40971625}}
+{"term": "operators commuting", "context": {}}
+{"term": "opposite", "context": {}}
+{"term": "orbit", "context": {"some": 1.0}}
+{"term": "orbits", "context": {}}
+{"term": "order", "context": {"adding": 0.15580406, "algebra": 0.06157961, "assume": 0.06878129, "because": 0.05526945, "both": 0.04860164, "bound": 0.07197278, "bounded": 0.04655948, "called": 0.08721004, "certain": 0.15580406, "check": 0.12486247, "choice": 0.14111867, "clearly": 0.15580406, "compare": 0.17650196, "condition": 0.03912128, "contained": 0.09696289, "defined": 0.00203626, "denote": 0.06340292, "elements": 0.03088285, "equations": 0.1297278, "equivalent": 0.07716851, "exist": 0.10573538, "extend": 0.13510617, "fact": 0.04178523, "field": 0.033398, "finite": 0.01949197, "first": 0.05351908, "first order": 0.21188525, "following": 0.01871261, "function": 0.00079619, "general": 0.04088171, "given": 0.00969645, "gives": 0.06577764, "hence": 0.02108733, "high": 0.21188525, "holds": 0.01988616, "however": 0.12042078, "iii": 0.17650196, "implies": 0.02108733, "introduce": 0.11017708, "let": 0.00203626, "lower": 0.06878129, "magnitude": 0.1297278, "many": 0.06725737, "maximal": 0.06929954, "more": 0.02422005, "must": 0.12042078, "now": 0.0181358, "number": 0.02108733, "obtained": 0.06577764, "one": 0.00141246, "other": 0.04088171, "other words": 0.21188525, "otherwise": 0.12042078, "over": 0.00203626, "parameter": 0.17650196, "partial": 0.16863298, "particular": 0.0496542, "point": 0.10264066, "principal": 0.10264066, "properties": 0.08095152, "property": 0.08095152, "proposition": 0.02530852, "prove": 0.02967026, "real": 0.08295364, "replace": 0.15580406, "respect": 0.08095152, "results": 0.08503749, "same": 0.01929601, "satisfies": 0.1125518, "satisfy": 0.15580406, "second": 0.04556824, "see": 0.01534563, "show": 0.03237702, "specific": 0.21188525, "study": 0.14111867, "subring": 0.17650196, "terms": 0.05647062, "there exist": 0.17650196, "through": 0.15580406, "under": 0.03577272, "upper": 0.12486247, "upper bound": 0.15580406, "use": 0.05294872, "using": 0.02422005, "valued": 0.09972288, "vanishes": 0.12042078, "way": 0.08503749, "whereas": 0.21188525, "words": 0.15580406, "write": 0.07902498, "zero": 0.01871261}}
+{"term": "order terms", "context": {"adding": 0.79944736, "obtained": 0.60073615}}
+{"term": "ordered", "context": {"set": 1.0}}
+{"term": "ordering", "context": {}}
+{"term": "orders", "context": {"result": 0.61275346, "same": 0.61099442, "two": 0.50121753}}
+{"term": "origin", "context": {}}
+{"term": "original", "context": {"construction": 1.0}}
+{"term": "orthogonal", "context": {"denote": 0.39443646, "onto": 0.50505815, "projection": 0.5303331, "subspace": 0.55505219}}
+{"term": "orthogonal projection", "context": {"denote": 1.0}}
+{"term": "other", "context": {"all": 0.04556907, "both": 0.14866284, "cases": 0.17575116, "completely": 0.30795168, "each": 0.12720986, "exist": 0.219818, "group": 0.08057246, "hand": 0.27058314, "here": 0.19583152, "ideals": 0.13168432, "into": 0.17776958, "methods": 0.28217423, "new": 0.26388484, "non": 0.09901021, "one": 0.04582594, "order": 0.05091465, "over": 0.09066967, "parameters": 0.219818, "sense": 0.22830726, "smaller": 0.35201852, "some": 0.09442625, "type": 0.16317439, "well": 0.19144529, "while": 0.20889262, "words": 0.32624107}}
+{"term": "other hand", "context": {"both": 1.0}}
+{"term": "other methods", "context": {}}
+{"term": "other words", "context": {"order": 1.0}}
+{"term": "others", "context": {}}
+{"term": "otherwise", "context": {"all": 0.3356735, "exists": 0.4936709, "lemma": 0.3696441, "order": 0.34808029, "there": 0.32589051, "there exists": 0.52878263}}
+{"term": "otherwise there", "context": {}}
+{"term": "ourselves", "context": {"restrict": 1.0}}
+{"term": "out", "context": {"case": 0.39703915, "pointing": 0.91780167}}
+{"term": "outside", "context": {"lies": 1.0}}
+{"term": "over", "context": {"all": 0.03927055, "always": 0.19162548, "any": 0.0415919, "any integral": 0.28901841, "bounds": 0.17126433, "called": 0.14122313, "characteristic": 0.16318386, "class": 0.10773579, "different": 0.15951525, "dimension": 0.05168558, "domain": 0.15605638, "extend": 0.19800123, "family": 0.19800123, "field": 0.11937691, "fields": 0.18059255, "finite": 0.07835595, "general": 0.08630357, "given": 0.04933525, "group": 0.0551797, "implies": 0.06283847, "integer": 0.07652206, "intersection": 0.18585792, "less": 0.22253739, "let": 0.02284584, "minimal": 0.19162548, "minimal polynomial": 0.28901841, "number": 0.06283847, "number field": 0.18059255, "only": 0.0073904, "order": 0.00241387, "other": 0.08630357, "polynomial": 0.07562555, "positive": 0.04991433, "represent": 0.22253739, "ring": 0.07835595, "rings": 0.11937691, "say": 0.19162548, "section": 0.02576732, "see": 0.03149586, "sets": 0.06002338, "space": 0.08421668, "subset": 0.09797687, "sum": 0.17126433, "taken": 0.24707356, "two": 0.0415919, "type": 0.13380402, "values": 0.11245352, "vector": 0.18585792, "well": 0.13617741, "write": 0.13152022, "zero": 0.06002338}}
+{"term": "over all", "context": {}}
+{"term": "over any", "context": {}}
+{"term": "pair", "context": {"there": 1.0}}
+{"term": "pairs", "context": {"between": 1.0}}
+{"term": "pairwise", "context": {"elements": 0.73412194, "group": 0.67901765}}
+{"term": "paper", "context": {"main": 0.46019446, "part": 0.45004295, "present": 0.49198425, "prove": 0.32972772, "structure": 0.48467879}}
+{"term": "parallel", "context": {"each": 1.0}}
+{"term": "parameter", "context": {"one": 0.69877838, "order": 0.71533823}}
+{"term": "parameters", "context": {"choice": 0.44241252, "chosen": 0.46588953, "one": 0.16250326, "other": 0.28216731, "resulting": 0.55554449, "since": 0.19016038, "two": 0.18878107, "values": 0.31743262}}
+{"term": "part", "context": {"case": 0.17813723, "degree": 0.35524816, "first": 0.25469231, "giving": 0.53289383, "implies": 0.29623722, "lower": 0.34366114, "paper": 0.44217884, "second": 0.26652287, "theorem": 0.14424222}}
+{"term": "partial", "context": {"however": 0.80261263, "one": 0.38712058, "order": 0.45381784}}
+{"term": "partial order", "context": {}}
+{"term": "particles", "context": {}}
+{"term": "particular", "context": {"all": 0.06877025, "any": 0.09400251, "appropriate": 0.35678787, "condition": 0.17989296, "contained": 0.26758273, "dimension": 0.13828975, "elements": 0.13602454, "implies": 0.18393159, "levi": 0.35678787, "magnitude": 0.3172554, "maximal": 0.1942655, "note": 0.23223449, "obtained": 0.22030487, "only": 0.08164174, "order": 0.07527739, "positive": 0.13602454, "proof": 0.16777618, "rings": 0.2248585, "root": 0.32540918, "space": 0.17989296, "theorem": 0.08413839, "well": 0.24634424}}
+{"term": "particularly", "context": {}}
+{"term": "partition", "context": {}}
+{"term": "parts", "context": {"type": 1.0}}
+{"term": "pass", "context": {}}
+{"term": "path", "context": {"let": 1.0}}
+{"term": "perform", "context": {}}
+{"term": "performed", "context": {}}
+{"term": "performing", "context": {}}
+{"term": "periodic", "context": {"both": 1.0}}
+{"term": "periodicity", "context": {}}
+{"term": "permutation", "context": {}}
+{"term": "permutations", "context": {}}
+{"term": "perspective", "context": {}}
+{"term": "phenomenon", "context": {}}
+{"term": "place", "context": {}}
+{"term": "places", "context": {}}
+{"term": "plane", "context": {"all": 0.22446276, "consider": 0.35069141, "identify": 0.63168041, "subset": 0.38857601, "values": 0.41218042, "zero": 0.32669227}}
+{"term": "planes", "context": {}}
+{"term": "plays", "context": {"role": 1.0}}
+{"term": "point", "context": {"any": 0.24780827, "condition": 0.29364836, "generic": 0.62135125, "let": 0.25833404, "one": 0.21238571, "order": 0.22119097, "proved": 0.51345307, "there": 0.20464765}}
+{"term": "pointing", "context": {"out": 1.0}}
+{"term": "points", "context": {"class": 0.66064419, "exists": 0.5567396, "function": 0.50357748}}
+{"term": "polynomial", "context": {"above": 0.07641264, "all": 0.0077432, "any": 0.02646418, "associated": 0.22143687, "called": 0.16756258, "characteristic": 0.16511886, "coefficients": 0.1866333, "composition": 0.19815556, "consider": 0.08120031, "convenient": 0.28451784, "degree": 0.13097151, "different": 0.16163787, "division": 0.24471818, "elements": 0.05764228, "every": 0.0705931, "fact": 0.11646806, "follows": 0.03816493, "function": 0.04708166, "functions": 0.0864238, "given": 0.1097051, "group": 0.03935706, "ideals": 0.08551954, "integers": 0.12017378, "let": 0.00867686, "matrices": 0.24471818, "matrix": 0.14428127, "minimal": 0.19210589, "more": 0.07342917, "number": 0.06990545, "one": 0.00797519, "over": 0.07175782, "quotient": 0.14428127, "rational": 0.28451784, "real": 0.13949361, "represented": 0.20491852, "ring": 0.08462931, "rings": 0.14683364, "root": 0.22143687, "roots": 0.18163721, "see": 0.07996545, "since": 0.02743466, "there": 0.00393627, "two": 0.02646418, "valued": 0.1583559, "variable": 0.28451784, "variables": 0.1866333}}
+{"term": "polynomial over", "context": {}}
+{"term": "polynomial ring", "context": {}}
+{"term": "polynomials", "context": {"connection": 0.40431521, "exist": 0.30613533, "functions": 0.20907078, "integer": 0.20471114, "integer valued": 0.45340514, "ring": 0.20685742, "set": 0.1211554, "sets": 0.18540199, "theorem": 0.09737225, "usual": 0.38851178, "valued": 0.29779372, "variables": 0.3326718}}
+{"term": "position", "context": {}}
+{"term": "positions", "context": {"one": 1.0}}
+{"term": "positive", "context": {"all": 0.07168206, "any": 0.07883128, "bounded": 0.14607723, "case": 0.01990754, "definite": 0.25927314, "denominator": 0.26659335, "denotes": 0.26659335, "dimensional": 0.15477328, "eigenvalues": 0.26659335, "empty": 0.19844757, "every": 0.08406976, "exists": 0.11058624, "form": 0.13834953, "functions": 0.10322517, "integer": 0.14710655, "lemma": 0.02401579, "let": 0.07281181, "matrix": 0.17323373, "negative": 0.21287388, "non": 0.09459403, "non negative": 0.26659335, "number": 0.08323768, "one": 0.008301, "only": 0.0195759, "over": 0.05730831, "particular": 0.12211851, "prime": 0.1303018, "proposition": 0.06081213, "real": 0.19561136, "recall": 0.19026428, "represented": 0.24660585, "set": 0.06513658, "since": 0.08000558, "small": 0.11790645, "symmetric": 0.21843507, "there": 0.05157211, "there exists": 0.09894827, "two": 0.030673, "weakly": 0.34292241, "zero": 0.08000558}}
+{"term": "positive definite", "context": {"symmetric": 1.0}}
+{"term": "positive integer", "context": {"prime": 1.0}}
+{"term": "possibilities", "context": {"each": 0.64813519, "only": 0.52309716, "there": 0.55343486}}
+{"term": "possibility", "context": {}}
+{"term": "possible", "context": {"linear": 0.7655305, "only": 0.47175043, "two": 0.43750953}}
+{"term": "possibly", "context": {"algebraic": 0.63754031, "any": 0.36943475, "bounded": 0.58186661, "set": 0.34422605}}
+{"term": "power", "context": {"finite": 0.29669782, "given": 0.31711812, "induced": 0.50976748, "line": 0.62954693, "subset": 0.39397244}}
+{"term": "practice", "context": {}}
+{"term": "preceding", "context": {}}
+{"term": "precise", "context": {"more": 0.62847226, "need": 0.777832}}
+{"term": "precisely", "context": {"more": 1.0}}
+{"term": "preferred", "context": {}}
+{"term": "preliminaries", "context": {}}
+{"term": "preliminary", "context": {}}
+{"term": "prescribed", "context": {}}
+{"term": "presence", "context": {"only": 1.0}}
+{"term": "present", "context": {"main": 0.36682759, "main result": 0.42760216, "methods": 0.45079718, "paper": 0.43461765, "result": 0.23611998, "section": 0.22131579, "theorem": 0.13404872, "work": 0.4096107}}
+{"term": "present paper", "context": {}}
+{"term": "present work", "context": {}}
+{"term": "presentation", "context": {}}
+{"term": "presented", "context": {"here": 1.0}}
+{"term": "presented here", "context": {}}
+{"term": "preserve", "context": {"affine": 0.67521919, "transformations": 0.73761714}}
+{"term": "preserves", "context": {"since": 1.0}}
+{"term": "preserving", "context": {"measure": 1.0}}
+{"term": "previous", "context": {"equality": 0.3471357, "follows": 0.18860093, "holds": 0.23400185, "lemma": 0.1976825, "observation": 0.49718556, "right": 0.30183702, "second": 0.24237747, "section": 0.21825118, "sections": 0.49718556, "using": 0.24128469}}
+{"term": "previous lemma", "context": {"follows": 0.66088114, "holds": 0.75049058}}
+{"term": "previous observation", "context": {}}
+{"term": "previous section", "context": {}}
+{"term": "previous sections", "context": {}}
+{"term": "previously", "context": {"different": 0.75044817, "obtained": 0.66092931}}
+{"term": "previously obtained", "context": {}}
+{"term": "primary", "context": {}}
+{"term": "prime", "context": {"algebra": 0.17076464, "all": 0.04143274, "any": 0.06391211, "assume": 0.18049145, "because": 0.16224195, "central": 0.32598228, "choose": 0.25023732, "contradiction": 0.37377202, "every": 0.11690025, "exists": 0.14321381, "field": 0.13270171, "finite": 0.08596459, "fix": 0.29802707, "ideal": 0.1491392, "integer": 0.1316649, "integral": 0.11131775, "lemma": 0.05730584, "let": 0.09034359, "non": 0.09938877, "one": 0.04171131, "only": 0.05289993, "positive": 0.12930466, "positive integer": 0.37377202, "proposition": 0.09382059, "regular": 0.37377202, "subset": 0.15610938, "there": 0.06481676, "there exists": 0.15962011, "zero": 0.11286717}}
+{"term": "primitive", "context": {}}
+{"term": "principal", "context": {"both": 0.45763298, "case": 0.27055256, "holds": 0.38508091, "ideals": 0.42318849, "let": 0.30287777, "only": 0.26993692, "order": 0.25933024, "second": 0.39767386}}
+{"term": "principal ideals", "context": {}}
+{"term": "problem", "context": {"dimension": 0.51580204, "levi": 0.8567078}}
+{"term": "proceed", "context": {"case": 0.51798193, "one": 0.49041693, "proof": 0.7008466}}
+{"term": "proceeding", "context": {}}
+{"term": "product", "context": {"defined": 0.18908919, "elements": 0.20321361, "factors": 0.41042174, "first": 0.21699512, "here": 0.29957452, "non": 0.20069736, "one": 0.16255318, "remaining": 0.45562071, "since": 0.15666374, "sum": 0.38064994, "thus": 0.18279135, "two": 0.19104467, "write": 0.32253664}}
+{"term": "products", "context": {"proper": 1.0}}
+{"term": "projection", "context": {"denote": 0.3791349, "let": 0.22651332, "onto": 0.54095062, "orthogonal": 0.57663183, "space": 0.37194304, "theorem": 0.20365407}}
+{"term": "projections", "context": {"onto": 1.0}}
+{"term": "projective", "context": {"each": 0.36241921, "exists": 0.38774989, "finite": 0.38518909, "group": 0.31914822, "integral": 0.380212, "let": 0.30215472, "there": 0.2377951, "there exists": 0.41913122}}
+{"term": "proof", "context": {"adapted": 0.37302742, "based": 0.37302742, "case": 0.07691372, "complete": 0.24800402, "completes": 0.37302742, "element": 0.11829586, "first": 0.10819, "following": 0.08068636, "follows": 0.12201817, "given": 0.09665421, "imply": 0.28561352, "last": 0.22370027, "lemma": 0.12940531, "now": 0.1364821, "one": 0.03696511, "only": 0.04828856, "particular": 0.15127272, "proceed": 0.29636968, "proposition": 0.138068, "result": 0.11058259, "see": 0.12444967, "similar": 0.28561352, "theorem": 0.10966143, "therefore": 0.15274176, "using": 0.11650661}}
+{"term": "proofs", "context": {"proposition": 1.0}}
+{"term": "proper", "context": {"extension": 0.48217599, "general": 0.36432743, "more": 0.33405077, "products": 0.67506573, "since": 0.25974637}}
+{"term": "properly", "context": {"contained": 1.0}}
+{"term": "properly contained", "context": {}}
+{"term": "properties", "context": {"all": 0.1226052, "basic": 0.45955508, "efficient": 0.51614541, "following": 0.20719441, "non": 0.19123394, "order": 0.12946996, "proposition": 0.18464038, "sets": 0.20719441, "some": 0.26015558, "some basic": 0.51614541}}
+{"term": "property", "context": {"all": 0.18547267, "called": 0.37729308, "class": 0.32347699, "due": 0.39088477, "following": 0.20736939, "holds": 0.28846713, "local": 0.44056198, "order": 0.15421863, "same": 0.24791183, "see": 0.20095505, "set": 0.1585803, "subset": 0.30779385}}
+{"term": "property holds", "context": {}}
+{"term": "proposition", "context": {"all": 0.00042408, "applying": 0.28102455, "case": 0.01205665, "complete": 0.2063308, "conditions": 0.13552321, "example": 0.17876356, "fact": 0.10159721, "follow": 0.23389804, "following": 0.07086712, "follows": 0.06401349, "function": 0.04700448, "get": 0.2063308, "gives": 0.16111961, "hence": 0.10159721, "holds": 0.07243016, "however": 0.2063308, "hypothesis": 0.21224663, "immediately": 0.21224663, "implies": 0.07402997, "integral": 0.06933921, "last": 0.21021696, "lemma": 0.01607689, "next": 0.19585023, "non": 0.05757578, "now": 0.07009887, "obtain": 0.13552321, "only": 0.01173212, "order": 0.03370806, "positive": 0.05950925, "prime": 0.09251852, "proof": 0.13453065, "proofs": 0.32815105, "properties": 0.15376226, "prove": 0.13258797, "result": 0.07243016, "satisfying": 0.22589007, "second": 0.07906851, "see": 0.1011133, "set": 0.00919017, "show": 0.06149932, "shows": 0.20355535, "similar": 0.19585023, "since": 0.02374061, "statement": 0.19268737, "theorem": 0.03348478, "therefore": 0.11350919, "used": 0.12447368, "using": 0.10576964}}
+{"term": "proposition follows", "context": {}}
+{"term": "proposition shows", "context": {"next": 1.0}}
+{"term": "propositions", "context": {"theorem": 1.0}}
+{"term": "prove", "context": {"algebraic": 0.20941117, "algebraic integers": 0.24183098, "all": 0.03565922, "any": 0.10876328, "case": 0.04793141, "cases": 0.18253531, "claim": 0.30260562, "enough": 0.20941117, "existence": 0.33168866, "following": 0.08089257, "formula": 0.1921132, "general": 0.14112586, "large": 0.2238048, "left": 0.19472176, "lemma": 0.08125574, "now": 0.10916511, "one": 0.03594903, "order": 0.0416903, "paper": 0.25912896, "proposition": 0.1398784, "relation": 0.16303016, "remains": 0.30260562, "result": 0.11162459, "section": 0.09845449, "some": 0.09078163, "suffices": 0.30260562, "sufficient": 0.26596533, "theorem": 0.08654333, "there": 0.0309036, "thus": 0.08143802, "under": 0.13394712}}
+{"term": "prove theorem", "context": {}}
+{"term": "proved", "context": {"lemma": 0.20610382, "means": 0.43381997, "point": 0.43381997, "result": 0.28314249, "stated": 0.51629102, "theorem": 0.20316274, "way": 0.43945477}}
+{"term": "proven", "context": {}}
+{"term": "proves", "context": {"theorem": 1.0}}
+{"term": "provide", "context": {"manifolds": 0.74049353, "new": 0.67206349}}
+{"term": "provided", "context": {}}
+{"term": "provides", "context": {"description": 0.82710072, "sets": 0.56205373}}
+{"term": "providing", "context": {}}
+{"term": "proving", "context": {"second": 1.0}}
+{"term": "pull", "context": {"back": 1.0}}
+{"term": "pull back", "context": {}}
+{"term": "purely", "context": {}}
+{"term": "purpose", "context": {"section": 0.668857, "show": 0.74339109}}
+{"term": "push", "context": {}}
+{"term": "put", "context": {}}
+{"term": "putting", "context": {}}
+{"term": "quadratic", "context": {"larger": 0.71877315, "real": 0.48567808, "suppose": 0.4974756}}
+{"term": "quantities", "context": {}}
+{"term": "quantity", "context": {}}
+{"term": "quasi", "context": {}}
+{"term": "question", "context": {"answer": 1.0}}
+{"term": "quite", "context": {}}
+{"term": "quotient", "context": {"algebra": 0.30582403, "commutative": 0.30355445, "domain": 0.37111107, "field": 0.25758765, "group": 0.2254581, "ideal": 0.27841855, "let": 0.14334509, "polynomial": 0.21955221, "remainder": 0.56309115, "ring": 0.25892163, "two": 0.17041199}}
+{"term": "quotient field", "context": {"domain": 0.78722944, "field": 0.61666021}}
+{"term": "quotient ring", "context": {"let": 1.0}}
+{"term": "range", "context": {"bound": 1.0}}
+{"term": "rank", "context": {"free": 0.53878041, "isomorphism": 0.7091714, "map": 0.45474343}}
+{"term": "ranks", "context": {}}
+{"term": "rather", "context": {"just": 1.0}}
+{"term": "ratio", "context": {}}
+{"term": "rational", "context": {"polynomial": 1.0}}
+{"term": "ray", "context": {}}
+{"term": "reaching", "context": {}}
+{"term": "reader", "context": {}}
+{"term": "readily", "context": {}}
+{"term": "ready", "context": {"now": 1.0}}
+{"term": "real", "context": {"analytic": 0.49561184, "any": 0.14545995, "defined": 0.17532839, "dimension": 0.19004588, "lower": 0.27719844, "order": 0.12660855, "polynomial": 0.18927827, "positive": 0.21935569, "quadratic": 0.41001755, "totally": 0.44160786, "two": 0.14545995, "valued": 0.32442326}}
+{"term": "real analytic", "context": {}}
+{"term": "real positive", "context": {}}
+{"term": "real valued", "context": {}}
+{"term": "realizations", "context": {}}
+{"term": "realized", "context": {}}
+{"term": "reason", "context": {"one": 0.32120718, "same": 0.43398009, "why": 0.84171684}}
+{"term": "reason why", "context": {}}
+{"term": "reasoning", "context": {}}
+{"term": "recall", "context": {"commutative": 0.44855056, "group": 0.29185696, "lemma": 0.25322164, "positive": 0.3302625, "results": 0.45820372, "section": 0.33103806, "see": 0.29355558, "some": 0.36703633}}
+{"term": "recall some", "context": {}}
+{"term": "recent", "context": {}}
+{"term": "recently", "context": {}}
+{"term": "recover", "context": {"way": 1.0}}
+{"term": "recovered", "context": {}}
+{"term": "reduced", "context": {"associated": 0.70109532, "let": 0.267875, "only": 0.28541945, "section": 0.32092468, "two": 0.30409342, "using": 0.39972318}}
+{"term": "reduces", "context": {}}
+{"term": "reduction", "context": {}}
+{"term": "refer", "context": {}}
+{"term": "reference", "context": {}}
+{"term": "references", "context": {}}
+{"term": "reformulated", "context": {}}
+{"term": "regarding", "context": {}}
+{"term": "regardless", "context": {}}
+{"term": "regular", "context": {"prime": 1.0}}
+{"term": "regularity", "context": {}}
+{"term": "related", "context": {}}
+{"term": "relation", "context": {"between": 0.27263752, "case": 0.15040384, "class": 0.26781196, "classes": 0.32405515, "defined": 0.20104716, "denote": 0.23785253, "elements": 0.17791954, "equivalence": 0.40472218, "given": 0.17701927, "non": 0.17524417, "obtain": 0.24495612, "only": 0.11180951, "prove": 0.21383008, "respect": 0.30833907, "see": 0.14928518, "set": 0.10829217, "some": 0.16846085, "thus": 0.15620578, "used": 0.26781196}}
+{"term": "relation between", "context": {}}
+{"term": "relations", "context": {"between": 0.49969714, "coincide": 0.61211532, "elements": 0.38634722, "therefore": 0.47576616}}
+{"term": "relations between", "context": {}}
+{"term": "relationship", "context": {"between": 1.0}}
+{"term": "relationship between", "context": {}}
+{"term": "relative", "context": {"absolute": 0.88672648, "dimension": 0.46229443}}
+{"term": "relevant", "context": {}}
+{"term": "rely", "context": {}}
+{"term": "remain", "context": {}}
+{"term": "remainder", "context": {"quotient": 1.0}}
+{"term": "remaining", "context": {"into": 0.53502662, "product": 0.54581539, "trivial": 0.64485043}}
+{"term": "remains", "context": {"prove": 0.51898615, "show": 0.47562997, "true": 0.71023201}}
+{"term": "remains true", "context": {}}
+{"term": "remark", "context": {"above": 0.41244935, "case": 0.26964801, "each": 0.36824523, "lemma": 0.27788721, "see": 0.42107103, "set": 0.26377335, "since": 0.2935935, "theorem": 0.21698088, "using": 0.40520932}}
+{"term": "remarks", "context": {}}
+{"term": "remove", "context": {}}
+{"term": "removing", "context": {"middle": 1.0}}
+{"term": "repeatedly", "context": {"use": 1.0}}
+{"term": "repeating", "context": {}}
+{"term": "replace", "context": {"condition": 0.65681504, "one": 0.52606423, "order": 0.54023182}}
+{"term": "replaced", "context": {}}
+{"term": "replacing", "context": {}}
+{"term": "represent", "context": {"entire": 0.82784259, "over": 0.42907459, "set": 0.36134698}}
+{"term": "representable", "context": {}}
+{"term": "representation", "context": {"action": 0.37443234, "another": 0.50750062, "elements": 0.27624383, "obtained": 0.41098923, "spaces": 0.56999503, "theorem": 0.1792384}}
+{"term": "representations", "context": {}}
+{"term": "representative", "context": {}}
+{"term": "representatives", "context": {}}
+{"term": "represented", "context": {"every": 0.52905839, "function": 0.47167119, "polynomial": 0.50016919, "positive": 0.49744777}}
+{"term": "representing", "context": {}}
+{"term": "require", "context": {}}
+{"term": "required", "context": {}}
+{"term": "requirements", "context": {}}
+{"term": "requires", "context": {}}
+{"term": "requiring", "context": {}}
+{"term": "research", "context": {"support": 1.0}}
+{"term": "residue", "context": {"fields": 0.83066029, "finite": 0.55677956}}
+{"term": "residue fields", "context": {"finite": 1.0}}
+{"term": "resolve", "context": {}}
+{"term": "respect", "context": {"basis": 0.29719269, "class": 0.24896411, "coordinates": 0.35272492, "equivalence": 0.35788888, "equivalence relation": 0.47318749, "let": 0.11361803, "maximal": 0.23377448, "non": 0.17531786, "order": 0.11869439, "relation": 0.24531229, "set": 0.15239944, "standard": 0.42130709}}
+{"term": "respective", "context": {}}
+{"term": "respectively", "context": {"defined": 0.31038622, "function": 0.30779001, "homogeneous": 0.63231198, "only": 0.2523456, "sets": 0.34529954, "type": 0.47560192}}
+{"term": "rest", "context": {"theorem": 1.0}}
+{"term": "restrict", "context": {"ourselves": 1.0}}
+{"term": "restrict ourselves", "context": {}}
+{"term": "restricted", "context": {}}
+{"term": "restricting", "context": {}}
+{"term": "restriction", "context": {"form": 0.39276979, "group": 0.26024131, "let": 0.2068079, "since": 0.23947697, "takes": 0.50804002, "values": 0.43598398, "without": 0.47927125}}
+{"term": "restrictions", "context": {}}
+{"term": "restrictive", "context": {}}
+{"term": "result", "context": {"above": 0.08436106, "actually": 0.25930164, "case": 0.02677754, "counterpart": 0.28800364, "dimensional": 0.13584513, "finite": 0.05345534, "following": 0.10408157, "general": 0.09978097, "give": 0.19757338, "holds": 0.09945335, "implies": 0.07799341, "integral": 0.07411687, "later": 0.28800364, "lemma": 0.03009993, "main": 0.21924278, "more": 0.08144157, "more general": 0.22627539, "much": 0.28800364, "obtained": 0.12718379, "orders": 0.22627539, "present": 0.16454713, "proof": 0.08904606, "proposition": 0.05985758, "prove": 0.0874406, "proved": 0.17116506, "rings": 0.13048989, "second": 0.08215735, "section": 0.06635455, "setting": 0.18283179, "similar": 0.17866785, "space": 0.09784328, "special": 0.21761405, "theorem": 0.057024, "topological": 0.24905745, "union": 0.13584513, "using": 0.08144157, "whence": 0.28800364}}
+{"term": "result holds", "context": {}}
+{"term": "result theorem", "context": {}}
+{"term": "resulting", "context": {"parameters": 1.0}}
+{"term": "results", "context": {"above": 0.22387802, "all": 0.12748769, "apply": 0.42744651, "certain": 0.39476686, "following": 0.14563525, "here": 0.25262528, "large": 0.30622099, "obtained": 0.28530493, "order": 0.13426461, "recall": 0.30622099, "section": 0.18855558, "sets": 0.1783149, "setting": 0.33244936, "some": 0.2126135}}
+{"term": "reverse", "context": {}}
+{"term": "reversed", "context": {}}
+{"term": "review", "context": {}}
+{"term": "rewrite", "context": {}}
+{"term": "rewritten", "context": {}}
+{"term": "rich", "context": {}}
+{"term": "right", "context": {"both": 0.18508828, "defined": 0.12296706, "dimension": 0.13583126, "factor": 0.30049089, "first": 0.14444488, "first factor": 0.40291913, "hand": 0.28089963, "hand side": 0.36813171, "left": 0.2532873, "obvious": 0.35571554, "one": 0.07493128, "previous": 0.23962155, "second": 0.18104152, "side": 0.31443746, "since": 0.0980108, "therefore": 0.1879262, "thus": 0.11811993}}
+{"term": "right hand", "context": {"second": 0.54239255, "side": 0.84012518}}
+{"term": "right hand side", "context": {"second": 1.0}}
+{"term": "ring", "context": {"algebra": 0.15567762, "algebraic": 0.19024684, "algebraic integers": 0.21883517, "all": 0.03702946, "another": 0.25423121, "closed": 0.16087923, "consider": 0.11794735, "definition": 0.16087923, "every": 0.10626281, "field": 0.12075896, "follows": 0.07054102, "forms": 0.25423121, "integers": 0.16087923, "integrally": 0.24011724, "integrally closed": 0.25423121, "intersection": 0.23408882, "latter": 0.29807318, "let": 0.06370385, "number": 0.10550531, "number field": 0.22858529, "only": 0.04754937, "over": 0.08189992, "polynomial": 0.09322483, "polynomials": 0.18474332, "quotient": 0.18743524, "same": 0.10328576, "see": 0.0727451, "show": 0.09384799, "subring": 0.29807318, "subsection": 0.29807318, "theorem": 0.02394398, "under": 0.12370137}}
+{"term": "rings", "context": {"above": 0.20352296, "bounded": 0.23543953, "coincide": 0.34242616, "commutative": 0.25764046, "corresponding": 0.27663953, "examples": 0.41254665, "general": 0.22623474, "more": 0.19922289, "more general": 0.41254665, "over": 0.16325857, "particular": 0.24045669, "polynomial": 0.2116316, "result": 0.1921968, "section": 0.14344602, "theorem": 0.08742839, "two": 0.13153216}}
+{"term": "rings coincide", "context": {}}
+{"term": "rise", "context": {"every": 0.45722616, "give": 0.69539728, "gives": 0.55440676}}
+{"term": "role", "context": {"plays": 1.0}}
+{"term": "roles", "context": {}}
+{"term": "root", "context": {"each": 0.37572744, "irreducible": 0.6861278, "particular": 0.45909075, "polynomial": 0.42106202}}
+{"term": "roots", "context": {"characteristic": 0.49557012, "characteristic polynomial": 0.7010243, "one": 0.22516726, "only": 0.24120102, "polynomial": 0.31254979, "set": 0.23750704}}
+{"term": "row", "context": {}}
+{"term": "said", "context": {}}
+{"term": "sake", "context": {}}
+{"term": "same", "context": {"all": 0.01941977, "any": 0.04096199, "basis": 0.18254465, "because": 0.13519253, "between": 0.11657014, "both": 0.153352, "case": 0.03072428, "class": 0.13997088, "conclusion": 0.33790406, "defined": 0.06629155, "dimension": 0.07877254, "every": 0.09174109, "field": 0.10688379, "follows": 0.05442603, "formula": 0.163537, "holds": 0.11618488, "implies": 0.0909498, "integer": 0.10589021, "integral": 0.08639132, "must": 0.21951943, "namely": 0.29210663, "order": 0.02497528, "orders": 0.26531685, "property": 0.16843344, "reason": 0.26531685, "ring": 0.10789254, "set": 0.02793864, "sets": 0.08787614, "show": 0.10556231, "since": 0.04207872, "structure": 0.21423087, "theorem": 0.05154808, "there": 0.01503914, "true": 0.23156573, "two": 0.06775176, "upper": 0.22526842, "use": 0.13218875, "value": 0.33790406, "way": 0.21951943}}
+{"term": "same dimension", "context": {}}
+{"term": "same property", "context": {}}
+{"term": "same reason", "context": {}}
+{"term": "same value", "context": {}}
+{"term": "same way", "context": {"follows": 1.0}}
+{"term": "satisfied", "context": {"condition": 0.47557812, "see": 0.34614247, "theorem": 0.25488751, "trivially": 0.7674915}}
+{"term": "satisfies", "context": {"all": 0.23762019, "condition": 0.32084042, "equation": 0.700042, "follows": 0.29698373, "order": 0.24704122, "sets": 0.35370837, "since": 0.27604519}}
+{"term": "satisfy", "context": {"all": 0.45432814, "conditions": 0.75849266, "order": 0.46719891}}
+{"term": "satisfying", "context": {"condition": 0.51091299, "conditions": 0.62640899, "proposition": 0.45744125, "set": 0.37057684}}
+{"term": "say", "context": {"condition": 0.38380467, "every": 0.42600466, "holds": 0.421746, "least": 0.59083963, "over": 0.37980632}}
+{"term": "scalar", "context": {"two": 1.0}}
+{"term": "scale", "context": {}}
+{"term": "scaling", "context": {}}
+{"term": "science", "context": {"austrian": 0.59426145, "fwf": 0.56870613, "n18": 0.56870613}}
+{"term": "second", "context": {"again": 0.22499819, "along": 0.21137053, "case": 0.06318101, "condition": 0.07389851, "definition": 0.15227749, "equality": 0.17935453, "equations": 0.23307016, "exists": 0.0950539, "first": 0.09208825, "follows": 0.11925988, "hand": 0.19516286, "hand side": 0.27777231, "lemma": 0.04084535, "note": 0.16221891, "now": 0.11823734, "one": 0.05240743, "order": 0.05756951, "part": 0.19167598, "previous": 0.18222129, "principal": 0.1988491, "proposition": 0.07500096, "proving": 0.33686535, "result": 0.09429961, "right": 0.17144771, "right hand": 0.27777231, "right hand side": 0.33686535, "see": 0.06241416, "shows": 0.17397712, "side": 0.22692345, "since": 0.04811482, "there": 0.047871, "there exists": 0.11040023, "used": 0.14366584, "using": 0.09977491}}
+{"term": "second equality", "context": {}}
+{"term": "second follows", "context": {}}
+{"term": "second one", "context": {}}
+{"term": "second order", "context": {"case": 0.47401627, "equations": 0.88051609}}
+{"term": "section", "context": {"algebras": 0.18374889, "along": 0.13846477, "analysis": 0.18374889, "any": 0.00226851, "arguments": 0.20541911, "beginning": 0.24246459, "between": 0.06342785, "case": 0.01565746, "category": 0.13132814, "commutative": 0.0837098, "conditions": 0.09104256, "consequences": 0.20541911, "constructed": 0.20541911, "criterion": 0.24246459, "defined": 0.08147327, "describe": 0.14670341, "details": 0.16837363, "each": 0.03180544, "establish": 0.16409572, "established": 0.20541911, "extend": 0.18374889, "extension": 0.13132814, "field": 0.05559258, "follows": 0.01315956, "form": 0.08509807, "give": 0.15644764, "given": 0.06782309, "group": 0.01426919, "introduce": 0.1359785, "let": 0.00738231, "main": 0.14975826, "main result": 0.19004384, "means": 0.12808804, "next": 0.13846477, "notation": 0.13846477, "notations": 0.16837363, "now": 0.06128363, "over": 0.02275757, "present": 0.14670341, "previous": 0.1359785, "prove": 0.07335995, "purpose": 0.20541911, "recall": 0.14670341, "reduced": 0.14670341, "result": 0.06311622, "results": 0.12503319, "rings": 0.09263806, "see": 0.07373765, "sets": 0.04021732, "show": 0.05452364, "some": 0.07488706, "space": 0.08325494, "studied": 0.15644764, "take": 0.10747618, "theorem": 0.02275757, "theory": 0.15135376, "two": 0.00226851, "use": 0.09773195}}
+{"term": "sections", "context": {"consider": 0.62601662, "previous": 0.77980972}}
+{"term": "see", "context": {"after": 0.2740993, "any": 0.03211152, "appendix": 0.2740993, "called": 0.12955274, "case": 0.02294113, "corollary": 0.13782434, "defined": 0.03080354, "definition": 0.10470433, "definitions": 0.23307645, "details": 0.23307645, "discussion": 0.19995645, "each": 0.04082283, "easy": 0.20907962, "equality": 0.12955274, "example": 0.16805677, "field": 0.06716387, "following": 0.02614102, "follows": 0.04417187, "function": 0.07038867, "general": 0.0998372, "group": 0.04540064, "holds": 0.05149844, "ideals": 0.06898504, "iii": 0.23307645, "jordan": 0.23307645, "lemma": 0.06746353, "let": 0.01377752, "more": 0.08051992, "order": 0.0177915, "over": 0.03080354, "polynomial": 0.08242309, "proof": 0.10555591, "property": 0.12229671, "proposition": 0.08801747, "recall": 0.14405994, "relation": 0.09391391, "remark": 0.17884719, "ring": 0.06806745, "satisfied": 0.1732064, "second": 0.05727703, "section": 0.08165446, "sets": 0.05013785, "some": 0.03430063, "suitable": 0.23307645, "theorem": 0.01759713, "there": 0.00889124, "treatment": 0.2740993, "using": 0.09754594, "using lemma": 0.24386687, "usual": 0.24386687}}
+{"term": "see proposition", "context": {}}
+{"term": "see remark", "context": {}}
+{"term": "see section", "context": {}}
+{"term": "see theorem", "context": {}}
+{"term": "seen", "context": {}}
+{"term": "self", "context": {}}
+{"term": "semigroup", "context": {"element": 0.33021326, "identity": 0.52442654, "identity element": 0.5838774, "monoid": 0.52442654}}
+{"term": "sense", "context": {"definition": 0.40845017, "follows": 0.26542645, "implies": 0.32078201, "other": 0.35961228, "set": 0.22528206, "small": 0.37075025, "weaker": 0.58505334}}
+{"term": "separately", "context": {}}
+{"term": "sequel", "context": {}}
+{"term": "sequence", "context": {}}
+{"term": "series", "context": {"coefficients": 0.59897152, "composition": 0.66161181, "consider": 0.45111299}}
+{"term": "set", "context": {"all": 0.01421347, "any": 0.03010453, "arbitrary": 0.12604804, "basis": 0.08988664, "bounded": 0.04664024, "called": 0.08545275, "class": 0.05848123, "classes": 0.08761929, "complete": 0.11716184, "condition": 0.00575496, "consider": 0.03190732, "contain": 0.20449068, "contains": 0.09739981, "define": 0.08911908, "defined": 0.0238922, "definition": 0.06498943, "denote": 0.06272209, "denoted": 0.20449068, "denotes": 0.15094525, "each": 0.03214335, "element": 0.04632272, "elements": 0.05656964, "entire": 0.17070727, "equal": 0.1631941, "explicit": 0.13118322, "finite": 0.03481799, "following": 0.00029046, "form": 0.09476462, "forms": 0.15668589, "function": 0.00294616, "functions": 0.03634121, "given": 0.03120603, "hence": 0.04208185, "holds": 0.02117297, "indeed": 0.09739981, "indeed since": 0.20449068, "integer": 0.03334093, "integers": 0.06498943, "integral": 0.01895717, "just": 0.13118322, "less": 0.15094525, "let": 0.015006, "lie": 0.17070727, "linear": 0.10018567, "lower": 0.06785727, "making": 0.20449068, "map": 0.04664024, "maximal": 0.04859006, "minimal": 0.12604804, "modulo": 0.15668589, "more": 0.0253109, "most": 0.12604804, "negligible": 0.17070727, "number": 0.02231983, "obviously": 0.20449068, "onto": 0.10018567, "open": 0.13692387, "operations": 0.17070727, "ordered": 0.20449068, "polynomials": 0.08337843, "positive": 0.04569381, "possibly": 0.13118322, "property": 0.07947722, "proposition": 0.00658813, "relation": 0.05610323, "remark": 0.09226463, "represent": 0.15094525, "respect": 0.09923925, "roots": 0.11716184, "same": 0.02060951, "satisfying": 0.13118322, "sense": 0.10964867, "sets": 0.02005248, "similarly": 0.13692387, "since": 0.02005248, "subset": 0.07038318, "subsets": 0.17070727, "take": 0.0813888, "therefore": 0.05062115, "through": 0.15094525, "thus": 0.04532033, "union": 0.09226463, "way": 0.08337843, "write": 0.07763779, "written": 0.20449068, "zero": 0.03981451}}
+{"term": "set therefore", "context": {}}
+{"term": "setr", "context": {}}
+{"term": "sets", "context": {"about": 0.21820401, "above": 0.09743232, "all": 0.01861685, "any": 0.04010389, "arbitrarily": 0.26388414, "both": 0.12548489, "bounded": 0.12284844, "bounds": 0.2080451, "class": 0.1388592, "defined": 0.06536859, "each": 0.07652536, "empty": 0.19924505, "finite": 0.08790406, "functions": 0.10892265, "ideals": 0.10788479, "implies": 0.08996368, "integer": 0.10486583, "introduce": 0.17825815, "lemma": 0.03378925, "map": 0.12284844, "non": 0.07401448, "non empty": 0.26388414, "over": 0.06536859, "polynomials": 0.17252388, "properties": 0.16724887, "provides": 0.2906053, "respectively": 0.212929, "results": 0.14580272, "same": 0.08765107, "satisfies": 0.2080451, "section": 0.04959126, "see": 0.05582994, "set": 0.0271139, "simple": 0.24492517, "some": 0.0692627, "therefore": 0.12823123, "thus": 0.06067789, "two": 0.04010389, "under": 0.10892265, "union": 0.18453933, "valued": 0.19148285, "valued polynomials": 0.2906053, "whose": 0.17532867}}
+{"term": "setting", "context": {"extended": 0.513231, "general": 0.42854974, "result": 0.34256429, "results": 0.43424173, "small": 0.39757335, "thus": 0.29825883}}
+{"term": "several", "context": {"complex": 0.71750509, "variables": 0.69655326}}
+{"term": "several variables", "context": {}}
+{"term": "shall", "context": {"some": 1.0}}
+{"term": "sharp", "context": {}}
+{"term": "shifted", "context": {}}
+{"term": "show", "context": {"all": 0.03495477, "argument": 0.21319233, "class": 0.12511519, "element": 0.10926589, "every": 0.07873767, "existence": 0.27140816, "exists": 0.12126345, "extend": 0.21988633, "finitely": 0.24564725, "finitely many": 0.27140816, "first": 0.07430325, "follows": 0.0428557, "function": 0.05272211, "ideals": 0.09525387, "integral": 0.07359336, "into": 0.14130957, "invariant": 0.12052035, "let": 0.03598787, "lower": 0.13733739, "many": 0.13544071, "max": 0.20160867, "one": 0.03521147, "only": 0.01976095, "order": 0.04029693, "proposition": 0.05746961, "purpose": 0.27140816, "remains": 0.24564725, "ring": 0.09426883, "same": 0.10150819, "section": 0.06481609, "similar": 0.19181483, "suffices": 0.24564725, "sufficient": 0.21319233, "sum": 0.19181483, "theorem": 0.02181062, "theorems": 0.31544673, "there": 0.06319729, "there exists": 0.13638197, "therefore": 0.11486914, "two": 0.02990874, "under": 0.09625443, "used": 0.12511519, "zero": 0.07502116}}
+{"term": "showed", "context": {}}
+{"term": "showing", "context": {"integral": 0.73797403, "thus": 0.67482912}}
+{"term": "shown", "context": {"thus": 1.0}}
+{"term": "shows", "context": {"argument": 0.38388863, "condition": 0.1844955, "every": 0.21292032, "example": 0.33640245, "implies": 0.21195279, "moreover": 0.31316115, "next": 0.35670567, "next proposition": 0.51391209, "proposition": 0.24187459, "second": 0.21793983, "theorem": 0.14053367}}
+{"term": "side", "context": {"hand": 0.52047208, "right": 0.4458172, "right hand": 0.64415188, "second": 0.33974135}}
+{"term": "sides", "context": {"both": 1.0}}
+{"term": "sign", "context": {}}
+{"term": "similar", "context": {"argument": 0.61010322, "proof": 0.46839452, "proposition": 0.32963166, "result": 0.3638744, "show": 0.34547692, "theorem": 0.2190085}}
+{"term": "similarly", "context": {"defined": 0.53102298, "implies": 0.58948672, "one": 0.42052474, "set": 0.44008971}}
+{"term": "similarly one", "context": {}}
+{"term": "simple", "context": {"description": 0.70554128, "dimension": 0.43563692, "let": 0.32826465, "sets": 0.45240943}}
+{"term": "simpler", "context": {"lemma": 0.72963314, "one": 0.68383878}}
+{"term": "simplest", "context": {}}
+{"term": "simplicity", "context": {}}
+{"term": "simplify", "context": {"notation": 1.0}}
+{"term": "simply", "context": {}}
+{"term": "since", "context": {"acts": 0.26413128, "all": 0.01692086, "assume": 0.09621334, "basis": 0.12328671, "because": 0.08035858, "both": 0.1274193, "bounded": 0.09442519, "cannot": 0.18109391, "case": 0.02716922, "commute": 0.26413128, "contains": 0.13252015, "definite": 0.19201475, "degree": 0.10395297, "determined": 0.13594388, "each": 0.02803524, "elements": 0.0274565, "equivalent": 0.08176803, "every": 0.0409667, "exists": 0.03954047, "factorial": 0.26413128, "first": 0.03678601, "follows": 0.03142476, "function": 0.04072662, "general": 0.06347603, "generic": 0.19832572, "get": 0.15680703, "given": 0.02688331, "group": 0.04990019, "homomorphism": 0.13957522, "however": 0.15680703, "implies": 0.09513406, "indeed": 0.13252015, "induced": 0.14757359, "integral": 0.03611675, "isomorphic": 0.22261259, "least": 0.14757359, "left": 0.10823328, "local": 0.15680703, "many": 0.09442519, "map": 0.07013831, "maximal": 0.07253458, "measure": 0.14757359, "minimal": 0.16772787, "moreover": 0.11528834, "note": 0.143441, "now": 0.03678601, "only": 0.02688331, "parameters": 0.13957522, "polynomial": 0.02861962, "positive": 0.06897519, "preserves": 0.26413128, "product": 0.1060549, "proper": 0.16772787, "proposition": 0.0209156, "remark": 0.12620919, "restriction": 0.143441, "right": 0.086207, "same": 0.03814741, "satisfies": 0.14757359, "second": 0.04468832, "set": 0.02464384, "space": 0.06141035, "there": 0.02631554, "there exists": 0.05379391, "thus": 0.01363148, "two": 0.01921863, "use": 0.10192231, "zero": 0.03746284}}
+{"term": "since all", "context": {}}
+{"term": "since both", "context": {}}
+{"term": "since every", "context": {}}
+{"term": "since there", "context": {}}
+{"term": "single", "context": {"case": 0.70758304, "only": 0.7066302}}
+{"term": "singular", "context": {"field": 0.63255681, "whose": 0.77451397}}
+{"term": "singularities", "context": {}}
+{"term": "situation", "context": {"theorem": 1.0}}
+{"term": "six", "context": {"two": 1.0}}
+{"term": "size", "context": {}}
+{"term": "skew", "context": {}}
+{"term": "skip", "context": {}}
+{"term": "slightly", "context": {}}
+{"term": "small", "context": {"bounded": 0.19324823, "case": 0.11264462, "choosing": 0.36487967, "enough": 0.29319625, "exists": 0.18479841, "following": 0.11698076, "follows": 0.10889631, "general": 0.18432803, "group": 0.1105614, "hence": 0.15322957, "model": 0.39739761, "one": 0.06672908, "only": 0.07974386, "positive": 0.13610112, "sense": 0.29692712, "setting": 0.30287051, "sufficiently": 0.37041283, "theorem": 0.0498132, "there": 0.0936057, "there exists": 0.17136453, "two": 0.0925534, "values": 0.21898475}}
+{"term": "small enough", "context": {"bounded": 0.51382414, "choosing": 0.75551581, "following": 0.40642417}}
+{"term": "smaller", "context": {"other": 1.0}}
+{"term": "smallest", "context": {}}
+{"term": "smooth", "context": {"any": 0.2637829, "choose": 0.4866477, "dimension": 0.31930619, "everywhere": 0.66049084, "function": 0.25928167, "let": 0.19438693, "two": 0.22444317}}
+{"term": "sobolev", "context": {}}
+{"term": "solution", "context": {}}
+{"term": "solutions", "context": {}}
+{"term": "solve", "context": {}}
+{"term": "solves", "context": {}}
+{"term": "solving", "context": {}}
+{"term": "some", "context": {"actually": 0.21848963, "additional": 0.26957558, "algebra": 0.1054143, "all": 0.00083047, "basic": 0.23093055, "basic properties": 0.26957558, "before": 0.23093055, "cases": 0.11499547, "closed": 0.10999932, "conditions": 0.11161546, "consequences": 0.23093055, "corresponding": 0.11676555, "describe": 0.16967963, "each": 0.04982061, "first": 0.05796571, "form": 0.12802019, "found": 0.23093055, "given": 0.0487484, "hence": 0.08379521, "ideals": 0.07635044, "implies": 0.06118932, "integer": 0.09640231, "integral": 0.05734276, "integrality": 0.23093055, "introduce": 0.13588575, "invariant": 0.09852245, "left": 0.12446785, "non": 0.04769643, "notations": 0.16967963, "note": 0.11859368, "now": 0.05796571, "one": 0.02366163, "only": 0.0487484, "orbit": 0.26957558, "other": 0.08280841, "properties": 0.17765793, "prove": 0.07056346, "recall": 0.16967963, "relation": 0.09983435, "results": 0.14707374, "section": 0.07812052, "see": 0.03231245, "sets": 0.05859569, "shall": 0.26957558, "suppose": 0.15849164, "there": 0.01973988, "values": 0.10690114, "zero": 0.05859569}}
+{"term": "some additional", "context": {}}
+{"term": "some basic", "context": {"properties": 1.0}}
+{"term": "some basic properties", "context": {}}
+{"term": "some consequences", "context": {}}
+{"term": "some integral", "context": {}}
+{"term": "some invariant", "context": {}}
+{"term": "some left", "context": {}}
+{"term": "some notations", "context": {"introduce": 1.0}}
+{"term": "some properties", "context": {}}
+{"term": "space", "context": {"all": 0.04964884, "any": 0.12381318, "basis": 0.229306, "consider": 0.1722473, "define": 0.22816003, "denote": 0.15924427, "dimension": 0.16545573, "dimensional": 0.25379039, "fixed": 0.27002808, "functions": 0.14936228, "here": 0.19213429, "infinite": 0.32046695, "large": 0.24052323, "let": 0.08033693, "one": 0.04994285, "over": 0.10127096, "particular": 0.16915033, "projection": 0.26420354, "result": 0.12671599, "section": 0.11335487, "since": 0.07460421, "spanned": 0.32046695, "tangent": 0.29953293, "vector": 0.30586457}}
+{"term": "spaces", "context": {"representation": 0.89410768, "theorem": 0.44785205}}
+{"term": "spanned", "context": {"space": 0.45282921, "subspace": 0.63533549, "vector": 0.62553539}}
+{"term": "special", "context": {"case": 0.58761155, "result": 0.67123854, "theorem": 0.45183126}}
+{"term": "special case", "context": {}}
+{"term": "specific", "context": {"order": 1.0}}
+{"term": "specifically", "context": {"let": 0.60018788, "more": 0.79985905}}
+{"term": "specifically let", "context": {"more": 1.0}}
+{"term": "specified", "context": {}}
+{"term": "specify", "context": {}}
+{"term": "split", "context": {}}
+{"term": "square", "context": {"each": 1.0}}
+{"term": "stabilizer", "context": {}}
+{"term": "standard", "context": {"analysis": 0.78340973, "respect": 0.62150558}}
+{"term": "stands", "context": {}}
+{"term": "start", "context": {"lemmas": 1.0}}
+{"term": "starting", "context": {"one": 0.64405157, "thus": 0.76498208}}
+{"term": "state", "context": {"now": 0.81154696, "theorem": 0.5842872}}
+{"term": "stated", "context": {"explicitly": 0.67887362, "proved": 0.64544584, "theorem": 0.35004324}}
+{"term": "statement", "context": {"definition": 0.30742879, "following": 0.22927705, "follows": 0.18636344, "last": 0.36864005, "obvious": 0.49128714, "proposition": 0.24022959, "theorem": 0.1582861, "true": 0.41361838, "yields": 0.43253299}}
+{"term": "statements", "context": {"following": 1.0}}
+{"term": "states", "context": {"theorem": 1.0}}
+{"term": "stating", "context": {}}
+{"term": "step", "context": {}}
+{"term": "steps", "context": {}}
+{"term": "still", "context": {"bounded": 0.4722726, "following": 0.36689456, "function": 0.37293242, "weaker": 0.70941412}}
+{"term": "still bounded", "context": {}}
+{"term": "stimulating", "context": {"discussions": 1.0}}
+{"term": "stimulating discussions", "context": {}}
+{"term": "straight", "context": {}}
+{"term": "straightforward", "context": {}}
+{"term": "stress", "context": {}}
+{"term": "strict", "context": {"integer": 1.0}}
+{"term": "strictly", "context": {"bigger": 1.0}}
+{"term": "strictly bigger", "context": {}}
+{"term": "strong", "context": {}}
+{"term": "stronger", "context": {}}
+{"term": "strongly", "context": {"one": 1.0}}
+{"term": "structural", "context": {"variety": 1.0}}
+{"term": "structure", "context": {"dimension": 0.31898196, "every": 0.33922315, "group": 0.32493645, "natural": 0.5156468, "paper": 0.54763124, "same": 0.33436935}}
+{"term": "studied", "context": {"form": 0.41930833, "operators": 0.49161552, "section": 0.28326669, "theory": 0.53927198, "well": 0.45982651}}
+{"term": "studies", "context": {}}
+{"term": "study", "context": {"approach": 0.65278765, "here": 0.47296277, "introduce": 0.52030584, "order": 0.28188}}
+{"term": "studying", "context": {}}
+{"term": "subalgebra", "context": {}}
+{"term": "subgroup", "context": {"elements": 0.31175673, "generated": 0.57930992, "group": 0.32061023, "let": 0.22498573, "normal": 0.64327152}}
+{"term": "subgroup generated", "context": {}}
+{"term": "subgroups", "context": {}}
+{"term": "sublattice", "context": {}}
+{"term": "submanifold", "context": {}}
+{"term": "submodule", "context": {}}
+{"term": "subring", "context": {"order": 0.59155593, "ring": 0.80626397}}
+{"term": "subsection", "context": {"next": 0.79836269, "ring": 0.6021769}}
+{"term": "subsections", "context": {}}
+{"term": "subsequent", "context": {"number": 1.0}}
+{"term": "subset", "context": {"any": 0.13024595, "bounded": 0.19771015, "consider": 0.17372091, "dense": 0.45473418, "elements": 0.17333845, "empty": 0.28970809, "field": 0.17724864, "finite": 0.12345158, "following": 0.12223994, "let": 0.10566138, "number": 0.19028785, "over": 0.12849205, "plane": 0.31253876, "power": 0.32700794, "prime": 0.1796907, "property": 0.25117781, "set": 0.11460321, "suppose": 0.26443536, "theorem": 0.05577451, "union": 0.23982122, "zero": 0.15441797}}
+{"term": "subsets", "context": {"all": 0.69372569, "set": 0.72023932}}
+{"term": "subspace", "context": {"define": 0.40802461, "given": 0.30040379, "invariant": 0.38126359, "orthogonal": 0.53358517, "spanned": 0.55964134}}
+{"term": "subspaces", "context": {"dimensional": 1.0}}
+{"term": "substituting", "context": {}}
+{"term": "subvariety", "context": {}}
+{"term": "suffices", "context": {"lemma": 0.48786925, "prove": 0.64354047, "show": 0.589779}}
+{"term": "sufficient", "context": {"condition": 0.40885382, "consider": 0.47741099, "integral": 0.4434628, "prove": 0.47376025, "show": 0.42872984}}
+{"term": "sufficient condition", "context": {}}
+{"term": "sufficiently", "context": {"curve": 0.61048278, "large": 0.41723141, "manifold": 0.48855474, "one": 0.22254405, "small": 0.406223}}
+{"term": "sufficiently large", "context": {}}
+{"term": "sufficiently small", "context": {}}
+{"term": "suggested", "context": {}}
+{"term": "suggestions", "context": {"useful": 1.0}}
+{"term": "suitable", "context": {"form": 0.7999144, "see": 0.60011412}}
+{"term": "sum", "context": {"finite": 0.34967476, "group": 0.33762865, "let": 0.27009625, "over": 0.35770213, "product": 0.5437229, "show": 0.381577, "thus": 0.34870626}}
+{"term": "summarize", "context": {}}
+{"term": "summary", "context": {}}
+{"term": "sup", "context": {"let": 1.0}}
+{"term": "support", "context": {"research": 1.0}}
+{"term": "supported", "context": {}}
+{"term": "suppose", "context": {"all": 0.18468134, "first": 0.2980932, "function": 0.26050174, "let": 0.26319016, "now": 0.34296526, "quadratic": 0.59655152, "some": 0.31460149, "subset": 0.36875355, "there": 0.17734392}}
+{"term": "suppose first", "context": {}}
+{"term": "suppose now", "context": {}}
+{"term": "supr", "context": {}}
+{"term": "surfaces", "context": {"curves": 0.70710678, "like": 0.70710678}}
+{"term": "surjective", "context": {"any": 1.0}}
+{"term": "surjectivity", "context": {}}
+{"term": "symbol", "context": {}}
+{"term": "symbols", "context": {}}
+{"term": "symmetric", "context": {"constructed": 0.52319874, "definite": 0.4483162, "ideals": 0.29661293, "let": 0.1872435, "positive": 0.2569355, "positive definite": 0.57984519}}
+{"term": "symmetry", "context": {}}
+{"term": "system", "context": {"coordinates": 0.56198815, "defined": 0.31397192, "each": 0.33075715, "equations": 0.56198815, "obtain": 0.4004497}}
+{"term": "systematically", "context": {}}
+{"term": "systems", "context": {}}
+{"term": "t11", "context": {}}
+{"term": "t12", "context": {}}
+{"term": "take", "context": {"always": 0.43818639, "any": 0.17216475, "classes": 0.36547887, "following": 0.20025193, "integer": 0.26278372, "let": 0.1435982, "moreover": 0.35745512, "section": 0.18544008, "set": 0.15398834, "two": 0.20955468, "values": 0.3175386, "vector": 0.42939737}}
+{"term": "take any", "context": {}}
+{"term": "taken", "context": {"all": 0.63695652, "over": 0.77089973}}
+{"term": "taken over", "context": {}}
+{"term": "takes", "context": {"case": 0.27313669, "finite": 0.32615567, "form": 0.46349904, "one": 0.25448243, "restriction": 0.56729657, "values": 0.46647697}}
+{"term": "taking", "context": {"account": 0.53359155, "into": 0.39177389, "into account": 0.62846428, "obtain": 0.34878211, "one": 0.21254872}}
+{"term": "taking into", "context": {"account": 1.0}}
+{"term": "taking into account", "context": {}}
+{"term": "tangent", "context": {"bundle": 0.59827767, "denote": 0.40963781, "must": 0.55860383, "space": 0.40276848}}
+{"term": "tangent bundle", "context": {"bundle": 0.81276592, "denote": 0.58259039}}
+{"term": "tangent space", "context": {}}
+{"term": "taylor", "context": {"expansion": 1.0}}
+{"term": "technical", "context": {"lemma": 1.0}}
+{"term": "technical lemma", "context": {}}
+{"term": "technicalities", "context": {}}
+{"term": "tensor", "context": {}}
+{"term": "term", "context": {"let": 1.0}}
+{"term": "terminology", "context": {"using": 1.0}}
+{"term": "terms", "context": {"adding": 0.29289384, "allow": 0.31792811, "both": 0.16323168, "bounded": 0.16076167, "case": 0.09870818, "characteristic": 0.23233539, "conditions": 0.18579594, "defined": 0.1069105, "describe": 0.25009748, "estimates": 0.36072447, "express": 0.31792811, "expressed": 0.31792811, "generalized": 0.27513175, "given": 0.11617556, "ideals": 0.14674267, "introduced": 0.2613544, "obtained": 0.20904045, "order": 0.06830165, "two": 0.08324075, "under": 0.147715}}
+{"term": "thank", "context": {}}
+{"term": "thanks", "context": {}}
+{"term": "thatf", "context": {}}
+{"term": "thent", "context": {}}
+{"term": "theorem", "context": {"about": 0.09850917, "application": 0.18385806, "apply": 0.1508406, "arguments": 0.1508406, "assume": 0.05032245, "assumptions": 0.13152663, "atiyah": 0.18385806, "bound": 0.05330055, "bounds": 0.09116634, "closed": 0.04751963, "commutative": 0.04236498, "conclude": 0.13152663, "conclusions": 0.1508406, "condition": 0.00894212, "conditions": 0.04890043, "conjecture": 0.1508406, "consequence": 0.14349777, "corollary": 0.07417644, "description": 0.10265388, "directly": 0.12418379, "establish": 0.09469641, "even": 0.11782314, "every": 0.00638793, "exactly": 0.12418379, "example": 0.09850917, "exists": 0.00525373, "explicitly": 0.09850917, "extends": 0.13152663, "field": 0.03661897, "fields": 0.0791952, "find": 0.15952533, "finite": 0.00432876, "first": 0.02237724, "follow": 0.11782314, "following": 0.03661897, "follows": 0.0231325, "general": 0.0436023, "given": 0.03883491, "hence": 0.00581745, "here": 0.04751963, "holds": 0.03771405, "ideal": 0.02866149, "ideals": 0.01877077, "immediately": 0.12196785, "implies": 0.00581745, "imply": 0.14349777, "instead": 0.1071939, "intersection": 0.10265388, "invariant": 0.03771405, "jordan": 0.1508406, "lemmas": 0.13152663, "lower": 0.05032245, "main": 0.10123186, "main result": 0.13713712, "map": 0.02958646, "means": 0.08191789, "more": 0.02805468, "must": 0.09850917, "next": 0.09116634, "now": 0.04670997, "number": 0.00581745, "number field": 0.09850917, "obtain": 0.04890043, "part": 0.07661975, "particular": 0.05178823, "polynomials": 0.06549171, "present": 0.0791952, "projection": 0.09469641, "proof": 0.07486184, "proposition": 0.02345988, "propositions": 0.18385806, "prove": 0.05747321, "proved": 0.10411966, "proves": 0.18385806, "remark": 0.07417644, "representation": 0.09469641, "rest": 0.18385806, "result": 0.0483433, "ring": 0.01803225, "rings": 0.05032245, "same": 0.03716336, "satisfied": 0.10265388, "section": 0.0202831, "see": 0.01416314, "show": 0.01635228, "shows": 0.08286117, "similar": 0.09116634, "situation": 0.18385806, "small": 0.02958646, "spaces": 0.1508406, "special": 0.12418379, "state": 0.1508406, "stated": 0.14349777, "statement": 0.0889504, "states": 0.18385806, "subset": 0.03347712, "there exists": 0.01658868, "therefore": 0.03347712, "thus": 0.02829648, "type": 0.04236498, "under": 0.05253839, "uniqueness": 0.18385806, "use": 0.06856595, "using": 0.00874071, "whose": 0.08683298, "work": 0.1071939, "zero": 0.00360151}}
+{"term": "theorem shows", "context": {}}
+{"term": "theorems", "context": {"show": 1.0}}
+{"term": "theoretic", "context": {"implies": 0.51076109, "notions": 0.85972269}}
+{"term": "theoretic notions", "context": {}}
+{"term": "theoretically", "context": {}}
+{"term": "theory", "context": {"abstract": 0.56457129, "case": 0.22038211, "developed": 0.58043389, "section": 0.24638824, "studied": 0.48485082}}
+{"term": "there", "context": {"abelian": 0.14304963, "above": 0.02249832, "again": 0.11130223, "all": 0.00576691, "always": 0.14304963, "any": 0.02527401, "applied": 0.15640027, "assume": 0.07161745, "because": 0.05578093, "bijection": 0.23934202, "bound": 0.07535803, "bounded": 0.06983135, "cannot": 0.15640027, "case": 0.00265282, "cases": 0.07345851, "classes": 0.09587635, "constant": 0.10464762, "contained": 0.12890652, "definition": 0.06809703, "different": 0.13556114, "distinct": 0.23934202, "due": 0.10157875, "each": 0.04498873, "element": 0.07574528, "elements": 0.00293978, "epimorphism": 0.19787115, "every": 0.01643441, "exactly": 0.18864834, "exist": 0.18065918, "exists": 0.09795159, "factors": 0.14304963, "follows": 0.00690347, "functions": 0.03292985, "general": 0.03891783, "given": 0.02662615, "group": 0.03870827, "hence": 0.03997679, "ideal": 0.04441066, "ideals": 0.03198763, "implies": 0.08144767, "induced": 0.12291855, "integer": 0.02924685, "integers": 0.06809703, "integral": 0.01159005, "intervals": 0.11130223, "least": 0.14013052, "least one": 0.19787115, "left": 0.08362354, "lemma": 0.0304495, "loss": 0.14304963, "many": 0.11130223, "map": 0.04557244, "maps": 0.23934202, "maximal": 0.04796595, "modulo": 0.18065918, "more": 0.04364848, "most": 0.14304963, "natural": 0.14304963, "non": 0.02549725, "number": 0.01571788, "one": 0.01691692, "only": 0.00236724, "only two": 0.23934202, "otherwise": 0.13214136, "pair": 0.23934202, "point": 0.11130223, "polynomial": 0.00410156, "positive": 0.04441066, "possibilities": 0.18864834, "prime": 0.05624654, "projective": 0.10788245, "prove": 0.02577749, "same": 0.01361837, "second": 0.04441066, "see": 0.00898834, "show": 0.05951254, "since": 0.02628524, "small": 0.06983135, "some": 0.02118332, "suppose": 0.09587635, "therefore": 0.07471813, "thus": 0.01338958, "two": 0.02527401, "unique": 0.17361224, "zero": 0.0129346}}
+{"term": "there cannot", "context": {}}
+{"term": "there exist", "context": {"any": 0.73059423, "order": 0.68281188}}
+{"term": "there exists", "context": {"all": 0.08245281, "any": 0.1351317, "case": 0.06233568, "constant": 0.26815827, "due": 0.26375552, "each": 0.15787573, "element": 0.14804409, "finite": 0.10308997, "hence": 0.1405755, "ideal": 0.1817395, "implies": 0.17537847, "integer": 0.15998479, "least": 0.25956763, "least one": 0.34240505, "lemma": 0.06741113, "maximal": 0.18684009, "one": 0.04799665, "only": 0.06192597, "otherwise": 0.30760208, "positive": 0.12224343, "prime": 0.19871981, "projective": 0.27279911, "second": 0.14693653, "show": 0.18425191, "since": 0.07708639, "small": 0.18340624, "theorem": 0.0298921, "unique": 0.30760208, "zero": 0.13658246}}
+{"term": "therefore", "context": {"assumption": 0.3638067, "because": 0.24590414, "condition": 0.15264909, "element": 0.19208372, "first": 0.1787044, "hence": 0.1840457, "holds": 0.18187198, "inequality": 0.40126311, "lemma": 0.10530315, "obtain": 0.23014195, "one": 0.12186488, "only": 0.1368562, "proof": 0.20221758, "proposition": 0.15422826, "relations": 0.39038245, "right": 0.25492387, "set": 0.09594597, "sets": 0.17974824, "show": 0.16701993, "theorem": 0.0649236, "there": 0.11536682, "thus": 0.14299433}}
+{"term": "thereforef", "context": {}}
+{"term": "third", "context": {}}
+{"term": "thorough", "context": {"description": 0.83525637, "dimension": 0.54986071}}
+{"term": "thorough description", "context": {}}
+{"term": "though", "context": {}}
+{"term": "three", "context": {"all": 0.41946539, "between": 0.5582168, "different": 0.7158511}}
+{"term": "three different", "context": {}}
+{"term": "through", "context": {"factors": 0.81780016, "order": 0.40396269, "set": 0.40989881}}
+{"term": "throughout", "context": {}}
+{"term": "thus", "context": {"all": 0.03509116, "bounds": 0.16756722, "case": 0.04548254, "closed": 0.11191655, "commutative": 0.10534423, "condition": 0.03810342, "construction": 0.21902763, "continuous": 0.20966533, "definition": 0.11191655, "each": 0.04636064, "elements": 0.07039964, "finite": 0.03222127, "following": 0.031294, "formula": 0.12546911, "function": 0.03460333, "get": 0.17692952, "holds": 0.05731608, "invariant": 0.09941418, "left": 0.12767789, "lemma": 0.06262638, "length": 0.18221413, "map": 0.08905129, "maximal": 0.091481, "measure": 0.16756722, "model": 0.24365344, "negative": 0.17206815, "non": 0.06867247, "non negative": 0.21902763, "note": 0.12127885, "number": 0.0587452, "obtain": 0.08905129, "only": 0.04519263, "onto": 0.15577521, "operations": 0.24365344, "product": 0.12546911, "prove": 0.06895695, "relation": 0.1008433, "right": 0.10534423, "set": 0.05647447, "sets": 0.05591982, "setting": 0.17206815, "showing": 0.24365344, "shown": 0.28575154, "since": 0.01382171, "starting": 0.24365344, "sum": 0.16756722, "theorem": 0.03607874, "there": 0.01359209, "therefore": 0.09401198, "two": 0.037421, "type": 0.10534423, "using": 0.06247242, "using lemma": 0.23010088, "vanishes": 0.17692952}}
+{"term": "thus there", "context": {}}
+{"term": "thus using", "context": {"lemma": 1.0}}
+{"term": "thus using lemma", "context": {}}
+{"term": "time", "context": {"most": 1.0}}
+{"term": "times", "context": {}}
+{"term": "together", "context": {}}
+{"term": "topological", "context": {"more": 0.71378217, "result": 0.70036777}}
+{"term": "topological result", "context": {}}
+{"term": "topology", "context": {}}
+{"term": "total", "context": {"finite": 1.0}}
+{"term": "totally", "context": {"let": 0.5132641, "real": 0.85823072}}
+{"term": "totally real", "context": {}}
+{"term": "transfer", "context": {"induces": 1.0}}
+{"term": "transformation", "context": {}}
+{"term": "transformations", "context": {"preserve": 1.0}}
+{"term": "transformed", "context": {}}
+{"term": "transitive", "context": {}}
+{"term": "treat", "context": {}}
+{"term": "treatment", "context": {"see": 1.0}}
+{"term": "trivial", "context": {"above": 0.40258335, "non": 0.46605643, "now": 0.38321745, "remaining": 0.68837667}}
+{"term": "trivially", "context": {"first": 0.56106727, "satisfied": 0.82777021}}
+{"term": "trivially satisfied", "context": {}}
+{"term": "true", "context": {"above": 0.31424862, "because": 0.36807495, "holds": 0.34023888, "remains": 0.55863768, "same": 0.33912026, "statement": 0.47215202}}
+{"term": "tuples", "context": {"defined": 1.0}}
+{"term": "turn", "context": {"equivalent": 0.58127797, "gives": 0.60436882, "implies": 0.54484333}}
+{"term": "two", "context": {"between": 0.0996613, "both": 0.08136847, "cases": 0.08241739, "consider": 0.04332984, "constants": 0.18820004, "contained": 0.10893613, "contains": 0.11168657, "depending": 0.17356545, "depending only": 0.22346093, "different": 0.11459426, "dimensional": 0.08570051, "each": 0.05821077, "either": 0.18035829, "enough": 0.10147831, "equivalent": 0.06858393, "equivalently": 0.15973199, "euclidean": 0.18820004, "every": 0.03393228, "express": 0.18820004, "factors": 0.14158769, "familiar": 0.22346093, "field": 0.04559113, "fig": 0.18820004, "finite": 0.01110691, "first": 0.03038172, "following": 0.03095654, "follows": 0.00520224, "free": 0.10147831, "function": 0.0131021, "functions": 0.08321852, "general": 0.05304895, "given": 0.02197158, "group": 0.00625842, "holds": 0.03212603, "ideals": 0.04715651, "integral": 0.05043963, "least": 0.10384481, "lemmas": 0.16757375, "lying": 0.18820004, "manifolds": 0.18820004, "many": 0.07933337, "notation": 0.12447111, "ones": 0.22346093, "only": 0.05043963, "orders": 0.16757375, "over": 0.03496418, "parameters": 0.11767827, "polynomial": 0.02344619, "positive": 0.02245838, "possible": 0.15973199, "product": 0.10983652, "quotient": 0.09921702, "real": 0.09497534, "reduced": 0.13231286, "rings": 0.08085201, "same": 0.05216422, "scalar": 0.22346093, "section": 0.00215923, "sets": 0.03095654, "show": 0.02394739, "since": 0.01632195, "six": 0.22346093, "small": 0.05870708, "smooth": 0.11767827, "take": 0.11560163, "terms": 0.06858393, "there": 0.02148939, "thus": 0.03134339, "typically": 0.22346093, "unique": 0.11168657, "while": 0.12956243, "zero": 0.03095654}}
+{"term": "two dimensional", "context": {}}
+{"term": "two lemmas", "context": {}}
+{"term": "two real", "context": {}}
+{"term": "type", "context": {"all": 0.10598708, "bounds": 0.28023409, "considered": 0.31972987, "elements": 0.13870446, "extended": 0.29514757, "finite": 0.12295575, "generated": 0.27536481, "involving": 0.41756981, "non": 0.13669741, "only": 0.11772546, "other": 0.18114497, "over": 0.15605466, "parts": 0.41756981, "respectively": 0.31408073, "theorem": 0.06276963, "thus": 0.12241493, "write": 0.23388082}}
+{"term": "typically", "context": {"two": 1.0}}
+{"term": "u1u2", "context": {}}
+{"term": "under", "context": {"action": 0.17271771, "any": 0.06323942, "assumption": 0.29102054, "assumptions": 0.29102054, "change": 0.36471626, "condition": 0.09119204, "conditions": 0.20186112, "corresponding": 0.18085869, "dimension": 0.1016274, "element": 0.11982741, "even": 0.27172261, "field": 0.13016795, "given": 0.09902199, "group": 0.07830181, "hypothesis": 0.2775594, "image": 0.3032508, "images": 0.36471626, "invariant": 0.18610791, "lemma": 0.05681188, "map": 0.14746332, "order": 0.04700857, "prove": 0.12526937, "ring": 0.13119211, "sets": 0.11087003, "show": 0.1016274, "terms": 0.16048745, "theorem": 0.07398717}}
+{"term": "under assumptions", "context": {}}
+{"term": "understanding", "context": {}}
+{"term": "uniform", "context": {}}
+{"term": "uniformly", "context": {"constant": 1.0}}
+{"term": "union", "context": {"closed": 0.25916019, "closed intervals": 0.482806, "disjoint": 0.42864507, "each": 0.17481984, "finite": 0.18831107, "ideal": 0.25990792, "intervals": 0.31558614, "number": 0.19075307, "result": 0.18891445, "set": 0.14791695, "sets": 0.21880022, "subset": 0.23612523, "whose": 0.29196661}}
+{"term": "unique", "context": {"algebra": 0.48344051, "exists": 0.43186042, "hence": 0.38105085, "there": 0.37455807, "there exists": 0.46257595, "two": 0.28339345}}
+{"term": "uniquely", "context": {"determined": 0.7437691, "element": 0.50220957, "function": 0.44112705}}
+{"term": "uniquely determined", "context": {"element": 1.0}}
+{"term": "uniqueness", "context": {"theorem": 1.0}}
+{"term": "unit", "context": {}}
+{"term": "unitary", "context": {}}
+{"term": "units", "context": {"denote": 0.77927595, "group": 0.62668093}}
+{"term": "university", "context": {}}
+{"term": "unless", "context": {}}
+{"term": "unlike", "context": {}}
+{"term": "unrelated", "context": {}}
+{"term": "upper", "context": {"bound": 0.52877077, "hence": 0.37578602, "magnitude": 0.6079676, "order": 0.26685052, "same": 0.3719577}}
+{"term": "upper bound", "context": {"hence": 0.50672079, "magnitude": 0.77295244, "order": 0.38180959}}
+{"term": "use", "context": {"case": 0.08411274, "establish": 0.29190589, "first": 0.1479831, "following": 0.14882849, "here": 0.21780811, "instead": 0.31153497, "lemma": 0.15708997, "make": 0.38008828, "notation": 0.31669675, "notations": 0.29789438, "order": 0.07760289, "repeatedly": 0.43194686, "same": 0.14968354, "section": 0.13681129, "since": 0.12730523, "theorem": 0.10769251, "used": 0.20781781, "write": 0.23722373}}
+{"term": "use lemma", "context": {}}
+{"term": "used", "context": {"because": 0.27318474, "cannot": 0.43592013, "case": 0.15942111, "condition": 0.17550196, "fact": 0.24762411, "first": 0.20279436, "here": 0.3817689, "lemma": 0.12590804, "now": 0.20279436, "obtain": 0.25667416, "one": 0.14325612, "only": 0.15895922, "proposition": 0.1771561, "relation": 0.27546167, "second": 0.21556033, "show": 0.19055512, "use": 0.26878557}}
+{"term": "useful", "context": {"comparison": 0.65791112, "functions": 0.36647773, "suggestions": 0.65791112}}
+{"term": "useful suggestions", "context": {}}
+{"term": "uses", "context": {"one": 1.0}}
+{"term": "using", "context": {"above": 0.09362298, "again": 0.18122333, "argument": 0.25344929, "calculated": 0.30752781, "choose": 0.20178003, "defined": 0.06490831, "fact": 0.1649431, "find": 0.25344929, "formula": 0.15177339, "gives": 0.13860369, "hypothesis": 0.20691535, "ideals": 0.10298369, "induction": 0.24268886, "interval": 0.20691535, "introduced": 0.21254046, "lemma": 0.09070598, "non": 0.07265114, "now": 0.08352199, "obtain": 0.15729321, "operation": 0.20178003, "order": 0.02800231, "previous": 0.16600653, "proof": 0.09854408, "proposition": 0.09181482, "reduced": 0.20178003, "remark": 0.17163164, "result": 0.0855457, "second": 0.09130822, "see": 0.0972748, "terminology": 0.30752781, "theorem": 0.01082979, "thus": 0.06070756, "works": 0.30752781}}
+{"term": "using lemma", "context": {"see": 0.73613221, "thus": 0.67683777}}
+{"term": "using proposition", "context": {}}
+{"term": "usual", "context": {"polynomials": 0.79956602, "see": 0.60057821}}
+{"term": "usually", "context": {}}
+{"term": "utility", "context": {}}
+{"term": "valid", "context": {"all": 0.52695861, "case": 0.55733518, "finite": 0.64163238}}
+{"term": "validity", "context": {}}
+{"term": "valuation", "context": {"adic": 1.0}}
+{"term": "value", "context": {"same": 1.0}}
+{"term": "valued", "context": {"degree": 0.38213667, "fact": 0.3195139, "integer": 0.30244723, "matrix": 0.40419567, "order": 0.18590521, "polynomial": 0.26245198, "polynomials": 0.40014556, "real": 0.3962608, "sets": 0.27650151}}
+{"term": "valued polynomial", "context": {}}
+{"term": "valued polynomials", "context": {"integer": 0.72798398, "sets": 0.68559415}}
+{"term": "values", "context": {"about": 0.26387039, "chosen": 0.30765351, "corresponding": 0.20392105, "determine": 0.30765351, "finite": 0.11337004, "identify": 0.333265, "integrality": 0.333265, "large": 0.2382589, "number": 0.14095562, "only": 0.08307748, "over": 0.11738191, "parameters": 0.24569875, "plane": 0.26387039, "restriction": 0.27538685, "small": 0.17247474, "some": 0.12111431, "take": 0.21750871, "takes": 0.26387039}}
+{"term": "vanish", "context": {"functions": 1.0}}
+{"term": "vanishes", "context": {"all": 0.2792041, "function": 0.36328918, "holds": 0.40918658, "negative": 0.64107492, "order": 0.28952373, "thus": 0.35753509}}
+{"term": "vanishing", "context": {"condition": 0.71207384, "function": 0.70210459}}
+{"term": "vanishing condition", "context": {}}
+{"term": "variable", "context": {"polynomial": 1.0}}
+{"term": "variables", "context": {"complex": 0.52739392, "many": 0.37701951, "polynomial": 0.28177963, "polynomials": 0.40721458, "several": 0.57834978}}
+{"term": "variant", "context": {}}
+{"term": "variety", "context": {"structural": 1.0}}
+{"term": "various", "context": {}}
+{"term": "varying", "context": {}}
+{"term": "vector", "context": {"bundles": 0.61277311, "over": 0.26204101, "space": 0.35861677, "spanned": 0.51904156, "take": 0.39728265}}
+{"term": "vector bundles", "context": {}}
+{"term": "vector space", "context": {}}
+{"term": "vectors", "context": {}}
+{"term": "verify", "context": {"condition": 0.50181478, "easy": 0.8649751}}
+{"term": "version", "context": {"non": 1.0}}
+{"term": "versions", "context": {}}
+{"term": "vertical", "context": {"each": 0.38764943, "horizontal": 0.71500315, "natural": 0.58180617}}
+{"term": "vertically", "context": {}}
+{"term": "vertices", "context": {}}
+{"term": "very", "context": {"because": 1.0}}
+{"term": "via", "context": {}}
+{"term": "view", "context": {}}
+{"term": "viewed", "context": {}}
+{"term": "virtue", "context": {}}
+{"term": "volume", "context": {}}
+{"term": "von", "context": {"dimension": 0.72829606, "finite": 0.68526261}}
+{"term": "way", "context": {"above": 0.30958632, "defined": 0.22283331, "follows": 0.20536737, "lemma": 0.17622947, "one": 0.15423145, "order": 0.16201616, "proved": 0.45983851, "recover": 0.62264434, "same": 0.32313052, "set": 0.16637818}}
+{"term": "weak", "context": {}}
+{"term": "weaker", "context": {"bound": 0.50324908, "sense": 0.58250554, "still": 0.6383006}}
+{"term": "weakly", "context": {"positive": 1.0}}
+{"term": "well", "context": {"case": 0.14044175, "defined": 0.25976511, "given": 0.23017101, "known": 0.52182159, "log": 0.52182159, "other": 0.24702389, "over": 0.18460039, "particular": 0.26112103, "studied": 0.38979696}}
+{"term": "well defined", "context": {}}
+{"term": "well known", "context": {}}
+{"term": "well studied", "context": {}}
+{"term": "whence", "context": {"result": 1.0}}
+{"term": "whenever", "context": {"belongs": 0.87902251, "exists": 0.47678027}}
+{"term": "wherea", "context": {}}
+{"term": "whereas", "context": {"order": 1.0}}
+{"term": "whether", "context": {}}
+{"term": "while", "context": {"all": 0.24104993, "defined": 0.27403964, "fixed": 0.52575471, "follows": 0.25454755, "linear": 0.53195865, "one": 0.19747957, "other": 0.35663478, "two": 0.2764384}}
+{"term": "while all", "context": {}}
+{"term": "whole", "context": {}}
+{"term": "whose", "context": {"class": 0.3152632, "dimension": 0.23059528, "finite": 0.24458573, "generated": 0.40492104, "group": 0.2358734, "maximal": 0.29671233, "sets": 0.24319012, "singular": 0.52574306, "theorem": 0.16663315, "union": 0.34156029}}
+{"term": "why", "context": {"reason": 1.0}}
+{"term": "wish", "context": {}}
+{"term": "within", "context": {}}
+{"term": "without", "context": {"category": 0.39618914, "explicitly": 0.42029544, "generality": 0.47837767, "loss": 0.4936553, "only": 0.18045746, "restriction": 0.40159714}}
+{"term": "without loss", "context": {"generality": 1.0}}
+{"term": "words", "context": {"order": 0.51119095, "other": 0.85946717}}
+{"term": "work", "context": {"authors": 0.67295197, "dimension": 0.31028746, "need": 0.4322815, "present": 0.46977482, "theorem": 0.20809053}}
+{"term": "works", "context": {"using": 1.0}}
+{"term": "write", "context": {"another": 0.39136497, "case": 0.16304686, "condition": 0.17632556, "defined": 0.17366187, "instead": 0.37353504, "left": 0.29417088, "omit": 0.50213456, "order": 0.12369633, "over": 0.17366187, "product": 0.29126498, "set": 0.12728004, "type": 0.26478843, "use": 0.25335419}}
+{"term": "writing", "context": {}}
+{"term": "written", "context": {"set": 1.0}}
+{"term": "yield", "context": {}}
+{"term": "yielding", "context": {}}
+{"term": "yields", "context": {"bound": 0.56359498, "hence": 0.44556379, "lemma": 0.34463555, "statement": 0.6042019}}
+{"term": "zero", "context": {"any": 0.05024298, "assume": 0.18984863, "case": 0.03744981, "clearly": 0.33059943, "contains": 0.23989362, "each": 0.09587253, "element": 0.11989234, "every": 0.14717395, "every non": 0.42130524, "exists": 0.11173123, "fact": 0.14618515, "finite": 0.07665118, "function": 0.13711839, "given": 0.09428471, "hence": 0.11270833, "identically": 0.34565262, "integer": 0.13137804, "let": 0.0246661, "means": 0.30184184, "non": 0.18343266, "obtain": 0.18738385, "one": 0.02365716, "only": 0.11270833, "order": 0.03026581, "over": 0.0818951, "plane": 0.27337043, "positive": 0.0950748, "prime": 0.13516026, "set": 0.06744567, "show": 0.09749148, "since": 0.05163846, "some": 0.08677372, "subset": 0.1606507, "theorem": 0.00624248, "there": 0.01784949, "there exists": 0.13137804, "two": 0.05024298}}
+{"term": "zero element", "context": {"non": 1.0}}
+{"term": "zeros", "context": {}}

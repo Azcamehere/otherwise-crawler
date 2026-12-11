@@ -1,0 +1,127 @@
+{
+  "documents": 887,
+  "fields": [
+    {
+      "sector": "business",
+      "field": "economics",
+      "documents": 7,
+      "nodes": 429,
+      "edges": 793,
+      "nonempty_vectors": 339
+    },
+    {
+      "sector": "business",
+      "field": "finance",
+      "documents": 10,
+      "nodes": 32,
+      "edges": 8,
+      "nonempty_vectors": 10
+    },
+    {
+      "sector": "creative",
+      "field": "architecture",
+      "documents": 17,
+      "nodes": 1823,
+      "edges": 23370,
+      "nonempty_vectors": 1722
+    },
+    {
+      "sector": "creative",
+      "field": "film",
+      "documents": 5,
+      "nodes": 9,
+      "edges": 1,
+      "nonempty_vectors": 2
+    },
+    {
+      "sector": "creative",
+      "field": "literature",
+      "documents": 5,
+      "nodes": 148,
+      "edges": 163,
+      "nonempty_vectors": 102
+    },
+    {
+      "sector": "creative",
+      "field": "visual_art",
+      "documents": 45,
+      "nodes": 1802,
+      "edges": 5525,
+      "nonempty_vectors": 1208
+    },
+    {
+      "sector": "science",
+      "field": "biology",
+      "documents": 6,
+      "nodes": 18,
+      "edges": 3,
+      "nonempty_vectors": 6
+    },
+    {
+      "sector": "science",
+      "field": "chemistry",
+      "documents": 4,
+      "nodes": 0,
+      "edges": 0,
+      "nonempty_vectors": 0
+    },
+    {
+      "sector": "science",
+      "field": "earth_science",
+      "documents": 207,
+      "nodes": 5247,
+      "edges": 45316,
+      "nonempty_vectors": 4289
+    },
+    {
+      "sector": "science",
+      "field": "engineering",
+      "documents": 15,
+      "nodes": 2886,
+      "edges": 40871,
+      "nonempty_vectors": 2466
+    },
+    {
+      "sector": "science",
+      "field": "mathematics",
+      "documents": 6,
+      "nodes": 7,
+      "edges": 1,
+      "nonempty_vectors": 2
+    },
+    {
+      "sector": "science",
+      "field": "medicine",
+      "documents": 341,
+      "nodes": 8776,
+      "edges": 61334,
+      "nonempty_vectors": 6552
+    },
+    {
+      "sector": "science",
+      "field": "physics",
+      "documents": 219,
+      "nodes": 4639,
+      "edges": 27457,
+      "nonempty_vectors": 3675
+    }
+  ],
+  "min_df": 5,
+  "window": 8,
+  "vector_method": "L2-normalized sparse positive-PMI weighted context adjacency",
+  "raw_text_retained": false,
+  "shards": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "shard_total": 8,
+  "topic": "CC-MAIN-2024-10",
+  "cross_shard_duplicates": 37,
+  "method": "merge_shards.py exact count merge of sharded crawler runs"
+}

@@ -1,0 +1,3195 @@
+term	document_frequency	balanced_rate
+0k2due	2	0.18181818
+10a	2	0.18181818
+10b	2	0.18181818
+10s	3	0.27272727
+11a	3	0.27272727
+11b	3	0.27272727
+12a	2	0.18181818
+12b	2	0.18181818
+12h	2	0.18181818
+1ms	2	0.18181818
+2011a	3	0.27272727
+2011b	3	0.27272727
+20m	3	0.27272727
+45m	2	0.18181818
+50mm	2	0.18181818
+5mm	2	0.18181818
+600mm	2	0.18181818
+62mm	2	0.18181818
+90m	2	0.18181818
+aberdeen	2	0.18181818
+ability	3	0.27272727
+able	6	0.54545455
+about	7	0.63636364
+above	11	1.00000000
+above ground	2	0.18181818
+above mentioned	2	0.18181818
+above mentioned models	2	0.18181818
+absence	2	0.18181818
+absent	3	0.27272727
+absolute	4	0.36363636
+absolute value	4	0.36363636
+absorb	4	0.36363636
+absorb power	2	0.18181818
+absorbed	3	0.27272727
+absorbed power	2	0.18181818
+absorption	3	0.27272727
+abstract	11	1.00000000
+accelerate	3	0.27272727
+accelerates	2	0.18181818
+accelerating	3	0.27272727
+acceleration	6	0.54545455
+acceleration due	4	0.36363636
+acceptable	2	0.18181818
+accessed	2	0.18181818
+accordance	2	0.18181818
+according	7	0.63636364
+account	7	0.63636364
+accounted	3	0.27272727
+accounting	3	0.27272727
+accounts	3	0.27272727
+accuracy	8	0.72727273
+accurate	9	0.81818182
+accurate estimates	2	0.18181818
+accurately	5	0.45454545
+achieve	5	0.45454545
+achieve convergence	2	0.18181818
+achieved	5	0.45454545
+achieves	2	0.18181818
+acknowledge	2	0.18181818
+acknowledgements	9	0.81818182
+across	4	0.36363636
+act	2	0.18181818
+active	2	0.18181818
+active rectification	2	0.18181818
+acts	2	0.18181818
+actual	8	0.72727273
+actually	2	0.18181818
+adams	2	0.18181818
+adams bashforth	2	0.18181818
+adaptive	2	0.18181818
+add	3	0.27272727
+added	7	0.63636364
+adding	4	0.36363636
+addition	4	0.36363636
+additional	8	0.72727273
+additional information	2	0.18181818
+additional model	2	0.18181818
+additional source	2	0.18181818
+additionally	3	0.27272727
+adequate	3	0.27272727
+adequately	2	0.18181818
+adjacent	4	0.36363636
+adjust	3	0.27272727
+advanced	6	0.54545455
+advances	3	0.27272727
+advancing	2	0.18181818
+advantage	5	0.45454545
+aerodynamic	4	0.36363636
+aerodynamic forces	2	0.18181818
+aerodynamic model	2	0.18181818
+aerodynamic performance	2	0.18181818
+aerodynamic simulations	2	0.18181818
+aerodynamics	2	0.18181818
+affect	6	0.54545455
+affected	7	0.63636364
+affects	5	0.45454545
+aforementioned	2	0.18181818
+after	8	0.72727273
+afterwards	2	0.18181818
+again	5	0.45454545
+against	6	0.54545455
+agency	3	0.27272727
+agency statkraft	2	0.18181818
+agreement	7	0.63636364
+agreement between	4	0.36363636
+agrees	2	0.18181818
+aim	5	0.45454545
+air	6	0.54545455
+air quality	2	0.18181818
+air temperature	2	0.18181818
+algorithm	2	0.18181818
+aligned	4	0.36363636
+all	11	1.00000000
+all locations	2	0.18181818
+all other	2	0.18181818
+all simulations	2	0.18181818
+all three	5	0.45454545
+all turbines	4	0.36363636
+all wind	3	0.27272727
+allow	7	0.63636364
+allowed	9	0.81818182
+allowing	4	0.36363636
+allows	6	0.54545455
+almost	8	0.72727273
+almost equal	2	0.18181818
+alone	2	0.18181818
+along	6	0.54545455
+already	3	0.27272727
+altered	2	0.18181818
+alternative	4	0.36363636
+alternatively	3	0.27272727
+although	9	0.81818182
+although there	2	0.18181818
+always	4	0.36363636
+among	4	0.36363636
+amount	6	0.54545455
+amounts	2	0.18181818
+amplitude	2	0.18181818
+analogous	2	0.18181818
+analysed	5	0.45454545
+analysis	7	0.63636364
+analytical	4	0.36363636
+analytical solution	2	0.18181818
+analytically	2	0.18181818
+andrew	3	0.27272727
+angle	7	0.63636364
+angle between	2	0.18181818
+angles	5	0.45454545
+angular	3	0.27272727
+another	8	0.72727273
+another turbine	2	0.18181818
+any	9	0.81818182
+apart	2	0.18181818
+apparent	2	0.18181818
+appear	4	0.36363636
+appears	10	0.90909091
+appendix	2	0.18181818
+applicability	3	0.27272727
+applicable	2	0.18181818
+application	4	0.36363636
+applications	3	0.27272727
+applied	11	1.00000000
+applies	3	0.27272727
+apply	4	0.36363636
+applying	4	0.36363636
+approach	9	0.81818182
+approaches	5	0.45454545
+appropriate	4	0.36363636
+approximate	2	0.18181818
+approximated	5	0.45454545
+approximately	11	1.00000000
+approximately constant	2	0.18181818
+approximation	5	0.45454545
+arbitrary	2	0.18181818
+area	10	0.90909091
+areas	6	0.54545455
+argued	2	0.18181818
+armature	2	0.18181818
+around	11	1.00000000
+around buildings	2	0.18181818
+array	3	0.27272727
+array configuration	2	0.18181818
+arrays	2	0.18181818
+arrival	2	0.18181818
+article	4	0.36363636
+aspect	3	0.27272727
+aspect ratio	3	0.27272727
+aspects	3	0.27272727
+assess	2	0.18181818
+assessed	2	0.18181818
+assessment	5	0.45454545
+associated	7	0.63636364
+assume	3	0.27272727
+assumed	7	0.63636364
+assumes	6	0.54545455
+assuming	4	0.36363636
+assuming zero	2	0.18181818
+assumption	7	0.63636364
+assumptions	3	0.27272727
+asymmetry	3	0.27272727
+asymptotic	4	0.36363636
+asymptotic wind	2	0.18181818
+asymptotic wind speed	2	0.18181818
+atmosphere	3	0.27272727
+atmospheric	5	0.45454545
+atmospheric boundary	2	0.18181818
+atmospheric boundary layer	2	0.18181818
+attack	4	0.36363636
+attempt	2	0.18181818
+attempts	2	0.18181818
+attractive	2	0.18181818
+attributed	6	0.54545455
+authors	7	0.63636364
+authors knowledge	2	0.18181818
+automatic	2	0.18181818
+automatically	3	0.27272727
+auxiliary	2	0.18181818
+available	6	0.54545455
+average	10	0.90909091
+average wind	2	0.18181818
+averaged	8	0.72727273
+averaged flow	2	0.18181818
+averaged horizontal	2	0.18181818
+averaged navier	2	0.18181818
+averaged navier stokes	2	0.18181818
+averaged over	2	0.18181818
+averaged velocity	3	0.27272727
+averaging	3	0.27272727
+avoid	6	0.54545455
+avoided	2	0.18181818
+avoiding	2	0.18181818
+award	2	0.18181818
+away	8	0.72727273
+axis	7	0.63636364
+axis case	2	0.18181818
+axis turbine	3	0.27272727
+axis turbines	2	0.18181818
+axis wind	2	0.18181818
+axis wind turbine	2	0.18181818
+back	7	0.63636364
+backwards	3	0.27272727
+backwards through	2	0.18181818
+backwash	2	0.18181818
+balance	2	0.18181818
+balances	2	0.18181818
+balloons	2	0.18181818
+barlow	2	0.18181818
+bars	2	0.18181818
+base	2	0.18181818
+based	11	1.00000000
+bashforth	2	0.18181818
+basic	2	0.18181818
+basin	2	0.18181818
+basin size	2	0.18181818
+basis	3	0.27272727
+bathymetry	2	0.18181818
+beach	3	0.27272727
+beach face	2	0.18181818
+beach fig	2	0.18181818
+beach reaches	2	0.18181818
+beaches	2	0.18181818
+beam	2	0.18181818
+bearing	2	0.18181818
+bearing friction	2	0.18181818
+because	10	0.90909091
+become	4	0.36363636
+become significant	2	0.18181818
+becomes	9	0.81818182
+becomes greater	2	0.18181818
+bed	3	0.27272727
+bed friction	2	0.18181818
+bed level	2	0.18181818
+bed shear	2	0.18181818
+bed shear stress	2	0.18181818
+before	8	0.72727273
+behave	3	0.27272727
+behaviour	8	0.72727273
+behind	7	0.63636364
+below	11	1.00000000
+beneath	2	0.18181818
+beneficial	3	0.27272727
+benefits	2	0.18181818
+berg	3	0.27272727
+best	7	0.63636364
+best suited	2	0.18181818
+better	10	0.90909091
+better understanding	2	0.18181818
+better understood	2	0.18181818
+between	11	1.00000000
+between each	3	0.27272727
+between turbines	2	0.18181818
+between two	2	0.18181818
+between wind	3	0.27272727
+between wind speeds	2	0.18181818
+beyond	5	0.45454545
+black	3	0.27272727
+blade	5	0.45454545
+blade pitch	3	0.27272727
+blade pitch angle	2	0.18181818
+bladed	4	0.36363636
+bladed vertical	2	0.18181818
+bladed vertical axis	2	0.18181818
+blades	4	0.36363636
+blockage	2	0.18181818
+blocks	2	0.18181818
+blown	2	0.18181818
+body	3	0.27272727
+bore	2	0.18181818
+bore arrival	2	0.18181818
+bore driven	2	0.18181818
+bore driven swash	2	0.18181818
+both	11	1.00000000
+both cases	5	0.45454545
+both neglected	2	0.18181818
+both neglected since	2	0.18181818
+bottom	6	0.54545455
+bottom friction	2	0.18181818
+boundaries	4	0.36363636
+boundary	11	1.00000000
+boundary condition	2	0.18181818
+boundary conditions	4	0.36363636
+boundary layer	7	0.63636364
+bounded	3	0.27272727
+bounds	2	0.18181818
+box	2	0.18181818
+break	4	0.36363636
+breaking	2	0.18181818
+breaking wave	2	0.18181818
+brief	2	0.18181818
+broad	2	0.18181818
+broadly	2	0.18181818
+build	5	0.45454545
+building	4	0.36363636
+building height	2	0.18181818
+buildings	4	0.36363636
+builds	2	0.18181818
+built	6	0.54545455
+bulk	2	0.18181818
+bus	2	0.18181818
+bwhere	2	0.18181818
+cable	2	0.18181818
+calculate	5	0.45454545
+calculated	9	0.81818182
+calculated directly	2	0.18181818
+calculated using	4	0.36363636
+calculated using eqs	2	0.18181818
+calculates	2	0.18181818
+calculating	4	0.36363636
+calculation	3	0.27272727
+calibrated	2	0.18181818
+calibration	5	0.45454545
+called	4	0.36363636
+cannot	8	0.72727273
+capabilities	2	0.18181818
+capability	3	0.27272727
+capable	4	0.36363636
+capacitance	2	0.18181818
+capacity	2	0.18181818
+capture	6	0.54545455
+captured	7	0.63636364
+captures	4	0.36363636
+carried	4	0.36363636
+carried out	4	0.36363636
+carried out using	3	0.27272727
+carry	2	0.18181818
+carry out	2	0.18181818
+cartesian	3	0.27272727
+cartesian coordinate	2	0.18181818
+cartesian coordinate system	2	0.18181818
+cartesian system	2	0.18181818
+case	11	1.00000000
+case although	2	0.18181818
+cases	9	0.81818182
+castro	2	0.18181818
+catch	3	0.27272727
+cause	6	0.54545455
+caused	6	0.54545455
+causes	10	0.90909091
+causing	4	0.36363636
+cell	5	0.45454545
+cells	2	0.18181818
+center	3	0.27272727
+central	4	0.36363636
+central london	2	0.18181818
+centre	8	0.72727273
+centred	5	0.45454545
+centreline	2	0.18181818
+centres	2	0.18181818
+certain	3	0.27272727
+cfd	2	0.18181818
+change	11	1.00000000
+changed	3	0.27272727
+changes	10	0.90909091
+changing	5	0.45454545
+channel	4	0.36363636
+channels	2	0.18181818
+character	2	0.18181818
+characterised	3	0.27272727
+characteristic	5	0.45454545
+characteristics	8	0.72727273
+charges	2	0.18181818
+check	2	0.18181818
+chen	2	0.18181818
+choice	7	0.63636364
+choices	2	0.18181818
+choose	2	0.18181818
+chord	2	0.18181818
+chosen	6	0.54545455
+circulation	4	0.36363636
+circulations	2	0.18181818
+city	2	0.18181818
+classical	2	0.18181818
+classical eddy	2	0.18181818
+classical eddy current	2	0.18181818
+clear	2	0.18181818
+clearly	5	0.45454545
+climate	2	0.18181818
+clockwise	3	0.27272727
+close	10	0.90909091
+close proximity	4	0.36363636
+closed	2	0.18181818
+closed basin	2	0.18181818
+closely	2	0.18181818
+closely related	2	0.18181818
+closer	5	0.45454545
+closest	2	0.18181818
+coarse	3	0.27272727
+code	5	0.45454545
+coefficient	6	0.54545455
+coefficient cpmax	2	0.18181818
+coefficient increases	2	0.18181818
+coefficients	8	0.72727273
+coinciding	2	0.18181818
+collected	2	0.18181818
+column	2	0.18181818
+combined	9	0.81818182
+combined into	2	0.18181818
+combining	5	0.45454545
+come	4	0.36363636
+comes	4	0.36363636
+coming	2	0.18181818
+common	7	0.63636364
+commonly	3	0.27272727
+compact	2	0.18181818
+compare	7	0.63636364
+compared	11	1.00000000
+comparing	8	0.72727273
+comparison	9	0.81818182
+comparison between	5	0.45454545
+comparisons	3	0.27272727
+compensate	3	0.27272727
+compensates	2	0.18181818
+complete	5	0.45454545
+completely	4	0.36363636
+complex	9	0.81818182
+complex flow	2	0.18181818
+complexity	5	0.45454545
+complicated	3	0.27272727
+component	7	0.63636364
+components	8	0.72727273
+comprehensive	3	0.27272727
+comprises	2	0.18181818
+computation	2	0.18181818
+computational	7	0.63636364
+computational cell	2	0.18181818
+computational cells	2	0.18181818
+computational cost	2	0.18181818
+computational domain	4	0.36363636
+computational speed	2	0.18181818
+computational time	3	0.27272727
+computationally	4	0.36363636
+computationally demanding	2	0.18181818
+computed	4	0.36363636
+computed using	2	0.18181818
+concentrated	2	0.18181818
+concentration	2	0.18181818
+concern	2	0.18181818
+concerns	2	0.18181818
+conclude	3	0.27272727
+conclusion	2	0.18181818
+conclusions	11	1.00000000
+condition	7	0.63636364
+conditions	11	1.00000000
+conducted	6	0.54545455
+confidence	3	0.27272727
+configuration	5	0.45454545
+configurations	3	0.27272727
+configured	2	0.18181818
+confined	2	0.18181818
+confirmed	2	0.18181818
+connected	4	0.36363636
+connection	3	0.27272727
+consequence	2	0.18181818
+consequently	5	0.45454545
+conservative	2	0.18181818
+conservative form	2	0.18181818
+conserved	2	0.18181818
+conserved quantity	2	0.18181818
+consider	7	0.63636364
+considerable	3	0.27272727
+considerably	2	0.18181818
+consideration	3	0.27272727
+considerations	2	0.18181818
+considered	10	0.90909091
+considered here	3	0.27272727
+considering	3	0.27272727
+considers	3	0.27272727
+consist	2	0.18181818
+consisted	3	0.27272727
+consistency	2	0.18181818
+consistent	6	0.54545455
+consistently	4	0.36363636
+consistently lower	2	0.18181818
+consisting	3	0.27272727
+consists	7	0.63636364
+constant	10	0.90909091
+constant friction	2	0.18181818
+constant friction factor	2	0.18181818
+constant value	3	0.27272727
+constants	2	0.18181818
+constants related	2	0.18181818
+constrained	2	0.18181818
+constructed	4	0.36363636
+construction	2	0.18181818
+contain	2	0.18181818
+containing	2	0.18181818
+contains	2	0.18181818
+context	4	0.36363636
+continue	3	0.27272727
+continues	3	0.27272727
+continuity	4	0.36363636
+continuity equation	2	0.18181818
+continuously	3	0.27272727
+contour	2	0.18181818
+contour lines	2	0.18181818
+contrast	5	0.45454545
+contribute	3	0.27272727
+contribution	6	0.54545455
+contributions	2	0.18181818
+control	8	0.72727273
+control parameters	2	0.18181818
+control strategies	2	0.18181818
+control strategies strive	2	0.18181818
+control strategy	2	0.18181818
+control system	2	0.18181818
+control system parameters	2	0.18181818
+control system used	2	0.18181818
+control systems	2	0.18181818
+control volume	2	0.18181818
+controlled	5	0.45454545
+controlling	3	0.27272727
+conventional	4	0.36363636
+converged	2	0.18181818
+convergence	4	0.36363636
+convergence rate	2	0.18181818
+convergence test	2	0.18181818
+conversion	4	0.36363636
+converted	4	0.36363636
+converted into	2	0.18181818
+converting	2	0.18181818
+coordinate	5	0.45454545
+coordinate system	4	0.36363636
+coordinates	4	0.36363636
+core	3	0.27272727
+core loss	2	0.18181818
+cores	2	0.18181818
+corner	3	0.27272727
+correct	6	0.54545455
+correct tip	2	0.18181818
+correct tip speed	2	0.18181818
+corrected	4	0.36363636
+correcting	2	0.18181818
+correction	4	0.36363636
+corrections	4	0.36363636
+correctly	2	0.18181818
+correlation	3	0.27272727
+correlation between	2	0.18181818
+correspond	4	0.36363636
+corresponding	9	0.81818182
+corresponding time	2	0.18181818
+corresponds	8	0.72727273
+cost	4	0.36363636
+costs	2	0.18181818
+council	6	0.54545455
+country	2	0.18181818
+coupled	6	0.54545455
+coupling	2	0.18181818
+coupling between	2	0.18181818
+course	2	0.18181818
+covered	3	0.27272727
+covers	3	0.27272727
+cpmax	2	0.18181818
+create	6	0.54545455
+created	5	0.45454545
+creates	2	0.18181818
+creating	2	0.18181818
+criterion	3	0.27272727
+critical	4	0.36363636
+cross	6	0.54545455
+cross shore	3	0.27272727
+cross shore locations	2	0.18181818
+crucial	3	0.27272727
+cube	3	0.27272727
+cubic	3	0.27272727
+cubical	2	0.18181818
+cumulative	2	0.18181818
+current	7	0.63636364
+current loss	2	0.18181818
+current loss respectively	2	0.18181818
+current work	2	0.18181818
+currently	3	0.27272727
+currents	4	0.36363636
+curve	5	0.45454545
+curves	3	0.27272727
+cut	3	0.27272727
+cycle	5	0.45454545
+cyclic	2	0.18181818
+cylindrical	2	0.18181818
+dam	2	0.18181818
+dam break	2	0.18181818
+dark	2	0.18181818
+data	10	0.90909091
+data points	2	0.18181818
+data recorded	2	0.18181818
+data related	2	0.18181818
+data used	2	0.18181818
+data using	2	0.18181818
+database	2	0.18181818
+dataset	4	0.36363636
+datasets	3	0.27272727
+decay	3	0.27272727
+decays	3	0.27272727
+decelerate	2	0.18181818
+decelerates	2	0.18181818
+decline	2	0.18181818
+decompose	2	0.18181818
+decrease	10	0.90909091
+decrease significantly	2	0.18181818
+decreased	4	0.36363636
+decreases	6	0.54545455
+decreasing	6	0.54545455
+deep	4	0.36363636
+deep stall	2	0.18181818
+define	5	0.45454545
+defined	10	0.90909091
+defines	2	0.18181818
+definition	3	0.27272727
+degrees	2	0.18181818
+delivered	2	0.18181818
+delivered power	2	0.18181818
+demand	2	0.18181818
+demanding	3	0.27272727
+demonstrated	5	0.45454545
+demonstrates	3	0.27272727
+denote	2	0.18181818
+denoted	3	0.27272727
+denotes	3	0.27272727
+density	8	0.72727273
+depend	5	0.45454545
+dependence	3	0.27272727
+dependent	7	0.63636364
+depending	6	0.54545455
+depends	6	0.54545455
+deployed	2	0.18181818
+depth	7	0.63636364
+depth averaged	4	0.36363636
+depth averaged velocity	3	0.27272727
+depth increases	2	0.18181818
+depth integrated	2	0.18181818
+depth measurements	2	0.18181818
+depths	4	0.36363636
+derivative	2	0.18181818
+derivatives	2	0.18181818
+derive	3	0.27272727
+derived	5	0.45454545
+describe	2	0.18181818
+described	10	0.90909091
+described here	2	0.18181818
+describes	4	0.36363636
+describing	2	0.18181818
+description	4	0.36363636
+design	6	0.54545455
+design choice	2	0.18181818
+designed	3	0.27272727
+designing	2	0.18181818
+desired	2	0.18181818
+despite	6	0.54545455
+detail	3	0.27272727
+detailed	7	0.63636364
+detailed description	3	0.27272727
+details	5	0.45454545
+detected	2	0.18181818
+detection	2	0.18181818
+determination	4	0.36363636
+determine	8	0.72727273
+determine whether	2	0.18181818
+determined	6	0.54545455
+determined through	2	0.18181818
+determines	2	0.18181818
+determining	4	0.36363636
+develop	2	0.18181818
+developed	9	0.81818182
+development	4	0.36363636
+deviation	2	0.18181818
+deviations	4	0.36363636
+diameter	5	0.45454545
+diameters	4	0.36363636
+differ	3	0.27272727
+difference	10	0.90909091
+difference between	4	0.36363636
+differences	9	0.81818182
+differences between	4	0.36363636
+differences seen	2	0.18181818
+different	11	1.00000000
+different locations	2	0.18181818
+different methods	3	0.27272727
+different simulations	2	0.18181818
+different wind	3	0.27272727
+different wind speeds	2	0.18181818
+differential	3	0.27272727
+differential equations	2	0.18181818
+differentiation	2	0.18181818
+differently	2	0.18181818
+differs	2	0.18181818
+difficult	7	0.63636364
+difficult because	2	0.18181818
+difficulties	2	0.18181818
+difficulty	2	0.18181818
+dimension	3	0.27272727
+dimensional	10	0.90909091
+dimensional model	4	0.36363636
+dimensional models	2	0.18181818
+dimensional time	2	0.18181818
+dimensional vortex	3	0.27272727
+dimensional vortex method	2	0.18181818
+dimensions	3	0.27272727
+diode	2	0.18181818
+diode rectifier	2	0.18181818
+diode rectifiers	2	0.18181818
+direct	6	0.54545455
+direction	10	0.90909091
+direction before	2	0.18181818
+direction fig	2	0.18181818
+directions	6	0.54545455
+directions respectively	2	0.18181818
+directly	8	0.72727273
+disadvantage	2	0.18181818
+disc	2	0.18181818
+discrepancy	2	0.18181818
+discrepancy between	2	0.18181818
+discrete	2	0.18181818
+discretisation	2	0.18181818
+discretised	2	0.18181818
+discretised using	2	0.18181818
+discretization	2	0.18181818
+discretized	2	0.18181818
+discussed	5	0.45454545
+discusses	2	0.18181818
+discussion	7	0.63636364
+discussions	2	0.18181818
+dispersion	3	0.27272727
+displaced	2	0.18181818
+displacement	6	0.54545455
+displacement height	2	0.18181818
+display	2	0.18181818
+dissipation	3	0.27272727
+distance	8	0.72727273
+distance between	3	0.27272727
+distances	4	0.36363636
+distinct	3	0.27272727
+distorted	4	0.36363636
+distortion	2	0.18181818
+distributed	2	0.18181818
+distribution	3	0.27272727
+distribution over	2	0.18181818
+diverge	2	0.18181818
+divided	7	0.63636364
+divided into	6	0.54545455
+divided into two	2	0.18181818
+documented	2	0.18181818
+doi	2	0.18181818
+doi org	2	0.18181818
+domain	7	0.63636364
+domain size	2	0.18181818
+domains	2	0.18181818
+dominant	3	0.27272727
+dominates	2	0.18181818
+done	4	0.36363636
+double	4	0.36363636
+doubled	2	0.18181818
+down	6	0.54545455
+downstream	6	0.54545455
+downward	3	0.27272727
+downwards	3	0.27272727
+drag	5	0.45454545
+drag coefficients	3	0.27272727
+drag force	3	0.27272727
+dramatically	2	0.18181818
+draw	2	0.18181818
+drawback	2	0.18181818
+drawing	2	0.18181818
+drawn	3	0.27272727
+drift	2	0.18181818
+drive	4	0.36363636
+driven	5	0.45454545
+driven swash	2	0.18181818
+drives	2	0.18181818
+driving	2	0.18181818
+drop	4	0.36363636
+droplets	2	0.18181818
+due	11	1.00000000
+duration	2	0.18181818
+during	10	0.90909091
+during each	2	0.18181818
+during uprush	2	0.18181818
+dynamic	5	0.45454545
+dynamic simulations	2	0.18181818
+dynamic stall	3	0.27272727
+dynamic stall model	2	0.18181818
+dynamic viscosity	2	0.18181818
+dynamics	2	0.18181818
+e011330	2	0.18181818
+each	11	1.00000000
+each blade	3	0.27272727
+each cell	2	0.18181818
+each hour	2	0.18181818
+each individual	3	0.27272727
+each individual turbine	2	0.18181818
+each other	3	0.27272727
+each set	2	0.18181818
+each time	4	0.36363636
+each time step	3	0.27272727
+each turbine	2	0.18181818
+each turbine individually	2	0.18181818
+each wind	3	0.27272727
+each wind speed	2	0.18181818
+earlier	7	0.63636364
+early	5	0.45454545
+early backwash	2	0.18181818
+early stages	2	0.18181818
+easily	6	0.54545455
+east	2	0.18181818
+economic	2	0.18181818
+eddy	4	0.36363636
+eddy current	2	0.18181818
+eddy current loss	2	0.18181818
+edge	4	0.36363636
+edges	4	0.36363636
+effect	8	0.72727273
+effective	6	0.54545455
+effects	11	1.00000000
+efficiencies	2	0.18181818
+efficiency	5	0.45454545
+efficient	5	0.45454545
+effort	2	0.18181818
+eight	2	0.18181818
+either	7	0.63636364
+elaborate	3	0.27272727
+electric	2	0.18181818
+electric energy	2	0.18181818
+electric energy conversion	2	0.18181818
+electrical	4	0.36363636
+electrical system	2	0.18181818
+electricity	3	0.27272727
+electromechanical	2	0.18181818
+electromechanical system	2	0.18181818
+electromotive	2	0.18181818
+element	3	0.27272727
+element method	2	0.18181818
+elements	3	0.27272727
+elevation	4	0.36363636
+elevations	2	0.18181818
+elsewhere	3	0.27272727
+emphasized	2	0.18181818
+empirical	6	0.54545455
+empirical data	2	0.18181818
+empirical model	2	0.18181818
+employed	2	0.18181818
+enable	3	0.27272727
+enables	3	0.27272727
+encompass	2	0.18181818
+end	8	0.72727273
+energy	8	0.72727273
+energy agency	3	0.27272727
+energy agency statkraft	2	0.18181818
+energy capture	2	0.18181818
+energy conversion	2	0.18181818
+energy decays	2	0.18181818
+energy dissipation	2	0.18181818
+energy production	2	0.18181818
+engineering	4	0.36363636
+enhanced	2	0.18181818
+enhancing	2	0.18181818
+enough	7	0.63636364
+ensemble	2	0.18181818
+ensure	6	0.54545455
+ensures	2	0.18181818
+enter	2	0.18181818
+entering	2	0.18181818
+enters	3	0.27272727
+entire	8	0.72727273
+entire domain	2	0.18181818
+entire interval	2	0.18181818
+entrained	2	0.18181818
+environment	3	0.27272727
+environmental	3	0.27272727
+epsrc	5	0.45454545
+eqs	4	0.36363636
+equal	6	0.54545455
+equally	2	0.18181818
+equals	3	0.27272727
+equation	8	0.72727273
+equations	8	0.72727273
+equations used	2	0.18181818
+equilibrium	2	0.18181818
+equipment	2	0.18181818
+equivalent	7	0.63636364
+error	8	0.72727273
+errors	4	0.36363636
+escape	3	0.27272727
+especially	8	0.72727273
+essentially	2	0.18181818
+estimate	8	0.72727273
+estimated	6	0.54545455
+estimated using	3	0.27272727
+estimates	6	0.54545455
+estimation	2	0.18181818
+etc	4	0.36363636
+euler	4	0.36363636
+eulerian	2	0.18181818
+evaluate	6	0.54545455
+evaluated	9	0.81818182
+evaluated using	3	0.27272727
+evaluates	3	0.27272727
+evaluating	3	0.27272727
+evaluating gradients	2	0.18181818
+evaluation	4	0.36363636
+evaluations	2	0.18181818
+even	10	0.90909091
+even though	5	0.45454545
+event	2	0.18181818
+eventually	2	0.18181818
+eventually reach	2	0.18181818
+every	6	0.54545455
+everywhere	2	0.18181818
+evidence	3	0.27272727
+evident	4	0.36363636
+evolution	4	0.36363636
+exact	8	0.72727273
+examined	4	0.36363636
+example	9	0.81818182
+examples	2	0.18181818
+exceed	3	0.27272727
+exceeds	2	0.18181818
+excellent	2	0.18181818
+except	5	0.45454545
+excess	2	0.18181818
+excess loss	2	0.18181818
+excluding	2	0.18181818
+exhibits	3	0.27272727
+exist	2	0.18181818
+existing	3	0.27272727
+exists	2	0.18181818
+exit	3	0.27272727
+expansion	3	0.27272727
+expansions	2	0.18181818
+expect	3	0.27272727
+expected	9	0.81818182
+expense	2	0.18181818
+experience	4	0.36363636
+experienced	2	0.18181818
+experiences	4	0.36363636
+experiment	3	0.27272727
+experimental	5	0.45454545
+experimental data	3	0.27272727
+experimental results	3	0.27272727
+experimental set	2	0.18181818
+experimental study	2	0.18181818
+experimental values	2	0.18181818
+experimentally	3	0.27272727
+experiments	7	0.63636364
+explained	9	0.81818182
+explanation	3	0.27272727
+explicit	3	0.27272727
+explored	2	0.18181818
+exponential	2	0.18181818
+exposure	2	0.18181818
+express	3	0.27272727
+expressed	3	0.27272727
+expression	4	0.36363636
+expressions	4	0.36363636
+extend	4	0.36363636
+extended	6	0.54545455
+extending	4	0.36363636
+extends	3	0.27272727
+extension	4	0.36363636
+extensively	2	0.18181818
+extent	6	0.54545455
+extra	3	0.27272727
+extract	4	0.36363636
+extracted	6	0.54545455
+extracted power	4	0.36363636
+extracting	3	0.27272727
+extraction	3	0.27272727
+extracts	2	0.18181818
+extrapolating	2	0.18181818
+extrapolation	2	0.18181818
+extremely	2	0.18181818
+face	5	0.45454545
+faces	2	0.18181818
+fact	7	0.63636364
+factor	7	0.63636364
+factors	3	0.27272727
+fail	2	0.18181818
+fails	2	0.18181818
+failure	2	0.18181818
+failures	2	0.18181818
+fairly	4	0.36363636
+fairly constant	2	0.18181818
+fall	3	0.27272727
+falling	2	0.18181818
+falls	4	0.36363636
+far	8	0.72727273
+far away	2	0.18181818
+far enough	3	0.27272727
+far field	2	0.18181818
+far more	2	0.18181818
+farm	3	0.27272727
+farm performance	2	0.18181818
+farms	3	0.27272727
+fast	7	0.63636364
+faster	7	0.63636364
+favourable	2	0.18181818
+feasible	3	0.27272727
+feature	2	0.18181818
+features	5	0.45454545
+few	8	0.72727273
+few percent	2	0.18181818
+fewer	3	0.27272727
+field	11	1.00000000
+field around	2	0.18181818
+field region	2	0.18181818
+fields	3	0.27272727
+fifth	2	0.18181818
+fig	11	1.00000000
+fig 10a	2	0.18181818
+fig 10b	2	0.18181818
+fig 11a	3	0.27272727
+fig 11b	3	0.27272727
+fig 12a	2	0.18181818
+fig 12b	2	0.18181818
+figs	7	0.63636364
+figure	3	0.27272727
+figures	5	0.45454545
+figures show	2	0.18181818
+filter	3	0.27272727
+final	7	0.63636364
+finally	4	0.36363636
+financially	3	0.27272727
+financially supported	3	0.27272727
+find	4	0.36363636
+finding	2	0.18181818
+findings	6	0.54545455
+finite	7	0.63636364
+finite differences	2	0.18181818
+finite element	2	0.18181818
+finite element method	2	0.18181818
+finite volume	3	0.27272727
+finite wing	3	0.27272727
+finite wing theory	3	0.27272727
+first	11	1.00000000
+first case	2	0.18181818
+first changes	2	0.18181818
+first few	2	0.18181818
+first order	2	0.18181818
+first part	2	0.18181818
+first study	2	0.18181818
+first term	2	0.18181818
+firstly	3	0.27272727
+fit	5	0.45454545
+fitted	3	0.27272727
+fitting	4	0.36363636
+five	4	0.36363636
+five different	2	0.18181818
+fixed	6	0.54545455
+flat	4	0.36363636
+flat plate	2	0.18181818
+flight	2	0.18181818
+flow	10	0.90909091
+flow above	4	0.36363636
+flow around	2	0.18181818
+flow between	3	0.27272727
+flow characteristics	2	0.18181818
+flow close	3	0.27272727
+flow component	2	0.18181818
+flow depth	2	0.18181818
+flow direction	2	0.18181818
+flow each	2	0.18181818
+flow features	2	0.18181818
+flow field	3	0.27272727
+flow generated	2	0.18181818
+flow into	2	0.18181818
+flow model	2	0.18181818
+flow models	2	0.18181818
+flow over	4	0.36363636
+flow processes	2	0.18181818
+flow profile	2	0.18181818
+flow rate	2	0.18181818
+flow resistance	2	0.18181818
+flow solution	2	0.18181818
+flow solutions	2	0.18181818
+flow there	2	0.18181818
+flow through	3	0.27272727
+flow turbulence	2	0.18181818
+flow values	2	0.18181818
+flow velocity	5	0.45454545
+flowing	2	0.18181818
+flows	4	0.36363636
+fluctuation	2	0.18181818
+fluctuations	7	0.63636364
+fluctuations during	2	0.18181818
+fluid	7	0.63636364
+fluid density	2	0.18181818
+flume	3	0.27272727
+flux	4	0.36363636
+fluxes	2	0.18181818
+focus	2	0.18181818
+focused	2	0.18181818
+followed	7	0.63636364
+following	8	0.72727273
+follows	9	0.81818182
+force	7	0.63636364
+force coefficients	2	0.18181818
+force due	2	0.18181818
+forces	3	0.27272727
+forcing	3	0.27272727
+form	8	0.72727273
+formation	2	0.18181818
+formed	3	0.27272727
+forms	4	0.36363636
+formula	5	0.45454545
+formulate	2	0.18181818
+formulation	5	0.45454545
+formulations	2	0.18181818
+forward	5	0.45454545
+forward voltage	2	0.18181818
+forward voltage drop	2	0.18181818
+found	11	1.00000000
+foundation	2	0.18181818
+four	7	0.63636364
+four different	3	0.27272727
+fourth	3	0.27272727
+fourth order	2	0.18181818
+fraction	4	0.36363636
+frame	2	0.18181818
+free	7	0.63636364
+free stream	2	0.18181818
+free surface	4	0.36363636
+free surface elevation	2	0.18181818
+free surface fig	2	0.18181818
+freedom	2	0.18181818
+freely	2	0.18181818
+frequency	5	0.45454545
+friction	10	0.90909091
+friction coefficient	2	0.18181818
+friction factor	2	0.18181818
+friction velocity	3	0.27272727
+front	4	0.36363636
+froude	2	0.18181818
+froude number	2	0.18181818
+full	8	0.72727273
+full scale	2	0.18181818
+fuller	2	0.18181818
+fully	6	0.54545455
+fully developed	3	0.27272727
+function	8	0.72727273
+functions	3	0.27272727
+fund	3	0.27272727
+fundamental	3	0.27272727
+funded	3	0.27272727
+funding	4	0.36363636
+further	11	1.00000000
+further analysis	2	0.18181818
+further away	2	0.18181818
+further details	3	0.27272727
+furthermore	5	0.45454545
+future	3	0.27272727
+gain	2	0.18181818
+gap	2	0.18181818
+gap between	2	0.18181818
+garrett	2	0.18181818
+gas	2	0.18181818
+gate	3	0.27272727
+gaussian	4	0.36363636
+gave	2	0.18181818
+general	8	0.72727273
+generalised	2	0.18181818
+generally	9	0.81818182
+generated	9	0.81818182
+generates	3	0.27272727
+generating	3	0.27272727
+generation	6	0.54545455
+generator	4	0.36363636
+generator efficiency	2	0.18181818
+generator torque	2	0.18181818
+generators	3	0.27272727
+generic	4	0.36363636
+geometric	3	0.27272727
+geometry	5	0.45454545
+get	3	0.27272727
+give	7	0.63636364
+give confidence	2	0.18181818
+given	11	1.00000000
+given location	2	0.18181818
+given wind	2	0.18181818
+gives	7	0.63636364
+gives rise	2	0.18181818
+giving	7	0.63636364
+glass	2	0.18181818
+global	3	0.27272727
+godunov	2	0.18181818
+good	10	0.90909091
+good agreement	6	0.54545455
+good agreement between	2	0.18181818
+good estimates	2	0.18181818
+gormont	3	0.27272727
+governing	3	0.27272727
+governing equations	2	0.18181818
+gradient	4	0.36363636
+gradients	6	0.54545455
+gradual	3	0.27272727
+gradual decline	2	0.18181818
+gradually	5	0.45454545
+grant	3	0.27272727
+graphical	2	0.18181818
+graphical abstract	2	0.18181818
+gravitational	2	0.18181818
+gravity	5	0.45454545
+greater	7	0.63636364
+greatest	2	0.18181818
+greatly	2	0.18181818
+green	3	0.27272727
+grid	8	0.72727273
+grid connection	2	0.18181818
+ground	5	0.45454545
+ground level	2	0.18181818
+group	2	0.18181818
+gust	2	0.18181818
+half	3	0.27272727
+hand	6	0.54545455
+hand side	2	0.18181818
+handle	3	0.27272727
+handles	2	0.18181818
+handling	2	0.18181818
+harmonic	2	0.18181818
+having	4	0.36363636
+head	3	0.27272727
+heat	2	0.18181818
+heavily	2	0.18181818
+height	10	0.90909091
+heights	4	0.36363636
+held	2	0.18181818
+help	2	0.18181818
+helpful	2	0.18181818
+hence	8	0.72727273
+here	8	0.72727273
+here defined	2	0.18181818
+heterogeneous	2	0.18181818
+high	11	1.00000000
+high levels	3	0.27272727
+high power	2	0.18181818
+high power coefficient	2	0.18181818
+high resolution	2	0.18181818
+high reynolds	2	0.18181818
+high reynolds numbers	2	0.18181818
+high rotational	2	0.18181818
+high rotational velocities	2	0.18181818
+high turbulence	2	0.18181818
+high wind	3	0.27272727
+high wind speeds	3	0.27272727
+higher	11	1.00000000
+higher average	2	0.18181818
+higher power	2	0.18181818
+higher solidity	2	0.18181818
+higher wind	3	0.27272727
+higher wind speeds	3	0.27272727
+highest	5	0.45454545
+highest power	3	0.27272727
+highest power coefficient	3	0.27272727
+highlighted	3	0.27272727
+highlights	11	1.00000000
+highly	7	0.63636364
+highly unsteady	2	0.18181818
+highly variable	2	0.18181818
+hold	4	0.36363636
+hole	2	0.18181818
+homogeneous	6	0.54545455
+horizontal	10	0.90909091
+horizontal axis	2	0.18181818
+horizontal axis wind	2	0.18181818
+horizontal direction	2	0.18181818
+horizontal flow	2	0.18181818
+horizontal velocity	4	0.36363636
+horizontal wind	3	0.27272727
+horizontal wind speed	2	0.18181818
+horizontal wind speeds	3	0.27272727
+hour	2	0.18181818
+hourly	2	0.18181818
+however	10	0.90909091
+http	3	0.27272727
+huge	2	0.18181818
+hughes	2	0.18181818
+hybrid	2	0.18181818
+hydrodynamics	3	0.27272727
+hysteresis	2	0.18181818
+hysteresis loss	2	0.18181818
+hysteresis loss excess	2	0.18181818
+idea	3	0.27272727
+ideal	4	0.36363636
+idealised	2	0.18181818
+identical	4	0.36363636
+identified	5	0.45454545
+identify	3	0.27272727
+iii	2	0.18181818
+illustrated	6	0.54545455
+illustrates	6	0.54545455
+images	2	0.18181818
+immediate	2	0.18181818
+immediately	4	0.36363636
+immediately above	2	0.18181818
+immediately after	2	0.18181818
+impact	4	0.36363636
+impacts	2	0.18181818
+impermeable	3	0.27272727
+impermeable beach	2	0.18181818
+implement	2	0.18181818
+implementation	4	0.36363636
+implemented	5	0.45454545
+implicit	2	0.18181818
+imply	2	0.18181818
+implying	3	0.27272727
+importance	5	0.45454545
+important	7	0.63636364
+important parameter	2	0.18181818
+imposed	2	0.18181818
+impossible	2	0.18181818
+improve	5	0.45454545
+improved	8	0.72727273
+improved design	2	0.18181818
+improvement	4	0.36363636
+improvements	3	0.27272727
+improves	2	0.18181818
+improving	2	0.18181818
+inaccurate	3	0.27272727
+incident	3	0.27272727
+include	8	0.72727273
+included	6	0.54545455
+includes	8	0.72727273
+includes additional	2	0.18181818
+including	8	0.72727273
+incoming	6	0.54545455
+incoming flow	2	0.18181818
+incoming wind	2	0.18181818
+incompressible	2	0.18181818
+incorporated	4	0.36363636
+incorporating	3	0.27272727
+incorrect	2	0.18181818
+increase	9	0.81818182
+increase hence	2	0.18181818
+increased	7	0.63636364
+increases	10	0.90909091
+increasing	8	0.72727273
+increasingly	2	0.18181818
+indeed	5	0.45454545
+independent	5	0.45454545
+index	2	0.18181818
+indicate	4	0.36363636
+indicated	6	0.54545455
+indicates	4	0.36363636
+indicating	3	0.27272727
+individual	6	0.54545455
+individual turbine	3	0.27272727
+individually	3	0.27272727
+induced	4	0.36363636
+induces	2	0.18181818
+inertia	2	0.18181818
+infer	3	0.27272727
+infinite	2	0.18181818
+inflow	3	0.27272727
+inflow condition	2	0.18181818
+influence	4	0.36363636
+influenced	3	0.27272727
+information	7	0.63636364
+information regarding	2	0.18181818
+infrastructure	2	0.18181818
+initial	8	0.72727273
+initial condition	2	0.18181818
+initial shoreline	2	0.18181818
+initial shoreline position	2	0.18181818
+initial stages	2	0.18181818
+initially	3	0.27272727
+inner	2	0.18181818
+input	5	0.45454545
+input parameters	3	0.27272727
+inside	7	0.63636364
+insight	2	0.18181818
+insight into	2	0.18181818
+insights	3	0.27272727
+insights into	2	0.18181818
+installation	2	0.18181818
+installed	3	0.27272727
+instance	2	0.18181818
+instantaneous	5	0.45454545
+instantaneous horizontal	2	0.18181818
+instantaneous surface	2	0.18181818
+instantaneous velocity	2	0.18181818
+instantaneous velocity components	2	0.18181818
+instead	7	0.63636364
+insufficient	2	0.18181818
+integral	3	0.27272727
+integrals	2	0.18181818
+integrated	4	0.36363636
+integrating	4	0.36363636
+integrating over	2	0.18181818
+integration	4	0.36363636
+intended	3	0.27272727
+intensity	4	0.36363636
+inter	2	0.18181818
+interaction	5	0.45454545
+interaction between	2	0.18181818
+interactions	3	0.27272727
+interactions between	3	0.27272727
+interest	3	0.27272727
+interface	3	0.27272727
+intermediate	2	0.18181818
+internal	2	0.18181818
+internal power	2	0.18181818
+internally	2	0.18181818
+interpretation	3	0.27272727
+intersection	2	0.18181818
+interval	7	0.63636364
+interval between	2	0.18181818
+intervals	2	0.18181818
+into	11	1.00000000
+into account	5	0.45454545
+into horizontal	2	0.18181818
+into lateral	2	0.18181818
+into one	2	0.18181818
+into stable	2	0.18181818
+into three	2	0.18181818
+into two	3	0.27272727
+into two parts	2	0.18181818
+introduce	3	0.27272727
+introduced	5	0.45454545
+introduces	3	0.27272727
+introduction	11	1.00000000
+inverse	2	0.18181818
+inverter	2	0.18181818
+investigate	6	0.54545455
+investigated	7	0.63636364
+investigated here	2	0.18181818
+investigates	2	0.18181818
+investigation	4	0.36363636
+investigations	3	0.27272727
+inviscid	2	0.18181818
+involve	2	0.18181818
+involved	4	0.36363636
+involves	3	0.27272727
+involving	4	0.36363636
+isolated	2	0.18181818
+issue	4	0.36363636
+issues	3	0.27272727
+iterated	2	0.18181818
+iteration	3	0.27272727
+iterations	3	0.27272727
+itself	6	0.54545455
+john	3	0.27272727
+joukowski	3	0.27272727
+joukowski lift	3	0.27272727
+joukowski lift formula	3	0.27272727
+just	6	0.54545455
+just above	2	0.18181818
+karman	4	0.36363636
+karman street	2	0.18181818
+keep	3	0.27272727
+keeping	3	0.27272727
+kept	3	0.27272727
+key	4	0.36363636
+kikkert	2	0.18181818
+kind	2	0.18181818
+kinetic	4	0.36363636
+kinetic energy	3	0.27272727
+knowledge	7	0.63636364
+known	7	0.63636364
+kutta	5	0.45454545
+kutta condition	2	0.18181818
+kutta joukowski	3	0.27272727
+kutta joukowski lift	3	0.27272727
+kutta method	2	0.18181818
+laboratory	4	0.36363636
+laboratory experiments	2	0.18181818
+lagrangian	2	0.18181818
+large	10	0.90909091
+large amounts	2	0.18181818
+large enough	4	0.36363636
+large farms	2	0.18181818
+large number	2	0.18181818
+large scale	3	0.27272727
+large scale bore	2	0.18181818
+large scale laboratory	2	0.18181818
+large scale swash	2	0.18181818
+larger	9	0.81818182
+larger arrays	2	0.18181818
+largest	4	0.36363636
+last	4	0.36363636
+last two	2	0.18181818
+lasts	2	0.18181818
+later	7	0.63636364
+later modified	2	0.18181818
+later stages	2	0.18181818
+lateral	3	0.27272727
+lateral dispersion	2	0.18181818
+latter	6	0.54545455
+latter case	2	0.18181818
+latter strategy	2	0.18181818
+law	6	0.54545455
+laws	3	0.27272727
+layer	9	0.81818182
+layout	4	0.36363636
+lead	3	0.27272727
+leading	2	0.18181818
+leads	3	0.27272727
+least	6	0.54545455
+least squares	2	0.18181818
+leaves	2	0.18181818
+lee	2	0.18181818
+left	7	0.63636364
+left hand	4	0.36363636
+left hand side	2	0.18181818
+length	9	0.81818182
+less	11	1.00000000
+less accurate	2	0.18181818
+let	3	0.27272727
+level	9	0.81818182
+levels	5	0.45454545
+lie	2	0.18181818
+lift	4	0.36363636
+lift coefficient	2	0.18181818
+lift force	2	0.18181818
+lift formula	3	0.27272727
+light	4	0.36363636
+lighter	2	0.18181818
+like	5	0.45454545
+likely	9	0.81818182
+likely due	2	0.18181818
+limit	7	0.63636364
+limitation	4	0.36363636
+limitations	3	0.27272727
+limited	7	0.63636364
+lin	2	0.18181818
+line	6	0.54545455
+linear	9	0.81818182
+linear behaviour	2	0.18181818
+linear fit	2	0.18181818
+linear model	2	0.18181818
+linear panel	2	0.18181818
+linear panel method	2	0.18181818
+linear shallow	2	0.18181818
+linear shallow water	2	0.18181818
+linearised	2	0.18181818
+linearly	5	0.45454545
+linearly between	2	0.18181818
+lines	5	0.45454545
+listed	4	0.36363636
+lists	3	0.27272727
+literature	4	0.36363636
+little	5	0.45454545
+little change	2	0.18181818
+load	3	0.27272727
+load current	2	0.18181818
+loads	2	0.18181818
+local	6	0.54545455
+locally	2	0.18181818
+located	7	0.63636364
+location	8	0.72727273
+locations	6	0.54545455
+log	2	0.18181818
+log law	2	0.18181818
+logarithm	2	0.18181818
+logarithmic	3	0.27272727
+london	3	0.27272727
+long	11	1.00000000
+long term	2	0.18181818
+long time	2	0.18181818
+longer	9	0.81818182
+longer time	2	0.18181818
+look	2	0.18181818
+looking	2	0.18181818
+lose	2	0.18181818
+loss	5	0.45454545
+loss due	2	0.18181818
+loss excess	2	0.18181818
+loss excess loss	2	0.18181818
+loss mechanisms	2	0.18181818
+loss respectively	2	0.18181818
+losses	5	0.45454545
+losses due	2	0.18181818
+low	9	0.81818182
+low permeability	2	0.18181818
+low rotational	2	0.18181818
+low tip	3	0.27272727
+low tip speed	3	0.27272727
+low wind	4	0.36363636
+low wind speeds	4	0.36363636
+lower	11	1.00000000
+lower down	3	0.27272727
+lower end	2	0.18181818
+lower panel	2	0.18181818
+lower part	2	0.18181818
+lower power	3	0.27272727
+lower right	2	0.18181818
+lower rotational	2	0.18181818
+lower rotational velocity	2	0.18181818
+lower tip	2	0.18181818
+lower tip speed	2	0.18181818
+lowers	2	0.18181818
+lowest	6	0.54545455
+macdonald	2	0.18181818
+machine	2	0.18181818
+machines	3	0.27272727
+made	8	0.72727273
+magnitude	9	0.81818182
+magnitudes	3	0.27272727
+main	9	0.81818182
+main conclusions	2	0.18181818
+main features	2	0.18181818
+mainly	6	0.54545455
+maintain	3	0.27272727
+maintained	2	0.18181818
+maintenance	2	0.18181818
+major	4	0.36363636
+majority	5	0.45454545
+make	6	0.54545455
+makes	6	0.54545455
+making	6	0.54545455
+manner	2	0.18181818
+many	10	0.90909091
+many revolutions	2	0.18181818
+many studies	2	0.18181818
+marine	3	0.27272727
+marks	2	0.18181818
+mass	7	0.63636364
+mast	2	0.18181818
+masts	2	0.18181818
+match	3	0.27272727
+material	7	0.63636364
+materials	2	0.18181818
+matrix	3	0.27272727
+max	3	0.27272727
+maximal	2	0.18181818
+maximum	10	0.90909091
+maximum possible	2	0.18181818
+maximum power	2	0.18181818
+maximum run	2	0.18181818
+maximum swash	2	0.18181818
+maximum values	2	0.18181818
+maximum velocity	2	0.18181818
+mean	7	0.63636364
+mean horizontal	2	0.18181818
+mean horizontal wind	2	0.18181818
+mean square	2	0.18181818
+mean vertical	2	0.18181818
+mean wind	4	0.36363636
+mean wind speed	2	0.18181818
+meaning	2	0.18181818
+means	10	0.90909091
+measure	4	0.36363636
+measured	8	0.72727273
+measured time	2	0.18181818
+measured values	2	0.18181818
+measurement	4	0.36363636
+measurement stations	2	0.18181818
+measurements	10	0.90909091
+measures	3	0.27272727
+measuring	2	0.18181818
+mechanical	2	0.18181818
+mechanical loads	2	0.18181818
+mechanism	3	0.27272727
+mechanisms	3	0.27272727
+mentioned	6	0.54545455
+mentioned before	2	0.18181818
+mentioned earlier	2	0.18181818
+mentioned models	2	0.18181818
+merged	2	0.18181818
+mesh	4	0.36363636
+meshes	2	0.18181818
+met	2	0.18181818
+met office	2	0.18181818
+method	11	1.00000000
+method used	3	0.27272727
+methodology	2	0.18181818
+methods	8	0.72727273
+metric	2	0.18181818
+mid	2	0.18181818
+middle	6	0.54545455
+minimising	2	0.18181818
+minimum	3	0.27272727
+mode	3	0.27272727
+model	9	0.81818182
+model assumes	3	0.27272727
+model based	3	0.27272727
+model chosen	2	0.18181818
+model coupled	2	0.18181818
+model described	2	0.18181818
+model developed	2	0.18181818
+model formulations	2	0.18181818
+model gives	2	0.18181818
+model predicts	2	0.18181818
+model presented	3	0.27272727
+model used	2	0.18181818
+model uses	3	0.27272727
+modelled	7	0.63636364
+modelled using	2	0.18181818
+modelling	8	0.72727273
+models	9	0.81818182
+modes	2	0.18181818
+modification	4	0.36363636
+modified	6	0.54545455
+modules	2	0.18181818
+moment	4	0.36363636
+momentum	4	0.36363636
+momentum balance	2	0.18181818
+momentum equation	2	0.18181818
+more	10	0.90909091
+more accurate	2	0.18181818
+more advanced	3	0.27272727
+more complex	4	0.36363636
+more detailed	5	0.45454545
+more easily	2	0.18181818
+more efficient	3	0.27272727
+more energy	2	0.18181818
+more even	2	0.18181818
+more general	2	0.18181818
+more gradually	2	0.18181818
+more important	2	0.18181818
+more information	2	0.18181818
+more information regarding	2	0.18181818
+more likely	2	0.18181818
+more parameters	2	0.18181818
+more power	2	0.18181818
+more prominent	2	0.18181818
+more rapidly	3	0.27272727
+more realistic	4	0.36363636
+more realistic flow	2	0.18181818
+more recent	2	0.18181818
+more recently	2	0.18181818
+more similar	2	0.18181818
+more stable	2	0.18181818
+moreover	4	0.36363636
+most	11	1.00000000
+most common	4	0.36363636
+most important	2	0.18181818
+most likely	2	0.18181818
+most notably	3	0.27272727
+most seaward	2	0.18181818
+most significant	3	0.27272727
+mostly	2	0.18181818
+motion	7	0.63636364
+motion between	2	0.18181818
+mounted	2	0.18181818
+move	5	0.45454545
+moved	4	0.36363636
+movement	2	0.18181818
+moves	4	0.36363636
+moving	6	0.54545455
+moving machines	2	0.18181818
+much	10	0.90909091
+much greater	3	0.27272727
+much higher	3	0.27272727
+much less	2	0.18181818
+much more	4	0.36363636
+much smaller	3	0.27272727
+multiple	2	0.18181818
+multiplied	2	0.18181818
+must	5	0.45454545
+namely	3	0.27272727
+narrow	2	0.18181818
+national	2	0.18181818
+natural	3	0.27272727
+naturally	2	0.18181818
+nature	5	0.45454545
+navier	6	0.54545455
+navier stokes	6	0.54545455
+navier stokes equations	5	0.45454545
+near	6	0.54545455
+nearest	2	0.18181818
+nearly	4	0.36363636
+necessary	6	0.54545455
+necessity	2	0.18181818
+need	7	0.63636364
+needed	4	0.36363636
+needs	6	0.54545455
+negative	4	0.36363636
+negative effects	2	0.18181818
+neglected	7	0.63636364
+neglected since	2	0.18181818
+neglects	2	0.18181818
+negligible	2	0.18181818
+net	5	0.45454545
+neutral	4	0.36363636
+never	3	0.27272727
+nevertheless	2	0.18181818
+new	8	0.72727273
+new turbine	2	0.18181818
+next	5	0.45454545
+next section	2	0.18181818
+nine	2	0.18181818
+noise	3	0.27272727
+nominal	3	0.27272727
+non	9	0.81818182
+non dimensional	3	0.27272727
+non dimensional time	2	0.18181818
+non linear	4	0.36363636
+non linear behaviour	2	0.18181818
+non linear shallow	2	0.18181818
+non stationary	2	0.18181818
+non zero	3	0.27272727
+none	4	0.36363636
+nor	2	0.18181818
+normal	5	0.45454545
+normalised	3	0.27272727
+north	3	0.27272727
+northern	2	0.18181818
+notable	3	0.27272727
+notably	3	0.27272727
+note	8	0.72727273
+noted	6	0.54545455
+nottingham	2	0.18181818
+novel	2	0.18181818
+now	3	0.27272727
+number	11	1.00000000
+numbers	6	0.54545455
+numerical	7	0.63636364
+numerical methods	2	0.18181818
+numerical model	2	0.18181818
+numerical models	2	0.18181818
+numerical results	2	0.18181818
+numerical simulation	2	0.18181818
+numerical simulations	2	0.18181818
+numerical solution	3	0.27272727
+numerical solutions	2	0.18181818
+numerical tests	2	0.18181818
+numerically	3	0.27272727
+oblique	2	0.18181818
+observation	2	0.18181818
+observations	4	0.36363636
+observed	9	0.81818182
+observing	2	0.18181818
+obtain	8	0.72727273
+obtained	8	0.72727273
+obtained using	3	0.27272727
+obtaining	4	0.36363636
+occupied	2	0.18181818
+occur	6	0.54545455
+occurring	4	0.36363636
+occurs	10	0.90909091
+ode	2	0.18181818
+offer	2	0.18181818
+office	2	0.18181818
+offset	2	0.18181818
+offshore	2	0.18181818
+often	2	0.18181818
+omitted	3	0.27272727
+once	5	0.45454545
+one	11	1.00000000
+one cycle	2	0.18181818
+one dimensional	3	0.27272727
+one dimensional models	2	0.18181818
+one hour	2	0.18181818
+one turbine	3	0.27272727
+one vortex	2	0.18181818
+one way	2	0.18181818
+ones	3	0.27272727
+ongoing	2	0.18181818
+ongoing work	2	0.18181818
+online	2	0.18181818
+only	11	1.00000000
+only one	2	0.18181818
+only slightly	2	0.18181818
+only two	2	0.18181818
+onto	2	0.18181818
+open	6	0.54545455
+opened	2	0.18181818
+opening	3	0.27272727
+operate	3	0.27272727
+operated	2	0.18181818
+operates	2	0.18181818
+operating	3	0.27272727
+operation	2	0.18181818
+operational	2	0.18181818
+operator	2	0.18181818
+opposed	3	0.27272727
+opposite	2	0.18181818
+optimal	6	0.54545455
+optimal tip	3	0.27272727
+optimal tip speed	3	0.27272727
+optimal turbine	2	0.18181818
+optimisation	2	0.18181818
+optimise	2	0.18181818
+optimised	3	0.27272727
+optimising	2	0.18181818
+optimum	2	0.18181818
+option	3	0.27272727
+order	11	1.00000000
+order adams	2	0.18181818
+order adams bashforth	2	0.18181818
+order central	2	0.18181818
+order runge	2	0.18181818
+order runge kutta	2	0.18181818
+order term	2	0.18181818
+org	2	0.18181818
+organised	3	0.27272727
+origin	4	0.36363636
+original	5	0.45454545
+originate	3	0.27272727
+originates	3	0.27272727
+originating	2	0.18181818
+oscillate	2	0.18181818
+oscillating	3	0.27272727
+oscillations	4	0.36363636
+oscillatory	2	0.18181818
+other	11	1.00000000
+other two	2	0.18181818
+others	2	0.18181818
+otherwise	4	0.36363636
+out	7	0.63636364
+out using	3	0.27272727
+outlined	2	0.18181818
+output	3	0.27272727
+outputs	2	0.18181818
+outside	5	0.45454545
+over	11	1.00000000
+over time	2	0.18181818
+overall	6	0.54545455
+overall agreement	2	0.18181818
+overall agreement between	2	0.18181818
+overcome	3	0.27272727
+overestimate	4	0.36363636
+overestimated	3	0.27272727
+overlap	2	0.18181818
+overview	2	0.18181818
+package	3	0.27272727
+pair	2	0.18181818
+pairs	3	0.27272727
+panel	6	0.54545455
+panel method	2	0.18181818
+panels	4	0.36363636
+paper	11	1.00000000
+paper considers	2	0.18181818
+paper presents	2	0.18181818
+papers	3	0.27272727
+parallel	3	0.27272727
+parameter	7	0.63636364
+parameter values	2	0.18181818
+parameterisation	3	0.27272727
+parameters	8	0.72727273
+parameters suggested	3	0.27272727
+parametrisation	2	0.18181818
+paraschivoiu	2	0.18181818
+part	10	0.90909091
+partial	2	0.18181818
+particle	2	0.18181818
+particles	3	0.27272727
+particular	9	0.81818182
+particularly	3	0.27272727
+parts	5	0.45454545
+pass	2	0.18181818
+passing	2	0.18181818
+passive	3	0.27272727
+passive diode	2	0.18181818
+passive diode rectifier	2	0.18181818
+passive rectification	2	0.18181818
+past	2	0.18181818
+pattern	5	0.45454545
+patterns	3	0.27272727
+peak	10	0.90909091
+peak power	2	0.18181818
+peak value	2	0.18181818
+peaks	5	0.45454545
+penetrate	2	0.18181818
+penetrate into	2	0.18181818
+per	7	0.63636364
+per turbine	2	0.18181818
+per unit	3	0.27272727
+percent	3	0.27272727
+percentage	2	0.18181818
+perfectly	2	0.18181818
+perform	4	0.36363636
+perform better	2	0.18181818
+perform well	2	0.18181818
+performance	6	0.54545455
+performance loss	2	0.18181818
+performed	8	0.72727273
+performed using	2	0.18181818
+performing	2	0.18181818
+perhaps	2	0.18181818
+period	7	0.63636364
+periodic	3	0.27272727
+periodic fluctuations	2	0.18181818
+periods	4	0.36363636
+permeability	3	0.27272727
+perpendicular	5	0.45454545
+peter	2	0.18181818
+petti	2	0.18181818
+phase	4	0.36363636
+phase currents	2	0.18181818
+phases	3	0.27272727
+phenomena	2	0.18181818
+phenomenon	2	0.18181818
+physical	8	0.72727273
+physical sciences	2	0.18181818
+physical sciences research	2	0.18181818
+physically	3	0.27272727
+picture	2	0.18181818
+pitch	5	0.45454545
+pitch angle	2	0.18181818
+pitch control	2	0.18181818
+pitch mechanism	2	0.18181818
+pitch regulation	2	0.18181818
+place	2	0.18181818
+placed	5	0.45454545
+plan	2	0.18181818
+plane	2	0.18181818
+plate	3	0.27272727
+plausible	2	0.18181818
+play	3	0.27272727
+plot	5	0.45454545
+plots	4	0.36363636
+plotted	5	0.45454545
+plotted against	2	0.18181818
+point	11	1.00000000
+point vortices	2	0.18181818
+pointed	2	0.18181818
+points	7	0.63636364
+points per	2	0.18181818
+population	2	0.18181818
+porous	2	0.18181818
+position	7	0.63636364
+positioned	4	0.36363636
+positions	5	0.45454545
+positive	5	0.45454545
+possibility	4	0.36363636
+possible	11	1.00000000
+possible reasons	2	0.18181818
+possibly	2	0.18181818
+potential	7	0.63636364
+potentially	2	0.18181818
+power	6	0.54545455
+power absorption	3	0.27272727
+power coefficient	4	0.36363636
+power coefficient cpmax	2	0.18181818
+power coefficient increases	2	0.18181818
+power coefficients	3	0.27272727
+power curve	2	0.18181818
+power drop	2	0.18181818
+power extracted	3	0.27272727
+power extraction	3	0.27272727
+power factor	2	0.18181818
+power generation	2	0.18181818
+power increases	2	0.18181818
+power loss	3	0.27272727
+power output	3	0.27272727
+power production	3	0.27272727
+powers	2	0.18181818
+practical	4	0.36363636
+practical application	2	0.18181818
+practice	2	0.18181818
+precise	2	0.18181818
+predict	7	0.63636364
+predicted	6	0.54545455
+predicting	4	0.36363636
+prediction	5	0.45454545
+predictions	4	0.36363636
+predictor	2	0.18181818
+predicts	5	0.45454545
+predominantly	4	0.36363636
+preliminary	2	0.18181818
+prescribed	3	0.27272727
+presence	5	0.45454545
+present	11	1.00000000
+present paper	3	0.27272727
+present results	2	0.18181818
+present study	2	0.18181818
+present work	2	0.18181818
+presented	11	1.00000000
+presented here	4	0.36363636
+presented later	2	0.18181818
+presents	5	0.45454545
+presents time	2	0.18181818
+presents time series	2	0.18181818
+pressure	5	0.45454545
+presumably	3	0.27272727
+prevent	3	0.27272727
+previous	9	0.81818182
+previous studies	3	0.27272727
+previous time	2	0.18181818
+previous work	4	0.36363636
+previously	3	0.27272727
+primarily	3	0.27272727
+primary	3	0.27272727
+principal	2	0.18181818
+principal loss	2	0.18181818
+principal loss mechanisms	2	0.18181818
+principles	2	0.18181818
+prior	4	0.36363636
+probably	6	0.54545455
+probably due	3	0.27272727
+problem	6	0.54545455
+problems	5	0.45454545
+procedure	4	0.36363636
+procedure described	2	0.18181818
+procedures	2	0.18181818
+process	6	0.54545455
+processes	4	0.36363636
+processing	2	0.18181818
+produce	5	0.45454545
+produced	3	0.27272727
+produces	5	0.45454545
+producing	4	0.36363636
+product	2	0.18181818
+production	7	0.63636364
+prof	2	0.18181818
+profile	7	0.63636364
+profiles	6	0.54545455
+progressively	2	0.18181818
+project	4	0.36363636
+projection	2	0.18181818
+prominent	4	0.36363636
+promising	2	0.18181818
+propagate	5	0.45454545
+propagates	5	0.45454545
+propagating	3	0.27272727
+propagation	2	0.18181818
+proper	2	0.18181818
+properties	5	0.45454545
+property	3	0.27272727
+proportional	5	0.45454545
+proposed	4	0.36363636
+provide	6	0.54545455
+provided	5	0.45454545
+provides	6	0.54545455
+proximity	4	0.36363636
+published	2	0.18181818
+pulsed	2	0.18181818
+pulses	2	0.18181818
+purely	2	0.18181818
+purpose	3	0.27272727
+purposes	2	0.18181818
+push	2	0.18181818
+quadratic	5	0.45454545
+quadratic law	2	0.18181818
+quadrature	2	0.18181818
+qualitatively	2	0.18181818
+qualitatively similar	2	0.18181818
+qualitatively similar flow	2	0.18181818
+quality	5	0.45454545
+quantitatively	2	0.18181818
+quantities	3	0.27272727
+quantity	2	0.18181818
+quasi	2	0.18181818
+question	3	0.27272727
+questions	3	0.27272727
+quickly	4	0.36363636
+quite	5	0.45454545
+quite good	2	0.18181818
+radius	5	0.45454545
+raised	2	0.18181818
+random	4	0.36363636
+range	8	0.72727273
+ranges	2	0.18181818
+ranging	3	0.27272727
+rapid	9	0.81818182
+rapid decrease	2	0.18181818
+rapid variations	2	0.18181818
+rapid wind	2	0.18181818
+rapidly	8	0.72727273
+rate	9	0.81818182
+rate decreases	2	0.18181818
+rated	2	0.18181818
+rates	3	0.27272727
+rather	7	0.63636364
+ratio	9	0.81818182
+ratio hence	2	0.18181818
+ratio increases	2	0.18181818
+ratio max	2	0.18181818
+ratios	4	0.36363636
+ratios closer	2	0.18181818
+reach	5	0.45454545
+reached	5	0.45454545
+reaches	3	0.27272727
+real	7	0.63636364
+real time	3	0.27272727
+real turbine	2	0.18181818
+real world	2	0.18181818
+realistic	5	0.45454545
+realistic flow	2	0.18181818
+realistic model	3	0.27272727
+realistic power	2	0.18181818
+realistically	2	0.18181818
+reason	7	0.63636364
+reason why	2	0.18181818
+reasonable	4	0.36363636
+reasonably	4	0.36363636
+reasonably realistic	2	0.18181818
+reasons	5	0.45454545
+recent	6	0.54545455
+recently	5	0.45454545
+recirculation	2	0.18181818
+recirculation region	2	0.18181818
+recorded	4	0.36363636
+records	2	0.18181818
+recover	2	0.18181818
+rectangular	2	0.18181818
+rectification	2	0.18181818
+rectified	2	0.18181818
+rectifier	2	0.18181818
+rectifiers	2	0.18181818
+reduce	6	0.54545455
+reduce power	2	0.18181818
+reduced	7	0.63636364
+reduced since	2	0.18181818
+reduces	4	0.36363636
+reducing	4	0.36363636
+reduction	4	0.36363636
+ref	5	0.45454545
+reference	7	0.63636364
+referred	4	0.36363636
+refs	4	0.36363636
+regard	3	0.27272727
+regarding	3	0.27272727
+regardless	3	0.27272727
+regime	2	0.18181818
+region	9	0.81818182
+region behind	2	0.18181818
+region below	2	0.18181818
+region between	3	0.27272727
+regions	4	0.36363636
+regular	4	0.36363636
+regular array	2	0.18181818
+regulation	2	0.18181818
+related	8	0.72727273
+relation	4	0.36363636
+relationship	2	0.18181818
+relationship between	2	0.18181818
+relative	8	0.72727273
+relative wind	3	0.27272727
+relative wind speed	2	0.18181818
+relatively	11	1.00000000
+relatively good	2	0.18181818
+relatively high	2	0.18181818
+relatively independent	2	0.18181818
+relatively long	2	0.18181818
+relatively long time	2	0.18181818
+relatively low	2	0.18181818
+relatively simple	2	0.18181818
+relatively small	5	0.45454545
+relatively small number	2	0.18181818
+release	3	0.27272727
+released	7	0.63636364
+released into	3	0.27272727
+relevant	5	0.45454545
+reliable	3	0.27272727
+rely	3	0.27272727
+remain	3	0.27272727
+remainder	2	0.18181818
+remaining	5	0.45454545
+remains	4	0.36363636
+removal	2	0.18181818
+removed	4	0.36363636
+removing	2	0.18181818
+renene	2	0.18181818
+renewable	4	0.36363636
+renewable electric	2	0.18181818
+renewable electric energy	2	0.18181818
+renewable energy	2	0.18181818
+repeat	2	0.18181818
+replacement	2	0.18181818
+reported	7	0.63636364
+reports	3	0.27272727
+represent	5	0.45454545
+representation	2	0.18181818
+representative	4	0.36363636
+represented	4	0.36363636
+representing	2	0.18181818
+represents	6	0.54545455
+reproduce	3	0.27272727
+require	5	0.45454545
+required	9	0.81818182
+requires	4	0.36363636
+rescaled	2	0.18181818
+research	7	0.63636364
+research council	5	0.45454545
+researchers	3	0.27272727
+reservoir	2	0.18181818
+reservoir gate	2	0.18181818
+residential	2	0.18181818
+resistance	6	0.54545455
+resistance law	2	0.18181818
+resistive	2	0.18181818
+resistive loss	2	0.18181818
+resolution	5	0.45454545
+resolve	2	0.18181818
+resolved	2	0.18181818
+respect	5	0.45454545
+respectively	10	0.90909091
+response	4	0.36363636
+rest	3	0.27272727
+restricted	3	0.27272727
+result	9	0.81818182
+resulted	3	0.27272727
+resulting	7	0.63636364
+results	11	1.00000000
+results obtained	3	0.27272727
+results presented	3	0.27272727
+results show	4	0.36363636
+retain	2	0.18181818
+reveal	4	0.36363636
+revealed	2	0.18181818
+reveals	2	0.18181818
+reversal	2	0.18181818
+reverse	2	0.18181818
+review	2	0.18181818
+reviewed	2	0.18181818
+revolution	3	0.27272727
+revolutions	3	0.27272727
+rewritten	2	0.18181818
+reynolds	7	0.63636364
+reynolds averaged	3	0.27272727
+reynolds averaged navier	2	0.18181818
+reynolds number	5	0.45454545
+reynolds numbers	4	0.36363636
+rig	2	0.18181818
+right	7	0.63636364
+right hand	3	0.27272727
+right hand side	2	0.18181818
+rigid	2	0.18181818
+ripple	2	0.18181818
+rise	5	0.45454545
+robinson	2	0.18181818
+robust	8	0.72727273
+robust turbine	2	0.18181818
+robust turbine design	2	0.18181818
+role	5	0.45454545
+roof	2	0.18181818
+room	2	0.18181818
+root	3	0.27272727
+root mean	3	0.27272727
+root mean square	2	0.18181818
+rotated	2	0.18181818
+rotates	2	0.18181818
+rotating	3	0.27272727
+rotation	3	0.27272727
+rotational	5	0.45454545
+rotational direction	2	0.18181818
+rotational motion	3	0.27272727
+rotational speed	2	0.18181818
+rotational velocities	2	0.18181818
+rotational velocities while	2	0.18181818
+rotational velocity	2	0.18181818
+rotor	3	0.27272727
+rotor windage	2	0.18181818
+rough	3	0.27272727
+roughly	2	0.18181818
+roughness	3	0.27272727
+rows	2	0.18181818
+run	8	0.72727273
+runge	2	0.18181818
+runge kutta	2	0.18181818
+runge kutta method	2	0.18181818
+running	3	0.27272727
+runs	3	0.27272727
+same	11	1.00000000
+same figure	2	0.18181818
+same time	4	0.36363636
+same tip	2	0.18181818
+same tip speed	2	0.18181818
+same way	2	0.18181818
+sample	2	0.18181818
+sampled	2	0.18181818
+sampling	2	0.18181818
+satisfied	2	0.18181818
+satisfy	2	0.18181818
+satisfying	2	0.18181818
+scale	6	0.54545455
+scale bore	2	0.18181818
+scale bore driven	2	0.18181818
+scale laboratory	2	0.18181818
+scale laboratory experiments	2	0.18181818
+scale swash	2	0.18181818
+scaled	2	0.18181818
+scatter	3	0.27272727
+scenario	3	0.27272727
+scheme	5	0.45454545
+schemes	3	0.27272727
+science	2	0.18181818
+sciences	2	0.18181818
+sciences research	2	0.18181818
+sciences research council	2	0.18181818
+scientific	2	0.18181818
+scope	3	0.27272727
+scotland	2	0.18181818
+seaward	3	0.27272727
+second	10	0.90909091
+second case	2	0.18181818
+second order	5	0.45454545
+second order central	2	0.18181818
+second part	2	0.18181818
+second step	2	0.18181818
+secondary	2	0.18181818
+secondly	3	0.27272727
+section	11	1.00000000
+sections	5	0.45454545
+sediment	2	0.18181818
+sediments	2	0.18181818
+see	11	1.00000000
+see fig	6	0.54545455
+see figs	2	0.18181818
+see refs	2	0.18181818
+see section	2	0.18181818
+seems	2	0.18181818
+seen	10	0.90909091
+seen between	2	0.18181818
+seen over	2	0.18181818
+selected	4	0.36363636
+selected times	2	0.18181818
+semi	2	0.18181818
+sense	3	0.27272727
+sensitive	4	0.36363636
+sensitivity	2	0.18181818
+separate	3	0.27272727
+separately	3	0.27272727
+separation	3	0.27272727
+sequence	4	0.36363636
+series	6	0.54545455
+serve	2	0.18181818
+service	2	0.18181818
+set	10	0.90909091
+sets	3	0.27272727
+setting	2	0.18181818
+setup	6	0.54545455
+seven	2	0.18181818
+several	9	0.81818182
+shallow	4	0.36363636
+shallow water	4	0.36363636
+shallow water equations	3	0.27272727
+shape	7	0.63636364
+shaped	2	0.18181818
+shapes	2	0.18181818
+sharp	2	0.18181818
+shear	4	0.36363636
+shear stress	3	0.27272727
+shed	2	0.18181818
+shore	3	0.27272727
+shore direction	2	0.18181818
+shore locations	2	0.18181818
+shoreline	4	0.36363636
+shoreline position	2	0.18181818
+shoreward	2	0.18181818
+short	6	0.54545455
+short period	2	0.18181818
+short time	2	0.18181818
+shorter	3	0.27272727
+show	10	0.90909091
+show good	2	0.18181818
+showed	5	0.45454545
+showing	2	0.18181818
+shown	10	0.90909091
+shows	11	1.00000000
+side	8	0.72727273
+sides	3	0.27272727
+sign	3	0.27272727
+signal	2	0.18181818
+significant	10	0.90909091
+significant difference	2	0.18181818
+significant differences	2	0.18181818
+significant part	2	0.18181818
+significantly	8	0.72727273
+significantly different	2	0.18181818
+significantly reduced	2	0.18181818
+similar	11	1.00000000
+similar behaviour	3	0.27272727
+similar flow	2	0.18181818
+similar power	2	0.18181818
+similar results	2	0.18181818
+similar shape	2	0.18181818
+similar way	2	0.18181818
+similarly	6	0.54545455
+simon	2	0.18181818
+simple	10	0.90909091
+simple configuration	2	0.18181818
+simple quadratic	2	0.18181818
+simplicity	4	0.36363636
+simplification	2	0.18181818
+simplified	5	0.45454545
+simplified model	2	0.18181818
+simply	3	0.27272727
+simulate	3	0.27272727
+simulated	9	0.81818182
+simulated power	2	0.18181818
+simulated time	2	0.18181818
+simulated values	2	0.18181818
+simulates	2	0.18181818
+simulating	3	0.27272727
+simulation	8	0.72727273
+simulation model	2	0.18181818
+simulation point	2	0.18181818
+simulation results	2	0.18181818
+simulation time	2	0.18181818
+simulations	9	0.81818182
+simulations show	2	0.18181818
+simultaneous	2	0.18181818
+sin	3	0.27272727
+since	10	0.90909091
+since one	2	0.18181818
+single	9	0.81818182
+single turbine	4	0.36363636
+sinusoidal	3	0.27272727
+site	4	0.36363636
+sited	2	0.18181818
+sites	4	0.36363636
+situated	2	0.18181818
+situation	2	0.18181818
+six	2	0.18181818
+size	8	0.72727273
+sizes	2	0.18181818
+slight	5	0.45454545
+slightly	8	0.72727273
+slightly higher	3	0.27272727
+slightly lower	3	0.27272727
+slightly more	2	0.18181818
+slope	7	0.63636364
+slopes	3	0.27272727
+sloping	2	0.18181818
+sloping beach	2	0.18181818
+slow	3	0.27272727
+slower	3	0.27272727
+slowly	4	0.36363636
+slowly moving	2	0.18181818
+slowly moving machines	2	0.18181818
+small	11	1.00000000
+small compared	4	0.36363636
+small increase	2	0.18181818
+small number	2	0.18181818
+small scale	2	0.18181818
+small variations	2	0.18181818
+smaller	9	0.81818182
+smooth	3	0.27272727
+smoothing	2	0.18181818
+snapshot	3	0.27272727
+snapshots	2	0.18181818
+software	5	0.45454545
+solely	3	0.27272727
+solid	3	0.27272727
+solid line	3	0.27272727
+solidity	2	0.18181818
+solution	7	0.63636364
+solutions	3	0.27272727
+solve	3	0.27272727
+solved	6	0.54545455
+solved using	2	0.18181818
+solver	2	0.18181818
+solves	2	0.18181818
+solving	5	0.45454545
+some	10	0.90909091
+some time	2	0.18181818
+somewhat	4	0.36363636
+somewhat different	2	0.18181818
+soon	2	0.18181818
+sooner	2	0.18181818
+source	9	0.81818182
+source term	4	0.36363636
+source terms	3	0.27272727
+sources	4	0.36363636
+south	2	0.18181818
+space	5	0.45454545
+spaced	2	0.18181818
+spacing	2	0.18181818
+span	2	0.18181818
+spatial	6	0.54545455
+spatial discretisation	2	0.18181818
+spatial resolution	2	0.18181818
+spatially	3	0.27272727
+specific	5	0.45454545
+specified	2	0.18181818
+spectra	2	0.18181818
+spectral	2	0.18181818
+speed	9	0.81818182
+speed causes	2	0.18181818
+speed changes	2	0.18181818
+speed data	2	0.18181818
+speed measurements	3	0.27272727
+speed over	2	0.18181818
+speed ratio	3	0.27272727
+speed ratio hence	2	0.18181818
+speed ratio increases	2	0.18181818
+speed ratio max	2	0.18181818
+speed ratios	3	0.27272727
+speed ratios closer	2	0.18181818
+speed while	3	0.27272727
+speeds	5	0.45454545
+speeds measured	2	0.18181818
+split	3	0.27272727
+split into	2	0.18181818
+spread	4	0.36363636
+spurious	2	0.18181818
+square	5	0.45454545
+squared	2	0.18181818
+squares	3	0.27272727
+stability	7	0.63636364
+stable	7	0.63636364
+stage	4	0.36363636
+stages	3	0.27272727
+staggered	2	0.18181818
+stall	3	0.27272727
+stall model	2	0.18181818
+standard	4	0.36363636
+standard deviation	2	0.18181818
+standard error	2	0.18181818
+stands	3	0.27272727
+start	9	0.81818182
+started	2	0.18181818
+starting	2	0.18181818
+starts	4	0.36363636
+state	6	0.54545455
+states	2	0.18181818
+static	2	0.18181818
+stationary	3	0.27272727
+stations	2	0.18181818
+statistical	2	0.18181818
+statistical analysis	2	0.18181818
+statistically	2	0.18181818
+statistics	2	0.18181818
+statkraft	3	0.27272727
+stator	2	0.18181818
+stator core	2	0.18181818
+steady	9	0.81818182
+steady state	3	0.27272727
+steady wind	2	0.18181818
+steep	2	0.18181818
+steepest	2	0.18181818
+step	7	0.63636364
+steps	4	0.36363636
+still	10	0.90909091
+still present	2	0.18181818
+stochastic	2	0.18181818
+stokes	6	0.54545455
+stokes equations	5	0.45454545
+stop	3	0.27272727
+stopping	2	0.18181818
+stops	2	0.18181818
+straight	3	0.27272727
+straight bladed	2	0.18181818
+straight bladed vertical	2	0.18181818
+straightforward	4	0.36363636
+strategies	3	0.27272727
+strategies strive	2	0.18181818
+strategy	3	0.27272727
+stream	4	0.36363636
+streamlines	2	0.18181818
+streamwise	2	0.18181818
+street	3	0.27272727
+strength	2	0.18181818
+stress	3	0.27272727
+strive	2	0.18181818
+strong	5	0.45454545
+strong linear	2	0.18181818
+stronger	2	0.18181818
+strongly	3	0.27272727
+structural	2	0.18181818
+structure	7	0.63636364
+structured	3	0.27272727
+structures	2	0.18181818
+struts	2	0.18181818
+studied	10	0.90909091
+studies	8	0.72727273
+study	11	1.00000000
+study concerns	2	0.18181818
+sub	2	0.18181818
+subsequent	5	0.45454545
+subsequently	2	0.18181818
+substantial	3	0.27272727
+substantially	5	0.45454545
+substituting	2	0.18181818
+successful	2	0.18181818
+successfully	3	0.27272727
+sue	2	0.18181818
+suffer	3	0.27272727
+sufficient	6	0.54545455
+sufficiently	4	0.36363636
+suggest	5	0.45454545
+suggested	6	0.54545455
+suggesting	3	0.27272727
+suggests	4	0.36363636
+suitability	3	0.27272727
+suitable	4	0.36363636
+suited	2	0.18181818
+sum	4	0.36363636
+summarised	2	0.18181818
+summarises	2	0.18181818
+summary	3	0.27272727
+superposition	2	0.18181818
+supplementary	2	0.18181818
+supplementary data	2	0.18181818
+supplementary data related	2	0.18181818
+supplementary material	2	0.18181818
+support	5	0.45454545
+support structure	2	0.18181818
+supported	5	0.45454545
+surface	8	0.72727273
+surface displacement	3	0.27272727
+surface elevation	2	0.18181818
+surface fig	2	0.18181818
+surface roughness	2	0.18181818
+surface water	2	0.18181818
+surprising	2	0.18181818
+surprisingly	3	0.27272727
+surrounding	3	0.27272727
+swash	2	0.18181818
+swash cycle	2	0.18181818
+swash depth	2	0.18181818
+swash event	2	0.18181818
+swash flow	2	0.18181818
+swash measurements	2	0.18181818
+swash models	2	0.18181818
+swash rig	2	0.18181818
+swash run	2	0.18181818
+swash zone	2	0.18181818
+swedish	3	0.27272727
+swedish centre	2	0.18181818
+swedish energy	3	0.27272727
+swedish energy agency	3	0.27272727
+swept	2	0.18181818
+switching	3	0.27272727
+symbols	2	0.18181818
+symmetric	3	0.27272727
+symmetrical	2	0.18181818
+symmetry	2	0.18181818
+system	9	0.81818182
+system parameters	2	0.18181818
+system used	2	0.18181818
+systems	5	0.45454545
+table	9	0.81818182
+tail	2	0.18181818
+take	6	0.54545455
+take into	2	0.18181818
+take into account	2	0.18181818
+taken	7	0.63636364
+taken into	3	0.27272727
+taken into account	3	0.27272727
+takes	7	0.63636364
+taking	4	0.36363636
+taking into	2	0.18181818
+taking into account	2	0.18181818
+tall	2	0.18181818
+tall buildings	2	0.18181818
+tangential	3	0.27272727
+tank	2	0.18181818
+target	3	0.27272727
+task	2	0.18181818
+taylor	2	0.18181818
+taylor expansion	2	0.18181818
+technical	3	0.27272727
+technique	5	0.45454545
+techniques	2	0.18181818
+technologies	2	0.18181818
+technology	2	0.18181818
+temperature	3	0.27272727
+temporal	5	0.45454545
+ten	4	0.36363636
+ten times	3	0.27272727
+tend	3	0.27272727
+tended	2	0.18181818
+tendency	2	0.18181818
+tends	4	0.36363636
+tensor	2	0.18181818
+term	8	0.72727273
+terminal	2	0.18181818
+terms	7	0.63636364
+terrain	3	0.27272727
+test	9	0.81818182
+tested	4	0.36363636
+tests	6	0.54545455
+thank	2	0.18181818
+thanks	2	0.18181818
+themselves	2	0.18181818
+theorem	2	0.18181818
+theoretical	6	0.54545455
+theoretical maximum	2	0.18181818
+theoretically	3	0.27272727
+theory	5	0.45454545
+there	10	0.90909091
+thereafter	3	0.27272727
+thereby	4	0.36363636
+therefore	11	1.00000000
+thickness	3	0.27272727
+third	7	0.63636364
+third case	2	0.18181818
+thirds	2	0.18181818
+thorough	2	0.18181818
+though	5	0.45454545
+thought	3	0.27272727
+three	11	1.00000000
+three different	6	0.54545455
+three dimensional	6	0.54545455
+three dimensional model	4	0.36363636
+three principal	2	0.18181818
+three principal loss	2	0.18181818
+threshold	3	0.27272727
+through	8	0.72727273
+throughout	7	0.63636364
+thus	8	0.72727273
+tidal	2	0.18181818
+tidal flow	2	0.18181818
+tidal turbines	2	0.18181818
+tides	2	0.18181818
+time	11	1.00000000
+time averaged	3	0.27272727
+time between	2	0.18181818
+time dependent	3	0.27272727
+time discretisation	2	0.18181818
+time interval	2	0.18181818
+time level	2	0.18181818
+time period	2	0.18181818
+time required	2	0.18181818
+time series	6	0.54545455
+time step	7	0.63636364
+time steps	2	0.18181818
+times	8	0.72727273
+timescale	2	0.18181818
+timing	2	0.18181818
+tip	5	0.45454545
+tip speed	3	0.27272727
+tip speed ratio	3	0.27272727
+tip speed ratios	3	0.27272727
+tip vortices	2	0.18181818
+titarev	2	0.18181818
+tntn	2	0.18181818
+toe	2	0.18181818
+together	8	0.72727273
+tolerance	2	0.18181818
+too	6	0.54545455
+too high	2	0.18181818
+too high rotational	2	0.18181818
+too large	3	0.27272727
+too low	3	0.27272727
+too low tip	2	0.18181818
+took	3	0.27272727
+took approximately	2	0.18181818
+tool	2	0.18181818
+tools	2	0.18181818
+top	6	0.54545455
+topic	2	0.18181818
+topologies	2	0.18181818
+topology	2	0.18181818
+toro	2	0.18181818
+torque	3	0.27272727
+torque during	2	0.18181818
+torque fluctuations	2	0.18181818
+torque ripple	2	0.18181818
+total	9	0.81818182
+total energy	2	0.18181818
+total power	2	0.18181818
+towards	6	0.54545455
+towards higher	2	0.18181818
+towing	2	0.18181818
+traditional	3	0.27272727
+train	2	0.18181818
+trajectories	2	0.18181818
+trajectory	3	0.27272727
+transfer	2	0.18181818
+transfers	2	0.18181818
+transition	3	0.27272727
+translate	3	0.27272727
+translates	3	0.27272727
+transmission	2	0.18181818
+transport	4	0.36363636
+transport equation	3	0.27272727
+transported	2	0.18181818
+trap	2	0.18181818
+trapped	3	0.27272727
+travel	2	0.18181818
+trend	5	0.45454545
+trends	4	0.36363636
+trust	2	0.18181818
+tune	2	0.18181818
+tuning	2	0.18181818
+tunnel	3	0.27272727
+turbine	5	0.45454545
+turbine blades	2	0.18181818
+turbine built	2	0.18181818
+turbine design	3	0.27272727
+turbine diameters	2	0.18181818
+turbine distance	2	0.18181818
+turbine efficiency	3	0.27272727
+turbine farm	2	0.18181818
+turbine farms	2	0.18181818
+turbine height	3	0.27272727
+turbine individually	2	0.18181818
+turbine locations	2	0.18181818
+turbine model	2	0.18181818
+turbine performance	2	0.18181818
+turbine positions	2	0.18181818
+turbine power	3	0.27272727
+turbine radius	3	0.27272727
+turbine rotational	2	0.18181818
+turbines	6	0.54545455
+turbines experience	2	0.18181818
+turbines increase	2	0.18181818
+turbulence	8	0.72727273
+turbulence intensity	3	0.27272727
+turbulent	4	0.36363636
+turbulent kinetic	2	0.18181818
+turbulent kinetic energy	2	0.18181818
+turn	4	0.36363636
+twice	2	0.18181818
+two	11	1.00000000
+two beaches	2	0.18181818
+two cases	3	0.27272727
+two cross	2	0.18181818
+two different	4	0.36363636
+two dimensional	6	0.54545455
+two dimensional vortex	3	0.27272727
+two independent	2	0.18181818
+two main	2	0.18181818
+two middle	2	0.18181818
+two other	2	0.18181818
+two parts	2	0.18181818
+two steps	3	0.27272727
+two thirds	2	0.18181818
+two turbines	3	0.27272727
+two wind	2	0.18181818
+type	5	0.45454545
+types	3	0.27272727
+typical	7	0.63636364
+typically	7	0.63636364
+typically small	2	0.18181818
+typically small compared	2	0.18181818
+unable	2	0.18181818
+uncertainties	2	0.18181818
+uncertainty	5	0.45454545
+under	6	0.54545455
+underestimate	3	0.27272727
+underestimated	2	0.18181818
+undergoing	3	0.27272727
+underlying	4	0.36363636
+understanding	4	0.36363636
+understood	2	0.18181818
+undertaken	2	0.18181818
+uniform	5	0.45454545
+uniform steady	2	0.18181818
+uniformly	2	0.18181818
+unit	3	0.27272727
+units	4	0.36363636
+unity	2	0.18181818
+unity power	2	0.18181818
+unity power factor	2	0.18181818
+university	8	0.72727273
+university within	2	0.18181818
+unknown	3	0.27272727
+unless	2	0.18181818
+unlike	3	0.27272727
+unmodified	2	0.18181818
+unobstructed	2	0.18181818
+unstable	3	0.27272727
+unsteadiness	2	0.18181818
+unsteady	7	0.63636364
+unsteady flow	2	0.18181818
+unstructured	2	0.18181818
+until	8	0.72727273
+updated	4	0.36363636
+upon	2	0.18181818
+upper	7	0.63636364
+upper limit	3	0.27272727
+uppsala	3	0.27272727
+uppsala university	3	0.27272727
+uppsala university within	2	0.18181818
+uprush	2	0.18181818
+upstream	5	0.45454545
+upward	3	0.27272727
+upwards	4	0.36363636
+upwind	4	0.36363636
+urban	2	0.18181818
+urban areas	2	0.18181818
+use	9	0.81818182
+used	11	1.00000000
+used here	4	0.36363636
+useful	4	0.36363636
+user	2	0.18181818
+uses	7	0.63636364
+using	11	1.00000000
+using eqs	2	0.18181818
+using finite	2	0.18181818
+using point	2	0.18181818
+using point vortices	2	0.18181818
+using two	2	0.18181818
+usually	3	0.27272727
+utility	2	0.18181818
+valid	4	0.36363636
+validate	2	0.18181818
+validated	3	0.27272727
+validation	4	0.36363636
+validity	2	0.18181818
+value	10	0.90909091
+values	11	1.00000000
+values below	2	0.18181818
+values close	2	0.18181818
+variability	5	0.45454545
+variable	8	0.72727273
+variables	5	0.45454545
+variation	6	0.54545455
+variations	4	0.36363636
+varies	5	0.45454545
+varies linearly	2	0.18181818
+varies linearly between	2	0.18181818
+various	3	0.27272727
+vary	6	0.54545455
+varying	7	0.63636364
+varying wind	2	0.18181818
+vawt	2	0.18181818
+vector	5	0.45454545
+vector product	2	0.18181818
+vectors	2	0.18181818
+velocities	9	0.81818182
+velocities between	2	0.18181818
+velocities while	2	0.18181818
+velocity	11	1.00000000
+velocity component	2	0.18181818
+velocity components	4	0.36363636
+velocity contribution	2	0.18181818
+velocity decreases	2	0.18181818
+velocity equation	2	0.18181818
+velocity field	2	0.18181818
+velocity gradients	3	0.27272727
+velocity time	2	0.18181818
+velocity time series	2	0.18181818
+velocity using	2	0.18181818
+velocity vector	2	0.18181818
+velocity while	2	0.18181818
+vennell	2	0.18181818
+verified	2	0.18181818
+version	5	0.45454545
+versus	2	0.18181818
+vertical	9	0.81818182
+vertical axis	3	0.27272727
+vertical axis case	2	0.18181818
+vertical axis turbine	3	0.27272727
+vertical axis turbines	2	0.18181818
+vertical axis wind	2	0.18181818
+vertical component	2	0.18181818
+vertical profiles	2	0.18181818
+vertical velocity	2	0.18181818
+vertical wind	4	0.36363636
+vertical wind speed	2	0.18181818
+vertically	3	0.27272727
+very	11	1.00000000
+very close	2	0.18181818
+very different	2	0.18181818
+very high	3	0.27272727
+very large	3	0.27272727
+very low	3	0.27272727
+very similar	3	0.27272727
+very simplified	2	0.18181818
+very small	3	0.27272727
+very well	2	0.18181818
+via	5	0.45454545
+viability	2	0.18181818
+viable	2	0.18181818
+vicinity	2	0.18181818
+video	2	0.18181818
+view	5	0.45454545
+vinnova	3	0.27272727
+virtual	2	0.18181818
+viscosity	8	0.72727273
+viscous	2	0.18181818
+visible	4	0.36363636
+voltage	2	0.18181818
+voltage drop	2	0.18181818
+volume	6	0.54545455
+volumes	3	0.27272727
+von	2	0.18181818
+von karman	2	0.18181818
+vortex	6	0.54545455
+vortex method	3	0.27272727
+vortex model	3	0.27272727
+vortex model coupled	2	0.18181818
+vortex model gives	2	0.18181818
+vortex positions	2	0.18181818
+vortices	5	0.45454545
+vorticity	4	0.36363636
+vorticity field	2	0.18181818
+vorticity formulation	2	0.18181818
+wake	8	0.72727273
+wake behind	2	0.18181818
+wake effects	2	0.18181818
+wake model	2	0.18181818
+wake regions	2	0.18181818
+wakes	4	0.36363636
+wall	7	0.63636364
+walls	4	0.36363636
+water	6	0.54545455
+water depth	4	0.36363636
+water depths	4	0.36363636
+water equations	3	0.27272727
+water level	3	0.27272727
+water reservoir	2	0.18181818
+waters	2	0.18181818
+wave	3	0.27272727
+wave breaking	2	0.18181818
+wave flume	2	0.18181818
+waves	2	0.18181818
+way	8	0.72727273
+ways	2	0.18181818
+weak	3	0.27272727
+weakly	2	0.18181818
+weather	2	0.18181818
+weighted	4	0.36363636
+weighting	2	0.18181818
+well	11	1.00000000
+well including	2	0.18181818
+whereas	5	0.45454545
+whereby	2	0.18181818
+whether	5	0.45454545
+while	10	0.90909091
+while still	2	0.18181818
+whole	7	0.63636364
+whole swash	2	0.18181818
+whole swash cycle	2	0.18181818
+whose	4	0.36363636
+why	4	0.36363636
+wide	5	0.45454545
+widely	2	0.18181818
+wider	5	0.45454545
+width	6	0.54545455
+wind	8	0.72727273
+wind angle	3	0.27272727
+wind conditions	3	0.27272727
+wind data	2	0.18181818
+wind direction	4	0.36363636
+wind directions	4	0.36363636
+wind farm	3	0.27272727
+wind farms	3	0.27272727
+wind field	2	0.18181818
+wind flow	2	0.18181818
+wind power	2	0.18181818
+wind profile	2	0.18181818
+wind speed	5	0.45454545
+wind speed causes	2	0.18181818
+wind speed changes	2	0.18181818
+wind speed data	2	0.18181818
+wind speed measurements	3	0.27272727
+wind speed over	2	0.18181818
+wind speeds	5	0.45454545
+wind speeds measured	2	0.18181818
+wind tunnel	3	0.27272727
+wind turbine	4	0.36363636
+wind turbines	6	0.54545455
+windage	2	0.18181818
+wing	3	0.27272727
+wing theory	3	0.27272727
+wish	2	0.18181818
+within	10	0.90909091
+within each	2	0.18181818
+without	7	0.63636364
+without any	2	0.18181818
+without knowledge	2	0.18181818
+wood	2	0.18181818
+work	11	1.00000000
+work well	2	0.18181818
+works	4	0.36363636
+world	2	0.18181818
+worst	2	0.18181818
+written	4	0.36363636
+www	2	0.18181818
+yaw	2	0.18181818
+yet	3	0.27272727
+yield	3	0.27272727
+yielded	2	0.18181818
+yielding	2	0.18181818
+yields	4	0.36363636
+zero	9	0.81818182
+zero horizontal	2	0.18181818
+zero velocity	2	0.18181818
+zone	3	0.27272727
+zones	2	0.18181818

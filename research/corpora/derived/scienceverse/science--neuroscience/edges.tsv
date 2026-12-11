@@ -1,0 +1,3647 @@
+left	right	document_frequency	balanced_rate	context_ppmi
+aberrant	reward	2	0.00240674	4.68935148
+abuse	risk	2	0.00240674	6.21540778
+accumbens	nucleus	2	0.00240674	8.51799287
+accuracy	empathic	3	0.00361011	6.90855496
+accuracy	neural	2	0.00240674	1.93961009
+acoustic	neural	2	0.00240674	2.85590082
+acquisition	fear	2	0.00240674	6.85976479
+across	brain	6	0.00722022	1.98311451
+across	connectivity	3	0.00361011	1.46613725
+across	distributed	2	0.00240674	5.40447756
+across	emotion	3	0.00361011	2.44264684
+across	junction	2	0.00240674	4.36302369
+across	lifespan	2	0.00240674	5.80994267
+across	predicts	2	0.00240674	2.80178788
+across	representations	2	0.00240674	4.30586527
+across	social	4	0.00481348	0.85323572
+across	temporoparietal	2	0.00240674	4.48818683
+across	temporoparietal junction	2	0.00240674	4.89365194
+action	connectivity	2	0.00240674	1.20377298
+action	control	2	0.00240674	2.96989002
+action	during	3	0.00361011	1.65802826
+action	hyperscanning	2	0.00240674	3.93814049
+action	joint	5	0.00601685	5.69067925
+action	motor	3	0.00361011	4.85443123
+action	neural	3	0.00361011	0.69641657
+action	observation	2	0.00240674	5.14211330
+action	prediction	2	0.00240674	4.24829542
+action	simulation	2	0.00240674	6.64619069
+action observation	during	2	0.00240674	3.12436533
+action observation	motor	2	0.00240674	6.32076829
+actions	joint	2	0.00240674	5.95304351
+actions	neural	2	0.00240674	1.46960646
+actions	processing	2	0.00240674	2.33590796
+actions	trait	2	0.00240674	4.62617257
+activation	analytic	2	0.00240674	5.49148894
+activation	anxiety	2	0.00240674	2.61229048
+activation	brain	2	0.00240674	0.78919204
+activation	connectivity	3	0.00361011	1.37082707
+activation	cortex	2	0.00240674	1.57946593
+activation	depression	2	0.00240674	3.43736521
+activation	during	4	0.00481348	1.70729931
+activation	emotional	2	0.00240674	1.67158122
+activation	enhanced	2	0.00240674	4.21055509
+activation	faces	2	0.00240674	2.95779213
+activation	increased	2	0.00240674	3.92287302
+activation	left	2	0.00240674	5.71463249
+activation	meta	2	0.00240674	2.71890022
+activation	meta analytic	2	0.00240674	6.40777967
+activation	stress	2	0.00240674	3.69972947
+activation during	brain	2	0.00240674	2.89940524
+activation during	predicts	2	0.00240674	4.81669090
+activity	amygdala	2	0.00240674	1.43355692
+activity	associated	3	0.00361011	0.91197850
+activity	between	2	0.00240674	0.95013027
+activity	brain	17	0.02045728	1.56595336
+activity	connectivity	2	0.00240674	0.00000000
+activity	control	3	0.00361011	1.77363926
+activity	correlates	2	0.00240674	0.56147228
+activity	cortex	3	0.00361011	0.62162620
+activity	cue	2	0.00240674	3.65818047
+activity	default	2	0.00240674	1.36817416
+activity	default mode	2	0.00240674	2.24111445
+activity	default mode network	2	0.00240674	2.69309957
+activity	dissociable	2	0.00240674	3.79171186
+activity	during	8	0.00962696	1.03714164
+activity	effects	2	0.00240674	1.30680521
+activity	emotional	3	0.00361011	0.71374149
+activity	frontal	2	0.00240674	2.96503329
+activity	mode	2	0.00240674	1.93095952
+activity	mode network	2	0.00240674	2.24111445
+activity	negative	2	0.00240674	1.33090276
+activity	network	2	0.00240674	0.41950202
+activity	neural	7	0.00842359	0.00000000
+activity	patterns	3	0.00361011	2.74188974
+activity	predicts	3	0.00361011	1.74863796
+activity	prefrontal	4	0.00481348	1.33090276
+activity	prefrontal cortex	3	0.00361011	1.46095589
+activity	processing	2	0.00240674	0.00000000
+activity	reappraisal	2	0.00240674	2.74188974
+activity	related	3	0.00361011	1.17327382
+activity	related brain	3	0.00361011	4.35132765
+activity	response	2	0.00240674	1.66008456
+activity	resting	2	0.00240674	1.19432723
+activity	reward	3	0.00361011	0.92815136
+activity	role	2	0.00240674	1.09323111
+activity	self	3	0.00361011	0.57474261
+activity	self control	2	0.00240674	3.65818047
+activity	social	2	0.00240674	0.00000000
+activity	spontaneous	2	0.00240674	3.43503692
+activity	stimulation	2	0.00240674	1.06479317
+activity	temporal	2	0.00240674	2.96503329
+activity	theta	2	0.00240674	2.60212779
+activity	training	2	0.00240674	2.47952547
+activity	ventromedial	2	0.00240674	2.21126148
+activity	ventromedial prefrontal	2	0.00240674	2.90440866
+activity	ventromedial prefrontal cortex	2	0.00240674	3.54039743
+activity during	brain	2	0.00240674	2.89940524
+activity during	self	2	0.00240674	3.64279555
+acts	reduces	2	0.00240674	7.26522990
+adaptive	adolescence	2	0.00240674	5.18578836
+adaptive	predicts	2	0.00240674	4.81669090
+addiction	social	2	0.00240674	2.86813874
+adolescence	adulthood	2	0.00240674	5.87893554
+adolescence	associated	2	0.00240674	1.34097411
+adolescence	associations	2	0.00240674	4.00713337
+adolescence	behavior	4	0.00481348	2.73263041
+adolescence	brain	3	0.00361011	0.66581302
+adolescence	childhood	3	0.00361011	3.19335820
+adolescence	connectivity	2	0.00240674	0.43651783
+adolescence	correlates	4	0.00481348	2.08908017
+adolescence	development	2	0.00240674	5.18578836
+adolescence	early	2	0.00240674	2.62083900
+adolescence	late	2	0.00240674	3.86403252
+adolescence	longitudinal	2	0.00240674	4.00713337
+adolescence	neural	8	0.00962696	0.90999067
+adolescence	neural correlates	4	0.00481348	2.97477046
+adolescence	responses	2	0.00240674	1.22974847
+adolescence	risk	2	0.00240674	2.88320327
+adolescence	self	2	0.00240674	1.00373822
+adolescence	social	2	0.00240674	0.00000000
+adolescence	study	2	0.00240674	1.06675119
+adolescence	well	2	0.00240674	3.04572220
+adolescent	affective	2	0.00240674	2.55569970
+adolescent	child	2	0.00240674	4.50160985
+adolescent	connectivity	2	0.00240674	0.85095161
+adolescent	feedback	2	0.00240674	3.34893034
+adolescent	girls	3	0.00361011	5.44607146
+adolescent	mother	2	0.00240674	4.68393141
+adolescent	networks	3	0.00361011	3.11531549
+adolescent	neural	6	0.00722022	1.03674238
+adolescent	neural responses	2	0.00240674	3.13636890
+adolescent	quality	2	0.00240674	6.29336932
+adolescent	responses	4	0.00481348	2.33732943
+adolescent	social	5	0.00601685	0.86665874
+adolescent	social feedback	2	0.00240674	4.21392778
+adolescent girls	social	3	0.00361011	2.86813874
+adolescents	among	2	0.00240674	2.85156618
+adolescents	anxiety	2	0.00240674	1.88929034
+adolescents	attachment	2	0.00240674	3.43348773
+adolescents	behavioral	3	0.00361011	2.19842434
+adolescents	brain	2	0.00240674	0.06619190
+adolescents	children	4	0.00481348	3.19987288
+adolescents	circuitry	2	0.00240674	3.98003144
+adolescents	depression	3	0.00361011	3.11983017
+adolescents	differences	2	0.00240674	2.07386161
+adolescents	diverse	2	0.00240674	4.99163235
+adolescents	during	2	0.00240674	0.29115198
+adolescents	emotional	2	0.00240674	0.94858108
+adolescents	implicit	2	0.00240674	4.29848517
+adolescents	longitudinal	2	0.00240674	3.81297735
+adolescents	moderates	2	0.00240674	4.99163235
+adolescents	networks	3	0.00361011	2.50672570
+adolescents	neural	10	0.01203369	0.93897821
+adolescents	predict	2	0.00240674	3.73886938
+adolescents	response	2	0.00240674	2.30038926
+adolescents	responses	2	0.00240674	1.03559246
+adolescents	risk	2	0.00240674	2.68904725
+adolescents	sensitivity	2	0.00240674	2.76700880
+adolescents	social	7	0.00842359	0.59454118
+adolescents	study	2	0.00240674	0.87259517
+adolescents	threat	2	0.00240674	2.23479198
+adolescents neural	responses	2	0.00240674	4.56195298
+adult	brain	3	0.00361011	3.08172680
+adult	emotion	2	0.00240674	3.82894120
+adults	among	2	0.00240674	2.88141915
+adults	brain	2	0.00240674	0.09604486
+adults	cognitive	2	0.00240674	1.72564844
+adults	connectivity	2	0.00240674	0.27221478
+adults	correlates	2	0.00240674	1.23162994
+adults	decision	2	0.00240674	2.24889659
+adults	decision making	2	0.00240674	2.47595404
+adults	emerging	2	0.00240674	4.61602020
+adults	functional connectivity	2	0.00240674	2.26464494
+adults	healthy	5	0.00601685	3.85833450
+adults	healthy older	2	0.00240674	5.71463249
+adults	making	2	0.00240674	2.15928443
+adults	measures	2	0.00240674	4.21055509
+adults	memory	2	0.00240674	1.95343237
+adults	network	2	0.00240674	1.08965968
+adults	neural	6	0.00722022	0.45800555
+adults	non	2	0.00240674	2.77019351
+adults	older	9	0.01083032	5.07864372
+adults	processing	2	0.00240674	0.22569476
+adults	related	2	0.00240674	1.43796637
+adults	self	2	0.00240674	0.83943517
+adults	training	2	0.00240674	3.14968313
+adults	young	8	0.00962696	4.70303158
+affect	bias	2	0.00240674	2.51410580
+affect	connectivity	3	0.00361011	1.28381569
+affect	cortex	2	0.00240674	1.49245456
+affect	during	3	0.00361011	1.33260586
+affect	effects	2	0.00240674	2.58309868
+affect	induced	3	0.00361011	4.42364831
+affect	negative	2	0.00240674	2.60719623
+affect	network	2	0.00240674	1.69579548
+affect	network connectivity	2	0.00240674	3.87842126
+affect	neural	2	0.00240674	0.00000000
+affect	positive	2	0.00240674	4.30586527
+affect	prefrontal	3	0.00361011	2.31951416
+affect	prefrontal cortex	2	0.00240674	2.33178425
+affect	processing	2	0.00240674	0.83183057
+affect	social	2	0.00240674	0.00000000
+affect	stimulation	2	0.00240674	2.34108664
+affective	associated	4	0.00481348	1.62865618
+affective	brain	2	0.00240674	0.00000000
+affective	cognitive	4	0.00481348	2.17763357
+affective	correlates	2	0.00240674	0.99046788
+affective	cortex	2	0.00240674	0.64515670
+affective	differences	2	0.00240674	1.86255252
+affective	during	3	0.00361011	0.48530800
+affective	early	2	0.00240674	2.21537390
+affective	emotion	2	0.00240674	1.00756232
+affective	emotional	2	0.00240674	0.73727199
+affective	fmri	2	0.00240674	1.16940534
+affective	human	2	0.00240674	2.27479732
+affective	images	2	0.00240674	4.78032325
+affective	increased	2	0.00240674	2.98856378
+affective	mind	2	0.00240674	2.29541660
+affective	neural	6	0.00722022	0.21684349
+affective	neuroscience	3	0.00361011	2.96116481
+affective	pain	2	0.00240674	1.56144743
+affective	perspective	2	0.00240674	3.22217864
+affective	predicts	2	0.00240674	1.77216846
+affective	prefrontal	3	0.00361011	1.47221629
+affective	processing	5	0.00601685	0.90082344
+affective	reactivity	2	0.00240674	2.45304555
+affective	responses	2	0.00240674	0.82428336
+affective	social	9	0.01083032	0.63454652
+affective	task	2	0.00240674	3.27624586
+affective	temporal	2	0.00240674	3.39402889
+affective	theory	2	0.00240674	2.58309868
+affective	touch	3	0.00361011	2.96116481
+affective	viewing	2	0.00240674	4.22070747
+affective images	associated	2	0.00240674	3.98003144
+affective images	reactivity	2	0.00240674	5.49756799
+affective neuroscience	social	3	0.00361011	2.86813874
+affects	face	3	0.00361011	4.32960155
+affects	language	2	0.00240674	5.56048181
+affects	processing	2	0.00240674	2.46943936
+affirmation	self	2	0.00240674	4.33594273
+africa	south	2	0.00240674	9.21114005
+after	brain	2	0.00240674	1.64664227
+after	injury	2	0.00240674	7.26522990
+after	moral	2	0.00240674	4.78032325
+after	network	2	0.00240674	2.64025709
+after	neural	2	0.00240674	0.90999067
+after	recall	2	0.00240674	6.57208272
+after	responses	2	0.00240674	2.61604283
+against	bias	2	0.00240674	4.01818320
+against	evaluative	2	0.00240674	6.43855133
+against	evaluative bias	2	0.00240674	7.13169851
+against	neural	2	0.00240674	1.46960646
+age	differences	3	0.00361011	4.50160985
+age	related	4	0.00481348	4.12354372
+age	related differences	2	0.00240674	7.70706266
+age related	differences	2	0.00240674	5.60022214
+aggression	associated	2	0.00240674	3.98003144
+aggression	neural	2	0.00240674	2.16275364
+ale	meta	2	0.00240674	5.52226060
+alpha	band	2	0.00240674	6.85976479
+alpha	eeg	3	0.00361011	5.18578836
+alpha	suppression	2	0.00240674	6.34893917
+alpha band	eeg	2	0.00240674	5.33993904
+alpha band	suppression	2	0.00240674	6.90855496
+altered	connectivity	3	0.00361011	3.25789672
+altered	social	2	0.00240674	1.95184801
+among	brain	4	0.00481348	1.45248626
+among	cognitive	2	0.00240674	2.38894266
+among	connectivity	3	0.00361011	1.34097411
+among	executive	2	0.00240674	5.27931442
+among	functional	2	0.00240674	1.90058989
+among	functional connectivity	2	0.00240674	2.92793916
+among	negative	2	0.00240674	2.66435464
+among	network	2	0.00240674	1.75295389
+among	neural	2	0.00240674	0.02268748
+among	self	2	0.00240674	1.50272938
+among	social	3	0.00361011	0.44039050
+among	threat	2	0.00240674	2.92793916
+among	women	2	0.00240674	5.27931442
+among adolescents	neural	2	0.00240674	2.85590082
+amplitude	brain	2	0.00240674	3.59255242
+amygdala	anxiety	2	0.00240674	1.80473295
+amygdala	area	2	0.00240674	3.89547405
+amygdala	associated	4	0.00481348	1.75540788
+amygdala	bnst	2	0.00240674	4.90707496
+amygdala	childhood	2	0.00240674	2.50917969
+amygdala	connectivity	9	0.01083032	1.66188183
+amygdala	connectivity during	2	0.00240674	2.46472792
+amygdala	cortex	3	0.00361011	1.17737351
+amygdala	cortex connectivity	2	0.00240674	4.90707496
+amygdala	disorder	2	0.00240674	2.44322172
+amygdala	during	3	0.00361011	0.61205970
+amygdala	early	2	0.00240674	2.34212560
+amygdala	emotion	3	0.00361011	1.53977913
+amygdala	emotional	2	0.00240674	0.86402369
+amygdala	face	2	0.00240674	1.56598150
+amygdala	face area	2	0.00240674	4.50160985
+amygdala	functional	3	0.00361011	1.52835043
+amygdala	functional connectivity	2	0.00240674	2.15023459
+amygdala	fusiform	2	0.00240674	3.80846267
+amygdala	fusiform face	2	0.00240674	4.50160985
+amygdala	fusiform face area	2	0.00240674	4.90707496
+amygdala	greater	2	0.00240674	3.52078060
+amygdala	neural	2	0.00240674	0.00000000
+amygdala	oxytocin	2	0.00240674	2.82763342
+amygdala	prefrontal	2	0.00240674	1.19350289
+amygdala	prefrontal cortex	2	0.00240674	1.61123809
+amygdala	processing	2	0.00240674	0.11128441
+amygdala	response	2	0.00240674	2.21583188
+amygdala	threat	3	0.00361011	2.55569970
+amygdala response	emotion	2	0.00240674	4.74523193
+analyses	neural	2	0.00240674	2.85590082
+analysis	based	3	0.00361011	1.52398345
+analysis	based meta	3	0.00361011	4.57641106
+analysis	brain	2	0.00240674	0.00000000
+analysis	connectivity	3	0.00361011	0.23260564
+analysis	coordinate	3	0.00361011	3.37243826
+analysis	coordinate based	3	0.00361011	3.97027526
+analysis	coordinate based meta	3	0.00361011	4.75873262
+analysis	data	2	0.00240674	4.17094596
+analysis	emotion	2	0.00240674	0.80365013
+analysis	emotional	2	0.00240674	0.53335980
+analysis	empathy	2	0.00240674	1.90226241
+analysis	fmri	6	0.00722022	2.06410544
+analysis	fmri studies	3	0.00361011	3.66012033
+analysis	food	2	0.00240674	2.56150804
+analysis	graph	3	0.00361011	5.26955824
+analysis	meta	15	0.01805054	3.59558181
+analysis	network	2	0.00240674	0.64458543
+analysis	neuroimaging	3	0.00361011	3.42373155
+analysis	neuroimaging studies	2	0.00240674	4.17094596
+analysis	non	2	0.00240674	2.32511927
+analysis	pain	3	0.00361011	1.76300035
+analysis	pain empathy	2	0.00240674	3.88326388
+analysis	pattern	2	0.00240674	3.56481015
+analysis	processing	5	0.00601685	0.69691125
+analysis	representational	2	0.00240674	4.57641106
+analysis	resting	2	0.00240674	1.41941064
+analysis	resting state	2	0.00240674	2.24913336
+analysis	review	2	0.00240674	2.78465159
+analysis	self	2	0.00240674	0.39436092
+analysis	social	8	0.00962696	0.31285129
+analysis	state	2	0.00240674	1.58067879
+analysis	studies	5	0.00601685	3.47779878
+analytic	meta	3	0.00361011	5.01143497
+anterior	attention	2	0.00240674	4.12973569
+anterior	cingulate	5	0.00601685	5.48785917
+anterior	cingulate cortex	3	0.00361011	5.46951003
+anterior	cortex	6	0.00722022	3.03909157
+anterior	prefrontal	2	0.00240674	2.36207377
+anterior	prefrontal cortex	2	0.00240674	2.77980897
+anterior	role	3	0.00361011	3.22301441
+anterior cingulate	cortex	3	0.00361011	4.38282631
+anticipation	during	2	0.00240674	3.81751251
+anxiety	associated	2	0.00240674	0.87768943
+anxiety	attention	2	0.00240674	2.77659353
+anxiety	between	2	0.00240674	1.32130630
+anxiety	bias	2	0.00240674	1.60898837
+anxiety	brain	3	0.00361011	0.20252834
+anxiety	connectivity	2	0.00240674	0.00000000
+anxiety	default mode	2	0.00240674	2.61229048
+anxiety	default mode network	2	0.00240674	3.06427561
+anxiety	disorder	3	0.00361011	2.66411555
+anxiety	during	5	0.00601685	0.93831405
+anxiety	evidence	3	0.00361011	1.34377916
+anxiety	expectancy	2	0.00240674	5.41565086
+anxiety	fear	2	0.00240674	3.06427561
+anxiety	fmri	2	0.00240674	1.11158577
+anxiety	impact	2	0.00240674	3.27558470
+anxiety	induced	3	0.00361011	3.51853088
+anxiety	memory	2	0.00240674	1.65445075
+anxiety	mode	2	0.00240674	2.30213555
+anxiety	mode network	2	0.00240674	2.61229048
+anxiety	network	3	0.00361011	1.19614316
+anxiety	neural	3	0.00361011	0.00000000
+anxiety	processing	4	0.00481348	0.61986032
+anxiety	related	2	0.00240674	1.13898474
+anxiety	responses	2	0.00240674	0.76646379
+anxiety	shock	2	0.00240674	3.80621295
+anxiety	social	6	0.00722022	0.17126184
+anxiety	subjective	2	0.00240674	3.40074784
+anxiety	symptoms	2	0.00240674	2.19677504
+anxiety	threat	3	0.00361011	2.37112843
+anxiety	threats	2	0.00240674	4.72250368
+anxiety	trait	5	0.00601685	3.13326848
+anxiety	youth	2	0.00240674	3.27558470
+anxiety disorder	social	2	0.00240674	2.86813874
+approach	avoidance	3	0.00361011	6.21540778
+approach	based	2	0.00240674	2.57519350
+approach	brain	3	0.00361011	1.51311088
+approach	conflict	2	0.00240674	4.52900883
+approach	midfrontal theta	2	0.00240674	6.03308622
+approach	network	2	0.00240674	2.10126059
+approach	neural	2	0.00240674	0.37099417
+approach	processing	2	0.00240674	1.23729568
+approach	reward	2	0.00240674	2.20444483
+approach	synchrony	2	0.00240674	3.46813686
+approach	theta	2	0.00240674	4.28388637
+approach avoidance	reward	2	0.00240674	4.68935148
+area	connectivity	2	0.00240674	2.06397425
+area	face	3	0.00361011	3.87761643
+area	fusiform	2	0.00240674	5.71463249
+area	fusiform face	2	0.00240674	6.40777967
+arousal	emotional	2	0.00240674	4.47494160
+artificial	neural	2	0.00240674	2.85590082
+associated	behavior	2	0.00240674	0.83372630
+associated	biases	2	0.00240674	3.98003144
+associated	brain	3	0.00361011	0.00000000
+associated	brain activity	2	0.00240674	2.32180336
+associated	cognitive	2	0.00240674	0.68419457
+associated	connectivity	9	0.01083032	0.73483830
+associated	control	3	0.00361011	1.40234305
+associated	correlates	2	0.00240674	0.19017606
+associated	cortex	2	0.00240674	0.00000000
+associated	default	2	0.00240674	0.99687794
+associated	default network	2	0.00240674	4.67317862
+associated	differences	2	0.00240674	1.06226070
+associated	during	2	0.00240674	0.00000000
+associated	early	2	0.00240674	1.41508208
+associated	eeg	2	0.00240674	1.49512479
+associated	emotional	4	0.00481348	0.63012735
+associated	emotional intelligence	2	0.00240674	4.67317862
+associated	empathy	2	0.00240674	1.30588279
+associated	enhanced	2	0.00240674	2.47595404
+associated	exclusion	2	0.00240674	1.81097773
+associated	greater	4	0.00481348	3.28688425
+associated	increased	3	0.00361011	2.59373707
+associated	individual	2	0.00240674	1.14681809
+associated	individual differences	2	0.00240674	2.07048893
+associated	intelligence	2	0.00240674	3.42041565
+associated	lateral	2	0.00240674	2.96843052
+associated	mechanisms	2	0.00240674	1.60512568
+associated	memory	3	0.00361011	1.31744361
+associated	mental	2	0.00240674	2.65827560
+associated	more	2	0.00240674	3.98003144
+associated	network	4	0.00481348	0.74135298
+associated	neural	11	0.01323706	0.02268748
+associated	neural correlates	2	0.00240674	1.07586636
+associated	neural reactivity	2	0.00240674	4.67317862
+associated	neural response	3	0.00361011	3.57456633
+associated	orbitofrontal	2	0.00240674	2.53311245
+associated	orbitofrontal cortex	2	0.00240674	3.06374070
+associated	pain	3	0.00361011	1.16662072
+associated	perspective	3	0.00361011	2.82735193
+associated	processing	2	0.00240674	0.00000000
+associated	reactivity	4	0.00481348	2.34590091
+associated	reduced	3	0.00361011	3.20684155
+associated	related	2	0.00240674	0.39651250
+associated	response	4	0.00481348	1.98193553
+associated	resting	4	0.00481348	1.51617819
+associated	resting eeg	2	0.00240674	3.06374070
+associated	resting state	2	0.00240674	1.65275373
+associated	reward	3	0.00361011	0.55685515
+associated	right	2	0.00240674	1.23919141
+associated	self	2	0.00240674	0.00000000
+associated	social	8	0.00962696	0.00000000
+associated	state	3	0.00361011	1.38976427
+associated	structural	2	0.00240674	2.42188682
+associated	theta	2	0.00240674	2.23083158
+associated	theta resting	2	0.00240674	3.57456633
+associated	theta resting eeg	2	0.00240674	3.28688425
+associated	tpj	2	0.00240674	2.23083158
+associated	trait	2	0.00240674	1.47450550
+associated	trait emotional	2	0.00240674	4.67317862
+associated	vicarious	2	0.00240674	2.18827197
+associated	working	2	0.00240674	2.42188682
+associated	working memory	2	0.00240674	3.06374070
+association	between	5	0.00601685	3.59073919
+association	correlates	2	0.00240674	2.28579046
+association	emotional	2	0.00240674	2.03259457
+association	mediates	2	0.00240674	4.89699084
+association	neural	2	0.00240674	0.41355379
+association	neural correlates	2	0.00240674	3.17148076
+association	related	2	0.00240674	2.49212690
+association	self	2	0.00240674	1.89359569
+association	symptoms	2	0.00240674	3.54991719
+association	trait	2	0.00240674	3.57011990
+association between	mediates	2	0.00240674	6.24072559
+association between	symptoms	2	0.00240674	4.89365194
+association between	trait	2	0.00240674	4.91385465
+associations	internalizing	2	0.00240674	6.42304714
+associations	internalizing symptoms	2	0.00240674	7.33933788
+associations	neural	2	0.00240674	0.98409865
+associations	regulation	2	0.00240674	3.57813776
+associations	symptoms	3	0.00361011	4.52592716
+associative	fear	2	0.00240674	6.85976479
+attachment	brain	2	0.00240674	1.34126062
+attachment	child	2	0.00240674	5.16808878
+attachment	mentalizing	2	0.00240674	4.76262368
+attachment	neural	5	0.00601685	1.52089976
+attachment	neural representation	2	0.00240674	6.95984825
+attachment	representation	2	0.00240674	6.04355752
+attachment	response	2	0.00240674	3.57545799
+attention	bias	3	0.00361011	3.17088534
+attention	connectivity	2	0.00240674	1.12966501
+attention	during	2	0.00240674	1.17845518
+attention	early	2	0.00240674	3.31398618
+attention	eeg	2	0.00240674	3.39402889
+attention	evidence	3	0.00361011	2.50021102
+attention	focused	2	0.00240674	5.47347043
+attention	modulates	2	0.00240674	2.59240107
+attention	neural	2	0.00240674	0.21684349
+attention	social	4	0.00481348	0.92222859
+attentional	neural	3	0.00361011	2.00860296
+attentional	reward	2	0.00240674	3.43658851
+attentional	social	2	0.00240674	1.61537577
+autism	disorder	2	0.00240674	4.66784527
+autism	spectrum	2	0.00240674	6.57208272
+autism	spectrum disorder	2	0.00240674	7.82484569
+autism	study	2	0.00240674	3.01266134
+autism spectrum	disorder	2	0.00240674	6.05413963
+autistic	connectivity	2	0.00240674	1.62865618
+autistic	neural	2	0.00240674	0.71583466
+autistic	non	2	0.00240674	4.12663491
+autistic	non autistic	2	0.00240674	7.07107389
+autistic	schizotypal	2	0.00240674	6.37792671
+autistic	schizotypal traits	2	0.00240674	7.07107389
+autistic	social	3	0.00361011	1.13353768
+autistic	traits	2	0.00240674	4.87384931
+autonomic	neural	2	0.00240674	2.85590082
+aversion	inequity	2	0.00240674	9.21114005
+avoidance	conflict	2	0.00240674	6.09762474
+band	eeg	2	0.00240674	4.93447393
+band	suppression	2	0.00240674	6.50308985
+basal	cortico	2	0.00240674	6.90855496
+basal	ganglia	3	0.00361011	7.44755146
+basal ganglia	cortico	2	0.00240674	7.82484569
+based	brain	5	0.00601685	0.35780325
+based	classification	2	0.00240674	3.26834068
+based	cognitive	2	0.00240674	1.07111610
+based	connectivity	2	0.00240674	0.00000000
+based	connectome	4	0.00481348	3.61318116
+based	cooperation	3	0.00361011	2.60336437
+based	coordinate	3	0.00361011	3.16298016
+based	evidence	2	0.00240674	0.58276333
+based	facial	2	0.00240674	1.49056745
+based	facial expressions	2	0.00240674	3.26834068
+based	fmri	2	0.00240674	0.75603505
+based	fnirs	3	0.00361011	2.66220487
+based	group	4	0.00481348	2.80880835
+based	group membership	2	0.00240674	2.57519350
+based	hyperscanning	2	0.00240674	2.35204995
+based	individual	2	0.00240674	1.53373962
+based	individual preferences	2	0.00240674	2.98065860
+based	inter	2	0.00240674	2.66220487
+based	inter brain	2	0.00240674	3.18829797
+based	interaction	2	0.00240674	2.19789927
+based	mechanisms	2	0.00240674	1.99204721
+based	membership	2	0.00240674	2.49515079
+based	memory	2	0.00240674	1.29890003
+based	mental	2	0.00240674	3.04519713
+based	meta	3	0.00361011	1.77668580
+based	meta analysis	3	0.00361011	2.22688680
+based	models	2	0.00240674	2.61775311
+based	morphometry	3	0.00361011	4.21280229
+based	network	2	0.00240674	0.43512733
+based	neural	7	0.00842359	0.00000000
+based	neural mechanisms	2	0.00240674	2.49515079
+based	neural signatures	2	0.00240674	5.06010015
+based	predicting	4	0.00481348	3.11419000
+based	predicting individual	2	0.00240674	2.86287557
+based	predicting individual preferences	2	0.00240674	3.11419000
+based	preferences	2	0.00240674	2.70872489
+based	processing	2	0.00240674	0.00000000
+based	signatures	2	0.00240674	3.04519713
+based	social	6	0.00722022	0.00000000
+based	study	3	0.00361011	0.65338090
+based	surface	2	0.00240674	3.96148786
+based	synchrony	2	0.00240674	1.80200361
+based	task	2	0.00240674	2.86287557
+based	using	4	0.00481348	2.08968568
+based	using connectome	2	0.00240674	3.96148786
+based	value	3	0.00361011	2.57519350
+based	voxel	2	0.00240674	4.36695297
+based cooperation	group	2	0.00240674	6.26670107
+based meta	coordinate	3	0.00361011	6.21540778
+based meta analysis	coordinate	3	0.00361011	6.90855496
+based models	connectome	2	0.00240674	5.97246160
+based models	using	2	0.00240674	4.44896612
+based models	using connectome	2	0.00240674	7.01391547
+based morphometry	surface	2	0.00240674	8.11252776
+bases	neural	2	0.00240674	2.16275364
+bases	social	2	0.00240674	2.17499156
+basis	neural	5	0.00601685	2.51942859
+basis	self	2	0.00240674	3.08317976
+behavior	behavioral	2	0.00240674	1.47986744
+behavior	between	2	0.00240674	1.27734318
+behavior	brain	6	0.00722022	0.85171240
+behavior	childhood	2	0.00240674	2.28064529
+behavior	cooperative	2	0.00240674	4.67854056
+behavior	correlates	2	0.00240674	0.88868519
+behavior	cortex	2	0.00240674	0.54337400
+behavior	decision	2	0.00240674	1.90595184
+behavior	decision making	2	0.00240674	2.13300929
+behavior	distinct	2	0.00240674	2.73263041
+behavior	during	3	0.00361011	0.38352530
+behavior	dynamic	2	0.00240674	1.87518018
+behavior	eating	3	0.00361011	5.37168774
+behavior	evidence	3	0.00361011	1.29981603
+behavior	fmri	2	0.00240674	1.06762265
+behavior	functional	2	0.00240674	0.89435093
+behavior	making	2	0.00240674	1.81633968
+behavior	meta	2	0.00240674	1.68280829
+behavior	network	2	0.00240674	0.74671493
+behavior	neural	5	0.00601685	0.00000000
+behavior	neural processing	3	0.00361011	4.27307545
+behavior	predict	2	0.00240674	3.42577759
+behavior	prefrontal	2	0.00240674	0.96496849
+behavior	prefrontal cortex	2	0.00240674	1.38270369
+behavior	processing	4	0.00481348	0.57589719
+behavior	processing during	2	0.00240674	4.67854056
+behavior	prosocial	4	0.00481348	4.27307545
+behavior	relationship between	2	0.00240674	4.67854056
+behavior	review	2	0.00240674	2.88678109
+behavior	social	7	0.00842359	0.28144939
+behavior	stimulation	3	0.00361011	1.79747119
+behavior	study	2	0.00240674	0.55950338
+behavior	vicarious	2	0.00240674	2.88678109
+behavioral	between	2	0.00240674	1.22497519
+behavioral	brain	4	0.00481348	0.39387931
+behavioral	connectivity	2	0.00240674	0.00000000
+behavioral	correlates	2	0.00240674	0.83631720
+behavioral	differences	2	0.00240674	1.70840184
+behavioral	during	2	0.00240674	0.00000000
+behavioral	dynamics	2	0.00240674	2.04217502
+behavioral	erp	3	0.00361011	2.72905259
+behavioral	evaluation	2	0.00240674	2.96794450
+behavioral	evidence	7	0.00842359	2.09474591
+behavioral	exclusion	2	0.00240674	2.45711887
+behavioral	inhibition	2	0.00240674	3.93302539
+behavioral	monitoring	2	0.00240674	4.62617257
+behavioral	neural	12	0.01444043	0.75584000
+behavioral	neural evidence	3	0.00361011	4.80849413
+behavioral	pain	2	0.00240674	1.40729675
+behavioral	predict	2	0.00240674	3.37340960
+behavioral	processing	2	0.00240674	0.00000000
+behavioral	referential	2	0.00240674	3.70988184
+behavioral	referential processing	2	0.00240674	4.06655679
+behavioral	relationship	2	0.00240674	3.12209518
+behavioral	relationship between	2	0.00240674	4.62617257
+behavioral	responses	7	0.00842359	1.92289565
+behavioral	self	5	0.00601685	1.36041316
+behavioral	self referential	2	0.00240674	4.06655679
+behavioral	self referential processing	2	0.00240674	4.62617257
+behavioral	sex	2	0.00240674	3.12209518
+behavioral	sex differences	2	0.00240674	4.62617257
+behavioral	social	3	0.00361011	0.00000000
+behavioral	social exclusion	2	0.00240674	3.23987821
+behavioral	study	3	0.00361011	0.91260051
+behavioral	system	2	0.00240674	3.06802796
+behavioral responses	brain	2	0.00240674	3.59255242
+behaviour	brain	3	0.00361011	3.08172680
+behaviour	social	2	0.00240674	1.95184801
+behavioural	correlates	2	0.00240674	3.22406010
+behavioural	evidence	2	0.00240674	3.22972584
+behavioural	neural	3	0.00361011	1.75728854
+behavioural	neural correlates	2	0.00240674	4.10975039
+belief	processing	3	0.00361011	3.72220233
+between	brain	3	0.00361011	0.00000000
+between	connectivity	2	0.00240674	0.00000000
+between	depression	2	0.00240674	2.14638102
+between	depressive	3	0.00361011	2.55184613
+between	depressive symptoms	3	0.00361011	3.73050113
+between	differences	3	0.00361011	1.91134269
+between	during	2	0.00240674	0.00000000
+between	dynamic	2	0.00240674	1.62028793
+between	emotional	3	0.00361011	0.78606215
+between	empathy	2	0.00240674	1.74949966
+between	event	2	0.00240674	1.57583617
+between	event related	2	0.00240674	2.09637060
+between	functional	2	0.00240674	0.63945868
+between	functional brain	2	0.00240674	3.73050113
+between	gyrus	2	0.00240674	2.59106685
+between	individuals	2	0.00240674	2.40874529
+between	interaction	2	0.00240674	2.25459461
+between	link	3	0.00361011	4.60596987
+between	mediates	3	0.00361011	3.65045842
+between	memory	2	0.00240674	1.35559537
+between	network	2	0.00240674	0.49182268
+between	neural	5	0.00601685	0.00000000
+between	organization	2	0.00240674	3.50735758
+between	postpartum	2	0.00240674	3.73050113
+between	postpartum depressive	2	0.00240674	4.42364831
+between	postpartum depressive symptoms	2	0.00240674	5.11679549
+between	prefrontal	2	0.00240674	0.71007624
+between	recognition	3	0.00361011	2.84811195
+between	related	2	0.00240674	0.84012937
+between	relationship	6	0.00722022	4.01818320
+between	resting	3	0.00361011	1.67211300
+between	resting state	2	0.00240674	2.09637060
+between	self	2	0.00240674	0.24159817
+between	sex	2	0.00240674	2.91957091
+between	sex specific	2	0.00240674	5.11679549
+between	social	2	0.00240674	0.00000000
+between	specific	2	0.00240674	3.50735758
+between	state	2	0.00240674	1.42791604
+between	stress	3	0.00361011	2.81421040
+between	support	2	0.00240674	2.71890022
+between	symptoms	4	0.00481348	2.59106685
+between	trait	4	0.00481348	2.61126955
+between	trait anxiety	2	0.00240674	5.11679549
+between resting	emotional	2	0.00240674	3.78179442
+between resting	state	2	0.00240674	4.82911342
+between resting state	emotional	2	0.00240674	4.47494160
+bias	cognitive	3	0.00361011	1.82095862
+bias	computational	2	0.00240674	4.15171459
+bias	correlates	2	0.00240674	0.92147501
+bias	cortex	2	0.00240674	0.57616383
+bias	differences	2	0.00240674	1.79355965
+bias	disorder	2	0.00240674	2.24747714
+bias	during	3	0.00361011	0.41631512
+bias	emotion	3	0.00361011	1.34403455
+bias	evaluative	2	0.00240674	4.01818320
+bias	evidence	5	0.00601685	1.84343148
+bias	expression	2	0.00240674	3.53267539
+bias	face	3	0.00361011	1.77570203
+bias	facial	2	0.00240674	1.83494487
+bias	implicit	2	0.00240674	4.01818320
+bias	individual	2	0.00240674	1.87811704
+bias	individual differences	2	0.00240674	2.80178788
+bias	intergroup	2	0.00240674	4.30586527
+bias	modification	2	0.00240674	5.40447756
+bias	negativity	2	0.00240674	5.40447756
+bias	neural	6	0.00722022	0.14785062
+bias	neural correlates	2	0.00240674	1.80716530
+bias	neural evidence	2	0.00240674	4.48818683
+bias	other	2	0.00240674	3.05310231
+bias	prefrontal	2	0.00240674	0.99775832
+bias	prefrontal cortex	2	0.00240674	1.41549352
+bias	processing	3	0.00361011	0.32100494
+bias	race	2	0.00240674	3.53267539
+bias	self	3	0.00361011	0.93474535
+bias	social	6	0.00722022	0.16008854
+bias	social anxiety	2	0.00240674	3.15318576
+bias	social cognitive	2	0.00240674	3.38957454
+bias	stimulation	2	0.00240674	1.42479591
+bias against	evaluative	2	0.00240674	7.13169851
+bias against	neural	2	0.00240674	2.16275364
+biases	optimism	2	0.00240674	8.51799287
+blame	self	2	0.00240674	4.33594273
+blind	double	2	0.00240674	9.21114005
+blockade	opioid	2	0.00240674	6.72623340
+blockade	opioid receptor	2	0.00240674	8.11252776
+blockade	receptor	2	0.00240674	6.50308985
+bnst	greater	2	0.00240674	6.43855133
+body	cerebellar	2	0.00240674	6.07564584
+body	connectivity	2	0.00240674	1.32637531
+body	contribution	2	0.00240674	5.67018073
+body	cortex	3	0.00361011	2.34594439
+body	emotional	2	0.00240674	2.03259457
+body	face	2	0.00240674	2.73455238
+body	language	2	0.00240674	4.37089774
+body	neural	2	0.00240674	0.41355379
+body	perception	2	0.00240674	3.43658851
+body	prefrontal cortex	2	0.00240674	2.77980897
+body	processing	2	0.00240674	1.27985529
+borderline	disorder	2	0.00240674	4.95552734
+borderline	personality	2	0.00240674	7.01391547
+borderline	personality disorder	2	0.00240674	8.11252776
+borderline personality	disorder	2	0.00240674	6.05413963
+brain	changes	2	0.00240674	1.72075025
+brain	childhood	4	0.00481348	1.19465715
+brain	cognitive	4	0.00481348	0.29671556
+brain	competition	2	0.00240674	1.57764940
+brain	connectivity	13	0.01564380	0.02193689
+brain	connectivity among	2	0.00240674	2.49394013
+brain	connectivity during	5	0.00601685	1.37334894
+brain	connectivity during social	2	0.00240674	2.89940524
+brain	connectome	2	0.00240674	1.45248626
+brain	control	2	0.00240674	0.00000000
+brain	cooperation	3	0.00361011	1.13581665
+brain	cooperative	2	0.00240674	2.89940524
+brain	cooperative behavior	2	0.00240674	3.59255242
+brain	correlates	3	0.00361011	0.00000000
+brain	coupling	3	0.00361011	1.74672573
+brain	creative	2	0.00240674	3.59255242
+brain	cross	2	0.00240674	2.49394013
+brain	cue	2	0.00240674	2.20625806
+brain	cues	2	0.00240674	2.20625806
+brain	decision	2	0.00240674	0.12681652
+brain	decision making	2	0.00240674	0.35387397
+brain	default	2	0.00240674	0.00000000
+brain	dependent	2	0.00240674	2.20625806
+brain	depending	2	0.00240674	2.89940524
+brain	depressive	2	0.00240674	0.62213796
+brain	depressive symptoms	2	0.00240674	1.80079295
+brain	differences	2	0.00240674	0.00000000
+brain	dissociable	3	0.00361011	2.74525456
+brain	distinct	2	0.00240674	0.95349509
+brain	distributed	2	0.00240674	2.49394013
+brain	dual	3	0.00361011	2.20625806
+brain	during	16	0.01925391	0.27836642
+brain	during social	4	0.00481348	1.64664227
+brain	during social exclusion	2	0.00240674	3.59255242
+brain	dynamic	3	0.00361011	0.50150997
+brain	dynamics	2	0.00240674	0.31540769
+brain	effect	2	0.00240674	0.75933908
+brain	effects	3	0.00361011	0.26034791
+brain	emotion	6	0.00722022	0.22525659
+brain	emotion recognition	2	0.00240674	2.49394013
+brain	emotional	5	0.00601685	0.00000000
+brain	enhanced	2	0.00240674	1.39532785
+brain	enhances	3	0.00361011	1.32386888
+brain	evaluation	2	0.00240674	1.24117717
+brain	evidence	3	0.00361011	0.00000000
+brain	exclusion	2	0.00240674	0.73035154
+brain	executive	2	0.00240674	2.49394013
+brain	face	2	0.00240674	0.00000000
+brain	feedback	3	0.00361011	1.05357855
+brain	fnirs	3	0.00361011	1.19465715
+brain	function	5	0.00601685	3.59255242
+brain	functional	9	0.01083032	0.61929301
+brain	functional connectivity	5	0.00601685	1.05885561
+brain	functional connectivity among	2	0.00240674	3.59255242
+brain	global	2	0.00240674	3.59255242
+brain	gratitude	2	0.00240674	3.59255242
+brain	health	2	0.00240674	1.02760307
+brain	health messages	2	0.00240674	3.59255242
+brain	high	2	0.00240674	1.24117717
+brain	human	3	0.00361011	0.79934441
+brain	imaging	2	0.00240674	2.89940524
+brain	individual	2	0.00240674	0.06619190
+brain	infant	2	0.00240674	1.24117717
+brain	inter	7	0.00842359	2.44742012
+brain	interaction	2	0.00240674	0.73035154
+brain	interpersonal	4	0.00481348	1.04702115
+brain	intrinsic	3	0.00361011	1.98311451
+brain	invasive	2	0.00240674	2.49394013
+brain	involved	2	0.00240674	3.59255242
+brain	learning	2	0.00240674	0.59682015
+brain	lifespan	2	0.00240674	2.89940524
+brain	linking	2	0.00240674	2.49394013
+brain	making	2	0.00240674	0.03720436
+brain	mechanism	2	0.00240674	1.98311451
+brain	mediates	2	0.00240674	1.72075025
+brain	messages	2	0.00240674	2.49394013
+brain	mind	3	0.00361011	0.81996370
+brain	model	2	0.00240674	2.89940524
+brain	moderated	2	0.00240674	3.59255242
+brain	moderating	2	0.00240674	2.08847503
+brain	moral	2	0.00240674	1.10764577
+brain	movement	2	0.00240674	3.59255242
+brain	multi	2	0.00240674	2.89940524
+brain	natural	2	0.00240674	3.59255242
+brain	network	10	0.01203369	0.57701752
+brain	network connectivity	3	0.00361011	1.55567050
+brain	networks	7	0.00842359	1.26179645
+brain	neural	6	0.00722022	0.00000000
+brain	neural mechanism	2	0.00240674	3.59255242
+brain	non	3	0.00361011	1.05357855
+brain	non invasive	2	0.00240674	2.89940524
+brain	organization	3	0.00361011	2.38857962
+brain	others	2	0.00240674	1.06682378
+brain	outcomes	2	0.00240674	2.08847503
+brain	pain	4	0.00481348	0.37367660
+brain	patients	3	0.00361011	1.22542881
+brain	patterns	5	0.00601685	1.80079295
+brain	perception	2	0.00240674	0.26034791
+brain	personality	2	0.00240674	2.49394013
+brain	phase	2	0.00240674	3.59255242
+brain	physical	3	0.00361011	2.74525456
+brain	potentials	2	0.00240674	0.37367660
+brain	predicts	4	0.00481348	0.58439763
+brain	processing	5	0.00601685	0.00000000
+brain	real	2	0.00240674	1.28996733
+brain	reappraisal	2	0.00240674	1.28996733
+brain	recognition	4	0.00481348	1.61155095
+brain	regions	2	0.00240674	2.89940524
+brain	regulation	3	0.00361011	0.23681742
+brain	related	5	0.00601685	0.23217704
+brain	relationships	2	0.00240674	3.59255242
+brain	response	4	0.00481348	0.90130934
+brain	responses	8	0.00962696	0.32965971
+brain	resting	4	0.00481348	0.43555200
+brain	resting state	4	0.00481348	1.26527472
+brain	reward	5	0.00601685	0.00000000
+brain	reward related	2	0.00240674	3.59255242
+brain	rhythmic	2	0.00240674	3.59255242
+brain	role	4	0.00481348	0.33445589
+brain	self	4	0.00481348	0.00000000
+brain	sensitivity	2	0.00240674	0.67478169
+brain	shapes	2	0.00240674	2.33978946
+brain	social	24	0.02888087	0.00000000
+brain	social cognitive	2	0.00240674	1.57764940
+brain	social exclusion	2	0.00240674	1.51311088
+brain	social media	2	0.00240674	3.59255242
+brain	state	5	0.00601685	0.81996370
+brain	stimulation	8	0.00962696	0.99916513
+brain	stimulation enhances	2	0.00240674	3.59255242
+brain	stress	2	0.00240674	0.88450222
+brain	structural	4	0.00481348	2.03440781
+brain	structure	2	0.00240674	3.59255242
+brain	study	5	0.00601685	0.00000000
+brain	subjective	2	0.00240674	1.57764940
+brain	success	2	0.00240674	2.49394013
+brain	support	2	0.00240674	1.19465715
+brain	synchronization	4	0.00481348	2.20625806
+brain	synchrony	5	0.00601685	1.25074662
+brain	systems	2	0.00240674	2.89940524
+brain	temporal	2	0.00240674	1.51311088
+brain	theory	2	0.00240674	0.70218067
+brain	threat	2	0.00240674	0.14256488
+brain	through	2	0.00240674	0.98986274
+brain	training	3	0.00361011	1.43306817
+brain	trait	2	0.00240674	0.39387931
+brain	using	2	0.00240674	0.00000000
+brain activation	during	2	0.00240674	3.81751251
+brain activity	cue	2	0.00240674	5.47347043
+brain activity	dissociable	2	0.00240674	5.60700183
+brain activity	during	3	0.00361011	1.87160236
+brain activity	patterns	3	0.00361011	4.55717970
+brain activity	related	3	0.00361011	2.98856378
+brain activity	reward	2	0.00240674	2.33797622
+brain activity	role	2	0.00240674	2.90852108
+brain activity	self	2	0.00240674	1.98456747
+brain connectivity	during	3	0.00361011	2.97021465
+brain connectivity	during social	2	0.00240674	5.31931975
+brain connectivity	social	2	0.00240674	1.61537577
+brain connectivity during	social	2	0.00240674	2.86813874
+brain network	connectivity	3	0.00361011	2.92142448
+brain network	functional	2	0.00240674	3.48104027
+brain network	intrinsic	2	0.00240674	5.94347406
+brain neural	mechanism	2	0.00240674	7.60170214
+brain stimulation	dual	2	0.00240674	6.03308622
+brain stimulation	enhances	2	0.00240674	5.15069704
+brain stimulation	synchrony	2	0.00240674	4.56674915
+brain stimulation	through	2	0.00240674	5.22215601
+brain synchronization	interpersonal	2	0.00240674	5.97246160
+brain synchrony	inter	2	0.00240674	6.12009760
+brain synchrony	network	2	0.00240674	3.89302006
+buffering	social	2	0.00240674	2.17499156
+buffering	stress	2	0.00240674	5.80994267
+capacity	emotional	2	0.00240674	2.86550369
+capacity	memory	2	0.00240674	3.84050202
+capacity	social	2	0.00240674	1.25870083
+capacity	working	2	0.00240674	5.35041034
+capacity	working memory	2	0.00240674	5.99226423
+care	early	3	0.00361011	5.10574565
+care	early maternal	2	0.00240674	7.95837708
+care	maternal	2	0.00240674	6.25362899
+causal	cerebello cerebral	2	0.00240674	3.86403252
+causal	cerebello cerebral connectivity	2	0.00240674	3.97736121
+causal	cerebral	2	0.00240674	3.69972947
+causal	cerebral connectivity	2	0.00240674	3.79503965
+causal	connectivity	2	0.00240674	1.06067214
+causal	dynamic	3	0.00361011	3.41204740
+causal	evidence	2	0.00240674	2.02575304
+causal	modelling	2	0.00240674	4.20050476
+causal	role	3	0.00361011	2.95731124
+causal	social	4	0.00481348	0.85323572
+causal	using	3	0.00361011	3.24499331
+causal	using dynamic	3	0.00361011	4.26949763
+causal modelling	cerebello cerebral	2	0.00240674	4.37485815
+causal modelling	cerebello cerebral connectivity	2	0.00240674	4.48818683
+causal modelling	cerebral	2	0.00240674	4.21055509
+causal modelling	cerebral connectivity	2	0.00240674	4.30586527
+causal modelling	connectivity	2	0.00240674	1.57149776
+causal modelling	dynamic	2	0.00240674	3.51740791
+causal modelling	social	2	0.00240674	0.67091416
+causal modelling	using	2	0.00240674	3.35035383
+causal modelling	using dynamic	2	0.00240674	4.37485815
+cerebellar	contribution	2	0.00240674	7.41938058
+cerebello	cerebral	3	0.00361011	4.04065606
+cerebello	cerebral connectivity	3	0.00361011	4.13596624
+cerebello	cerebral connectivity during	2	0.00240674	4.49264118
+cerebello	connectivity	3	0.00361011	1.40159873
+cerebello	connectivity during	2	0.00240674	3.30305711
+cerebello	during	2	0.00240674	1.04492378
+cerebello	dynamic	2	0.00240674	2.94204377
+cerebello	dynamic causal	2	0.00240674	4.13596624
+cerebello	dynamic causal modelling	2	0.00240674	4.35910979
+cerebello	effective	2	0.00240674	3.83586164
+cerebello	social	3	0.00361011	0.50101512
+cerebello	using	2	0.00240674	2.77498968
+cerebello	using dynamic	2	0.00240674	3.79949400
+cerebello	using dynamic causal	2	0.00240674	3.99620429
+cerebello cerebral	connectivity	3	0.00361011	1.53513012
+cerebello cerebral	connectivity during	2	0.00240674	3.43658851
+cerebello cerebral	during	2	0.00240674	1.17845518
+cerebello cerebral	dynamic	2	0.00240674	3.07557516
+cerebello cerebral	dynamic causal	2	0.00240674	4.26949763
+cerebello cerebral	dynamic causal modelling	2	0.00240674	4.49264118
+cerebello cerebral	effective	2	0.00240674	3.96939304
+cerebello cerebral	social	3	0.00361011	0.63454652
+cerebello cerebral	using	2	0.00240674	2.90852108
+cerebello cerebral	using dynamic	2	0.00240674	3.93302539
+cerebello cerebral	using dynamic causal	2	0.00240674	4.12973569
+cerebello cerebral connectivity	during	2	0.00240674	1.29178386
+cerebello cerebral connectivity	dynamic	2	0.00240674	3.18890385
+cerebello cerebral connectivity	dynamic causal	2	0.00240674	4.38282631
+cerebello cerebral connectivity	dynamic causal modelling	2	0.00240674	4.60596987
+cerebello cerebral connectivity	effective	2	0.00240674	4.08272172
+cerebello cerebral connectivity	modelling	2	0.00240674	4.38282631
+cerebello cerebral connectivity	social	3	0.00361011	0.74787520
+cerebello cerebral connectivity	using	2	0.00240674	3.02184976
+cerebello cerebral connectivity	using dynamic	2	0.00240674	4.04635408
+cerebello cerebral connectivity	using dynamic causal	2	0.00240674	4.24306437
+cerebellum	navigation	3	0.00361011	6.24072559
+cerebellum	posterior	2	0.00240674	5.46753570
+cerebellum	self	2	0.00240674	2.46414055
+cerebellum	sequence	2	0.00240674	6.24072559
+cerebellum	social	4	0.00481348	1.68948374
+cerebral	connectivity	3	0.00361011	1.37082707
+cerebral	connectivity during	2	0.00240674	3.27228546
+cerebral	during	2	0.00240674	1.01415212
+cerebral	dynamic	2	0.00240674	2.91127211
+cerebral	dynamic causal	2	0.00240674	4.10519458
+cerebral	dynamic causal modelling	2	0.00240674	4.32833813
+cerebral	effective	2	0.00240674	3.80508999
+cerebral	effective cerebello	2	0.00240674	4.46186952
+cerebral	social	3	0.00361011	0.47024347
+cerebral	using	2	0.00240674	2.74421803
+cerebral	using dynamic	2	0.00240674	3.76872234
+cerebral	using dynamic causal	2	0.00240674	3.96543264
+cerebral connectivity	during	2	0.00240674	1.10946230
+cerebral connectivity	dynamic	2	0.00240674	3.00658229
+cerebral connectivity	dynamic causal	2	0.00240674	4.20050476
+cerebral connectivity	dynamic causal modelling	2	0.00240674	4.42364831
+cerebral connectivity	effective	2	0.00240674	3.90040017
+cerebral connectivity	effective cerebello	2	0.00240674	4.55717970
+cerebral connectivity	modelling	2	0.00240674	4.20050476
+cerebral connectivity	social	3	0.00361011	0.56555365
+cerebral connectivity	using	2	0.00240674	2.83952820
+cerebral connectivity	using dynamic	2	0.00240674	3.86403252
+cerebral connectivity	using dynamic causal	2	0.00240674	4.06074282
+cerebral connectivity during	effective	2	0.00240674	4.66254022
+cerebral connectivity during	effective cerebello	2	0.00240674	5.31931975
+cerebral connectivity during	social	2	0.00240674	0.92222859
+cerebral connectivity during	using	2	0.00240674	3.60166826
+cerebral connectivity during	using dynamic	2	0.00240674	4.62617257
+cerebral connectivity during	using dynamic causal	2	0.00240674	4.82288287
+changes	engagement	2	0.00240674	5.39342773
+changes	following	3	0.00361011	6.49204001
+changes	neural	2	0.00240674	0.98409865
+changes	processing	2	0.00240674	1.85040015
+changes	social	2	0.00240674	0.99633656
+charitable	giving	2	0.00240674	8.51799287
+chi	connectivity	2	0.00240674	3.07557516
+chi	tai	2	0.00240674	8.51799287
+child	mother	3	0.00361011	6.21540778
+child	neural	5	0.00601685	1.98043209
+childhood	connectivity	3	0.00361011	1.08314500
+childhood	development	2	0.00240674	5.42695042
+childhood	during	2	0.00240674	0.72647005
+childhood	emotion	3	0.00361011	2.05965459
+childhood	face	2	0.00240674	2.08585696
+childhood	maltreatment	2	0.00240674	6.12009760
+childhood	network	2	0.00240674	1.49512479
+childhood	patients	2	0.00240674	3.34750888
+childhood	processing	3	0.00361011	1.03662498
+childhood	responses	3	0.00361011	1.87637564
+childhood	social	4	0.00481348	0.47024347
+childhood	stress	2	0.00240674	3.41204740
+childhood	trauma	3	0.00361011	5.60927198
+childhood trauma	emotion	2	0.00240674	4.05208475
+childhood trauma	patients	2	0.00240674	5.74540415
+children	cognition	2	0.00240674	4.08717607
+children	connectivity	2	0.00240674	0.59066851
+children	emotional	2	0.00240674	1.29688777
+children	face	2	0.00240674	1.99884558
+children	face processing	2	0.00240674	3.73050113
+children	functional	2	0.00240674	1.55574941
+children	functional connectivity	2	0.00240674	2.58309868
+children	mind	3	0.00361011	3.26049750
+children	mothers	2	0.00240674	4.42364831
+children	neural	5	0.00601685	0.59413773
+children	neural responses	2	0.00240674	2.87608580
+children	processing	3	0.00361011	0.94961360
+children	responses	3	0.00361011	1.78936426
+children	social	3	0.00361011	0.09555002
+children	study	2	0.00240674	1.22090187
+children	theory	3	0.00361011	3.54817957
+children	very	2	0.00240674	5.33993904
+children	young	2	0.00240674	3.63519095
+choice	regulation	2	0.00240674	5.44993994
+cingulate	cortex	5	0.00601685	3.10189247
+cingulate	during	2	0.00240674	1.62028793
+cingulate	engagement	2	0.00240674	5.06800533
+cingulate	increased	2	0.00240674	4.52900883
+cingulate	posterior	2	0.00240674	5.14211330
+cingulate cortex	during	2	0.00240674	2.11276441
+cingulate cortex	engagement	2	0.00240674	5.56048181
+cingulate cortex	posterior	2	0.00240674	5.63458978
+cingulate cortex	social	2	0.00240674	1.16339065
+circuitry	neural	3	0.00361011	1.55661784
+circuitry	predicts	2	0.00240674	3.80508999
+circuitry	reward	2	0.00240674	2.98460338
+circuitry	threat	2	0.00240674	4.05640441
+classification	fnirs	2	0.00240674	4.61602020
+classification	neural	4	0.00481348	1.75728854
+classification	pattern	2	0.00240674	5.71463249
+classification	synchrony	2	0.00240674	4.16128404
+closeness	connectivity	2	0.00240674	1.82281219
+closeness	connectivity during	2	0.00240674	4.12973569
+closeness	connectivity during social	2	0.00240674	6.57208272
+closeness	during	2	0.00240674	1.87160236
+closeness	during social	2	0.00240674	4.62617257
+closeness	neural	2	0.00240674	0.90999067
+closeness	social	2	0.00240674	0.92222859
+cognition	human	2	0.00240674	4.06655679
+cognition	mind	2	0.00240674	4.08717607
+cognition	social	6	0.00722022	2.02084088
+cognition	theory	2	0.00240674	4.37485815
+cognitive	connectivity	2	0.00240674	0.00000000
+cognitive	control	4	0.00481348	2.23900251
+cognitive	coordinate	2	0.00240674	2.91957091
+cognitive	coordinate based	2	0.00240674	3.51740791
+cognitive	coordinate based meta	2	0.00240674	4.30586527
+cognitive	correlates	2	0.00240674	0.73915345
+cognitive	differential	2	0.00240674	2.87078075
+cognitive	during	4	0.00481348	0.52167564
+cognitive	effects	4	0.00481348	2.17763357
+cognitive	emotion	2	0.00240674	0.75624789
+cognitive	emotion regulation	2	0.00240674	2.73724936
+cognitive	emotional	2	0.00240674	0.48595756
+cognitive	empathy	3	0.00361011	2.26032528
+cognitive	evidence	2	0.00240674	0.74481919
+cognitive	negative	3	0.00361011	1.91404905
+cognitive	network	3	0.00361011	1.00264830
+cognitive	networks	2	0.00240674	1.63863707
+cognitive	neural	5	0.00601685	0.00000000
+cognitive	neural correlates	2	0.00240674	1.62484374
+cognitive	neuroimaging	2	0.00240674	2.97086421
+cognitive	neuroscience	4	0.00481348	2.99753245
+cognitive	patients	2	0.00240674	2.44956728
+cognitive	positive	2	0.00240674	3.20725299
+cognitive	processes	2	0.00240674	3.83586164
+cognitive	processing	2	0.00240674	0.00000000
+cognitive	reappraisal	4	0.00481348	3.61271809
+cognitive	regulation	3	0.00361011	1.86642100
+cognitive	role	2	0.00240674	1.27091229
+cognitive	social	13	0.01564380	0.75095687
+cognitive	stimuli	3	0.00361011	2.95347246
+cognitive network	social	2	0.00240674	2.86813874
+cognitive neuroscience	social	2	0.00240674	2.86813874
+common	neural	3	0.00361011	2.85590082
+communication	neural	2	0.00240674	2.16275364
+communication	social	2	0.00240674	2.17499156
+comparing	two	2	0.00240674	8.51799287
+comparison	during	2	0.00240674	1.56622071
+comparison	erp	2	0.00240674	3.96411598
+comparison	face	2	0.00240674	2.92560762
+comparison	modulates	2	0.00240674	2.98016660
+comparison	processing	2	0.00240674	1.47091053
+comparison	response	2	0.00240674	3.57545799
+comparison	social	5	0.00601685	1.53313767
+comparison	study	2	0.00240674	2.14766390
+competition	cooperation	3	0.00361011	4.73950126
+competition	game	2	0.00240674	5.94347406
+competition	inter	2	0.00240674	4.79834176
+competition	inter brain	2	0.00240674	5.32443485
+competition	social	2	0.00240674	0.85323572
+competition	versus	2	0.00240674	5.58679912
+comprehension	language	2	0.00240674	6.81324478
+computational	neuroscience	2	0.00240674	5.04060635
+computational	social	3	0.00361011	2.02084088
+computations	social	2	0.00240674	2.86813874
+concentrations	hair	2	0.00240674	7.82484569
+concentrations	testosterone	2	0.00240674	7.82484569
+concept	self	2	0.00240674	4.33594273
+conditioned	neural	2	0.00240674	2.16275364
+conditioned	stimuli	2	0.00240674	5.84384422
+conditioning	differential	3	0.00361011	5.65579199
+conditioning	differential fear	2	0.00240674	7.60170214
+conditioning	during	2	0.00240674	2.20807459
+conditioning	fear	3	0.00361011	5.65579199
+conflict	control	2	0.00240674	3.33761480
+conflict	emotional	2	0.00240674	2.27771703
+conflict	evidence	2	0.00240674	2.53657866
+conflict	midfrontal	2	0.00240674	6.32076829
+conflict	midfrontal theta	2	0.00240674	6.32076829
+conflict	neural	2	0.00240674	0.65867625
+conflict	theta	2	0.00240674	4.57156844
+conformity	social	2	0.00240674	2.86813874
+connectivity	context	2	0.00240674	1.09457369
+connectivity	control	3	0.00361011	0.49788678
+connectivity	control network	2	0.00240674	3.76872234
+connectivity	cortex	6	0.00722022	0.03902089
+connectivity	cortico	2	0.00240674	2.38242798
+connectivity	default	7	0.00842359	1.34518464
+connectivity	default mode	5	0.00601685	1.88165269
+connectivity	default mode network	5	0.00601685	2.33363782
+connectivity	depression	2	0.00240674	0.79830788
+connectivity	differences	3	0.00361011	0.56326954
+connectivity	during	13	0.01564380	0.24689697
+connectivity	during social	6	0.00722022	2.22827730
+connectivity	dynamic	5	0.00601685	1.18850551
+connectivity	dynamic causal	2	0.00240674	1.46613725
+connectivity	dynamic causal modelling	2	0.00240674	1.68928080
+connectivity	dynamic functional	2	0.00240674	3.76872234
+connectivity	early	2	0.00240674	0.51062580
+connectivity	effective	4	0.00481348	1.85917984
+connectivity	effective cerebello	2	0.00240674	1.82281219
+connectivity	effective cerebello cerebral	2	0.00240674	2.38242798
+connectivity	emotion	2	0.00240674	0.00000000
+connectivity	emotional	5	0.00601685	0.00000000
+connectivity	enhanced	3	0.00361011	1.97696287
+connectivity	enhances	2	0.00240674	1.09457369
+connectivity	face	3	0.00361011	0.13994681
+connectivity	face area	2	0.00240674	2.67011005
+connectivity	functional	26	0.03128761	1.85633488
+connectivity	fusiform	2	0.00240674	1.97696287
+connectivity	fusiform face	2	0.00240674	2.67011005
+connectivity	fusiform face area	2	0.00240674	3.07557516
+connectivity	happiness	2	0.00240674	2.38242798
+connectivity	health	3	0.00361011	1.60923809
+connectivity	hippocampal	2	0.00240674	3.76872234
+connectivity	human	3	0.00361011	0.97551433
+connectivity	individual	3	0.00361011	0.64782693
+connectivity	individual differences	3	0.00361011	1.57149776
+connectivity	individuals	2	0.00240674	1.06067214
+connectivity	influence	2	0.00240674	2.38242798
+connectivity	information	2	0.00240674	1.97696287
+connectivity	interaction	2	0.00240674	0.90652146
+connectivity	intrinsic	3	0.00361011	2.15928443
+connectivity	intrinsic brain	2	0.00240674	3.07557516
+connectivity	intrinsic brain network	2	0.00240674	3.76872234
+connectivity	junction	2	0.00240674	1.62865618
+connectivity	learning	2	0.00240674	0.77299007
+connectivity	life	2	0.00240674	1.75381932
+connectivity	linked	2	0.00240674	1.57149776
+connectivity	major	3	0.00361011	1.73184041
+connectivity	major depressive	2	0.00240674	2.67011005
+connectivity	major depressive disorder	2	0.00240674	3.76872234
+connectivity	medial	2	0.00240674	0.82428336
+connectivity	medial prefrontal	2	0.00240674	1.82281219
+connectivity	medial prefrontal cortex	2	0.00240674	2.38242798
+connectivity	memory	3	0.00361011	0.41298733
+connectivity	mentalizing	2	0.00240674	1.57149776
+connectivity	mirror	2	0.00240674	2.51595937
+connectivity	mirror neuron	2	0.00240674	3.07557516
+connectivity	mode	5	0.00601685	1.57149776
+connectivity	mode network	5	0.00601685	1.88165269
+connectivity	modelling	2	0.00240674	1.46613725
+connectivity	negative	3	0.00361011	0.46061538
+connectivity	network	14	0.01684717	1.08965968
+connectivity	networks	2	0.00240674	0.18520340
+connectivity	neural	3	0.00361011	0.00000000
+connectivity	neuron	2	0.00240674	2.51595937
+connectivity	orbitofrontal	2	0.00240674	1.62865618
+connectivity	orbitofrontal cortex	2	0.00240674	2.15928443
+connectivity	pain	2	0.00240674	0.00000000
+connectivity	pattern	2	0.00240674	2.06397425
+connectivity	patterns	2	0.00240674	1.06067214
+connectivity	predicts	5	0.00601685	0.98371110
+connectivity	prefrontal	4	0.00481348	0.05515027
+connectivity	prefrontal cortex	4	0.00481348	0.47288548
+connectivity	processing	3	0.00361011	0.00000000
+connectivity	psychopathic	2	0.00240674	2.85243161
+connectivity	psychopathic traits	2	0.00240674	3.76872234
+connectivity	psychopathology	2	0.00240674	3.07557516
+connectivity	reactivity	2	0.00240674	0.74829746
+connectivity	real	3	0.00361011	1.87160236
+connectivity	real life	2	0.00240674	2.67011005
+connectivity	reduced	2	0.00240674	1.89692016
+connectivity	relates	2	0.00240674	3.76872234
+connectivity	resting	9	0.01083032	1.42265214
+connectivity	resting state	8	0.00962696	2.13459182
+connectivity	resting state functional	4	0.00481348	3.76872234
+connectivity	reward	2	0.00240674	0.00000000
+connectivity	right	4	0.00481348	1.02788232
+connectivity	salience	2	0.00240674	2.67011005
+connectivity	self	3	0.00361011	0.00000000
+connectivity	sleep	2	0.00240674	3.76872234
+connectivity	social	15	0.01805054	0.00000000
+connectivity	state	8	0.00962696	1.46613725
+connectivity	state functional	4	0.00481348	3.07557516
+connectivity	static	2	0.00240674	2.85243161
+connectivity	striatal	2	0.00240674	3.07557516
+connectivity	structural	3	0.00361011	1.92289565
+connectivity	support	2	0.00240674	1.37082707
+connectivity	system	2	0.00240674	1.51743054
+connectivity	tai chi	2	0.00240674	3.76872234
+connectivity	temporoparietal	2	0.00240674	1.75381932
+connectivity	temporoparietal junction	2	0.00240674	2.15928443
+connectivity	trait	2	0.00240674	0.57004922
+connectivity	traits	3	0.00361011	1.97696287
+connectivity	underlies	2	0.00240674	2.38242798
+connectivity	using	2	0.00240674	0.10516070
+connectivity	using dynamic	2	0.00240674	1.12966501
+connectivity	using dynamic causal	2	0.00240674	1.32637531
+connectivity	within	3	0.00361011	2.03412129
+connectivity among	functional	2	0.00240674	3.63519095
+connectivity among	network	2	0.00240674	3.48755495
+connectivity during	effective	2	0.00240674	3.47295615
+connectivity during	effective cerebello	2	0.00240674	4.12973569
+connectivity during	effective cerebello cerebral	2	0.00240674	4.68935148
+connectivity during	emotion	2	0.00240674	1.60973772
+connectivity during	functional	3	0.00361011	2.00377413
+connectivity during	influence	2	0.00240674	4.68935148
+connectivity during	network	2	0.00240674	1.45067302
+connectivity during	predicts	2	0.00240674	2.37434386
+connectivity during	processing	2	0.00240674	0.58670811
+connectivity during	social	6	0.00722022	0.83125681
+connectivity during	using	2	0.00240674	2.41208419
+connectivity during	using dynamic	2	0.00240674	3.43658851
+connectivity during	using dynamic causal	2	0.00240674	3.63329880
+connectome	functional	3	0.00361011	2.99920218
+connectome	models	2	0.00240674	4.62872685
+connectome	prediction	2	0.00240674	4.67317862
+connectome	using	2	0.00240674	3.40751224
+connectome based	models	2	0.00240674	6.07564584
+connectome based	using	2	0.00240674	4.85443123
+connectome based models	using	2	0.00240674	5.54757841
+contact	eye	2	0.00240674	7.13169851
+content	social	2	0.00240674	2.86813874
+context	emotion	2	0.00240674	2.07108328
+context	emotional	3	0.00361011	2.20625806
+context	evidence	2	0.00240674	2.05965459
+context	modulates	3	0.00361011	2.96277486
+context	negative	2	0.00240674	2.82341934
+context	oxytocin	2	0.00240674	3.76440268
+context	processing	2	0.00240674	1.04805368
+context	responses	2	0.00240674	1.88780433
+context	social	7	0.00842359	1.44675306
+context	study	2	0.00240674	1.72480705
+contexts	social	2	0.00240674	2.86813874
+contribution	perception	2	0.00240674	4.78032325
+control	correlates	3	0.00361011	1.45730194
+control	dietary	2	0.00240674	3.92540147
+control	during	4	0.00481348	0.83435901
+control	dynamics	2	0.00240674	2.25769465
+control	effects	3	0.00361011	2.20263487
+control	emotion	2	0.00240674	1.06893126
+control	enhance	2	0.00240674	5.53483938
+control	fmri	2	0.00240674	1.23077429
+control	inhibitory	3	0.00361011	4.55401013
+control	memory	3	0.00361011	2.17910437
+control	network	3	0.00361011	1.31533168
+control	neural	6	0.00722022	0.27821244
+control	predicts	2	0.00240674	1.83353741
+control	processing	2	0.00240674	0.04590165
+control	regulatory	2	0.00240674	4.43622709
+control	related	2	0.00240674	1.25817326
+control	resting	2	0.00240674	1.68469178
+control	reward	4	0.00481348	1.70619798
+control	rewards	2	0.00240674	4.84169220
+control	self	6	0.00722022	1.75825435
+control	social	3	0.00361011	0.00000000
+cooperation	during	2	0.00240674	0.95531162
+cooperation	during social	2	0.00240674	3.70988184
+cooperation	game	2	0.00240674	5.09617620
+cooperation	group	2	0.00240674	3.40450019
+cooperation	group based	2	0.00240674	6.34893917
+cooperation	inter	3	0.00361011	4.35650901
+cooperation	inter brain	3	0.00361011	4.88260210
+cooperation	neural	2	0.00240674	0.00000000
+cooperation	social	4	0.00481348	0.69908504
+cooperation	synchronization	2	0.00240674	4.26949763
+cooperation	versus	2	0.00240674	4.73950126
+coordinate	meta	3	0.00361011	3.62514061
+coordinate	meta analysis	3	0.00361011	4.07534162
+coordinate based	meta	3	0.00361011	4.22297761
+coordinate based	meta analysis	3	0.00361011	4.67317862
+coordination	interpersonal	2	0.00240674	4.87384931
+coordination	neural	2	0.00240674	1.75728854
+coordination	synchrony	2	0.00240674	4.85443123
+correlates	during	2	0.00240674	0.00000000
+correlates	effects	2	0.00240674	0.99046788
+correlates	emotion	8	0.00962696	1.64852374
+correlates	emotion regulation	3	0.00361011	2.64869596
+correlates	emotional	3	0.00361011	0.39740416
+correlates	erp	2	0.00240674	1.73240523
+correlates	eye	2	0.00240674	2.64869596
+correlates	face	4	0.00481348	1.38704404
+correlates	face perception	2	0.00240674	3.34184314
+correlates	fear	2	0.00240674	2.37676224
+correlates	feedback	2	0.00240674	1.78369852
+correlates	gray	2	0.00240674	2.08908017
+correlates	gray matter	2	0.00240674	2.71323448
+correlates	human	2	0.00240674	1.52946438
+correlates	impaired	2	0.00240674	3.62952521
+correlates	inhibitory	2	0.00240674	3.34184314
+correlates	intelligence	2	0.00240674	3.47537453
+correlates	late	2	0.00240674	2.71323448
+correlates	matter	4	0.00481348	2.50351395
+correlates	mediates	2	0.00240674	2.85633532
+correlates	mind	3	0.00361011	1.95554878
+correlates	negative	2	0.00240674	1.01456543
+correlates	neural	41	0.04933815	1.39332316
+correlates	neuroanatomical	2	0.00240674	4.72813750
+correlates	perception	4	0.00481348	2.08908017
+correlates	processing	7	0.00842359	0.49196274
+correlates	regulation	3	0.00361011	1.37240249
+correlates	self	4	0.00481348	0.54608736
+correlates	self control	2	0.00240674	3.34184314
+correlates	side	2	0.00240674	3.47537453
+correlates	social	6	0.00722022	0.00000000
+correlates	successful	2	0.00240674	3.62952521
+correlates	theory	2	0.00240674	1.83776574
+correlates	time	2	0.00240674	2.37676224
+correlates	trait	2	0.00240674	1.52946438
+correlates	variation	2	0.00240674	3.34184314
+correlates	vocal	2	0.00240674	3.22406010
+correlates	well	3	0.00361011	2.30038926
+correlates	white	2	0.00240674	3.62952521
+correlates	white matter	2	0.00240674	4.03499032
+cortex	current	2	0.00240674	1.61023759
+cortex	current stimulation	2	0.00240674	1.85709767
+cortex	decision	2	0.00240674	0.91709041
+cortex	decision making	2	0.00240674	1.14414786
+cortex	differential	2	0.00240674	2.03145106
+cortex	direct	2	0.00240674	1.41241185
+cortex	direct current	2	0.00240674	2.18560174
+cortex	direct current stimulation	2	0.00240674	2.59106685
+cortex	discriminability	2	0.00240674	2.59106685
+cortex	distinct	2	0.00240674	1.74376899
+cortex	dorsolateral	5	0.00601685	3.21967551
+cortex	dorsolateral prefrontal	4	0.00481348	4.38282631
+cortex	dorsomedial	2	0.00240674	2.87874892
+cortex	dorsomedial prefrontal	2	0.00240674	3.68967913
+cortex	during	7	0.00842359	0.24196174
+cortex	early	2	0.00240674	1.12472978
+cortex	effects	2	0.00240674	0.64515670
+cortex	emotional	2	0.00240674	0.00000000
+cortex	engagement	2	0.00240674	2.43691617
+cortex	food	2	0.00240674	1.67477611
+cortex	frontal	2	0.00240674	2.30338477
+cortex	functional	2	0.00240674	0.00000000
+cortex	gray	2	0.00240674	1.74376899
+cortex	gray matter	2	0.00240674	2.36792329
+cortex	gyrus	2	0.00240674	1.85709767
+cortex	health	2	0.00240674	1.81787696
+cortex	human	2	0.00240674	1.18415320
+cortex	increased	2	0.00240674	1.89791967
+cortex	inferior	2	0.00240674	2.77338840
+cortex	inhibition	2	0.00240674	2.99653195
+cortex	lateral	3	0.00361011	3.08354333
+cortex	lateral prefrontal	2	0.00240674	4.38282631
+cortex	making	2	0.00240674	0.82747825
+cortex	matter	2	0.00240674	1.46505558
+cortex	medial	6	0.00722022	2.53699962
+cortex	medial prefrontal	6	0.00722022	3.53552845
+cortex	modulates	2	0.00240674	0.40314466
+cortex	negative	2	0.00240674	0.66925425
+cortex	neural	2	0.00240674	0.00000000
+cortex	neural activity	2	0.00240674	3.28421403
+cortex	orbitofrontal	7	0.00842359	3.49552312
+cortex	other	2	0.00240674	2.03145106
+cortex	posterior	3	0.00361011	2.91648925
+cortex	posterior cingulate	2	0.00240674	4.38282631
+cortex	prefrontal	29	0.03489771	2.65025572
+cortex	processing	2	0.00240674	0.00000000
+cortex	reflect	2	0.00240674	2.59106685
+cortex	related	2	0.00240674	0.10616020
+cortex	reward	5	0.00601685	0.77732847
+cortex	right	4	0.00481348	1.64198629
+cortex	role	5	0.00601685	1.34787333
+cortex	self	4	0.00481348	0.20077617
+cortex	social	11	0.01323706	0.00000000
+cortex	social behavior	2	0.00240674	3.28421403
+cortex	stimulation	4	0.00481348	1.09629184
+cortex	transcranial direct	2	0.00240674	1.89791967
+cortex	transcranial direct current	2	0.00240674	2.59106685
+cortex	ventromedial	8	0.00962696	2.93590733
+cortex	ventromedial prefrontal	8	0.00962696	3.62905451
+cortex	visual	2	0.00240674	2.18560174
+cortex	well	2	0.00240674	1.54961297
+cortex	within	2	0.00240674	2.24276015
+cortex connectivity	prefrontal	2	0.00240674	4.11127362
+cortex during	self	2	0.00240674	3.64279555
+cortex during	social	2	0.00240674	2.17499156
+cortex stimulation	prefrontal	2	0.00240674	4.80442080
+cortical	social	3	0.00361011	2.02084088
+cortical	thickness	4	0.00481348	7.55291198
+cortical thickness	social	2	0.00240674	2.86813874
+cortico	ganglia	2	0.00240674	6.57208272
+cortico basal	ganglia	2	0.00240674	7.95837708
+corticostriatal	linked	2	0.00240674	7.01391547
+couples	romantic	2	0.00240674	9.21114005
+coupling	during	3	0.00361011	1.97168582
+coupling	gyrus	2	0.00240674	4.43411961
+coupling	learning	2	0.00240674	3.96411598
+coupling	listener	2	0.00240674	6.26670107
+coupling	neural	3	0.00361011	1.01007413
+coupling	speaker	2	0.00240674	5.86123596
+coupling	speaker listener	2	0.00240674	6.95984825
+coupling during	learning	2	0.00240674	6.21540778
+course	time	2	0.00240674	6.85976479
+cross	cultural	2	0.00240674	7.01391547
+cross	study	2	0.00240674	3.30034341
+crus	social	2	0.00240674	2.86813874
+cry	infant	2	0.00240674	6.16661761
+cry	moderating	2	0.00240674	7.01391547
+cue	fear	2	0.00240674	5.47347043
+cues	enhanced	2	0.00240674	5.62762111
+cues	food	2	0.00240674	5.11679549
+cues	neural	2	0.00240674	1.46960646
+cultural	processing	2	0.00240674	2.62359004
+cultural	social	2	0.00240674	1.76952645
+culture	interaction	2	0.00240674	6.34893917
+current	direct	6	0.00722022	4.56674915
+current	prefrontal	2	0.00240674	2.03183208
+current	prefrontal cortex	2	0.00240674	2.44956728
+current	stimulation	7	0.00842359	3.71163264
+current	transcranial	7	0.00842359	4.43321776
+current	transcranial direct	6	0.00722022	5.05225697
+current stimulation	direct	6	0.00722022	4.81360923
+current stimulation	prefrontal	2	0.00240674	2.27869216
+current stimulation	prefrontal cortex	2	0.00240674	2.69642736
+current stimulation	transcranial	7	0.00842359	4.68007784
+current stimulation	transcranial direct	6	0.00722022	5.29911705
+daily	emotional	2	0.00240674	3.55865087
+daily	life	3	0.00361011	6.68541141
+daily life	emotional	2	0.00240674	4.47494160
+data	neural	2	0.00240674	1.75728854
+data	training	2	0.00240674	5.54757841
+decision	during	2	0.00240674	0.35177660
+decision	evidence	3	0.00361011	1.67353244
+decision	fairness	3	0.00361011	3.47672061
+decision	making	14	0.01684717	4.13596624
+decision	modulates	2	0.00240674	1.76572250
+decision	modulates fairness	2	0.00240674	3.44281906
+decision	neural	2	0.00240674	0.00000000
+decision	orientation	2	0.00240674	3.18045479
+decision	orientation modulates	2	0.00240674	3.39402889
+decision	orientation modulates fairness	2	0.00240674	3.79949400
+decision	related	3	0.00361011	1.87420314
+decision	risky	3	0.00361011	4.89810629
+decision	social	5	0.00601685	0.31869357
+decision	social value	2	0.00240674	3.30305711
+decision	social value orientation	2	0.00240674	3.60533799
+decision	value	3	0.00361011	3.26049750
+decision	value orientation	2	0.00240674	3.44281906
+decision	value orientation modulates	2	0.00240674	3.73050113
+decision making	during	2	0.00240674	0.57883405
+decision making	evidence	3	0.00361011	1.90058989
+decision making	fairness	3	0.00361011	3.70377806
+decision making	modulates	2	0.00240674	1.99277995
+decision making	modulates fairness	2	0.00240674	3.66987651
+decision making	neural	2	0.00240674	0.00000000
+decision making	orientation	2	0.00240674	3.40751224
+decision making	orientation modulates	2	0.00240674	3.62108634
+decision making	orientation modulates fairness	2	0.00240674	4.02655145
+decision making	potentials	2	0.00240674	2.75358578
+decision making	related	3	0.00361011	2.10126059
+decision making	risky	2	0.00240674	4.71969863
+decision making	social	5	0.00601685	0.54575102
+decision making	social value	2	0.00240674	3.53011456
+decision making	social value orientation	2	0.00240674	3.83239544
+decision making	value	3	0.00361011	3.48755495
+decision making	value orientation	2	0.00240674	3.66987651
+decision making	value orientation modulates	2	0.00240674	3.95755858
+decisions	self	2	0.00240674	3.64279555
+decisions	social	2	0.00240674	2.17499156
+decoding	facial	2	0.00240674	4.94846018
+decoding	facial expressions	2	0.00240674	6.72623340
+default	dynamics	2	0.00240674	2.25769465
+default	executive	2	0.00240674	4.43622709
+default	functional	2	0.00240674	1.05750257
+default	functional connectivity	2	0.00240674	2.08485183
+default	hippocampus	2	0.00240674	4.84169220
+default	mode	12	0.01444043	4.21308354
+default	mode network	12	0.01444043	4.52323847
+default	mode network connectivity	3	0.00361011	5.02401376
+default	network	15	0.01805054	2.92476959
+default	network connectivity	4	0.00481348	3.78563953
+default	networks	2	0.00240674	1.95132044
+default	self	2	0.00240674	0.65964206
+default	social	4	0.00481348	0.00000000
+default	social anxiety	2	0.00240674	3.28354758
+default mode	during	2	0.00240674	1.01415212
+default mode	network	12	0.01444043	3.57456633
+default mode	network connectivity	3	0.00361011	4.37089774
+default mode	self	2	0.00240674	1.53258235
+default mode	social	3	0.00361011	0.47024347
+default mode	social anxiety	2	0.00240674	4.15648787
+default mode network	depression	3	0.00361011	4.29481544
+default mode network	during	2	0.00240674	1.46613725
+default mode network	self	2	0.00240674	1.98456747
+default mode network	social	3	0.00361011	0.92222859
+default mode network	social anxiety	2	0.00240674	4.60847300
+dependent	processing	2	0.00240674	2.33590796
+dependent	responses	2	0.00240674	3.17565862
+dependent	task	2	0.00240674	5.62762111
+depending	during	2	0.00240674	3.12436533
+depressed	regulation	2	0.00240674	5.44993994
+depression	during	2	0.00240674	0.84709804
+depression	emotion	2	0.00240674	1.77481747
+depression	emotion processing	2	0.00240674	4.73664819
+depression	individuals	2	0.00240674	3.53267539
+depression	major	3	0.00361011	4.20384366
+depression	mode network	3	0.00361011	3.84283031
+depression	network	3	0.00361011	2.02121788
+depression	neural	3	0.00361011	0.29095147
+depression	processing	5	0.00601685	1.66807859
+depression	risk	2	0.00240674	3.24499331
+depressive	disorder	4	0.00481348	3.77687235
+depressive	during	2	0.00240674	0.84709804
+depressive	fusiform	2	0.00240674	4.44896612
+depressive	major	4	0.00481348	4.49152573
+depressive	matter	2	0.00240674	3.32295485
+depressive	postpartum	2	0.00240674	4.85443123
+depressive	role	3	0.00361011	2.69494698
+depressive	social	4	0.00481348	0.59087145
+depressive	symptoms	9	0.01083032	4.52592716
+depressive	white matter	2	0.00240674	5.54757841
+depressive disorder	major	4	0.00481348	6.76879302
+depressive symptoms	postpartum	2	0.00240674	6.03308622
+depressive symptoms	role	2	0.00240674	3.46813686
+depressive symptoms	social	3	0.00361011	1.48184438
+developmental	trajectories	2	0.00240674	8.51799287
+dietary	during	3	0.00361011	2.61353970
+dietary	self	3	0.00361011	3.13196992
+dietary	self control	2	0.00240674	6.21540778
+dietary self	during	2	0.00240674	3.81751251
+differences	during	3	0.00361011	0.61205970
+differences	eeg	2	0.00240674	2.42216831
+differences	emotion	2	0.00240674	1.13431402
+differences	evidence	2	0.00240674	1.12288533
+differences	fmri	2	0.00240674	1.29615705
+differences	functional	3	0.00361011	1.52835043
+differences	functional brain	2	0.00240674	4.21392778
+differences	gender	2	0.00240674	3.80846267
+differences	individual	9	0.01083032	3.57793901
+differences	neural	3	0.00361011	0.00000000
+differences	others	2	0.00240674	3.07449350
+differences	prefrontal	2	0.00240674	1.19350289
+differences	related	2	0.00240674	1.32355602
+differences	self	2	0.00240674	0.72502482
+differences	sex	4	0.00481348	4.09614474
+differences	social	2	0.00240674	0.00000000
+differences	system	3	0.00361011	3.75439545
+differences	tpj	2	0.00240674	3.15787510
+differences	trait	2	0.00240674	2.40154902
+different	fnirs	2	0.00240674	4.61602020
+different	fnirs study	2	0.00240674	6.72623340
+different	networks	2	0.00240674	3.83586164
+different	neural	2	0.00240674	1.06414135
+different	social	2	0.00240674	1.07637927
+different	study	2	0.00240674	2.60719623
+differential	during	2	0.00240674	1.46613725
+differential	fear	3	0.00361011	4.91385465
+differential	fear conditioning	2	0.00240674	6.85976479
+differential	neural	3	0.00361011	0.90999067
+differential	neural correlates	2	0.00240674	3.26245253
+differential	reward	2	0.00240674	2.33797622
+differentially	early	2	0.00240674	4.08124134
+differentially	modulates	2	0.00240674	3.35965622
+differentially	neural	3	0.00361011	1.38956376
+differentially	neural responses	2	0.00240674	4.18233745
+differentially	oxytocin	2	0.00240674	4.56674915
+differentially	responses	2	0.00240674	2.69015080
+differentially modulates	oxytocin	2	0.00240674	6.43855133
+direct	effects	2	0.00240674	2.50305597
+direct	gaze	3	0.00361011	5.03675278
+direct	prefrontal	2	0.00240674	1.83400634
+direct	prefrontal cortex	2	0.00240674	2.25174154
+direct	processing	2	0.00240674	0.75178786
+direct	right	2	0.00240674	2.80673838
+direct	stimulation	6	0.00722022	3.35965622
+direct	transcranial	6	0.00722022	4.08124134
+direct current	prefrontal	2	0.00240674	2.60719623
+direct current	prefrontal cortex	2	0.00240674	3.02493143
+direct current	stimulation	6	0.00722022	4.13284611
+direct current	transcranial	6	0.00722022	4.85443123
+direct current stimulation	prefrontal	2	0.00240674	3.01266134
+direct current stimulation	prefrontal cortex	2	0.00240674	3.43039654
+direct current stimulation	transcranial	6	0.00722022	5.25989633
+direct gaze	processing	2	0.00240674	3.72220233
+disadvantage	neighborhood	2	0.00240674	7.82484569
+disadvantage	neural	2	0.00240674	2.16275364
+discriminability	prefrontal	2	0.00240674	3.01266134
+discriminability	prefrontal cortex	2	0.00240674	3.43039654
+discriminability	ventromedial	2	0.00240674	4.58616724
+discriminability	ventromedial prefrontal	2	0.00240674	5.27931442
+discriminability	ventromedial prefrontal cortex	2	0.00240674	5.91530319
+disease	parkinson	3	0.00361011	8.80567494
+disorder	during	2	0.00240674	0.66051208
+disorder	major	5	0.00601685	4.52808333
+disorder	major depressive	4	0.00481348	5.64867452
+disorder	patients	4	0.00481348	3.97469809
+disorder	personality	2	0.00240674	4.95552734
+disorder	processing	2	0.00240674	0.56520190
+disorder	social	4	0.00481348	0.40428550
+disorder	social anxiety	2	0.00240674	3.80284783
+disorder	spectrum	3	0.00361011	5.20684177
+disorders	social	2	0.00240674	2.86813874
+distance	social	2	0.00240674	2.86813874
+distancing	reinterpretation	2	0.00240674	9.21114005
+distinct	dynamic	2	0.00240674	3.07557516
+distinct	faces	2	0.00240674	3.12209518
+distinct	neural	6	0.00722022	1.31545578
+distinct	patterns	2	0.00240674	3.86403252
+distinct	processing	2	0.00240674	1.08314500
+distinct	regions	2	0.00240674	5.87893554
+distinct	shared	4	0.00481348	4.96264481
+distinct	versus	2	0.00240674	4.96264481
+distress	emotional	2	0.00240674	4.47494160
+distributed	emotion	2	0.00240674	3.64661964
+divergent	effects	2	0.00240674	5.47347043
+diverse	social	2	0.00240674	2.17499156
+dlpfc	during	2	0.00240674	3.81751251
+dopamine	receptor	2	0.00240674	7.60170214
+dorsolateral	prefrontal	6	0.00722022	3.82359155
+dorsolateral	prefrontal cortex	5	0.00601685	4.05900520
+dorsolateral prefrontal cortex	social	2	0.00240674	2.86813874
+dorsomedial	prefrontal	2	0.00240674	3.30034341
+dorsomedial	prefrontal cortex	2	0.00240674	3.71807861
+dorsomedial	social	3	0.00361011	1.76952645
+dorsomedial prefrontal	social	2	0.00240674	2.17499156
+dorsomedial prefrontal cortex	social	2	0.00240674	2.86813874
+dual	interpersonal	3	0.00361011	4.58616724
+dual	stimulation	2	0.00240674	3.43969893
+dual	through	2	0.00240674	4.81669090
+dual brain	interpersonal	2	0.00240674	4.58616724
+dual brain	stimulation	2	0.00240674	3.84516404
+dual brain	synchrony	2	0.00240674	4.56674915
+dual brain	through	2	0.00240674	5.22215601
+dual brain stimulation	interpersonal	2	0.00240674	4.87384931
+dual brain stimulation	synchrony	2	0.00240674	4.85443123
+dual brain stimulation	through	2	0.00240674	5.50983808
+during	dynamic	3	0.00361011	0.72647005
+during	dynamics	2	0.00240674	0.54036777
+during	early	2	0.00240674	0.55941597
+during	effective	3	0.00361011	1.62028793
+during	effective cerebello	2	0.00240674	1.87160236
+during	effective cerebello cerebral	2	0.00240674	2.43121814
+during	effects	2	0.00240674	0.07984289
+during	emotion	6	0.00722022	0.45021668
+during	emotion processing	3	0.00361011	2.71890022
+during	emotional	2	0.00240674	0.00000000
+during	errors	2	0.00240674	2.11276441
+during	evaluation	2	0.00240674	1.46613725
+during	evidence	2	0.00240674	0.00000000
+during	exclusion	3	0.00361011	1.36077673
+during	face	4	0.00481348	0.47641905
+during	face processing	2	0.00240674	1.51492741
+during	fmri	5	0.00601685	0.42973814
+during	fmri study	4	0.00481348	1.94571033
+during	functional	5	0.00601685	0.25646642
+during	functional brain	2	0.00240674	2.43121814
+during	functional connectivity	3	0.00361011	0.77299007
+during	gyrus	3	0.00361011	1.69724897
+during	health	2	0.00240674	1.25256315
+during	individuals	4	0.00481348	1.80260949
+during	induced	2	0.00240674	1.51492741
+during	interbrain	3	0.00361011	2.97021465
+during	interpersonal	3	0.00361011	0.98429916
+during	language	2	0.00240674	1.41961723
+during	learning	6	0.00722022	1.92039252
+during	left	2	0.00240674	3.12436533
+during	level	2	0.00240674	2.71890022
+during	longitudinal	2	0.00240674	1.94571033
+during	making	2	0.00240674	0.26216444
+during	medial	5	0.00601685	1.78936426
+during	medial prefrontal	2	0.00240674	1.87160236
+during	medial prefrontal cortex	2	0.00240674	2.43121814
+during	mode	2	0.00240674	0.70399720
+during	mode network	2	0.00240674	1.01415212
+during	motor	2	0.00240674	1.62028793
+during	movie	2	0.00240674	3.81751251
+during	negative	4	0.00481348	0.79708762
+during	negative self	2	0.00240674	3.81751251
+during	network	3	0.00361011	0.00000000
+during	network connectivity	2	0.00240674	1.37516547
+during	networks	2	0.00240674	0.23399357
+during	neural	10	0.01203369	0.00000000
+during	nucleus	2	0.00240674	3.12436533
+during	observation	3	0.00361011	2.71890022
+during	perception	2	0.00240674	0.48530800
+during	picture	2	0.00240674	3.81751251
+during	predict	3	0.00361011	2.27706746
+during	prediction	4	0.00481348	2.11276441
+during	prediction errors	2	0.00240674	3.81751251
+during	predicts	7	0.00842359	1.36897350
+during	prefrontal	5	0.00601685	0.32708399
+during	prefrontal cortex	4	0.00481348	0.52167564
+during	processing	13	0.01564380	0.20037696
+during	reappraisal	2	0.00240674	1.51492741
+during	recovery	2	0.00240674	3.81751251
+during	reduces	2	0.00240674	1.87160236
+during	referential	2	0.00240674	2.20807459
+during	referential processing	2	0.00240674	2.56474954
+during	regulation	5	0.00601685	0.97260312
+during	representations	2	0.00240674	1.62028793
+during	responses	3	0.00361011	0.00000000
+during	reward	2	0.00240674	0.00000000
+during	self	9	0.01083032	0.44639258
+during	self control	2	0.00240674	2.43121814
+during	self referential	2	0.00240674	2.56474954
+during	self referential processing	2	0.00240674	3.12436533
+during	sensitivity	2	0.00240674	0.89974177
+during	situations	2	0.00240674	3.81751251
+during	social	23	0.02767750	0.00000000
+during	social comparison	2	0.00240674	2.20807459
+during	social exclusion	3	0.00361011	2.14353607
+during	spontaneous	2	0.00240674	2.20807459
+during	stress	2	0.00240674	1.10946230
+during	study	4	0.00481348	0.00000000
+during	subjective	2	0.00240674	1.80260949
+during	symptoms	2	0.00240674	0.59863668
+during	system	2	0.00240674	1.56622071
+during	temporal	2	0.00240674	1.73807096
+during	threat	2	0.00240674	0.36752496
+during	time	2	0.00240674	1.46613725
+during	using	2	0.00240674	0.15395086
+during	using dynamic	2	0.00240674	1.17845518
+during	using dynamic causal	2	0.00240674	1.37516547
+during	value	2	0.00240674	0.92714075
+during	within	2	0.00240674	1.67744634
+during	without	2	0.00240674	2.43121814
+during action	motor	2	0.00240674	6.32076829
+during action	observation	2	0.00240674	7.01391547
+during action observation	motor	2	0.00240674	7.01391547
+during dietary	self	2	0.00240674	4.33594273
+during dynamic	fmri	2	0.00240674	3.80846267
+during dynamic	fmri study	2	0.00240674	5.54757841
+during dynamic	study	2	0.00240674	3.30034341
+during face	processing	3	0.00361011	3.72220233
+during social	effective	2	0.00240674	3.96939304
+during social	exclusion	3	0.00361011	4.11534695
+during social	functional	2	0.00240674	2.09474591
+during social	prediction	2	0.00240674	4.17418745
+during social	social	3	0.00361011	0.63454652
+dyads	neural	2	0.00240674	2.16275364
+dyads	social	2	0.00240674	2.17499156
+dynamic	emotion	2	0.00240674	1.24872437
+dynamic	emotional	2	0.00240674	0.97843404
+dynamic	fmri	2	0.00240674	1.41056740
+dynamic	fmri study	2	0.00240674	3.14968313
+dynamic	functional	2	0.00240674	1.23729568
+dynamic	functional connectivity	2	0.00240674	2.26464494
+dynamic	modelling	2	0.00240674	3.41204740
+dynamic	neural	2	0.00240674	0.00000000
+dynamic	perception	2	0.00240674	2.38242798
+dynamic	processing	2	0.00240674	0.22569476
+dynamic	social	5	0.00601685	0.28792191
+dynamic	static	3	0.00361011	5.20380687
+dynamic	study	2	0.00240674	0.90244814
+dynamic	using	4	0.00481348	2.74421803
+dynamic causal	modelling	2	0.00240674	4.60596987
+dynamic causal	social	3	0.00361011	0.97101875
+dynamic causal	using	3	0.00361011	3.65045842
+dynamic causal modelling	social	2	0.00240674	0.78869720
+dynamic causal modelling	using	2	0.00240674	3.46813686
+dynamics	eeg	2	0.00240674	2.75594149
+dynamics	network	3	0.00361011	1.71448761
+dynamics	neural	9	0.01083032	1.08283349
+dynamics	processing	4	0.00481348	1.13820477
+dynamics	reward	2	0.00240674	1.41220674
+dynamics	reward processing	2	0.00240674	4.32455741
+dynamics	social	4	0.00481348	0.28414119
+dynamics	spontaneous	2	0.00240674	4.32455741
+dynamics	state	2	0.00240674	2.24511587
+dynamics	study	3	0.00361011	1.52727607
+dynamics	time	2	0.00240674	3.58262006
+dynamics	time varying	2	0.00240674	5.93399532
+dynamics	underlying	2	0.00240674	3.29493799
+dynamics	varying	2	0.00240674	5.01770459
+dynamics	versus	2	0.00240674	4.32455741
+early	face	2	0.00240674	1.91880288
+early	faces	2	0.00240674	2.50305597
+early	late	2	0.00240674	3.93814049
+early	late neural	2	0.00240674	5.95304351
+early	maternal	2	0.00240674	4.24829542
+early	maternal care	2	0.00240674	5.95304351
+early	neural	6	0.00722022	0.69641657
+early	neural responses	3	0.00361011	3.20150820
+early	processing	2	0.00240674	0.46410579
+early	responses	2	0.00240674	1.30385644
+early	social	2	0.00240674	0.00000000
+early	stimuli	2	0.00240674	3.27889486
+early	stress	2	0.00240674	3.24499331
+economic	threat	2	0.00240674	5.76115251
+eeg	evidence	2	0.00240674	1.55574941
+eeg	hyperscanning	2	0.00240674	3.32503602
+eeg	individual	3	0.00361011	2.91219081
+eeg	individual differences	2	0.00240674	3.43039654
+eeg	neural	3	0.00361011	0.08331210
+eeg	non	2	0.00240674	3.08864724
+eeg	research	2	0.00240674	4.93447393
+eeg	resting	2	0.00240674	2.18293862
+eeg	social	2	0.00240674	0.00000000
+eeg	study	4	0.00481348	1.91404905
+eeg	suppression	2	0.00240674	4.42364831
+eeg	theta	3	0.00361011	3.99620429
+eeg	theta resting	2	0.00240674	4.93447393
+eeg	tpj	2	0.00240674	3.59073919
+eeg hyperscanning	research	2	0.00240674	8.11252776
+effect	eye	2	0.00240674	4.29848517
+effect	face	4	0.00481348	3.03683325
+effect	face perception	2	0.00240674	4.99163235
+effect	genetic	2	0.00240674	6.37792671
+effect	induced	2	0.00240674	4.07534162
+effect	moral	2	0.00240674	3.89302006
+effect	negative	2	0.00240674	2.66435464
+effect	neural	3	0.00361011	0.42815259
+effect	oxytocin	2	0.00240674	3.60533799
+effect	processing	3	0.00361011	1.29445409
+effect	self	2	0.00240674	1.50272938
+effect	serotonergic	2	0.00240674	6.37792671
+effect	social	4	0.00481348	0.72807258
+effective	neural	2	0.00240674	0.25321114
+effective	social	2	0.00240674	0.26544905
+effective cerebello	social	2	0.00240674	0.92222859
+effective cerebello cerebral	social	2	0.00240674	1.48184438
+effects	emotional	5	0.00601685	1.65356272
+effects	memory	2	0.00240674	1.71227032
+effects	neural	8	0.00962696	0.50452557
+effects	neural correlates	2	0.00240674	1.87615817
+effects	opioid	2	0.00240674	4.08717607
+effects	oxytocin	5	0.00601685	3.61717244
+effects	peer	2	0.00240674	3.86403252
+effects	performance	2	0.00240674	4.78032325
+effects	predicts	2	0.00240674	1.77216846
+effects	prefrontal	3	0.00361011	1.47221629
+effects	prefrontal cortex	2	0.00240674	1.48448639
+effects	processing	2	0.00240674	0.00000000
+effects	reactivity	2	0.00240674	2.45304555
+effects	regulation	2	0.00240674	1.71227032
+effects	responses	2	0.00240674	0.82428336
+effects	self	3	0.00361011	1.00373822
+effects	social	6	0.00722022	0.22908141
+effects	stimulation	4	0.00481348	2.18693596
+effects	stress	2	0.00240674	2.76542023
+effects	training	2	0.00240674	2.90852108
+efficiency	network	2	0.00240674	4.58616724
+electrical	stimulation	2	0.00240674	5.23145840
+electrophysiological	emotional	2	0.00240674	3.78179442
+electrophysiological	perception	2	0.00240674	5.18578836
+emerging	neural	2	0.00240674	1.75728854
+emerging	risk	2	0.00240674	5.11679549
+emotion	emotional	2	0.00240674	0.00903349
+emotion	evidence	2	0.00240674	0.26789512
+emotion	face	4	0.00481348	1.40413848
+emotion	facial	4	0.00481348	1.86884642
+emotion	fmri	2	0.00240674	0.44116684
+emotion	framework	2	0.00240674	4.74523193
+emotion	healthy	2	0.00240674	1.97264321
+emotion	impairment	2	0.00240674	4.05208475
+emotion	memory	2	0.00240674	0.98403182
+emotion	meta	2	0.00240674	1.05635248
+emotion	meta analysis	2	0.00240674	1.50655348
+emotion	models	2	0.00240674	2.30288490
+emotion	negative	3	0.00361011	1.43712497
+emotion	neural	14	0.01684717	0.33590285
+emotion	neural correlates	5	0.00601685	2.06421040
+emotion	patients	2	0.00240674	1.97264321
+emotion	perception	2	0.00240674	1.41302742
+emotion	processing	9	0.01083032	0.76037160
+emotion	recognition	6	0.00722022	3.16969557
+emotion	regulation	15	0.01805054	2.99893484
+emotion	regulation strategy	2	0.00240674	4.74523193
+emotion	related	2	0.00240674	0.46856581
+emotion	response	3	0.00361011	1.76630678
+emotion	self	2	0.00240674	0.00000000
+emotion	social	2	0.00240674	0.00000000
+emotion	strategy	2	0.00240674	3.64661964
+emotion	structural	2	0.00240674	2.49394013
+emotion	study	2	0.00240674	0.00000000
+emotion	substance	2	0.00240674	3.49246896
+emotion	symptoms	2	0.00240674	1.52635611
+emotion	understanding	2	0.00240674	4.74523193
+emotion	use	2	0.00240674	2.60516577
+emotion	vocal	3	0.00361011	3.64661964
+emotion	youth	2	0.00240674	2.60516577
+emotion processing	facial	2	0.00240674	4.13752996
+emotion processing	neural	2	0.00240674	1.35182343
+emotion recognition	healthy	2	0.00240674	5.33993904
+emotion recognition	patients	2	0.00240674	5.33993904
+emotion regulation	level	2	0.00240674	5.62762111
+emotion regulation	memory	2	0.00240674	2.96503329
+emotion regulation	models	2	0.00240674	4.28388637
+emotion regulation	neural	5	0.00601685	1.28728491
+emotion regulation	neural correlates	2	0.00240674	3.12892114
+emotion regulation	prefrontal	2	0.00240674	2.31951416
+emotion regulation	strategy	2	0.00240674	5.62762111
+emotion regulation	use	2	0.00240674	4.58616724
+emotional	exclusion	3	0.00361011	2.01820583
+emotional	expressions	3	0.00361011	2.43805968
+emotional	face	3	0.00361011	0.84616607
+emotional	face perception	2	0.00240674	3.08864724
+emotional	faces	2	0.00240674	1.02495406
+emotional	facial	4	0.00481348	1.59855609
+emotional	facial expressions	2	0.00240674	2.68318213
+emotional	fmri	4	0.00481348	0.86402369
+emotional	fmri study	2	0.00240674	1.90999225
+emotional	functional	2	0.00240674	0.00000000
+emotional	functional connectivity	2	0.00240674	1.02495406
+emotional	high	2	0.00240674	2.12356635
+emotional	intelligence	3	0.00361011	3.62764374
+emotional	language	2	0.00240674	2.07704633
+emotional	life	2	0.00240674	2.46003858
+emotional	mechanisms	3	0.00361011	1.81235378
+emotional	memory	3	0.00361011	1.11920660
+emotional	meta	2	0.00240674	0.78606215
+emotional	meta analysis	2	0.00240674	1.23626315
+emotional	modulate	2	0.00240674	3.55865087
+emotional	modulation	2	0.00240674	3.22217864
+emotional	negative	2	0.00240674	0.76136954
+emotional	network	3	0.00361011	0.25543390
+emotional	networks	2	0.00240674	0.89142267
+emotional	neural	13	0.01564380	0.00000000
+emotional	neural correlates	2	0.00240674	0.87762934
+emotional	neural responses	2	0.00240674	1.31794118
+emotional	neutral	2	0.00240674	3.08864724
+emotional	perception	6	0.00722022	2.24134938
+emotional	prefrontal	2	0.00240674	0.06822236
+emotional	prefrontal cortex	2	0.00240674	0.48595756
+emotional	processing	5	0.00601685	0.00000000
+emotional	reactivity	5	0.00601685	2.37080745
+emotional	regulation	4	0.00481348	1.40688867
+emotional	related	2	0.00240674	0.19827548
+emotional	responses	4	0.00481348	0.51890171
+emotional	right	2	0.00240674	1.04095440
+emotional	role	2	0.00240674	0.52369789
+emotional	social	9	0.01083032	0.00000000
+emotional	social exclusion	3	0.00361011	2.80096517
+emotional	social touch	2	0.00240674	3.08864724
+emotional	state	2	0.00240674	0.78606215
+emotional	stimulation	4	0.00481348	1.18840713
+emotional	study	7	0.00842359	0.91552022
+emotional	touch	3	0.00361011	1.96263598
+emotional	trait	3	0.00361011	1.68173359
+emotional	valence	2	0.00240674	4.47494160
+emotional	voice	2	0.00240674	3.37632932
+emotional	working	2	0.00240674	2.22364981
+emotional	working memory	2	0.00240674	2.86550369
+emotional face	fmri	2	0.00240674	4.21392778
+emotional face	study	2	0.00240674	3.70580852
+emotionality	preschool	2	0.00240674	9.21114005
+emotions	fmri	3	0.00361011	4.39624934
+emotions	study	2	0.00240674	3.48266496
+empathic	neural	5	0.00601685	1.98043209
+empathic	pain	2	0.00240674	3.50735758
+empathic	responses	2	0.00240674	2.77019351
+empathic accuracy	neural	2	0.00240674	2.85590082
+empathy	erp	2	0.00240674	2.84811195
+empathy	functional	2	0.00240674	1.36650741
+empathy	information	2	0.00240674	4.05208475
+empathy	investigating	2	0.00240674	4.59108125
+empathy	meta	3	0.00361011	2.56042988
+empathy	meta analysis	3	0.00361011	3.01063088
+empathy	networks	2	0.00240674	2.26032528
+empathy	neural	6	0.00722022	0.58721728
+empathy	pain	11	0.01323706	3.63656931
+empathy	processing	4	0.00481348	1.04805368
+empathy	responses	3	0.00361011	1.60012226
+empathy	role	3	0.00361011	2.29806561
+empathy	social	2	0.00240674	0.00000000
+empathy	vicarious	2	0.00240674	3.35893757
+empathy	viewing	2	0.00240674	4.59108125
+encoding	memory	2	0.00240674	4.53364920
+encoding	neural	3	0.00361011	2.34507520
+engagement	neural	4	0.00481348	1.60313786
+engagement	suppression	2	0.00240674	5.65579199
+enhanced	interpersonal	2	0.00240674	3.77523702
+enhanced	neural	3	0.00361011	1.06414135
+enhanced	through	2	0.00240674	4.41122579
+enhancement	self	2	0.00240674	4.33594273
+enhances	functional	2	0.00240674	2.05965459
+enhances	functional connectivity	2	0.00240674	3.08700386
+enhances	individuals	2	0.00240674	3.82894120
+enhances	interpersonal	2	0.00240674	3.29831295
+enhances	learning	2	0.00240674	3.54125913
+enhances	oxytocin	2	0.00240674	3.76440268
+enhances	processing	2	0.00240674	1.04805368
+enhances	stimulation	2	0.00240674	2.55730975
+enhances	stimuli	2	0.00240674	3.86284275
+enhances	through	2	0.00240674	3.93430172
+enhances	visual	2	0.00240674	4.33976683
+erp	evidence	2	0.00240674	1.73807096
+erp	investigation	2	0.00240674	4.82911342
+erp	modulates	2	0.00240674	2.23572612
+erp	pain	3	0.00361011	2.70884988
+erp	pain empathy	2	0.00240674	4.82911342
+erp	processing	4	0.00481348	1.41961723
+erp	responses	3	0.00361011	1.97168582
+erp	social	3	0.00361011	0.27787157
+erp	social comparison	2	0.00240674	4.60596987
+erp	study	6	0.00722022	2.50183571
+erp	voices	2	0.00240674	5.52226060
+erp study	processing	2	0.00240674	3.02905515
+erp study	social	2	0.00240674	2.17499156
+error	errors	2	0.00240674	5.89695405
+error	neural	3	0.00361011	1.65192802
+error	prediction	2	0.00240674	5.20380687
+error	processing	3	0.00361011	2.51822952
+error processing	neural	2	0.00240674	2.85590082
+errors	neural	3	0.00361011	1.55661784
+errors	prediction	2	0.00240674	5.10849669
+errors	processing	2	0.00240674	2.01745423
+esteem	self	3	0.00361011	4.33594273
+evaluation	neural	5	0.00601685	1.42081630
+evaluation	processing	2	0.00240674	1.37082707
+evaluation	self	3	0.00361011	2.39003258
+evaluation	social	5	0.00601685	1.43305421
+evaluations	neural	2	0.00240674	0.90999067
+evaluations	neural responses	2	0.00240674	4.10822948
+evaluations	responses	3	0.00361011	3.02150794
+evaluations	reward	2	0.00240674	2.74344133
+evaluations	social	3	0.00361011	1.32769370
+evaluations	social reward	2	0.00240674	5.39342773
+evaluative	neural	2	0.00240674	1.46960646
+evaluative bias	neural	2	0.00240674	2.16275364
+evaluative bias against	neural	2	0.00240674	2.85590082
+event	evidence	5	0.00601685	2.10913465
+event	memory	2	0.00240674	1.90898061
+event	modulates	2	0.00240674	1.69049907
+event	n170	2	0.00240674	4.06074282
+event	oscillations	2	0.00240674	3.59073919
+event	potential	4	0.00481348	4.28388637
+event	potential study	3	0.00361011	4.57156844
+event	potentials	8	0.00962696	3.83759926
+event	processing	3	0.00361011	0.58670811
+event	related	13	0.01564380	3.26531679
+event	related potential	4	0.00481348	5.11056494
+event	related potential study	3	0.00361011	5.67018073
+event	related potentials	8	0.00962696	4.80518329
+event	responses	2	0.00240674	1.02099366
+event	social	2	0.00240674	0.00000000
+event	study	4	0.00481348	1.55114355
+event related	evidence	5	0.00601685	2.62966908
+event related	memory	2	0.00240674	2.42951505
+event related	modulates	2	0.00240674	2.21103351
+event related	n170	2	0.00240674	4.58127725
+event related	oscillations	2	0.00240674	4.11127362
+event related	potential	4	0.00481348	4.80442080
+event related	potential study	3	0.00361011	5.09210288
+event related	potentials	8	0.00962696	4.35813370
+event related	processing	3	0.00361011	1.10724255
+event related	responses	2	0.00240674	1.54152809
+event related	social	2	0.00240674	0.00000000
+event related	study	4	0.00481348	2.07167799
+event related potential	study	3	0.00361011	4.39895570
+event related potentials	evidence	5	0.00601685	3.94534588
+event related potentials	memory	2	0.00240674	3.74519184
+event related potentials	oscillations	2	0.00240674	5.42695042
+event related potentials	processing	2	0.00240674	2.01745423
+evidence	faces	2	0.00240674	1.28381569
+evidence	fairness	2	0.00240674	2.05965459
+evidence	fmri	4	0.00481348	1.12288533
+evidence	functional	3	0.00361011	0.66193153
+evidence	healthy	2	0.00240674	1.96121452
+evidence	identity	2	0.00240674	3.63519095
+evidence	impact	2	0.00240674	2.59373707
+evidence	individual	2	0.00240674	1.20744271
+evidence	initial	2	0.00240674	4.73380324
+evidence	interaction	2	0.00240674	1.87160236
+evidence	language	3	0.00361011	2.74137307
+evidence	language processing	2	0.00240674	4.04065606
+evidence	making	3	0.00361011	1.58392028
+evidence	modulates	2	0.00240674	0.75412158
+evidence	modulates fairness	2	0.00240674	2.43121814
+evidence	neural	13	0.01564380	0.25036619
+evidence	neural oscillations	2	0.00240674	4.73380324
+evidence	neuroimaging	3	0.00361011	2.88797655
+evidence	orientation	2	0.00240674	2.16885388
+evidence	orientation modulates	2	0.00240674	2.38242798
+evidence	orientation modulates fairness	2	0.00240674	2.78789309
+evidence	oscillations	2	0.00240674	2.65436170
+evidence	others	2	0.00240674	2.20807459
+evidence	potentials	6	0.00722022	2.61353970
+evidence	processing	6	0.00722022	0.34347780
+evidence	prosocial	2	0.00240674	2.94204377
+evidence	related	5	0.00601685	1.37342785
+evidence	related potentials	5	0.00601685	3.39880217
+evidence	responses	2	0.00240674	0.08461617
+evidence	reward	2	0.00240674	0.21201466
+evidence	self	4	0.00481348	0.55175310
+evidence	social	8	0.00962696	0.00000000
+evidence	social value orientation	2	0.00240674	2.59373707
+evidence	value orientation	2	0.00240674	2.43121814
+evidence	value orientation modulates	2	0.00240674	2.71890022
+evoked	pain	2	0.00240674	5.29911705
+examination	social	2	0.00240674	2.86813874
+exclusion	neural	4	0.00481348	0.68684712
+exclusion	regulation	2	0.00240674	2.58773906
+exclusion	responses	2	0.00240674	1.69975210
+exclusion	social	12	0.01444043	1.79769733
+experience	neural	2	0.00240674	2.85590082
+experiences	life	2	0.00240674	5.80994267
+experiences	neural	2	0.00240674	1.46960646
+experiences	self	2	0.00240674	2.94964837
+experiences	social	2	0.00240674	1.48184438
+explicit	implicit	2	0.00240674	7.82484569
+exploring	role	2	0.00240674	5.25989633
+exposure	violence	2	0.00240674	7.82484569
+expression	facial	3	0.00361011	4.17527029
+expression	perception	2	0.00240674	4.00713337
+expression	processing	2	0.00240674	1.85040015
+expression	race	2	0.00240674	5.46753570
+expression	recognition	2	0.00240674	4.66518923
+expression processing	facial	2	0.00240674	5.64160736
+expressions	face	2	0.00240674	2.73455238
+expressions	facial	13	0.01564380	5.07106250
+expressions	neural	3	0.00361011	0.81901890
+expressions	processing	2	0.00240674	1.27985529
+eye	face	2	0.00240674	3.09745787
+eye	face perception	2	0.00240674	5.74540415
+eye	neural	2	0.00240674	0.77645928
+eye	neural correlates	2	0.00240674	3.53438625
+eye	perception	2	0.00240674	3.79949400
+face	face processing	2	0.00240674	2.87431432
+face	faces	2	0.00240674	1.72691187
+face	facial	2	0.00240674	1.60736672
+face	fmri	2	0.00240674	0.87283432
+face	functional	2	0.00240674	0.69956260
+face	fusiform	2	0.00240674	3.38513994
+face	human	2	0.00240674	1.97822630
+face	language	2	0.00240674	2.77900414
+face	low	2	0.00240674	3.79060505
+face	neural	7	0.00842359	0.07442315
+face	neural correlates	2	0.00240674	1.57958715
+face	perception	4	0.00481348	2.53784208
+face	personal	2	0.00240674	3.09745787
+face	personal relevance	2	0.00240674	3.92413645
+face	predicts	2	0.00240674	1.47559744
+face	processing	12	0.01444043	1.47972116
+face	relevance	2	0.00240674	3.56746150
+face	seeing	2	0.00240674	5.17689941
+face	social	2	0.00240674	0.00000000
+face	study	3	0.00361011	0.77018017
+face	visual	2	0.00240674	2.97967484
+face	voice	2	0.00240674	4.07828713
+face	youth	2	0.00240674	3.03683325
+face area	fusiform	2	0.00240674	6.32076829
+face emotion	neural	2	0.00240674	2.16275364
+face emotion	processing	2	0.00240674	3.02905515
+face processing	functional	2	0.00240674	2.43121814
+face processing	low	2	0.00240674	5.52226060
+face processing	neural	2	0.00240674	0.55331573
+face processing	personal	2	0.00240674	4.82911342
+face processing	personal relevance	2	0.00240674	5.65579199
+face processing	relevance	2	0.00240674	5.29911705
+face processing	study	2	0.00240674	2.09637060
+faces	fearful	2	0.00240674	4.66254022
+faces	gender	3	0.00361011	4.37485815
+faces	humans	2	0.00240674	5.76115251
+faces	modulates	3	0.00361011	2.18693596
+faces	neural	8	0.00962696	0.79220764
+faces	neural response	2	0.00240674	4.25707511
+faces	neural responses	3	0.00361011	3.00961719
+faces	neutral	2	0.00240674	4.37485815
+faces	non	3	0.00361011	3.22217864
+faces	non social	2	0.00240674	4.84486177
+faces	other	2	0.00240674	3.40977725
+faces	processing	5	0.00601685	1.18850551
+faces	response	2	0.00240674	2.37676224
+faces	responses	4	0.00481348	1.80511262
+faces	same	2	0.00240674	5.76115251
+faces	social	6	0.00722022	0.51676348
+facial	fmri	2	0.00240674	1.33754226
+facial	human	2	0.00240674	2.44293424
+facial	impairment	2	0.00240674	4.94846018
+facial	measures	2	0.00240674	4.13752996
+facial	neural	4	0.00481348	0.00000000
+facial	processing	9	0.01083032	1.65674703
+facial	race	2	0.00240674	3.76980518
+facial	recognition	2	0.00240674	2.96745871
+facial	responses	2	0.00240674	0.99242028
+facial	specific	2	0.00240674	4.03216944
+facial	task	2	0.00240674	3.44438278
+facial	task fmri	2	0.00240674	5.64160736
+facial	threat	2	0.00240674	2.19161981
+facial emotion	processing	2	0.00240674	3.72220233
+facial expression	processing	2	0.00240674	3.72220233
+facial expressions	neural	2	0.00240674	1.06414135
+facial expressions	processing	2	0.00240674	1.93044286
+facial expressions	responses	2	0.00240674	2.77019351
+factors	neural	2	0.00240674	2.16275364
+factors	risk	2	0.00240674	5.52226060
+fairness	making	3	0.00361011	3.38710845
+fairness	modulates	2	0.00240674	2.55730975
+fairness	orientation	2	0.00240674	3.97204205
+fairness	orientation modulates	2	0.00240674	4.18561615
+fairness	social	2	0.00240674	0.19399009
+fairness	social value	2	0.00240674	4.09464437
+fairness	social value orientation	2	0.00240674	4.39692524
+fairness	value	2	0.00240674	3.64661964
+fairness	value orientation	2	0.00240674	4.23440631
+fairness	value orientation modulates	2	0.00240674	4.52208838
+fear	neural	3	0.00361011	0.90999067
+fear	neural correlates	2	0.00240674	3.26245253
+fearful	neutral	2	0.00240674	6.72623340
+fearful	neutral faces	2	0.00240674	8.11252776
+features	neural	2	0.00240674	2.85590082
+feedback	neural	5	0.00601685	0.82775258
+feedback	neural correlates	2	0.00240674	2.66938881
+feedback	pain	2	0.00240674	2.35467807
+feedback	processing	6	0.00722022	1.87637564
+feedback	responses	3	0.00361011	2.02297911
+feedback	self	2	0.00240674	1.39150375
+feedback	social	11	0.01323706	1.62844785
+feedback processing	social	2	0.00240674	2.86813874
+fmri	high	3	0.00361011	2.96116481
+fmri	high resolution	2	0.00240674	4.90707496
+fmri	human	2	0.00240674	1.70840184
+fmri	hyperscanning	3	0.00361011	2.60448987
+fmri	interaction	3	0.00361011	2.45033919
+fmri	investigation	2	0.00240674	3.52078060
+fmri	knowledge	2	0.00240674	4.90707496
+fmri	meta	4	0.00481348	1.91134269
+fmri	meta analysis	4	0.00481348	2.36154369
+fmri	moral	2	0.00240674	2.42216831
+fmri	neural	6	0.00722022	0.00000000
+fmri	patterns	2	0.00240674	2.19902476
+fmri	placebo	2	0.00240674	3.80846267
+fmri	processing	9	0.01083032	0.92221463
+fmri	production	2	0.00240674	4.21392778
+fmri	reappraisal	2	0.00240674	2.60448987
+fmri	resolution	2	0.00240674	4.21392778
+fmri	responses	2	0.00240674	0.25788789
+fmri	review	3	0.00361011	2.82763342
+fmri	self	2	0.00240674	0.03187764
+fmri	social	7	0.00842359	0.00000000
+fmri	social interaction	2	0.00240674	4.21392778
+fmri	studies	5	0.00601685	3.11531549
+fmri	study	19	0.02286402	2.34618240
+fmri	systematic	3	0.00361011	3.29763705
+fmri	systematic review	2	0.00240674	3.80846267
+fmri	task	3	0.00361011	3.11531549
+fmri	trade	2	0.00240674	4.21392778
+fmri studies	meta	3	0.00361011	3.91282269
+fmri studies	meta analysis	3	0.00361011	4.36302369
+fmri studies	review	2	0.00240674	4.71133038
+fmri studies	systematic	2	0.00240674	5.18133401
+fmri studies	systematic review	2	0.00240674	6.09762474
+fmri study	neural	4	0.00481348	0.98409865
+fmri study	placebo	2	0.00240674	5.54757841
+fmri study	processing	6	0.00722022	2.25586526
+fmri study	self	2	0.00240674	1.77099337
+fmri study	task	2	0.00240674	4.44896612
+fnirs	hyperscanning	3	0.00361011	4.10519458
+fnirs	inter	2	0.00240674	4.00988440
+fnirs	inter brain	2	0.00240674	4.53597749
+fnirs	interpersonal	2	0.00240674	3.16910122
+fnirs	social	2	0.00240674	0.06477836
+fnirs	study	7	0.00842359	2.84835828
+fnirs	synchrony	3	0.00361011	3.55514824
+fnirs	touch	2	0.00240674	3.49000894
+fnirs study	touch	2	0.00240674	5.60022214
+focused	neural	2	0.00240674	1.75728854
+focused	self	2	0.00240674	3.23733044
+following	healthy	2	0.00240674	5.18578836
+following	training	2	0.00240674	5.39342773
+food	health	2	0.00240674	3.93814049
+food	meta	2	0.00240674	2.81421040
+food	meta analysis	2	0.00240674	3.26441140
+food	neural	4	0.00481348	0.84099780
+food	obesity	2	0.00240674	5.80994267
+food	orbitofrontal	2	0.00240674	4.36302369
+food	orbitofrontal cortex	2	0.00240674	4.89365194
+food	reactivity	2	0.00240674	3.48266496
+food	regulation	2	0.00240674	2.74188974
+food	reward	2	0.00240674	1.98130127
+food	weight	2	0.00240674	5.40447756
+food cues	neural	2	0.00240674	2.16275364
+food cues	obesity	2	0.00240674	7.82484569
+foraging	social	2	0.00240674	2.86813874
+frequency	tagging	2	0.00240674	9.21114005
+friendship	social	2	0.00240674	2.86813874
+frontal	gyrus	2	0.00240674	4.60596987
+frontal	inferior	2	0.00240674	5.52226060
+frontal	medial	2	0.00240674	4.18725953
+frontal	right	2	0.00240674	3.69771131
+frontal	right inferior	2	0.00240674	6.03308622
+frontal	theta	2	0.00240674	4.68935148
+frontal gyrus	inferior	2	0.00240674	6.50308985
+frontal gyrus	right	2	0.00240674	4.67854056
+frontal gyrus	right inferior	2	0.00240674	7.01391547
+functional	human	2	0.00240674	1.53513012
+functional	individual	3	0.00361011	1.61290782
+functional	individual differences	2	0.00240674	2.13111355
+functional	individuals	2	0.00240674	2.02575304
+functional	infrared	2	0.00240674	3.34750888
+functional	infrared spectroscopy	2	0.00240674	3.63519095
+functional	intrinsic	2	0.00240674	2.71890022
+functional	life	2	0.00240674	2.71890022
+functional	linked	2	0.00240674	2.53657866
+functional	mri	3	0.00361011	4.22297761
+functional	mri study	2	0.00240674	4.73380324
+functional	near	2	0.00240674	3.34750888
+functional	near infrared	2	0.00240674	4.04065606
+functional	near infrared spectroscopy	2	0.00240674	4.73380324
+functional	network	5	0.00601685	1.02512116
+functional	networks	3	0.00361011	1.55574941
+functional	neuroticism	2	0.00240674	4.04065606
+functional	organization	3	0.00361011	3.52983043
+functional	patterns	2	0.00240674	2.02575304
+functional	predicts	3	0.00361011	1.43796637
+functional	processing	6	0.00722022	0.34347780
+functional	real	2	0.00240674	2.43121814
+functional	real life	2	0.00240674	3.63519095
+functional	resting	4	0.00481348	1.57680282
+functional	resting state	4	0.00481348	2.40652553
+functional	right	3	0.00361011	1.70528114
+functional	self	3	0.00361011	0.26407102
+functional	social	5	0.00601685	0.00000000
+functional	social evaluation	2	0.00240674	4.73380324
+functional	spectroscopy	2	0.00240674	2.94204377
+functional	state	4	0.00481348	1.73807096
+functional	study	4	0.00481348	0.61476606
+functional	underlies	2	0.00240674	3.34750888
+functional brain	organization	2	0.00240674	6.21540778
+functional connectivity	individuals	2	0.00240674	3.05310231
+functional connectivity	intrinsic	2	0.00240674	3.74624949
+functional connectivity	life	2	0.00240674	3.74624949
+functional connectivity	linked	2	0.00240674	3.56392793
+functional connectivity	network	3	0.00361011	1.54164480
+functional connectivity	processing	2	0.00240674	0.27221478
+functional connectivity	real	2	0.00240674	3.45856741
+functional connectivity	real life	2	0.00240674	4.66254022
+functional connectivity	resting	4	0.00481348	2.60415209
+functional connectivity	resting state	4	0.00481348	3.43387480
+functional connectivity	right	3	0.00361011	2.73263041
+functional connectivity	self	2	0.00240674	0.88595518
+functional connectivity	social	3	0.00361011	0.00000000
+functional connectivity	state	4	0.00481348	2.76542023
+functional connectivity	underlies	2	0.00240674	4.37485815
+functional near	infrared	2	0.00240674	6.72623340
+functional near	infrared spectroscopy	2	0.00240674	7.01391547
+functional near	spectroscopy	2	0.00240674	6.32076829
+functional near infrared	spectroscopy	2	0.00240674	7.41938058
+future	neuroscience	2	0.00240674	5.60022214
+future	social	2	0.00240674	2.17499156
+gain	loss	2	0.00240674	7.01391547
+gain	neural	2	0.00240674	1.75728854
+gain	weight	2	0.00240674	7.01391547
+game	ultimatum	3	0.00361011	7.95837708
+gaze	moral	2	0.00240674	5.11679549
+gaze	n170	2	0.00240674	5.99226423
+gaze	processing	3	0.00361011	2.51822952
+gender	neural	3	0.00361011	1.46960646
+gender	responses	2	0.00240674	2.77019351
+gender	sex	2	0.00240674	5.22215601
+gene	receptor	2	0.00240674	6.90855496
+gene	role	2	0.00240674	4.56674915
+generalized	threat	2	0.00240674	5.76115251
+girls	social	4	0.00481348	2.30852295
+giving	social	2	0.00240674	2.17499156
+gray	matter	8	0.00962696	5.04060635
+gray	matter volume	5	0.00601685	6.57208272
+gray	predicts	2	0.00240674	2.87078075
+gray	psychopathy	2	0.00240674	5.47347043
+gray	volume	5	0.00601685	5.34830729
+gray	well	2	0.00240674	3.73886938
+gray matter	predicts	2	0.00240674	3.49493506
+gray matter	psychopathy	2	0.00240674	6.09762474
+gray matter	volume	5	0.00601685	5.97246160
+gray matter	well	2	0.00240674	4.36302369
+greater	neural	2	0.00240674	0.77645928
+greater	reactivity	2	0.00240674	4.11127362
+greater	social	2	0.00240674	0.78869720
+greater	threat	2	0.00240674	3.68171096
+group	individual	4	0.00481348	3.43348773
+group	individual preferences	2	0.00240674	4.18725953
+group	individual preferences based	2	0.00240674	4.32079092
+group	mechanisms	2	0.00240674	3.19864814
+group	membership	4	0.00481348	4.39489890
+group	neural	2	0.00240674	0.00000000
+group	neural mechanisms	2	0.00240674	3.70175172
+group	predicting	2	0.00240674	3.62764374
+group	predicting individual	2	0.00240674	4.06947650
+group	predicting individual preferences	2	0.00240674	4.32079092
+group	preferences	2	0.00240674	3.91532582
+group	preferences based	2	0.00240674	4.06947650
+group	responses	2	0.00240674	1.61751400
+group membership	individual	2	0.00240674	3.19987288
+group membership	individual preferences	2	0.00240674	4.64679186
+group membership	individual preferences based	2	0.00240674	4.78032325
+group membership	mechanisms	2	0.00240674	3.65818047
+group membership	neural	2	0.00240674	0.37099417
+group membership	neural mechanisms	2	0.00240674	4.16128404
+group membership	predicting	2	0.00240674	4.08717607
+group membership	predicting individual	2	0.00240674	4.52900883
+group membership	predicting individual preferences	2	0.00240674	4.78032325
+group membership	preferences	2	0.00240674	4.37485815
+group membership	preferences based	2	0.00240674	4.52900883
+gyrus	inferior	2	0.00240674	5.07597350
+gyrus	inferior frontal	2	0.00240674	5.99226423
+gyrus	right	2	0.00240674	3.25142420
+gyrus	right inferior	2	0.00240674	5.58679912
+gyrus	right inferior frontal	2	0.00240674	6.68541141
+gyrus	stimulation	2	0.00240674	2.70572975
+gyrus	transcranial	2	0.00240674	3.42731487
+hair	testosterone	2	0.00240674	7.82484569
+happiness	interpersonal	2	0.00240674	4.58616724
+happiness	reactivity	2	0.00240674	4.80442080
+happiness	through	2	0.00240674	5.22215601
+health	implications	2	0.00240674	6.64619069
+health	mental	3	0.00361011	5.03675278
+health	messages	2	0.00240674	5.54757841
+health	neural	2	0.00240674	0.29095147
+health	neuroscience	2	0.00240674	3.72841996
+health	regulation	2	0.00240674	2.88499058
+health	social	2	0.00240674	0.30318938
+healthy	men	2	0.00240674	5.05225697
+healthy	neural	3	0.00361011	0.48877721
+healthy	older	2	0.00240674	4.29848517
+healthy	older adults	2	0.00240674	5.05225697
+healthy	patients	2	0.00240674	3.66596261
+healthy	processing	2	0.00240674	0.94961360
+healthy	recognition	2	0.00240674	3.76440268
+healthy	study	2	0.00240674	1.62636697
+healthy	young	2	0.00240674	4.04065606
+help	processes	2	0.00240674	7.82484569
+high	low	2	0.00240674	5.47347043
+high	neural	2	0.00240674	0.50452557
+high	reactivity	2	0.00240674	3.83933991
+high	resolution	2	0.00240674	6.16661761
+high	resolution fmri	2	0.00240674	6.85976479
+high	risk	2	0.00240674	3.86403252
+high	study	2	0.00240674	2.04758044
+hippocampus	network	2	0.00240674	3.89302006
+human	neural	5	0.00601685	0.57351844
+human	neural correlates	2	0.00240674	2.41515467
+human	perception	2	0.00240674	2.68026242
+human	prefrontal	2	0.00240674	1.60574769
+human	prefrontal cortex	2	0.00240674	2.02348289
+human	processing	2	0.00240674	0.52352921
+human	sex	2	0.00240674	3.81524236
+human	social	4	0.00481348	0.36261280
+human	social cognition	2	0.00240674	6.01246693
+human	study	2	0.00240674	1.20028258
+human	system	2	0.00240674	3.76117514
+hyperscanning	interaction	2	0.00240674	3.64088897
+hyperscanning	joint	2	0.00240674	4.63128767
+hyperscanning	joint action	2	0.00240674	6.50308985
+hyperscanning	research	2	0.00240674	5.40447756
+hyperscanning	review	2	0.00240674	4.01818320
+hyperscanning	social	2	0.00240674	0.16008854
+hyperscanning	study	4	0.00481348	2.38405268
+hyperscanning	systematic	2	0.00240674	4.48818683
+ideation	suicidal	2	0.00240674	8.51799287
+identity	self	2	0.00240674	3.23733044
+identity	social	2	0.00240674	1.76952645
+imagery	mental	3	0.00361011	7.19623703
+images	reactivity	2	0.00240674	5.49756799
+imaging	study	2	0.00240674	3.70580852
+impact	induced	2	0.00240674	4.76848880
+impact	induced anxiety	2	0.00240674	5.68477953
+impact	negative	2	0.00240674	3.35750182
+impact	neural	2	0.00240674	0.71583466
+impact	processing	2	0.00240674	1.58213616
+impact	social	3	0.00361011	1.13353768
+impacts	moral	2	0.00240674	5.62762111
+impacts	moral permissibility	2	0.00240674	8.11252776
+impacts	permissibility	2	0.00240674	7.01391547
+impacts moral	permissibility	2	0.00240674	8.11252776
+impaired	neural	2	0.00240674	1.75728854
+impaired	neural correlates	2	0.00240674	4.51521550
+implicit	social	2	0.00240674	1.48184438
+impulsivity	resting	3	0.00361011	4.26238016
+impulsivity	resting state	2	0.00240674	4.68663777
+impulsivity	state	2	0.00240674	4.01818320
+impulsivity	trait	2	0.00240674	4.50838954
+incentive	processing	2	0.00240674	3.72220233
+incentives	neural	2	0.00240674	2.85590082
+inclusion	social	2	0.00240674	2.86813874
+increased	linked	2	0.00240674	4.52900883
+increased	neural	3	0.00361011	0.77645928
+increased	prefrontal	2	0.00240674	2.31951416
+increased	prefrontal cortex	2	0.00240674	2.73724936
+increased	reactivity	2	0.00240674	3.70580852
+increased	social	2	0.00240674	0.38323209
+increases	neural	2	0.00240674	2.85590082
+individual	mechanisms	2	0.00240674	2.61672659
+individual	membership	2	0.00240674	3.11983017
+individual	neural	5	0.00601685	0.24583103
+individual	neural mechanisms	2	0.00240674	3.11983017
+individual	others	2	0.00240674	3.15905088
+individual	predicting	2	0.00240674	3.04572220
+individual	preferences	3	0.00361011	3.73886938
+individual	preferences based	2	0.00240674	3.48755495
+individual	resting	2	0.00240674	1.83463193
+individual	resting eeg	2	0.00240674	4.07534162
+individual	self	2	0.00240674	0.80958220
+individual	social	2	0.00240674	0.00000000
+individual	study	2	0.00240674	0.87259517
+individual	theta resting eeg	2	0.00240674	4.29848517
+individual	tpj	2	0.00240674	3.24243249
+individual differences	neural	2	0.00240674	0.25321114
+individual differences	others	2	0.00240674	4.08272172
+individual differences	resting	2	0.00240674	2.75830276
+individual differences	resting eeg	2	0.00240674	4.99901245
+individual differences	self	2	0.00240674	1.73325304
+individual differences	social	2	0.00240674	0.26544905
+individual differences	theta resting eeg	2	0.00240674	5.22215601
+individual differences	tpj	2	0.00240674	4.16610333
+individual preferences	mechanisms	2	0.00240674	4.06364558
+individual preferences	membership	2	0.00240674	4.56674915
+individual preferences	neural	2	0.00240674	0.77645928
+individual preferences	neural mechanisms	2	0.00240674	4.56674915
+individual preferences	predicting	2	0.00240674	4.49264118
+individual preferences based	mechanisms	2	0.00240674	4.19717697
+individual preferences based	membership	2	0.00240674	4.70028055
+individual preferences based	neural	2	0.00240674	0.90999067
+individual preferences based	neural mechanisms	2	0.00240674	4.70028055
+individual preferences based	predicting	2	0.00240674	4.62617257
+individuals	neural	3	0.00361011	0.55331573
+individuals	neural processing	2	0.00240674	4.99901245
+individuals	oxytocin	2	0.00240674	3.73050113
+individuals	processing	3	0.00361011	1.41961723
+individuals	risk	2	0.00240674	3.50735758
+individuals	without	2	0.00240674	5.11679549
+induced	neural	2	0.00240674	0.55331573
+induced	responses	2	0.00240674	2.25936789
+induced	shock	2	0.00240674	5.29911705
+induced	threat	2	0.00240674	3.45856741
+induced anxiety	neural	2	0.00240674	1.46960646
+induced anxiety	shock	2	0.00240674	6.21540778
+induced anxiety	threat	2	0.00240674	4.37485815
+infant	maternal	3	0.00361011	5.56048181
+infant	neural	4	0.00481348	1.19767275
+infant	neural response	2	0.00240674	5.35568740
+infant	parents	2	0.00240674	5.76115251
+infant	processing	2	0.00240674	1.37082707
+infant	response	2	0.00240674	3.47537453
+infant	responses	2	0.00240674	2.21057772
+infant cry	moderating	2	0.00240674	7.70706266
+infants	maternal	2	0.00240674	7.50639196
+inferior	right	2	0.00240674	4.16771494
+inferior frontal	right	2	0.00240674	5.08400567
+inferior frontal gyrus	right	2	0.00240674	5.77715285
+influence	social	2	0.00240674	1.48184438
+influence	study	2	0.00240674	3.01266134
+influences	social	2	0.00240674	2.86813874
+information	pain	2	0.00240674	3.50735758
+information	role	2	0.00240674	3.46813686
+information	seeking	2	0.00240674	7.41938058
+information	self	2	0.00240674	2.54418326
+infrared	near	2	0.00240674	6.43855133
+infrared	spectroscopy	2	0.00240674	6.03308622
+infrared spectroscopy	near	2	0.00240674	6.72623340
+inhibition	response	2	0.00240674	4.44045543
+inhibition	reward	2	0.00240674	3.30305711
+inhibitory	neural	3	0.00361011	1.87507157
+inhibitory control	neural	2	0.00240674	2.85590082
+insula	mpfc	2	0.00240674	7.41938058
+insula	social	2	0.00240674	2.17499156
+intake	neural	2	0.00240674	2.85590082
+integrated	neural	2	0.00240674	2.16275364
+integrated	social	2	0.00240674	2.17499156
+integration	social	3	0.00361011	2.86813874
+inter	network	2	0.00240674	2.18827197
+inter	synchrony	2	0.00240674	3.55514824
+inter brain	network	2	0.00240674	2.71436506
+inter brain	synchrony	2	0.00240674	4.08124134
+inter brain synchrony	network	2	0.00240674	4.58616724
+interaction	negative	2	0.00240674	2.63536710
+interaction	neural	2	0.00240674	0.00000000
+interaction	recognition	2	0.00240674	3.67479052
+interaction	responses	2	0.00240674	1.69975210
+interaction	social	6	0.00722022	1.10455015
+interaction	study	4	0.00481348	2.22990200
+interactions	network	2	0.00240674	3.66987651
+interactions	social	3	0.00361011	2.35731312
+interbrain	social	2	0.00240674	1.61537577
+interbrain	synchrony	2	0.00240674	4.70028055
+intergroup	neural	2	0.00240674	1.75728854
+intergroup	underpinnings	2	0.00240674	6.72623340
+internalizing	symptoms	3	0.00361011	5.48143860
+interpersonal	motor	2	0.00240674	3.77523702
+interpersonal	motor resonance	2	0.00240674	5.97246160
+interpersonal	pain	2	0.00240674	2.06043859
+interpersonal	resonance	2	0.00240674	4.46838420
+interpersonal	social	5	0.00601685	0.54575102
+interpersonal	spontaneous	2	0.00240674	4.36302369
+interpersonal	synchronization	3	0.00361011	4.29848517
+interpersonal	synchrony	4	0.00481348	3.40751224
+interpersonal	through	3	0.00361011	3.77523702
+interpersonal brain	social	2	0.00240674	2.17499156
+interpersonal brain	synchronization	2	0.00240674	6.43855133
+interpersonal motor	resonance	2	0.00240674	7.70706266
+intimate	partner	2	0.00240674	7.01391547
+intimate	partner violence	2	0.00240674	8.11252776
+intimate	violence	2	0.00240674	6.72623340
+intimate partner	violence	2	0.00240674	7.82484569
+intranasal	oxytocin	2	0.00240674	6.43855133
+intrinsic	network	3	0.00361011	2.97672933
+intrinsic brain	network	2	0.00240674	3.89302006
+introduction	social	2	0.00240674	2.86813874
+invasive	non	2	0.00240674	5.16808878
+invasive	stimulation	2	0.00240674	4.13284611
+investigating	pain	2	0.00240674	4.04635408
+investigating	role	3	0.00361011	4.41259847
+investigation	risk taking	2	0.00240674	6.72623340
+investigation	taking	2	0.00240674	5.87893554
+involving	modulates	2	0.00240674	4.53831122
+involving	outcome	2	0.00240674	7.41938058
+isolation	social	2	0.00240674	2.86813874
+joint	neural	2	0.00240674	0.98409865
+joint	related	2	0.00240674	3.06267176
+judgement	moral	2	0.00240674	6.72623340
+judgments	social	2	0.00240674	2.86813874
+junction	right	2	0.00240674	3.63708668
+junction	right temporoparietal	2	0.00240674	6.37792671
+junction	role	2	0.00240674	3.11983017
+junction	spontaneous	2	0.00240674	5.46163598
+junction	temporoparietal	5	0.00601685	5.97246160
+language	neural	2	0.00240674	0.45800555
+language	processing	5	0.00601685	2.24059779
+language processing	related	2	0.00240674	4.24132675
+large	scale	2	0.00240674	9.21114005
+late	neural	3	0.00361011	1.24646291
+late	neural correlates	2	0.00240674	3.59892477
+late	responses	2	0.00240674	2.54704996
+late	well	2	0.00240674	4.36302369
+late adolescence	well	2	0.00240674	6.37792671
+later	social	2	0.00240674	2.86813874
+lateral	prefrontal	4	0.00481348	3.79281989
+lateral	prefrontal cortex	2	0.00240674	3.51740791
+learning	making	2	0.00240674	2.66005972
+learning	models	2	0.00240674	3.77306074
+learning	neural	4	0.00481348	0.55331573
+learning	prediction	2	0.00240674	3.81751251
+learning	reinforcement	2	0.00240674	6.21540778
+learning	reward	2	0.00240674	1.69361920
+learning	sequence	2	0.00240674	5.11679549
+learning	social	4	0.00481348	0.56555365
+learning	synchrony	2	0.00240674	2.95731124
+learning	using	2	0.00240674	2.55184613
+level	regulation	2	0.00240674	4.35132765
+life	real	2	0.00240674	4.89365194
+link	neural	2	0.00240674	1.93961009
+linked	neural	2	0.00240674	0.65867625
+linked	reward	2	0.00240674	2.49212690
+linked	social	2	0.00240674	0.67091416
+linked	use	2	0.00240674	4.87384931
+linking	neural	2	0.00240674	1.75728854
+linking	using	2	0.00240674	4.44896612
+links	neural	2	0.00240674	2.16275364
+links	processing	2	0.00240674	3.02905515
+listener	speaker	2	0.00240674	7.41938058
+live	neural	2	0.00240674	2.85590082
+long	term	3	0.00361011	8.80567494
+longitudinal	neural	4	0.00481348	1.67724583
+longitudinal	study	3	0.00361011	2.93261863
+loss	neural	2	0.00240674	1.75728854
+loss	response	2	0.00240674	4.72813750
+love	neural	2	0.00240674	2.85590082
+low	processing	2	0.00240674	2.33590796
+major	patients	2	0.00240674	3.99620429
+major	processing	2	0.00240674	1.27985529
+making	modulates	2	0.00240674	1.67611034
+making	modulates fairness	2	0.00240674	3.35320690
+making	neural	2	0.00240674	0.00000000
+making	orientation	2	0.00240674	3.09084263
+making	orientation modulates	2	0.00240674	3.30441673
+making	orientation modulates fairness	2	0.00240674	3.70988184
+making	potentials	2	0.00240674	2.43691617
+making	related	3	0.00361011	1.78459098
+making	related decision	2	0.00240674	5.65579199
+making	risky	2	0.00240674	4.40302902
+making	social	4	0.00481348	0.00593786
+making	social decision	2	0.00240674	5.65579199
+making	social value	2	0.00240674	3.21344496
+making	social value orientation	2	0.00240674	3.51572583
+making	value	3	0.00361011	3.17088534
+making	value orientation	2	0.00240674	3.35320690
+making	value orientation modulates	2	0.00240674	3.64088897
+maternal	processing	2	0.00240674	2.01745423
+matter	neural	2	0.00240674	0.00000000
+matter	predicts	2	0.00240674	2.59206735
+matter	psychopathy	2	0.00240674	5.19475703
+matter	traits	2	0.00240674	4.09614474
+matter	varies	2	0.00240674	6.29336932
+matter	volume	5	0.00601685	5.06959389
+matter	well	2	0.00240674	3.46015598
+matter	white	4	0.00481348	5.88790421
+measures	neural	3	0.00361011	1.75728854
+measures	processing	2	0.00240674	2.21812493
+mechanism	neural	4	0.00481348	1.93961009
+mechanism	underlying	2	0.00240674	4.96264481
+mechanisms	membership	2	0.00240674	3.57813776
+mechanisms	neural	8	0.00962696	1.17414225
+mechanisms	predicting	2	0.00240674	3.50402979
+mechanisms	predicting individual	2	0.00240674	3.94586254
+mechanisms	predicting individual preferences	2	0.00240674	4.19717697
+mechanisms	preferences	2	0.00240674	3.79171186
+mechanisms	preferences based	2	0.00240674	3.94586254
+mechanisms	self	3	0.00361011	1.67335490
+mechanisms	underlying	3	0.00361011	3.90949490
+media	social	3	0.00361011	2.86813874
+medial	negative	2	0.00240674	2.55312901
+medial	prefrontal	7	0.00842359	3.11274479
+medial	prefrontal cortex	6	0.00722022	3.37632932
+medial	reflect	2	0.00240674	4.47494160
+medial	role	2	0.00240674	2.31545735
+medial	self	2	0.00240674	1.39150375
+medial	temporal	2	0.00240674	4.18725953
+medial prefrontal	reflect	2	0.00240674	5.47347043
+medial prefrontal	self	2	0.00240674	2.39003258
+medial prefrontal cortex	reflect	2	0.00240674	6.03308622
+medial prefrontal cortex	self	2	0.00240674	2.94964837
+mediate	network	2	0.00240674	4.58616724
+mediated	mood	2	0.00240674	9.21114005
+mediates	trait	2	0.00240674	4.14066476
+meditation	neural	2	0.00240674	2.16275364
+meditation	training	2	0.00240674	5.95304351
+meditation training	neural	2	0.00240674	2.85590082
+meg	processing	2	0.00240674	3.02905515
+meg	study	2	0.00240674	3.70580852
+meg study	processing	2	0.00240674	3.72220233
+membership	neural mechanisms	2	0.00240674	4.08124134
+membership	predicting	2	0.00240674	4.00713337
+membership	predicting individual	2	0.00240674	4.44896612
+membership	predicting individual preferences	2	0.00240674	4.70028055
+membership	preferences	2	0.00240674	4.29481544
+membership	preferences based	2	0.00240674	4.44896612
+memory	negative	2	0.00240674	1.73636787
+memory	network	2	0.00240674	0.82496712
+memory	neural	3	0.00361011	0.00000000
+memory	non	2	0.00240674	2.50550096
+memory	older	2	0.00240674	3.30987377
+memory	older adults	2	0.00240674	4.06364558
+memory	potentials	2	0.00240674	2.23106411
+memory	recall	2	0.00240674	4.75679276
+memory	reduces	2	0.00240674	3.50402979
+memory	regulation	2	0.00240674	1.68873982
+memory	related	3	0.00361011	1.57873893
+memory	related potentials	2	0.00240674	3.19864814
+memory	retrieval	2	0.00240674	5.44993994
+memory	role	2	0.00240674	1.49869622
+memory	social	3	0.00361011	0.00000000
+memory	state	2	0.00240674	1.76106048
+memory	updating	2	0.00240674	5.44993994
+memory	visual	2	0.00240674	3.25271536
+memory	visual working	2	0.00240674	5.44993994
+memory	working	9	0.01083032	4.70272553
+men	neural	2	0.00240674	1.46960646
+men	sex	2	0.00240674	5.62762111
+men	women	2	0.00240674	6.72623340
+mental	neural	2	0.00240674	0.84099780
+mental	state	3	0.00361011	3.91282269
+mental state	neural	2	0.00240674	2.85590082
+mentalizing	meta	2	0.00240674	3.32503602
+mentalizing	mind	3	0.00361011	4.24132675
+mentalizing	network	3	0.00361011	2.79440777
+mentalizing	social	4	0.00481348	1.36406134
+mentalizing	theory	2	0.00240674	4.12354372
+mentalizing network	mind	2	0.00240674	5.33993904
+mentalizing network	theory	2	0.00240674	5.62762111
+messages	response	2	0.00240674	4.72813750
+meta	neural	2	0.00240674	0.00000000
+meta	neuroimaging	3	0.00361011	3.67643391
+meta	neuroimaging studies	2	0.00240674	4.42364831
+meta	pain	3	0.00361011	2.01570270
+meta	pain empathy	2	0.00240674	4.13596624
+meta	processing	4	0.00481348	0.72647005
+meta	review	3	0.00361011	3.44281906
+meta	social	5	0.00601685	0.09555002
+meta	studies	5	0.00601685	3.73050113
+meta analysis	neuroimaging	3	0.00361011	4.12663491
+meta analysis	neuroimaging studies	2	0.00240674	4.87384931
+meta analysis	pain	3	0.00361011	2.46590370
+meta analysis	pain empathy	2	0.00240674	4.58616724
+meta analysis	processing	4	0.00481348	1.17667105
+meta analysis	review	2	0.00240674	3.48755495
+meta analysis	social	5	0.00601685	0.54575102
+meta analysis	studies	5	0.00601685	4.18070213
+methodological	social	2	0.00240674	2.86813874
+midfrontal	theta	2	0.00240674	6.07564584
+mind	network	4	0.00481348	2.10126059
+mind	neural	4	0.00481348	0.37099417
+mind	neural correlates	2	0.00240674	2.43577396
+mind	preterm	2	0.00240674	4.64679186
+mind	processing	3	0.00361011	0.94961360
+mind	social	4	0.00481348	0.38323209
+mind	theory	11	0.01323706	4.84746256
+mirror	neuron	3	0.00361011	7.11107922
+mirror	social	2	0.00240674	1.61537577
+mirror neuron	social	2	0.00240674	2.17499156
+mode	network	12	0.01444043	3.26441140
+mode	network connectivity	3	0.00361011	4.06074282
+mode	self	2	0.00240674	1.22242742
+mode	social	3	0.00361011	0.16008854
+mode	social anxiety	2	0.00240674	3.84633294
+mode network	self	2	0.00240674	1.53258235
+mode network	social	3	0.00361011	0.47024347
+mode network	social anxiety	2	0.00240674	4.15648787
+mode network connectivity	social	2	0.00240674	1.95184801
+model	social	2	0.00240674	2.17499156
+modeling	social	2	0.00240674	2.17499156
+modeling	using	2	0.00240674	4.85443123
+modelling	social	2	0.00240674	0.56555365
+modelling	using	2	0.00240674	3.24499331
+modelling	using dynamic	2	0.00240674	4.26949763
+modelling	using dynamic causal	2	0.00240674	4.46620792
+models	regulation	2	0.00240674	3.00759290
+models	social	2	0.00240674	0.42579170
+models	using	3	0.00361011	3.51069648
+models	using connectome	2	0.00240674	5.67018073
+models	using connectome based	2	0.00240674	6.76879302
+moderates	response	2	0.00240674	5.13360261
+moderating	role	3	0.00361011	4.16128404
+modulate	social	3	0.00361011	2.35731312
+modulated	risk	2	0.00240674	6.21540778
+modulates	neural	5	0.00601685	0.00000000
+modulates	neural responses	3	0.00361011	2.47992309
+modulates	orientation	3	0.00361011	3.07197415
+modulates	other	2	0.00240674	2.88008314
+modulates	others	2	0.00240674	2.70572975
+modulates	outcome	2	0.00240674	4.13284611
+modulates	oxytocin	2	0.00240674	2.45886968
+modulates	oxytocin differentially	2	0.00240674	5.23145840
+modulates	pain	2	0.00240674	1.31943539
+modulates	potentials	2	0.00240674	2.01258257
+modulates	prefrontal	2	0.00240674	0.82473915
+modulates	prefrontal cortex	2	0.00240674	1.24247435
+modulates	processing	8	0.00962696	1.12881503
+modulates	related	3	0.00361011	1.36025739
+modulates	responses	5	0.00601685	1.49856206
+modulates	social	10	0.01203369	0.49789500
+modulates	social comparison	2	0.00240674	3.62202049
+modulates	social value	3	0.00361011	3.19457647
+modulates	social value orientation	3	0.00361011	3.49685734
+modulates	value	3	0.00361011	2.74655175
+modulates	value orientation	3	0.00361011	3.33433841
+modulates	ventromedial	2	0.00240674	2.39824505
+modulates	ventromedial prefrontal	2	0.00240674	3.09139223
+modulates	ventromedial prefrontal cortex	2	0.00240674	3.72738100
+modulates fairness	orientation	2	0.00240674	4.34360560
+modulates fairness	social	2	0.00240674	0.56555365
+modulates fairness	social value	2	0.00240674	4.46620792
+modulates fairness	social value orientation	2	0.00240674	4.76848880
+modulates fairness	value	2	0.00240674	4.01818320
+modulates fairness	value orientation	2	0.00240674	4.60596987
+modulates neural	responses	2	0.00240674	4.56195298
+modulation	neural	3	0.00361011	2.00860296
+modulation	responses	2	0.00240674	3.30919001
+monetary	neural	3	0.00361011	1.06414135
+monetary	neural responses	2	0.00240674	3.85691505
+monetary	responses	2	0.00240674	2.36472840
+monetary	reward	6	0.00722022	3.59073919
+monetary	social	3	0.00361011	1.07637927
+monetary	social reward	2	0.00240674	5.14211330
+monitoring	neural	2	0.00240674	2.16275364
+moral	neural	2	0.00240674	0.37099417
+moral	neural processing	2	0.00240674	5.22215601
+moral	permissibility	2	0.00240674	5.62762111
+moral	processing	2	0.00240674	1.23729568
+moral	threat	2	0.00240674	3.27624586
+more	representations	2	0.00240674	6.32076829
+morphometry	surface	2	0.00240674	6.85976479
+morphometry	surface based	2	0.00240674	7.95837708
+mother	neural	5	0.00601685	2.16275364
+mother child	neural	3	0.00361011	2.85590082
+mothers	neural	6	0.00722022	2.34507520
+mothers	processing	2	0.00240674	2.11276441
+motor	observation	2	0.00240674	5.50983808
+motor	resonance	3	0.00361011	5.91530319
+mpfc	roles	2	0.00240674	8.11252776
+mpfc	social	2	0.00240674	1.76952645
+mri	study	2	0.00240674	3.48266496
+multi	neural	2	0.00240674	2.16275364
+multivariate	neural	2	0.00240674	2.16275364
+multivariate	regulation	2	0.00240674	4.75679276
+multivariate neural	regulation	2	0.00240674	5.44993994
+music	performers	2	0.00240674	8.51799287
+music	reward	2	0.00240674	3.99620429
+mvpa	overlap	2	0.00240674	9.21114005
+n170	processing	2	0.00240674	2.11276441
+n170	related	2	0.00240674	3.32503602
+navigation	social	4	0.00481348	2.05720852
+navigation	social cerebellum	2	0.00240674	7.70706266
+near	spectroscopy	2	0.00240674	6.03308622
+near infrared	spectroscopy	2	0.00240674	6.72623340
+negative	network	2	0.00240674	0.87259517
+negative	network connectivity	2	0.00240674	3.05522095
+negative	neural	6	0.00722022	0.24094105
+negative	neural correlates	2	0.00240674	1.90025572
+negative	neuroticism	2	0.00240674	4.80442080
+negative	prefrontal	2	0.00240674	1.09084874
+negative	processing	4	0.00481348	0.70177744
+negative	reduces	2	0.00240674	3.55165784
+negative	reward	2	0.00240674	0.97577941
+negative	self	5	0.00601685	1.53866139
+negative	social	7	0.00842359	0.40732964
+negative	social cognitive	2	0.00240674	3.48266496
+negative	stimuli	3	0.00361011	3.22888444
+negative	symptoms	2	0.00240674	2.27869216
+negative	trait	2	0.00240674	2.29889487
+negative emotion	neural	2	0.00240674	2.85590082
+neighborhood	neural	2	0.00240674	2.16275364
+network	neural	6	0.00722022	0.00000000
+network	patterns	3	0.00361011	2.28358215
+network	perception	2	0.00240674	1.25396273
+network	preterm	2	0.00240674	3.19987288
+network	psychopathology	2	0.00240674	3.89302006
+network	relationship	2	0.00240674	2.38894266
+network	risk	2	0.00240674	1.59043497
+network	salience	2	0.00240674	3.48755495
+network	self	3	0.00361011	0.11643502
+network	social	12	0.01444043	0.03492539
+network	social anxiety	2	0.00240674	2.33487544
+network	social cognitive	2	0.00240674	2.57126422
+network	synchrony	2	0.00240674	1.32807070
+network	systems	2	0.00240674	3.89302006
+network	theory	2	0.00240674	1.69579548
+network	triple	2	0.00240674	4.58616724
+network	underlying	2	0.00240674	1.94710991
+network connectivity	social	4	0.00481348	1.11893888
+network connectivity during	social	2	0.00240674	2.86813874
+networks	neural	5	0.00601685	0.18867262
+networks	non	2	0.00240674	2.68318213
+networks	pain	2	0.00240674	1.71559811
+networks	perception	2	0.00240674	2.29541660
+networks	predicts	2	0.00240674	1.92631914
+networks	reappraisal	2	0.00240674	3.32503602
+networks	recruit	2	0.00240674	5.62762111
+networks	resting	4	0.00481348	2.47062069
+networks	resting state	4	0.00481348	3.30034341
+networks	salience	2	0.00240674	4.52900883
+networks	social	6	0.00722022	0.38323209
+networks	state	4	0.00481348	2.63188884
+networks	study	3	0.00361011	1.22090187
+networks	within	2	0.00240674	3.48755495
+neural	neuroscience	2	0.00240674	0.00000000
+neural	non	2	0.00240674	0.00000000
+neural	older	2	0.00240674	0.71583466
+neural	older adults	2	0.00240674	1.46960646
+neural	oscillations	2	0.00240674	0.77645928
+neural	other	4	0.00481348	1.19767275
+neural	others	4	0.00481348	1.02331936
+neural	oxytocin	2	0.00240674	0.08331210
+neural	pain	5	0.00601685	0.00000000
+neural	parent	2	0.00240674	2.85590082
+neural	parental	3	0.00361011	2.34507520
+neural	parents	2	0.00240674	1.75728854
+neural	pass	2	0.00240674	2.85590082
+neural	pattern	3	0.00361011	1.55661784
+neural	patterns	2	0.00240674	0.14785062
+neural	peer	2	0.00240674	1.24646291
+neural	people	2	0.00240674	2.85590082
+neural	perceived	2	0.00240674	1.46960646
+neural	perceiving	2	0.00240674	2.85590082
+neural	perception	3	0.00361011	0.00000000
+neural	performance	2	0.00240674	2.16275364
+neural	personal	2	0.00240674	0.77645928
+neural	perspective	2	0.00240674	0.60460903
+neural	positive	4	0.00481348	1.53414498
+neural	power	2	0.00240674	2.85590082
+neural	predict	2	0.00240674	0.90999067
+neural	predicting	2	0.00240674	0.21684349
+neural	predicting individual	2	0.00240674	0.65867625
+neural	predicting individual preferences	2	0.00240674	0.90999067
+neural	predicts	6	0.00722022	0.25321114
+neural	preferences	2	0.00240674	0.50452557
+neural	preferences based	2	0.00240674	0.65867625
+neural	prefrontal	2	0.00240674	0.00000000
+neural	prefrontal cortex	2	0.00240674	0.00000000
+neural	pressure	2	0.00240674	2.85590082
+neural	processes	2	0.00240674	1.46960646
+neural	processing	22	0.02647413	0.00000000
+neural	psychological	3	0.00361011	2.85590082
+neural	ptsd	2	0.00240674	2.85590082
+neural	race	2	0.00240674	0.98409865
+neural	reactivity	5	0.00601685	0.75176667
+neural	real	3	0.00361011	0.95878084
+neural	real world	3	0.00361011	2.34507520
+neural	reappraisal	2	0.00240674	0.55331573
+neural	recognition	2	0.00240674	0.18175217
+neural	recognizing	2	0.00240674	2.85590082
+neural	reduced	2	0.00240674	0.98409865
+neural	regulation	7	0.00842359	0.34746368
+neural	rejection	2	0.00240674	2.85590082
+neural	relate	2	0.00240674	2.85590082
+neural	related	7	0.00842359	0.00000000
+neural	relationship	2	0.00240674	0.65867625
+neural	representation	3	0.00361011	2.34507520
+neural	representations	6	0.00722022	1.75728854
+neural	response	10	0.01203369	1.08094847
+neural	responses	25	0.03008424	0.73244240
+neural	resting	2	0.00240674	0.00000000
+neural	reveals	3	0.00361011	2.34507520
+neural	reward	15	0.01805054	0.34901527
+neural	reward processing	4	0.00481348	1.93961009
+neural	rewards	2	0.00240674	2.16275364
+neural	risk	4	0.00481348	0.55331573
+neural	risk taking	2	0.00240674	1.75728854
+neural	role	5	0.00601685	0.00000000
+neural	self	13	0.01564380	0.00000000
+neural	sensitivity	9	0.01083032	1.44220749
+neural	shared	8	0.00962696	1.93961009
+neural	shock	2	0.00240674	1.24646291
+neural	sibling	2	0.00240674	2.85590082
+neural	side	3	0.00361011	2.00860296
+neural	signatures	7	0.00842359	2.09376077
+neural	similarity	2	0.00240674	1.46960646
+neural	social	45	0.05415162	0.00000000
+neural	social exclusion	2	0.00240674	0.77645928
+neural	social feedback	4	0.00481348	1.46960646
+neural	social reward	3	0.00361011	1.38956376
+neural	social support	2	0.00240674	1.75728854
+neural	social threat	2	0.00240674	1.46960646
+neural	social touch	3	0.00361011	1.87507157
+neural	socially	2	0.00240674	2.85590082
+neural	speaker	2	0.00240674	1.75728854
+neural	speech	2	0.00240674	2.16275364
+neural	state	3	0.00361011	0.00000000
+neural	stereotype	2	0.00240674	2.85590082
+neural	stimuli	3	0.00361011	0.58721728
+neural	stress	2	0.00240674	0.14785062
+neural	structural	2	0.00240674	0.60460903
+neural	study	8	0.00962696	0.00000000
+neural	substrates	5	0.00601685	2.51942859
+neural	successful	2	0.00240674	1.75728854
+neural	support	3	0.00361011	0.86347066
+neural	sustained	2	0.00240674	2.85590082
+neural	symptoms	3	0.00361011	0.04249011
+neural	synchronization	3	0.00361011	1.18192439
+neural	synchrony	4	0.00481348	0.29095147
+neural	system	2	0.00240674	0.60460903
+neural	taking	3	0.00361011	1.31545578
+neural	theory	3	0.00361011	0.37099417
+neural	threat	8	0.00962696	0.79220764
+neural	through	3	0.00361011	0.65867625
+neural	time	4	0.00481348	1.19767275
+neural	touch	4	0.00481348	0.63127727
+neural	training	3	0.00361011	0.69641657
+neural	underlying	9	0.01083032	1.72092089
+neural	underpinnings	4	0.00481348	2.16275364
+neural	using	3	0.00361011	0.00000000
+neural	value	2	0.00240674	0.00000000
+neural	variation	2	0.00240674	1.46960646
+neural	versus	2	0.00240674	1.24646291
+neural	vicarious	3	0.00361011	0.77645928
+neural	violations	2	0.00240674	2.16275364
+neural	visual	2	0.00240674	0.65867625
+neural	vocal	2	0.00240674	1.35182343
+neural	well	3	0.00361011	0.42815259
+neural	without	2	0.00240674	1.46960646
+neural	words	2	0.00240674	2.85590082
+neural	world	3	0.00361011	1.75728854
+neural	young	4	0.00481348	1.15115273
+neural	young adults	2	0.00240674	1.75728854
+neural	youth	3	0.00361011	1.12129977
+neural activity	prefrontal	2	0.00240674	3.70580852
+neural activity	prefrontal cortex	2	0.00240674	4.12354372
+neural bases	social	2	0.00240674	2.86813874
+neural basis	self	2	0.00240674	4.33594273
+neural circuitry	predicts	2	0.00240674	5.50983808
+neural correlates	perception	2	0.00240674	2.28162328
+neural correlates	processing	5	0.00601685	1.04118080
+neural correlates	regulation	2	0.00240674	1.85262768
+neural correlates	self	4	0.00481348	1.43177765
+neural correlates	side	2	0.00240674	4.36106482
+neural correlates	social	6	0.00722022	0.36943877
+neural correlates	successful	2	0.00240674	4.51521550
+neural correlates	variation	2	0.00240674	4.22753343
+neural correlates	well	3	0.00361011	3.18607956
+neural dynamics	processing	4	0.00481348	2.46943936
+neural dynamics	reward	2	0.00240674	2.74344133
+neural dynamics	reward processing	2	0.00240674	5.65579199
+neural dynamics	social	3	0.00361011	1.32769370
+neural dynamics	study	3	0.00361011	2.85851066
+neural mechanisms	predicting	2	0.00240674	4.00713337
+neural mechanisms	predicting individual	2	0.00240674	4.44896612
+neural mechanisms	predicting individual preferences	2	0.00240674	4.70028055
+neural mechanisms	preferences	2	0.00240674	4.29481544
+neural mechanisms	preferences based	2	0.00240674	4.44896612
+neural mechanisms	underlying	2	0.00240674	4.00713337
+neural networks	study	2	0.00240674	4.39895570
+neural processing	social	2	0.00240674	1.36406134
+neural representations	social	3	0.00361011	2.86813874
+neural response	social	2	0.00240674	1.36406134
+neural responses	parental	2	0.00240674	5.13784890
+neural responses	perceived	2	0.00240674	4.66784527
+neural responses	regulation	2	0.00240674	2.29293952
+neural responses	related	2	0.00240674	1.77747351
+neural responses	reward	3	0.00361011	1.93781616
+neural responses	self	2	0.00240674	1.17894231
+neural responses	social	7	0.00842359	0.96390129
+neural responses	stimuli	2	0.00240674	3.37999098
+neural responses	threat	2	0.00240674	2.60415209
+neural responses	traits	2	0.00240674	3.85691505
+neural sensitivity	reward	3	0.00361011	3.48537867
+neural sensitivity	social	3	0.00361011	1.66416593
+neural sensitivity	social threat	2	0.00240674	6.21540778
+neural sensitivity	threat	2	0.00240674	4.15171459
+neural substrates	shared	2	0.00240674	6.90855496
+neural underpinnings	social	2	0.00240674	2.86813874
+neurocognitive	self	2	0.00240674	4.33594273
+neuroimaging	processing	3	0.00361011	1.87637564
+neuroimaging	studies	2	0.00240674	4.25179805
+neuron	social	2	0.00240674	1.61537577
+neurophysiological	responses	2	0.00240674	3.86880580
+neurophysiological	self	2	0.00240674	3.64279555
+neuroscience	perspective	3	0.00361011	4.44754263
+neuroscience	social	13	0.01564380	1.82217018
+neuroscience	social cognitive	4	0.00481348	4.97161348
+neuroscience	using	2	0.00240674	2.62980767
+neuroscientists	social	2	0.00240674	2.86813874
+neutral	processing	2	0.00240674	2.33590796
+non	preliminary	2	0.00240674	4.76262368
+non	processing	2	0.00240674	0.77776335
+non	reward	2	0.00240674	1.74491250
+non	social	6	0.00722022	1.02231205
+non	stimulation	2	0.00240674	2.28701942
+non	stimuli	2	0.00240674	3.59255242
+non invasive	stimulation	2	0.00240674	4.53831122
+non social	social	3	0.00361011	2.35731312
+normativity	social	2	0.00240674	2.86813874
+observed	response	2	0.00240674	5.13360261
+observed	social	2	0.00240674	2.17499156
+observers	role	2	0.00240674	4.56674915
+observers	visual	2	0.00240674	6.32076829
+older	training	2	0.00240674	4.50612453
+older adults	training	2	0.00240674	5.25989633
+one	social	2	0.00240674	2.86813874
+online	self	2	0.00240674	3.64279555
+online	social	2	0.00240674	2.17499156
+opioid	receptor	2	0.00240674	6.21540778
+opioid	social	2	0.00240674	1.48184438
+orbitofrontal	reward	2	0.00240674	2.54928531
+orbitofrontal	well	2	0.00240674	4.23786054
+orbitofrontal cortex	reward	2	0.00240674	3.07991356
+orbitofrontal cortex	well	2	0.00240674	4.76848880
+orientation	processing	2	0.00240674	1.15725297
+orientation	social	3	0.00361011	0.70865449
+orientation	social value	3	0.00361011	4.60930877
+orientation	value	3	0.00361011	4.16128404
+orientation modulates	processing	2	0.00240674	1.37082707
+orientation modulates	social	3	0.00361011	0.92222859
+orientation modulates	social value	3	0.00361011	4.82288287
+orientation modulates	value	3	0.00361011	4.37485815
+orientation modulates fairness	social	2	0.00240674	0.92222859
+orientation modulates fairness	social value	2	0.00240674	4.82288287
+orientation modulates fairness	value	2	0.00240674	4.37485815
+oscillations	potentials	2	0.00240674	3.91282269
+oscillations	related	2	0.00240674	2.85503239
+oscillations	related potentials	2	0.00240674	4.88040671
+other	prefrontal cortex	2	0.00240674	2.87078075
+other	self	5	0.00601685	2.90085820
+other	study	2	0.00240674	2.04758044
+others	pain	2	0.00240674	2.77338840
+others	responses	3	0.00361011	2.44168944
+others	social	4	0.00481348	1.03555728
+outcome	social	2	0.00240674	1.76952645
+outcomes	reward	3	0.00361011	3.59073919
+outcomes	social	2	0.00240674	1.36406134
+outcomes	study	2	0.00240674	2.89487830
+over	right	2	0.00240674	4.67854056
+over	stimulation	2	0.00240674	4.13284611
+over	transcranial	2	0.00240674	4.85443123
+oxytocin	response	2	0.00240674	3.05416107
+oxytocin	role	2	0.00240674	2.48730761
+oxytocin	social	3	0.00361011	0.50101512
+pain	physical	2	0.00240674	4.04635408
+pain	potentials	2	0.00240674	2.08024122
+pain	processing	3	0.00361011	0.21564443
+pain	reappraisal	2	0.00240674	2.99653195
+pain	reduces	2	0.00240674	3.35320690
+pain	responses	6	0.00722022	1.74854226
+pain	role	2	0.00240674	1.34787333
+pain	social	9	0.01083032	0.46019313
+pain	social feedback	2	0.00240674	3.21967551
+pain	study	3	0.00361011	0.89239780
+pain	support	2	0.00240674	2.90122177
+pain	touch	2	0.00240674	2.38134631
+pain	vicarious	4	0.00481348	3.50735758
+parents	responses	2	0.00240674	3.46334069
+parietal	prefrontal	2	0.00240674	4.11127362
+parietal	temporo	2	0.00240674	8.51799287
+partner	related	2	0.00240674	3.83586164
+partner	violence	2	0.00240674	6.72623340
+patients	recognition	2	0.00240674	3.76440268
+patients	schizophrenia	2	0.00240674	5.74540415
+patients	social	5	0.00601685	1.01184075
+patients	trauma	2	0.00240674	5.52226060
+pattern	self	2	0.00240674	2.63119464
+patterns	reveals	2	0.00240674	5.58679912
+patterns	social	2	0.00240674	0.16008854
+patterns	structural	2	0.00240674	4.25179805
+peer	risk	2	0.00240674	4.60596987
+peer	risk taking	2	0.00240674	6.50308985
+peer	taking	2	0.00240674	5.65579199
+perceived	processing	2	0.00240674	2.33590796
+perceived	responses	2	0.00240674	3.17565862
+perception	social	3	0.00361011	0.00000000
+perception	study	4	0.00481348	1.75989837
+perception	time	2	0.00240674	3.52756028
+perception	vocal	2	0.00240674	4.37485815
+perception	voice	2	0.00240674	4.78032325
+person	within	2	0.00240674	7.07107389
+personal	processing	3	0.00361011	2.04822589
+personal	relevance	3	0.00361011	5.92772571
+personal	self	2	0.00240674	2.25650119
+personal	social	2	0.00240674	0.78869720
+personal relevance	processing	3	0.00361011	2.87490447
+perspective	processing	2	0.00240674	1.47091053
+perspective	role	2	0.00240674	3.00860453
+perspective	social	2	0.00240674	0.61684694
+perspective	taking	3	0.00361011	5.41940321
+physical	social	2	0.00240674	1.61537577
+physical pain	social	2	0.00240674	2.86813874
+physiological	social	2	0.00240674	2.17499156
+physiological	subjective	2	0.00240674	6.50308985
+placebo	study	2	0.00240674	3.30034341
+positive	predicts	2	0.00240674	3.49493506
+positive	social	3	0.00361011	1.25870083
+positive	training	2	0.00240674	4.63128767
+posterior	self	2	0.00240674	2.46414055
+posterior	social	2	0.00240674	0.99633656
+postpartum	symptoms	2	0.00240674	4.60596987
+postpartum depressive	symptoms	2	0.00240674	5.29911705
+potential	related	4	0.00481348	3.54817957
+potential	study	4	0.00481348	3.01266134
+potential study	related	3	0.00361011	3.83586164
+potentials	processing	2	0.00240674	0.50332650
+potentials	related	8	0.00962696	3.10189247
+potentials	responses	2	0.00240674	1.34307716
+potentials	social	2	0.00240674	0.00000000
+predict	social	3	0.00361011	1.32769370
+predicting	preferences	2	0.00240674	4.22070747
+predicting	preferences based	2	0.00240674	4.37485815
+predicting	using	2	0.00240674	2.90852108
+predicting individual	preferences	2	0.00240674	4.66254022
+predicting individual	preferences based	2	0.00240674	4.81669090
+prediction	processing	2	0.00240674	1.32430705
+prediction	social	4	0.00481348	1.16339065
+predicts	reduced	2	0.00240674	3.63803590
+predicts	regulatory	2	0.00240674	4.41122579
+predicts	resting	3	0.00361011	2.06515558
+predicts	resting state	2	0.00240674	2.48941319
+predicts	risk	2	0.00240674	2.51410580
+predicts	self	3	0.00361011	1.04010586
+predicts	similarity	2	0.00240674	4.12354372
+predicts	social	3	0.00361011	0.00000000
+predicts	state	2	0.00240674	1.82095862
+predicts	well	2	0.00240674	2.67662473
+prefrontal	reflect	2	0.00240674	3.01266134
+prefrontal	regulation	2	0.00240674	1.04322069
+prefrontal	reward	3	0.00361011	0.68809734
+prefrontal	right	2	0.00240674	1.37043360
+prefrontal	role	3	0.00361011	1.25864219
+prefrontal	self	3	0.00361011	0.33468859
+prefrontal	social	7	0.00842359	0.00000000
+prefrontal	social behavior	2	0.00240674	3.70580852
+prefrontal	stimulation	5	0.00601685	1.74102988
+prefrontal	theta	2	0.00240674	2.36207377
+prefrontal	transcranial	2	0.00240674	1.54632427
+prefrontal	transcranial direct	2	0.00240674	2.31951416
+prefrontal	transcranial direct current	2	0.00240674	3.01266134
+prefrontal	ventromedial	9	0.01083032	3.47528486
+prefrontal	within	2	0.00240674	2.66435464
+prefrontal cortex	reflect	2	0.00240674	3.43039654
+prefrontal cortex	reward	3	0.00361011	1.10583254
+prefrontal cortex	right	2	0.00240674	1.78816880
+prefrontal cortex	role	3	0.00361011	1.67637740
+prefrontal cortex	self	3	0.00361011	0.75242379
+prefrontal cortex	social	7	0.00842359	0.13191766
+prefrontal cortex	social behavior	2	0.00240674	4.12354372
+prefrontal cortex	stimulation	4	0.00481348	1.93562153
+prefrontal cortex	transcranial	2	0.00240674	1.96405947
+prefrontal cortex	transcranial direct	2	0.00240674	2.73724936
+prefrontal cortex	transcranial direct current	2	0.00240674	3.43039654
+prefrontal cortex	ventromedial	8	0.00962696	3.77523702
+prefrontal cortex	within	2	0.00240674	3.08208984
+preliminary	processing	2	0.00240674	2.21812493
+preliminary	related	2	0.00240674	3.43039654
+preliminary	study	3	0.00361011	3.30034341
+preterm	theory	2	0.00240674	4.93447393
+preterm	very	2	0.00240674	7.13169851
+processes	social	2	0.00240674	1.48184438
+processing	race	3	0.00361011	2.25586526
+processing	referential	3	0.00361011	2.51822952
+processing	related	4	0.00481348	0.13868339
+processing	related potentials	2	0.00240674	1.47091053
+processing	relevance	3	0.00361011	2.51822952
+processing	resonance	2	0.00240674	2.21812493
+processing	responses	4	0.00481348	0.00000000
+processing	responses during	2	0.00240674	3.02905515
+processing	reward	7	0.00842359	0.45317672
+processing	risk	2	0.00240674	0.72647005
+processing	role	4	0.00481348	0.46410579
+processing	self	7	0.00842359	0.09976797
+processing	self referential	3	0.00361011	2.87490447
+processing	sensitivity	2	0.00240674	0.80443159
+processing	signatures	2	0.00240674	1.70729931
+processing	social	19	0.02286402	0.00000000
+processing	social comparison	2	0.00240674	2.11276441
+processing	social feedback	4	0.00481348	2.33590796
+processing	social reward	2	0.00240674	1.85040015
+processing	social value	2	0.00240674	1.27985529
+processing	social value orientation	2	0.00240674	1.58213616
+processing	stimuli	2	0.00240674	1.04805368
+processing	stress	2	0.00240674	1.01415212
+processing	study	11	0.01323706	0.61476606
+processing	task	3	0.00361011	1.93044286
+processing	temporal	4	0.00481348	2.33590796
+processing	theory	3	0.00361011	1.23729568
+processing	threat	2	0.00240674	0.27221478
+processing	trait	2	0.00240674	0.52352921
+processing	value	2	0.00240674	0.83183057
+processing	value orientation	2	0.00240674	1.41961723
+processing	value orientation modulates	2	0.00240674	1.70729931
+processing	without	2	0.00240674	2.33590796
+processing during	social	2	0.00240674	2.17499156
+production	prosody	2	0.00240674	8.51799287
+prosocial	reward	2	0.00240674	2.89759201
+prosocial	social	2	0.00240674	1.07637927
+prosocial	vicarious	2	0.00240674	4.93447393
+prosocial behavior	vicarious	2	0.00240674	6.72623340
+psychopathic	traits	3	0.00361011	6.50308985
+punishment	reward	2	0.00240674	4.68935148
+race	social	2	0.00240674	0.99633656
+reactivity	regulation	2	0.00240674	2.42951505
+reactivity	related	3	0.00361011	2.31951416
+reactivity	subjective	2	0.00240674	4.17581215
+real	social	2	0.00240674	0.56555365
+real	world	4	0.00481348	6.09762474
+real world	social	2	0.00240674	1.95184801
+reality	virtual	2	0.00240674	9.21114005
+reappraisal	success	2	0.00240674	5.80994267
+receptor	role	2	0.00240674	3.65045842
+receptor gene	role	2	0.00240674	5.25989633
+recognition	social	2	0.00240674	0.19399009
+recognition	specific	2	0.00240674	4.92755349
+reduced	striatal	2	0.00240674	6.64619069
+reduced	youth	2	0.00240674	5.19927171
+reduces	reward	2	0.00240674	2.74344133
+reduces	stimulation	2	0.00240674	3.28554825
+referential	self	3	0.00361011	3.13196992
+referential processing	self	3	0.00361011	3.48864487
+reflects	social	2	0.00240674	2.86813874
+regulation	responses	2	0.00240674	0.80075287
+regulation	self	2	0.00240674	0.57474261
+regulation	social	4	0.00481348	0.00000000
+regulation	social exclusion	2	0.00240674	3.37049839
+regulation	strategy	2	0.00240674	4.35132765
+regulation	use	2	0.00240674	3.30987377
+regulatory	self	2	0.00240674	3.23733044
+related	responses	4	0.00481348	0.97843404
+related	reward	5	0.00601685	1.32897609
+related	right	2	0.00240674	1.50048673
+related	self	5	0.00601685	0.97556734
+related	sharing	2	0.00240674	4.93447393
+related	social	4	0.00481348	0.00000000
+related	speech	2	0.00240674	4.24132675
+related	stress	2	0.00240674	2.22642373
+related	study	4	0.00481348	0.81543676
+related	threat	3	0.00361011	1.88995150
+related brain	reward	3	0.00361011	3.99620429
+related brain activity	reward	2	0.00240674	4.68935148
+related potential	study	3	0.00361011	3.55165784
+relationship	social	6	0.00722022	1.76952645
+representational	social	2	0.00240674	2.17499156
+representations	social	4	0.00481348	1.36406134
+representations	strength	2	0.00240674	6.32076829
+response	reward	3	0.00361011	1.71042632
+response	social	5	0.00601685	0.40003921
+response	study	2	0.00240674	1.01456543
+response	touch	2	0.00240674	2.90897906
+responses	reward	6	0.00722022	1.13877669
+responses	role	3	0.00361011	1.01617437
+responses	self	4	0.00481348	0.37990284
+responses	social	15	0.01805054	0.23385469
+responses	social feedback	2	0.00240674	2.48251144
+responses	social reward	2	0.00240674	2.69015080
+responses	stimuli	2	0.00240674	1.88780433
+responses	threat	2	0.00240674	1.11196543
+responses	touch	2	0.00240674	1.64418225
+responses	training	2	0.00240674	1.99700362
+responses	traits	2	0.00240674	2.36472840
+responses	vicarious	2	0.00240674	2.07704633
+responses	violations	2	0.00240674	3.86880580
+responses	voices	2	0.00240674	3.86880580
+responses during	social	2	0.00240674	2.17499156
+resting	self	2	0.00240674	0.48579513
+resting	social	2	0.00240674	0.00000000
+resting	state	15	0.01805054	3.68701602
+resting	state connectivity	3	0.00361011	5.36099245
+resting	state functional	4	0.00481348	4.66784527
+resting	state functional connectivity	4	0.00481348	5.36099245
+resting	state networks	3	0.00361011	5.36099245
+resting	theta	2	0.00240674	2.91864542
+resting	tpj	2	0.00240674	2.91864542
+resting	trait	3	0.00361011	2.56778444
+resting	trait impulsivity	2	0.00240674	4.26238016
+resting eeg	theta	2	0.00240674	5.15935510
+resting eeg	tpj	2	0.00240674	5.15935510
+resting state	self	2	0.00240674	1.31551784
+resting state	trait	3	0.00361011	3.39750716
+resting state	trait impulsivity	2	0.00240674	5.09210288
+review	studies	3	0.00361011	4.42364831
+review	systematic	5	0.00601685	5.62762111
+reward	risk	2	0.00240674	1.69361920
+reward	self	4	0.00481348	0.50730133
+reward	sensitivity	5	0.00601685	2.68787147
+reward	social	11	0.01323706	0.05109825
+reward	social threat	2	0.00240674	3.30305711
+reward	substance	2	0.00240674	3.43658851
+reward	substance use	2	0.00240674	4.68935148
+reward	system	2	0.00240674	2.43805968
+reward	threat	3	0.00361011	1.64482904
+reward	use	2	0.00240674	2.54928531
+reward	valuation	2	0.00240674	3.99620429
+reward	ventromedial	3	0.00361011	2.26160324
+reward	ventromedial prefrontal	3	0.00361011	2.95475042
+reward	ventromedial prefrontal cortex	3	0.00361011	3.59073919
+reward	vicarious	2	0.00240674	2.20444483
+reward	weight	2	0.00240674	3.59073919
+reward	youth	2	0.00240674	2.54928531
+reward processing	social	2	0.00240674	1.25870083
+right	role	4	0.00481348	2.51905631
+right	social	3	0.00361011	0.00000000
+right	stimulation	2	0.00240674	1.79747119
+right	stimulation over	2	0.00240674	5.08400567
+right	temporoparietal	2	0.00240674	3.76224983
+right	temporoparietal junction	2	0.00240674	4.16771494
+right	tpj	3	0.00361011	3.74027092
+right	transcranial	2	0.00240674	2.51905631
+right temporoparietal	social	2	0.00240674	2.17499156
+right temporoparietal junction	social	2	0.00240674	2.86813874
+risk	study	2	0.00240674	1.40322342
+risk	suicidal	2	0.00240674	5.52226060
+risk	taking	4	0.00481348	4.96264481
+role	social	7	0.00842359	0.16965799
+role	somatosensory	2	0.00240674	5.25989633
+role	symptoms	2	0.00240674	2.04102051
+role	synchrony	2	0.00240674	2.00179980
+role	temporal	2	0.00240674	3.18045479
+role	temporoparietal	2	0.00240674	3.24499331
+role	temporoparietal junction	2	0.00240674	3.65045842
+role	visual	2	0.00240674	3.06267176
+schizophrenia	spectrum	2	0.00240674	7.26522990
+schizotypal	traits	2	0.00240674	6.32076829
+self	self esteem	2	0.00240674	4.33594273
+self	similarity	2	0.00240674	2.94964837
+self	social	10	0.01203369	0.00000000
+self	state	2	0.00240674	0.64706327
+self	states	2	0.00240674	4.33594273
+self	study	3	0.00361011	0.00000000
+self	test	2	0.00240674	4.33594273
+self	touch	3	0.00361011	1.82363710
+self	underlies	2	0.00240674	2.94964837
+self	women	2	0.00240674	3.23733044
+self	young	2	0.00240674	1.93804746
+sensitivity	social	7	0.00842359	1.20313098
+sensitivity	social threat	2	0.00240674	4.90707496
+sensitivity	threat	4	0.00481348	3.53652895
+sensitivity	youth	2	0.00240674	4.15330316
+sequence	social	2	0.00240674	1.76952645
+sex	specific	2	0.00240674	5.40447756
+sex	system	2	0.00240674	4.76262368
+sex differences	system	2	0.00240674	6.26670107
+shapes	social	3	0.00361011	2.02084088
+shapes	social judgments	2	0.00240674	7.95837708
+shared	signatures	2	0.00240674	4.89365194
+shared	substrates	2	0.00240674	5.65579199
+shared	using	2	0.00240674	3.24499331
+shock	threat	2	0.00240674	4.15171459
+signals	social	2	0.00240674	2.86813874
+signatures	specific	2	0.00240674	5.58679912
+similarity	social	2	0.00240674	1.48184438
+social	social anxiety	3	0.00361011	1.02231205
+social	social cognitive	3	0.00361011	1.25870083
+social	social exclusion	2	0.00240674	0.78869720
+social	social feedback	2	0.00240674	0.78869720
+social	social interaction	2	0.00240674	2.17499156
+social	social reward	2	0.00240674	0.99633656
+social	social reward processing	2	0.00240674	2.86813874
+social	social support	2	0.00240674	1.76952645
+social	state	2	0.00240674	0.00000000
+social	stimulation	3	0.00361011	0.00000000
+social	stimuli	2	0.00240674	0.19399009
+social	strength	2	0.00240674	2.17499156
+social	stress	3	0.00361011	0.56555365
+social	structural	2	0.00240674	0.61684694
+social	study	14	0.01684717	0.00186453
+social	success	2	0.00240674	1.76952645
+social	support	9	0.01083032	1.97432086
+social	supports	2	0.00240674	2.86813874
+social	symptoms	4	0.00481348	0.34241009
+social	synchronization	2	0.00240674	0.78869720
+social	synchrony	4	0.00481348	0.30318938
+social	tdcs	2	0.00240674	2.17499156
+social	temporoparietal	2	0.00240674	0.85323572
+social	temporoparietal junction	2	0.00240674	1.25870083
+social	thickness	2	0.00240674	1.76952645
+social	threat	3	0.00361011	0.00000000
+social	threats	2	0.00240674	2.17499156
+social	touch	6	0.00722022	1.04898030
+social	trajectories	2	0.00240674	2.17499156
+social	two	2	0.00240674	2.17499156
+social	underlying	4	0.00481348	0.92222859
+social	underpinnings	2	0.00240674	1.48184438
+social	use	2	0.00240674	0.72807258
+social	using	6	0.00722022	0.30318938
+social	using dynamic	3	0.00361011	0.63454652
+social	using dynamic causal	3	0.00361011	0.83125681
+social	valuation	2	0.00240674	2.17499156
+social	value	3	0.00361011	0.38323209
+social	value orientation	3	0.00361011	0.97101875
+social	value orientation modulates	3	0.00361011	1.25870083
+social	variation	2	0.00240674	1.48184438
+social	vicarious	3	0.00361011	0.78869720
+social	viewing	3	0.00361011	2.02084088
+social	within	2	0.00240674	0.72807258
+social	world	2	0.00240674	1.36406134
+social	young	2	0.00240674	0.47024347
+social	young adults	2	0.00240674	1.76952645
+social brain	study	2	0.00240674	4.39895570
+social comparison	study	2	0.00240674	2.78951778
+social neuroscience	using	2	0.00240674	5.54757841
+social support	underlying	2	0.00240674	5.47347043
+social touch	study	3	0.00361011	3.41812644
+state	time	2	0.00240674	3.17088534
+state	trait	3	0.00361011	2.72905259
+state	trait impulsivity	2	0.00240674	4.42364831
+state	working	2	0.00240674	3.27096880
+state	working memory	2	0.00240674	3.91282269
+stimulation	through	3	0.00361011	3.03423382
+stimulation	touch	2	0.00240674	2.31368767
+stimulation	transcranial	8	0.00962696	3.35965622
+stimulation	transcranial direct	6	0.00722022	3.84516404
+stimulation	transcranial direct current	6	0.00722022	4.53831122
+stimulation over	transcranial	2	0.00240674	5.25989633
+stimuli	threat	2	0.00240674	3.08700386
+stimuli	video	2	0.00240674	6.53699140
+stress	study	2	0.00240674	1.69090550
+stress	under	2	0.00240674	6.50308985
+structural	study	2	0.00240674	2.14766390
+studies	systematic	3	0.00361011	4.89365194
+studies	systematic review	2	0.00240674	5.40447756
+study	symptoms	2	0.00240674	1.18007987
+study	synchrony	2	0.00240674	1.14085916
+study	task	2	0.00240674	2.20173112
+study	tdcs	2	0.00240674	3.70580852
+study	time	2	0.00240674	2.04758044
+study	tms	2	0.00240674	4.39895570
+study	touch	6	0.00722022	2.57979725
+study	using	2	0.00240674	0.73539405
+study	voxel	2	0.00240674	3.70580852
+study	voxel based	2	0.00240674	4.39895570
+subjective	well	5	0.00601685	5.27931442
+substance	use	3	0.00361011	6.22377603
+support	underlying	2	0.00240674	4.17418745
+symptoms	use	2	0.00240674	3.85219806
+symptoms	youth	2	0.00240674	3.85219806
+synchrony	through	2	0.00240674	3.35035383
+synchrony	using	2	0.00240674	2.28948187
+theta	tpj	2	0.00240674	4.32644598
+theta resting	tpj	2	0.00240674	5.67018073
+theta resting eeg	tpj	2	0.00240674	5.38249866
+time	varying	3	0.00361011	6.34893917
+tools	trade	2	0.00240674	8.51799287
+trait	young	2	0.00240674	3.61457166
+trait	young adults	2	0.00240674	4.91385465
+traits	volume	2	0.00240674	4.87384931
+visual	working	2	0.00240674	4.76262368
+visual	working memory	2	0.00240674	5.40447756

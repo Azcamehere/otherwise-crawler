@@ -1,0 +1,937 @@
+term	document_frequency	balanced_rate
+3xxxxx	2	0.10000000
+abcdefghijklmnopqrstuvwxyz	3	0.15000000
+abiotic	3	0.15000000
+able	3	0.18333333
+about	10	0.63333333
+above	3	0.21666667
+access	3	0.18333333
+according	3	0.15000000
+acid	3	0.18333333
+active	3	0.15000000
+active transport	3	0.15000000
+adaptation	3	0.15000000
+address	2	0.13333333
+again	2	0.10000000
+age	3	0.18333333
+agent	2	0.10000000
+ago	2	0.10000000
+aims	2	0.13333333
+all	6	0.30000000
+all articles	3	0.15000000
+all over	2	0.10000000
+all terms	3	0.15000000
+all tutorials	3	0.15000000
+allele	3	0.15000000
+amphipathic	3	0.15000000
+anaerobic	3	0.15000000
+analogous	3	0.15000000
+analysis	3	0.18333333
+anatomy	2	0.10000000
+animal	4	0.20000000
+animal multicellularity	3	0.15000000
+animals	3	0.15000000
+animals hallucinate	3	0.15000000
+animals hallucinate too	3	0.15000000
+answers	5	0.28333333
+any	4	0.23333333
+apparatus	3	0.15000000
+archived	2	0.16666667
+around	2	0.10000000
+arrive	5	0.31666667
+arrive listen	2	0.10000000
+article	7	0.48333333
+articles	8	0.46666667
+articles tutorials	6	0.30000000
+articles tutorials dictionary	6	0.30000000
+assortment	3	0.15000000
+audiences	2	0.13333333
+author	3	0.18333333
+authored	3	0.21666667
+authorized	2	0.16666667
+authorized learncasting	2	0.16666667
+autotroph	3	0.15000000
+award	2	0.13333333
+aware	2	0.13333333
+back	2	0.10000000
+background	5	0.28333333
+background listen	3	0.15000000
+bar	6	0.40000000
+bar bar	2	0.16666667
+bar bar bar	2	0.16666667
+based	4	0.26666667
+believers	2	0.10000000
+below	7	0.35000000
+benign	3	0.15000000
+better	3	0.15000000
+better genetically	3	0.15000000
+better genetically speaking	3	0.15000000
+between	2	0.10000000
+beyond	2	0.13333333
+bible	2	0.10000000
+big	2	0.13333333
+big problem	2	0.13333333
+binary	3	0.15000000
+binary fission	3	0.15000000
+binomial	3	0.15000000
+binomial nomenclature	3	0.15000000
+biodiversity	3	0.15000000
+biohacking	3	0.15000000
+biohacking genes	3	0.15000000
+biological	4	0.20000000
+biological sciences	2	0.10000000
+biology	9	0.51666667
+biology articles	6	0.30000000
+biology articles tutorials	6	0.30000000
+biology below	3	0.15000000
+biology online	5	0.25000000
+biology online biology	3	0.15000000
+biology questions	3	0.15000000
+biology questions search	3	0.15000000
+biology terms	4	0.20000000
+biology tutorials	3	0.15000000
+biologyonline	2	0.10000000
+biotic	3	0.15000000
+bit	3	0.25000000
+blogs	2	0.16666667
+blood	2	0.10000000
+blood cell	2	0.10000000
+board	2	0.13333333
+bob	2	0.13333333
+body	2	0.10000000
+bond	3	0.15000000
+book	4	0.23333333
+books	3	0.18333333
+botany	3	0.15000000
+both	5	0.28333333
+box	2	0.10000000
+brain	4	0.20000000
+brain glitch	2	0.10000000
+budding	3	0.15000000
+cancer	2	0.10000000
+carbon	2	0.10000000
+career	2	0.13333333
+careers	2	0.13333333
+catalog	2	0.16666667
+cause	2	0.10000000
+cell	7	0.41666667
+cell biology	3	0.21666667
+cell division	2	0.13333333
+celled	2	0.10000000
+celled certain	2	0.10000000
+celled certain organisms	2	0.10000000
+cells	3	0.15000000
+certain	2	0.10000000
+certain organisms	2	0.10000000
+change	2	0.16666667
+change learncast	2	0.16666667
+change learncast settings	2	0.16666667
+changing	3	0.15000000
+changing yourself	3	0.15000000
+chat	2	0.16666667
+chief	2	0.10000000
+children	2	0.16666667
+chloroplast	3	0.15000000
+choice	4	0.20000000
+chromosomes	2	0.13333333
+class	2	0.10000000
+classes	2	0.13333333
+close	2	0.16666667
+codominance	3	0.15000000
+college	2	0.13333333
+com	4	0.26666667
+combining	2	0.13333333
+command	2	0.13333333
+commensalism	3	0.15000000
+communication	3	0.21666667
+community	5	0.28333333
+company	6	0.30000000
+comprehensive	5	0.28333333
+comprehensive database	4	0.20000000
+conditions	2	0.10000000
+contact	7	0.48333333
+content	6	0.30000000
+convergent	3	0.15000000
+convergent evolution	3	0.15000000
+convoluted	3	0.15000000
+copy	2	0.16666667
+coronavirus	2	0.10000000
+coronavirus covid	2	0.10000000
+country	3	0.21666667
+coverage	2	0.10000000
+covid	2	0.10000000
+create	2	0.16666667
+created	2	0.13333333
+creator	2	0.10000000
+crispr	3	0.15000000
+crispr company	3	0.15000000
+crispr diy	3	0.15000000
+crispr diy biohacking	3	0.15000000
+crop	2	0.10000000
+crop plant	2	0.10000000
+crop plant into	2	0.10000000
+cross	3	0.15000000
+cross linking	2	0.10000000
+curing	2	0.10000000
+currently	2	0.13333333
+custom	5	0.35000000
+cycle	2	0.13333333
+cytokinesis	3	0.15000000
+cytoplasm	3	0.15000000
+data	2	0.13333333
+data analysis	2	0.13333333
+database	4	0.20000000
+daughter	2	0.13333333
+days	3	0.15000000
+dead	2	0.10000000
+deal	3	0.21666667
+dealo	2	0.13333333
+deals	2	0.10000000
+dependent	2	0.10000000
+describes	2	0.10000000
+desiccation	3	0.15000000
+despite	3	0.21666667
+developed	2	0.10000000
+dex	2	0.13333333
+diaphoretic	2	0.10000000
+dichotomous	3	0.15000000
+dictionary	6	0.30000000
+dictionary online	6	0.30000000
+differentiation	3	0.15000000
+diffusion	3	0.15000000
+digital	3	0.15000000
+digital age	2	0.10000000
+diploid	3	0.15000000
+director	2	0.13333333
+dis	2	0.10000000
+discoveries	4	0.20000000
+disease	2	0.13333333
+distres	2	0.10000000
+diversity	4	0.20000000
+division	3	0.21666667
+diy	4	0.20000000
+diy biohacking	3	0.15000000
+diy biohacking genes	3	0.15000000
+dna	5	0.25000000
+doing	2	0.13333333
+dominance	3	0.15000000
+due	2	0.13333333
+each	3	0.25000000
+each other	2	0.16666667
+each other wives	2	0.16666667
+early	3	0.18333333
+easily	2	0.10000000
+eastern	2	0.13333333
+easy	3	0.18333333
+ebooks	2	0.16666667
+ecological	2	0.10000000
+ecology	3	0.18333333
+ecosystem	3	0.15000000
+edited	2	0.13333333
+editor	3	0.18333333
+education	3	0.21666667
+educational	2	0.13333333
+effects	3	0.15000000
+endemic	3	0.15000000
+endocytosis	3	0.15000000
+endosymbiotic	3	0.15000000
+endosymbiotic theory	3	0.15000000
+eng	4	0.23333333
+eng eng	3	0.18333333
+eng eng eng	3	0.18333333
+engagement	2	0.10000000
+engagement rising	2	0.10000000
+engagement rising expectations	2	0.10000000
+engaging	2	0.10000000
+engaging exclusively	2	0.10000000
+english	2	0.10000000
+enthusiastically	2	0.13333333
+entire	3	0.18333333
+environment	3	0.15000000
+environmental	2	0.10000000
+epistasis	3	0.15000000
+equal	3	0.18333333
+erb	2	0.13333333
+erv	2	0.13333333
+erv erv	2	0.13333333
+erv erv erv	2	0.13333333
+eukaryotic	2	0.10000000
+even	2	0.13333333
+ever	3	0.15000000
+ever thought	3	0.15000000
+evolution	4	0.20000000
+evolutionary	2	0.13333333
+exam	3	0.15000000
+exchange	2	0.13333333
+exciting	2	0.13333333
+exclusively	2	0.10000000
+expectations	2	0.10000000
+experience	2	0.10000000
+experimental	2	0.13333333
+expert	2	0.13333333
+exudate	3	0.15000000
+facebook	2	0.16666667
+facebook page	2	0.16666667
+facebook page via	2	0.16666667
+facilitated	3	0.15000000
+facilitated diffusion	3	0.15000000
+fact	2	0.13333333
+faculty	2	0.13333333
+failed	5	0.31666667
+failed failed	2	0.13333333
+family	2	0.10000000
+fastidious	3	0.15000000
+featured	3	0.15000000
+featured terms	3	0.15000000
+fecundity	4	0.20000000
+fertile	2	0.10000000
+fertile again	2	0.10000000
+few	3	0.18333333
+fff	2	0.16666667
+fibrocartilage	3	0.15000000
+field	4	0.20000000
+fields	2	0.13333333
+find	8	0.50000000
+find out	4	0.23333333
+first	3	0.18333333
+fission	3	0.15000000
+five	2	0.13333333
+flagella	2	0.10000000
+fluid	3	0.15000000
+fluid mosaic	3	0.15000000
+fluid mosaic model	3	0.15000000
+focus	4	0.20000000
+focus solely	2	0.10000000
+following	7	0.48333333
+following questions	5	0.35000000
+following questions listen	2	0.16666667
+force	2	0.10000000
+forest	2	0.10000000
+form	3	0.15000000
+forum	2	0.13333333
+founded	2	0.13333333
+free	5	0.31666667
+frequency	2	0.10000000
+front	2	0.13333333
+fuck	2	0.13333333
+future	3	0.18333333
+gamete	3	0.15000000
+gandalf	2	0.10000000
+gene	6	0.33333333
+genes	5	0.28333333
+genetic	3	0.15000000
+genetic diversity	3	0.15000000
+genetically	3	0.15000000
+genetically curing	2	0.10000000
+genetically speaking	3	0.15000000
+genetically speaking lately	3	0.15000000
+genetics	6	0.36666667
+genome	4	0.20000000
+genomics	2	0.13333333
+genotype	3	0.15000000
+genus	3	0.15000000
+get	6	0.40000000
+getting	4	0.26666667
+getting used	2	0.13333333
+given	2	0.13333333
+glitch	2	0.10000000
+global	2	0.13333333
+glossary	2	0.16666667
+glycogenolysis	3	0.15000000
+goals	2	0.10000000
+god	2	0.10000000
+golgi	3	0.15000000
+golgi apparatus	3	0.15000000
+gone	2	0.10000000
+gonzaga	2	0.10000000
+got	2	0.13333333
+ground	2	0.13333333
+ground listen	2	0.13333333
+group	4	0.26666667
+growth	2	0.10000000
+guanine	3	0.15000000
+hallucinate	3	0.15000000
+hallucinate too	3	0.15000000
+hallucination	4	0.20000000
+hand	2	0.13333333
+haploid	3	0.15000000
+having	3	0.18333333
+health	2	0.10000000
+hear	3	0.21666667
+heart	3	0.21666667
+heed	2	0.10000000
+held	2	0.13333333
+help	3	0.21666667
+helping	2	0.10000000
+heterotroph	3	0.15000000
+high	2	0.13333333
+him	2	0.10000000
+home	7	0.41666667
+homeostasis	3	0.15000000
+homologous	3	0.15000000
+homologous structures	3	0.15000000
+homozygous	3	0.15000000
+hope	3	0.15000000
+hormone	2	0.10000000
+hospital	2	0.10000000
+http	4	0.26666667
+http bit	2	0.16666667
+human	2	0.10000000
+humor	2	0.13333333
+hypertonic	3	0.15000000
+hypothesis	5	0.25000000
+hypotonic	3	0.15000000
+idea	3	0.18333333
+image	4	0.23333333
+immunoglobulin	3	0.15000000
+improve	3	0.15000000
+improve genetic	2	0.10000000
+improve genetic diversity	2	0.10000000
+include	2	0.13333333
+including	2	0.13333333
+incomplete	3	0.15000000
+incomplete dominance	3	0.15000000
+increase	2	0.10000000
+increase fecundity	2	0.10000000
+independent	3	0.15000000
+independent assortment	3	0.15000000
+individual	4	0.23333333
+infertile	2	0.10000000
+infertile crop	2	0.10000000
+infertile crop plant	2	0.10000000
+information	5	0.28333333
+information about	2	0.10000000
+inheritance	3	0.18333333
+innovative	2	0.13333333
+insights	5	0.28333333
+insights discoveries	3	0.15000000
+interested	3	0.18333333
+internet	4	0.26666667
+interphase	3	0.15000000
+into	5	0.31666667
+into fertile	2	0.10000000
+into fertile again	2	0.10000000
+ionic	3	0.15000000
+ionic bond	3	0.15000000
+isolate	2	0.10000000
+isotonic	3	0.15000000
+jan25	3	0.18333333
+joint	2	0.13333333
+just	3	0.21666667
+just read	3	0.21666667
+justly	4	0.23333333
+keen	2	0.10000000
+keep	4	0.20000000
+key	2	0.13333333
+kinetochore	3	0.15000000
+know	3	0.15000000
+language	2	0.13333333
+lanugo	3	0.15000000
+lately	3	0.15000000
+lately crispr	3	0.15000000
+lately crispr company	3	0.15000000
+later	2	0.13333333
+latest	4	0.20000000
+latest trends	3	0.15000000
+law	3	0.15000000
+laws	3	0.15000000
+leader	2	0.13333333
+leading	2	0.10000000
+leads	3	0.18333333
+learn	6	0.36666667
+learn biology	3	0.15000000
+learn biology online	3	0.15000000
+learn science	2	0.16666667
+learncast	2	0.16666667
+learncast settings	2	0.16666667
+learncasting	2	0.16666667
+learning	2	0.13333333
+leukocytosis	3	0.15000000
+level	4	0.23333333
+library	2	0.16666667
+life	9	0.55000000
+life purportedly	2	0.10000000
+life purportedly started	2	0.10000000
+life sciences	2	0.16666667
+like	4	0.26666667
+limited	2	0.13333333
+line	2	0.13333333
+link	4	0.26666667
+linking	6	0.33333333
+linkings	2	0.13333333
+list	2	0.16666667
+listen	7	0.48333333
+listen listen	4	0.26666667
+literature	2	0.13333333
+living	2	0.10000000
+longer	2	0.16666667
+longer updated	2	0.16666667
+look	3	0.18333333
+love	4	0.26666667
+lysosome	3	0.15000000
+made	3	0.18333333
+magazine	5	0.35000000
+make	3	0.18333333
+management	2	0.10000000
+many	2	0.10000000
+maria	2	0.10000000
+maria victoria	2	0.10000000
+maria victoria gonzaga	2	0.10000000
+married	5	0.35000000
+match	2	0.13333333
+mate	2	0.10000000
+material	3	0.18333333
+matter	5	0.31666667
+matter listen	2	0.16666667
+median	3	0.15000000
+medicine	3	0.18333333
+medium	3	0.15000000
+meiosis	3	0.15000000
+mendel	2	0.10000000
+message	3	0.15000000
+messenger	2	0.13333333
+metabolism	3	0.18333333
+methodical	2	0.10000000
+mexico	2	0.13333333
+middle	2	0.10000000
+mighty	3	0.18333333
+million	4	0.23333333
+million years	2	0.10000000
+million years ago	2	0.10000000
+minds	2	0.10000000
+mitochondrial	2	0.10000000
+mitochondrial dna	2	0.10000000
+model	3	0.15000000
+modifying	2	0.10000000
+modifying plant	2	0.10000000
+modifying plant mitochondrial	2	0.10000000
+molecular	2	0.10000000
+monosaccharide	3	0.15000000
+more	8	0.46666667
+more about	2	0.10000000
+more information	2	0.13333333
+mosaic	3	0.15000000
+mosaic model	3	0.15000000
+most	6	0.33333333
+most comprehensive	4	0.20000000
+most comprehensive database	4	0.20000000
+much	3	0.15000000
+multicellular	2	0.10000000
+multicellular life	2	0.10000000
+multicellular life purportedly	2	0.10000000
+multicellularity	3	0.15000000
+multiple	2	0.10000000
+mutation	2	0.10000000
+mutualism	3	0.15000000
+name	5	0.28333333
+national	2	0.13333333
+natural	5	0.25000000
+natural selection	3	0.15000000
+nature	3	0.21666667
+nature education	2	0.16666667
+nature publishing	2	0.16666667
+nature publishing group	2	0.16666667
+needing	3	0.15000000
+needing answers	3	0.15000000
+nephron	3	0.15000000
+neuron	2	0.10000000
+new	7	0.38333333
+new insights	3	0.15000000
+new theory	2	0.10000000
+news	13	0.85000000
+news insights	4	0.20000000
+news insights discoveries	3	0.15000000
+news news	2	0.10000000
+news page	5	0.35000000
+news page minds	2	0.10000000
+news page sidibouzid	2	0.13333333
+news report	7	0.48333333
+news stories	6	0.40000000
+nomenclature	3	0.15000000
+non	3	0.15000000
+non living	2	0.10000000
+note	4	0.23333333
+note arrive	2	0.10000000
+note arrive listen	2	0.10000000
+notice	2	0.16666667
+novel	3	0.15000000
+npg	2	0.16666667
+nucleotide	3	0.15000000
+nucleotides	2	0.10000000
+nucleus	3	0.15000000
+number	2	0.10000000
+objective	2	0.10000000
+observation	2	0.10000000
+omnivore	3	0.15000000
+one	4	0.23333333
+ones	3	0.15000000
+ones seeing	3	0.15000000
+ones seeing things	3	0.15000000
+online	8	0.46666667
+online biology	3	0.15000000
+online biology articles	3	0.15000000
+only	5	0.25000000
+only ones	3	0.15000000
+only ones seeing	3	0.15000000
+open	4	0.26666667
+opsonization	3	0.15000000
+orbits	3	0.15000000
+order	3	0.18333333
+org	3	0.21666667
+organelle	3	0.15000000
+organism	3	0.15000000
+organisms	4	0.20000000
+organization	3	0.15000000
+origin	3	0.15000000
+osmosis	3	0.15000000
+other	9	0.61666667
+other wives	2	0.16666667
+out	8	0.46666667
+over	8	0.43333333
+own	5	0.38333333
+page	7	0.51666667
+page minds	2	0.10000000
+page sidibouzid	2	0.13333333
+page via	2	0.16666667
+page via scitable	2	0.16666667
+paper	3	0.15000000
+part	8	0.53333333
+part part	4	0.26666667
+part part part	2	0.13333333
+passion	2	0.10000000
+past	4	0.26666667
+past listen	2	0.13333333
+peer	2	0.13333333
+peer reviewed	2	0.13333333
+people	3	0.18333333
+perceiving	3	0.15000000
+perceiving something	3	0.15000000
+peritoneum	3	0.15000000
+person	2	0.16666667
+phagocytosis	3	0.15000000
+phenotype	3	0.15000000
+phone	6	0.36666667
+physical	2	0.13333333
+picture	2	0.10000000
+pixbuf	2	0.10000000
+pixc	2	0.13333333
+plac	2	0.10000000
+plant	4	0.20000000
+plant into	2	0.10000000
+plant into fertile	2	0.10000000
+plant mitochondrial	2	0.10000000
+plant mitochondrial dna	2	0.10000000
+plants	4	0.20000000
+plc2	2	0.10000000
+pld	3	0.18333333
+plg	4	0.26666667
+plk	2	0.10000000
+pls	4	0.26666667
+plus	2	0.13333333
+plz	6	0.40000000
+population	3	0.18333333
+positive	3	0.18333333
+post	4	0.20000000
+posted	3	0.21666667
+postulate	3	0.15000000
+preparing	4	0.20000000
+president	3	0.21666667
+press	2	0.16666667
+press room	2	0.16666667
+previous	2	0.13333333
+primary	2	0.13333333
+privacy	2	0.16666667
+privacy notice	2	0.16666667
+problem	5	0.38333333
+process	4	0.23333333
+professionals	4	0.20000000
+professionals needing	3	0.15000000
+professionals needing answers	3	0.15000000
+professors	4	0.23333333
+professors students	3	0.15000000
+progeny	3	0.15000000
+program	5	0.31666667
+projects	2	0.13333333
+promote	2	0.10000000
+proteins	2	0.13333333
+public	4	0.23333333
+public engagement	2	0.10000000
+public engagement rising	2	0.10000000
+published	3	0.18333333
+publishing	3	0.21666667
+publishing group	2	0.16666667
+purportedly	2	0.10000000
+purportedly started	2	0.10000000
+purportedly started around	2	0.10000000
+quality	2	0.13333333
+quantify	2	0.10000000
+quantitative	4	0.23333333
+question	6	0.43333333
+question listen	3	0.25000000
+questions	9	0.55000000
+questions listen	3	0.21666667
+questions search	3	0.15000000
+questions search over	3	0.15000000
+quite	2	0.10000000
+quite scary	2	0.10000000
+radio	6	0.43333333
+radio listen	5	0.35000000
+read	7	0.48333333
+reading	4	0.26666667
+reading list	2	0.16666667
+real	5	0.28333333
+real problem	2	0.13333333
+really	4	0.26666667
+really exciting	2	0.13333333
+received	2	0.13333333
+region	2	0.13333333
+register	2	0.16666667
+regulation	2	0.13333333
+report	8	0.53333333
+research	6	0.33333333
+research paper	3	0.15000000
+resource	3	0.15000000
+resources	2	0.13333333
+respect	2	0.10000000
+result	2	0.10000000
+reviewed	2	0.13333333
+revolution	3	0.15000000
+ribosome	3	0.15000000
+ribosomes	2	0.10000000
+right	2	0.13333333
+rising	2	0.10000000
+rising expectations	2	0.10000000
+rna	3	0.15000000
+robust	2	0.10000000
+rogue	2	0.10000000
+role	2	0.10000000
+room	2	0.16666667
+rudimentary	2	0.10000000
+running	2	0.13333333
+same	6	0.40000000
+same sex	5	0.31666667
+same thing	2	0.13333333
+san	2	0.13333333
+scary	2	0.10000000
+science	4	0.26666667
+science education	2	0.13333333
+sciences	4	0.26666667
+scientific	4	0.26666667
+scientific communication	2	0.16666667
+scientific community	2	0.13333333
+scientist	3	0.18333333
+scientists	4	0.20000000
+scitable	2	0.16666667
+scitable chat	2	0.16666667
+scitable learncast	2	0.16666667
+sco	3	0.15000000
+scriptures	3	0.18333333
+search	4	0.20000000
+search over	3	0.15000000
+second	2	0.10000000
+see	6	0.33333333
+see all	3	0.15000000
+see all articles	3	0.15000000
+see all tutorials	3	0.15000000
+seeing	3	0.15000000
+seeing things	3	0.15000000
+seems	3	0.15000000
+seems real	3	0.15000000
+seg	3	0.18333333
+segregation	3	0.15000000
+selection	4	0.20000000
+selectively	2	0.10000000
+sense	2	0.13333333
+session	2	0.16666667
+set	4	0.20000000
+settings	2	0.16666667
+sex	8	0.50000000
+share	2	0.13333333
+short	2	0.16666667
+show	2	0.10000000
+side	2	0.13333333
+sidibouzid	2	0.13333333
+sign	2	0.16666667
+simpler	2	0.10000000
+simpler days	2	0.10000000
+since	5	0.28333333
+single	9	0.55000000
+single celled	2	0.10000000
+single celled certain	2	0.10000000
+single single	2	0.13333333
+single thing	2	0.13333333
+site	5	0.31666667
+skip	6	0.30000000
+smith	2	0.13333333
+society	2	0.13333333
+solely	2	0.10000000
+solute	3	0.15000000
+solvent	3	0.15000000
+some	3	0.18333333
+something	3	0.15000000
+source	2	0.10000000
+speaking	3	0.15000000
+speaking lately	3	0.15000000
+speaking lately crispr	3	0.15000000
+species	4	0.20000000
+sponsors	2	0.16666667
+starch	3	0.15000000
+start	2	0.13333333
+started	3	0.15000000
+started around	2	0.10000000
+state	2	0.13333333
+states	6	0.40000000
+still	4	0.23333333
+stimulus	3	0.15000000
+stories	6	0.40000000
+story	2	0.13333333
+structure	4	0.23333333
+structures	3	0.15000000
+student	7	0.45000000
+students	6	0.36666667
+study	6	0.36666667
+studying	2	0.10000000
+subject	2	0.10000000
+success	3	0.15000000
+support	2	0.10000000
+survival	2	0.10000000
+symbiosis	3	0.15000000
+synonymous	2	0.10000000
+system	2	0.10000000
+systems	2	0.10000000
+take	3	0.18333333
+talk	2	0.13333333
+talk made	2	0.13333333
+taxonomy	3	0.15000000
+teacher	2	0.10000000
+teaching	2	0.13333333
+team	2	0.16666667
+teenager	3	0.18333333
+telophase	3	0.15000000
+tender	2	0.13333333
+terms	6	0.36666667
+terms news	3	0.15000000
+terms news insights	3	0.15000000
+text	2	0.13333333
+textbook	2	0.13333333
+textbooks	2	0.13333333
+theory	5	0.25000000
+there	3	0.18333333
+thereby	2	0.10000000
+thereby increase	2	0.10000000
+thereby increase fecundity	2	0.10000000
+thhh	2	0.10000000
+thing	4	0.26666667
+things	4	0.20000000
+thought	3	0.15000000
+through	3	0.21666667
+thumbnail	3	0.15000000
+thumbnail image	3	0.15000000
+thymine	3	0.15000000
+time	4	0.23333333
+too	4	0.20000000
+tool	4	0.23333333
+topics	4	0.23333333
+topics since	3	0.15000000
+translation	5	0.25000000
+translucent	2	0.10000000
+transport	3	0.15000000
+transverse	2	0.10000000
+treasure	2	0.10000000
+trends	4	0.20000000
+trophic	3	0.15000000
+trophic level	3	0.15000000
+true	2	0.10000000
+tuk	2	0.13333333
+tutorial	3	0.15000000
+tutorial describes	2	0.10000000
+tutorials	6	0.30000000
+tutorials dictionary	6	0.30000000
+tutorials dictionary online	6	0.30000000
+unconditioned	3	0.15000000
+unconditioned stimulus	3	0.15000000
+undergraduate	2	0.13333333
+understanding	2	0.13333333
+union	2	0.10000000
+united	7	0.45000000
+united states	6	0.40000000
+university	2	0.13333333
+unjustly	3	0.15000000
+updated	2	0.16666667
+uracil	3	0.15000000
+use	7	0.45000000
+used	4	0.23333333
+user	2	0.13333333
+users	2	0.13333333
+using	2	0.10000000
+variations	2	0.10000000
+vascular	2	0.10000000
+vector	3	0.15000000
+vernacular	2	0.10000000
+vesicle	3	0.15000000
+via	2	0.16666667
+via scitable	2	0.16666667
+via scitable learncast	2	0.16666667
+viable	3	0.15000000
+victoria	2	0.10000000
+victoria gonzaga	2	0.10000000
+video	3	0.21666667
+view	2	0.10000000
+viewpoint	2	0.10000000
+violence	2	0.16666667
+virtual	2	0.13333333
+virulence	3	0.15000000
+virus	2	0.10000000
+viscous	3	0.15000000
+walnut	2	0.10000000
+want	3	0.21666667
+war	3	0.18333333
+warrant	2	0.10000000
+water	3	0.15000000
+way	5	0.28333333
+wealth	2	0.13333333
+weather	3	0.15000000
+web	4	0.26666667
+web site	3	0.21666667
+well	2	0.13333333
+wet	2	0.10000000
+whether	2	0.13333333
+whole	4	0.26666667
+whole word	3	0.21666667
+why	5	0.35000000
+why why	2	0.10000000
+why why why	2	0.10000000
+widely	2	0.13333333
+witnesses	2	0.13333333
+wives	5	0.38333333
+wives wives	3	0.21666667
+woman	3	0.18333333
+word	4	0.26666667
+words	2	0.10000000
+work	4	0.20000000
+work engaging	2	0.10000000
+work engaging exclusively	2	0.10000000
+working	4	0.20000000
+works	2	0.10000000
+world	12	0.73333333
+world war	3	0.18333333
+worldwide	2	0.13333333
+wrong	3	0.18333333
+wrong idea	3	0.18333333
+www	3	0.18333333
+xylem	3	0.15000000
+year	4	0.23333333
+years	5	0.31666667
+years ago	2	0.10000000
+yes	3	0.25000000
+yet	3	0.21666667
+yet aware	2	0.13333333
+yet married	3	0.21666667
+yfrog	3	0.21666667
+yield	3	0.15000000
+yourself	3	0.15000000
+zenith	2	0.10000000
+zoology	3	0.15000000
+zwitterion	3	0.15000000
+zygote	3	0.15000000
+zymogen	3	0.15000000

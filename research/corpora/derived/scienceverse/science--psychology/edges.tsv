@@ -1,0 +1,1822 @@
+left	right	document_frequency	balanced_rate	context_ppmi
+abilities	reading	2	0.00212414	6.45519106
+ability	identification	2	0.00201613	6.16512519
+ability	olfactory	2	0.00201613	5.75966009
+about	bad	2	0.00223214	5.58031916
+about	bad news	2	0.00223214	5.58031916
+about	face	3	0.00313220	4.04151750
+about	influence	2	0.00223214	3.72772425
+about	news	2	0.00223214	5.07921808
+absence	role	2	0.00223214	5.50280548
+abstract	art	2	0.00201613	4.13785005
+abstract	artworks	2	0.00201613	4.83767133
+abstract	composition	2	0.00201613	4.83767133
+abstract	concepts	4	0.00446429	6.22396569
+abstract	future	2	0.00223214	4.04300164
+abstract	image	2	0.00201613	4.83767133
+abstract	image composition	2	0.00201613	5.12535341
+abstract	words	2	0.00223214	3.51914651
+abstract artworks	composition	2	0.00201613	5.98280364
+abstract artworks	image	2	0.00201613	5.98280364
+abstract artworks	image composition	2	0.00201613	6.27048571
+abstract concepts	future	2	0.00223214	6.18496354
+accelerates	visual	2	0.00201613	3.35604527
+access	open	2	0.00223214	7.67278041
+account	face	2	0.00201613	5.38973992
+accuracy	integrated	2	0.00223214	4.37128456
+accuracy	integrated speed	2	0.00223214	4.93090035
+accuracy	measures	3	0.00324021	4.29638325
+accuracy	precision	2	0.00201613	6.31719471
+accuracy	speed	3	0.00334821	4.22043095
+accuracy	tracking	2	0.00201613	3.62232624
+accuracy	utility	2	0.00223214	4.11997013
+accuracy measures	integrated	2	0.00223214	5.03372308
+accuracy measures	integrated speed	2	0.00223214	5.59333887
+accuracy measures	speed	2	0.00223214	4.47740436
+accuracy measures	utility	2	0.00223214	4.78240865
+across	analysis	2	0.00223214	3.58550640
+across	development	3	0.00334821	6.19533897
+across	effects	2	0.00212414	2.04336530
+across	temporal	2	0.00201613	3.33395475
+across	temporal recalibration	2	0.00201613	5.09672668
+action	binding	3	0.00324021	3.88674742
+action	control	2	0.00223214	3.58536668
+action	effects	2	0.00223214	2.27038783
+action	temporal	2	0.00212414	3.56356609
+actions	temporal	2	0.00223214	5.09550044
+activity	order	2	0.00212414	7.50945536
+adaptation	face	2	0.00201613	4.29112763
+adaptation	temporal	2	0.00201613	3.99688815
+adaptation	visual	2	0.00201613	2.25743298
+adolescents	disabilities	2	0.00223214	6.57416812
+adolescents	intellectual	2	0.00223214	6.57416812
+adolescents	intellectual disabilities	2	0.00223214	7.26731530
+adults	auditory	3	0.00313220	2.41761528
+adults	autism	2	0.00212414	3.74970877
+adults	autistic	2	0.00223214	5.24812043
+adults	between	3	0.00313220	1.56847892
+adults	between school	2	0.00201613	4.55497325
+adults	children	7	0.00727247	3.89325543
+adults	cognitive	3	0.00324021	1.84544266
+adults	cognitive performance	2	0.00223214	4.55497325
+adults	function	2	0.00201613	3.73220858
+adults	older	8	0.00849654	4.38045039
+adults	olfactory	3	0.00302419	3.63868252
+adults	perception	2	0.00201613	0.99124206
+adults	school	2	0.00201613	3.72051254
+adults	task	3	0.00324021	1.07561527
+adults	young	2	0.00212414	4.14950814
+adults	younger	2	0.00212414	4.55497325
+aesthetic	appreciation	2	0.00201613	8.46771029
+aesthetics	symmetry	2	0.00201613	7.36909800
+affect	evidence	2	0.00212414	3.73104202
+affect	processing	2	0.00212414	3.56124574
+affect	tasks	2	0.00212414	4.90981445
+affected	perception	2	0.00201613	4.21083191
+affective	cognitive	2	0.00223214	4.59057454
+affects	color	2	0.00201613	4.27292802
+affects	perception	3	0.00302419	3.70000629
+after	training	2	0.00212414	5.94055409
+against	effects	2	0.00212414	2.62077653
+against	evidence	2	0.00223214	3.74730255
+against	shield	2	0.00223214	7.28357583
+age	categorization	2	0.00212414	6.42463639
+age	children	2	0.00212414	3.83904114
+age	differences	2	0.00212414	2.80459849
+age	integration	2	0.00201613	4.02188281
+age	related	5	0.00514833	5.20333213
+age	stimulus	2	0.00201613	2.66759774
+age related	differences	2	0.00212414	4.12809195
+age related	integration	2	0.00201613	5.34537627
+aged	children	2	0.00212414	5.82992928
+alertness	phasic	2	0.00223214	8.36592759
+amodal	completion	9	0.00907258	6.10058667
+amodal	illusion	3	0.00302419	3.92213846
+among	eye	2	0.00201613	4.75507974
+among	people	2	0.00212414	7.74812985
+analysis	between	3	0.00313220	1.56562788
+analysis	effect	3	0.00334821	1.48456953
+analysis	effects	3	0.00334821	1.03753215
+analysis	event	3	0.00324021	3.79965846
+analysis	latent	2	0.00223214	5.24526940
+analysis	memory	2	0.00223214	0.17363005
+analysis	meta	5	0.00547235	4.27768537
+analysis	mixed	2	0.00223214	4.14665711
+analysis	mixed effects	2	0.00223214	4.55212222
+analysis	network	2	0.00223214	5.24526940
+analysis	power	2	0.00223214	5.24526940
+analysis	quantitative	2	0.00212414	3.82154863
+analysis	review	3	0.00334821	3.96373836
+analysis	systematic	2	0.00223214	3.85897504
+analysis	systematic review	2	0.00223214	4.14665711
+analysis	time	2	0.00212414	2.07643876
+analysis	tutorial	2	0.00223214	3.85897504
+analysis	using	2	0.00212414	2.52710107
+apparent	motion	2	0.00201613	4.85679237
+appearance	color	2	0.00201613	4.09060646
+appearance	illusion	2	0.00201613	4.20982054
+appearance	motion	2	0.00201613	3.75818009
+approach	bayesian	2	0.00212414	5.90117902
+approach	ecological	2	0.00201613	7.01659843
+approach	effects	2	0.00223214	2.40339607
+approach	model	2	0.00223214	4.72863585
+april	meeting	2	0.00201613	5.79356164
+arousal	attention	2	0.00212414	2.90622110
+arousal	concreteness	2	0.00223214	5.49181636
+arousal	effects	3	0.00324021	2.34990157
+arousal	valence	3	0.00334821	5.50262727
+arousal	words	2	0.00223214	3.88560946
+array	optic	2	0.00201613	7.21494732
+art	contemporary	2	0.00212414	6.38159464
+art	defined	2	0.00201613	4.58983517
+art	museum	2	0.00201613	6.38159464
+art	perception	2	0.00201613	2.12471627
+art	proprioceptive	2	0.00201613	5.28298235
+art	stereoscopic	2	0.00201613	6.38159464
+art	why	2	0.00201613	4.58983517
+artworks	composition	2	0.00201613	5.69512157
+artworks	image	2	0.00201613	5.69512157
+artworks	image composition	2	0.00201613	5.98280364
+asia	pacific	2	0.00201613	7.08141593
+asia	vision	2	0.00201613	4.72241674
+asia pacific	vision	2	0.00201613	5.41556392
+assessing	control	2	0.00223214	5.06770409
+assessment	perception	2	0.00201613	4.21083191
+associated	perception	2	0.00201613	4.21083191
+association	between	2	0.00212414	2.94858624
+association	comparison	2	0.00212414	6.11052925
+association	comparison between	2	0.00212414	7.01659843
+association	lexical	2	0.00223214	5.63030407
+associations	between	2	0.00212414	2.14465395
+associations	between physical	2	0.00212414	4.22409549
+associations	color	2	0.00223214	3.03595730
+associations	colour	2	0.00201613	4.42090667
+associations	olfactory	2	0.00201613	4.19776312
+associations	physical	2	0.00212414	3.92717548
+associations	response	2	0.00223214	2.28654937
+associations	size	2	0.00212414	2.64576282
+associations	stimulus	2	0.00223214	2.55741019
+associations between	physical	2	0.00212414	6.13003387
+asymmetries	during	2	0.00212414	5.44641470
+asynchrony	audiovisual	2	0.00201613	3.38630592
+asynchrony	rapid	2	0.00201613	3.95685078
+asynchrony	rapid temporal	2	0.00201613	5.13550578
+asynchrony	rapid temporal recalibration	2	0.00201613	5.42318785
+asynchrony	recalibration	2	0.00201613	4.64999796
+asynchrony	temporal	2	0.00201613	3.14959029
+asynchrony	temporal recalibration	2	0.00201613	4.91236223
+attention	audiovisual	2	0.00201613	1.59582278
+attention	auditory	4	0.00424827	2.20558835
+attention	based	2	0.00223214	1.60427353
+attention	between	2	0.00223214	0.71290175
+attention	comprehension	2	0.00212414	2.44066725
+attention	effects	4	0.00435628	0.78677080
+attention	evidence	2	0.00212414	1.14544677
+attention	face	2	0.00201613	1.65334662
+attention	food	2	0.00223214	4.73131699
+attention	memory	7	0.00781250	0.91244061
+attention	modulates	2	0.00201613	1.85493148
+attention	pupillometry	2	0.00223214	4.73131699
+attention	response	2	0.00223214	0.80520022
+attention	role	3	0.00324021	2.24087016
+attention	selective	4	0.00424827	3.80490813
+attention	spatial	5	0.00547235	2.72522460
+attention	stimuli	2	0.00212414	2.27652015
+attention	study	2	0.00223214	1.78095332
+attention	task	2	0.00223214	0.18613655
+attention	temporal	2	0.00212414	1.41129290
+attention	tracking	2	0.00212414	2.08863428
+attention	visual	7	0.00738047	0.91731027
+attention	working	6	0.00669643	1.26490927
+attention	working memory	6	0.00669643	1.54345479
+attention modulates	effect	2	0.00201613	4.19976262
+attentional	audiovisual	2	0.00201613	1.93161411
+attentional	audiovisual integration	2	0.00201613	3.45767041
+attentional	blink	3	0.00313220	5.06710832
+attentional	capture	7	0.00781250	4.61512320
+attentional	control	2	0.00223214	1.76888482
+attentional	effect	2	0.00212414	0.85134641
+attentional	integration	2	0.00201613	2.66435474
+attentional	load	2	0.00201613	2.57478874
+attentional	long	2	0.00223214	2.28149989
+attentional	memory	5	0.00558036	0.91175970
+attentional	modulates	2	0.00201613	2.19072281
+attentional	processing	2	0.00212414	1.31144182
+attentional	refreshing	2	0.00223214	3.56303092
+attentional	search	2	0.00212414	2.65544083
+attentional	stimuli	2	0.00212414	2.61231147
+attentional	study	2	0.00212414	2.06714771
+attentional	visual	4	0.00424827	0.70077624
+attentional	window	3	0.00334821	3.51748890
+attentional	working	4	0.00446429	1.19523549
+attentional	working memory	4	0.00446429	1.47378101
+attentional load	audiovisual	2	0.00201613	3.94592171
+attentional load	audiovisual integration	2	0.00201613	5.47197801
+attentional load	integration	2	0.00201613	4.67866234
+attentional load	modulates	2	0.00201613	4.20503041
+attentional refreshing	memory	2	0.00223214	3.29428824
+attentional window	capture	2	0.00223214	6.66117950
+attractiveness	evaluation	2	0.00201613	5.55380803
+attractiveness	face	2	0.00201613	4.69659274
+audiovisual	binding	2	0.00201613	1.86091532
+audiovisual	binding window	2	0.00201613	4.63906889
+audiovisual	effect	2	0.00201613	1.06426840
+audiovisual	exogenous	2	0.00201613	4.23360378
+audiovisual	integration	4	0.00403226	3.62260967
+audiovisual	load	2	0.00201613	2.83989649
+audiovisual	modulates	3	0.00302419	2.86129566
+audiovisual	modulation	2	0.00201613	4.61263563
+audiovisual	rapid	2	0.00201613	2.76726671
+audiovisual	rapid temporal	2	0.00201613	3.94592171
+audiovisual	rapid temporal recalibration	2	0.00201613	4.23360378
+audiovisual	recalibration	2	0.00201613	3.46041389
+audiovisual	temporal	3	0.00302419	2.36547133
+audiovisual	temporal binding	2	0.00201613	4.63906889
+audiovisual	temporal binding window	2	0.00201613	5.33221607
+audiovisual	temporal recalibration	2	0.00201613	3.72277816
+audiovisual	window	2	0.00201613	3.27534885
+audiovisual asynchrony	rapid	2	0.00201613	4.11100146
+audiovisual asynchrony	rapid temporal	2	0.00201613	5.28965646
+audiovisual asynchrony	rapid temporal recalibration	2	0.00201613	5.57733853
+audiovisual asynchrony	recalibration	2	0.00201613	4.80414864
+audiovisual asynchrony	temporal	2	0.00201613	3.30374097
+audiovisual asynchrony	temporal recalibration	2	0.00201613	5.06651291
+audiovisual integration	exogenous	2	0.00201613	5.75966009
+audiovisual integration	load	2	0.00201613	4.36595279
+audiovisual integration	modulates	2	0.00201613	3.98188686
+auditory	children	2	0.00212414	2.61105346
+auditory	distraction	4	0.00446429	5.19664871
+auditory	during	3	0.00324021	2.64981110
+auditory	effect	2	0.00212414	0.98088679
+auditory	effects	4	0.00424827	1.22699659
+auditory	features	2	0.00223214	2.89406362
+auditory	influence	3	0.00313220	2.58421525
+auditory	irrelevant	2	0.00223214	3.06803305
+auditory	language	2	0.00212414	1.27450757
+auditory	learning	2	0.00223214	1.65568939
+auditory	perception	3	0.00313220	1.38032676
+auditory	representation	2	0.00201613	3.16054348
+auditory	selective	2	0.00212414	3.57709267
+auditory	simultaneous	2	0.00212414	3.36068315
+auditory	spatial	2	0.00212414	2.24421324
+auditory	stimuli	3	0.00302419	3.09513122
+auditory	visual	3	0.00302419	0.49044880
+auditory attention	selective	2	0.00212414	6.79596849
+autism	disorder	2	0.00212414	5.81850059
+autism	language	2	0.00212414	2.99497174
+autism	spectrum	3	0.00313220	6.06001101
+autism spectrum	disorder	2	0.00212414	6.62376506
+autism spectrum	language	2	0.00212414	3.80023622
+autobiographical	memory	2	0.00223214	3.29428824
+automatic	fast	2	0.00223214	3.12682959
+automatic	seldom	2	0.00223214	3.31607159
+automatic	seldom slow	2	0.00223214	3.40308296
+automatic	selection	2	0.00223214	2.91329827
+automatic	selection usually	2	0.00223214	3.60375366
+automatic	selection usually fast	2	0.00223214	3.72153669
+automatic	slow	2	0.00223214	3.19828855
+automatic	usually	2	0.00223214	3.40308296
+automatic	usually fast	2	0.00223214	3.49839314
+automatic	visual	2	0.00223214	0.79109591
+automatic	visual selection	2	0.00223214	3.49839314
+automatic	visual selection usually	2	0.00223214	3.72153669
+automatic	volitional	2	0.00223214	3.16192091
+automatic seldom	fast	2	0.00223214	3.29388367
+automatic seldom	selection	2	0.00223214	3.08035235
+automatic seldom	selection usually	2	0.00223214	3.77080774
+automatic seldom	selection usually fast	2	0.00223214	3.88859078
+automatic seldom	slow	2	0.00223214	3.36534263
+automatic seldom	usually	2	0.00223214	3.57013705
+automatic seldom	usually fast	2	0.00223214	3.66544723
+automatic seldom	visual	2	0.00223214	0.95815000
+automatic seldom	visual selection	2	0.00223214	3.66544723
+automatic seldom	visual selection usually	2	0.00223214	3.88859078
+automatic seldom	volitional	2	0.00223214	3.32897499
+automatic seldom slow	fast	2	0.00223214	3.38919385
+automatic seldom slow	selection	2	0.00223214	3.17566253
+automatic seldom slow	selection usually	2	0.00223214	3.86611792
+automatic seldom slow	selection usually fast	2	0.00223214	3.98390096
+automatic seldom slow	usually	2	0.00223214	3.66544723
+automatic seldom slow	usually fast	2	0.00223214	3.76075741
+automatic seldom slow	visual	2	0.00223214	1.05346018
+automatic seldom slow	visual selection	2	0.00223214	3.76075741
+automatic seldom slow	visual selection usually	2	0.00223214	3.98390096
+automatic seldom slow	volitional	2	0.00223214	3.42428517
+ava	meeting	3	0.00302419	4.69494935
+ava	spring	3	0.00302419	5.98280364
+ava	spring meeting	3	0.00302419	6.45280727
+ava spring	meeting	2	0.00201613	5.79356164
+awareness	learning	2	0.00223214	3.60024452
+awareness	role	2	0.00212414	4.22848479
+awareness	visual	3	0.00324021	2.50399681
+back	putting	2	0.00223214	8.36592759
+background	effects	2	0.00212414	3.75272524
+backgrounds	moving	2	0.00201613	7.35139842
+bad	news	2	0.00223214	5.66760194
+bad	news about	2	0.00223214	6.16870302
+bad news	news	2	0.00223214	5.66760194
+bad news	news about	2	0.00223214	6.16870302
+based	between	2	0.00223214	1.22046888
+based	comprehension	5	0.00558036	3.91412206
+based	differences	2	0.00223214	1.66844317
+based	effect	2	0.00223214	1.07271916
+based	effects	2	0.00223214	0.62568177
+based	feature	2	0.00223214	3.36708195
+based	information	2	0.00212414	1.85765888
+based	memory	4	0.00446429	0.86039196
+based	model	2	0.00223214	2.95092156
+based	monitoring	2	0.00223214	3.62944622
+based	processing	2	0.00212414	1.48321763
+based	production	2	0.00223214	4.54573695
+based	prospective	2	0.00223214	3.86476031
+based	prospective memory	2	0.00223214	5.23888413
+based	spatial	2	0.00212414	2.28644866
+based	speaking	2	0.00223214	3.85258977
+based	speed	2	0.00212414	2.68705832
+based	time	2	0.00223214	2.11965044
+based	web	3	0.00334821	4.72805851
+based prospective	memory	2	0.00223214	3.29428824
+bayesian	modeling	2	0.00223214	7.30010513
+bayesian	variable	2	0.00212414	7.30010513
+become	defined	2	0.00201613	5.57733853
+become	popular	2	0.00201613	6.27048571
+become	why	2	0.00201613	5.57733853
+between	children	3	0.00313220	2.15028777
+between	color	3	0.00313220	1.50957724
+between	comparison	3	0.00313220	3.82981384
+between	correspondences	3	0.00302419	3.36668309
+between	crossmodal	2	0.00201613	2.84343495
+between	crossmodal correspondences	2	0.00201613	4.34751235
+between	differences	2	0.00212414	0.72747444
+between	function	2	0.00201613	2.83160049
+between	gap	2	0.00212414	3.28338623
+between	interactions	2	0.00212414	4.34751235
+between	left	2	0.00223214	1.94961707
+between	left right	2	0.00223214	2.15028777
+between	memory	6	0.00669643	0.37448528
+between	nature	2	0.00223214	4.34751235
+between	novel	2	0.00223214	3.26516058
+between	overlap	2	0.00223214	4.34751235
+between	perception	3	0.00302419	0.49609908
+between	perceptual	2	0.00201613	2.09810202
+between	physical	3	0.00324021	2.48429391
+between	physical stimulus	2	0.00223214	2.73807443
+between	physical stimulus size	2	0.00223214	2.96121799
+between	relation	2	0.00223214	4.34751235
+between	relationship	3	0.00313220	4.34751235
+between	relationships	2	0.00212414	4.34751235
+between	representational	2	0.00212414	4.34751235
+between	response	3	0.00334821	0.82686069
+between	responses	2	0.00223214	2.64276425
+between	right	2	0.00223214	1.86260570
+between	school	2	0.00201613	2.81990445
+between	size	2	0.00223214	0.83020597
+between	stimulus	2	0.00223214	0.69225640
+between	stimulus size	2	0.00223214	2.55575288
+between	task	2	0.00223214	0.00000000
+between	valence	2	0.00212414	2.80464892
+between	visual	5	0.00536434	0.21444194
+between	visual working	2	0.00223214	2.11161863
+between	visual working memory	2	0.00223214	2.74779898
+between	word	2	0.00223214	1.21201813
+between	working	5	0.00558036	0.69878307
+between	working memory	5	0.00558036	0.97732859
+between physical	left	2	0.00223214	4.02905862
+between physical	left right	2	0.00223214	4.22972931
+between physical	right	2	0.00223214	3.94204724
+between physical	size	2	0.00223214	2.90964751
+between physical	stimulus	2	0.00223214	2.77169794
+between physical	stimulus size	2	0.00223214	4.63519442
+between physical stimulus	left	2	0.00223214	4.58173796
+between physical stimulus	left right	2	0.00223214	4.78240865
+between physical stimulus	right	2	0.00223214	4.49472658
+between physical stimulus	size	2	0.00223214	3.46232686
+between school	children	2	0.00201613	5.13678210
+bias	eye	2	0.00201613	4.78151300
+bias	perception	2	0.00201613	3.51768473
+binding	control	2	0.00223214	1.69818604
+binding	effects	3	0.00334821	0.78867229
+binding	evidence	3	0.00334821	1.86560137
+binding	feature	2	0.00223214	3.12460736
+binding	features	3	0.00334821	3.09928956
+binding	grouping	2	0.00223214	3.62228571
+binding	memory	2	0.00223214	0.00000000
+binding	modulations	2	0.00223214	4.99640954
+binding	perceptual	2	0.00212414	2.79918496
+binding	replication	2	0.00223214	3.13207938
+binding	response	5	0.00558036	1.98658350
+binding	responses	2	0.00223214	3.29166145
+binding	retrieval	6	0.00669643	3.56929318
+binding	stimulus	4	0.00446429	2.03430077
+binding	stimulus response	4	0.00446429	3.98480863
+binding	temporal	4	0.00414026	2.34378013
+binding	window	2	0.00201613	2.93954232
+binding	working	2	0.00223214	0.43138953
+binding	working memory	2	0.00223214	0.70993505
+binding window	temporal	2	0.00201613	4.40235326
+bindings	features	2	0.00223214	3.86611792
+bindings	item	2	0.00223214	5.47555584
+bindings	memory	3	0.00334821	1.50252877
+bindings	retrieval	3	0.00334821	4.04843948
+bindings	stimulus	2	0.00223214	2.51344707
+bindings	working	3	0.00334821	2.00914812
+bindings	working memory	3	0.00334821	2.28769363
+binocular	vision	3	0.00302419	5.41556392
+biological	motion	2	0.00201613	4.85679237
+bistable	perception	2	0.00201613	4.21083191
+blend	new	2	0.00212414	6.79596849
+blind	early	2	0.00212414	5.05030120
+blind	individuals	2	0.00212414	5.20687026
+blind	representation	2	0.00212414	4.83238870
+blind	spatial	2	0.00201613	3.81168695
+blind	vision	2	0.00212414	3.81634757
+blind individuals	early	2	0.00212414	6.64951756
+blindness	curvature	2	0.00201613	7.33400668
+blindness	inattentional	2	0.00212414	6.64085950
+blindness	task	2	0.00212414	2.73922929
+body	influence	2	0.00201613	4.29840853
+body	parts	2	0.00212414	7.35139842
+body	perceived	2	0.00201613	4.70852186
+bounce	stream	2	0.00201613	8.46771029
+boundary	extension	2	0.00201613	8.46771029
+brain	language	2	0.00223214	4.49338340
+bridging	theories	2	0.00223214	8.36592759
+brightness	color	2	0.00201613	4.46963832
+brightness	perception	2	0.00212414	3.54343723
+capacity	limits	2	0.00223214	4.27158303
+capacity	memory	10	0.01116071	2.19567595
+capacity	working	9	0.01004464	2.59693478
+capacity	working memory	9	0.01004464	2.87548030
+capacity limits	memory	2	0.00223214	2.19567595
+capacity limits	working	2	0.00223214	2.70229530
+capacity limits	working memory	2	0.00223214	2.98084081
+capture	window	2	0.00223214	4.70609498
+case	study	2	0.00212414	5.41556392
+cast	shadows	2	0.00201613	8.46771029
+challenges	cognition	2	0.00223214	5.59333887
+change	mechanisms	2	0.00223214	5.59940562
+change	training	2	0.00223214	5.24740691
+children	function	2	0.00212414	4.36620318
+children	reading	2	0.00201613	3.81741005
+children	school	5	0.00525634	5.26057632
+chromatic	color	3	0.00302419	5.18921875
+code	orthographic	2	0.00223214	7.67278041
+cognition	differences	2	0.00223214	2.02289791
+cognition	embodied	2	0.00223214	3.39611429
+cognition	individual	3	0.00334821	2.58054861
+cognition	journal	2	0.00223214	5.59333887
+cognition	music	2	0.00223214	4.24400970
+cognition	qualitative	3	0.00334821	3.35974665
+cognition	qualitative individual	2	0.00223214	3.88859078
+cognition	reliable	2	0.00223214	3.98390096
+cognition	reliable qualitative	2	0.00223214	4.49472658
+cognition	reliable qualitative individual	2	0.00223214	4.90019169
+cognition	research	2	0.00223214	3.53838835
+cognition	there	2	0.00223214	3.64742872
+cognition	there reliable	2	0.00223214	4.20704451
+cognition	there reliable qualitative	2	0.00223214	4.90019169
+cognitive	control	7	0.00781250	2.54511401
+cognitive	differences	3	0.00334821	1.42559869
+cognitive	effects	2	0.00223214	0.00000000
+cognitive	evaluation	2	0.00223214	2.47160216
+cognitive	eye	2	0.00223214	1.69930713
+cognitive	flexibility	2	0.00223214	4.59057454
+cognitive	icon	2	0.00201613	3.89742736
+cognitive	individual	2	0.00223214	1.17231918
+cognitive	individual differences	2	0.00223214	2.30753404
+cognitive	insights	2	0.00223214	2.98113663
+cognitive	learning	4	0.00446429	1.74276240
+cognitive	load	3	0.00334821	2.60550276
+cognitive	mechanisms	3	0.00334821	2.92266486
+cognitive	memory	2	0.00223214	0.00000000
+cognitive	movement	2	0.00223214	3.89742736
+cognitive	multitasking	2	0.00223214	3.49196225
+cognitive	neuroscience	2	0.00223214	4.59057454
+cognitive	older	3	0.00324021	2.75888236
+cognitive	older adults	3	0.00324021	3.29432646
+cognitive	open	2	0.00223214	3.89742736
+cognitive	performance	6	0.00648041	2.54647237
+cognitive	processing	4	0.00446429	1.57765216
+cognitive	response	2	0.00223214	0.66445777
+cognitive	structure	2	0.00223214	3.49196225
+cognitive	task	3	0.00334821	0.45085921
+cognitive	tasks	3	0.00324021	2.60574898
+cognitive	test	2	0.00223214	3.89742736
+cognitive	training	3	0.00334821	2.57066615
+cognitive	visual	2	0.00223214	0.00000000
+cognitive	working	2	0.00223214	0.02555453
+cognitive	working memory	2	0.00223214	0.30410005
+cognitive performance	older adults	2	0.00223214	6.00385705
+color	contrast	2	0.00201613	3.68514136
+color	cortical	2	0.00201613	5.18921875
+color	effects	3	0.00313220	0.91479013
+color	flicker	2	0.00201613	4.09060646
+color	gradient	2	0.00201613	5.18921875
+color	learning	2	0.00223214	1.64825943
+color	lighting	2	0.00201613	5.18921875
+color	lightness	2	0.00201613	3.57978084
+color	memory	2	0.00223214	0.11757940
+color	motion	2	0.00201613	1.57830084
+color	perception	6	0.00604839	2.03095267
+color	preferences	2	0.00201613	5.18921875
+color	salient	2	0.00212414	5.18921875
+color	simultaneous	2	0.00201613	3.30106744
+color	vision	3	0.00302419	2.54253750
+color	visual	2	0.00212414	0.12973949
+colors	environmental	2	0.00201613	7.36909800
+colors	memory	2	0.00201613	2.19567595
+colors	seeing	2	0.00201613	7.36909800
+colour	correspondences	2	0.00201613	5.28965646
+colour	effects	2	0.00201613	1.96096577
+colour	new	2	0.00201613	5.00420902
+colour	perception	2	0.00201613	2.41907245
+colour	terms	2	0.00201613	6.67595082
+commentaries	reply	4	0.00446429	6.97963323
+commentary	translation	4	0.00403226	7.08141593
+common	effects	2	0.00223214	3.75272524
+compatibility	responses	2	0.00223214	5.96803232
+compatibility	stimulus	2	0.00223214	4.01752446
+completion	dynamic	2	0.00201613	5.00197438
+completion	illusion	2	0.00201613	3.22899128
+completion	volume	3	0.00302419	6.38826875
+complex	evidence	2	0.00223214	2.91891778
+complex	memory	2	0.00223214	1.38355171
+complex	performance	3	0.00324021	3.71794170
+complex	real	2	0.00212414	4.07752994
+complex	tasks	3	0.00324021	4.47036549
+complex	visual	2	0.00201613	1.34352604
+composition	image	2	0.00201613	5.69512157
+compositional	language	2	0.00223214	3.39477111
+compositional	language processing	2	0.00223214	7.26731530
+compositional	processing	2	0.00223214	3.56124574
+compound	masked	2	0.00223214	6.75648968
+compound	priming	2	0.00223214	6.28648605
+comprehension	language	4	0.00446429	2.94547778
+comprehension	monitoring	2	0.00223214	4.51543688
+comprehension	production	2	0.00223214	5.43172761
+comprehension	reading	2	0.00212414	4.16454132
+comprehension	speaking	2	0.00223214	4.73858043
+comprehension based	monitoring	2	0.00223214	6.06334250
+comprehension based	speaking	2	0.00223214	6.28648605
+concreteness	valence	2	0.00223214	5.77404882
+concreteness	valence arousal	2	0.00223214	7.26731530
+confidence	metacognitive	2	0.00223214	7.69727143
+conflict	task	2	0.00223214	3.15209099
+conflict	types	2	0.00212414	6.48150405
+congruency	effects	3	0.00334821	3.75272524
+conscious	unconscious	2	0.00223214	7.67278041
+consensus	embodied	3	0.00334821	4.96473021
+consensus	language	2	0.00223214	2.88394549
+consensus	paper	5	0.00558036	5.88102094
+consensus paper	embodied	4	0.00446429	5.47555584
+consensus paper	embodied language	2	0.00223214	6.28648605
+consensus paper	language	2	0.00223214	3.10708904
+consonants	vowels	2	0.00212414	8.41552453
+contact	faces	2	0.00201613	7.36909800
+content	memory	3	0.00334821	3.29428824
+context	differences	2	0.00212414	2.70970927
+context	individual	2	0.00212414	2.86189487
+context	individual differences	2	0.00212414	3.99710974
+context	influences	2	0.00223214	5.66109101
+context	memory	2	0.00223214	1.25810782
+context	scent	2	0.00201613	6.32974717
+context	stimulus	2	0.00212414	2.62489428
+context	temporal	2	0.00212414	3.00972308
+contingency	learning	3	0.00334821	4.31414265
+contingency	response	2	0.00223214	3.52352009
+contingency learning	response	2	0.00223214	4.43981082
+continuous	processing	2	0.00223214	4.65985803
+contrast	lightness	2	0.00201613	5.35419498
+contrast	simultaneous	5	0.00504032	5.99177231
+control	effects	2	0.00223214	0.45450173
+control	inhibitory	3	0.00334821	4.57642306
+control	language	2	0.00212414	1.14556296
+control	mechanisms	2	0.00223214	2.99432930
+control	memory	6	0.00669643	1.09467703
+control	performance	2	0.00223214	1.95777945
+control	proactive	2	0.00223214	5.06770409
+control	processes	2	0.00212414	3.07913344
+control	reality	2	0.00201613	2.55636418
+control	switching	2	0.00223214	2.29511537
+control	task	2	0.00223214	0.52252365
+control	time	3	0.00324021	2.32114568
+control	virtual	2	0.00201613	1.97261141
+control	virtual reality	2	0.00201613	3.24951136
+control	working	3	0.00334821	0.90814919
+control	working memory	3	0.00334821	1.18669471
+coordinates	perceptual	2	0.00201613	6.21829996
+coordination	task	2	0.00212414	3.82074715
+correspondence	effect	2	0.00212414	4.19976262
+correspondences	crossmodal	3	0.00302419	5.98280364
+cost	switching	2	0.00223214	5.59333887
+costs	language	3	0.00334821	2.95293836
+costs	repetition	2	0.00223214	6.42001744
+costs	switch	2	0.00223214	5.32140516
+costs	switching	3	0.00334821	4.05289383
+costs	task	2	0.00223214	1.87483700
+costs	task switching	2	0.00223214	4.11743235
+covid	masks	2	0.00201613	6.52180014
+covid	pandemic	2	0.00201613	7.08141593
+cross	modal	4	0.00414026	6.91988351
+cross	music	2	0.00212414	5.93508057
+cross modal	music	2	0.00212414	7.01659843
+crossmodal	haptic	2	0.00201613	5.71086992
+crossmodal	visual	2	0.00201613	1.85196787
+crowding	visual	2	0.00201613	3.35604527
+cues	experience	2	0.00201613	5.32115831
+cues	metacognitive	2	0.00212414	6.23354533
+cues	perception	2	0.00201613	2.69492006
+cues	visual	3	0.00302419	2.24559852
+current	directions	2	0.00212414	4.81139999
+current	future	3	0.00324021	4.63268404
+current	future research	2	0.00223214	5.74782563
+current	future research directions	2	0.00223214	6.44097281
+current	research	3	0.00324021	4.75869757
+current	research directions	2	0.00223214	5.74782563
+database	english	2	0.00223214	7.26731530
+deaf	hearing	2	0.00212414	8.41552453
+decay	time	2	0.00212414	5.24669390
+decision	evidence	2	0.00223214	3.57689134
+decision	making	3	0.00334821	6.60233900
+decision	using	2	0.00223214	4.44459323
+decision making	using	2	0.00223214	5.69735620
+defined	popular	2	0.00201613	5.57733853
+defined	proprioceptive	2	0.00201613	5.57733853
+defined	proprioceptive art	2	0.00201613	5.98280364
+defined	why	2	0.00201613	4.88419135
+dependence	perception	2	0.00201613	3.49125148
+dependence	serial	2	0.00212414	5.35023458
+depends	detection	2	0.00201613	4.92318958
+depends	perceived	2	0.00201613	4.39914697
+depends	stimulus	2	0.00212414	3.33717063
+depends	task	2	0.00223214	2.49684308
+depth	disparity	2	0.00201613	7.77456311
+depth	motion	2	0.00201613	4.16364519
+design	visual	2	0.00201613	3.35604527
+detection	effects	2	0.00212414	1.68607705
+detection	response	2	0.00223214	2.42275958
+detection	stimulus	2	0.00212414	2.64402345
+detection	target	2	0.00201613	4.36541485
+detection	task	2	0.00212414	1.75409896
+detection	visual	4	0.00414026	1.95679176
+development	task	2	0.00223214	2.90445642
+differences	effects	3	0.00324021	0.55495956
+differences	exploring	2	0.00212414	3.16591381
+differences	exploring individual	2	0.00212414	4.79548663
+differences	individual	19	0.02077333	3.60793915
+differences	language	4	0.00446429	1.61608962
+differences	magnitude	2	0.00201613	3.24488922
+differences	perception	2	0.00201613	0.53860826
+differences	processing	2	0.00223214	1.08941707
+differences	qualitative	5	0.00558036	3.07272003
+differences	qualitative individual	3	0.00334821	3.49620365
+differences	quantitative	2	0.00223214	3.42136281
+differences	related	2	0.00212414	2.68887518
+differences	role	2	0.00212414	1.88276757
+differences	semantic	2	0.00223214	2.86349782
+differences	studying	2	0.00223214	3.69687434
+differences	temporal	2	0.00201613	1.42327679
+differences	versus	2	0.00212414	3.69687434
+different	processing	3	0.00313220	3.05042012
+different	psychological	2	0.00223214	6.41771595
+different	stimulus	3	0.00313220	3.10123373
+different	temporal	2	0.00201613	3.04550610
+different	three	2	0.00212414	4.32355279
+different	types	3	0.00302419	5.55522792
+differentially	influence	2	0.00223214	5.41472040
+difficulty	modulates	2	0.00223214	4.89817759
+difficulty	task	2	0.00223214	3.12759997
+difficulty modulates	task	2	0.00223214	3.82074715
+dilation	pupil	2	0.00223214	6.02381166
+dimensional	objects	3	0.00302419	5.28841715
+dimensional	surfaces	2	0.00201613	5.66434991
+dimensional	three	6	0.00604839	5.71522558
+dimensional objects	three	2	0.00201613	6.32136138
+direction	gaze	2	0.00201613	5.41979226
+direction	motion	4	0.00403226	3.94050164
+direction	perceived	2	0.00201613	4.21539582
+direction	vection	2	0.00201613	4.77883083
+directions	future	3	0.00324021	4.97766294
+directions	future research	2	0.00223214	6.09280453
+directions	research	3	0.00324021	5.10367648
+disabilities	intellectual	2	0.00223214	6.97963323
+discovery	translation	2	0.00201613	7.08141593
+discrimination	motion	2	0.00201613	4.16364519
+discrimination	tactile	2	0.00201613	6.04101302
+disorder	spectrum	2	0.00212414	6.07143971
+display	effect	2	0.00201613	2.81346826
+display	motion	2	0.00201613	3.47049801
+display	vection	2	0.00201613	5.00197438
+display	visual	2	0.00201613	1.96975091
+displays	perception	2	0.00201613	4.21083191
+distance	effect	2	0.00212414	2.52790708
+distance	perception	3	0.00302419	2.89225573
+distance	size	2	0.00212414	3.17676567
+distance	virtual	2	0.00201613	3.64857631
+distance	visual	2	0.00201613	1.63200398
+distractor	information	2	0.00223214	5.03429929
+dominance	effects	2	0.00223214	2.67037347
+dominance	language	2	0.00223214	3.41103163
+dominance	modulates	2	0.00212414	4.45937606
+dot	motion	2	0.00201613	4.16364519
+dot	random	2	0.00201613	7.08141593
+down	top	3	0.00334821	7.96046248
+drawn	scenes	2	0.00201613	8.46771029
+dual	task	5	0.00558036	3.48427491
+dual	tasking	2	0.00223214	7.11316462
+dual task	task	2	0.00223214	3.82074715
+due	effect	2	0.00212414	4.19976262
+duration	perceived	3	0.00313220	5.30713523
+duration	temporal	2	0.00212414	4.18943126
+during	eye	4	0.00435628	3.22380345
+during	eye movements	4	0.00435628	5.44641470
+during	language	2	0.00223214	1.57387051
+during	motion	2	0.00201613	1.83549679
+during	movements	4	0.00435628	4.54511176
+during	object	2	0.00201613	2.79216721
+during	perception	2	0.00201613	1.18953633
+during	processing	3	0.00324021	2.11302042
+during	reactivation	2	0.00223214	5.44641470
+during	self	2	0.00201613	3.55018797
+during	similar	2	0.00201613	3.44108113
+during	stimulus	2	0.00201613	1.68937606
+during	visual	3	0.00313220	0.77530611
+during self	object	2	0.00201613	5.12031561
+during self	perception	2	0.00201613	3.51768473
+dynamic	illusion	2	0.00201613	3.92213846
+dynamic	static	2	0.00201613	7.08141593
+dynamic	stimuli	2	0.00201613	4.57443332
+dynamics	gaze	2	0.00223214	6.33608299
+dynamics	pupil	2	0.00223214	5.33066448
+early	individuals	2	0.00212414	5.04007965
+early	processing	2	0.00201613	2.84166530
+early	visual	2	0.00201613	1.53785254
+early	visual processing	2	0.00201613	6.64951756
+early blind	individuals	2	0.00212414	6.80608662
+edge	shape	2	0.00201613	6.45280727
+effect	effects	2	0.00223214	0.00000000
+effect	evaluation	3	0.00313220	2.41956397
+effect	evidence	4	0.00414026	1.28128708
+effect	face	2	0.00201613	1.12179225
+effect	grouping	2	0.00212414	2.77604185
+effect	influence	2	0.00212414	1.19895848
+effect	inhibition	2	0.00212414	1.72052171
+effect	inversion	2	0.00201613	3.28347189
+effect	level	2	0.00201613	2.07451154
+effect	load	2	0.00212414	1.75962879
+effect	long	2	0.00201613	1.31237149
+effect	magnitude	2	0.00212414	2.70135096
+effect	memory	7	0.00759649	0.35284702
+effect	model	2	0.00212414	1.86220310
+effect	modulates	3	0.00302419	1.72884221
+effect	motion	3	0.00302419	0.99430981
+effect	number	2	0.00212414	2.66782827
+effect	object	3	0.00324021	2.01997310
+effect	patterns	2	0.00201613	2.39911420
+effect	perception	5	0.00504032	0.85917498
+effect	perceptual	2	0.00223214	2.05213498
+effect	replication	3	0.00324021	2.70810774
+effect	response	4	0.00435628	0.94230201
+effect	right	2	0.00223214	1.71485597
+effect	semantic	2	0.00212414	2.21817687
+effect	shape	4	0.00403226	2.87800678
+effect	short	3	0.00324021	2.24437373
+effect	short term	2	0.00212414	2.38289723
+effect	simon	2	0.00223214	4.19976262
+effect	size	4	0.00424827	1.32600648
+effect	stimulus	2	0.00212414	0.49490973
+effect	term	2	0.00212414	1.32840284
+effect	time	3	0.00313220	1.41930266
+effect	truth	2	0.00223214	3.50661544
+effect	vection	2	0.00201613	2.12032108
+effect	verbal	2	0.00223214	2.81346826
+effect	visual	6	0.00615639	0.20440947
+effect	visual working	2	0.00212414	1.91427196
+effect	visual working memory	2	0.00212414	2.55045232
+effect	working	5	0.00547235	0.53148875
+effect	working memory	5	0.00547235	0.81003427
+effects	evidence	3	0.00334821	0.62191706
+effects	experience	2	0.00201613	2.12208512
+effects	feature	3	0.00334821	2.28638817
+effects	feature based	2	0.00223214	3.75272524
+effects	features	3	0.00334821	1.85560525
+effects	gap	2	0.00201613	2.63641337
+effects	global	2	0.00223214	3.75272524
+effects	individual	2	0.00212414	0.28487293
+effects	information	3	0.00324021	0.79377221
+effects	inhibition	2	0.00223214	1.32308126
+effects	irrelevant	3	0.00334821	2.02957469
+effects	knowledge	2	0.00223214	2.24864784
+effects	language	3	0.00334821	0.28564615
+effects	language dominance	2	0.00223214	3.75272524
+effects	memory	4	0.00435628	0.00000000
+effects	mixed	2	0.00223214	2.65411295
+effects	modality	3	0.00334821	3.24189961
+effects	modulates	2	0.00223214	0.97812241
+effects	multitasking	2	0.00223214	2.65411295
+effects	older	2	0.00223214	1.54835777
+effects	older adults	2	0.00223214	2.08380187
+effects	orthographic	2	0.00223214	3.05957805
+effects	patterns	2	0.00201613	1.95207682
+effects	perception	2	0.00201613	0.00000000
+effects	performance	3	0.00334821	1.04826570
+effects	predictability	2	0.00223214	3.75272524
+effects	priming	3	0.00334821	2.77189598
+effects	prior	3	0.00334821	2.03534949
+effects	prior knowledge	2	0.00223214	3.75272524
+effects	pupil	3	0.00334821	1.81607441
+effects	pupil size	2	0.00223214	3.75272524
+effects	qualitative	2	0.00223214	1.11366791
+effects	replication	2	0.00223214	1.88839507
+effects	response	3	0.00334821	0.23207357
+effects	responses	2	0.00223214	2.04797714
+effects	search	2	0.00223214	1.39065469
+effects	semantic	2	0.00223214	1.82073642
+effects	sequential	2	0.00223214	3.75272524
+effects	similarity	2	0.00223214	3.08406907
+effects	single	3	0.00324021	2.91499683
+effects	size	6	0.00658842	1.31777063
+effects	stimuli	4	0.00414026	1.96532307
+effects	stimulus	3	0.00324021	0.47014457
+effects	stroop	2	0.00223214	2.83643450
+effects	switching	2	0.00223214	0.98013651
+effects	task	12	0.01328485	0.99120705
+effects	task switching	2	0.00223214	1.45014014
+effects	training	3	0.00334821	1.73281684
+effects	transposed	2	0.00223214	3.75272524
+effects	tutorial	2	0.00223214	2.36643087
+effects	type	2	0.00212414	3.75272524
+effects	visual	7	0.00759649	0.00000000
+effects	visual search	2	0.00223214	2.68690277
+effects	within	2	0.00212414	2.37922423
+effects	word	3	0.00334821	1.02269613
+effects	word meaning	2	0.00223214	3.75272524
+effects	words	2	0.00223214	1.04790605
+embodied	language	4	0.00446429	2.98930600
+embodied	paper	3	0.00334821	4.78240865
+embodied	processing	2	0.00223214	2.46263345
+embodied language	paper	2	0.00223214	5.88102094
+embodiment	towards	2	0.00212414	7.69727143
+emotion	facial	2	0.00212414	5.20550134
+emotion	perceptual	2	0.00212414	5.52515278
+emotional	face	2	0.00201613	4.47344918
+emotional	facial	3	0.00302419	5.38782289
+encoding	memory	2	0.00223214	1.92016442
+encoding	time	2	0.00212414	3.82297313
+encoding	working	2	0.00223214	2.42678376
+encoding	working memory	2	0.00223214	2.70532928
+english	words	4	0.00446429	5.25564330
+episodic	features	2	0.00223214	3.43122161
+episodic	memory	6	0.00658842	1.74451912
+episodic	model	2	0.00212414	3.39624719
+episodic	promote	2	0.00223214	5.73380671
+episodic	retrieval	2	0.00223214	3.20807806
+episodic	specificity	2	0.00223214	5.04065953
+episodic	switching	2	0.00223214	2.96121799
+episodic	task	2	0.00223214	1.18862626
+episodic	task switching	2	0.00223214	3.43122161
+episodic	working	3	0.00334821	1.57425181
+episodic	working memory	3	0.00334821	1.85279733
+episodic memory	memory	2	0.00223214	2.19567595
+episodic memory	working	2	0.00223214	2.70229530
+episodic memory	working memory	2	0.00223214	2.98084081
+erasing	homunculus	2	0.00223214	7.67278041
+error	word	2	0.00223214	5.23043338
+evaluation	face	3	0.00302419	3.57444995
+evaluation	symmetry	2	0.00201613	5.14834292
+evaluation	tasks	2	0.00212414	3.83985742
+evaluation	visual	2	0.00201613	1.13529020
+evaluation	visual symmetry	2	0.00201613	6.24695521
+event	evidence	2	0.00201613	2.90958540
+event	file	2	0.00223214	6.54764137
+event	memory	2	0.00212414	1.42640508
+event	related	2	0.00201613	4.38884417
+event	time	2	0.00212414	3.37881073
+event related	evidence	2	0.00201613	4.82965431
+evidence	features	2	0.00223214	2.52706922
+evidence	high	2	0.00201613	3.54673831
+evidence	individuals	2	0.00212414	3.22021640
+evidence	influence	3	0.00324021	2.25112240
+evidence	measures	2	0.00223214	2.43616757
+evidence	number	2	0.00212414	3.29771996
+evidence	objective	2	0.00223214	4.13650713
+evidence	objective measures	2	0.00223214	4.82965431
+evidence	paradigm	2	0.00223214	4.82965431
+evidence	perception	2	0.00212414	0.62496169
+evidence	processing	5	0.00536434	2.00039667
+evidence	related	2	0.00201613	2.67085711
+evidence	response	3	0.00334821	1.30900265
+evidence	retrieval	2	0.00223214	2.30392567
+evidence	selection	2	0.00212414	1.89237741
+evidence	sequences	2	0.00223214	4.16099815
+evidence	stimulus	2	0.00223214	1.17439836
+evidence	task	3	0.00334821	0.68993898
+evidence	visual	5	0.00514833	0.65548224
+examination	information	2	0.00212414	5.03429929
+executive	functions	2	0.00223214	6.97963323
+executive	memory	2	0.00223214	1.90799388
+executive	working	2	0.00223214	2.41461322
+executive	working memory	2	0.00223214	2.69315874
+exogenous	integration	2	0.00201613	4.96634442
+experience	virtual	2	0.00201613	3.74197749
+experience	visual	4	0.00424827	2.47073808
+experiments	psychophysics	2	0.00201613	8.46771029
+explicit	implicit	4	0.00424827	6.16815642
+explicit	response	2	0.00223214	3.37398836
+exploring	individual	2	0.00212414	3.31809941
+exploring	individual differences	2	0.00212414	4.45331428
+exploring	memory	2	0.00223214	1.71431236
+exploring	processes	2	0.00223214	4.84697801
+exposure	language	2	0.00223214	4.49338340
+expression	facial	4	0.00403226	5.49318341
+expression	temporal	2	0.00201613	3.99688815
+expressions	facial	3	0.00302419	5.89864852
+external	memory	2	0.00223214	3.29428824
+eye	insights	2	0.00223214	3.86522227
+eye	mental	2	0.00212414	3.94272583
+eye	movements	4	0.00435628	4.57335724
+eye	movements during	2	0.00223214	5.47466018
+eye	online	2	0.00223214	5.47466018
+eye	study	3	0.00334821	2.92976162
+eye	task	2	0.00212414	0.87988279
+eye	tracking	5	0.00536434	3.75838633
+eye	tracking study	3	0.00334821	5.47466018
+eye	visual	2	0.00223214	0.46477786
+eye tracking	study	3	0.00334821	5.41556392
+face	faces	2	0.00201613	4.29112763
+face	illusion	2	0.00201613	2.23046245
+face	impact	2	0.00201613	3.36300244
+face	inversion	3	0.00302419	4.87891429
+face	masks	3	0.00302419	4.54244206
+face	own	2	0.00201613	5.38973992
+face	perception	2	0.00201613	1.13286154
+face	processing	2	0.00201613	1.58188766
+face	recognition	2	0.00223214	2.62017997
+face	self	3	0.00302419	3.89897829
+face	similarity	2	0.00212414	4.67148681
+faces	matching	2	0.00201613	7.36909800
+facial	identification	2	0.00201613	4.28921061
+facial	perception	3	0.00302419	2.04723525
+facial	response	2	0.00201613	1.87074906
+facial	temporal	2	0.00201613	2.52643867
+facial	virtual	3	0.00302419	3.20902094
+facial	virtual reality	2	0.00201613	4.08045579
+facial expression	temporal	2	0.00201613	5.09550044
+facial identification	reality	2	0.00201613	4.85775809
+facial identification	virtual	2	0.00201613	4.27400532
+facial identification	virtual reality	2	0.00201613	5.55090527
+fake	news	2	0.00212414	6.76621423
+fast	reply	2	0.00223214	4.30548458
+fast	seldom	2	0.00223214	3.20687229
+fast	seldom slow	2	0.00223214	3.29388367
+fast	selection	2	0.00223214	2.80409898
+fast	selection usually	2	0.00223214	3.49455437
+fast	slow	3	0.00334821	3.49455437
+fast	usually	2	0.00223214	3.29388367
+fast	visual	2	0.00223214	0.68189662
+fast	visual selection	2	0.00223214	3.38919385
+fast	visual selection usually	2	0.00223214	3.61233740
+fast	volitional	2	0.00223214	3.05272161
+faster	response	2	0.00223214	4.43981082
+feature	memory	2	0.00223214	1.42248607
+feature	working	2	0.00223214	1.92910541
+feature	working memory	2	0.00223214	2.20765093
+features	irrelevant	2	0.00223214	3.93472684
+features	processing	2	0.00223214	2.35727294
+features	task	2	0.00223214	1.51816206
+feedback	impact	2	0.00223214	5.74782563
+feedback	task	2	0.00223214	3.12759997
+feel	haptic	3	0.00302419	6.36764946
+feel	see	2	0.00201613	7.21494732
+feel	visual	2	0.00201613	2.10328230
+field	motion	2	0.00201613	3.75818009
+field	visual	4	0.00403226	2.95058016
+figure	ground	3	0.00302419	7.55141956
+flicker	illusion	2	0.00201613	4.20982054
+flicker	motion	2	0.00201613	3.75818009
+flow	motion	2	0.00201613	2.98499020
+flow	optic	5	0.00504032	6.25943587
+flow	perception	2	0.00201613	2.33902974
+flow	vection	2	0.00201613	4.51646657
+flow	visual	2	0.00201613	1.48424309
+fluid	intelligence	2	0.00223214	5.59333887
+fluid	memory	2	0.00223214	1.90799388
+fluid	working	2	0.00223214	2.41461322
+fluid	working memory	2	0.00223214	2.69315874
+fluid intelligence	memory	2	0.00223214	2.19567595
+fluid intelligence	working	2	0.00223214	2.70229530
+fluid intelligence	working memory	2	0.00223214	2.98084081
+foreign	languages	2	0.00223214	8.36592759
+form	statistical	2	0.00223214	7.26731530
+frequency	spatial	2	0.00201613	5.46308907
+function	visual	3	0.00302419	2.24559852
+functional	level	2	0.00212414	6.34245921
+future	language	2	0.00223214	2.31241934
+future	research	4	0.00435628	4.79866918
+future	research directions	2	0.00223214	5.49181636
+gap	illusion	2	0.00201613	4.19212096
+gaze	perceived	2	0.00201613	4.38635362
+gaze	pupil	2	0.00223214	4.68711424
+geometric	shapes	3	0.00302419	7.19975715
+gibson	james	2	0.00201613	8.46771029
+ground	perception	2	0.00201613	3.29454118
+group	isle	2	0.00201613	4.21921505
+group	meeting	2	0.00201613	3.84765149
+group	meeting isle	2	0.00201613	4.57588999
+group	scotland	2	0.00201613	4.03689349
+group	scottish	2	0.00201613	4.21921505
+group	scottish vision	2	0.00201613	4.57588999
+group	vision	2	0.00201613	3.46965378
+group meeting	isle	2	0.00201613	4.55568728
+group meeting	scotland	2	0.00201613	4.37336573
+group meeting	scottish	2	0.00201613	4.55568728
+group meeting	scottish vision	2	0.00201613	4.91236223
+group meeting	vision	2	0.00201613	3.80612601
+group meeting isle	scotland	2	0.00201613	4.59650928
+group meeting isle	scottish	2	0.00201613	4.77883083
+group meeting isle	scottish vision	2	0.00201613	5.13550578
+group meeting isle	vision	2	0.00201613	4.02926956
+grouping	perceptual	2	0.00223214	4.84417613
+grouping	response	2	0.00223214	3.06568700
+guidance	search	2	0.00212414	4.61756269
+guidance	target	2	0.00212414	5.09795443
+guidance	visual	2	0.00212414	1.96975091
+guidance	visual search	2	0.00212414	5.91381077
+hand	illusion	2	0.00212414	4.61528564
+hand	rubber	2	0.00212414	7.72237735
+haptic	visual	2	0.00201613	2.10328230
+high	stimuli	2	0.00212414	4.72999743
+high	visual	3	0.00313220	2.51368569
+homunculus	memory	2	0.00223214	2.60114106
+human	more	2	0.00201613	5.70336656
+human	perceived	2	0.00201613	4.69113012
+human	state	2	0.00223214	6.25165491
+icon	performance	2	0.00201613	4.56285577
+iconicity	language	2	0.00223214	3.10708904
+iconicity	real	2	0.00223214	4.65156905
+iconicity	real world	2	0.00223214	5.47555584
+iconicity	world	2	0.00223214	4.80414864
+identification	reality	2	0.00201613	4.34693247
+identification	virtual	2	0.00201613	3.76317969
+identification	virtual reality	2	0.00201613	5.04007965
+identification ability	olfactory	2	0.00201613	6.45280727
+illusion	magic	2	0.00201613	4.61528564
+illusion	more	2	0.00201613	3.67779271
+illusion	motion	3	0.00302419	2.10298002
+illusion	perceived	2	0.00201613	2.66555627
+illusion	peripheral	2	0.00201613	3.51667336
+illusion	region	2	0.00201613	5.30843283
+illusion	rotating	3	0.00302419	4.20982054
+illusion	rotating snakes	2	0.00201613	5.30843283
+illusion	snakes	2	0.00201613	4.61528564
+illusion	space	2	0.00201613	3.90883450
+illusion	speed	2	0.00201613	2.70442126
+illusion	spinner	2	0.00201613	5.30843283
+illusion	vision	2	0.00201613	2.25628646
+illusion	visual	2	0.00201613	0.19676781
+illusions	motion	2	0.00201613	3.45719405
+illusions	size	2	0.00201613	3.44902289
+illusions	visual	4	0.00414026	2.67602738
+illusory	patterns	2	0.00201613	5.53335826
+illusory	rotation	2	0.00201613	7.33400668
+illusory	truth	2	0.00223214	6.64085950
+images	natural	2	0.00201613	7.77456311
+immersive	reality	2	0.00212414	4.85775809
+immersive	virtual	2	0.00212414	4.27400532
+immersive	virtual reality	2	0.00212414	5.55090527
+immersive virtual	reality	2	0.00212414	5.95637038
+impact	language	2	0.00223214	2.56842861
+impact	learning	2	0.00223214	2.90001349
+impact	prior	2	0.00223214	4.31813195
+impact	speed	2	0.00223214	3.93874394
+impact	visual	2	0.00212414	1.38149355
+implicit	learning	4	0.00446429	3.74261650
+implicit	sequence	2	0.00223214	4.52315764
+implicit	sequence learning	2	0.00223214	6.59042864
+implicit sequence	learning	2	0.00223214	4.82496827
+inattentional	task	2	0.00212414	3.12759997
+inattentional blindness	task	2	0.00212414	3.82074715
+individual	language	4	0.00446429	1.76827521
+individual	modulate	2	0.00223214	4.27901607
+individual	qualitative	6	0.00669643	3.40722719
+individual	quantitative	2	0.00223214	3.57354840
+individual	reliable	2	0.00223214	3.33823432
+individual	reliable qualitative	2	0.00223214	3.84905994
+individual	role	2	0.00212414	2.03495317
+individual	studying	2	0.00223214	3.84905994
+individual	tendencies	2	0.00212414	4.94767223
+individual	there	2	0.00223214	3.00176208
+individual	there reliable	2	0.00223214	3.56137787
+individual	there reliable qualitative	2	0.00223214	4.25452505
+individual	versus	2	0.00212414	3.84905994
+individual differences	language	4	0.00446429	2.90349008
+individual differences	qualitative	4	0.00446429	4.13697695
+individual differences	role	2	0.00212414	3.17016804
+individual differences	studying	2	0.00223214	4.98427481
+individual differences	versus	2	0.00212414	4.98427481
+individuals	spatial	2	0.00212414	3.85365115
+induced	motion	2	0.00201613	3.04733333
+induced	processing	2	0.00212414	2.90258474
+induced	vection	3	0.00302419	4.98427481
+induced	visual	5	0.00514833	2.48407916
+influence	information	2	0.00212414	2.03349515
+influence	instructions	2	0.00223214	4.16195743
+influence	irrelevant	2	0.00223214	3.28610474
+influence	language	2	0.00212414	1.49257926
+influence	memory	2	0.00223214	0.34308105
+influence	multiple	2	0.00201613	4.14676726
+influence	perceived	2	0.00201613	2.77184384
+influence	perception	2	0.00201613	1.15784203
+influence	representation	2	0.00201613	3.37861517
+influence	task	2	0.00223214	0.86953996
+influence	term	2	0.00223214	2.59295756
+influence	visual	2	0.00201613	0.30305538
+influence	working memory	2	0.00223214	1.12824591
+influences	language	2	0.00212414	3.77513030
+information	insights	2	0.00223214	3.42486137
+information	irrelevant	3	0.00324021	3.27835891
+information	memory	5	0.00558036	0.87895067
+information	motion	2	0.00201613	1.42338137
+information	multiple	3	0.00313220	4.20690258
+information	perception	3	0.00302419	1.18288602
+information	prior	3	0.00324021	3.28413371
+information	processing	3	0.00324021	1.70090501
+information	provide	2	0.00201613	5.03429929
+information	role	2	0.00212414	2.12158023
+information	tracking	3	0.00324021	2.81388880
+information	visual	5	0.00525634	0.88088920
+information	visual working memory	2	0.00223214	3.43458592
+information	words	2	0.00223214	2.32948011
+information	working	3	0.00334821	0.87474439
+information	working memory	4	0.00446429	1.44097198
+inhibition	response	4	0.00446429	2.70331403
+inhibition	return	3	0.00334821	5.93628362
+inhibition	switching	2	0.00223214	3.16369490
+inhibition	task	4	0.00446429	2.08425036
+inhibition	task switching	2	0.00223214	3.63369853
+inhibition	working	2	0.00212414	1.32166667
+inhibition	working memory	2	0.00212414	1.60021219
+inhibitory	memory	2	0.00212414	2.34794517
+insights	into	2	0.00223214	4.40511442
+insights	tracking	2	0.00223214	4.16340391
+instructions	learning	3	0.00334821	3.97767041
+instructions	stimulus	2	0.00223214	3.45790867
+integrated	measures	2	0.00223214	4.02653070
+integrated	speed	2	0.00223214	3.91778858
+integrated	speed accuracy	2	0.00223214	5.32140516
+integrated	speed accuracy measures	2	0.00223214	5.72687026
+integrated	utility	2	0.00223214	4.22279287
+integrated speed	measures	2	0.00223214	4.58614649
+integrated speed	utility	2	0.00223214	4.78240865
+integrated speed accuracy	measures	2	0.00223214	5.27929367
+integrated speed accuracy	utility	2	0.00223214	5.47555584
+integration	load	2	0.00201613	3.57263712
+integration	related	2	0.00201613	3.90615951
+integration	tracking	2	0.00212414	3.42227399
+integration	visual	2	0.00201613	0.95329169
+intelligence	memory	2	0.00223214	1.90799388
+intelligence	working	2	0.00223214	2.41461322
+intelligence	working memory	2	0.00223214	2.69315874
+inter	trial	2	0.00223214	8.36592759
+interference	processing	2	0.00212414	3.94160493
+interference	task	2	0.00223214	3.15209099
+into	memory	2	0.00223214	0.94291299
+into	recognition	2	0.00223214	3.24499239
+into	visual	3	0.00334821	1.41013512
+into	visual word	2	0.00223214	5.32140516
+into	visual word recognition	2	0.00223214	6.01455234
+into	word	2	0.00223214	2.87905812
+into	word recognition	2	0.00223214	4.40511442
+into	working	2	0.00223214	1.44953233
+into	working memory	2	0.00223214	1.72807785
+introduction	issue	3	0.00302419	5.95637038
+introduction	special	3	0.00302419	5.95637038
+introduction	special issue	3	0.00302419	6.96363289
+investigating	role	2	0.00212414	5.50280548
+investigation	temporal	2	0.00201613	5.09550044
+involved	recognition	2	0.00223214	4.49775536
+involved	word	2	0.00223214	4.13182109
+involved	word recognition	2	0.00223214	5.65787739
+iris	pupil	2	0.00212414	6.02381166
+irrelevant	relevant	2	0.00212414	5.54416476
+irrelevant	task	3	0.00334821	2.09759660
+isle	meeting	2	0.00201613	3.49097654
+isle	scotland	2	0.00201613	3.68021854
+isle	scottish	2	0.00201613	3.86254010
+isle	scottish vision	2	0.00201613	4.21921505
+isle	scottish vision group	2	0.00201613	4.77883083
+isle	vision	2	0.00201613	3.11297883
+isle	vision group	2	0.00201613	4.55568728
+isle	vision group meeting	2	0.00201613	5.06651291
+issue	special	5	0.00525634	6.60050998
+italian	words	2	0.00223214	5.66110841
+item	memory	2	0.00223214	2.60114106
+knowledge	learning	2	0.00223214	3.32089087
+knowledge	prior	3	0.00334821	5.14447445
+knowledge	sequence	2	0.00223214	4.79457919
+language	linguistic	2	0.00223214	3.80023622
+language	meta	2	0.00223214	2.62905324
+language	multimodal	2	0.00223214	4.49338340
+language	paper	2	0.00223214	2.70162393
+language	pitch	2	0.00201613	4.49338340
+language	processing	4	0.00446429	1.48046102
+language	real	3	0.00334821	2.57078433
+language	real world	3	0.00334821	3.39477111
+language	situated	2	0.00223214	4.49338340
+language	situating	2	0.00223214	3.10708904
+language	spectrum	2	0.00212414	3.24791086
+language	switch	2	0.00223214	3.39477111
+language	switch costs	2	0.00223214	4.49338340
+language	switching	3	0.00334821	2.12625978
+language	words	3	0.00334821	2.19402933
+language	world	3	0.00334821	2.72336392
+learning	memory	2	0.00223214	0.00000000
+learning	new	2	0.00223214	3.25500917
+learning	performance	2	0.00223214	1.71504363
+learning	replication	2	0.00223214	2.96063811
+learning	response	4	0.00446429	1.59199868
+learning	role	2	0.00223214	1.96184615
+learning	sequence	6	0.00669643	3.85630955
+learning	statistical	4	0.00446429	4.41950316
+learning	stimulus	2	0.00223214	1.16971232
+learning	structure	2	0.00223214	3.72635598
+learning	study	2	0.00223214	1.87460460
+learning	task	4	0.00446429	0.97293501
+learning	through	2	0.00223214	4.13182109
+learning	word	3	0.00334821	2.09493916
+learning	working	2	0.00223214	0.25994826
+learning	working memory	2	0.00223214	0.53849378
+left	physical	2	0.00223214	3.73213860
+left	physical stimulus	2	0.00223214	4.35859441
+left	physical stimulus size	2	0.00223214	4.58173796
+left	right	4	0.00446429	4.17627285
+left	size	2	0.00223214	2.45072594
+left	stimulus	2	0.00223214	2.31277637
+left	stimulus size	2	0.00223214	4.17627285
+left right	physical	2	0.00223214	3.93280930
+left right	physical stimulus	2	0.00223214	4.55926510
+left right	physical stimulus size	2	0.00223214	4.78240865
+left right	size	2	0.00223214	2.65139664
+left right	stimulus	2	0.00223214	2.51344707
+left right	stimulus size	2	0.00223214	4.37694355
+less	more	2	0.00201613	6.83707017
+letter	lexical	2	0.00223214	6.31097707
+letter	reading	2	0.00212414	5.73693796
+letters	reading	2	0.00223214	6.45519106
+level	mental	2	0.00223214	4.86012180
+level	motion	2	0.00201613	2.73154130
+level	object	2	0.00212414	3.74039747
+level	study	2	0.00212414	3.34249860
+level	tracking	2	0.00212414	3.69977650
+level	visual	2	0.00212414	1.28297995
+levels	processing	2	0.00223214	4.65985803
+lexical	processing	2	0.00223214	3.27356367
+lexical	word	2	0.00223214	3.84413902
+lightness	perception	2	0.00201613	2.60139400
+lightness	simultaneous	2	0.00201613	4.97012106
+lightness	simultaneous contrast	2	0.00201613	6.85827237
+limited	within	2	0.00212414	7.04202352
+limits	memory	2	0.00223214	1.90799388
+limits	working	2	0.00223214	2.41461322
+limits	working memory	2	0.00223214	2.69315874
+linguistic	processing	2	0.00223214	3.96671085
+liquid	motion	2	0.00201613	4.16364519
+liquid	perception	2	0.00201613	3.51768473
+load	memory	2	0.00223214	0.90375135
+load	modulates	2	0.00201613	3.09900519
+load	visual	2	0.00212414	0.91591144
+load	working	2	0.00223214	1.41037070
+load	working memory	2	0.00223214	1.68891622
+localization	stimulus	2	0.00212414	4.01752446
+localization	tactile	2	0.00212414	6.04101302
+long	memory	4	0.00446429	1.20182699
+long	short	4	0.00424827	3.89580522
+long	short term	3	0.00324021	4.18572599
+long	term	8	0.00882056	4.13268015
+long	term memory	4	0.00446429	4.13340017
+long	working	3	0.00334821	1.42076426
+long	working memory	3	0.00334821	1.69930978
+long term	memory	4	0.00446429	2.04152527
+long term	short term	2	0.00223214	4.65274899
+long term	term	2	0.00223214	3.59825461
+long term	working	3	0.00334821	2.26046254
+long term	working memory	3	0.00334821	2.53900806
+long term memory	memory	3	0.00334821	2.19567595
+long term memory	working	3	0.00334821	2.70229530
+long term memory	working memory	3	0.00334821	2.98084081
+longitudinal	study	2	0.00212414	5.41556392
+look	make	2	0.00201613	8.46771029
+loudness	representation	2	0.00201613	6.43160506
+magic	tricks	2	0.00201613	7.77456311
+magnitude	number	3	0.00334821	5.84024057
+magnitude	object	2	0.00201613	4.26286538
+making	using	2	0.00223214	4.78106547
+march	meeting	3	0.00302419	4.94626378
+march	spring	2	0.00201613	5.82865296
+march	spring meeting	2	0.00201613	6.29865659
+masked	priming	3	0.00334821	6.46880761
+masks	pandemic	2	0.00201613	6.52180014
+material	perceived	2	0.00201613	4.72622144
+material	perceived shape	2	0.00201613	7.36909800
+material	shape	2	0.00201613	5.35419498
+meaning	word	2	0.00223214	5.23043338
+measures	objective	2	0.00223214	5.27929367
+measures	speed	2	0.00223214	3.47021198
+measures	speed accuracy	2	0.00223214	4.87382856
+measures	task	3	0.00334821	1.83272552
+measures	utility	2	0.00223214	3.77521627
+mechanisms	memory	2	0.00212414	1.17131651
+mechanisms	state	2	0.00223214	5.21020104
+mechanisms	training	2	0.00223214	3.86717930
+mechanisms	underlying	3	0.00334821	6.29255280
+mechanistic	understanding	2	0.00223214	7.67278041
+meeting	scotland	2	0.00201613	3.30865499
+meeting	scottish	2	0.00201613	3.49097654
+meeting	scottish vision	2	0.00201613	3.84765149
+meeting	scottish vision group	2	0.00201613	4.40726728
+meeting	spring	3	0.00302419	4.81273238
+meeting	vision	2	0.00201613	2.74141528
+meeting	vision group	2	0.00201613	4.18412373
+meeting isle	scotland	2	0.00201613	4.03689349
+meeting isle	scottish	2	0.00201613	4.21921505
+meeting isle	scottish vision	2	0.00201613	4.57588999
+meeting isle	scottish vision group	2	0.00201613	5.13550578
+meeting isle	vision	2	0.00201613	3.46965378
+meeting isle	vision group	2	0.00201613	4.91236223
+memory	memory capacity	2	0.00223214	1.79021085
+memory	model	3	0.00324021	1.37900095
+memory	performance	4	0.00435628	0.85301976
+memory	processes	4	0.00446429	2.04846172
+memory	prospective	2	0.00223214	1.92016442
+memory	quality	2	0.00223214	1.21484670
+memory	reaction	2	0.00223214	2.60114106
+memory	reaction times	2	0.00223214	3.29428824
+memory	refreshing	3	0.00334821	2.19567595
+memory	related	2	0.00212414	1.18767680
+memory	representations	3	0.00334821	1.55968719
+memory	response	5	0.00558036	0.28446221
+memory	response selection	2	0.00223214	1.90799388
+memory	role	2	0.00223214	0.43116613
+memory	selection	2	0.00223214	0.40660828
+memory	semantic	3	0.00334821	1.76776454
+memory	sequences	2	0.00212414	2.57603514
+memory	serial	2	0.00223214	0.94598991
+memory	short	3	0.00334821	1.37168917
+memory	short term	3	0.00334821	1.93248490
+memory	similar	2	0.00223214	1.39073737
+memory	size	2	0.00223214	0.00000000
+memory	spatial	2	0.00223214	0.39144972
+memory	specificity	2	0.00223214	2.60114106
+memory	speed	2	0.00223214	0.79205937
+memory	strategies	2	0.00223214	3.29428824
+memory	study	4	0.00446429	1.03707175
+memory	switching	2	0.00223214	0.52169952
+memory	task	5	0.00558036	0.00000000
+memory	task switching	3	0.00334821	1.39716826
+memory	term	6	0.00669643	1.57113769
+memory	term memory	4	0.00446429	1.84736926
+memory	time	4	0.00435628	0.84371071
+memory	times	2	0.00223214	2.60114106
+memory	training	3	0.00334821	1.27437985
+memory	using	3	0.00324021	0.99839214
+memory	validating	2	0.00223214	3.29428824
+memory	verbal	2	0.00223214	1.90799388
+memory	visual	10	0.01094470	0.00000000
+memory	visual working	9	0.00982863	2.54073193
+memory	word	2	0.00223214	0.15879403
+memory	working	49	0.05436348	1.92199878
+memory	working memory	7	0.00781250	0.26057672
+memory	working memory capacity	2	0.00223214	3.29428824
+memory capacity	working	7	0.00781250	3.54959316
+memory representations	quality	2	0.00223214	4.78240865
+memory representations	visual	2	0.00223214	1.85196787
+memory representations	visual working	2	0.00223214	4.62595648
+memory representations	working	3	0.00334821	2.70229530
+memory training	working	2	0.00223214	3.80090758
+mental	representations	3	0.00334821	5.14898913
+mental	using	2	0.00212414	4.16542185
+meta	review	2	0.00223214	4.81460128
+meta	systematic	2	0.00223214	5.11530307
+meta	systematic review	2	0.00223214	5.40298514
+meta analysis	review	2	0.00223214	5.58031916
+meta analysis	systematic	2	0.00223214	5.88102094
+meta analysis	systematic review	2	0.00223214	6.16870302
+metaverse	virtual	2	0.00223214	5.37261761
+mind	wandering	2	0.00212414	8.41552453
+mixed	tutorial	2	0.00223214	5.88102094
+mixed effects	tutorial	2	0.00223214	6.28648605
+modal	music	2	0.00212414	5.93508057
+modality	task	2	0.00223214	2.90445642
+model	switching	2	0.00223214	3.30537630
+model	task	3	0.00334821	1.93824968
+model	task switching	2	0.00223214	3.77537993
+model	word	2	0.00223214	2.94247080
+modulate	perception	2	0.00212414	3.49257881
+modulates	oral	2	0.00223214	5.59132477
+modulates	reward	2	0.00212414	4.87307167
+modulates	task	2	0.00223214	1.04614433
+modulates	task difficulty	2	0.00223214	5.59132477
+modulates	visual	4	0.00424827	1.22499269
+modulation	temporal	2	0.00212414	4.42810576
+monitoring	self	2	0.00223214	4.96204565
+monitoring	speaking	2	0.00223214	5.37019532
+monocular	translation	2	0.00201613	7.08141593
+more	perception	2	0.00212414	2.63237755
+more	task	2	0.00212414	2.24229278
+motion	object	2	0.00201613	2.20254488
+motion	objects	2	0.00201613	2.97678222
+motion	perceived	2	0.00201613	2.21391582
+motion	perception	4	0.00403226	1.29306118
+motion	random	2	0.00201613	4.16364519
+motion	random dot	2	0.00201613	4.85679237
+motion	reversals	2	0.00201613	4.85679237
+motion	size	2	0.00201613	1.23770330
+motion	stimuli	2	0.00201613	2.34980977
+motion	tracking	2	0.00201613	2.16192391
+motion	vection	3	0.00302419	3.18281594
+motion	visual	5	0.00504032	0.66141809
+motion direction	vection	2	0.00201613	6.38826875
+movement	processing	2	0.00223214	3.96671085
+movements	tactile	2	0.00201613	5.06241841
+moving	object	2	0.00201613	4.69715093
+moving	speed	2	0.00212414	4.79957261
+multiple	perception	2	0.00201613	2.94287878
+multitasking	task	2	0.00223214	2.72213486
+narrative	review	2	0.00201613	6.67893145
+natural	perceiving	2	0.00201613	7.77456311
+negative	positive	2	0.00212414	8.41552453
+new	study	2	0.00212414	3.79600788
+new	word	2	0.00223214	3.66047428
+news	news about	2	0.00223214	5.66760194
+norms	word	2	0.00223214	4.53728620
+norms	words	2	0.00223214	4.96796123
+novel	simulation	2	0.00212414	7.28357583
+novel	task	2	0.00223214	2.73839538
+number	through	2	0.00223214	6.19044300
+object	perception	4	0.00403226	2.24973160
+object	peripheral	2	0.00201613	4.02170332
+object	self	2	0.00201613	3.91723606
+object	tracking	2	0.00201613	3.11859433
+object	visual	3	0.00313220	1.14235420
+objects	three	3	0.00302419	4.84681633
+objects	three dimensional	3	0.00302419	6.07687451
+objects	visual	2	0.00212414	1.52822087
+older	olfactory	2	0.00201613	4.14665711
+older	young	2	0.00212414	5.06294784
+older	younger	2	0.00212414	5.46841295
+older adults	olfactory	2	0.00201613	4.68210121
+older adults	young	2	0.00212414	5.59839194
+olfactory	training	2	0.00201613	3.92565107
+one	shot	2	0.00223214	8.36592759
+order	temporal	3	0.00313220	4.57780194
+orientation	shape	2	0.00201613	5.70747433
+orientation	spatial	2	0.00223214	4.81953883
+other	race	2	0.00212414	8.41552453
+over	perceptual	2	0.00212414	5.55090527
+over	size	2	0.00201613	4.12904078
+pacific	vision	2	0.00201613	4.72241674
+participants	sighted	2	0.00201613	8.46771029
+patterns	perception	2	0.00201613	2.41018350
+patterns	processing	2	0.00212414	2.91139537
+patterns	similar	2	0.00201613	4.66172830
+perceived	rapid	2	0.00201613	3.25988437
+perceived	rotating	2	0.00201613	4.32075633
+perceived	shape	3	0.00302419	4.21539582
+perception	peripheral	2	0.00201613	2.41907245
+perception	processing	2	0.00212414	0.45516541
+perception	role	2	0.00201613	1.24592711
+perception	self	2	0.00201613	2.31460519
+perception	size	7	0.00705645	1.84450581
+perception	space	2	0.00212414	2.86341934
+perception	stimuli	2	0.00201613	1.70384931
+perception	tactile	2	0.00212414	2.52946758
+perception	taste	2	0.00201613	3.11221963
+perception	three	2	0.00201613	2.06448301
+perception	time	3	0.00302419	1.39528063
+perception	using	2	0.00223214	1.54226052
+perception	vision	3	0.00302419	1.56415066
+perception	visual	12	0.01220478	0.89981531
+perception	visual cues	2	0.00201613	4.21083191
+perception	weight	2	0.00201613	4.21083191
+perceptual	response	2	0.00223214	2.29218319
+perceptual	visual	2	0.00201613	1.10663494
+performance	response	2	0.00223214	1.32988618
+performance	search	2	0.00212414	2.84433546
+performance	task	5	0.00558036	1.62711324
+performance	tasks	4	0.00435628	3.56715826
+performance	visual	5	0.00536434	1.12293255
+performance	working	3	0.00324021	1.06365823
+performance	working memory	3	0.00324021	1.34220375
+peripheral	vision	4	0.00403226	4.31695164
+peripheral	visual	2	0.00201613	1.56428580
+perspective	size	2	0.00212414	3.92221235
+perspective	taking	3	0.00324021	7.48911567
+phonological	readers	2	0.00223214	8.36592759
+physical	right	2	0.00223214	3.64512722
+physical	size	2	0.00223214	2.61272750
+physical	stimulus	2	0.00223214	2.47477792
+physical	stimulus size	2	0.00223214	4.33827441
+physical stimulus	right	2	0.00223214	4.27158303
+physical stimulus	size	2	0.00223214	3.23918330
+physical stimulus size	right	2	0.00223214	4.49472658
+poggendorff	virtual	2	0.00201613	5.37261761
+popular	why	2	0.00201613	5.57733853
+preregistered	replication	2	0.00223214	6.50159743
+presentation	rapid	2	0.00201613	3.80342923
+presentation	rapid serial	2	0.00201613	5.26976630
+presentation	rapid serial visual	2	0.00201613	6.36837859
+presentation	serial	3	0.00313220	4.35885399
+presentation	serial visual	3	0.00313220	5.87144208
+presentation	visual	4	0.00414026	1.97629401
+presented	visual	2	0.00201613	3.35604527
+prior	task	2	0.00223214	1.69790629
+prior	visual	2	0.00212414	1.18360747
+prior	visual information	2	0.00212414	6.24308674
+prioritized	visual	2	0.00212414	3.35604527
+problem	solving	2	0.00223214	8.36592759
+processes	recognition	2	0.00223214	3.65739394
+processes	working	2	0.00223214	1.86193388
+processes	working memory	2	0.00223214	2.14047940
+processing	relevant	2	0.00212414	3.96671085
+processing	response	2	0.00223214	0.73374126
+processing	shapes	2	0.00212414	3.44409065
+processing	speed	2	0.00212414	2.10803222
+processing	stimulus	3	0.00324021	1.37727736
+processing	task	2	0.00223214	0.11467759
+processing	tasks	2	0.00212414	2.25276024
+processing	types	2	0.00201613	3.39190490
+processing	unconscious	2	0.00223214	3.96671085
+processing	visual	2	0.00201613	0.00000000
+processing	word	2	0.00223214	1.52436381
+processing	words	3	0.00324021	2.32771413
+proprioceptive	why	2	0.00201613	5.57733853
+proprioceptive art	why	2	0.00201613	5.98280364
+prospective	reward	2	0.00223214	6.32314761
+prospective	time	2	0.00212414	3.82297313
+pupil	response	2	0.00212414	2.04809795
+pupil	size	4	0.00446429	3.19965247
+pupil	working	2	0.00223214	1.45879165
+pupil	working memory	2	0.00223214	1.73733717
+qualitative	quantitative	2	0.00223214	4.35274644
+qualitative	reliable	2	0.00223214	4.11743235
+qualitative	there	2	0.00223214	3.78096011
+qualitative	there reliable	2	0.00223214	4.34057590
+qualitative individual	reliable	2	0.00223214	5.05174159
+qualitative individual	there	2	0.00223214	4.71526935
+qualitative individual	there reliable	2	0.00223214	5.27488514
+quality	visual	2	0.00223214	1.27660373
+quality	visual working	2	0.00223214	4.05059233
+quality	visual working memory	2	0.00223214	4.68677269
+quality	working	2	0.00223214	1.72146604
+quality	working memory	2	0.00223214	2.00001156
+quality	working memory representations	2	0.00223214	5.59333887
+rapid	recalibration	2	0.00201613	4.03095875
+rapid	serial	2	0.00201613	3.45267990
+rapid	serial visual	2	0.00201613	4.96526799
+rapid	serial visual presentation	2	0.00201613	5.90276093
+rapid	temporal	2	0.00201613	2.53055109
+rapid	temporal recalibration	2	0.00201613	4.29332302
+rapid	visual	2	0.00201613	0.79109591
+rapid	visual presentation	2	0.00201613	4.63480780
+rapid serial	visual	2	0.00201613	2.25743298
+rapid serial	visual presentation	2	0.00201613	6.10114486
+rapid temporal	recalibration	2	0.00201613	5.20961375
+reaction	times	2	0.00223214	6.97963323
+reading	word	2	0.00223214	3.31969684
+reading	words	2	0.00223214	3.75037188
+real	situating	2	0.00223214	4.65156905
+real	situating language	2	0.00223214	4.93925113
+real	virtual	3	0.00313220	3.38332716
+real	world	7	0.00759649	5.08710257
+real world	situating	2	0.00223214	5.47555584
+real world	situating language	2	0.00223214	5.76323791
+reality	study	2	0.00223214	3.00600671
+reality	using	2	0.00201613	3.18601630
+reality	virtual	10	0.01029666	4.49191782
+reality study	virtual	2	0.00223214	5.37261761
+recalibration	temporal	3	0.00302419	3.62916337
+recall	serial	3	0.00334821	6.01762926
+recognition	size	2	0.00212414	2.02946433
+recognition	spoken	4	0.00446429	4.49775536
+recognition	spoken word	4	0.00446429	5.59636765
+recognition	test	2	0.00223214	4.90322047
+recognition	visual	3	0.00334821	0.99195043
+recognition	visual word	2	0.00223214	4.90322047
+recognition	word	7	0.00781250	3.71363640
+refreshing	working	2	0.00223214	2.29683019
+refreshing	working memory	2	0.00223214	2.57537571
+related	visual	2	0.00201613	1.19724807
+reliable	there	2	0.00223214	4.81057953
+reliable qualitative	there	2	0.00223214	5.32140516
+reliable qualitative individual	there	2	0.00223214	5.72687026
+replication	study	2	0.00223214	3.55123376
+reply	theeuwes	2	0.00223214	6.97963323
+representation	spatial	2	0.00201613	3.42698384
+representation	vision	3	0.00324021	3.85391668
+representation	visual	2	0.00201613	1.31994004
+representations	visual	2	0.00223214	1.21597911
+representations	visual working	2	0.00223214	3.98996771
+representations	visual working memory	2	0.00223214	4.62614807
+representations	working	2	0.00223214	1.66084142
+representations	working memory	3	0.00334821	2.34485205
+research	state	2	0.00212414	5.17902836
+research	web	2	0.00223214	5.39468634
+response	retrieval	4	0.00446429	2.60722936
+response	role	3	0.00334821	1.98215382
+response	selection	3	0.00334821	1.95759597
+response	sequence	2	0.00223214	2.37253982
+response	stimulus	9	0.01004464	2.28863227
+response	structure	2	0.00223214	3.34119854
+response	task	7	0.00781250	1.14739335
+response	time	5	0.00536434	2.19738905
+response	working	4	0.00446429	0.56793800
+response	working memory	4	0.00446429	0.84648351
+response binding	stimulus	3	0.00334821	4.71067164
+response selection	task	2	0.00223214	2.43445279
+response selection	working	2	0.00223214	2.41461322
+response selection	working memory	2	0.00223214	2.69315874
+response time	task	2	0.00223214	3.82074715
+responses	task	3	0.00334821	2.52146417
+retrieval	selective	2	0.00223214	4.27023985
+retrieval	stimulus	3	0.00334821	2.59040811
+retrieval	stimulus response	3	0.00334821	4.54091596
+review	systematic	2	0.00223214	5.29263709
+right	size	2	0.00223214	2.36371457
+right	stimulus	2	0.00223214	2.22576499
+right	stimulus size	2	0.00223214	4.08926147
+role	spatial	2	0.00223214	2.59996695
+role	stimulus	2	0.00223214	1.84754953
+role	stimulus response	2	0.00223214	3.79805739
+role	visual	4	0.00435628	1.16157932
+rotating	snakes	2	0.00201613	6.27048571
+rotating	snakes illusion	2	0.00201613	6.96363289
+scotland	scottish	2	0.00201613	3.68021854
+scotland	scottish vision	2	0.00201613	4.03689349
+scotland	scottish vision group	2	0.00201613	4.59650928
+scotland	vision	2	0.00201613	2.93065727
+scotland	vision group	2	0.00201613	4.37336573
+scotland	vision group meeting	2	0.00201613	4.88419135
+scottish	vision	2	0.00201613	3.11297883
+scottish	vision group	2	0.00201613	4.55568728
+scottish	vision group meeting	2	0.00201613	5.06651291
+search	target	3	0.00313220	4.46095198
+search	task	3	0.00334821	1.86414171
+search	visual	6	0.00648041	2.05979719
+search	window	2	0.00212414	3.99917558
+seldom	selection	2	0.00223214	2.99334098
+seldom	selection usually	2	0.00223214	3.68379637
+seldom	selection usually fast	2	0.00223214	3.80157940
+seldom	slow	2	0.00223214	3.27833126
+seldom	usually	2	0.00223214	3.48312567
+seldom	usually fast	2	0.00223214	3.57843585
+seldom	visual	2	0.00223214	0.87113862
+seldom	visual selection	2	0.00223214	3.57843585
+seldom	visual selection usually	2	0.00223214	3.80157940
+seldom	volitional	2	0.00223214	3.24196361
+seldom slow	selection	2	0.00223214	3.08035235
+seldom slow	selection usually	2	0.00223214	3.77080774
+seldom slow	selection usually fast	2	0.00223214	3.88859078
+seldom slow	usually	2	0.00223214	3.57013705
+seldom slow	usually fast	2	0.00223214	3.66544723
+seldom slow	visual	2	0.00223214	0.95815000
+seldom slow	visual selection	2	0.00223214	3.66544723
+seldom slow	visual selection usually	2	0.00223214	3.88859078
+seldom slow	volitional	2	0.00223214	3.32897499
+selection	slow	2	0.00223214	2.87555794
+selection	task	2	0.00223214	0.93306718
+selection	usually	2	0.00223214	3.08035235
+selection	usually fast	2	0.00223214	3.17566253
+selection	visual	3	0.00334821	0.87383041
+selection	volitional	2	0.00223214	2.83919030
+selection	working	2	0.00223214	0.91322762
+selection	working memory	2	0.00223214	1.19177314
+selection usually	slow	2	0.00223214	3.56601333
+selection usually	visual	2	0.00223214	1.15882069
+selection usually	volitional	2	0.00223214	3.52964569
+selection usually fast	slow	2	0.00223214	3.68379637
+selection usually fast	visual	2	0.00223214	1.27660373
+selection usually fast	volitional	2	0.00223214	3.64742872
+self	task	2	0.00212414	1.97670617
+semantic	size	2	0.00212414	2.86703546
+semantic	word	3	0.00334821	3.70390967
+sense	watched	2	0.00201613	8.46771029
+sentence	words	2	0.00223214	5.66110841
+sentences	words	2	0.00223214	5.66110841
+sequence	serial	2	0.00212414	3.90076131
+sequence	target	2	0.00212414	4.36738085
+serial	task	2	0.00212414	1.42285188
+serial	visual	3	0.00313220	1.34652067
+serial	visual presentation	3	0.00313220	5.19023256
+set	task	2	0.00223214	3.82074715
+shape	size	2	0.00201613	2.83371820
+shapes	taste	2	0.00201613	6.10114486
+short	term	6	0.00658842	4.29845235
+short	term memory	3	0.00334821	4.30326236
+short	visual	2	0.00212414	0.97838415
+short term	visual	2	0.00212414	1.53917988
+similar	tasks	2	0.00212414	4.05527893
+similar	visual	2	0.00212414	1.40289745
+similar	working	2	0.00223214	1.89735671
+similar	working memory	2	0.00223214	2.17590223
+simultaneous	spatial	2	0.00212414	3.62712350
+single	stimulus	2	0.00212414	3.45067101
+single	task	2	0.00212414	2.56074651
+situating	world	2	0.00223214	4.80414864
+situating language	world	2	0.00223214	5.09183071
+size	small	2	0.00223214	4.84862122
+size	stimulus	3	0.00324021	1.56604055
+size	visual	4	0.00414026	0.45653664
+size	working	2	0.00223214	0.28360121
+size	working memory	2	0.00223214	0.56214673
+slow	usually	2	0.00223214	3.36534263
+slow	usually fast	2	0.00223214	3.46065281
+slow	visual	2	0.00223214	0.75335559
+slow	visual selection	2	0.00223214	3.46065281
+slow	visual selection usually	2	0.00223214	3.68379637
+slow	volitional	2	0.00223214	3.12418058
+space	time	2	0.00201613	3.84709557
+space	visual	2	0.00201613	1.95644694
+spatial	speed	2	0.00212414	2.91126326
+spatial	temporal	4	0.00424827	2.83621216
+spatial	virtual	2	0.00212414	2.42018214
+spatial	visual	3	0.00324021	0.82588203
+spatial	visuo	2	0.00223214	5.46308907
+spatial attention	visual	2	0.00212414	3.35604527
+specific	training	2	0.00212414	5.03448491
+specific	visual	3	0.00313220	2.83834677
+speed	utility	2	0.00223214	3.66647415
+speed accuracy	utility	2	0.00223214	5.07009073
+speed accuracy measures	utility	2	0.00223214	5.47555584
+spoken	word	4	0.00446429	4.13182109
+spoken	word recognition	4	0.00446429	5.65787739
+stimulation	vestibular	2	0.00201613	8.46771029
+stimuli	visual	5	0.00514833	1.78655561
+stimulus	tactile	3	0.00313220	3.41767799
+stimulus	task	3	0.00334821	0.57095631
+stimulus response	task	2	0.00223214	2.11599906
+stroop	task	3	0.00334821	3.30992153
+stroop task	task	2	0.00223214	3.82074715
+study	tracking	3	0.00334821	3.22794326
+study	using	2	0.00201613	2.64520984
+study	validation	2	0.00212414	5.41556392
+study	virtual	2	0.00223214	2.42225394
+study	virtual reality	2	0.00223214	3.69915389
+subjective	visual	2	0.00212414	3.35604527
+surfaces	three	2	0.00201613	5.22274909
+surfaces	three dimensional	2	0.00201613	6.45280727
+switch	task	2	0.00223214	2.72213486
+switching	task	12	0.01339286	2.83991790
+symmetry	visual	2	0.00201613	2.25743298
+target	visual	3	0.00313220	1.81314020
+target	visual search	2	0.00212414	5.36882939
+task	task conflict	2	0.00223214	3.82074715
+task	task switching	5	0.00558036	2.43445279
+task	tasks	2	0.00223214	1.46324630
+task	time	4	0.00446429	1.39466064
+task	transition	2	0.00223214	3.82074715
+task	using	3	0.00313220	1.49094949
+task	visual	5	0.00536434	0.00000000
+task	within	2	0.00212414	2.44724614
+task	working	2	0.00223214	0.00000000
+task	working memory	3	0.00334821	0.00000000
+task switching	working memory	2	0.00223214	1.77686801
+tasks	visual	2	0.00201613	0.89676173
+taste	texture	2	0.00201613	7.36909800
+temporal	variability	2	0.00212414	5.09550044
+temporal	window	2	0.00201613	3.03863322
+temporal binding	window	2	0.00201613	5.71769589
+term	visual	2	0.00212414	0.48468549
+term	working	3	0.00334821	1.38460986
+term	working memory	3	0.00334821	1.66315537
+term memory	working	3	0.00334821	2.06630653
+term memory	working memory	3	0.00334821	2.34485205
+time	using	2	0.00212414	2.52852557
+time	visual	3	0.00324021	0.60948686
+time	working	3	0.00334821	1.08713900
+time	working memory	3	0.00334821	1.36568452
+towards	understanding	2	0.00223214	7.00412425
+tracking	visual	3	0.00324021	1.13563479
+training	working	2	0.00223214	1.37553408
+training	working memory	2	0.00223214	1.65407960
+upon	visual	2	0.00212414	3.35604527
+using	working	3	0.00324021	1.50501148
+using	working memory	3	0.00324021	1.78355700
+usually	visual	2	0.00223214	0.95815000
+usually	visual selection	2	0.00223214	3.66544723
+usually	volitional	2	0.00223214	3.32897499
+usually fast	visual	2	0.00223214	1.05346018
+usually fast	visual selection	2	0.00223214	3.76075741
+usually fast	volitional	2	0.00223214	3.42428517
+valence	words	2	0.00223214	4.16784193
+verbal	working	2	0.00223214	2.41461322
+verbal	working memory	2	0.00223214	2.69315874
+virtual	visual	3	0.00302419	0.66641770
+virtual	world	2	0.00201613	3.09535032
+visual	within	2	0.00201613	1.93035851
+visual	word	2	0.00223214	0.22055105
+visual	word recognition	2	0.00223214	1.74660736
+visual	working	9	0.00982863	0.27336267
+visual	working memory	9	0.00982863	0.55190819
+visual	working memory representations	2	0.00223214	2.66289809
+visual selection	volitional	2	0.00223214	3.42428517
+visual selection usually	volitional	2	0.00223214	3.64742872

@@ -1,0 +1,1533 @@
+term	document_frequency	balanced_rate
+abstraction	2	0.00174908
+accelerating	4	0.00358059
+accident	3	0.00329004
+accuracy	4	0.00361979
+achieving	2	0.00189231
+acquisition	2	0.00183150
+across	13	0.01400203
+across different	2	0.00180990
+across diverse	2	0.00195313
+action	18	0.01607650
+action models	7	0.00611979
+action recognition	3	0.00250000
+activation	3	0.00278646
+activations	2	0.00183150
+active	3	0.00274725
+active learning	2	0.00183150
+adaptation	16	0.01577680
+adapter	2	0.00166667
+adapters	2	0.00253913
+adapting	2	0.00166667
+adaptive	27	0.02667530
+adaptive multi	2	0.00189231
+advancing	3	0.00337246
+advantage	3	0.00345488
+adversarial	12	0.01355066
+adversarial training	2	0.00180990
+affinity	2	0.00183150
+affinity prediction	2	0.00183150
+against	2	0.00195313
+agent	55	0.07131363
+agent based	2	0.00259994
+agent debate	2	0.00259994
+agent framework	2	0.00259994
+agent harness	2	0.00324675
+agent harnesses	2	0.00189231
+agent memory	5	0.00747007
+agent native	2	0.00324675
+agent orchestration	2	0.00324675
+agent reasoning	2	0.00195313
+agent reinforcement	3	0.00345488
+agent reinforcement learning	3	0.00345488
+agentic	17	0.02095991
+agentic reinforcement	2	0.00253913
+agentic reinforcement learning	2	0.00253913
+agents	53	0.06721603
+agents beyond	2	0.00189231
+agents via	2	0.00259994
+agi	2	0.00324675
+agnostic	4	0.00426661
+aligned	7	0.00676661
+aligning	2	0.00245671
+alignment	25	0.02344615
+all	5	0.00597240
+allocation	3	0.00272565
+analysis	27	0.03003100
+analytical	2	0.00324675
+analyzing	4	0.00361979
+anchor	2	0.00180990
+anchoring	2	0.00189231
+animation	2	0.00180990
+annotation	2	0.00180990
+anomaly	5	0.00449634
+anomaly detection	5	0.00449634
+another	2	0.00174908
+answer	3	0.00292969
+answers	2	0.00180990
+appearance	2	0.00166667
+applications	3	0.00337246
+approach	5	0.00540800
+arabic	3	0.00292969
+architectural	2	0.00324675
+architecture	3	0.00329004
+architectures	3	0.00345488
+arena	2	0.00253913
+art	3	0.00274725
+artificial	3	0.00345488
+asr	2	0.00195313
+assessment	10	0.01092911
+assistants	3	0.00292969
+assisted	5	0.00518236
+asymmetric	2	0.00180990
+atlas	2	0.00174908
+attack	2	0.00180990
+attacking	2	0.00259994
+attacks	3	0.00264323
+attention	22	0.02120649
+attention guided	2	0.00180990
+attribute	4	0.00420579
+attributed	5	0.00463957
+attributed graphs	4	0.00372382
+attribution	3	0.00280806
+audio	7	0.00634544
+audio visual	2	0.00166667
+audit	5	0.00534719
+auditing	8	0.00813365
+augmentation	6	0.00601569
+augmented	12	0.01424519
+augmented generation	2	0.00259994
+auto	2	0.00174908
+auto regressive	2	0.00174908
+autoencoder	2	0.00180990
+autoencoders	2	0.00183150
+automated	12	0.01381551
+automatic	4	0.00434902
+automatic speech	2	0.00189231
+automatic speech recognition	2	0.00189231
+autonomous	13	0.01427996
+autonomous driving	7	0.00597656
+autoregressive	7	0.00605898
+auxiliary	2	0.00174908
+aware	45	0.04540839
+aware token	2	0.00245671
+aware transformer	2	0.00174908
+backbone	2	0.00166667
+bandit	2	0.00183150
+barrier	2	0.00253913
+based	54	0.05111519
+based methods	2	0.00166667
+based representation	2	0.00174908
+bayes	2	0.00183150
+bayesian	4	0.00428821
+before	2	0.00324675
+behavior	5	0.00611563
+behavioral	6	0.00603730
+behaviors	2	0.00259994
+behind	2	0.00259994
+bench	7	0.00642786
+bench benchmarking	3	0.00272565
+benchmark	31	0.03276524
+benchmarking	24	0.02500455
+benchmarking llm	2	0.00253913
+benchmarking multi	2	0.00180990
+better	7	0.00865476
+beyond	19	0.01970057
+bias	9	0.00911021
+bias correction	2	0.00174908
+billion	2	0.00174908
+billion scale	2	0.00174908
+binding	2	0.00183150
+binding affinity	2	0.00183150
+binding affinity prediction	2	0.00183150
+bioacoustic	2	0.00183150
+biomedical	3	0.00286888
+bit	4	0.00378463
+black	3	0.00266484
+black box	3	0.00266484
+block	4	0.00366300
+body	2	0.00166667
+bounded	3	0.00416250
+bounds	4	0.00366300
+box	3	0.00266484
+brain	5	0.00424908
+breaking	3	0.00286888
+bridge	2	0.00245671
+bridging	5	0.00445313
+budget	3	0.00337246
+building	6	0.00522565
+building change	2	0.00166667
+building change detection	2	0.00166667
+built	2	0.00195313
+caching	2	0.00174908
+calibrated	3	0.00272565
+calibration	5	0.00518236
+calling	2	0.00195313
+camera	6	0.00500000
+cameras	3	0.00250000
+capability	4	0.00578588
+captioning	2	0.00166667
+care	2	0.00189231
+carlo	2	0.00324675
+case	3	0.00357650
+case study	3	0.00357650
+catastrophic	2	0.00183150
+causal	17	0.01750420
+causal discovery	3	0.00345488
+ceiling	2	0.00189231
+centric	4	0.00412338
+certified	2	0.00189231
+chain	5	0.00534719
+challenge	2	0.00180990
+challenges	2	0.00324675
+change	3	0.00250000
+change detection	3	0.00250000
+characterizing	2	0.00259994
+chatbot	2	0.00259994
+chemistry	2	0.00183150
+chinese	2	0.00195313
+choice	2	0.00253913
+claim	2	0.00195313
+claim verification	2	0.00195313
+classical	2	0.00180990
+classical quantum	2	0.00180990
+classification	8	0.00770396
+classifier	3	0.00266484
+classifiers	2	0.00174908
+clinical	9	0.00876294
+clip	2	0.00166667
+closing	3	0.00343327
+cloud	4	0.00412338
+clouds	4	0.00333333
+clustering	3	0.00274725
+code	6	0.00553371
+code synthesis	2	0.00174908
+coding	8	0.00898451
+coding agents	5	0.00546882
+cognition	3	0.00487013
+cognitive	3	0.00337246
+coherent	3	0.00264323
+collaborative	5	0.00732684
+collapse	4	0.00505665
+collection	2	0.00180990
+color	2	0.00166667
+commerce	3	0.00351569
+common	2	0.00180990
+communication	3	0.00343327
+community	3	0.00357650
+comparison	2	0.00245671
+completion	2	0.00183150
+complex	2	0.00195313
+complexity	5	0.00540800
+composable	2	0.00245671
+composed	2	0.00166667
+composed image	2	0.00166667
+composed image retrieval	2	0.00166667
+composition	4	0.00376302
+compositional	5	0.00532559
+compositional reasoning	2	0.00195313
+comprehensive	2	0.00245671
+compression	10	0.00935754
+computation	3	0.00274725
+computational	3	0.00278646
+compute	3	0.00351569
+computer	2	0.00245671
+computing	2	0.00253913
+concept	7	0.00676661
+concrete	2	0.00324675
+condition	3	0.00408009
+conditional	4	0.00426661
+conditioned	7	0.00634544
+conditioning	5	0.00439231
+conditions	3	0.00337246
+confidence	4	0.00434902
+conflict	3	0.00357650
+conformal	3	0.00274725
+consistency	6	0.00542969
+consistent	5	0.00518236
+consolidation	2	0.00245671
+constrained	7	0.00644946
+constraint	3	0.00351569
+constraints	4	0.00428821
+consumer	2	0.00183150
+consumer gpus	2	0.00183150
+content	4	0.00361979
+context	30	0.02867172
+context aware	5	0.00532559
+context conditioning	2	0.00174908
+context learning	5	0.00424908
+contexts	3	0.00292969
+contextualized	2	0.00259994
+continual	9	0.00902780
+continual learning	6	0.00624134
+continuous	3	0.00266484
+continuous time	2	0.00183150
+contract	2	0.00189231
+contrastive	5	0.00526477
+control	5	0.00449634
+controllable	5	0.00653680
+controlled	8	0.00875886
+controller	2	0.00253913
+conversational	5	0.00482200
+conversations	4	0.00384544
+convex	3	0.00274725
+coordinate	2	0.00253913
+corpus	5	0.00538640
+correction	8	0.00705715
+correlation	2	0.00253913
+cost	3	0.00286888
+cot	4	0.00376302
+coupled	3	0.00266484
+coverage	2	0.00253913
+creative	2	0.00259994
+creativity	3	0.00357650
+crisis	3	0.00286888
+criterion	2	0.00189231
+critical	2	0.00189231
+cross	23	0.02266503
+cross domain	2	0.00259994
+cross format	2	0.00259994
+cross lingual	2	0.00189231
+cross modal	5	0.00424908
+cross view	2	0.00166667
+cultural	5	0.00459635
+curation	2	0.00259994
+curvature	2	0.00183150
+customized	2	0.00166667
+dark	2	0.00174908
+data	35	0.03509541
+data curation	2	0.00259994
+data generation	3	0.00272565
+data selection	2	0.00195313
+dataset	17	0.01606334
+datasets	3	0.00337246
+debate	3	0.00357650
+deception	2	0.00180990
+decision	3	0.00345488
+decisions	2	0.00259994
+decoder	3	0.00280806
+decoding	9	0.00904940
+decomposition	4	0.00349817
+decompression	2	0.00195313
+decoupled	4	0.00355898
+deduplication	2	0.00174908
+deep	17	0.01733937
+deep learning	9	0.00861971
+deeper	2	0.00180990
+defect	2	0.00245671
+defect detection	2	0.00245671
+delay	2	0.00183150
+denoising	3	0.00264323
+dense	5	0.00540800
+density	3	0.00266484
+deployed	2	0.00253913
+deployment	5	0.00524317
+depth	7	0.00583333
+descent	2	0.00183150
+design	11	0.01365059
+detecting	8	0.00754765
+detection	49	0.04539912
+detection under	2	0.00174908
+detection using	2	0.00166667
+detectors	2	0.00253913
+development	2	0.00174908
+device	2	0.00189231
+diagnosing	3	0.00278646
+diagnosis	4	0.00440983
+diagnostic	3	0.00278646
+dialogue	12	0.01236556
+diff	4	0.00499584
+different	4	0.00370221
+difficulty	2	0.00195313
+diffusion	34	0.03042897
+diffusion language	5	0.00476119
+diffusion language models	5	0.00476119
+diffusion model	3	0.00258242
+diffusion models	6	0.00532967
+diffusion transformers	2	0.00174908
+digital	5	0.00588998
+digital twin	2	0.00245671
+dinger	2	0.00166667
+dino	2	0.00166667
+direct	4	0.00434902
+direct preference	2	0.00189231
+direct preference optimization	2	0.00189231
+directions	2	0.00183150
+discourse	3	0.00292969
+discovery	9	0.01019980
+discrete	5	0.00439231
+disease	4	0.00584669
+dispatch	2	0.00253913
+distillation	15	0.01328096
+distilled	2	0.00245671
+distributed	2	0.00174908
+distribution	5	0.00534719
+distributional	3	0.00280806
+diverse	4	0.00390625
+document	4	0.00505665
+documents	3	0.00357650
+domain	11	0.01055123
+domain benchmark	2	0.00174908
+domains	3	0.00272565
+don	2	0.00166667
+dose	3	0.00258242
+driven	14	0.01502180
+driving	8	0.00759994
+drug	4	0.00443144
+dual	5	0.00433150
+duplex	3	0.00292969
+duplex speech	2	0.00195313
+during	2	0.00195313
+dynamic	9	0.00979623
+dynamical	4	0.00366300
+dynamical systems	4	0.00366300
+dynamics	8	0.00871965
+dynamics via	2	0.00183150
+early	5	0.00518236
+earth	2	0.00245671
+earthquake	2	0.00180990
+edge	2	0.00180990
+editable	2	0.00245671
+editing	15	0.01404940
+editing via	2	0.00166667
+effect	2	0.00189231
+effective	2	0.00180990
+effectiveness	2	0.00195313
+effects	2	0.00183150
+efficient	32	0.03157120
+efficient fine	3	0.00278646
+efficient fine tuning	3	0.00278646
+efficient image	2	0.00166667
+efficient long	2	0.00189231
+eliciting	3	0.00422332
+embedded	3	0.00266484
+embedded latent	2	0.00183150
+embedded latent transfer	2	0.00183150
+embedding	11	0.01063365
+embeddings	8	0.00807284
+emerging	3	0.00345488
+emotion	2	0.00259994
+emotional	2	0.00189231
+empirical	6	0.00559452
+empirical study	4	0.00376302
+encoder	4	0.00361979
+encoding	6	0.00565533
+end	7	0.00690983
+ended	5	0.00603321
+energy	6	0.00697057
+energy efficient	2	0.00259994
+enforcement	2	0.00253913
+engineering	5	0.00546882
+english	2	0.00195313
+enhanced	8	0.00815526
+enhancement	2	0.00166667
+enhancing	6	0.00528646
+enough	2	0.00259994
+ensemble	2	0.00183150
+entropy	2	0.00253913
+environment	3	0.00422332
+environment engineering	2	0.00259994
+environments	5	0.00453554
+epistemic	3	0.00280806
+error	4	0.00378463
+errors	3	0.00345488
+estimate	2	0.00189231
+estimation	19	0.01767320
+eval	3	0.00422332
+evaluating	24	0.02620268
+evaluating llms	4	0.00455306
+evaluation	26	0.03247946
+event	6	0.00587246
+events	2	0.00180990
+everyday	2	0.00259994
+evidence	11	0.01156692
+evolution	10	0.01229207
+evolving	7	0.00721790
+exam	2	0.00245671
+executable	2	0.00259994
+execution	2	0.00195313
+existential	2	0.00259994
+experience	4	0.00449225
+expert	13	0.01252596
+experts	6	0.00561613
+explainability	2	0.00183150
+explainable	2	0.00180990
+explaining	2	0.00180990
+explanation	2	0.00189231
+extensible	2	0.00174908
+external	2	0.00180990
+extraction	7	0.00784311
+face	5	0.00416667
+face recognition	4	0.00333333
+facial	2	0.00180990
+factor	4	0.00513907
+failure	4	0.00449225
+failure modes	2	0.00259994
+failures	2	0.00195313
+fair	3	0.00286888
+faithful	2	0.00180990
+fashion	2	0.00166667
+fast	2	0.00166667
+feature	10	0.00943144
+feature fusion	3	0.00250000
+features	5	0.00449634
+federated	5	0.00457875
+federated learning	3	0.00274725
+feed	3	0.00250000
+feed forward	3	0.00250000
+feedback	8	0.00934486
+few	3	0.00250000
+few step	2	0.00166667
+fidelity	2	0.00174908
+field	3	0.00329004
+filter	2	0.00189231
+financial	3	0.00286888
+finding	2	0.00174908
+findings	2	0.00180990
+fine	23	0.02271276
+fine grained	5	0.00445313
+fine tuned	2	0.00195313
+fine tuning	16	0.01630651
+finite	2	0.00253913
+first	4	0.00570346
+five	3	0.00343327
+flexible	3	0.00266484
+flow	7	0.00693144
+flow matching	3	0.00258242
+flows	2	0.00183150
+forcing	4	0.00341575
+forecast	2	0.00189231
+forecasting	9	0.00824176
+forgetting	3	0.00258242
+form	2	0.00180990
+formal	3	0.00422332
+format	2	0.00259994
+forward	5	0.00424908
+foundation	16	0.01555115
+foundation model	7	0.00608059
+foundation model embeddings	2	0.00174908
+foundation models	9	0.00947057
+fourier	3	0.00274725
+fractional	2	0.00183150
+fragility	2	0.00189231
+framework	39	0.04234884
+frameworks	3	0.00351569
+free	14	0.01378046
+frequency	8	0.00683150
+frontier	3	0.00416250
+frozen	2	0.00166667
+full	5	0.00482200
+full duplex	3	0.00292969
+full duplex speech	2	0.00195313
+fully	7	0.00628463
+fully open	2	0.00180990
+function	2	0.00183150
+functional	3	0.00266484
+functions	2	0.00183150
+fusing	2	0.00180990
+fusion	10	0.00833333
+fusion framework	2	0.00166667
+future	2	0.00245671
+game	3	0.00286888
+gap	6	0.00759578
+gaps	2	0.00180990
+gated	5	0.00447473
+gating	3	0.00357650
+gaussian	10	0.00841575
+gaussian splatting	7	0.00583333
+general	5	0.00441392
+generalist	3	0.00278646
+generalizable	3	0.00250000
+generalization	10	0.00925753
+generalized	4	0.00358059
+generated	6	0.00551211
+generation	52	0.05215339
+generation via	4	0.00341575
+generative	10	0.00901027
+geometric	7	0.00630623
+geometry	14	0.01453130
+geometry aware	2	0.00174908
+geospatial	3	0.00337246
+german	2	0.00195313
+gesture	2	0.00166667
+global	3	0.00258242
+gnns	2	0.00183150
+goal	2	0.00195313
+governing	2	0.00183150
+gpu	3	0.00272565
+gpus	2	0.00183150
+gradient	5	0.00470038
+grading	2	0.00180990
+grained	5	0.00445313
+graph	23	0.02253433
+graph based	3	0.00345488
+graph completion	2	0.00183150
+graph neural	3	0.00345488
+graph neural networks	2	0.00183150
+graphs	8	0.00736521
+grokking	2	0.00183150
+ground	2	0.00245671
+ground truth	2	0.00245671
+grounded	13	0.01434930
+grounding	4	0.00505665
+group	3	0.00286888
+growth	2	0.00180990
+grpo	3	0.00286888
+gui	3	0.00408009
+guidance	3	0.00258242
+guided	27	0.02574203
+guided adaptive	2	0.00245671
+guided diffusion	3	0.00266484
+hallucination	6	0.00703138
+hallucination detection	3	0.00351569
+hallucinations	3	0.00272565
+hand	2	0.00166667
+harness	4	0.00513907
+harnesses	2	0.00189231
+health	7	0.00721790
+heterogeneous	5	0.00661921
+hidden	6	0.00632375
+hierarchical	13	0.01331601
+high	10	0.00959628
+high resolution	2	0.00174908
+holistic	3	0.00278646
+horizon	6	0.00632375
+human	29	0.03380746
+human difficulty	2	0.00195313
+human mobility	2	0.00259994
+hurts	2	0.00259994
+hybrid	10	0.01135880
+hybrid classical	2	0.00180990
+hybrid classical quantum	2	0.00180990
+hybrid retrieval	2	0.00324675
+hyperdimensional	2	0.00253913
+hyperdimensional computing	2	0.00253913
+hypergraph	2	0.00195313
+hypothesis	2	0.00189231
+identification	3	0.00264323
+identity	7	0.00583333
+identity preserving	2	0.00166667
+ideogram	2	0.00183150
+illumination	2	0.00166667
+image	35	0.03018236
+image based	2	0.00180990
+image editing	4	0.00333333
+image generation	3	0.00329004
+image models	3	0.00250000
+image quality	2	0.00166667
+image quality assessment	2	0.00166667
+image retrieval	3	0.00250000
+imagery	2	0.00166667
+images	8	0.00666667
+imaging	2	0.00253913
+imitation	2	0.00183150
+imitation learning	2	0.00183150
+implicit	5	0.00461796
+implicit neural	2	0.00174908
+improve	4	0.00358059
+improved	2	0.00174908
+improves	2	0.00174908
+improving	9	0.00789048
+incremental	4	0.00440983
+index	2	0.00195313
+individual	4	0.00437063
+indoor	2	0.00166667
+induced	5	0.00433150
+industrial	2	0.00166667
+inference	12	0.01312949
+inference time	4	0.00449225
+inference time alignment	2	0.00195313
+information	9	0.01046465
+information flow	2	0.00253913
+informed	8	0.00807284
+informed neural	2	0.00183150
+informed neural networks	2	0.00183150
+infrared	2	0.00166667
+inheritance	2	0.00195313
+inheritance reasoning	2	0.00195313
+inject	2	0.00259994
+injection	3	0.00272565
+inspired	3	0.00264323
+instance	6	0.00500000
+instruction	4	0.00390625
+instruction tuning	2	0.00195313
+int8	2	0.00183150
+integration	2	0.00195313
+intelligence	7	0.00842911
+intensive	2	0.00253913
+intent	2	0.00245671
+interaction	6	0.00539048
+interaction prediction	2	0.00189231
+interactions	3	0.00422332
+interactive	6	0.00709219
+interface	2	0.00166667
+interleaved	4	0.00361979
+internalizing	2	0.00174908
+interpolation	2	0.00189231
+interpretability	4	0.00358059
+interpretable	8	0.00809444
+interpretation	3	0.00329004
+interpreting	2	0.00183150
+into	7	0.00707467
+invariance	2	0.00189231
+irregular	2	0.00183150
+isolation	3	0.00266484
+iterative	3	0.00337246
+japanese	2	0.00195313
+joint	4	0.00349817
+judge	3	0.00292969
+judgment	3	0.00357650
+judgments	2	0.00189231
+kernel	2	0.00253913
+knowledge	22	0.02234380
+knowledge distillation	2	0.00166667
+knowledge editing	3	0.00280806
+knowledge graph	3	0.00280806
+knowledge graph completion	2	0.00183150
+label	4	0.00355898
+language	86	0.08588572
+language action	4	0.00361979
+language action models	4	0.00361979
+language model	12	0.01260430
+language model agents	2	0.00195313
+language model based	2	0.00195313
+language modeling	2	0.00183150
+language models	52	0.05268254
+language models via	2	0.00195313
+languages	5	0.00488281
+large	37	0.03756972
+large language	21	0.02268699
+large language model	4	0.00455306
+large language models	17	0.01813392
+large multimodal	3	0.00250000
+large multimodal models	2	0.00166667
+large reasoning	2	0.00189231
+large reasoning models	2	0.00189231
+large scale	9	0.00882375
+latency	3	0.00280806
+latent	22	0.02153616
+latent diffusion	3	0.00266484
+latent reasoning	2	0.00189231
+latent space	3	0.00337246
+latent transfer	2	0.00183150
+latent transfer operators	2	0.00183150
+law	2	0.00189231
+layer	8	0.00948809
+learn	2	0.00174908
+learnable	4	0.00428821
+learned	6	0.00545129
+learning	97	0.09291490
+learning based	3	0.00274725
+legal	2	0.00195313
+lens	4	0.00366300
+let	2	0.00183150
+level	18	0.01776913
+leveraging	6	0.00522565
+lidar	2	0.00166667
+ligand	2	0.00183150
+ligand binding	2	0.00183150
+ligand binding affinity	2	0.00183150
+light	2	0.00166667
+lightweight	7	0.00684902
+like	2	0.00259994
+limit	2	0.00183150
+limits	4	0.00384544
+linear	4	0.00378463
+lingual	2	0.00189231
+linguistics	2	0.00195313
+link	2	0.00253913
+listwise	2	0.00259994
+llama	2	0.00259994
+llm	65	0.07268777
+llm agent	7	0.00942319
+llm agents	8	0.01033894
+llm based	4	0.00390625
+llm benchmark	2	0.00195313
+llm generated	2	0.00189231
+llm guided	3	0.00272565
+llm inference	2	0.00183150
+llm reasoning	5	0.00603321
+llms	45	0.05036973
+llms through	3	0.00292969
+llms via	2	0.00189231
+local	6	0.00709219
+localization	5	0.00430990
+localizing	4	0.00355898
+log	2	0.00195313
+long	26	0.02758289
+long context	4	0.00449225
+long document	2	0.00259994
+long form	2	0.00180990
+long horizon	4	0.00449225
+long range	2	0.00180990
+long term	5	0.00538640
+long video	2	0.00166667
+long video understanding	2	0.00166667
+longitudinal	2	0.00183150
+look	2	0.00174908
+lookahead	2	0.00174908
+loop	5	0.00588998
+loops	2	0.00174908
+lora	8	0.00799042
+loss	3	0.00274725
+low	20	0.01818538
+low latency	2	0.00189231
+low light	2	0.00166667
+low rank	6	0.00532967
+low resource	4	0.00390625
+low resource languages	2	0.00195313
+lower	2	0.00253913
+lunar	2	0.00166667
+lvlms	2	0.00166667
+machine	12	0.01181826
+machine learning	7	0.00641026
+machine unlearning	2	0.00189231
+machines	2	0.00253913
+makes	4	0.00499584
+making	2	0.00166667
+management	3	0.00357650
+manifold	3	0.00274725
+manipulation	3	0.00272565
+map	2	0.00166667
+mapping	2	0.00166667
+maritime	2	0.00253913
+market	3	0.00351569
+mars	2	0.00253913
+mask	3	0.00264323
+masked	7	0.00614140
+masked diffusion	3	0.00280806
+masked diffusion language	3	0.00280806
+massive	3	0.00286888
+matching	6	0.00595488
+mathematical	4	0.00507826
+mathematics	2	0.00183150
+matter	2	0.00189231
+matters	5	0.00459635
+mean	2	0.00174908
+means	2	0.00259994
+measure	2	0.00189231
+measurement	2	0.00166667
+measures	2	0.00245671
+measuring	5	0.00488281
+mechanics	2	0.00183150
+mechanism	2	0.00259994
+mechanisms	2	0.00245671
+medical	12	0.01252188
+medical vision	2	0.00245671
+medical vision language	2	0.00245671
+memory	27	0.03072554
+memory augmented	2	0.00195313
+memory management	2	0.00195313
+memristor	2	0.00174908
+memristor based	2	0.00174908
+mental	3	0.00357650
+mental health	3	0.00357650
+merge	2	0.00245671
+mesh	3	0.00250000
+metadata	3	0.00408009
+method	4	0.00341575
+methods	5	0.00453554
+metric	4	0.00364140
+micro	5	0.00430990
+micro gesture	2	0.00166667
+mind	2	0.00324675
+minimal	2	0.00324675
+minimization	2	0.00253913
+mining	2	0.00174908
+mirage	2	0.00180990
+mitigating	5	0.00467877
+mixing	3	0.00286888
+mixture	7	0.00723951
+mllms	4	0.00440983
+mobile	5	0.00605482
+mobile npu	2	0.00189231
+mobility	2	0.00259994
+modal	14	0.01355482
+modalities	2	0.00174908
+modality	7	0.00749584
+model	55	0.05369344
+model agents	2	0.00195313
+model based	3	0.00292969
+model editing	2	0.00183150
+model embeddings	2	0.00174908
+modeling	19	0.01839842
+models	125	0.12329426
+models via	4	0.00361979
+modern	2	0.00189231
+modes	2	0.00259994
+modular	2	0.00189231
+module	2	0.00189231
+molecular	4	0.00443144
+monitoring	4	0.00341575
+monocular	3	0.00250000
+monte	2	0.00324675
+monte carlo	2	0.00324675
+moral	3	0.00357650
+more	9	0.00882375
+mosaic	2	0.00245671
+motion	3	0.00258242
+mri	4	0.00333333
+multi	94	0.09680671
+multi agent	16	0.01997026
+multi agent debate	2	0.00259994
+multi agent framework	2	0.00259994
+multi agent reasoning	2	0.00195313
+multi agent reinforcement	3	0.00345488
+multi domain	3	0.00258242
+multi domain benchmark	2	0.00174908
+multi factor	2	0.00259994
+multi image	2	0.00166667
+multi label	2	0.00166667
+multi modal	6	0.00587246
+multi object	2	0.00166667
+multi object tracking	2	0.00166667
+multi scale	2	0.00174908
+multi task	2	0.00166667
+multi turn	13	0.01384571
+multi turn dialogue	2	0.00195313
+multi turn reasoning	2	0.00259994
+multi view	11	0.00947473
+multilingual	6	0.00585938
+multimodal	35	0.03457479
+multimodal attributed	2	0.00183150
+multimodal attributed graphs	2	0.00183150
+multimodal foundation	2	0.00183150
+multimodal graph	2	0.00183150
+multimodal large	2	0.00166667
+multimodal large language	2	0.00166667
+multimodal learning	2	0.00174908
+multimodal llms	2	0.00324675
+multimodal models	4	0.00341575
+multiple	3	0.00266484
+multivariate	3	0.00274725
+multivariate time	3	0.00274725
+multivariate time series	3	0.00274725
+muon	2	0.00183150
+native	5	0.00597240
+natural	2	0.00180990
+need	7	0.00772148
+net	2	0.00174908
+network	13	0.01195305
+networks	13	0.01242595
+neural	26	0.02414427
+neural network	3	0.00345488
+neural networks	8	0.00716117
+neural operator	2	0.00174908
+neural operators	2	0.00183150
+neuro	2	0.00259994
+neuro symbolic	2	0.00259994
+new	8	0.00723958
+news	2	0.00195313
+next	3	0.00258242
+nlp	2	0.00195313
+nmt	2	0.00195313
+node	3	0.00266484
+noise	4	0.00372382
+noisy	2	0.00174908
+non	6	0.00624134
+nonlinear	2	0.00174908
+norm	2	0.00189231
+novel	2	0.00166667
+npu	2	0.00189231
+numerical	2	0.00324675
+object	14	0.01245671
+object centric	3	0.00329004
+object detection	5	0.00416667
+object tracking	2	0.00166667
+observable	2	0.00189231
+observation	2	0.00174908
+occlusion	3	0.00337246
+off	4	0.00443144
+offline	2	0.00183150
+one	8	0.00726119
+one shot	2	0.00189231
+online	6	0.00532967
+only	2	0.00195313
+ontology	2	0.00195313
+open	18	0.01946232
+open domain	2	0.00166667
+open ended	5	0.00603321
+open source	4	0.00426661
+open vocabulary	2	0.00166667
+operational	2	0.00253913
+operator	4	0.00358059
+operators	7	0.00641026
+optical	2	0.00245671
+optimal	4	0.00372382
+optimal transport	3	0.00280806
+optimization	24	0.02488694
+orchestration	3	0.00487013
+order	4	0.00364140
+oriented	5	0.00603321
+out	3	0.00266484
+over	3	0.00357650
+overcoming	4	0.00440983
+overhead	2	0.00166667
+paired	2	0.00245671
+panorama	2	0.00166667
+panoramic	2	0.00166667
+paradigm	4	0.00499584
+parallel	6	0.00688815
+parameter	9	0.00803371
+parameter efficient	5	0.00445313
+parameter efficient fine	3	0.00278646
+parametric	3	0.00272565
+part	2	0.00245671
+pass	2	0.00324675
+passive	2	0.00180990
+patch	4	0.00333333
+patches	2	0.00166667
+path	6	0.00536888
+pathology	2	0.00166667
+patient	2	0.00166667
+patient level	2	0.00166667
+pattern	3	0.00345488
+patterns	4	0.00384544
+peer	5	0.00482200
+peer review	3	0.00292969
+perception	7	0.00676661
+performance	5	0.00439231
+period	2	0.00253913
+periodic	2	0.00180990
+persistent	3	0.00343327
+person	4	0.00341575
+persona	2	0.00189231
+personal	2	0.00195313
+personality	2	0.00180990
+personalized	4	0.00443144
+perspective	2	0.00166667
+perspectives	2	0.00195313
+pet	2	0.00166667
+phase	4	0.00420579
+phase transitions	2	0.00253913
+phrasing	2	0.00195313
+physical	6	0.00688815
+physics	7	0.00703546
+physics informed	3	0.00274725
+physics informed neural	2	0.00183150
+physiological	2	0.00245671
+pipeline	5	0.00588998
+pixel	2	0.00166667
+planning	4	0.00505665
+platform	3	0.00408009
+point	9	0.00750000
+point cloud	3	0.00250000
+point clouds	4	0.00333333
+policies	2	0.00183150
+policy	15	0.01583753
+policy optimization	7	0.00788632
+political	2	0.00195313
+pose	5	0.00416667
+pose estimation	3	0.00250000
+position	2	0.00183150
+positional	2	0.00183150
+post	9	0.00842419
+post training	7	0.00653188
+post training quantization	2	0.00183150
+power	4	0.00507826
+pre	8	0.00734361
+pre training	5	0.00467877
+precedes	2	0.00183150
+precision	2	0.00174908
+predict	2	0.00259994
+predicting	4	0.00499584
+prediction	19	0.01827680
+predictions	3	0.00272565
+predictive	2	0.00180990
+preference	7	0.00628463
+preference learning	2	0.00174908
+preference optimization	3	0.00272565
+preserving	6	0.00514323
+pretraining	4	0.00449225
+principles	2	0.00183150
+prior	3	0.00272565
+priors	4	0.00341575
+prism	2	0.00180990
+privacy	6	0.00626294
+privacy auditing	2	0.00183150
+proactive	2	0.00259994
+probabilistic	2	0.00183150
+probabilities	2	0.00189231
+probes	3	0.00266484
+probing	10	0.01000436
+problem	2	0.00324675
+problems	2	0.00180990
+procedural	4	0.00443144
+process	4	0.00578588
+production	5	0.00538640
+production llm	2	0.00195313
+profiling	3	0.00343327
+progress	2	0.00195313
+progressive	2	0.00166667
+projection	3	0.00266484
+prompt	4	0.00361979
+prompting	2	0.00245671
+prompts	3	0.00278646
+propagation	2	0.00174908
+protein	3	0.00274725
+protein ligand	2	0.00183150
+protein ligand binding	2	0.00183150
+provably	2	0.00183150
+provenance	2	0.00180990
+provides	2	0.00189231
+proving	2	0.00324675
+pruning	6	0.00532967
+pseudo	3	0.00250000
+public	4	0.00440983
+quality	10	0.00957467
+quality assessment	2	0.00166667
+quantization	7	0.00644946
+quantum	4	0.00355898
+query	4	0.00434902
+question	3	0.00357650
+question generation	2	0.00259994
+rag	7	0.00812957
+random	2	0.00189231
+range	3	0.00343327
+rank	6	0.00532967
+ranking	2	0.00245671
+rankings	3	0.00280806
+rate	2	0.00174908
+ratios	2	0.00189231
+real	13	0.01363315
+real time	7	0.00597656
+real world	4	0.00505665
+realistic	2	0.00180990
+reason	4	0.00440983
+reasoning	64	0.07173337
+reasoning framework	2	0.00259994
+reasoning models	5	0.00546882
+recall	3	0.00278646
+recipe	4	0.00370221
+recognition	18	0.01559452
+reconstruction	13	0.01091575
+recovery	4	0.00372382
+recurrent	4	0.00364140
+recurrent neural	2	0.00189231
+recursive	3	0.00286888
+reducing	3	0.00357650
+reference	2	0.00245671
+refinement	6	0.00615892
+reflection	2	0.00245671
+register	2	0.00166667
+registers	2	0.00166667
+regression	2	0.00189231
+regressive	2	0.00174908
+reinforcement	20	0.02110231
+reinforcement learning	16	0.01754333
+rejection	3	0.00345488
+rejection sampling	2	0.00183150
+relative	2	0.00180990
+reliability	2	0.00183150
+reliable	6	0.00624134
+remote	7	0.00583333
+remote sensing	6	0.00500000
+removal	3	0.00258242
+rendering	2	0.00166667
+repair	2	0.00189231
+report	2	0.00180990
+reports	3	0.00351569
+representation	12	0.01118053
+representation alignment	2	0.00174908
+representation space	2	0.00180990
+representational	2	0.00183150
+representations	12	0.01069855
+reproducibility	2	0.00324675
+reproducible	2	0.00183150
+research	5	0.00682325
+residual	3	0.00250000
+residuals	2	0.00183150
+resistant	2	0.00195313
+resolution	5	0.00447473
+resource	6	0.00650619
+resource languages	2	0.00195313
+resources	2	0.00195313
+response	2	0.00183150
+rethinking	6	0.00666250
+retrieval	16	0.01693171
+retrieval augmented	5	0.00611563
+retrieval augmented generation	2	0.00259994
+retrieve	2	0.00324675
+reuse	2	0.00189231
+reveal	2	0.00189231
+reverse	3	0.00286888
+review	6	0.00630215
+revisiting	2	0.00166667
+reward	8	0.00799042
+rewriting	2	0.00195313
+rgb	2	0.00166667
+riemannian	2	0.00183150
+right	3	0.00292969
+risk	5	0.00670163
+robotic	2	0.00166667
+robust	16	0.01510838
+robustness	7	0.00715709
+role	3	0.00272565
+route	2	0.00253913
+routing	9	0.00953138
+run	2	0.00174908
+runtime	3	0.00416250
+runtime enforcement	2	0.00253913
+safe	6	0.00690976
+safety	7	0.00786471
+saliency	2	0.00166667
+sam	3	0.00250000
+sample	4	0.00428821
+sampling	6	0.00611971
+satellite	2	0.00174908
+scaffold	2	0.00180990
+scalable	8	0.00705715
+scalar	2	0.00189231
+scale	21	0.02116320
+scaling	7	0.00772148
+scenario	2	0.00195313
+scenarios	4	0.00355898
+scene	8	0.00674908
+schr	2	0.00166667
+schr dinger	2	0.00166667
+science	5	0.00611563
+scientific	15	0.01891128
+scientific discovery	2	0.00324675
+scientific reasoning	2	0.00245671
+score	3	0.00266484
+screening	2	0.00253913
+search	11	0.01447984
+search agents	4	0.00455306
+search tasks	2	0.00259994
+see	2	0.00195313
+seeing	2	0.00166667
+segmentation	15	0.01258242
+select	2	0.00174908
+selection	5	0.00524317
+selective	4	0.00341575
+self	25	0.02549062
+self distillation	3	0.00266484
+self evolving	4	0.00434902
+self supervised	8	0.00717877
+self supervised representations	2	0.00189231
+self supervised speech	2	0.00195313
+semantic	16	0.01556875
+semantic alignment	2	0.00166667
+semantic segmentation	4	0.00333333
+semi	2	0.00253913
+sensing	8	0.00666667
+sensitive	2	0.00259994
+sensitivity	5	0.00467877
+sensor	4	0.00341575
+sequence	2	0.00174908
+sequential	4	0.00364140
+series	10	0.00921832
+series forecasting	3	0.00274725
+series foundation	2	0.00183150
+serving	3	0.00286888
+sets	2	0.00183150
+settings	3	0.00280806
+sgd	2	0.00183150
+shape	2	0.00183150
+shared	8	0.00782559
+shared task	3	0.00278646
+shift	3	0.00345488
+shifts	3	0.00292969
+shot	11	0.00984361
+shot generalization	2	0.00189231
+side	3	0.00272565
+sign	2	0.00174908
+signal	5	0.00447473
+signals	3	0.00345488
+simulated	2	0.00174908
+simulation	8	0.00960971
+simulator	3	0.00351569
+simultaneous	2	0.00189231
+single	5	0.00526477
+size	2	0.00166667
+skeleton	3	0.00250000
+skeleton based	2	0.00166667
+sketch	3	0.00250000
+skill	5	0.00617644
+skill evolution	2	0.00259994
+slot	3	0.00250000
+small	6	0.00630215
+small llms	2	0.00189231
+smart	2	0.00245671
+social	8	0.01039976
+social science	3	0.00357650
+solving	2	0.00245671
+source	6	0.00686654
+space	9	0.00955299
+sparse	19	0.01844164
+sparse attention	2	0.00245671
+sparse autoencoders	2	0.00183150
+sparsity	3	0.00280806
+spatial	14	0.01403680
+spatial reasoning	4	0.00412338
+spatially	3	0.00250000
+spatio	3	0.00258242
+spatio temporal	3	0.00258242
+spatiotemporal	3	0.00329004
+specific	5	0.00582917
+spectral	11	0.01053363
+spectral learning	2	0.00183150
+speculative	4	0.00370221
+speech	19	0.01816821
+speech language	2	0.00189231
+speech models	2	0.00195313
+speech recognition	4	0.00384544
+speech translation	2	0.00195313
+spiking	4	0.00428821
+splatting	7	0.00583333
+spoken	3	0.00292969
+stabilizing	2	0.00166667
+stable	2	0.00174908
+stage	3	0.00357650
+stance	4	0.00390625
+stance detection	4	0.00390625
+standardized	2	0.00245671
+state	9	0.00813773
+states	3	0.00274725
+statistics	2	0.00183150
+steering	3	0.00286888
+step	9	0.00795129
+step image	2	0.00166667
+step level	2	0.00174908
+step wise	2	0.00195313
+stereo	2	0.00166667
+still	2	0.00259994
+stochastic	3	0.00274725
+stories	2	0.00180990
+story	2	0.00195313
+strategic	2	0.00324675
+strategy	2	0.00166667
+streaming	2	0.00259994
+stronger	2	0.00253913
+structural	7	0.00636704
+structure	8	0.00711796
+structured	9	0.00961380
+study	14	0.01447500
+style	4	0.00499584
+stylometric	2	0.00195313
+subject	3	0.00250000
+subspace	3	0.00272565
+subspaces	2	0.00174908
+summarization	4	0.00455306
+superposition	3	0.00266484
+supervised	13	0.01300794
+supervised fine	2	0.00253913
+supervised fine tuning	2	0.00253913
+supervised representations	2	0.00189231
+supervised speech	2	0.00195313
+supervision	7	0.00599817
+support	2	0.00259994
+surface	5	0.00512155
+surveillance	2	0.00245671
+survey	2	0.00195313
+survival	3	0.00266484
+swe	2	0.00189231
+swe bench	2	0.00189231
+switching	2	0.00195313
+symbolic	2	0.00259994
+synchronization	3	0.00266484
+synthesis	10	0.01028230
+synthetic	7	0.00727871
+system	10	0.01214884
+systematic	3	0.00278646
+systems	14	0.01441820
+table	3	0.00357650
+tabular	3	0.00337246
+tactile	2	0.00174908
+target	4	0.00366300
+task	13	0.01236113
+task aware	2	0.00166667
+tasks	11	0.01125886
+taxonomy	3	0.00351569
+teacher	4	0.00376302
+teaching	2	0.00180990
+techniques	2	0.00259994
+temperature	2	0.00183150
+temporal	12	0.01103730
+tensor	3	0.00292969
+term	5	0.00538640
+test	11	0.01119805
+test time	8	0.00762155
+test time adaptation	3	0.00250000
+test time scaling	3	0.00337246
+text	23	0.02070298
+text attributed	2	0.00189231
+text attributed graphs	2	0.00189231
+text embedding	2	0.00180990
+text generation	3	0.00278646
+texts	3	0.00292969
+textual	2	0.00195313
+theoretic	2	0.00174908
+theory	5	0.00534719
+thermal	2	0.00245671
+think	2	0.00245671
+thinking	5	0.00459635
+thought	3	0.00351569
+threat	2	0.00180990
+three	2	0.00324675
+through	22	0.01968721
+through spatiotemporal	2	0.00166667
+time	38	0.03607162
+time adaptation	3	0.00250000
+time alignment	2	0.00195313
+time scaling	3	0.00337246
+time series	10	0.00921832
+time series forecasting	3	0.00274725
+time series foundation	2	0.00183150
+token	9	0.00865892
+tokenizers	2	0.00166667
+tokens	9	0.00809452
+tool	11	0.01241778
+tool calling	2	0.00195313
+tool use	2	0.00189231
+topic	3	0.00357650
+topology	3	0.00272565
+topology aware	2	0.00180990
+toward	5	0.00588998
+towards	12	0.01298626
+trace	2	0.00189231
+tracing	5	0.00441392
+tracking	4	0.00347656
+trade	5	0.00540800
+trade off	4	0.00443144
+traditional	2	0.00180990
+traffic	3	0.00272565
+training	43	0.04059408
+training data	2	0.00195313
+training free	7	0.00614140
+training quantization	2	0.00183150
+trajectories	2	0.00180990
+trajectory	6	0.00745255
+trajectory generation	2	0.00324675
+transfer	12	0.01069855
+transfer learning	2	0.00174908
+transfer operators	2	0.00183150
+transfer via	2	0.00189231
+transferability	2	0.00166667
+transformer	10	0.00937063
+transformers	7	0.00608059
+transitions	4	0.00420579
+translation	9	0.00844179
+translation via	2	0.00166667
+transparent	2	0.00183150
+transport	4	0.00364140
+tree	4	0.00505665
+tree search	2	0.00324675
+trust	2	0.00253913
+trusted	2	0.00245671
+truth	3	0.00337246
+try	2	0.00166667
+tts	2	0.00195313
+tumor	2	0.00166667
+tuned	3	0.00292969
+tuning	22	0.02173619
+turn	14	0.01482227
+turn dialogue	2	0.00195313
+turn reasoning	2	0.00259994
+twin	2	0.00245671
+two	7	0.00857234
+two stage	2	0.00195313
+type	2	0.00183150
+ultrasound	2	0.00166667
+uncertainty	6	0.00632375
+uncertainty aware	2	0.00253913
+uncertainty estimation	3	0.00280806
+under	13	0.01533887
+understand	2	0.00180990
+understanding	16	0.01546874
+unified	15	0.01295129
+uniform	2	0.00189231
+unifying	4	0.00420579
+universal	2	0.00180990
+unlearning	5	0.00534719
+unseen	2	0.00189231
+unstable	2	0.00183150
+upcycling	2	0.00189231
+update	3	0.00266484
+upsampling	2	0.00166667
+urban	3	0.00286888
+use	4	0.00513907
+use agents	2	0.00253913
+useful	2	0.00183150
+user	6	0.00709219
+user experience	2	0.00259994
+using	27	0.02622401
+utility	3	0.00351569
+utilizing	2	0.00174908
+validation	3	0.00272565
+validity	2	0.00195313
+value	7	0.00693144
+values	2	0.00195313
+variables	2	0.00183150
+variance	2	0.00183150
+variational	3	0.00280806
+vector	5	0.00459635
+vector quantization	3	0.00278646
+vehicle	2	0.00166667
+verifiable	5	0.00532559
+verification	8	0.00963132
+verified	2	0.00324675
+verify	2	0.00174908
+version	2	0.00259994
+via	82	0.07850220
+via information	2	0.00180990
+via llm	2	0.00180990
+via multi	3	0.00266484
+via multi view	2	0.00183150
+via post	2	0.00183150
+video	32	0.02838998
+video diffusion	3	0.00250000
+video generation	11	0.00930990
+video generation via	2	0.00166667
+video understanding	3	0.00250000
+videos	2	0.00259994
+view	17	0.01605482
+virtual	3	0.00250000
+virtual try	2	0.00166667
+visible	3	0.00329004
+vision	34	0.03127638
+vision based	2	0.00166667
+vision language	24	0.02294305
+vision language action	4	0.00361979
+vision language model	2	0.00166667
+vision language models	13	0.01348992
+vision models	2	0.00166667
+vision transformers	2	0.00166667
+vista	2	0.00259994
+visual	22	0.01926661
+visual token	2	0.00166667
+visually	2	0.00324675
+visually grounded	2	0.00324675
+vit	3	0.00250000
+vla	5	0.00503913
+vlm	4	0.00341575
+vlms	3	0.00329004
+vocabulary	3	0.00264323
+vqa	2	0.00166667
+waste	2	0.00166667
+wavelet	2	0.00166667
+weak	2	0.00166667
+weakly	3	0.00337246
+weakly supervised	2	0.00245671
+wearable	3	0.00345488
+web	3	0.00292969
+weight	5	0.00599401
+weighted	2	0.00183150
+weights	2	0.00183150
+whether	2	0.00180990
+why	5	0.00740926
+wild	2	0.00195313
+wildfire	2	0.00166667
+wise	6	0.00630215
+without	8	0.00705715
+word	3	0.00292969
+workflows	4	0.00578588
+world	23	0.02223534
+world action	4	0.00333333
+world action models	2	0.00166667
+world model	3	0.00264323
+world modeling	3	0.00250000
+world models	7	0.00687063
+zero	9	0.00874134
+zero shot	7	0.00628463
+zero shot generalization	2	0.00189231

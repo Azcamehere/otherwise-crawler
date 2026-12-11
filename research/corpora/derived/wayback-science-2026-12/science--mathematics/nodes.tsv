@@ -1,0 +1,963 @@
+term	document_frequency	balanced_rate
+01sc	3	0.08333333
+01sc single	2	0.05555556
+01sc single variable	2	0.05555556
+2nd	4	0.10555556
+2nd edpage	2	0.05000000
+2nd edpage second	2	0.05000000
+about	9	0.68055556
+about proofwiki	3	0.07500000
+about using	2	0.05555556
+above	3	0.07777778
+above image	2	0.05000000
+above report	2	0.05000000
+abstract	2	0.50000000
+access	2	0.05277778
+account	5	0.35000000
+action	6	0.15000000
+active	2	0.05277778
+addition	2	0.05277778
+address	5	0.12500000
+address before	5	0.12500000
+address before editing	5	0.12500000
+address through	5	0.12500000
+advertisements	3	0.07500000
+again	9	0.25000000
+age	2	0.05000000
+algebra	2	0.27777778
+all	10	0.48055556
+all categories	3	0.07500000
+along	9	0.25000000
+among	2	0.05555556
+among select	2	0.05555556
+among select mit	2	0.05555556
+analysis	3	0.30277778
+analytic	4	0.10833333
+analytic geometry	2	0.05555556
+analytic geometry 2nd	2	0.05555556
+announcements	2	0.27500000
+any	5	0.35555556
+any function	2	0.05555556
+applications	6	0.61111111
+applied	2	0.05277778
+applied mathematics	2	0.05277778
+approximations	3	0.08333333
+arc	2	0.05555556
+arc length	2	0.05555556
+area	3	0.08333333
+areas	2	0.05555556
+areas between	2	0.05555556
+areas between curves	2	0.05555556
+arithmetic	3	0.30277778
+arrive	2	0.05000000
+art	2	0.27777778
+article	3	0.30000000
+articles	4	0.32500000
+ask	2	0.05277778
+asked	2	0.05555556
+assigned	2	0.05555556
+assigned problem	2	0.05555556
+assignments	3	0.08333333
+attempt	2	0.05277778
+authorlist	3	0.07500000
+authorlist view	3	0.07500000
+authorlist view source	3	0.07500000
+authorref	4	0.10000000
+authorref view	4	0.10000000
+authorref view source	4	0.10000000
+available	2	0.05555556
+average	4	0.10833333
+average values	2	0.05555556
+axiom	3	0.07500000
+axiom index	3	0.07500000
+back	2	0.05000000
+background	4	0.10277778
+bar	3	0.07500000
+beauty	2	0.50000000
+because	2	0.05555556
+before	7	0.18055556
+before editing	5	0.12500000
+before editing pages	5	0.12500000
+between	5	0.35833333
+between curves	2	0.05555556
+between curves volumes	2	0.05555556
+biology	2	0.27777778
+bit	2	0.05000000
+book	4	0.10277778
+bookreference	3	0.07500000
+bookreference curious	2	0.05000000
+bookreference view	3	0.07500000
+bookreference view source	3	0.07500000
+books	3	0.07500000
+both	3	0.08055556
+bounded	2	0.05000000
+bounded sequence	2	0.05000000
+bringing	2	0.27500000
+browse	10	0.50000000
+calculus	10	0.50000000
+calculus course	2	0.05555556
+calculus course covers	2	0.05555556
+calculus fall	2	0.05555556
+calculus mathematics	8	0.22222222
+calculus mathematics mit	8	0.22222222
+calendar	2	0.05277778
+cat	3	0.07500000
+cat2	2	0.05000000
+categories	5	0.12777778
+category	6	0.15277778
+certification	9	0.25000000
+chain	5	0.13333333
+chain rule	3	0.08333333
+change	5	0.35833333
+changes	4	0.10000000
+chaos	2	0.27777778
+chapter	2	0.05000000
+cite	9	0.25000000
+cite ocw	9	0.25000000
+class	2	0.05555556
+codes	2	0.05277778
+collaboration	2	0.05555556
+colleagues	9	0.25000000
+colleagues modify	9	0.25000000
+colleagues modify remix	9	0.25000000
+collection	2	0.50000000
+collections	2	0.05555556
+commons	2	0.05555556
+commons license	2	0.05555556
+commons license see	2	0.05555556
+community	4	0.10000000
+community discussion	3	0.07500000
+community portal	3	0.07500000
+commutative	2	0.05277778
+complex	3	0.07777778
+complexity	3	0.52777778
+computing	2	0.27777778
+confirm	5	0.12500000
+conjecture	2	0.05277778
+connected	2	0.27500000
+connections	2	0.05555556
+connections among	2	0.05555556
+connections among select	2	0.05555556
+content	8	0.65833333
+contents	2	0.05000000
+continues	2	0.05555556
+continuity	3	0.08333333
+convergence	2	0.05277778
+coordinate	3	0.08333333
+coordinate graphs	2	0.05555556
+coordinates	3	0.08333333
+copy	8	0.20277778
+counting	2	0.05277778
+course	10	0.50000000
+course collections	2	0.05555556
+course covers	2	0.05555556
+course covers differentiation	2	0.05555556
+course description	2	0.05555556
+course features	2	0.05555556
+course materials	2	0.05555556
+course number	3	0.08333333
+course reader	2	0.05555556
+course sequence	2	0.05555556
+course sequences	2	0.05555556
+courses	10	0.50000000
+courses covering	9	0.25000000
+covered	2	0.05555556
+covering	9	0.25000000
+covers	2	0.05555556
+covers differentiation	2	0.05555556
+create	3	0.30277778
+creative	2	0.05555556
+creative commons	2	0.05555556
+creative commons license	2	0.05555556
+credit	9	0.25000000
+crosslinks	2	0.05555556
+cryptography	2	0.27777778
+cube	2	0.27500000
+curious	3	0.30000000
+current	2	0.27500000
+curriculum	10	0.50000000
+curve	3	0.08333333
+curve sketching	3	0.08333333
+curves	3	0.08333333
+curves volumes	2	0.05555556
+data	3	0.30277778
+data science	2	0.27777778
+date	4	0.10277778
+dates	10	0.27500000
+david	5	0.13055556
+david jerison	2	0.05555556
+david wells	2	0.05000000
+definite	3	0.08333333
+definite integrals	3	0.08333333
+definition	5	0.12500000
+definition bounded	2	0.05000000
+definition index	3	0.07500000
+deletions	3	0.07500000
+deprecated	3	0.30000000
+derivative	2	0.05555556
+derivatives	3	0.08333333
+description	3	0.08333333
+despite	2	0.05000000
+different	2	0.50000000
+differential	7	0.41666667
+differential equations	7	0.41666667
+differentials	3	0.08333333
+differentiation	5	0.13888889
+differentiation formulas	2	0.05555556
+differentiation formulas products	2	0.05555556
+digital	2	0.27500000
+dirichlet	2	0.05000000
+disclaimers	3	0.07500000
+discovery	2	0.05000000
+discussion	3	0.07500000
+divisors	2	0.05000000
+don	9	0.25000000
+download	9	0.25000000
+download files	9	0.25000000
+dynamics	2	0.27777778
+each	6	0.16388889
+edit	6	0.15000000
+editing	5	0.12500000
+editing pages	5	0.12500000
+edition	3	0.07500000
+edition prev	3	0.07500000
+edpage	3	0.07500000
+edpage second	2	0.05000000
+edpage second edition	2	0.05000000
+edu	2	0.05555556
+edu license	2	0.05555556
+edu license creative	2	0.05555556
+email	7	0.40000000
+email address	5	0.12500000
+email address before	5	0.12500000
+email address through	5	0.12500000
+encouraged	2	0.05555556
+end	11	0.30000000
+end dates	9	0.25000000
+energy	2	0.05555556
+energy systems	2	0.05555556
+engineering	2	0.27777778
+english	2	0.05000000
+enrollment	9	0.25000000
+entire	9	0.25000000
+entire mit	9	0.25000000
+entire mit curriculum	9	0.25000000
+entirely	2	0.05277778
+equations	7	0.41666667
+error	2	0.05277778
+etc	2	0.27777778
+even	2	0.27500000
+every	3	0.30277778
+exactly	2	0.27500000
+exam	6	0.38888889
+exams	3	0.08333333
+except	2	0.05277778
+exercise	2	0.05277778
+explore	7	0.63888889
+explore materials	2	0.05555556
+exponential	3	0.08333333
+fail	2	0.05277778
+fall	3	0.08333333
+faq	5	0.35000000
+featured	2	0.27777778
+featured courses	2	0.27777778
+features	4	0.10833333
+fields	2	0.27777778
+file	2	0.05277778
+files	9	0.25000000
+filter	2	0.27777778
+final	4	0.11111111
+final exam	2	0.05555556
+final review	3	0.08333333
+finance	2	0.27777778
+find	10	0.49166667
+find courses	2	0.05555556
+find materials	6	0.16666667
+first	4	0.11111111
+first part	2	0.05555556
+flag	2	0.05000000
+fluid	2	0.27777778
+following	10	0.25555556
+following collections	2	0.05555556
+following reasons	5	0.12500000
+format	2	0.05277778
+forms	4	0.10833333
+formulas	2	0.05555556
+formulas products	2	0.05555556
+four	2	0.05000000
+fractional	2	0.05000000
+fractions	3	0.08333333
+free	10	0.50000000
+free open	9	0.25000000
+free open publication	9	0.25000000
+freely	9	0.25000000
+freely browse	9	0.25000000
+friends	9	0.25000000
+front	2	0.05000000
+function	4	0.10555556
+functions	7	0.19166667
+fundamental	3	0.08333333
+fundamental theorem	3	0.08333333
+general	3	0.30277778
+geometry	5	0.36111111
+geometry 2nd	2	0.05555556
+george	2	0.05555556
+get	14	0.60000000
+get started	9	0.25000000
+getting	9	0.25000000
+getting started	9	0.25000000
+given	4	0.10833333
+given point	2	0.05555556
+given point image	2	0.05555556
+gives	2	0.50000000
+graduate	3	0.08333333
+graph	2	0.27777778
+graph theory	2	0.27777778
+graphs	3	0.30555556
+ground	3	0.07500000
+ground listen	2	0.05000000
+group	3	0.30000000
+groups	7	0.40277778
+groups users	5	0.12500000
+groups users trusted	5	0.12500000
+guide	9	0.25000000
+hand	2	0.05000000
+happy	2	0.27500000
+heed	2	0.05000000
+help	14	0.60000000
+help getting	9	0.25000000
+help getting started	9	0.25000000
+help needed	3	0.07500000
+here	6	0.37777778
+higher	2	0.05277778
+highlights	2	0.05555556
+highlights connections	2	0.05555556
+highlights connections among	2	0.05555556
+hill	2	0.05555556
+hill october	2	0.05555556
+historical	2	0.05000000
+historical note	2	0.05000000
+historical note historical	2	0.05000000
+historical note view	2	0.05000000
+history	4	0.32500000
+homework	2	0.05555556
+hospital	2	0.05555556
+html	2	0.27500000
+http	3	0.07500000
+https	9	0.23055556
+https ocw	2	0.05555556
+https ocw mit	2	0.05555556
+https proofwiki	7	0.17500000
+https proofwiki org	7	0.17500000
+hyperbolic	3	0.08333333
+hyperbolic functions	3	0.08333333
+identity	2	0.05000000
+image	7	0.18611111
+images	3	0.07777778
+implicit	3	0.08333333
+implicit differentiation	3	0.08333333
+important	2	0.27777778
+improper	3	0.08333333
+improper integrals	3	0.08333333
+improvements	3	0.07500000
+improvements invited	3	0.07500000
+include	2	0.05277778
+includes	2	0.27777778
+including	2	0.05277778
+indefinite	2	0.05555556
+indefinite integrals	2	0.05555556
+independently	2	0.27777778
+indeterminate	3	0.08333333
+indeterminate forms	3	0.08333333
+index	4	0.10000000
+inequalities	3	0.08333333
+inequalities zeros	2	0.05555556
+infinite	5	0.13888889
+infinite series	4	0.11111111
+information	7	0.40555556
+information about	3	0.08055556
+information about using	2	0.05555556
+institute	2	0.05555556
+instructor	3	0.08333333
+integrals	3	0.08333333
+integration	6	0.16666667
+interaction	2	0.05555556
+interactive	2	0.27500000
+interesting	2	0.05000000
+interesting numbers	2	0.05000000
+internal	2	0.27500000
+internet	5	0.13055556
+into	2	0.05555556
+introduction	3	0.30277778
+introductory	3	0.30555556
+introductory calculus	2	0.05555556
+introductory calculus course	2	0.05555556
+inverse	3	0.08333333
+inverse substitution	3	0.08333333
+inverse trigonometric	2	0.05555556
+inverse trigonometric functions	2	0.05555556
+invited	3	0.07500000
+isbn	2	0.05555556
+jerison	4	0.11111111
+jokes	3	0.07500000
+jump	6	0.15000000
+just	10	0.50000000
+just remember	9	0.25000000
+key	3	0.08055556
+knowledge	9	0.25000000
+known	2	0.05000000
+language	4	0.32500000
+last	2	0.27500000
+later	9	0.25000000
+later send	9	0.25000000
+lead	2	0.05277778
+learn	10	0.50000000
+learn more	10	0.50000000
+learning	11	0.75000000
+lecture	5	0.13888889
+lecture notes	4	0.11111111
+lecture notes student	3	0.08333333
+lectures	3	0.08333333
+left	8	0.22222222
+length	2	0.05555556
+level	4	0.10833333
+library	2	0.27777778
+license	3	0.08055556
+license creative	2	0.05555556
+license creative commons	2	0.05555556
+license see	2	0.05555556
+life	12	0.77500000
+life long	9	0.25000000
+life long learning	9	0.25000000
+like	4	0.55000000
+limited	6	0.15000000
+limits	5	0.13333333
+line	3	0.30000000
+linear	2	0.05555556
+link	3	0.07500000
+linked	9	0.24722222
+linked along	8	0.22222222
+linking	2	0.05000000
+links	4	0.10277778
+links here	3	0.07500000
+list	2	0.05277778
+listed	2	0.05555556
+listen	4	0.32500000
+listen listen	2	0.05000000
+lists	2	0.05277778
+log	5	0.12777778
+logarithm	2	0.05555556
+logarithm functions	2	0.05555556
+long	10	0.27500000
+long learning	9	0.25000000
+machine	2	0.27777778
+machine learning	2	0.27777778
+made	9	0.25000000
+main	5	0.35000000
+main page	3	0.07500000
+maintenance	2	0.05000000
+maintenance needed	2	0.05000000
+make	2	0.05277778
+married	2	0.05000000
+massachusetts	2	0.05555556
+massachusetts institute	2	0.05555556
+match	2	0.05000000
+matches	3	0.30000000
+material	10	0.50000000
+materials	9	0.25000000
+math	2	0.27500000
+mathematical	2	0.27777778
+mathematician	2	0.05277778
+mathematicians	4	0.32500000
+mathematics	14	0.82500000
+mathematics mit	9	0.25000000
+mathematics mit opencourseware	9	0.25000000
+maths	2	0.50000000
+matter	2	0.27500000
+mattuck	2	0.05555556
+max	4	0.10833333
+max min	3	0.08333333
+max min problems	3	0.08333333
+mcgraw	2	0.05555556
+mcgraw hill	2	0.05555556
+mcgraw hill october	2	0.05555556
+mean	3	0.08333333
+mean value	3	0.08333333
+mean value theorem	3	0.08333333
+menu	6	0.15000000
+mergers	3	0.07500000
+message	3	0.07500000
+method	5	0.13611111
+min	3	0.08333333
+min problems	3	0.08333333
+mind	2	0.27500000
+missing	3	0.07500000
+missing links	3	0.07500000
+mit	9	0.25000000
+mit course	2	0.05555556
+mit course number	2	0.05555556
+mit courses	9	0.25000000
+mit courses covering	9	0.25000000
+mit crosslinks	2	0.05555556
+mit curriculum	9	0.25000000
+mit edu	2	0.05555556
+mit edu license	2	0.05555556
+mit opencourseware	9	0.25000000
+mit opencourseware https	2	0.05555556
+mit undergraduate	2	0.05555556
+mit undergraduate stem	2	0.05555556
+modify	9	0.25000000
+modify remix	9	0.25000000
+modules	2	0.27500000
+more	15	0.85000000
+more information	3	0.08055556
+more information about	2	0.05555556
+most	3	0.52500000
+move	3	0.30000000
+multiple	3	0.08055556
+multiple versions	2	0.05555556
+multivariable	3	0.08333333
+multivariable calculus	3	0.08333333
+must	7	0.40000000
+must confirm	5	0.12500000
+mysteries	2	0.27500000
+name	2	0.05000000
+name2	2	0.05000000
+named	3	0.07500000
+namedfor	3	0.07500000
+namedfor view	3	0.07500000
+namedfor view source	3	0.07500000
+namespaces	3	0.07500000
+navigation	6	0.15000000
+navigation menu	6	0.15000000
+navigation search	2	0.05000000
+need	10	0.27500000
+need help	9	0.25000000
+need help getting	9	0.25000000
+needed	4	0.10277778
+networks	2	0.50000000
+never	2	0.27500000
+new	7	0.63055556
+new york	2	0.05555556
+news	3	0.07500000
+news page	2	0.05000000
+news report	2	0.05000000
+newton	3	0.08333333
+next	4	0.10000000
+normally	2	0.05277778
+notation	2	0.05277778
+note	4	0.10000000
+note historical	2	0.05000000
+note historical note	2	0.05000000
+note view	2	0.05000000
+note view source	2	0.05000000
+notes	6	0.16666667
+notes student	3	0.08333333
+notes student work	3	0.08333333
+number	8	0.43333333
+number theory	2	0.27777778
+numbers	8	0.65555556
+numerical	5	0.13611111
+numerical integration	3	0.08333333
+objects	2	0.27500000
+ocean	2	0.05555556
+ocean wave	2	0.05555556
+ocean wave interaction	2	0.05555556
+october	2	0.05555556
+ocw	9	0.25000000
+ocw explore	2	0.05555556
+ocw explore materials	2	0.05555556
+ocw find	6	0.16666667
+ocw find materials	6	0.16666667
+ocw materials	9	0.25000000
+ocw mit	2	0.05555556
+ocw mit edu	2	0.05555556
+ocw scholar	2	0.05555556
+ocw scholar version	2	0.05555556
+ocw users	2	0.05555556
+ocw versions	2	0.05555556
+offer	9	0.25000000
+offer credit	9	0.25000000
+offshore	2	0.05555556
+offshore energy	2	0.05555556
+offshore energy systems	2	0.05555556
+one	16	0.65000000
+one variable	2	0.05555556
+online	2	0.05555556
+only	3	0.07777778
+onlyinclude	2	0.05000000
+open	10	0.27500000
+open publication	9	0.25000000
+opencourseware	9	0.25000000
+opencourseware https	2	0.05555556
+opencourseware https ocw	2	0.05555556
+operations	2	0.05277778
+org	12	0.75000000
+org wiki	6	0.15000000
+other	7	0.18611111
+other ocw	2	0.05555556
+other ocw versions	2	0.05555556
+other versions	3	0.08333333
+others	9	0.25000000
+others learn	2	0.05555556
+others learn more	2	0.05555556
+out	2	0.27500000
+over	11	0.30000000
+own	12	0.55000000
+own language	2	0.05000000
+own life	9	0.25000000
+own life long	9	0.25000000
+own pace	9	0.25000000
+own pace there	9	0.25000000
+pace	9	0.25000000
+pace there	9	0.25000000
+page	11	0.50555556
+page information	3	0.07500000
+pages	14	0.37222222
+pages linked	8	0.22222222
+pages linked along	8	0.22222222
+paradox	2	0.05000000
+parameter	2	0.27500000
+parametric	3	0.08333333
+parametric equations	3	0.08333333
+parent	2	0.05000000
+parse	2	0.27500000
+parser	2	0.27500000
+part	10	0.48333333
+part despite	2	0.05000000
+partial	4	0.11111111
+partial fractions	3	0.08333333
+parts	4	0.11111111
+pdf	4	0.10833333
+permission	5	0.12500000
+personal	4	0.32500000
+personal tools	3	0.07500000
+php	3	0.30000000
+physics	2	0.27777778
+plac	2	0.05000000
+please	6	0.15000000
+please set	5	0.12500000
+plg	2	0.05000000
+plz	2	0.05000000
+point	3	0.08055556
+point image	2	0.05555556
+points	2	0.05555556
+polar	3	0.08333333
+polar coordinate	2	0.05555556
+polar coordinate graphs	2	0.05555556
+polar coordinates	3	0.08333333
+policy	5	0.35000000
+portal	3	0.07500000
+post	2	0.27500000
+power	2	0.05555556
+power series	2	0.05555556
+practice	2	0.05555556
+preferences	6	0.15000000
+prev	3	0.07500000
+previous	3	0.07777778
+prime	3	0.52500000
+principles	2	0.27777778
+prior	2	0.05277778
+privacy	3	0.07500000
+privacy policy	3	0.07500000
+probability	3	0.30555556
+problem	8	0.43888889
+problem set	3	0.08333333
+problem sets	2	0.05555556
+problem solving	2	0.27777778
+problems	7	0.41388889
+products	3	0.08333333
+prof	3	0.08333333
+prof david	2	0.05555556
+prof david jerison	2	0.05555556
+proof	6	0.37500000
+proof index	3	0.07500000
+proofread	3	0.07500000
+proofread articles	3	0.07500000
+proofs	3	0.07500000
+proofwiki	7	0.17500000
+proofwiki org	7	0.17500000
+proofwiki org wiki	6	0.15000000
+proofwiki view	2	0.05000000
+proofwiki view source	2	0.05000000
+properties	3	0.08055556
+proposed	3	0.07500000
+proposed deletions	3	0.07500000
+proposed mergers	3	0.07500000
+protected	5	0.12500000
+publication	9	0.25000000
+published	2	0.05555556
+published multiple	2	0.05555556
+published multiple versions	2	0.05555556
+pure	3	0.07777778
+qed	2	0.05000000
+qed view	2	0.05000000
+qed view source	2	0.05000000
+quad	2	0.05000000
+quantum	2	0.27777778
+questionable	3	0.07500000
+questionable content	2	0.05000000
+questions	5	0.35277778
+quickly	2	0.27777778
+quotients	3	0.08333333
+random	4	0.10277778
+random proof	3	0.07500000
+rates	3	0.08333333
+read	7	0.40833333
+reader	2	0.05555556
+reading	2	0.05277778
+real	5	0.35277778
+real analysis	2	0.05277778
+really	5	0.35000000
+reasons	5	0.12500000
+recent	4	0.10000000
+recent changes	4	0.10000000
+recommends	2	0.05555556
+recommends specific	2	0.05555556
+recommends specific study	2	0.05555556
+refactoring	3	0.07500000
+registration	9	0.25000000
+registration freely	9	0.25000000
+registration freely browse	9	0.25000000
+related	9	0.24166667
+related changes	3	0.07500000
+related content	2	0.05555556
+related courses	2	0.05555556
+related rates	3	0.08333333
+remember	9	0.25000000
+remix	9	0.25000000
+report	4	0.10000000
+request	4	0.10000000
+request account	3	0.07500000
+requested	5	0.12500000
+required	2	0.05277778
+research	3	0.30277778
+resources	2	0.27777778
+result	2	0.05000000
+results	2	0.05000000
+retrieved	7	0.17500000
+return	5	0.12500000
+reuse	9	0.25000000
+reuse just	9	0.25000000
+reuse just remember	9	0.25000000
+review	3	0.08333333
+revolutions	2	0.05555556
+reward	9	0.25000000
+reward use	9	0.25000000
+reward use ocw	9	0.25000000
+right	2	0.05000000
+root	2	0.05000000
+row	2	0.05000000
+rule	3	0.08333333
+sam	2	0.05000000
+same	6	0.37777778
+sandbox	4	0.10000000
+save	2	0.27500000
+scholar	2	0.05555556
+scholar version	2	0.05555556
+science	2	0.27777778
+search	8	0.42500000
+second	3	0.07777778
+second edition	2	0.05000000
+second edition prev	2	0.05000000
+section	4	0.33333333
+see	10	0.26111111
+see related	2	0.05555556
+see related courses	2	0.05555556
+select	2	0.05555556
+select mit	2	0.05555556
+select mit undergraduate	2	0.05555556
+send	10	0.27500000
+separation	3	0.08333333
+sequence	4	0.10555556
+sequence bounded	2	0.05000000
+sequence continues	2	0.05555556
+sequence next	2	0.05000000
+sequences	4	0.10555556
+series	5	0.13611111
+ses	4	0.10833333
+session	3	0.08055556
+set	10	0.48333333
+sets	2	0.05555556
+several	2	0.05277778
+sharing	10	0.50000000
+sharing download	9	0.25000000
+sharing download files	9	0.25000000
+shells	3	0.08333333
+ships	2	0.05555556
+short	2	0.27777778
+show	9	0.25000000
+signup	9	0.25000000
+simmons	2	0.05555556
+simmons george	2	0.05555556
+single	11	0.30000000
+single variable	9	0.25000000
+single variable calculus	9	0.25000000
+sketching	3	0.08333333
+slicing	2	0.05555556
+slope	5	0.13888889
+solutions	4	0.11111111
+solving	2	0.27777778
+some	6	0.38611111
+some description	3	0.08333333
+someone	2	0.27500000
+source	16	0.42500000
+source protected	5	0.12500000
+sources	5	0.12777778
+spaces	2	0.05277778
+special	4	0.10000000
+special pages	3	0.07500000
+specific	3	0.08055556
+specific study	2	0.05555556
+specific study materials	2	0.05555556
+spring	3	0.08333333
+square	3	0.07777778
+start	9	0.25000000
+started	9	0.25000000
+statistics	2	0.27777778
+stem	2	0.05555556
+stem courses	2	0.05555556
+still	2	0.05000000
+stories	2	0.27500000
+string	3	0.30000000
+structures	2	0.27777778
+stub	3	0.07500000
+stub articles	3	0.07500000
+student	5	0.35833333
+student work	3	0.08333333
+students	4	0.33333333
+study	4	0.11111111
+study materials	3	0.08333333
+subject	4	0.33333333
+subscribe	2	0.27500000
+substitution	3	0.08333333
+sum	3	0.07500000
+supplementary	2	0.05555556
+sure	3	0.07500000
+surface	3	0.08333333
+surface area	3	0.08333333
+symbol	3	0.07500000
+symbol index	3	0.07500000
+symmetry	2	0.27777778
+systems	4	0.33333333
+tags	2	0.27500000
+taught	4	0.33333333
+teach	9	0.25000000
+teach others	9	0.25000000
+teachers	2	0.50000000
+teaching	2	0.27777778
+technology	3	0.30555556
+technology mit	2	0.05555556
+technology mit opencourseware	2	0.05555556
+template	5	0.12500000
+template authorlist	3	0.07500000
+template authorlist view	3	0.07500000
+template authorref	4	0.10000000
+template authorref view	4	0.10000000
+template bookreference	3	0.07500000
+template bookreference view	3	0.07500000
+template namedfor	3	0.07500000
+template namedfor view	3	0.07500000
+template proofwiki	2	0.05000000
+template proofwiki view	2	0.05000000
+template qed	2	0.05000000
+template qed view	2	0.05000000
+templates	5	0.12500000
+templates used	4	0.10000000
+term	2	0.05277778
+terms	2	0.05555556
+textbook	2	0.05555556
+textbooks	2	0.27777778
+theorem	7	0.40833333
+theorems	3	0.30000000
+theory	2	0.27777778
+there	10	0.27500000
+third	2	0.05000000
+thousands	9	0.25000000
+three	2	0.05277778
+through	7	0.18055556
+thumbnail	2	0.05000000
+tidy	3	0.07500000
+tidy articles	3	0.07500000
+time	2	0.05000000
+title	4	0.10277778
+together	2	0.27500000
+tools	3	0.07500000
+top	2	0.05000000
+topic	2	0.05555556
+topics	7	0.41666667
+topics covered	2	0.05555556
+topology	3	0.30277778
+transcript	2	0.05555556
+trigonometric	3	0.08333333
+trigonometric functions	2	0.05555556
+true	2	0.27500000
+trusted	5	0.12500000
+trusted users	5	0.12500000
+two	6	0.38333333
+two course	2	0.05555556
+two course sequence	2	0.05555556
+type	2	0.27500000
+undergraduate	3	0.08333333
+undergraduate graduate	3	0.08333333
+undergraduate stem	2	0.05555556
+undergraduate stem courses	2	0.05555556
+understand	2	0.27777778
+unit	4	0.10555556
+updates	2	0.27500000
+use	10	0.27500000
+use calculus	2	0.05555556
+use ocw	9	0.25000000
+use ocw materials	9	0.25000000
+used	8	0.42777778
+user	6	0.15000000
+user preferences	5	0.12500000
+users	8	0.43055556
+users trusted	5	0.12500000
+users trusted users	5	0.12500000
+using	13	0.57500000
+using ocw	9	0.25000000
+validate	6	0.15000000
+value	4	0.10833333
+value theorem	3	0.08333333
+values	4	0.10555556
+variable	9	0.25000000
+variable calculus	9	0.25000000
+variable calculus fall	2	0.05555556
+variable calculus mathematics	8	0.22222222
+variables	4	0.11111111
+variants	3	0.07500000
+velocity	3	0.08333333
+version	5	0.13333333
+versions	3	0.08333333
+victor	2	0.27500000
+video	3	0.08333333
+video lectures	2	0.05555556
+view	5	0.12500000
+view history	3	0.07500000
+view source	5	0.12500000
+view source protected	5	0.12500000
+views	3	0.07500000
+volumes	3	0.08333333
+wait	2	0.05000000
+wanted	3	0.07500000
+wanted proofs	3	0.07500000
+watch	2	0.05000000
+wave	2	0.05555556
+wave interaction	2	0.05555556
+way	2	0.05000000
+web	3	0.52500000
+website	3	0.30555556
+welcome	9	0.25000000
+well	2	0.27500000
+wells	2	0.05000000
+wiki	6	0.15000000
+wives	3	0.07500000
+work	7	0.41111111
+world	4	0.32500000
+worlds	2	0.27500000
+write	2	0.05277778
+www	6	0.37500000
+yfrog	2	0.05000000
+york	2	0.05555556
+zeros	2	0.05555556

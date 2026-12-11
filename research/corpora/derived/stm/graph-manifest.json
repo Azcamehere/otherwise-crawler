@@ -1,0 +1,93 @@
+{
+  "documents": 110,
+  "fields": [
+    {
+      "sector": "science",
+      "field": "agriculture",
+      "documents": 11,
+      "nodes": 3577,
+      "edges": 9312,
+      "nonempty_vectors": 2096
+    },
+    {
+      "sector": "science",
+      "field": "astronomy",
+      "documents": 11,
+      "nodes": 4452,
+      "edges": 18563,
+      "nonempty_vectors": 2783
+    },
+    {
+      "sector": "science",
+      "field": "biology",
+      "documents": 11,
+      "nodes": 3342,
+      "edges": 9495,
+      "nonempty_vectors": 2079
+    },
+    {
+      "sector": "science",
+      "field": "chemistry",
+      "documents": 11,
+      "nodes": 2026,
+      "edges": 2341,
+      "nonempty_vectors": 982
+    },
+    {
+      "sector": "science",
+      "field": "computer_science",
+      "documents": 11,
+      "nodes": 3973,
+      "edges": 11394,
+      "nonempty_vectors": 2100
+    },
+    {
+      "sector": "science",
+      "field": "earth_science",
+      "documents": 11,
+      "nodes": 3221,
+      "edges": 6262,
+      "nonempty_vectors": 1593
+    },
+    {
+      "sector": "science",
+      "field": "engineering",
+      "documents": 11,
+      "nodes": 3194,
+      "edges": 10550,
+      "nonempty_vectors": 1882
+    },
+    {
+      "sector": "science",
+      "field": "materials_science",
+      "documents": 11,
+      "nodes": 2424,
+      "edges": 5730,
+      "nonempty_vectors": 1385
+    },
+    {
+      "sector": "science",
+      "field": "mathematics",
+      "documents": 11,
+      "nodes": 1686,
+      "edges": 3160,
+      "nonempty_vectors": 843
+    },
+    {
+      "sector": "science",
+      "field": "medicine",
+      "documents": 11,
+      "nodes": 2883,
+      "edges": 4564,
+      "nonempty_vectors": 1565
+    }
+  ],
+  "min_df": 2,
+  "window": 8,
+  "vector_method": "L2-normalized sparse positive-PMI weighted context adjacency",
+  "raw_text_retained": false,
+  "record_kind": "full_text",
+  "method": "stm_fulltext.py pinned fetch; local-context count; exact-text deduplication; sparse PPMI",
+  "source_revision": "167f6b267236683d3857537c187c7424075c17c6",
+  "upstream_pin": "0ed398ec9288fd8936a24f9486647ecfcbf2d972"
+}

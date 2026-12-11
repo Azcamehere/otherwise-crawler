@@ -1,0 +1,377 @@
+{"term": "acte", "context": {}}
+{"term": "actes", "context": {"acts": 0.28894422, "machine": 0.42315593, "play": 0.26734096, "roi": 0.35605007, "three": 0.24968981, "three acts": 0.27754125, "trois": 0.30659537, "ubu": 0.35605007, "ubu roi": 0.42315593}}
+{"term": "acts", "context": {"actes": 0.44391545, "play": 0.50088085, "three": 0.53407072, "trois actes": 0.51655194}}
+{"term": "adler", "context": {}}
+{"term": "advertising", "context": {"fotografie": 0.57063621, "photography": 0.57063621, "reklame": 0.59054943}}
+{"term": "against", "context": {}}
+{"term": "album", "context": {"photograph": 1.0}}
+{"term": "alfred", "context": {"papers": 1.0}}
+{"term": "alisme", "context": {"surr": 1.0}}
+{"term": "aliste", "context": {"surr": 1.0}}
+{"term": "all", "context": {}}
+{"term": "allen", "context": {"collection": 1.0}}
+{"term": "america", "context": {}}
+{"term": "american", "context": {}}
+{"term": "anthology", "context": {}}
+{"term": "architects", "context": {"records": 1.0}}
+{"term": "architectura", "context": {}}
+{"term": "architectural", "context": {"records": 1.0}}
+{"term": "architecture", "context": {"architektura": 0.33522451, "arkhitektura": 0.40639259, "art": 0.20448093, "contemporary": 0.33522451, "historic": 0.19288833, "image": 0.24114541, "image collection": 0.26405642, "landscape": 0.22242576, "landscape image": 0.26405642, "landscape image collection": 0.29359384, "modern": 0.29227903, "msa": 0.33522451}}
+{"term": "architektura", "context": {"architecture": 0.51863355, "msa": 0.85499663}}
+{"term": "archive", "context": {}}
+{"term": "archives", "context": {}}
+{"term": "arkhitektura", "context": {"architecture": 1.0}}
+{"term": "art", "context": {"architecture": 0.25476106, "collection": 0.04292123, "federal": 0.44767027, "new": 0.43180061, "photographs": 0.58820528, "project": 0.44767027}}
+{"term": "art project", "context": {"federal": 1.0}}
+{"term": "arthur", "context": {"collection": 1.0}}
+{"term": "artist", "context": {}}
+{"term": "artists", "context": {}}
+{"term": "arts", "context": {}}
+{"term": "associates", "context": {"records": 1.0}}
+{"term": "associates records", "context": {}}
+{"term": "aventina", "context": {"rozpravy": 1.0}}
+{"term": "bank", "context": {"national": 1.0}}
+{"term": "battle", "context": {}}
+{"term": "bauhaus", "context": {"bauhaus magazine": 0.29952612, "bauhaus zeitschrift": 0.32476683, "design": 0.24066868, "gestaltung": 0.34524499, "gestaltung bauhaus": 0.36459372, "gestaltung bauhaus magazine": 0.39548586, "magazine": 0.33935301, "volume": 0.30846087, "zeitschrift": 0.35783918}}
+{"term": "bauhaus magazine", "context": {"bauhaus": 0.34660784, "bauhaus zeitschrift": 0.44731206, "design": 0.34999474, "gestaltung": 0.42492195, "volume": 0.42844301, "zeitschrift": 0.43949578}}
+{"term": "bauhaus zeitschrift", "context": {"bauhaus": 0.32561161, "bauhaus magazine": 0.3875566, "design": 0.21598834, "gestaltung": 0.37711553, "gestaltung bauhaus": 0.39651459, "gestaltung bauhaus magazine": 0.42748708, "magazine": 0.31492936, "volume": 0.34023573}}
+{"term": "benjamin", "context": {}}
+{"term": "book", "context": {}}
+{"term": "books", "context": {}}
+{"term": "bor", "context": {}}
+{"term": "box", "context": {}}
+{"term": "brenner", "context": {"papers": 1.0}}
+{"term": "brewster", "context": {"paris": 0.59699465, "portrait": 0.54763745, "walter": 0.58625132}}
+{"term": "brewster paris", "context": {"portrait": 1.0}}
+{"term": "brigada", "context": {"brigade": 0.678911, "khudozhnikov": 0.73422057}}
+{"term": "brigada khudozhnikov", "context": {"brigade": 1.0}}
+{"term": "brigade", "context": {"brigada": 0.55065399, "brigada khudozhnikov": 0.6273439, "khudozhnikov": 0.55065399}}
+{"term": "bruce", "context": {}}
+{"term": "bruynzeel", "context": {}}
+{"term": "building", "context": {"collection": 1.0}}
+{"term": "building collection", "context": {}}
+{"term": "burnham", "context": {"daniel": 1.0}}
+{"term": "byt", "context": {}}
+{"term": "cable", "context": {"dutch": 0.45543607, "factory": 0.45543607, "kabelfabriek": 0.43458829, "nederlandsche": 0.43458829, "nederlandsche kabelfabriek": 0.45543607}}
+{"term": "cable factory", "context": {"dutch": 0.51084521, "kabelfabriek": 0.48891427, "nederlandsche": 0.48891427, "nederlandsche kabelfabriek": 0.51084521}}
+{"term": "calendar", "context": {}}
+{"term": "capital", "context": {}}
+{"term": "card", "context": {"new": 0.44778354, "new year": 0.67199227, "year": 0.5898443}}
+{"term": "carl", "context": {}}
+{"term": "catalog", "context": {}}
+{"term": "century", "context": {"collection": 0.3209561, "twentieth": 0.94709407}}
+{"term": "charles", "context": {"papers": 1.0}}
+{"term": "chicago", "context": {"collection": 0.17403577, "competition": 0.5536392, "competition collection": 0.68473433, "records": 0.44083339}}
+{"term": "chicagoland", "context": {"collection": 1.0}}
+{"term": "christmas", "context": {}}
+{"term": "city", "context": {"mesto": 1.0}}
+{"term": "collages", "context": {}}
+{"term": "collection", "context": {"allen": 0.19626902, "art": 0.03087813, "arthur": 0.19626902, "building": 0.19626902, "century": 0.14925888, "chicago": 0.11194484, "chicagoland": 0.19626902, "company": 0.19626902, "competition": 0.14925888, "david": 0.19626902, "der rohe": 0.01719127, "design": 0.02661037, "edward": 0.19626902, "exposition": 0.08098005, "fair": 0.13248024, "historic": 0.06869146, "historic architecture": 0.03137742, "house": 0.19626902, "image": 0.04815606, "institute": 0.0951662, "johnson": 0.12164093, "landscape": 0.03137742, "landscape image": 0.06869146, "louis": 0.19626902, "ludwig mies": 0.01719127, "ludwig mies van": 0.06869146, "mary": 0.19626902, "michigan": 0.19626902, "mies": 0.00490268, "mies van": 0.04815606, "mies van der": 0.0951662, "national": 0.13248024, "new": 0.05652669, "paul": 0.19626902, "photograph": 0.15895497, "ray": 0.12164093, "ray johnson": 0.19626902, "research": 0.19626902, "taylor": 0.19626902, "thomas": 0.19626902, "tribune": 0.13248024, "twentieth": 0.13248024, "twentieth century": 0.19626902, "van": 0.06311231, "van der": 0.04815606, "van der rohe": 0.06869146, "walter": 0.13994316, "william": 0.19626902, "wilson": 0.19626902, "world": 0.06654902}}
+{"term": "columbian", "context": {"exposition": 0.77745315, "world": 0.62894086}}
+{"term": "columbian exposition", "context": {"world": 1.0}}
+{"term": "committee", "context": {}}
+{"term": "company", "context": {"collection": 1.0}}
+{"term": "company collection", "context": {}}
+{"term": "competition", "context": {"chicago": 0.92226862, "collection": 0.3865496}}
+{"term": "competition collection", "context": {"chicago": 1.0}}
+{"term": "construction", "context": {"stavba": 1.0}}
+{"term": "contemporary", "context": {"architecture": 0.47336592, "international": 0.88086588}}
+{"term": "contemporary architecture", "context": {}}
+{"term": "cooperative", "context": {"work": 1.0}}
+{"term": "cooperative work", "context": {}}
+{"term": "cover", "context": {}}
+{"term": "czechoslovakia", "context": {"modern": 1.0}}
+{"term": "czechoslovakian", "context": {}}
+{"term": "dada", "context": {}}
+{"term": "danforth", "context": {"papers": 1.0}}
+{"term": "daniel", "context": {"burnham": 0.88745626, "papers": 0.46089194}}
+{"term": "dans", "context": {}}
+{"term": "das", "context": {"der": 1.0}}
+{"term": "david", "context": {"collection": 1.0}}
+{"term": "days", "context": {"world": 1.0}}
+{"term": "deluxe", "context": {"edition": 1.0}}
+{"term": "deluxe edition", "context": {}}
+{"term": "der", "context": {"das": 0.39559735, "geschichte": 0.32382387, "illustrierte": 0.28183908, "illustrierte geschichte": 0.39559735, "john": 0.25305616, "kunst": 0.39559735, "ludwig": 0.15717101, "ludwig mies": 0.19410372, "ludwig mies van": 0.25205039, "mies": 0.18027691, "mies van": 0.22894449, "rohe": 0.15717101, "van": 0.21598419}}
+{"term": "der rohe", "context": {"collection": 0.02979404, "ludwig": 0.34241443, "ludwig mies": 0.39930141, "ludwig mies van": 0.48855592, "mies": 0.37800415, "mies van": 0.4529662, "van": 0.36833498}}
+{"term": "des", "context": {"les": 1.0}}
+{"term": "design", "context": {"bauhaus": 0.20270122, "bauhaus magazine": 0.25473852, "bauhaus zeitschrift": 0.18144244, "collection": 0.03371572, "gestaltung": 0.21242356, "gestaltung bauhaus": 0.26226374, "gestaltung bauhaus magazine": 0.28828239, "institute": 0.32182626, "ladislav": 0.33298137, "ladislav sutnar": 0.449925, "magazine": 0.24100496, "sutnar": 0.33298137, "volume": 0.21498631, "zeitschrift": 0.17575348}}
+{"term": "design collection", "context": {"institute": 1.0}}
+{"term": "designs", "context": {}}
+{"term": "dessins", "context": {}}
+{"term": "die", "context": {}}
+{"term": "doll", "context": {"poup": 1.0}}
+{"term": "doors", "context": {}}
+{"term": "drawings", "context": {}}
+{"term": "dreams", "context": {}}
+{"term": "duchamp", "context": {"marcel": 1.0}}
+{"term": "dum", "context": {}}
+{"term": "dutch", "context": {"cable": 0.42460959, "cable factory": 0.4527455, "factory": 0.40162088, "kabelfabriek": 0.38218421, "nederlandsche": 0.38218421, "nederlandsche kabelfabriek": 0.40162088}}
+{"term": "dutch cable", "context": {"factory": 0.51084521, "kabelfabriek": 0.48891427, "nederlandsche": 0.48891427, "nederlandsche kabelfabriek": 0.51084521}}
+{"term": "dutch cable factory", "context": {"kabelfabriek": 0.56938745, "nederlandsche": 0.56938745, "nederlandsche kabelfabriek": 0.5929552}}
+{"term": "edition", "context": {"deluxe": 1.0}}
+{"term": "edward", "context": {"collection": 1.0}}
+{"term": "elmer", "context": {}}
+{"term": "ephemera", "context": {}}
+{"term": "est", "context": {}}
+{"term": "exhibition", "context": {"union": 1.0}}
+{"term": "exposition", "context": {"collection": 0.15448978, "columbian": 0.7811785, "world": 0.60489096}}
+{"term": "exposition collection", "context": {"world": 1.0}}
+{"term": "face", "context": {}}
+{"term": "factory", "context": {"cable": 0.42460959, "dutch": 0.40162088, "dutch cable": 0.4527455, "kabelfabriek": 0.38218421, "nederlandsche": 0.38218421, "nederlandsche kabelfabriek": 0.40162088}}
+{"term": "fair", "context": {"collection": 0.37133681, "world": 0.92849824}}
+{"term": "family", "context": {}}
+{"term": "federal", "context": {"art": 0.45980629, "art project": 0.69593537, "project": 0.55159056}}
+{"term": "federal art", "context": {"project": 1.0}}
+{"term": "federal art project", "context": {}}
+{"term": "film", "context": {}}
+{"term": "first", "context": {}}
+{"term": "fork", "context": {"knife": 1.0}}
+{"term": "foto", "context": {}}
+{"term": "fotografie", "context": {"advertising": 0.56640894, "photography": 0.59863329, "reklame": 0.56640894}}
+{"term": "francis", "context": {}}
+{"term": "frank", "context": {"lloyd": 0.56295318, "lloyd wright": 0.64771432, "wright": 0.51337109}}
+{"term": "frank lloyd", "context": {"wright": 1.0}}
+{"term": "frank lloyd wright", "context": {}}
+{"term": "front", "context": {}}
+{"term": "fronta", "context": {}}
+{"term": "garden", "context": {}}
+{"term": "george", "context": {}}
+{"term": "gertrude", "context": {}}
+{"term": "geschichte", "context": {"der": 0.5320395, "illustrierte": 0.84671954}}
+{"term": "geschichte der", "context": {"illustrierte": 1.0}}
+{"term": "gestaltung", "context": {"bauhaus": 0.38100471, "bauhaus magazine": 0.40523639, "bauhaus zeitschrift": 0.41509658, "design": 0.27833566, "magazine": 0.38724149, "volume": 0.35314962, "zeitschrift": 0.40764242}}
+{"term": "gestaltung bauhaus", "context": {"bauhaus": 0.43404905, "bauhaus zeitschrift": 0.47082615, "design": 0.37070725, "magazine": 0.48819101, "zeitschrift": 0.46278487}}
+{"term": "gestaltung bauhaus magazine", "context": {"bauhaus": 0.49769428, "bauhaus zeitschrift": 0.5365701, "design": 0.43073783, "zeitschrift": 0.52806993}}
+{"term": "glass", "context": {}}
+{"term": "good", "context": {}}
+{"term": "gueule", "context": {"pierre": 0.72507588, "temps": 0.68866899}}
+{"term": "hammond", "context": {"papers": 1.0}}
+{"term": "hammond papers", "context": {}}
+{"term": "harry", "context": {"papers": 1.0}}
+{"term": "herbert", "context": {}}
+{"term": "histoire", "context": {}}
+{"term": "historic", "context": {"architecture": 0.27912281, "collection": 0.1109004, "image": 0.4021238, "image collection": 0.43527762, "landscape": 0.37503516, "landscape image": 0.43527762, "landscape image collection": 0.47802032}}
+{"term": "historic architecture", "context": {"collection": 0.04823009, "image": 0.42354569, "image collection": 0.45511057, "landscape": 0.39775531, "landscape image": 0.45511057, "landscape image collection": 0.49580477}}
+{"term": "home", "context": {}}
+{"term": "house", "context": {"collection": 1.0}}
+{"term": "humor", "context": {}}
+{"term": "illinois", "context": {"records": 1.0}}
+{"term": "illustrated", "context": {}}
+{"term": "illustrations", "context": {}}
+{"term": "illustrierte", "context": {"der": 0.3393586, "geschichte": 0.6205292, "geschichte der": 0.70695067}}
+{"term": "illustrierte geschichte", "context": {"der": 1.0}}
+{"term": "illustrierte geschichte der", "context": {}}
+{"term": "image", "context": {"architecture": 0.42152046, "collection": 0.09391427, "historic": 0.48574693, "historic architecture": 0.53737814, "landscape": 0.53737814}}
+{"term": "image collection", "context": {"architecture": 0.42923186, "historic": 0.48895872, "historic architecture": 0.53697271, "landscape": 0.53697271}}
+{"term": "index", "context": {}}
+{"term": "institute", "context": {"collection": 0.17059833, "design": 0.45533602, "design collection": 0.87382225}}
+{"term": "international", "context": {"contemporary": 1.0}}
+{"term": "internationale", "context": {}}
+{"term": "irving", "context": {}}
+{"term": "james", "context": {"papers": 1.0}}
+{"term": "john", "context": {"der": 0.58779509, "papers": 0.80900985}}
+{"term": "johnson", "context": {"collection": 0.29360323, "ray": 0.95592737}}
+{"term": "journal", "context": {}}
+{"term": "jours", "context": {}}
+{"term": "kabelfabriek", "context": {"cable": 0.37237688, "cable factory": 0.39823537, "dutch": 0.35124895, "dutch cable": 0.39823537, "dutch cable factory": 0.43157277, "factory": 0.35124895, "nederlandsche": 0.33338554}}
+{"term": "karl", "context": {}}
+{"term": "katalog", "context": {}}
+{"term": "khudozhnikov", "context": {"brigada": 0.73422057, "brigade": 0.678911}}
+{"term": "king", "context": {}}
+{"term": "knife", "context": {"fork": 1.0}}
+{"term": "kunst", "context": {"der": 1.0}}
+{"term": "ladislav", "context": {"design": 0.47373251, "sutnar": 0.88066878}}
+{"term": "ladislav sutnar", "context": {"design": 1.0}}
+{"term": "lake", "context": {}}
+{"term": "landscape", "context": {"architecture": 0.34957247, "collection": 0.0550187, "historic": 0.40731909, "historic architecture": 0.45374118, "image": 0.48316168, "image collection": 0.51916946}}
+{"term": "landscape image", "context": {"architecture": 0.50335112, "collection": 0.14608918, "historic": 0.57339154, "historic architecture": 0.62969654}}
+{"term": "landscape image collection", "context": {"architecture": 0.51513302, "historic": 0.57960141, "historic architecture": 0.6314271}}
+{"term": "lavy", "context": {"rrose": 1.0}}
+{"term": "league", "context": {}}
+{"term": "lef", "context": {}}
+{"term": "les", "context": {"des": 0.49429412, "mots": 0.49429412, "novel": 0.38904006, "par": 0.49429412, "roman": 0.34009971}}
+{"term": "library", "context": {}}
+{"term": "life", "context": {}}
+{"term": "list", "context": {"practical": 0.53161522, "practical work": 0.6593713, "work": 0.53161522}}
+{"term": "literature", "context": {}}
+{"term": "lloyd", "context": {"frank": 0.70710678, "wright": 0.70710678}}
+{"term": "lloyd wright", "context": {"frank": 1.0}}
+{"term": "louis", "context": {"collection": 1.0}}
+{"term": "love", "context": {}}
+{"term": "ludwig", "context": {"der": 0.22232905, "der rohe": 0.31446634, "mies": 0.29490738, "mies van": 0.36375097, "mies van der": 0.43857395, "rohe": 0.26222252, "van": 0.28602741, "van der": 0.36375097, "van der rohe": 0.39643584}}
+{"term": "ludwig mies", "context": {"collection": 0.03062452, "der": 0.30730909, "der rohe": 0.41043153, "rohe": 0.35195889, "van": 0.37860195, "van der": 0.46559218, "van der rohe": 0.50217392}}
+{"term": "ludwig mies van", "context": {"collection": 0.15499852, "der": 0.50546662, "der rohe": 0.63608874, "rohe": 0.56202319}}
+{"term": "machine", "context": {"actes": 1.0}}
+{"term": "magazine", "context": {"bauhaus": 0.36816182, "bauhaus zeitschrift": 0.34077834, "design": 0.31043897, "gestaltung": 0.38068518, "gestaltung bauhaus": 0.44488442, "volume": 0.44488442, "zeitschrift": 0.33345038}}
+{"term": "mal", "context": {}}
+{"term": "man", "context": {}}
+{"term": "marcel", "context": {"duchamp": 1.0}}
+{"term": "marcel duchamp", "context": {}}
+{"term": "mari", "context": {}}
+{"term": "marion", "context": {}}
+{"term": "mary", "context": {"collection": 1.0}}
+{"term": "masaryk", "context": {}}
+{"term": "memorial", "context": {}}
+{"term": "mes", "context": {}}
+{"term": "mesto", "context": {"city": 1.0}}
+{"term": "michael", "context": {}}
+{"term": "michigan", "context": {"collection": 1.0}}
+{"term": "mies", "context": {"collection": 0.0087111, "der": 0.28468199, "der rohe": 0.38753844, "ludwig": 0.32921662, "rohe": 0.32921662, "van": 0.35579096, "van der": 0.4425568, "van der rohe": 0.47904419}}
+{"term": "mies van", "context": {"collection": 0.10349754, "der": 0.43731015, "der rohe": 0.56172464, "ludwig": 0.49117895, "rohe": 0.49117895}}
+{"term": "mies van der", "context": {"collection": 0.23724071, "ludwig": 0.68691952, "rohe": 0.68691952}}
+{"term": "modern", "context": {"architecture": 0.34627822, "czechoslovakia": 0.6633594, "moderne": 0.6633594}}
+{"term": "moderne", "context": {"modern": 1.0}}
+{"term": "mon", "context": {}}
+{"term": "money", "context": {"writes": 1.0}}
+{"term": "money writes", "context": {}}
+{"term": "moscow", "context": {}}
+{"term": "mots", "context": {"les": 1.0}}
+{"term": "msa", "context": {"architecture": 0.51863355, "architektura": 0.85499663}}
+{"term": "national", "context": {"bank": 0.96957955, "collection": 0.24477643}}
+{"term": "national bank", "context": {}}
+{"term": "nederlandsche", "context": {"cable": 0.37237688, "cable factory": 0.39823537, "dutch": 0.35124895, "dutch cable": 0.39823537, "dutch cable factory": 0.43157277, "factory": 0.35124895, "kabelfabriek": 0.33338554}}
+{"term": "nederlandsche kabelfabriek", "context": {"cable": 0.3956086, "cable factory": 0.42182282, "dutch": 0.37419003, "dutch cable": 0.42182282, "dutch cable factory": 0.45561882, "factory": 0.37419003}}
+{"term": "new", "context": {"art": 0.41135962, "card": 0.46044232, "collection": 0.07485368, "year": 0.50985427, "york": 0.59432455}}
+{"term": "new year", "context": {"card": 1.0}}
+{"term": "new york", "context": {}}
+{"term": "newly", "context": {}}
+{"term": "north", "context": {}}
+{"term": "novel", "context": {"les": 0.64949703, "roman": 0.76036413}}
+{"term": "oil", "context": {}}
+{"term": "old", "context": {}}
+{"term": "painter", "context": {}}
+{"term": "paper", "context": {}}
+{"term": "papers", "context": {"alfred": 0.28280022, "brenner": 0.28280022, "charles": 0.28280022, "danforth": 0.28280022, "daniel": 0.22916245, "hammond": 0.28280022, "harry": 0.28280022, "james": 0.28280022, "john": 0.26028636, "peter": 0.28280022, "richard": 0.28280022, "shaw": 0.28280022, "weese": 0.28280022}}
+{"term": "par", "context": {"les": 1.0}}
+{"term": "par les", "context": {}}
+{"term": "paris", "context": {"brewster": 0.70188378, "portrait": 0.71229148}}
+{"term": "pas", "context": {}}
+{"term": "paul", "context": {"collection": 1.0}}
+{"term": "pauvre", "context": {}}
+{"term": "peter", "context": {"papers": 1.0}}
+{"term": "photograph", "context": {"album": 0.9507278, "collection": 0.31002684}}
+{"term": "photograph album", "context": {}}
+{"term": "photograph collection", "context": {}}
+{"term": "photographs", "context": {"art": 1.0}}
+{"term": "photography", "context": {"advertising": 0.56640894, "fotografie": 0.59863329, "reklame": 0.56640894}}
+{"term": "pierre", "context": {"gueule": 0.64710286, "roman": 0.50506619, "temps": 0.57110948}}
+{"term": "piet", "context": {"zwart": 1.0}}
+{"term": "piet zwart", "context": {}}
+{"term": "plan", "context": {}}
+{"term": "plans", "context": {}}
+{"term": "play", "context": {"actes": 0.35134062, "acts": 0.42846075, "three": 0.39185826, "three acts": 0.42846075, "trois": 0.41505547, "trois actes": 0.42846075}}
+{"term": "poems", "context": {}}
+{"term": "portrait", "context": {"brewster": 0.51215389, "brewster paris": 0.64550142, "paris": 0.56659184}}
+{"term": "post", "context": {}}
+{"term": "postcards", "context": {}}
+{"term": "poup", "context": {"doll": 1.0}}
+{"term": "pour", "context": {}}
+{"term": "practical", "context": {"list": 0.53161522, "work": 0.53161522, "work list": 0.6593713}}
+{"term": "practical work", "context": {"list": 1.0}}
+{"term": "practical work list", "context": {}}
+{"term": "prague", "context": {}}
+{"term": "praze", "context": {}}
+{"term": "press", "context": {}}
+{"term": "pro", "context": {}}
+{"term": "progress", "context": {}}
+{"term": "project", "context": {"art": 0.45980629, "federal": 0.55159056, "federal art": 0.69593537}}
+{"term": "ralph", "context": {}}
+{"term": "ray", "context": {"collection": 0.29360323, "johnson": 0.95592737}}
+{"term": "ray johnson", "context": {"collection": 1.0}}
+{"term": "records", "context": {"architects": 0.47503413, "architectural": 0.47503413, "associates": 0.47503413, "chicago": 0.31204214, "illinois": 0.47503413}}
+{"term": "reklame", "context": {"advertising": 0.59054943, "fotografie": 0.57063621, "photography": 0.57063621}}
+{"term": "research", "context": {"collection": 1.0}}
+{"term": "research collection", "context": {}}
+{"term": "residence", "context": {}}
+{"term": "revue", "context": {}}
+{"term": "richard", "context": {"papers": 1.0}}
+{"term": "rohe", "context": {"der": 0.22232905, "ludwig": 0.26222252, "ludwig mies": 0.31446634, "ludwig mies van": 0.39643584, "mies": 0.29490738, "mies van": 0.36375097, "mies van der": 0.43857395, "van": 0.28602741, "van der": 0.36375097}}
+{"term": "roi", "context": {"actes": 0.56415843, "ubu": 0.82566656}}
+{"term": "roman", "context": {"les": 0.43384443, "novel": 0.58098717, "pierre": 0.47743522, "temps": 0.49627465}}
+{"term": "rozpravy", "context": {"aventina": 1.0}}
+{"term": "rozpravy aventina", "context": {}}
+{"term": "rrose", "context": {"lavy": 1.0}}
+{"term": "saint", "context": {}}
+{"term": "sample", "context": {}}
+{"term": "sbornik", "context": {}}
+{"term": "schlossman", "context": {}}
+{"term": "school", "context": {}}
+{"term": "science", "context": {}}
+{"term": "scrapbook", "context": {}}
+{"term": "sept", "context": {}}
+{"term": "series", "context": {}}
+{"term": "shaw", "context": {"papers": 1.0}}
+{"term": "smo", "context": {}}
+{"term": "snahy", "context": {"vytvarn": 1.0}}
+{"term": "socialism", "context": {}}
+{"term": "son", "context": {}}
+{"term": "soviet", "context": {}}
+{"term": "sovremennogo", "context": {}}
+{"term": "sssr", "context": {"ussr": 1.0}}
+{"term": "stavba", "context": {"construction": 1.0}}
+{"term": "stroitel", "context": {}}
+{"term": "sur", "context": {}}
+{"term": "surr", "context": {"alisme": 0.70710678, "aliste": 0.70710678}}
+{"term": "surr alisme", "context": {}}
+{"term": "surr aliste", "context": {}}
+{"term": "surrealism", "context": {"surrealismus": 1.0}}
+{"term": "surrealismus", "context": {"surrealism": 1.0}}
+{"term": "sutnar", "context": {"design": 0.47373251, "ladislav": 0.88066878}}
+{"term": "svet", "context": {}}
+{"term": "sveta", "context": {}}
+{"term": "taoist", "context": {"untitled": 1.0}}
+{"term": "taylor", "context": {"collection": 1.0}}
+{"term": "temps", "context": {"gueule": 0.62099876, "pierre": 0.57704504, "roman": 0.53045222}}
+{"term": "ten", "context": {}}
+{"term": "theater", "context": {}}
+{"term": "thomas", "context": {"collection": 1.0}}
+{"term": "three", "context": {"actes": 0.35617955, "acts": 0.49588467, "play": 0.42533812, "trois": 0.46506787, "trois actes": 0.47961848}}
+{"term": "three acts", "context": {"actes": 0.41788829, "play": 0.49088621, "trois": 0.53282158, "trois actes": 0.54817996}}
+{"term": "tigerman", "context": {}}
+{"term": "tour", "context": {}}
+{"term": "tower", "context": {"tribune": 1.0}}
+{"term": "tribune", "context": {"collection": 0.24477643, "tower": 0.96957955}}
+{"term": "tribune tower", "context": {}}
+{"term": "trois", "context": {"actes": 0.47015052, "play": 0.48430017, "three": 0.49994188, "three acts": 0.54265085}}
+{"term": "trois actes", "context": {"acts": 0.49309696, "play": 0.47813745, "three": 0.49309696, "three acts": 0.53394322}}
+{"term": "twentieth", "context": {"century": 0.95761781, "collection": 0.28804189}}
+{"term": "twentieth century", "context": {"collection": 1.0}}
+{"term": "ubu", "context": {"actes": 0.56415843, "roi": 0.82566656}}
+{"term": "ubu roi", "context": {"actes": 1.0}}
+{"term": "und", "context": {}}
+{"term": "une", "context": {}}
+{"term": "union", "context": {"exhibition": 1.0}}
+{"term": "untitled", "context": {"taoist": 1.0}}
+{"term": "untitled taoist", "context": {}}
+{"term": "ussr", "context": {"sssr": 1.0}}
+{"term": "van", "context": {"collection": 0.12995463, "der": 0.39525732, "der rohe": 0.4376221, "ludwig": 0.37003417, "ludwig mies": 0.4376221, "mies": 0.41231864, "rohe": 0.37003417}}
+{"term": "van der", "context": {"collection": 0.09889159, "ludwig": 0.46932003, "ludwig mies": 0.53672623, "mies": 0.5114908, "rohe": 0.46932003}}
+{"term": "van der rohe", "context": {"collection": 0.14681382, "ludwig": 0.53234554, "ludwig mies": 0.60250006, "mies": 0.57623572}}
+{"term": "vers", "context": {}}
+{"term": "visual", "context": {}}
+{"term": "volume", "context": {"bauhaus": 0.34622949, "bauhaus magazine": 0.41557876, "bauhaus zeitschrift": 0.38090413, "design": 0.28650882, "gestaltung": 0.35918629, "magazine": 0.46028215, "zeitschrift": 0.37332255}}
+{"term": "voor", "context": {}}
+{"term": "vytvarn", "context": {"snahy": 1.0}}
+{"term": "vytvarn snahy", "context": {}}
+{"term": "walker", "context": {}}
+{"term": "walter", "context": {"brewster": 0.95359296, "collection": 0.30109878}}
+{"term": "war", "context": {}}
+{"term": "weese", "context": {"papers": 1.0}}
+{"term": "weese papers", "context": {}}
+{"term": "william", "context": {"collection": 1.0}}
+{"term": "wilson", "context": {"collection": 1.0}}
+{"term": "wilson collection", "context": {}}
+{"term": "woman", "context": {"zena": 1.0}}
+{"term": "work", "context": {"cooperative": 0.6593713, "list": 0.53161522, "practical": 0.53161522}}
+{"term": "work list", "context": {"practical": 1.0}}
+{"term": "works", "context": {}}
+{"term": "world", "context": {"collection": 0.07475033, "columbian": 0.37207937, "columbian exposition": 0.44372929, "days": 0.44372929, "exposition": 0.35614497, "exposition collection": 0.44372929, "fair": 0.37207937}}
+{"term": "wright", "context": {"frank": 0.51337109, "frank lloyd": 0.64771432, "lloyd": 0.56295318}}
+{"term": "writes", "context": {"money": 1.0}}
+{"term": "year", "context": {"card": 0.76546973, "new": 0.6434719}}
+{"term": "years", "context": {}}
+{"term": "york", "context": {"new": 1.0}}
+{"term": "young", "context": {}}
+{"term": "zeitschrift", "context": {"bauhaus": 0.36063249, "bauhaus magazine": 0.38276128, "design": 0.21030234, "gestaltung": 0.372266, "gestaltung bauhaus": 0.39176577, "gestaltung bauhaus magazine": 0.42289906, "magazine": 0.30975701, "volume": 0.33519475}}
+{"term": "zena", "context": {"woman": 1.0}}
+{"term": "zwart", "context": {"piet": 1.0}}

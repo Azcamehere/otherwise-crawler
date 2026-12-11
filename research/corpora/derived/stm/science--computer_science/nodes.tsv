@@ -1,0 +1,3974 @@
+term	document_frequency	balanced_rate
+16b	2	0.18181818
+220s	2	0.18181818
+240s	2	0.18181818
+2nd	2	0.18181818
+3rd	2	0.18181818
+5mb	2	0.18181818
+abandon	2	0.18181818
+ability	6	0.54545455
+able	9	0.81818182
+about	9	0.81818182
+about two	2	0.18181818
+above	10	0.90909091
+absence	5	0.45454545
+abstract	11	1.00000000
+abstract model	2	0.18181818
+abstracted	2	0.18181818
+abstraction	3	0.27272727
+abstractions	2	0.18181818
+abstracts	3	0.27272727
+abstracts away	2	0.18181818
+abstracts away many	2	0.18181818
+accept	4	0.36363636
+acceptable	2	0.18181818
+accepted	3	0.27272727
+accepting	3	0.27272727
+access	6	0.54545455
+accessed	5	0.45454545
+accessing	2	0.18181818
+accommodate	2	0.18181818
+according	9	0.81818182
+accordingly	2	0.18181818
+account	7	0.63636364
+accounting	2	0.18181818
+accumulated	2	0.18181818
+accumulating	2	0.18181818
+accuracy	7	0.63636364
+accurate	7	0.63636364
+accurately	3	0.27272727
+achievable	2	0.18181818
+achieve	6	0.54545455
+achieved	6	0.54545455
+achieves	5	0.45454545
+achieves better	2	0.18181818
+achieving	3	0.27272727
+acknowledge	2	0.18181818
+acknowledgement	2	0.18181818
+acknowledgements	5	0.45454545
+acknowledgments	4	0.36363636
+acquired	2	0.18181818
+acquisition	2	0.18181818
+across	4	0.36363636
+across all	3	0.27272727
+act	2	0.18181818
+action	3	0.27272727
+actions	4	0.36363636
+activated	3	0.27272727
+active	5	0.45454545
+activities	2	0.18181818
+activity	2	0.18181818
+acts	3	0.27272727
+actual	7	0.63636364
+actually	6	0.54545455
+actually constitutes	2	0.18181818
+acyclic	2	0.18181818
+adapt	3	0.27272727
+adaptation	4	0.36363636
+adapted	3	0.27272727
+adaptive	6	0.54545455
+add	5	0.45454545
+added	7	0.63636364
+adding	5	0.45454545
+addition	9	0.81818182
+additional	7	0.63636364
+additional memory	2	0.18181818
+additionally	3	0.27272727
+address	7	0.63636364
+addresses	4	0.36363636
+adds	3	0.27272727
+adequate	3	0.27272727
+adequately	4	0.36363636
+adjust	3	0.27272727
+adjusted	3	0.27272727
+adjustment	2	0.18181818
+adopt	3	0.27272727
+advances	2	0.18181818
+advantage	8	0.72727273
+advantages	3	0.27272727
+adversarial	2	0.18181818
+adversely	2	0.18181818
+affect	7	0.63636364
+affected	6	0.54545455
+affecting	2	0.18181818
+affects	5	0.45454545
+aforementioned	5	0.45454545
+after	10	0.90909091
+afterwards	3	0.27272727
+again	6	0.54545455
+against	7	0.63636364
+aggregate	2	0.18181818
+aggregated	2	0.18181818
+aggregation	2	0.18181818
+agreement	2	0.18181818
+aim	4	0.36363636
+aimed	3	0.27272727
+aims	6	0.54545455
+algorithm	11	1.00000000
+algorithm achieves	2	0.18181818
+algorithm except	2	0.18181818
+algorithm performs	2	0.18181818
+algorithm proposed	2	0.18181818
+algorithm requires	2	0.18181818
+algorithm shown	2	0.18181818
+algorithmic	3	0.27272727
+algorithms	10	0.90909091
+algorithms based	2	0.18181818
+algorithms presented	2	0.18181818
+all	11	1.00000000
+all cases	2	0.18181818
+all data	2	0.18181818
+all executions	2	0.18181818
+all five	2	0.18181818
+all four	2	0.18181818
+all incoming	2	0.18181818
+all input	2	0.18181818
+all other	4	0.36363636
+all other nodes	2	0.18181818
+all pairs	2	0.18181818
+all parameters	2	0.18181818
+all ports	2	0.18181818
+all possible	6	0.54545455
+all possible states	2	0.18181818
+all possible values	2	0.18181818
+all processors	2	0.18181818
+all statements	2	0.18181818
+all ten	2	0.18181818
+all three	4	0.36363636
+all traces	3	0.27272727
+alleviates	2	0.18181818
+allocate	2	0.18181818
+allocated	3	0.27272727
+allow	8	0.72727273
+allowed	6	0.54545455
+allowing	5	0.45454545
+allows	7	0.63636364
+almost	7	0.63636364
+almost certainly	2	0.18181818
+alone	3	0.27272727
+along	7	0.63636364
+alongside	2	0.18181818
+already	9	0.81818182
+already fully	2	0.18181818
+alter	3	0.27272727
+altered	2	0.18181818
+alternating	2	0.18181818
+alternative	7	0.63636364
+alternatively	3	0.27272727
+although	9	0.81818182
+always	9	0.81818182
+always faster	2	0.18181818
+always true	2	0.18181818
+among	5	0.45454545
+among multiple	2	0.18181818
+amount	6	0.54545455
+amounts	3	0.27272727
+analogous	2	0.18181818
+analogously	2	0.18181818
+analogue	2	0.18181818
+analysed	3	0.27272727
+analyses	2	0.18181818
+analysis	11	1.00000000
+analysis framework	2	0.18181818
+analytical	3	0.27272727
+analytical model	3	0.27272727
+analyze	6	0.54545455
+analyzed	4	0.36363636
+analyzes	5	0.45454545
+analyzing	6	0.54545455
+another	10	0.90909091
+another interesting	2	0.18181818
+another point	2	0.18181818
+another possible	2	0.18181818
+another set	3	0.27272727
+answer	2	0.18181818
+answered	2	0.18181818
+any	11	1.00000000
+any arbitrary	2	0.18181818
+any function	2	0.18181818
+any given	4	0.36363636
+any kind	2	0.18181818
+any non	2	0.18181818
+any one	2	0.18181818
+any other	3	0.27272727
+any port	2	0.18181818
+any possible	2	0.18181818
+any significant	2	0.18181818
+any two	3	0.27272727
+apart	2	0.18181818
+api	2	0.18181818
+apparent	2	0.18181818
+appear	4	0.36363636
+appeared	2	0.18181818
+appears	6	0.54545455
+applicability	2	0.18181818
+applicable	3	0.27272727
+application	8	0.72727273
+application specific	2	0.18181818
+application traffic	2	0.18181818
+applications	10	0.90909091
+applied	8	0.72727273
+applies	4	0.36363636
+apply	9	0.81818182
+applying	6	0.54545455
+approach	11	1.00000000
+approach called	2	0.18181818
+approach employs	2	0.18181818
+approaches	8	0.72727273
+appropriate	9	0.81818182
+appropriately	2	0.18181818
+approx	2	0.18181818
+approximate	4	0.36363636
+approximated	3	0.27272727
+approximated using	2	0.18181818
+approximately	6	0.54545455
+approximation	5	0.45454545
+approximations	2	0.18181818
+arbitrarily	3	0.27272727
+arbitrarily large	2	0.18181818
+arbitrary	3	0.27272727
+arbitrary number	2	0.18181818
+architectural	4	0.36363636
+architecture	5	0.45454545
+architectures	5	0.45454545
+area	8	0.72727273
+areas	5	0.45454545
+argue	2	0.18181818
+argument	2	0.18181818
+arguments	4	0.36363636
+around	6	0.54545455
+arranged	2	0.18181818
+arrangement	2	0.18181818
+array	4	0.36363636
+arrays	2	0.18181818
+arrival	3	0.27272727
+arrive	2	0.18181818
+art	2	0.18181818
+article	3	0.27272727
+artificially	2	0.18181818
+ascending	3	0.27272727
+ascending order	3	0.27272727
+ascertain	2	0.18181818
+aspects	5	0.45454545
+assess	6	0.54545455
+assessed	2	0.18181818
+assesses	2	0.18181818
+assign	2	0.18181818
+assigned	5	0.45454545
+assigning	4	0.36363636
+assigns	2	0.18181818
+associated	7	0.63636364
+assume	10	0.90909091
+assumed	4	0.36363636
+assumes	4	0.36363636
+assuming	6	0.54545455
+assumption	10	0.90909091
+assumptions	4	0.36363636
+asymmetric	2	0.18181818
+asymptotic	2	0.18181818
+asymptotically	2	0.18181818
+asymptotically optimal	2	0.18181818
+asynchronous	2	0.18181818
+asynchronous locally	2	0.18181818
+asynchronous locally synchronous	2	0.18181818
+asynchronous state	2	0.18181818
+asynchronous state machine	2	0.18181818
+asynchronously	3	0.27272727
+attached	2	0.18181818
+attack	2	0.18181818
+attacks	2	0.18181818
+attained	3	0.27272727
+attempt	3	0.27272727
+attempting	2	0.18181818
+attempts	4	0.36363636
+attention	5	0.45454545
+attribute	4	0.36363636
+attribute decision	2	0.18181818
+attributes	4	0.36363636
+author	3	0.27272727
+authors	7	0.63636364
+automatic	4	0.36363636
+automatically	3	0.27272727
+auxiliary	3	0.27272727
+availability	3	0.27272727
+available	9	0.81818182
+available resources	2	0.18181818
+average	8	0.72727273
+average number	2	0.18181818
+average time	2	0.18181818
+average value	2	0.18181818
+avoid	8	0.72727273
+avoidance	2	0.18181818
+avoided	2	0.18181818
+avoiding	3	0.27272727
+avoids	2	0.18181818
+aware	5	0.45454545
+awareness	2	0.18181818
+away	4	0.36363636
+away many	2	0.18181818
+axes	2	0.18181818
+axis	7	0.63636364
+back	4	0.36363636
+background	3	0.27272727
+bad	4	0.36363636
+balance	4	0.36363636
+balance between	2	0.18181818
+balanced	2	0.18181818
+bandwidth	7	0.63636364
+bars	2	0.18181818
+base	6	0.54545455
+based	11	1.00000000
+based approach	3	0.27272727
+based approaches	2	0.18181818
+based approximation	2	0.18181818
+based communication	2	0.18181818
+based reasoning	2	0.18181818
+basic	7	0.63636364
+basis	5	0.45454545
+batch	2	0.18181818
+bauer	3	0.27272727
+became	2	0.18181818
+because	10	0.90909091
+become	4	0.36363636
+becomes	6	0.54545455
+becomes highly	2	0.18181818
+becomes highly challenging	2	0.18181818
+becoming	4	0.36363636
+before	8	0.72727273
+before any	2	0.18181818
+beforehand	2	0.18181818
+begin	2	0.18181818
+beginning	4	0.36363636
+begins	3	0.27272727
+behave	2	0.18181818
+behave like	2	0.18181818
+behaves	4	0.36363636
+behavior	5	0.45454545
+behaviour	3	0.27272727
+behind	3	0.27272727
+believe	5	0.45454545
+belong	5	0.45454545
+belonging	2	0.18181818
+belongs	2	0.18181818
+below	8	0.72727273
+benchmark	2	0.18181818
+beneficial	4	0.36363636
+benefit	5	0.45454545
+benefiting	2	0.18181818
+benefits	2	0.18181818
+besides	6	0.54545455
+best	9	0.81818182
+better	9	0.81818182
+better performance	4	0.36363636
+better results	2	0.18181818
+better understanding	3	0.27272727
+between	11	1.00000000
+between any	2	0.18181818
+between any two	2	0.18181818
+between different	5	0.45454545
+between different parts	2	0.18181818
+between hardware	2	0.18181818
+between input	2	0.18181818
+between two	7	0.63636364
+between two nodes	2	0.18181818
+beyer	2	0.18181818
+beyond	3	0.27272727
+bigger	4	0.36363636
+billions	2	0.18181818
+binary	4	0.36363636
+bit	6	0.54545455
+bits	3	0.27272727
+black	2	0.18181818
+block	5	0.45454545
+blocks	5	0.45454545
+bloom	2	0.18181818
+bloom filter	2	0.18181818
+blue	4	0.36363636
+body	3	0.27272727
+bold	2	0.18181818
+boolean	2	0.18181818
+both	11	1.00000000
+both algorithms	3	0.27272727
+both approaches	2	0.18181818
+both cases	3	0.27272727
+both modules	2	0.18181818
+both sequential	2	0.18181818
+both static	2	0.18181818
+bottleneck	2	0.18181818
+bottom	3	0.27272727
+bound	6	0.54545455
+bounded	5	0.45454545
+bounds	3	0.27272727
+box	3	0.27272727
+brain	2	0.18181818
+branch	2	0.18181818
+branches	2	0.18181818
+break	2	0.18181818
+breaking	2	0.18181818
+bridge	2	0.18181818
+brief	4	0.36363636
+briefly	5	0.45454545
+briefly describe	2	0.18181818
+brings	3	0.27272727
+broadcast	2	0.18181818
+broadcasts	2	0.18181818
+broke	2	0.18181818
+broken	2	0.18181818
+brought	2	0.18181818
+buffer	3	0.27272727
+buffers	3	0.27272727
+bug	2	0.18181818
+bugs	2	0.18181818
+build	5	0.45454545
+building	5	0.45454545
+building block	2	0.18181818
+building blocks	2	0.18181818
+builds	3	0.27272727
+built	7	0.63636364
+built using	2	0.18181818
+bus	3	0.27272727
+bytes	2	0.18181818
+cache	2	0.18181818
+caching	2	0.18181818
+calculate	7	0.63636364
+calculated	7	0.63636364
+calculates	3	0.27272727
+calculating	4	0.36363636
+calculation	4	0.36363636
+calculations	2	0.18181818
+calculator	2	0.18181818
+call	5	0.45454545
+called	10	0.90909091
+calls	3	0.27272727
+came	2	0.18181818
+cannot	10	0.90909091
+cannot determine	2	0.18181818
+capabilities	2	0.18181818
+capability	5	0.45454545
+capable	3	0.27272727
+capacity	5	0.45454545
+capture	4	0.36363636
+captured	4	0.36363636
+captures	4	0.36363636
+capturing	2	0.18181818
+care	3	0.27272727
+care about	2	0.18181818
+careful	2	0.18181818
+carefully	3	0.27272727
+carried	5	0.45454545
+carried out	5	0.45454545
+carry	3	0.27272727
+carrying	2	0.18181818
+case	11	1.00000000
+case analysis	2	0.18181818
+case studies	3	0.27272727
+case study	2	0.18181818
+cases	8	0.72727273
+cases however	2	0.18181818
+categories	7	0.63636364
+category	5	0.45454545
+cause	7	0.63636364
+cause problems	2	0.18181818
+caused	5	0.45454545
+causes	4	0.36363636
+causing	3	0.27272727
+cbr	2	0.18181818
+centers	2	0.18181818
+central	5	0.45454545
+central universities	2	0.18181818
+certain	11	1.00000000
+certain degree	2	0.18181818
+certain number	2	0.18181818
+certain threshold	2	0.18181818
+certainly	2	0.18181818
+chain	3	0.27272727
+chains	2	0.18181818
+challenge	5	0.45454545
+challenges	2	0.18181818
+challenging	4	0.36363636
+challenging problem	3	0.27272727
+change	9	0.81818182
+change over	2	0.18181818
+change over time	2	0.18181818
+changed	3	0.27272727
+changes	7	0.63636364
+changing	3	0.27272727
+channel	2	0.18181818
+channels	2	0.18181818
+character	2	0.18181818
+characteristic	5	0.45454545
+characteristics	8	0.72727273
+characterize	2	0.18181818
+charge	2	0.18181818
+check	4	0.36363636
+checked	3	0.27272727
+checker	2	0.18181818
+checking	5	0.45454545
+checking whether	2	0.18181818
+checks	4	0.36363636
+checksum	2	0.18181818
+chen	3	0.27272727
+chi	2	0.18181818
+china	3	0.27272727
+china nos	2	0.18181818
+chip	3	0.27272727
+chip global	2	0.18181818
+chip soc	2	0.18181818
+choice	3	0.27272727
+choices	2	0.18181818
+choose	7	0.63636364
+choosing	6	0.54545455
+chose	4	0.36363636
+chosen	7	0.63636364
+chosen because	2	0.18181818
+chunk	2	0.18181818
+chunks	2	0.18181818
+circuit	2	0.18181818
+circuits	2	0.18181818
+circumstances	2	0.18181818
+cisco	2	0.18181818
+claim	2	0.18181818
+claims	2	0.18181818
+clarity	3	0.27272727
+clarke	2	0.18181818
+class	7	0.63636364
+classes	6	0.54545455
+classic	3	0.27272727
+classification	3	0.27272727
+classified	4	0.36363636
+classified into	2	0.18181818
+classified into two	2	0.18181818
+classify	2	0.18181818
+classifying	2	0.18181818
+clear	5	0.45454545
+cleared	3	0.27272727
+clearly	8	0.72727273
+clique	2	0.18181818
+cliques	2	0.18181818
+clock	5	0.45454545
+clock cycle	2	0.18181818
+clock cycles	2	0.18181818
+clock sources	2	0.18181818
+clocks	3	0.27272727
+close	4	0.36363636
+closed	2	0.18181818
+closely	3	0.27272727
+closure	2	0.18181818
+cluster	2	0.18181818
+clustering	2	0.18181818
+clustering algorithm	2	0.18181818
+code	6	0.54545455
+coded	2	0.18181818
+codename	2	0.18181818
+codes	3	0.27272727
+coding	2	0.18181818
+coherence	2	0.18181818
+collect	2	0.18181818
+collected	4	0.36363636
+collection	4	0.36363636
+collectively	2	0.18181818
+collision	3	0.27272727
+collisions	2	0.18181818
+column	5	0.45454545
+column shows	2	0.18181818
+columns	5	0.45454545
+com	3	0.27272727
+combination	9	0.81818182
+combinations	3	0.27272727
+combine	6	0.54545455
+combined	7	0.63636364
+combined local	2	0.18181818
+combines	2	0.18181818
+combining	4	0.36363636
+come	3	0.27272727
+comes	5	0.45454545
+command	2	0.18181818
+command line	2	0.18181818
+commands	2	0.18181818
+comments	2	0.18181818
+commercial	2	0.18181818
+common	8	0.72727273
+commonly	3	0.27272727
+commonly used	3	0.27272727
+communicate	4	0.36363636
+communicated	2	0.18181818
+communicates	3	0.27272727
+communication	5	0.45454545
+communication network	2	0.18181818
+communications	2	0.18181818
+communities	2	0.18181818
+community	2	0.18181818
+community structure	2	0.18181818
+comparable	4	0.36363636
+comparative	3	0.27272727
+compare	9	0.81818182
+compared	10	0.90909091
+compares	2	0.18181818
+comparing	6	0.54545455
+comparison	10	0.90909091
+comparison between	4	0.36363636
+comparisons	2	0.18181818
+compete	2	0.18181818
+competitive	2	0.18181818
+compiled	2	0.18181818
+complete	9	0.81818182
+completely	8	0.72727273
+completes	4	0.36363636
+complex	7	0.63636364
+complex systems	2	0.18181818
+complexity	8	0.72727273
+complicated	5	0.45454545
+component	4	0.36363636
+components	6	0.54545455
+composed	6	0.54545455
+compound	2	0.18181818
+comprehensive	4	0.36363636
+comprise	3	0.27272727
+comprised	2	0.18181818
+comprises	2	0.18181818
+comprising	2	0.18181818
+compromise	2	0.18181818
+computation	7	0.63636364
+computation time	3	0.27272727
+computational	5	0.45454545
+computationally	3	0.27272727
+computations	4	0.36363636
+compute	6	0.54545455
+computed	7	0.63636364
+computer	6	0.54545455
+computers	3	0.27272727
+computes	5	0.45454545
+computing	9	0.81818182
+computing power	2	0.18181818
+concentrate	2	0.18181818
+concept	6	0.54545455
+concepts	5	0.45454545
+conceptual	2	0.18181818
+concern	4	0.36363636
+concerned	5	0.45454545
+concerning	4	0.36363636
+concerns	2	0.18181818
+conclude	6	0.54545455
+concludes	3	0.27272727
+conclusion	6	0.54545455
+conclusions	8	0.72727273
+concurrent	3	0.27272727
+concurrently	2	0.18181818
+condition	5	0.45454545
+conditional	2	0.18181818
+conditions	6	0.54545455
+conditions under	2	0.18181818
+conduct	4	0.36363636
+conduct experiments	2	0.18181818
+conducted	6	0.54545455
+confidence	3	0.27272727
+configurable	2	0.18181818
+configuration	6	0.54545455
+configurations	6	0.54545455
+configure	3	0.27272727
+confirm	3	0.27272727
+confirms	2	0.18181818
+conflicting	4	0.36363636
+confused	2	0.18181818
+congest	2	0.18181818
+congested	2	0.18181818
+congesting	2	0.18181818
+congestion	3	0.27272727
+congestion control	2	0.18181818
+congestion signals	2	0.18181818
+conjecture	2	0.18181818
+connect	2	0.18181818
+connected	6	0.54545455
+connected nodes	2	0.18181818
+connecting	5	0.45454545
+connection	6	0.54545455
+connections	4	0.36363636
+connectivity	3	0.27272727
+connects	2	0.18181818
+consecutive	7	0.63636364
+consequence	2	0.18181818
+consequently	5	0.45454545
+conservative	2	0.18181818
+consider	11	1.00000000
+consider both	3	0.27272727
+considerable	3	0.27272727
+considerably	2	0.18181818
+consideration	8	0.72727273
+considerations	4	0.36363636
+considered	10	0.90909091
+considering	10	0.90909091
+considers	7	0.63636364
+consist	3	0.27272727
+consistent	4	0.36363636
+consistently	3	0.27272727
+consistently outperforms	2	0.18181818
+consisting	7	0.63636364
+consists	10	0.90909091
+constant	9	0.81818182
+constant bit	2	0.18181818
+constant number	2	0.18181818
+constitute	2	0.18181818
+constitutes	3	0.27272727
+constrained	6	0.54545455
+constraint	7	0.63636364
+constraints	7	0.63636364
+construct	4	0.36363636
+constructed	2	0.18181818
+constructing	3	0.27272727
+construction	3	0.27272727
+constructions	2	0.18181818
+consume	3	0.27272727
+consumed	4	0.36363636
+consuming	3	0.27272727
+consumption	5	0.45454545
+contain	9	0.81818182
+contain all	3	0.27272727
+contain multiple	2	0.18181818
+contained	3	0.27272727
+containing	6	0.54545455
+containing various	2	0.18181818
+containment	2	0.18181818
+contains	8	0.72727273
+content	2	0.18181818
+contents	2	0.18181818
+context	7	0.63636364
+continuation	2	0.18181818
+continued	3	0.27272727
+continues	5	0.45454545
+continues until	2	0.18181818
+continuous	4	0.36363636
+continuously	3	0.27272727
+contrary	3	0.27272727
+contrast	4	0.36363636
+contributes	2	0.18181818
+contribution	3	0.27272727
+contributions	3	0.27272727
+control	9	0.81818182
+control flow	3	0.27272727
+controlled	3	0.27272727
+controller	2	0.18181818
+controls	2	0.18181818
+convenience	2	0.18181818
+convenient	2	0.18181818
+conventional	3	0.27272727
+converges	2	0.18181818
+conversely	3	0.27272727
+conversion	2	0.18181818
+convert	2	0.18181818
+cooperate	2	0.18181818
+coordination	2	0.18181818
+cope	2	0.18181818
+copies	4	0.36363636
+copy	3	0.27272727
+core	8	0.72727273
+core architecture	2	0.18181818
+core systems	2	0.18181818
+cores	3	0.27272727
+cores sharing	2	0.18181818
+correct	5	0.45454545
+correct operation	2	0.18181818
+correctly	7	0.63636364
+correctness	2	0.18181818
+correlated	2	0.18181818
+correlation	2	0.18181818
+correspond	4	0.36363636
+correspondence	2	0.18181818
+corresponding	10	0.90909091
+corresponds	5	0.45454545
+corrupted	2	0.18181818
+corruption	2	0.18181818
+cost	9	0.81818182
+cost effective	3	0.27272727
+cost function	2	0.18181818
+cost value	2	0.18181818
+costly	2	0.18181818
+costs	6	0.54545455
+council	3	0.27272727
+count	7	0.63636364
+counter	7	0.63636364
+counting	4	0.36363636
+counts	3	0.27272727
+coupled	3	0.27272727
+course	3	0.27272727
+cover	3	0.27272727
+coverage	3	0.27272727
+covered	3	0.27272727
+covering	3	0.27272727
+covers	4	0.36363636
+cpu	4	0.36363636
+cpu time	2	0.18181818
+create	8	0.72727273
+create all	2	0.18181818
+created	4	0.36363636
+creates	2	0.18181818
+creating	4	0.36363636
+criteria	4	0.36363636
+criterion	3	0.27272727
+critical	6	0.54545455
+critical difference	2	0.18181818
+cross	3	0.27272727
+crucial	3	0.27272727
+crucial point	2	0.18181818
+crucial role	2	0.18181818
+cumulative	3	0.27272727
+current	9	0.81818182
+current execution	2	0.18181818
+current state	3	0.27272727
+currently	7	0.63636364
+curve	3	0.27272727
+curves	3	0.27272727
+custom	2	0.18181818
+customer	2	0.18181818
+cut	2	0.18181818
+cycle	6	0.54545455
+cycles	4	0.36363636
+damage	2	0.18181818
+dashed	2	0.18181818
+data	10	0.90909091
+data analysis	2	0.18181818
+data centers	2	0.18181818
+data gathered	2	0.18181818
+data into	3	0.27272727
+data mining	2	0.18181818
+data one	2	0.18181818
+data set	3	0.27272727
+data sets	2	0.18181818
+data structure	3	0.27272727
+data structures	3	0.27272727
+data transferred	2	0.18181818
+data using	2	0.18181818
+data values	2	0.18181818
+data while	3	0.27272727
+database	2	0.18181818
+databases	2	0.18181818
+dataset	2	0.18181818
+datasets	2	0.18181818
+day	2	0.18181818
+deadlock	3	0.27272727
+deadlocks	3	0.27272727
+deal	7	0.63636364
+dealing	6	0.54545455
+deals	3	0.27272727
+debug	2	0.18181818
+decide	5	0.45454545
+decide whether	2	0.18181818
+decided	3	0.27272727
+deciding	4	0.36363636
+deciding whether	3	0.27272727
+decision	8	0.72727273
+decision making	2	0.18181818
+decisions	4	0.36363636
+decomposition	2	0.18181818
+decoupled	2	0.18181818
+decrease	5	0.45454545
+decreased	2	0.18181818
+decreases	7	0.63636364
+decreasing	4	0.36363636
+dedicated	4	0.36363636
+default	6	0.54545455
+defects	3	0.27272727
+define	9	0.81818182
+defined	11	1.00000000
+defines	4	0.36363636
+defining	4	0.36363636
+definition	7	0.63636364
+definitions	5	0.45454545
+degradation	3	0.27272727
+degrades	2	0.18181818
+degree	6	0.54545455
+degrees	2	0.18181818
+delay	7	0.63636364
+delay between	2	0.18181818
+delay function	2	0.18181818
+delayed	2	0.18181818
+delays	4	0.36363636
+delete	2	0.18181818
+deliver	2	0.18181818
+delivered	2	0.18181818
+delivery	3	0.27272727
+demand	5	0.45454545
+demanding	3	0.27272727
+demands	5	0.45454545
+demonstrate	5	0.45454545
+demonstrated	5	0.45454545
+demonstrates	4	0.36363636
+denote	6	0.54545455
+denoted	8	0.72727273
+denotes	6	0.54545455
+dense	3	0.27272727
+dense graphs	2	0.18181818
+density	2	0.18181818
+depend	7	0.63636364
+dependable	2	0.18181818
+dependence	2	0.18181818
+dependent	3	0.27272727
+depending	6	0.54545455
+depends	5	0.45454545
+depict	2	0.18181818
+depicted	7	0.63636364
+depicts	3	0.27272727
+deploy	2	0.18181818
+deployed	4	0.36363636
+deploying	2	0.18181818
+deployment	2	0.18181818
+depth	5	0.45454545
+depth first	2	0.18181818
+depth first search	2	0.18181818
+derive	3	0.27272727
+derived	4	0.36363636
+describe	7	0.63636364
+described	9	0.81818182
+described above	3	0.27272727
+described below	2	0.18181818
+describes	7	0.63636364
+describing	4	0.36363636
+description	7	0.63636364
+design	9	0.81818182
+designed	7	0.63636364
+designing	3	0.27272727
+desirable	3	0.27272727
+desired	5	0.45454545
+desired behavior	2	0.18181818
+despite	4	0.36363636
+destination	4	0.36363636
+destination node	2	0.18181818
+destinations	2	0.18181818
+detail	7	0.63636364
+detailed	8	0.72727273
+detailed description	2	0.18181818
+detailed explanation	2	0.18181818
+details	6	0.54545455
+detect	4	0.36363636
+detected	5	0.45454545
+detecting	4	0.36363636
+detection	5	0.45454545
+detects	5	0.45454545
+determine	8	0.72727273
+determine whether	4	0.36363636
+determined	6	0.54545455
+determines	4	0.36363636
+determining	4	0.36363636
+deterministic	3	0.27272727
+deterministic behavior	2	0.18181818
+develop	3	0.27272727
+developed	6	0.54545455
+developers	2	0.18181818
+developing	3	0.27272727
+development	5	0.45454545
+developments	2	0.18181818
+deviation	3	0.27272727
+device	4	0.36363636
+devices	4	0.36363636
+devoted	3	0.27272727
+diagnostic	2	0.18181818
+diagnostics	2	0.18181818
+diagonal	2	0.18181818
+diagram	3	0.27272727
+diagram shows	2	0.18181818
+differ	5	0.45454545
+difference	11	1.00000000
+difference between	9	0.81818182
+differences	6	0.54545455
+differences between	5	0.45454545
+different	11	1.00000000
+different algorithms	2	0.18181818
+different approach	3	0.27272727
+different frequencies	2	0.18181818
+different levels	2	0.18181818
+different network	2	0.18181818
+different nodes	2	0.18181818
+different parts	3	0.27272727
+different performance	2	0.18181818
+different real	2	0.18181818
+different settings	2	0.18181818
+different sizes	2	0.18181818
+different techniques	2	0.18181818
+different traces	2	0.18181818
+different types	2	0.18181818
+different ways	3	0.27272727
+differentiate	3	0.27272727
+differentiate between	2	0.18181818
+differently	2	0.18181818
+differing	2	0.18181818
+differs	4	0.36363636
+difficult	6	0.54545455
+digital	2	0.18181818
+dijkstra	2	0.18181818
+dimension	3	0.27272727
+dimensional	4	0.36363636
+direct	5	0.45454545
+directed	3	0.27272727
+directed graph	3	0.27272727
+direction	5	0.45454545
+directions	3	0.27272727
+directly	9	0.81818182
+directly related	2	0.18181818
+disabled	2	0.18181818
+disabling	2	0.18181818
+discard	2	0.18181818
+discover	2	0.18181818
+discovered	2	0.18181818
+discrete	3	0.27272727
+discretization	2	0.18181818
+discuss	8	0.72727273
+discussed	10	0.90909091
+discussed before	2	0.18181818
+discusses	4	0.36363636
+discussing	4	0.36363636
+discussion	7	0.63636364
+disk	2	0.18181818
+display	2	0.18181818
+displayed	2	0.18181818
+displaying	2	0.18181818
+displays	3	0.27272727
+distance	5	0.45454545
+distance between	3	0.27272727
+distances	2	0.18181818
+distinct	3	0.27272727
+distinction	4	0.36363636
+distinction between	2	0.18181818
+distinguish	6	0.54545455
+distinguish between	4	0.36363636
+distinguished	3	0.27272727
+distinguishes	3	0.27272727
+distinguishing	2	0.18181818
+distributed	9	0.81818182
+distributed among	2	0.18181818
+distributed random	2	0.18181818
+distributed systems	2	0.18181818
+distribution	7	0.63636364
+distributions	4	0.36363636
+diverse	3	0.27272727
+divide	2	0.18181818
+divided	7	0.63636364
+divided into	6	0.54545455
+divided into two	2	0.18181818
+dividing	2	0.18181818
+division	4	0.36363636
+dmax	2	0.18181818
+dmin	2	0.18181818
+doing	5	0.45454545
+domain	4	0.36363636
+domains	3	0.27272727
+dominant	3	0.27272727
+dominate	3	0.27272727
+dominated	4	0.36363636
+dominating	3	0.27272727
+done	9	0.81818182
+double	2	0.18181818
+down	6	0.54545455
+download	3	0.27272727
+downloaded	3	0.27272727
+dramatic	3	0.27272727
+dramatically	3	0.27272727
+drastically	2	0.18181818
+drawback	4	0.36363636
+drawbacks	2	0.18181818
+drawn	5	0.45454545
+drive	3	0.27272727
+driven	3	0.27272727
+drop	4	0.36363636
+drop more	2	0.18181818
+drop packets	2	0.18181818
+dropped	3	0.27272727
+dropped packets	3	0.27272727
+dropping	3	0.27272727
+drops	5	0.45454545
+dubious	2	0.18181818
+due	10	0.90909091
+duplicate	2	0.18181818
+duration	4	0.36363636
+durations	2	0.18181818
+during	11	1.00000000
+during normal	2	0.18181818
+during normal operation	2	0.18181818
+during regular	2	0.18181818
+during regular operation	2	0.18181818
+during system	2	0.18181818
+dynamic	8	0.72727273
+dynamically	6	0.54545455
+dynamics	2	0.18181818
+each	11	1.00000000
+each algorithm	2	0.18181818
+each chunk	2	0.18181818
+each core	2	0.18181818
+each data	2	0.18181818
+each edge	2	0.18181818
+each event	2	0.18181818
+each execution	2	0.18181818
+each experiment	2	0.18181818
+each individual	3	0.27272727
+each iteration	3	0.27272727
+each layer	2	0.18181818
+each level	3	0.27272727
+each memory	2	0.18181818
+each neuron	2	0.18181818
+each new	3	0.27272727
+each node	4	0.36363636
+each node keeps	2	0.18181818
+each other	6	0.54545455
+each point	2	0.18181818
+each possible	2	0.18181818
+each program	2	0.18181818
+each running	2	0.18181818
+each single	2	0.18181818
+each state	2	0.18181818
+each thread	2	0.18181818
+each time	2	0.18181818
+each update	2	0.18181818
+each user	2	0.18181818
+earlier	5	0.45454545
+early	6	0.54545455
+early work	2	0.18181818
+ease	2	0.18181818
+easier	5	0.45454545
+easily	7	0.63636364
+easily found	2	0.18181818
+easy	5	0.45454545
+eclipse	2	0.18181818
+economy	2	0.18181818
+edge	5	0.45454545
+edges	4	0.36363636
+effect	7	0.63636364
+effective	9	0.81818182
+effective way	2	0.18181818
+effectively	6	0.54545455
+effectiveness	4	0.36363636
+effects	7	0.63636364
+efficiency	8	0.72727273
+efficient	10	0.90909091
+efficient technique	2	0.18181818
+efficiently	6	0.54545455
+effort	3	0.27272727
+efforts	5	0.45454545
+eight	4	0.36363636
+either	10	0.90909091
+element	7	0.63636364
+elements	8	0.72727273
+eliminate	2	0.18181818
+embedded	2	0.18181818
+emerge	2	0.18181818
+emphasize	2	0.18181818
+empirical	4	0.36363636
+empirical study	3	0.27272727
+empirical validation	2	0.18181818
+empirically	4	0.36363636
+employ	4	0.36363636
+employed	7	0.63636364
+employs	4	0.36363636
+empty	2	0.18181818
+emulated	2	0.18181818
+enable	6	0.54545455
+enables	5	0.45454545
+enabling	2	0.18181818
+encoded	2	0.18181818
+encoding	2	0.18181818
+encompass	2	0.18181818
+encounter	2	0.18181818
+end	7	0.63636364
+end delay	2	0.18181818
+ended	2	0.18181818
+ending	2	0.18181818
+ends	3	0.27272727
+energy	2	0.18181818
+energy consumption	2	0.18181818
+enforce	2	0.18181818
+engine	3	0.27272727
+engineering	5	0.45454545
+enough	9	0.81818182
+ensemble	2	0.18181818
+ensure	5	0.45454545
+ensured	2	0.18181818
+ensures	3	0.27272727
+ensuring	2	0.18181818
+entail	2	0.18181818
+enter	4	0.36363636
+enterprise	3	0.27272727
+entire	5	0.45454545
+entirely	2	0.18181818
+entries	2	0.18181818
+entropy	3	0.27272727
+entry	4	0.36363636
+environment	6	0.54545455
+environments	3	0.27272727
+epsrc	4	0.36363636
+equal	10	0.90909091
+equality	2	0.18181818
+equally	4	0.36363636
+equals	6	0.54545455
+equation	2	0.18181818
+equations	2	0.18181818
+equivalent	5	0.45454545
+erroneous	3	0.27272727
+erroneously	2	0.18181818
+error	6	0.54545455
+error prone	2	0.18181818
+error rate	2	0.18181818
+errors	7	0.63636364
+especially	6	0.54545455
+essential	2	0.18181818
+essentially	4	0.36363636
+essentially represent	2	0.18181818
+establish	2	0.18181818
+established	8	0.72727273
+estimate	5	0.45454545
+estimated	5	0.45454545
+estimates	3	0.27272727
+estimating	3	0.27272727
+estimation	3	0.27272727
+etc	5	0.45454545
+euclidean	2	0.18181818
+evaluate	8	0.72727273
+evaluated	8	0.72727273
+evaluates	3	0.27272727
+evaluating	6	0.54545455
+evaluation	9	0.81818182
+evaluations	3	0.27272727
+even	10	0.90909091
+even further	2	0.18181818
+even lower	3	0.27272727
+even more	6	0.54545455
+even though	5	0.45454545
+even under	2	0.18181818
+evenly	2	0.18181818
+event	3	0.27272727
+events	3	0.27272727
+eventually	5	0.45454545
+ever	2	0.18181818
+every	8	0.72727273
+every other	2	0.18181818
+every possible	2	0.18181818
+every vertex	2	0.18181818
+evidence	3	0.27272727
+evident	3	0.27272727
+evolution	3	0.27272727
+exact	5	0.45454545
+exactly	6	0.54545455
+exactly once	2	0.18181818
+exactly one	4	0.36363636
+examine	2	0.18181818
+examined	3	0.27272727
+examining	2	0.18181818
+example	11	1.00000000
+example consider	2	0.18181818
+example illustrates	2	0.18181818
+example shown	2	0.18181818
+examples	7	0.63636364
+exceed	3	0.27272727
+exceeds	3	0.27272727
+except	6	0.54545455
+exception	4	0.36363636
+exceptions	2	0.18181818
+exclude	3	0.27272727
+excluded	2	0.18181818
+execute	5	0.45454545
+executed	4	0.36363636
+executes	3	0.27272727
+executing	5	0.45454545
+execution	6	0.54545455
+execution time	2	0.18181818
+executions	2	0.18181818
+exercise	2	0.18181818
+exhaustive	4	0.36363636
+exhibit	4	0.36363636
+exhibits	4	0.36363636
+exist	5	0.45454545
+existing	7	0.63636364
+existing algorithms	3	0.27272727
+existing approaches	3	0.27272727
+exists	5	0.45454545
+exit	2	0.18181818
+expect	3	0.27272727
+expected	7	0.63636364
+expected number	2	0.18181818
+expense	2	0.18181818
+expensive	5	0.45454545
+experience	3	0.27272727
+experiment	6	0.54545455
+experimental	8	0.72727273
+experimental comparison	2	0.18181818
+experimental results	4	0.36363636
+experimental setup	2	0.18181818
+experimentally	2	0.18181818
+experiments	10	0.90909091
+expired	2	0.18181818
+explain	2	0.18181818
+explained	5	0.45454545
+explaining	2	0.18181818
+explains	2	0.18181818
+explanation	3	0.27272727
+explanatory	2	0.18181818
+explicit	5	0.45454545
+explicitly	7	0.63636364
+exploit	3	0.27272727
+exploited	2	0.18181818
+exploiting	2	0.18181818
+exploits	3	0.27272727
+exploration	2	0.18181818
+explore	5	0.45454545
+explored	4	0.36363636
+explores	2	0.18181818
+exploring	3	0.27272727
+exploring different	2	0.18181818
+explosion	2	0.18181818
+exponential	2	0.18181818
+exponentially	2	0.18181818
+express	2	0.18181818
+expressed	5	0.45454545
+expressing	2	0.18181818
+expression	4	0.36363636
+extend	6	0.54545455
+extended	7	0.63636364
+extending	2	0.18181818
+extends	2	0.18181818
+extension	5	0.45454545
+extensive	6	0.54545455
+extensive experiments	2	0.18181818
+extensively	2	0.18181818
+extent	5	0.45454545
+external	5	0.45454545
+extra	5	0.45454545
+extracted	2	0.18181818
+extraction	3	0.27272727
+extreme	5	0.45454545
+extremely	5	0.45454545
+face	3	0.27272727
+facilitate	5	0.45454545
+facilitating	2	0.18181818
+facing	2	0.18181818
+fact	8	0.72727273
+fact even	2	0.18181818
+fact there	2	0.18181818
+factor	5	0.45454545
+factors	3	0.27272727
+fail	5	0.45454545
+failed	5	0.45454545
+failing	2	0.18181818
+fails	5	0.45454545
+failure	4	0.36363636
+failures	3	0.27272727
+fair	2	0.18181818
+fairly	4	0.36363636
+fairness	2	0.18181818
+fall	6	0.54545455
+falling	3	0.27272727
+falls	2	0.18181818
+false	5	0.45454545
+false positive	2	0.18181818
+false positive rate	2	0.18181818
+family	3	0.27272727
+fan	2	0.18181818
+far	5	0.45454545
+fashion	2	0.18181818
+fast	6	0.54545455
+faster	6	0.54545455
+fastest	2	0.18181818
+fault	3	0.27272727
+fault free	2	0.18181818
+fault tolerance	2	0.18181818
+fault tolerant	2	0.18181818
+faults	4	0.36363636
+faults nor	2	0.18181818
+faults within	2	0.18181818
+faulty	2	0.18181818
+feasibility	2	0.18181818
+feasible	3	0.27272727
+feature	5	0.45454545
+features	7	0.63636364
+feedback	2	0.18181818
+few	7	0.63636364
+fewer	5	0.45454545
+field	5	0.45454545
+fields	4	0.36363636
+fifo	2	0.18181818
+fifth	2	0.18181818
+fig	11	1.00000000
+figs	7	0.63636364
+figure	7	0.63636364
+figures	4	0.36363636
+file	4	0.36363636
+files	3	0.27272727
+fill	2	0.18181818
+filled	2	0.18181818
+filling	2	0.18181818
+filter	3	0.27272727
+filtered	2	0.18181818
+filtering	2	0.18181818
+filters	3	0.27272727
+final	7	0.63636364
+final case	2	0.18181818
+finally	10	0.90909091
+finally section	3	0.27272727
+financial	2	0.18181818
+find	7	0.63636364
+finding	8	0.72727273
+findings	4	0.36363636
+finds	4	0.36363636
+fine	2	0.18181818
+finished	2	0.18181818
+finite	7	0.63636364
+finite sequence	2	0.18181818
+finite set	3	0.27272727
+fire	2	0.18181818
+first	11	1.00000000
+first algorithm	2	0.18181818
+first calculate	2	0.18181818
+first category	2	0.18181818
+first consider	4	0.36363636
+first metric	2	0.18181818
+first one	4	0.36363636
+first part	3	0.27272727
+first search	2	0.18181818
+first search algorithm	2	0.18181818
+first second	2	0.18181818
+first step	2	0.18181818
+first three	2	0.18181818
+first two	3	0.27272727
+firstly	6	0.54545455
+fit	3	0.27272727
+five	8	0.72727273
+five different	3	0.27272727
+fix	4	0.36363636
+fixed	7	0.63636364
+flag	2	0.18181818
+flexibility	3	0.27272727
+flip	3	0.27272727
+flip flops	2	0.18181818
+flood	2	0.18181818
+flooding	2	0.18181818
+flops	2	0.18181818
+flow	7	0.63636364
+flow control	2	0.18181818
+flows	2	0.18181818
+fluctuations	2	0.18181818
+focus	9	0.81818182
+focused	4	0.36363636
+focuses	7	0.63636364
+focusing	3	0.27272727
+follow	4	0.36363636
+followed	6	0.54545455
+following	11	1.00000000
+following definitions	2	0.18181818
+following experiments	2	0.18181818
+following research	2	0.18181818
+following section	2	0.18181818
+following subsections	2	0.18181818
+following two	2	0.18181818
+follows	11	1.00000000
+forced	4	0.36363636
+forced into	2	0.18181818
+forces	2	0.18181818
+forcing	2	0.18181818
+forever	2	0.18181818
+form	8	0.72727273
+formal	4	0.36363636
+formal analysis	2	0.18181818
+formal framework	2	0.18181818
+formal model	2	0.18181818
+formalism	2	0.18181818
+formalization	2	0.18181818
+formalize	4	0.36363636
+formalized	3	0.27272727
+formally	2	0.18181818
+format	3	0.27272727
+formation	3	0.27272727
+formatted	2	0.18181818
+formed	4	0.36363636
+former	3	0.27272727
+forms	3	0.27272727
+formula	3	0.27272727
+formulation	3	0.27272727
+fortunately	2	0.18181818
+forward	4	0.36363636
+forwarded	3	0.27272727
+forwards	2	0.18181818
+found	10	0.90909091
+foundation	6	0.54545455
+foundations	2	0.18181818
+four	9	0.81818182
+four parameters	2	0.18181818
+fourth	4	0.36363636
+fourth column	2	0.18181818
+fpgas	2	0.18181818
+fraction	4	0.36363636
+frame	2	0.18181818
+framework	6	0.54545455
+free	7	0.63636364
+freedom	2	0.18181818
+frequencies	2	0.18181818
+frequency	5	0.45454545
+frequent	2	0.18181818
+frequently	3	0.27272727
+fresh	3	0.27272727
+ftp	2	0.18181818
+fulfill	2	0.18181818
+fulfills	2	0.18181818
+full	7	0.63636364
+fully	7	0.63636364
+function	9	0.81818182
+function denoted	2	0.18181818
+function used	2	0.18181818
+functional	5	0.45454545
+functionality	4	0.36363636
+functions	7	0.63636364
+fundamental	7	0.63636364
+fundamental research	2	0.18181818
+fundamental research funds	2	0.18181818
+funds	2	0.18181818
+further	11	1.00000000
+further investigation	2	0.18181818
+further reduce	3	0.27272727
+further reduced	2	0.18181818
+further research	3	0.27272727
+further transitions	2	0.18181818
+further work	2	0.18181818
+furthermore	7	0.63636364
+future	9	0.81818182
+future research	3	0.27272727
+future work	7	0.63636364
+gain	7	0.63636364
+gained	2	0.18181818
+gals	2	0.18181818
+gap	4	0.36363636
+gathered	4	0.36363636
+gave	2	0.18181818
+general	9	0.81818182
+general performance	2	0.18181818
+general purpose	2	0.18181818
+generality	3	0.27272727
+generalized	4	0.36363636
+generally	8	0.72727273
+generate	10	0.90909091
+generated	9	0.81818182
+generates	4	0.36363636
+generating	4	0.36363636
+generation	7	0.63636364
+generator	5	0.45454545
+generic	3	0.27272727
+get	8	0.72727273
+gets	3	0.27272727
+getting	4	0.36363636
+ghz	2	0.18181818
+gigabytes	2	0.18181818
+give	8	0.72727273
+given	11	1.00000000
+given below	2	0.18181818
+given flow	2	0.18181818
+given input	2	0.18181818
+given program	2	0.18181818
+given time	2	0.18181818
+given two	3	0.27272727
+gives	6	0.54545455
+giving	5	0.45454545
+glitch	2	0.18181818
+glitches	2	0.18181818
+global	5	0.45454545
+global variables	2	0.18181818
+globally	2	0.18181818
+globally asynchronous	2	0.18181818
+globally asynchronous locally	2	0.18181818
+goal	3	0.27272727
+goals	4	0.36363636
+goes	2	0.18181818
+going	4	0.36363636
+good	9	0.81818182
+government	2	0.18181818
+gradually	2	0.18181818
+grant	4	0.36363636
+grants	2	0.18181818
+granularity	3	0.27272727
+graph	6	0.54545455
+graphical	3	0.27272727
+graphical representation	2	0.18181818
+graphs	4	0.36363636
+gray	2	0.18181818
+great	2	0.18181818
+greater	6	0.54545455
+greatly	3	0.27272727
+greedy	2	0.18181818
+grid	2	0.18181818
+ground	2	0.18181818
+group	7	0.63636364
+grouped	2	0.18181818
+grouping	2	0.18181818
+groups	5	0.45454545
+grow	3	0.27272727
+grows	6	0.54545455
+growth	2	0.18181818
+guarantee	5	0.45454545
+guaranteed	4	0.36363636
+guarantees	3	0.27272727
+guess	2	0.18181818
+guide	2	0.18181818
+guideline	3	0.27272727
+half	6	0.54545455
+hand	8	0.72727273
+hand side	2	0.18181818
+handle	5	0.45454545
+handled	4	0.36363636
+handles	3	0.27272727
+handling	3	0.27272727
+handshake	2	0.18181818
+handshaking	2	0.18181818
+happen	6	0.54545455
+happens	5	0.45454545
+hard	6	0.54545455
+hard coded	2	0.18181818
+harder	2	0.18181818
+hardly	3	0.27272727
+hardware	5	0.45454545
+hash	2	0.18181818
+hash function	2	0.18181818
+hash table	2	0.18181818
+hash value	2	0.18181818
+hashing	3	0.27272727
+hashing algorithm	2	0.18181818
+having	6	0.54545455
+header	3	0.27272727
+heap	2	0.18181818
+heavily	5	0.45454545
+help	6	0.54545455
+helper	2	0.18181818
+helpful	2	0.18181818
+helps	5	0.45454545
+hence	6	0.54545455
+here	8	0.72727273
+heterogeneous	2	0.18181818
+heuristic	2	0.18181818
+heuristics	2	0.18181818
+hidden	4	0.36363636
+hide	2	0.18181818
+hierarchical	4	0.36363636
+hierarchically	2	0.18181818
+hierarchy	3	0.27272727
+high	11	1.00000000
+high degree	3	0.27272727
+high level	4	0.36363636
+high speed	2	0.18181818
+high throughput	2	0.18181818
+higher	7	0.63636364
+higher level	3	0.27272727
+higher number	2	0.18181818
+highest	4	0.36363636
+highlighted	2	0.18181818
+highlights	6	0.54545455
+highly	6	0.54545455
+highly challenging	2	0.18181818
+highly scalable	2	0.18181818
+hints	2	0.18181818
+history	2	0.18181818
+hoc	2	0.18181818
+hold	3	0.27272727
+holding	2	0.18181818
+holds	7	0.63636364
+hong	2	0.18181818
+hop	2	0.18181818
+hope	2	0.18181818
+hops	2	0.18181818
+horiz	2	0.18181818
+horizontal	2	0.18181818
+host	2	0.18181818
+hosts	2	0.18181818
+hot	2	0.18181818
+hours	3	0.27272727
+however	11	1.00000000
+however due	2	0.18181818
+however since	2	0.18181818
+however there	4	0.36363636
+html	2	0.18181818
+http	8	0.72727273
+http www	5	0.45454545
+huge	4	0.36363636
+human	4	0.36363636
+human brain	2	0.18181818
+hundreds	2	0.18181818
+hybrid	2	0.18181818
+hypothesis	2	0.18181818
+ict	2	0.18181818
+idea	4	0.36363636
+ideal	3	0.27272727
+ideally	2	0.18181818
+identical	4	0.36363636
+identically	2	0.18181818
+identification	3	0.27272727
+identified	5	0.45454545
+identifiers	2	0.18181818
+identifies	4	0.36363636
+identify	8	0.72727273
+identify whether	2	0.18181818
+identifying	3	0.27272727
+ids	2	0.18181818
+iff	3	0.27272727
+ignored	3	0.27272727
+ignores	2	0.18181818
+iii	3	0.27272727
+illustrate	7	0.63636364
+illustrated	5	0.45454545
+illustrates	7	0.63636364
+illustrating	2	0.18181818
+illustration	2	0.18181818
+immediately	3	0.27272727
+impact	7	0.63636364
+implement	8	0.72727273
+implementation	7	0.63636364
+implementations	3	0.27272727
+implemented	7	0.63636364
+implemented using	2	0.18181818
+implementing	7	0.63636364
+implements	5	0.45454545
+implications	3	0.27272727
+implicit	4	0.36363636
+implies	5	0.45454545
+implying	2	0.18181818
+importance	5	0.45454545
+important	11	1.00000000
+important observation	2	0.18181818
+imposed	2	0.18181818
+impossible	3	0.27272727
+imprecision	2	0.18181818
+improve	8	0.72727273
+improved	2	0.18181818
+improvement	5	0.45454545
+improvements	2	0.18181818
+improves	6	0.54545455
+improving	5	0.45454545
+incentives	2	0.18181818
+include	9	0.81818182
+include all	2	0.18181818
+include only	2	0.18181818
+include two	2	0.18181818
+included	6	0.54545455
+includes	6	0.54545455
+includes all	2	0.18181818
+includes both	2	0.18181818
+including	8	0.72727273
+including both	2	0.18181818
+including memory	2	0.18181818
+inclusion	3	0.27272727
+incoming	7	0.63636364
+inconclusive	2	0.18181818
+incorporate	3	0.27272727
+incorporated	2	0.18181818
+incorporates	3	0.27272727
+incorporating	2	0.18181818
+incorrect	2	0.18181818
+increase	11	1.00000000
+increased	5	0.45454545
+increases	10	0.90909091
+increasing	10	0.90909091
+increasing order	2	0.18181818
+increasingly	3	0.27272727
+incremental	2	0.18181818
+incur	2	0.18181818
+incurred	2	0.18181818
+indeed	4	0.36363636
+independent	6	0.54545455
+independently	5	0.45454545
+index	4	0.36363636
+indicate	7	0.63636364
+indicated	4	0.36363636
+indicates	7	0.63636364
+indicating	3	0.27272727
+indication	2	0.18181818
+indicator	2	0.18181818
+indicators	2	0.18181818
+indices	2	0.18181818
+individual	6	0.54545455
+individual nodes	2	0.18181818
+individual parameters	2	0.18181818
+individually	2	0.18181818
+induce	3	0.27272727
+induced	4	0.36363636
+inducing	3	0.27272727
+induction	2	0.18181818
+inductively	2	0.18181818
+industrial	2	0.18181818
+ineffective	2	0.18181818
+inexact	2	0.18181818
+infeasible	2	0.18181818
+infer	3	0.27272727
+infinite	4	0.36363636
+infinite number	2	0.18181818
+influence	7	0.63636364
+influenced	4	0.36363636
+influences	3	0.27272727
+informally	2	0.18181818
+information	11	1.00000000
+information about	4	0.36363636
+information entropy	2	0.18181818
+information provided	2	0.18181818
+informative	2	0.18181818
+informs	2	0.18181818
+infrastructure	4	0.36363636
+inherent	4	0.36363636
+inherently	4	0.36363636
+inhibit	2	0.18181818
+init	2	0.18181818
+initial	8	0.72727273
+initial configuration	3	0.27272727
+initial state	3	0.27272727
+initial value	2	0.18181818
+initialization	5	0.45454545
+initialized	2	0.18181818
+initializing	2	0.18181818
+initially	5	0.45454545
+initiated	2	0.18181818
+injection	2	0.18181818
+innovation	3	0.27272727
+input	8	0.72727273
+inputs	5	0.45454545
+insert	3	0.27272727
+inserted	5	0.45454545
+inserted into	2	0.18181818
+inserting	2	0.18181818
+insertion	2	0.18181818
+inserts	2	0.18181818
+inside	2	0.18181818
+insight	3	0.27272727
+insights	2	0.18181818
+inspecting	2	0.18181818
+inspection	2	0.18181818
+inspired	2	0.18181818
+instance	5	0.45454545
+instances	4	0.36363636
+instantiation	2	0.18181818
+instead	10	0.90909091
+instruction	2	0.18181818
+instructions	4	0.36363636
+insufficient	2	0.18181818
+int	2	0.18181818
+integer	5	0.45454545
+integers	2	0.18181818
+integrate	2	0.18181818
+integrated	4	0.36363636
+integrated into	2	0.18181818
+integration	4	0.36363636
+intel	3	0.27272727
+intel xeon	2	0.18181818
+intelligence	2	0.18181818
+intelligent	2	0.18181818
+intended	3	0.27272727
+intensive	6	0.54545455
+intention	3	0.27272727
+inter	3	0.27272727
+interact	2	0.18181818
+interaction	5	0.45454545
+interaction between	3	0.27272727
+interactions	3	0.27272727
+interactions between	2	0.18181818
+interactive	2	0.18181818
+interacts	3	0.27272727
+interconnected	3	0.27272727
+interconnected via	2	0.18181818
+interest	8	0.72727273
+interested	5	0.45454545
+interesting	8	0.72727273
+interesting finding	2	0.18181818
+interestingly	2	0.18181818
+interface	5	0.45454545
+interference	2	0.18181818
+intermediate	2	0.18181818
+internal	6	0.54545455
+internet	3	0.27272727
+interplay	2	0.18181818
+interplay between	2	0.18181818
+interpret	2	0.18181818
+interpreted	4	0.36363636
+intersection	2	0.18181818
+interval	6	0.54545455
+intervals	2	0.18181818
+into	11	1.00000000
+into account	4	0.36363636
+into consideration	5	0.45454545
+into four	2	0.18181818
+into high	2	0.18181818
+into memory	2	0.18181818
+into smaller	3	0.27272727
+into three	3	0.27272727
+into two	8	0.72727273
+into two categories	2	0.18181818
+intra	2	0.18181818
+intricate	3	0.27272727
+introduce	8	0.72727273
+introduce several	2	0.18181818
+introduced	10	0.90909091
+introduces	5	0.45454545
+introducing	4	0.36363636
+introduction	11	1.00000000
+intuition	3	0.27272727
+intuition about	2	0.18181818
+intuitive	2	0.18181818
+intuitively	4	0.36363636
+invalid	2	0.18181818
+inverse	2	0.18181818
+investigate	5	0.45454545
+investigated	6	0.54545455
+investigates	2	0.18181818
+investigation	4	0.36363636
+invoked	2	0.18181818
+invoking	2	0.18181818
+involve	2	0.18181818
+involved	3	0.27272727
+involves	3	0.27272727
+involving	2	0.18181818
+isolate	2	0.18181818
+isolated	4	0.36363636
+isolation	4	0.36363636
+issue	7	0.63636364
+issue using	2	0.18181818
+issues	6	0.54545455
+iteration	4	0.36363636
+iterations	3	0.27272727
+iteratively	2	0.18181818
+itself	5	0.45454545
+java	4	0.36363636
+java virtual	2	0.18181818
+java virtual machine	2	0.18181818
+job	2	0.18181818
+just	7	0.63636364
+jvm	2	0.18181818
+keep	8	0.72727273
+keeping	4	0.36363636
+keeps	4	0.36363636
+kept	4	0.36363636
+key	4	0.36363636
+kind	7	0.63636364
+kinds	7	0.63636364
+know	7	0.63636364
+know whether	2	0.18181818
+knowledge	8	0.72727273
+knowledge about	2	0.18181818
+known	11	1.00000000
+label	5	0.45454545
+labeled	2	0.18181818
+labels	4	0.36363636
+lack	4	0.36363636
+language	4	0.36363636
+languages	2	0.18181818
+large	10	0.90909091
+large data	2	0.18181818
+large enough	3	0.27272727
+large number	5	0.45454545
+large scale	5	0.45454545
+larger	11	1.00000000
+larger system	2	0.18181818
+largest	6	0.54545455
+last	9	0.81818182
+lasts	3	0.27272727
+latency	4	0.36363636
+later	8	0.72727273
+latest	2	0.18181818
+latter	5	0.45454545
+launched	3	0.27272727
+launching	2	0.18181818
+layer	4	0.36363636
+layered	2	0.18181818
+layers	2	0.18181818
+lead	8	0.72727273
+leading	5	0.45454545
+leads	7	0.63636364
+learn	2	0.18181818
+learned	4	0.36363636
+learning	3	0.27272727
+learning techniques	2	0.18181818
+least	11	1.00000000
+least one	5	0.45454545
+least two	3	0.27272727
+leave	2	0.18181818
+leaves	3	0.27272727
+leaving	3	0.27272727
+led	2	0.18181818
+left	5	0.45454545
+left hand	2	0.18181818
+legal	2	0.18181818
+lemma	2	0.18181818
+length	6	0.54545455
+less	10	0.90909091
+lessons	2	0.18181818
+lessons learned	2	0.18181818
+let	8	0.72727273
+level	8	0.72727273
+level fault	2	0.18181818
+level fault tolerance	2	0.18181818
+level model	2	0.18181818
+levels	8	0.72727273
+leverage	2	0.18181818
+library	2	0.18181818
+lie	3	0.27272727
+lies	2	0.18181818
+life	4	0.36363636
+light	2	0.18181818
+like	10	0.90909091
+likelihood	4	0.36363636
+likely	7	0.63636364
+limit	8	0.72727273
+limitation	2	0.18181818
+limitations	3	0.27272727
+limited	8	0.72727273
+limiting	3	0.27272727
+limits	3	0.27272727
+line	8	0.72727273
+linear	6	0.54545455
+linearly	4	0.36363636
+lines	6	0.54545455
+link	5	0.45454545
+link between	2	0.18181818
+links	7	0.63636364
+links along	2	0.18181818
+links use	2	0.18181818
+linux	2	0.18181818
+list	7	0.63636364
+listed	3	0.27272727
+lists	3	0.27272727
+literature	3	0.27272727
+little	8	0.72727273
+little attention	2	0.18181818
+liu	2	0.18181818
+live	4	0.36363636
+load	4	0.36363636
+loaded	2	0.18181818
+loading	2	0.18181818
+loc	2	0.18181818
+local	7	0.63636364
+local memories	2	0.18181818
+local memory	2	0.18181818
+locality	2	0.18181818
+locally	4	0.36363636
+locally synchronous	2	0.18181818
+locally synchronous gals	2	0.18181818
+locate	3	0.27272727
+located	4	0.36363636
+locating	2	0.18181818
+location	4	0.36363636
+locations	3	0.27272727
+locked	2	0.18181818
+locked loops	2	0.18181818
+locks	2	0.18181818
+log	4	0.36363636
+log files	2	0.18181818
+logic	4	0.36363636
+logical	3	0.27272727
+logically	2	0.18181818
+loglogn	2	0.18181818
+long	7	0.63636364
+long time	3	0.27272727
+longer	4	0.36363636
+longest	3	0.27272727
+look	8	0.72727273
+look into	3	0.27272727
+looked	2	0.18181818
+looking	3	0.27272727
+looks	3	0.27272727
+lookup	2	0.18181818
+loop	5	0.45454545
+loops	4	0.36363636
+losing	3	0.27272727
+loss	7	0.63636364
+lot	2	0.18181818
+low	8	0.72727273
+low level	4	0.36363636
+low medium	2	0.18181818
+low number	2	0.18181818
+low values	2	0.18181818
+lower	10	0.90909091
+lower bound	4	0.36363636
+lowered	3	0.27272727
+lowest	5	0.45454545
+lowest cost	2	0.18181818
+machine	9	0.81818182
+machine given	2	0.18181818
+machine including	2	0.18181818
+machine learning	2	0.18181818
+machines	7	0.63636364
+made	8	0.72727273
+magnitude	2	0.18181818
+magnitude faster	2	0.18181818
+main	9	0.81818182
+main data	2	0.18181818
+main difference	2	0.18181818
+main drawback	2	0.18181818
+main loop	2	0.18181818
+main reason	2	0.18181818
+mainly	6	0.54545455
+mainly due	2	0.18181818
+maintain	7	0.63636364
+maintain high	2	0.18181818
+maintaining	2	0.18181818
+maintains	4	0.36363636
+major	8	0.72727273
+majority	5	0.45454545
+make	9	0.81818182
+make use	2	0.18181818
+makes	7	0.63636364
+makes use	2	0.18181818
+making	8	0.72727273
+manage	4	0.36363636
+manageable	2	0.18181818
+managed	3	0.27272727
+management	6	0.54545455
+management approach	2	0.18181818
+management techniques	2	0.18181818
+manages	2	0.18181818
+manipulating	2	0.18181818
+manner	5	0.45454545
+manually	2	0.18181818
+manufacturing	2	0.18181818
+many	11	1.00000000
+many cases	2	0.18181818
+many consecutive	2	0.18181818
+many different	3	0.27272727
+many existing	2	0.18181818
+many interesting	2	0.18181818
+many ways	2	0.18181818
+map	4	0.36363636
+mapped	4	0.36363636
+mapping	4	0.36363636
+maps	4	0.36363636
+marginally	2	0.18181818
+mark	2	0.18181818
+mask	2	0.18181818
+massive	2	0.18181818
+massively	2	0.18181818
+match	6	0.54545455
+matching	4	0.36363636
+mathematical	4	0.36363636
+matrix	4	0.36363636
+matter	5	0.45454545
+max	3	0.27272727
+maximal	3	0.27272727
+maximise	2	0.18181818
+maximize	2	0.18181818
+maximum	10	0.90909091
+maximum delay	3	0.27272727
+maximum number	2	0.18181818
+maximum value	2	0.18181818
+maybe	2	0.18181818
+mean	5	0.45454545
+mean time	2	0.18181818
+meaning	3	0.27272727
+meaningful	3	0.27272727
+meaningless	2	0.18181818
+means	9	0.81818182
+meant	2	0.18181818
+measure	8	0.72727273
+measured	6	0.54545455
+measurement	5	0.45454545
+measurements	3	0.27272727
+measures	6	0.54545455
+measuring	3	0.27272727
+mechanism	9	0.81818182
+mechanism implemented	2	0.18181818
+mechanisms	8	0.72727273
+medium	3	0.27272727
+medium high	2	0.18181818
+meet	3	0.27272727
+meets	3	0.27272727
+members	2	0.18181818
+memories	2	0.18181818
+memory	9	0.81818182
+memory references	2	0.18181818
+memory requirements	2	0.18181818
+memory size	3	0.27272727
+memory subsystem	2	0.18181818
+mention	3	0.27272727
+mentioned	6	0.54545455
+mentioned earlier	2	0.18181818
+merely	3	0.27272727
+message	4	0.36363636
+message delays	2	0.18181818
+messages	2	0.18181818
+met	3	0.27272727
+method	7	0.63636364
+method called	2	0.18181818
+methodology	2	0.18181818
+methods	7	0.63636364
+metric	5	0.45454545
+metrics	8	0.72727273
+middle	4	0.36363636
+migrate	2	0.18181818
+million	3	0.27272727
+min	3	0.27272727
+minimal	5	0.45454545
+minimise	2	0.18181818
+minimize	4	0.36363636
+minimum	9	0.81818182
+minimum delay	2	0.18181818
+minimum number	3	0.27272727
+minimum value	2	0.18181818
+mining	2	0.18181818
+ministry	2	0.18181818
+minor	3	0.27272727
+minutes	4	0.36363636
+missed	2	0.18181818
+missing	5	0.45454545
+mitigate	2	0.18181818
+mixed	3	0.27272727
+mode	3	0.27272727
+model	10	0.90909091
+model incorporates	2	0.18181818
+model under	2	0.18181818
+model using	2	0.18181818
+modeled	2	0.18181818
+modeling	2	0.18181818
+modelled	2	0.18181818
+modelling	2	0.18181818
+models	9	0.81818182
+modern	2	0.18181818
+modes	2	0.18181818
+modifications	3	0.27272727
+modified	6	0.54545455
+modified version	2	0.18181818
+modifies	2	0.18181818
+modify	3	0.27272727
+module	3	0.27272727
+modules	3	0.27272727
+modulo	2	0.18181818
+monitor	4	0.36363636
+monitored	3	0.27272727
+monitoring	6	0.54545455
+monitoring tools	2	0.18181818
+monitors	4	0.36363636
+monotonically	3	0.27272727
+more	11	1.00000000
+more abstract	2	0.18181818
+more accurate	3	0.27272727
+more complex	5	0.45454545
+more complicated	4	0.36363636
+more consistent	2	0.18181818
+more detail	5	0.45454545
+more detailed	4	0.36363636
+more effective	2	0.18181818
+more efficient	3	0.27272727
+more general	2	0.18181818
+more important	5	0.45454545
+more interestingly	2	0.18181818
+more packets	2	0.18181818
+more precise	2	0.18181818
+more precise analysis	2	0.18181818
+more precisely	3	0.27272727
+more realistic	2	0.18181818
+more recently	3	0.27272727
+more resources	2	0.18181818
+more sensitive	2	0.18181818
+more sophisticated	2	0.18181818
+more specifically	4	0.36363636
+moreover	7	0.63636364
+moreover there	2	0.18181818
+most	11	1.00000000
+most common	3	0.27272727
+most commonly	2	0.18181818
+most existing	2	0.18181818
+most extreme	2	0.18181818
+most important	3	0.27272727
+most program	2	0.18181818
+most recent	2	0.18181818
+most similar	2	0.18181818
+mostly	2	0.18181818
+motivate	3	0.27272727
+motivated	3	0.27272727
+motivates	3	0.27272727
+motivation	4	0.36363636
+move	4	0.36363636
+moved	2	0.18181818
+moves	2	0.18181818
+much	10	0.90909091
+much faster	2	0.18181818
+much larger	4	0.36363636
+much less	2	0.18181818
+much longer	2	0.18181818
+much lower	4	0.36363636
+much more	4	0.36363636
+much smaller	2	0.18181818
+muller	2	0.18181818
+multi	8	0.72727273
+multi core	2	0.18181818
+multi layer	2	0.18181818
+multi level	2	0.18181818
+multicast	2	0.18181818
+multilayer	2	0.18181818
+multilayer perceptron	2	0.18181818
+multiple	9	0.81818182
+multiple data	2	0.18181818
+multiplication	2	0.18181818
+multiprocessor	2	0.18181818
+multiprocessors	2	0.18181818
+must	7	0.63636364
+mutual	2	0.18181818
+name	6	0.54545455
+named	2	0.18181818
+namely	5	0.45454545
+names	3	0.27272727
+national	3	0.27272727
+national natural	2	0.18181818
+national natural science	2	0.18181818
+natural	5	0.45454545
+natural science	2	0.18181818
+natural science foundation	2	0.18181818
+naturally	5	0.45454545
+nature	6	0.54545455
+nearest	2	0.18181818
+necessarily	4	0.36363636
+necessary	7	0.63636364
+necessity	2	0.18181818
+need	9	0.81818182
+needed	6	0.54545455
+needs	6	0.54545455
+negative	3	0.27272727
+negligible	3	0.27272727
+neighborhood	2	0.18181818
+neighbour	2	0.18181818
+neighbouring	2	0.18181818
+neighbours	3	0.27272727
+neither	5	0.45454545
+nested	2	0.18181818
+network	9	0.81818182
+network congestion	2	0.18181818
+network load	2	0.18181818
+network nodes	2	0.18181818
+network performance	2	0.18181818
+network size	3	0.27272727
+network topologies	3	0.27272727
+network topology	4	0.36363636
+networks	6	0.54545455
+neural	2	0.18181818
+neural networks	2	0.18181818
+neuron	2	0.18181818
+neurons	2	0.18181818
+never	5	0.45454545
+nevertheless	5	0.45454545
+new	10	0.90909091
+new connection	2	0.18181818
+new data	2	0.18181818
+new one	3	0.27272727
+new state	2	0.18181818
+newly	3	0.27272727
+newton	2	0.18181818
+next	9	0.81818182
+next section	5	0.45454545
+next state	3	0.27272727
+next subsection	2	0.18181818
+nine	2	0.18181818
+node	6	0.54545455
+node connectivity	2	0.18181818
+node keeps	2	0.18181818
+node represents	2	0.18181818
+nodes	8	0.72727273
+nodes cannot	2	0.18181818
+nodes during	2	0.18181818
+nodes enter	2	0.18181818
+non	11	1.00000000
+non deterministic	2	0.18181818
+non empty	2	0.18181818
+non trivial	2	0.18181818
+none	6	0.54545455
+nor	5	0.45454545
+normal	5	0.45454545
+normal operation	2	0.18181818
+normalised	2	0.18181818
+normally	4	0.36363636
+nos	3	0.27272727
+notation	3	0.27272727
+note	10	0.90909091
+noted	3	0.27272727
+nothing	2	0.18181818
+notice	3	0.27272727
+noting	3	0.27272727
+notion	3	0.27272727
+notions	2	0.18181818
+novel	5	0.45454545
+novel metric	2	0.18181818
+now	6	0.54545455
+now discuss	2	0.18181818
+nowadays	2	0.18181818
+nsf	2	0.18181818
+null	2	0.18181818
+number	11	1.00000000
+number only	2	0.18181818
+numbered	2	0.18181818
+numbers	6	0.54545455
+object	4	0.36363636
+objective	3	0.27272727
+objectives	3	0.27272727
+objects	3	0.27272727
+oblivious	3	0.27272727
+observation	4	0.36363636
+observations	5	0.45454545
+observe	7	0.63636364
+observed	9	0.81818182
+observes	3	0.27272727
+obtain	8	0.72727273
+obtained	7	0.63636364
+obvious	6	0.54545455
+obviously	4	0.36363636
+occupied	2	0.18181818
+occur	7	0.63636364
+occurred	2	0.18181818
+occurrence	2	0.18181818
+occurring	3	0.27272727
+occurs	6	0.54545455
+off	7	0.63636364
+off between	4	0.36363636
+off chip	2	0.18181818
+offer	2	0.18181818
+offers	4	0.36363636
+offloading	2	0.18181818
+offs	2	0.18181818
+offs between	2	0.18181818
+often	8	0.72727273
+omit	2	0.18181818
+omitted	2	0.18181818
+omitting	2	0.18181818
+once	9	0.81818182
+once again	2	0.18181818
+one	11	1.00000000
+one another	2	0.18181818
+one considers	2	0.18181818
+one copy	2	0.18181818
+one core	3	0.27272727
+one denoted	2	0.18181818
+one example	2	0.18181818
+one hand	3	0.27272727
+one iteration	2	0.18181818
+one neuron	2	0.18181818
+one node	2	0.18181818
+one parameter	2	0.18181818
+one possible	3	0.27272727
+one row	2	0.18181818
+one state	2	0.18181818
+one third	2	0.18181818
+one way	2	0.18181818
+ones	7	0.63636364
+online	2	0.18181818
+only	11	1.00000000
+only consider	2	0.18181818
+only delay	2	0.18181818
+only detect	2	0.18181818
+only marginally	2	0.18181818
+only needs	2	0.18181818
+only one	6	0.54545455
+only possible	2	0.18181818
+only some	3	0.27272727
+only three	2	0.18181818
+onto	3	0.27272727
+open	4	0.36363636
+open questions	2	0.18181818
+open source	2	0.18181818
+operate	3	0.27272727
+operates	3	0.27272727
+operating	3	0.27272727
+operating characteristic	2	0.18181818
+operation	6	0.54545455
+operational	2	0.18181818
+operations	4	0.36363636
+operator	4	0.36363636
+opportunities	2	0.18181818
+opposed	3	0.27272727
+opposite	3	0.27272727
+optimal	6	0.54545455
+optimal solution	2	0.18181818
+optimisation	2	0.18181818
+optimization	4	0.36363636
+optimizations	3	0.27272727
+optimized	2	0.18181818
+optimizing	2	0.18181818
+option	2	0.18181818
+options	2	0.18181818
+oracle	2	0.18181818
+order	11	1.00000000
+ordered	4	0.36363636
+ordering	2	0.18181818
+orders	2	0.18181818
+org	4	0.36363636
+organized	6	0.54545455
+oriented	4	0.36363636
+original	5	0.45454545
+original data	2	0.18181818
+originate	2	0.18181818
+other	11	1.00000000
+other authors	2	0.18181818
+other components	2	0.18181818
+other hand	8	0.72727273
+other nodes	3	0.27272727
+other state	2	0.18181818
+other two	2	0.18181818
+other words	4	0.36363636
+others	8	0.72727273
+otherwise	8	0.72727273
+ours	2	0.18181818
+out	11	1.00000000
+out some	2	0.18181818
+out using	2	0.18181818
+outcome	3	0.27272727
+outdated	2	0.18181818
+outgoing	4	0.36363636
+outgoing bandwidth	2	0.18181818
+outlined	4	0.36363636
+outperform	3	0.27272727
+outperformed	2	0.18181818
+outperforms	4	0.36363636
+output	6	0.54545455
+outputs	3	0.27272727
+outside	3	0.27272727
+over	11	1.00000000
+over all	2	0.18181818
+over three	2	0.18181818
+over time	4	0.36363636
+over two	2	0.18181818
+overall	8	0.72727273
+overall performance	2	0.18181818
+overcome	4	0.36363636
+overcoming	2	0.18181818
+overhead	6	0.54545455
+overheads	2	0.18181818
+overview	5	0.45454545
+overwhelming	2	0.18181818
+own	8	0.72727273
+package	2	0.18181818
+packet	4	0.36363636
+packet drop	2	0.18181818
+packet dropped	2	0.18181818
+packet dropping	2	0.18181818
+packet loss	2	0.18181818
+packet queue	2	0.18181818
+packet ratio	2	0.18181818
+packets	4	0.36363636
+packets sent	2	0.18181818
+paid	5	0.45454545
+pair	6	0.54545455
+pairs	2	0.18181818
+paper	11	1.00000000
+paper focuses	2	0.18181818
+paper presents	2	0.18181818
+paper provides	2	0.18181818
+parallel	5	0.45454545
+parallelism	2	0.18181818
+parameter	7	0.63636364
+parameter tuning	2	0.18181818
+parameterized	2	0.18181818
+parameters	10	0.90909091
+part	9	0.81818182
+partial	2	0.18181818
+partially	2	0.18181818
+particular	9	0.81818182
+particular algorithm	2	0.18181818
+particularly	4	0.36363636
+partitioning	4	0.36363636
+partly	2	0.18181818
+partners	2	0.18181818
+parts	6	0.54545455
+pass	2	0.18181818
+passed	4	0.36363636
+passing	3	0.27272727
+past	2	0.18181818
+path	7	0.63636364
+path between	2	0.18181818
+path delay	2	0.18181818
+paths	6	0.54545455
+pattern	6	0.54545455
+patterns	4	0.36363636
+peak	3	0.27272727
+peak performance	2	0.18181818
+peer	2	0.18181818
+penalty	3	0.27272727
+per	8	0.72727273
+per node	3	0.27272727
+per second	3	0.27272727
+perceived	2	0.18181818
+percentage	5	0.45454545
+perceptron	2	0.18181818
+perfect	4	0.36363636
+perfectly	3	0.27272727
+perform	9	0.81818182
+performance	11	1.00000000
+performance analysis	3	0.27272727
+performance indicators	2	0.18181818
+performance levels	2	0.18181818
+performance metrics	3	0.27272727
+performance over	2	0.18181818
+performances	3	0.27272727
+performed	9	0.81818182
+performing	4	0.36363636
+performs	8	0.72727273
+performs better	2	0.18181818
+perhaps	2	0.18181818
+period	5	0.45454545
+periodically	2	0.18181818
+periods	5	0.45454545
+peripheral	2	0.18181818
+permanent	2	0.18181818
+permanent errors	2	0.18181818
+permanently	2	0.18181818
+permit	3	0.27272727
+permits	2	0.18181818
+persistently	2	0.18181818
+perspective	3	0.27272727
+pertaining	2	0.18181818
+phase	4	0.36363636
+phase locked	2	0.18181818
+phase locked loops	2	0.18181818
+phases	2	0.18181818
+phenomena	2	0.18181818
+phenomenon	2	0.18181818
+physical	7	0.63636364
+physical machine	2	0.18181818
+physical machines	2	0.18181818
+physical sciences	3	0.27272727
+physical sciences research	3	0.27272727
+pick	3	0.27272727
+picture	2	0.18181818
+piece	2	0.18181818
+pin	2	0.18181818
+pipeline	3	0.27272727
+place	5	0.45454545
+placed	2	0.18181818
+placement	3	0.27272727
+places	2	0.18181818
+plan	6	0.54545455
+platform	4	0.36363636
+platforms	3	0.27272727
+play	2	0.18181818
+plays	4	0.36363636
+please	2	0.18181818
+plls	2	0.18181818
+plot	4	0.36363636
+plots	2	0.18181818
+plotted	4	0.36363636
+plug	2	0.18181818
+plus	5	0.45454545
+point	11	1.00000000
+pointer	2	0.18181818
+points	8	0.72727273
+policies	3	0.27272727
+policy	2	0.18181818
+polynomial	2	0.18181818
+poor	2	0.18181818
+popular	3	0.27272727
+popularity	2	0.18181818
+port	4	0.36363636
+ports	3	0.27272727
+pose	2	0.18181818
+position	3	0.27272727
+positive	6	0.54545455
+positive rate	2	0.18181818
+possibilities	3	0.27272727
+possibility	6	0.54545455
+possible	11	1.00000000
+possible approaches	2	0.18181818
+possible because	2	0.18181818
+possible since	2	0.18181818
+possible states	3	0.27272727
+possible values	4	0.36363636
+possibly	4	0.36363636
+post	2	0.18181818
+potential	6	0.54545455
+potential problems	2	0.18181818
+potentially	6	0.54545455
+power	5	0.45454545
+power efficiency	2	0.18181818
+powerful	2	0.18181818
+practical	6	0.54545455
+practice	7	0.63636364
+pragmatic	2	0.18181818
+pre	5	0.45454545
+precise	3	0.27272727
+precise analysis	2	0.18181818
+precisely	6	0.54545455
+precision	2	0.18181818
+predefined	3	0.27272727
+predicate	2	0.18181818
+predicates	2	0.18181818
+predict	3	0.27272727
+predicted	3	0.27272727
+prediction	4	0.36363636
+predictions	3	0.27272727
+predictive	2	0.18181818
+predicts	3	0.27272727
+preferred	4	0.36363636
+prefix	3	0.27272727
+preliminary	4	0.36363636
+presence	6	0.54545455
+present	11	1.00000000
+presentation	2	0.18181818
+presented	11	1.00000000
+presented here	2	0.18181818
+presenting	4	0.36363636
+presents	8	0.72727273
+presents two	2	0.18181818
+prevalent	2	0.18181818
+prevent	8	0.72727273
+preventing	2	0.18181818
+prevents	2	0.18181818
+previous	9	0.81818182
+previous case	2	0.18181818
+previous experiments	2	0.18181818
+previous results	2	0.18181818
+previous section	5	0.45454545
+previous studies	2	0.18181818
+previous work	3	0.27272727
+previously	6	0.54545455
+price	2	0.18181818
+primarily	4	0.36363636
+primary	5	0.45454545
+principle	7	0.63636364
+principles	3	0.27272727
+prior	2	0.18181818
+priority	6	0.54545455
+private	3	0.27272727
+probabilities	2	0.18181818
+probability	7	0.63636364
+probability distribution	2	0.18181818
+probably	3	0.27272727
+problem	11	1.00000000
+problem formulation	2	0.18181818
+problem solving	2	0.18181818
+problematic	4	0.36363636
+problems	9	0.81818182
+procedure	2	0.18181818
+procedures	2	0.18181818
+process	10	0.90909091
+processes	5	0.45454545
+processing	5	0.45454545
+processor	3	0.27272727
+processors	4	0.36363636
+produce	6	0.54545455
+produced	4	0.36363636
+produces	4	0.36363636
+producing	2	0.18181818
+product	2	0.18181818
+production	2	0.18181818
+products	2	0.18181818
+profile	2	0.18181818
+profiles	2	0.18181818
+program	5	0.45454545
+program counter	2	0.18181818
+program elements	2	0.18181818
+program parameters	2	0.18181818
+program variables	2	0.18181818
+programmer	3	0.27272727
+programming	4	0.36363636
+programs	3	0.27272727
+progress	3	0.27272727
+progressive	2	0.18181818
+progressively	4	0.36363636
+prohibitively	2	0.18181818
+project	6	0.54545455
+projects	5	0.45454545
+prominent	2	0.18181818
+promises	2	0.18181818
+promising	3	0.27272727
+prone	5	0.45454545
+proof	5	0.45454545
+propagate	3	0.27272727
+propagated	3	0.27272727
+propagated through	2	0.18181818
+propagating	2	0.18181818
+propagation	3	0.27272727
+proper	3	0.27272727
+properly	5	0.45454545
+properties	5	0.45454545
+property	5	0.45454545
+proportion	4	0.36363636
+proportional	3	0.27272727
+proposal	3	0.27272727
+propose	8	0.72727273
+proposed	10	0.90909091
+proposed algorithm	2	0.18181818
+proposed approach	3	0.27272727
+proposes	2	0.18181818
+proposing	2	0.18181818
+proposition	2	0.18181818
+protect	3	0.27272727
+protected	2	0.18181818
+protection	2	0.18181818
+protocol	4	0.36363636
+protocols	3	0.27272727
+prototype	3	0.27272727
+prove	2	0.18181818
+proves	2	0.18181818
+provide	10	0.90909091
+provide enough	2	0.18181818
+provide experimental	2	0.18181818
+provide more	2	0.18181818
+provide performance	2	0.18181818
+provide some	2	0.18181818
+provided	10	0.90909091
+provides	10	0.90909091
+providing	8	0.72727273
+proving	2	0.18181818
+pseudo	6	0.54545455
+pseudo code	3	0.27272727
+public	4	0.36363636
+publication	2	0.18181818
+publicly	3	0.27272727
+publicly available	3	0.27272727
+pulses	2	0.18181818
+pure	2	0.18181818
+purely	2	0.18181818
+purpose	8	0.72727273
+purpose built	2	0.18181818
+purposes	5	0.45454545
+put	3	0.27272727
+puts	2	0.18181818
+putting	4	0.36363636
+qos	2	0.18181818
+quadratic	2	0.18181818
+quality	8	0.72727273
+quantitative	3	0.27272727
+quantitatively	3	0.27272727
+queries	2	0.18181818
+question	4	0.36363636
+questions	4	0.36363636
+queue	4	0.36363636
+queue size	2	0.18181818
+quick	2	0.18181818
+quickly	4	0.36363636
+quite	7	0.63636364
+quite different	2	0.18181818
+quite large	2	0.18181818
+quite similar	2	0.18181818
+raised	2	0.18181818
+raises	2	0.18181818
+ram	3	0.27272727
+ran	2	0.18181818
+random	10	0.90909091
+random distribution	3	0.27272727
+random number	2	0.18181818
+randomly	6	0.54545455
+randomly chosen	2	0.18181818
+randomly select	2	0.18181818
+randomly selected	2	0.18181818
+range	9	0.81818182
+ranges	3	0.27272727
+ranging	4	0.36363636
+ranked	2	0.18181818
+rapid	2	0.18181818
+rapidly	2	0.18181818
+rare	2	0.18181818
+rate	7	0.63636364
+rate traffic	2	0.18181818
+rates	4	0.36363636
+rather	9	0.81818182
+ratio	6	0.54545455
+ratio decreases	2	0.18181818
+ratios	3	0.27272727
+reach	4	0.36363636
+reachability	2	0.18181818
+reachable	2	0.18181818
+reached	3	0.27272727
+reaching	3	0.27272727
+reaction	3	0.27272727
+reactions	2	0.18181818
+reactive	2	0.18181818
+read	6	0.54545455
+reader	2	0.18181818
+readily	2	0.18181818
+reading	3	0.27272727
+reads	2	0.18181818
+ready	3	0.27272727
+real	11	1.00000000
+real environment	2	0.18181818
+real life	3	0.27272727
+real network	2	0.18181818
+real time	4	0.36363636
+real world	5	0.45454545
+realistic	3	0.27272727
+reality	3	0.27272727
+reason	6	0.54545455
+reason why	2	0.18181818
+reasonable	9	0.81818182
+reasonable number	2	0.18181818
+reasonably	3	0.27272727
+reasoning	4	0.36363636
+reasons	3	0.27272727
+reasons first	2	0.18181818
+recall	3	0.27272727
+receive	3	0.27272727
+received	6	0.54545455
+receiver	4	0.36363636
+receiver operating	2	0.18181818
+receiver operating characteristic	2	0.18181818
+receives	4	0.36363636
+receiving	3	0.27272727
+recent	8	0.72727273
+recent work	4	0.36363636
+recent years	2	0.18181818
+recently	7	0.63636364
+recently introduced	2	0.18181818
+recently proposed	2	0.18181818
+reception	2	0.18181818
+recognition	2	0.18181818
+recognize	4	0.36363636
+recommended	2	0.18181818
+reconfiguration	2	0.18181818
+reconstructed	2	0.18181818
+record	6	0.54545455
+recording	2	0.18181818
+records	3	0.27272727
+recover	3	0.27272727
+recovery	3	0.27272727
+recursively	3	0.27272727
+red	3	0.27272727
+reduce	10	0.90909091
+reduced	9	0.81818182
+reduces	6	0.54545455
+reducing	6	0.54545455
+reduction	4	0.36363636
+redundancy	2	0.18181818
+redundant	4	0.36363636
+refer	6	0.54545455
+reference	5	0.45454545
+referenced	2	0.18181818
+references	3	0.27272727
+referred	3	0.27272727
+refers	2	0.18181818
+refined	2	0.18181818
+reflect	4	0.36363636
+reflects	6	0.54545455
+regard	3	0.27272727
+regarded	3	0.27272727
+regarding	4	0.36363636
+regardless	2	0.18181818
+region	7	0.63636364
+regional	2	0.18181818
+regions	3	0.27272727
+register	4	0.36363636
+registers	3	0.27272727
+regular	5	0.45454545
+regular operation	2	0.18181818
+regularity	2	0.18181818
+regularly	2	0.18181818
+rejected	2	0.18181818
+relate	2	0.18181818
+related	10	0.90909091
+related field	2	0.18181818
+related work	9	0.81818182
+relates	3	0.27272727
+relation	6	0.54545455
+relation between	4	0.36363636
+relations	3	0.27272727
+relations between	2	0.18181818
+relationship	6	0.54545455
+relationship between	6	0.54545455
+relationships	3	0.27272727
+relationships between	2	0.18181818
+relative	6	0.54545455
+relatively	7	0.63636364
+relatively small	2	0.18181818
+release	2	0.18181818
+relevant	5	0.45454545
+reliable	4	0.36363636
+relies	5	0.45454545
+rely	4	0.36363636
+relying	3	0.27272727
+remain	7	0.63636364
+remain unchanged	3	0.27272727
+remainder	4	0.36363636
+remaining	5	0.45454545
+remains	6	0.54545455
+remains constant	2	0.18181818
+remote	5	0.45454545
+remove	2	0.18181818
+removed	3	0.27272727
+removing	4	0.36363636
+render	2	0.18181818
+rendering	2	0.18181818
+repeated	4	0.36363636
+repeatedly	3	0.27272727
+repeating	2	0.18181818
+repetitive	2	0.18181818
+replace	2	0.18181818
+replaced	2	0.18181818
+replacing	2	0.18181818
+replicate	2	0.18181818
+replicated	3	0.27272727
+replicating	2	0.18181818
+replication	3	0.27272727
+report	5	0.45454545
+reported	3	0.27272727
+reports	4	0.36363636
+repository	3	0.27272727
+represent	10	0.90909091
+representation	6	0.54545455
+representations	4	0.36363636
+representative	5	0.45454545
+represented	8	0.72727273
+representing	4	0.36363636
+represents	11	1.00000000
+request	4	0.36363636
+requested	2	0.18181818
+requests	4	0.36363636
+require	4	0.36363636
+required	8	0.72727273
+requirement	6	0.54545455
+requirements	6	0.54545455
+requires	8	0.72727273
+requires more	2	0.18181818
+requiring	4	0.36363636
+research	9	0.81818182
+research council	3	0.27272727
+research funds	2	0.18181818
+research into	2	0.18181818
+research question	3	0.27272727
+researchers	2	0.18181818
+reset	3	0.27272727
+resets	2	0.18181818
+resetting	3	0.27272727
+resilience	2	0.18181818
+resilient	2	0.18181818
+resolution	2	0.18181818
+resolve	2	0.18181818
+resource	5	0.45454545
+resource constraint	2	0.18181818
+resource consumption	2	0.18181818
+resource metrics	2	0.18181818
+resource parameters	2	0.18181818
+resources	5	0.45454545
+resources available	2	0.18181818
+respect	5	0.45454545
+respective	5	0.45454545
+respectively	10	0.90909091
+responding	2	0.18181818
+response	5	0.45454545
+responsible	4	0.36363636
+responsiveness	2	0.18181818
+rest	6	0.54545455
+restarting	2	0.18181818
+restrict	2	0.18181818
+restricted	4	0.36363636
+restriction	2	0.18181818
+restrictions	3	0.27272727
+result	8	0.72727273
+resulting	9	0.81818182
+results	11	1.00000000
+results demonstrate	2	0.18181818
+results obtained	2	0.18181818
+results show	4	0.36363636
+retains	2	0.18181818
+retrieve	3	0.27272727
+retrieved	3	0.27272727
+return	2	0.18181818
+returned	2	0.18181818
+returns	2	0.18181818
+reuse	3	0.27272727
+reusing	2	0.18181818
+reveal	3	0.27272727
+revealed	2	0.18181818
+reveals	3	0.27272727
+reverse	3	0.27272727
+review	2	0.18181818
+reviewing	2	0.18181818
+reviews	3	0.27272727
+right	7	0.63636364
+right hand	2	0.18181818
+right hand side	2	0.18181818
+risk	3	0.27272727
+rna	2	0.18181818
+robust	5	0.45454545
+robust against	2	0.18181818
+robustness	3	0.27272727
+roc	2	0.18181818
+roc curve	2	0.18181818
+role	7	0.63636364
+room	2	0.18181818
+rough	2	0.18181818
+roughly	4	0.36363636
+rounding	2	0.18181818
+route	3	0.27272727
+routed	2	0.18181818
+router	2	0.18181818
+routers	2	0.18181818
+routes	2	0.18181818
+routine	2	0.18181818
+routing	4	0.36363636
+routing algorithm	2	0.18181818
+routing algorithms	2	0.18181818
+routing mechanism	2	0.18181818
+routing tables	2	0.18181818
+row	5	0.45454545
+rows	3	0.27272727
+rule	4	0.36363636
+ruled	2	0.18181818
+ruled out	2	0.18181818
+rules	4	0.36363636
+run	8	0.72727273
+run out	2	0.18181818
+run time	5	0.45454545
+running	8	0.72727273
+running system	2	0.18181818
+running time	2	0.18181818
+runs	5	0.45454545
+runtime	5	0.45454545
+runtimes	2	0.18181818
+safely	3	0.27272727
+safety	3	0.27272727
+said	3	0.27272727
+sake	2	0.18181818
+same	10	0.90909091
+same execution	2	0.18181818
+same global	2	0.18181818
+same number	2	0.18181818
+same parameters	2	0.18181818
+same rate	2	0.18181818
+same results	2	0.18181818
+same set	2	0.18181818
+same time	5	0.45454545
+sample	3	0.27272727
+sampled	3	0.27272727
+samples	4	0.36363636
+sampling	3	0.27272727
+satisfied	3	0.27272727
+satisfies	5	0.45454545
+satisfy	4	0.36363636
+satisfying	4	0.36363636
+save	2	0.18181818
+say	5	0.45454545
+scalability	4	0.36363636
+scalable	5	0.45454545
+scale	7	0.63636364
+scaling	4	0.36363636
+scan	2	0.18181818
+scenario	8	0.72727273
+scenarios	7	0.63636364
+scheduled	2	0.18181818
+scheduling	3	0.27272727
+scheme	5	0.45454545
+schemes	4	0.36363636
+science	5	0.45454545
+science foundation	3	0.27272727
+sciences	4	0.36363636
+sciences research	3	0.27272727
+sciences research council	3	0.27272727
+scientific	2	0.18181818
+scope	2	0.18181818
+scratch	3	0.27272727
+screenshot	2	0.18181818
+seamless	2	0.18181818
+search	4	0.36363636
+search algorithm	2	0.18181818
+searches	2	0.18181818
+second	10	0.90909091
+second category	2	0.18181818
+second one	4	0.36363636
+second part	2	0.18181818
+second time	2	0.18181818
+secondly	6	0.54545455
+secondly there	2	0.18181818
+seconds	2	0.18181818
+section	11	1.00000000
+section gives	2	0.18181818
+section presents	2	0.18181818
+section shows	2	0.18181818
+sections	7	0.63636364
+security	4	0.36363636
+see	11	1.00000000
+see below	3	0.27272727
+see fig	6	0.54545455
+see section	4	0.36363636
+seeking	2	0.18181818
+seem	2	0.18181818
+seemingly	2	0.18181818
+seems	5	0.45454545
+seen	5	0.45454545
+sees	2	0.18181818
+select	6	0.54545455
+select another	2	0.18181818
+selected	8	0.72727273
+selecting	3	0.27272727
+selection	3	0.27272727
+self	4	0.36363636
+semantic	2	0.18181818
+semantics	3	0.27272727
+send	5	0.45454545
+sender	3	0.27272727
+sending	4	0.36363636
+sends	5	0.45454545
+sense	2	0.18181818
+sensitive	3	0.27272727
+sent	5	0.45454545
+separate	4	0.36363636
+separated	2	0.18181818
+separating	2	0.18181818
+sequence	6	0.54545455
+sequences	3	0.27272727
+sequencing	2	0.18181818
+sequential	3	0.27272727
+sequentially	3	0.27272727
+serial	2	0.18181818
+series	8	0.72727273
+serious	2	0.18181818
+serve	4	0.36363636
+server	3	0.27272727
+servers	2	0.18181818
+serves	2	0.18181818
+service	4	0.36363636
+service qos	2	0.18181818
+services	3	0.27272727
+set	11	1.00000000
+set value	2	0.18181818
+sets	9	0.81818182
+setting	6	0.54545455
+settings	4	0.36363636
+setup	4	0.36363636
+seven	6	0.54545455
+seven different	2	0.18181818
+several	11	1.00000000
+several important	2	0.18181818
+severe	3	0.27272727
+shaded	2	0.18181818
+shaded area	2	0.18181818
+shall	2	0.18181818
+shape	3	0.27272727
+share	4	0.36363636
+shared	4	0.36363636
+sharing	3	0.27272727
+shift	2	0.18181818
+short	4	0.36363636
+short periods	2	0.18181818
+shortcomings	2	0.18181818
+shorter	3	0.27272727
+shortest	3	0.27272727
+shortest path	3	0.27272727
+show	11	1.00000000
+show any	2	0.18181818
+showed	6	0.54545455
+showing	7	0.63636364
+shown	11	1.00000000
+shows	10	0.90909091
+side	7	0.63636364
+side effect	2	0.18181818
+side effects	2	0.18181818
+signal	4	0.36363636
+signals	5	0.45454545
+significance	2	0.18181818
+significant	6	0.54545455
+significantly	9	0.81818182
+significantly better	2	0.18181818
+significantly different	2	0.18181818
+significantly lower	2	0.18181818
+significantly worse	2	0.18181818
+similar	11	1.00000000
+similar arguments	2	0.18181818
+similarities	2	0.18181818
+similarity	4	0.36363636
+similarity between	2	0.18181818
+similarly	8	0.72727273
+similarly one	2	0.18181818
+simple	9	0.81818182
+simple robust	2	0.18181818
+simpler	4	0.36363636
+simplest	2	0.18181818
+simplicity	4	0.36363636
+simplification	2	0.18181818
+simplified	4	0.36363636
+simplifies	4	0.36363636
+simplify	3	0.27272727
+simply	8	0.72727273
+simply counting	2	0.18181818
+simulate	5	0.45454545
+simulated	2	0.18181818
+simulates	3	0.27272727
+simulation	6	0.54545455
+simulation experiments	2	0.18181818
+simulations	5	0.45454545
+simultaneously	4	0.36363636
+since	10	0.90909091
+since there	2	0.18181818
+single	11	1.00000000
+single fault	2	0.18181818
+single instruction	2	0.18181818
+single node	2	0.18181818
+situation	5	0.45454545
+situations	5	0.45454545
+six	8	0.72727273
+six parameters	2	0.18181818
+size	11	1.00000000
+size respectively	2	0.18181818
+sized	5	0.45454545
+sized data	2	0.18181818
+sizes	9	0.81818182
+skew	2	0.18181818
+sleep	2	0.18181818
+slight	2	0.18181818
+slightly	6	0.54545455
+slow	3	0.27272727
+slower	8	0.72727273
+small	10	0.90909091
+small constant	2	0.18181818
+small enough	2	0.18181818
+small number	4	0.36363636
+small proportion	2	0.18181818
+small scale	2	0.18181818
+smaller	8	0.72727273
+smallest	5	0.45454545
+soc	2	0.18181818
+social	3	0.27272727
+soft	2	0.18181818
+soft error	2	0.18181818
+software	5	0.45454545
+solely	2	0.18181818
+solution	9	0.81818182
+solutions	5	0.45454545
+solve	6	0.54545455
+solving	5	0.45454545
+solving problems	2	0.18181818
+some	11	1.00000000
+some basic	2	0.18181818
+some cases	2	0.18181818
+some fault	2	0.18181818
+some minor	2	0.18181818
+some other	3	0.27272727
+some point	2	0.18181818
+some time	2	0.18181818
+sometimes	2	0.18181818
+somewhat	2	0.18181818
+soon	2	0.18181818
+sophisticated	3	0.27272727
+sorted	3	0.27272727
+sorting	2	0.18181818
+sorts	2	0.18181818
+source	8	0.72727273
+source node	2	0.18181818
+sources	5	0.45454545
+space	9	0.81818182
+span	3	0.27272727
+spanish	2	0.18181818
+spanish ministry	2	0.18181818
+spanned	2	0.18181818
+sparse	3	0.27272727
+spatial	5	0.45454545
+spatial distribution	2	0.18181818
+speaking	2	0.18181818
+special	3	0.27272727
+special case	2	0.18181818
+specialized	2	0.18181818
+specific	8	0.72727273
+specifically	6	0.54545455
+specification	3	0.27272727
+specifications	3	0.27272727
+specified	6	0.54545455
+specified range	2	0.18181818
+specifies	3	0.27272727
+specify	3	0.27272727
+speed	6	0.54545455
+spikes	2	0.18181818
+spite	2	0.18181818
+split	5	0.45454545
+split into	4	0.36363636
+splits	2	0.18181818
+splitting	2	0.18181818
+spread	4	0.36363636
+spread across	2	0.18181818
+square	5	0.45454545
+stability	3	0.27272727
+stable	5	0.45454545
+stable performance	2	0.18181818
+stack	2	0.18181818
+stage	2	0.18181818
+stages	3	0.27272727
+standard	6	0.54545455
+start	8	0.72727273
+started	3	0.27272727
+starting	8	0.72727273
+starting time	2	0.18181818
+starts	4	0.36363636
+state	8	0.72727273
+state even	2	0.18181818
+state including	2	0.18181818
+state information	2	0.18181818
+state machine	3	0.27272727
+state machines	2	0.18181818
+state transitions	2	0.18181818
+stated	5	0.45454545
+stateful	2	0.18181818
+stateless	2	0.18181818
+statement	3	0.27272727
+statements	2	0.18181818
+states	5	0.45454545
+static	6	0.54545455
+statistic	3	0.27272727
+statistical	4	0.36363636
+statistics	4	0.36363636
+status	3	0.27272727
+stay	2	0.18181818
+stays	2	0.18181818
+step	7	0.63636364
+steps	5	0.45454545
+still	8	0.72727273
+still use	2	0.18181818
+stop	5	0.45454545
+stop sending	2	0.18181818
+stopping	2	0.18181818
+storage	3	0.27272727
+store	6	0.54545455
+store all	2	0.18181818
+stored	6	0.54545455
+stores	2	0.18181818
+straightforward	4	0.36363636
+strategies	5	0.45454545
+strategy	6	0.54545455
+stream	3	0.27272727
+strength	3	0.27272727
+strict	3	0.27272727
+stricter	2	0.18181818
+strictly	3	0.27272727
+string	2	0.18181818
+strings	2	0.18181818
+strong	2	0.18181818
+strongly	2	0.18181818
+structural	2	0.18181818
+structure	8	0.72727273
+structured	2	0.18181818
+structures	3	0.27272727
+studied	6	0.54545455
+studies	7	0.63636364
+study	7	0.63636364
+study aims	2	0.18181818
+studying	2	0.18181818
+sub	6	0.54545455
+subgraph	3	0.27272727
+subject	5	0.45454545
+suboptimal	2	0.18181818
+subsection	7	0.63636364
+subsections	2	0.18181818
+subsequent	6	0.54545455
+subsequently	3	0.27272727
+subset	5	0.45454545
+subsets	2	0.18181818
+substantial	2	0.18181818
+substantially	4	0.36363636
+substantially lower	2	0.18181818
+substitution	2	0.18181818
+subsystem	2	0.18181818
+subsystems	4	0.36363636
+subtle	2	0.18181818
+succeed	2	0.18181818
+success	3	0.27272727
+successful	5	0.45454545
+successfully	10	0.90909091
+successfully applied	2	0.18181818
+successfully used	3	0.27272727
+successors	2	0.18181818
+suffer	4	0.36363636
+suffers	3	0.27272727
+suffice	2	0.18181818
+suffices	2	0.18181818
+sufficient	8	0.72727273
+sufficient number	2	0.18181818
+sufficiently	5	0.45454545
+suffix	2	0.18181818
+suggest	6	0.54545455
+suggested	4	0.36363636
+suggests	4	0.36363636
+suitable	6	0.54545455
+suitably	2	0.18181818
+suited	6	0.54545455
+sum	5	0.45454545
+summarize	4	0.36363636
+summarized	3	0.27272727
+summarizes	2	0.18181818
+summarizing	2	0.18181818
+summary	6	0.54545455
+summing	2	0.18181818
+superscript	2	0.18181818
+supplied	2	0.18181818
+supply	2	0.18181818
+support	8	0.72727273
+supported	10	0.90909091
+supporting	4	0.36363636
+supports	5	0.45454545
+suppose	2	0.18181818
+surprisingly	3	0.27272727
+susceptible	3	0.27272727
+switch	4	0.36363636
+switched	2	0.18181818
+switches	2	0.18181818
+switching	3	0.27272727
+symmetric	2	0.18181818
+synchronization	2	0.18181818
+synchronous	3	0.27272727
+synchronous computations	2	0.18181818
+synchronous gals	2	0.18181818
+synchronously	3	0.27272727
+synthetic	2	0.18181818
+system	10	0.90909091
+system components	2	0.18181818
+system design	2	0.18181818
+system into	2	0.18181818
+system size	2	0.18181818
+system state	2	0.18181818
+systematic	2	0.18181818
+systematically	3	0.27272727
+systems	9	0.81818182
+table	10	0.90909091
+table shows	2	0.18181818
+tables	5	0.45454545
+tackle	3	0.27272727
+tackling	2	0.18181818
+tail	2	0.18181818
+tailored	3	0.27272727
+take	10	0.90909091
+take advantage	4	0.36363636
+take hours	2	0.18181818
+take into	3	0.27272727
+take into consideration	2	0.18181818
+taken	9	0.81818182
+taken care	2	0.18181818
+taken into	3	0.27272727
+taken into account	2	0.18181818
+taken into consideration	3	0.27272727
+takes	6	0.54545455
+taking	6	0.54545455
+taking advantage	2	0.18181818
+taking into	2	0.18181818
+taking into account	2	0.18181818
+target	7	0.63636364
+targeting	2	0.18181818
+targets	2	0.18181818
+task	5	0.45454545
+tasks	3	0.27272727
+tcp	3	0.27272727
+team	2	0.18181818
+technical	2	0.18181818
+technique	10	0.90909091
+techniques	11	1.00000000
+technology	3	0.27272727
+tell	2	0.18181818
+tell whether	2	0.18181818
+temperature	2	0.18181818
+template	2	0.18181818
+temporal	4	0.36363636
+temporarily	2	0.18181818
+ten	6	0.54545455
+tend	2	0.18181818
+tens	2	0.18181818
+term	6	0.54545455
+terminate	2	0.18181818
+terminates	2	0.18181818
+termination	2	0.18181818
+terminology	2	0.18181818
+terms	10	0.90909091
+test	11	1.00000000
+test scenarios	2	0.18181818
+testbed	3	0.27272727
+tested	4	0.36363636
+testing	4	0.36363636
+tests	6	0.54545455
+text	2	0.18181818
+thank	4	0.36363636
+thanks	2	0.18181818
+themselves	6	0.54545455
+theorem	3	0.27272727
+theoretical	4	0.36363636
+theoretical analysis	3	0.27272727
+theoretical model	2	0.18181818
+theoretically	4	0.36363636
+theory	4	0.36363636
+there	11	1.00000000
+there exists	4	0.36363636
+thereby	3	0.27272727
+therefore	11	1.00000000
+therefore there	3	0.27272727
+third	10	0.90909091
+third category	2	0.18181818
+thirdly	3	0.27272727
+thirds	3	0.27272727
+though	7	0.63636364
+thought	2	0.18181818
+thousands	2	0.18181818
+thread	2	0.18181818
+threaded	2	0.18181818
+threads	3	0.27272727
+threat	4	0.36363636
+three	11	1.00000000
+three categories	2	0.18181818
+three different	2	0.18181818
+three experiments	2	0.18181818
+three traces	2	0.18181818
+three types	3	0.27272727
+three values	3	0.27272727
+threshold	8	0.72727273
+thresholds	3	0.27272727
+through	10	0.90909091
+through experiments	2	0.18181818
+throughout	5	0.45454545
+throughput	3	0.27272727
+thus	10	0.90909091
+thus after	2	0.18181818
+thus there	2	0.18181818
+tight	3	0.27272727
+tightly	2	0.18181818
+tightly coupled	2	0.18181818
+time	10	0.90909091
+time between	4	0.36363636
+time during	3	0.27272727
+time each	2	0.18181818
+time interval	3	0.27272727
+time only	2	0.18181818
+time per	2	0.18181818
+time required	4	0.36363636
+time using	2	0.18181818
+time while	2	0.18181818
+timed	3	0.27272727
+timeout	2	0.18181818
+timer	3	0.27272727
+timers	2	0.18181818
+times	10	0.90909091
+times more	2	0.18181818
+timing	2	0.18181818
+together	7	0.63636364
+token	2	0.18181818
+tokens	2	0.18181818
+tolerance	4	0.36363636
+tolerant	3	0.27272727
+tolerate	2	0.18181818
+tolerated	2	0.18181818
+too	7	0.63636364
+too large	2	0.18181818
+too many	4	0.36363636
+too much	2	0.18181818
+took	3	0.27272727
+tool	8	0.72727273
+tools	6	0.54545455
+top	7	0.63636364
+top two	2	0.18181818
+topic	4	0.36363636
+topics	2	0.18181818
+topological	2	0.18181818
+topologies	4	0.36363636
+topology	4	0.36363636
+total	10	0.90909091
+total cost	2	0.18181818
+total number	8	0.72727273
+total time	2	0.18181818
+totally	2	0.18181818
+towards	6	0.54545455
+towards more	2	0.18181818
+trace	4	0.36363636
+traces	5	0.45454545
+track	5	0.45454545
+tracked	2	0.18181818
+tracking	2	0.18181818
+trade	6	0.54545455
+trade off	5	0.45454545
+trade off between	4	0.36363636
+trade offs	2	0.18181818
+trade offs between	2	0.18181818
+traditional	7	0.63636364
+traffic	3	0.27272727
+train	2	0.18181818
+transfer	4	0.36363636
+transferred	4	0.36363636
+transfers	2	0.18181818
+transform	2	0.18181818
+transformation	2	0.18181818
+transformed	2	0.18181818
+transient	2	0.18181818
+transient fault	2	0.18181818
+transient faults	2	0.18181818
+transient faults nor	2	0.18181818
+transition	4	0.36363636
+transitions	3	0.27272727
+transitive	2	0.18181818
+translate	3	0.27272727
+translate into	2	0.18181818
+translated	2	0.18181818
+translates	2	0.18181818
+translation	2	0.18181818
+transmission	4	0.36363636
+transmitted	2	0.18181818
+transparently	2	0.18181818
+traversed	2	0.18181818
+treat	2	0.18181818
+treated	2	0.18181818
+treatment	2	0.18181818
+treats	2	0.18181818
+tree	3	0.27272727
+trees	2	0.18181818
+trends	2	0.18181818
+tried	4	0.36363636
+tries	5	0.45454545
+trigger	3	0.27272727
+triggered	2	0.18181818
+triggers	2	0.18181818
+trivial	4	0.36363636
+trivial task	2	0.18181818
+true	6	0.54545455
+truly	2	0.18181818
+try	4	0.36363636
+tune	2	0.18181818
+tuned	2	0.18181818
+tuning	3	0.27272727
+tuple	2	0.18181818
+turn	7	0.63636364
+turned	2	0.18181818
+turns	2	0.18181818
+twice	5	0.45454545
+twice while	2	0.18181818
+two	11	1.00000000
+two additional	2	0.18181818
+two algorithms	2	0.18181818
+two cases	2	0.18181818
+two categories	2	0.18181818
+two consecutive	2	0.18181818
+two different	4	0.36363636
+two dimensional	3	0.27272727
+two functions	3	0.27272727
+two kinds	5	0.45454545
+two levels	3	0.27272727
+two major	3	0.27272727
+two nodes	3	0.27272727
+two orders	2	0.18181818
+two points	2	0.18181818
+two possible	3	0.27272727
+two reasons	2	0.18181818
+two separate	2	0.18181818
+two thirds	3	0.27272727
+two times	2	0.18181818
+two types	3	0.27272727
+type	7	0.63636364
+types	9	0.81818182
+typical	9	0.81818182
+typical example	2	0.18181818
+typical examples	2	0.18181818
+typical use	2	0.18181818
+typically	6	0.54545455
+uci	2	0.18181818
+ultimately	3	0.27272727
+unacceptable	2	0.18181818
+unavoidable	2	0.18181818
+unbounded	3	0.27272727
+uncertainty	2	0.18181818
+unchanged	4	0.36363636
+uncover	2	0.18181818
+uncovered	2	0.18181818
+under	11	1.00000000
+under all	2	0.18181818
+under certain	3	0.27272727
+under grant	2	0.18181818
+undergraduates	2	0.18181818
+underlying	7	0.63636364
+underlying problem	2	0.18181818
+understand	7	0.63636364
+understanding	4	0.36363636
+understood	2	0.18181818
+undirected	2	0.18181818
+unfortunately	5	0.45454545
+uni	2	0.18181818
+unified	3	0.27272727
+uniform	4	0.36363636
+uniformly	3	0.27272727
+uniformly distributed	2	0.18181818
+unify	2	0.18181818
+union	3	0.27272727
+unique	8	0.72727273
+uniquely	4	0.36363636
+unit	6	0.54545455
+units	6	0.54545455
+universities	2	0.18181818
+university	5	0.45454545
+unknown	2	0.18181818
+unless	2	0.18181818
+unlike	2	0.18181818
+unlikely	3	0.27272727
+unlimited	2	0.18181818
+unnecessarily	2	0.18181818
+unnecessary	2	0.18181818
+unpredictable	2	0.18181818
+unreliable	2	0.18181818
+unspecified	2	0.18181818
+unsuitable	2	0.18181818
+until	8	0.72727273
+unusable	2	0.18181818
+update	6	0.54545455
+updated	4	0.36363636
+updates	5	0.45454545
+updating	2	0.18181818
+upload	2	0.18181818
+uploading	2	0.18181818
+upon	5	0.45454545
+upper	5	0.45454545
+upper bound	3	0.27272727
+usability	2	0.18181818
+usage	5	0.45454545
+use	11	1.00000000
+use real	2	0.18181818
+use some	2	0.18181818
+use two	2	0.18181818
+used	11	1.00000000
+useful	8	0.72727273
+usefulness	2	0.18181818
+user	6	0.54545455
+users	4	0.36363636
+uses	9	0.81818182
+using	11	1.00000000
+using any	3	0.27272727
+using only	2	0.18181818
+using random	2	0.18181818
+usually	9	0.81818182
+usually more	2	0.18181818
+util	2	0.18181818
+utilities	2	0.18181818
+utility	4	0.36363636
+utility function	2	0.18181818
+utilization	2	0.18181818
+utilize	3	0.27272727
+utilized	2	0.18181818
+utilizes	2	0.18181818
+valid	2	0.18181818
+validate	5	0.45454545
+validated	2	0.18181818
+validates	2	0.18181818
+validation	3	0.27272727
+valuable	3	0.27272727
+value	11	1.00000000
+value provided	2	0.18181818
+valued	3	0.27272727
+values	11	1.00000000
+van	2	0.18181818
+variable	6	0.54545455
+variables	6	0.54545455
+variant	5	0.45454545
+variants	3	0.27272727
+variation	3	0.27272727
+varied	3	0.27272727
+varies	3	0.27272727
+variety	5	0.45454545
+various	7	0.63636364
+various types	2	0.18181818
+vary	5	0.45454545
+varying	5	0.45454545
+vector	5	0.45454545
+verification	4	0.36363636
+verified	3	0.27272727
+verify	6	0.54545455
+versa	3	0.27272727
+version	5	0.45454545
+versions	3	0.27272727
+vertex	2	0.18181818
+vertical	3	0.27272727
+vertices	4	0.36363636
+very	11	1.00000000
+very close	2	0.18181818
+very different	5	0.45454545
+very effective	3	0.27272727
+very efficient	2	0.18181818
+very good	2	0.18181818
+very high	2	0.18181818
+very large	5	0.45454545
+very likely	3	0.27272727
+very limited	2	0.18181818
+very long	3	0.27272727
+very low	5	0.45454545
+very short	2	0.18181818
+very similar	4	0.36363636
+very simple	2	0.18181818
+very small	6	0.54545455
+via	5	0.45454545
+vice	3	0.27272727
+vice versa	3	0.27272727
+view	6	0.54545455
+viewed	3	0.27272727
+violate	4	0.36363636
+violated	2	0.18181818
+violates	2	0.18181818
+violating	2	0.18181818
+violation	3	0.27272727
+violations	3	0.27272727
+virtual	3	0.27272727
+virtual machine	2	0.18181818
+virtual machines	2	0.18181818
+visibility	2	0.18181818
+visible	4	0.36363636
+visualise	2	0.18181818
+visualised	2	0.18181818
+visualizes	2	0.18181818
+void	2	0.18181818
+volatile	2	0.18181818
+voltage	2	0.18181818
+vulnerability	2	0.18181818
+vulnerable	2	0.18181818
+wait	3	0.27272727
+waiting	3	0.27272727
+wall	2	0.18181818
+want	5	0.45454545
+watchdog	2	0.18181818
+watchdog timer	2	0.18181818
+watchdog timers	2	0.18181818
+way	11	1.00000000
+ways	6	0.54545455
+weakly	2	0.18181818
+website	2	0.18181818
+website http	2	0.18181818
+weight	5	0.45454545
+weight vector	2	0.18181818
+weighted	3	0.27272727
+weights	2	0.18181818
+well	10	0.90909091
+well above	2	0.18181818
+well beyond	2	0.18181818
+well known	7	0.63636364
+well suited	5	0.45454545
+whenever	3	0.27272727
+whereas	7	0.63636364
+whereby	2	0.18181818
+whether	8	0.72727273
+whether there	2	0.18181818
+whether two	2	0.18181818
+while	10	0.90909091
+while keeping	2	0.18181818
+while others	2	0.18181818
+whilst	3	0.27272727
+whole	8	0.72727273
+whole system	3	0.27272727
+whose	7	0.63636364
+whose size	2	0.18181818
+why	2	0.18181818
+wide	6	0.54545455
+wide range	4	0.36363636
+widely	5	0.45454545
+widely used	4	0.36363636
+wider	5	0.45454545
+width	2	0.18181818
+window	2	0.18181818
+windows	2	0.18181818
+wire	2	0.18181818
+wireless	2	0.18181818
+wireless networks	2	0.18181818
+wires	2	0.18181818
+wish	3	0.27272727
+within	10	0.90909091
+within each	4	0.36363636
+without	11	1.00000000
+without any	2	0.18181818
+without changing	2	0.18181818
+without having	2	0.18181818
+without losing	2	0.18181818
+without loss	2	0.18181818
+without regard	2	0.18181818
+word	2	0.18181818
+words	5	0.45454545
+work	11	1.00000000
+work follows	2	0.18181818
+work together	2	0.18181818
+workflow	3	0.27272727
+working	3	0.27272727
+workload	2	0.18181818
+works	7	0.63636364
+world	7	0.63636364
+worse	5	0.45454545
+worst	6	0.54545455
+worst case	5	0.45454545
+worst case analysis	2	0.18181818
+worth	6	0.54545455
+worth noting	3	0.27272727
+write	5	0.45454545
+writing	3	0.27272727
+written	5	0.45454545
+www	5	0.45454545
+xeon	3	0.27272727
+years	5	0.45454545
+yet	6	0.54545455
+yield	6	0.54545455
+yields	5	0.45454545
+zero	5	0.45454545
+zhang	4	0.36363636

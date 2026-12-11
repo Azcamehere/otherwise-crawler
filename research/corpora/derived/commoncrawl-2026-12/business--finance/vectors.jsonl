@@ -1,0 +1,32 @@
+{"term": "act", "context": {"exchange": 0.46551026, "section": 0.88504248}}
+{"term": "all", "context": {}}
+{"term": "annual", "context": {}}
+{"term": "any", "context": {}}
+{"term": "based", "context": {}}
+{"term": "chief", "context": {"officer": 1.0}}
+{"term": "commission", "context": {"exchange": 0.66213331, "securities": 0.74938607}}
+{"term": "company", "context": {}}
+{"term": "date", "context": {}}
+{"term": "exchange", "context": {"act": 0.69639778, "commission": 0.59396132, "securities": 0.40279036}}
+{"term": "exchange act", "context": {}}
+{"term": "exchange commission", "context": {"securities": 1.0}}
+{"term": "exhibit", "context": {}}
+{"term": "file", "context": {}}
+{"term": "filed", "context": {}}
+{"term": "form", "context": {"report": 1.0}}
+{"term": "htm", "context": {}}
+{"term": "inc", "context": {}}
+{"term": "information", "context": {}}
+{"term": "made", "context": {}}
+{"term": "management", "context": {}}
+{"term": "officer", "context": {"chief": 1.0}}
+{"term": "other", "context": {}}
+{"term": "period", "context": {}}
+{"term": "pursuant", "context": {}}
+{"term": "report", "context": {"form": 1.0}}
+{"term": "sec", "context": {}}
+{"term": "section", "context": {"act": 1.0}}
+{"term": "securities", "context": {"commission": 0.48801305, "exchange": 0.29240996, "exchange commission": 0.82239874}}
+{"term": "state", "context": {}}
+{"term": "under", "context": {}}
+{"term": "year", "context": {}}

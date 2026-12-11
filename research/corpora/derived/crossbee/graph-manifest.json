@@ -1,0 +1,20 @@
+{
+  "documents": 2000,
+  "fields": [
+    {
+      "sector": "benchmark",
+      "field": "crossbee",
+      "documents": 2000,
+      "nodes": 2508,
+      "edges": 4554,
+      "nonempty_vectors": 1522
+    }
+  ],
+  "min_df": 2,
+  "window": 8,
+  "vector_method": "L2-normalized sparse positive-PMI weighted context adjacency",
+  "raw_text_retained": false,
+  "record_kind": "title",
+  "method": "corpus_graph.py local-context count; exact-text deduplication; equal subfield rates; sparse PPMI",
+  "source_revision": "167f6b267236683d3857537c187c7424075c17c6"
+}

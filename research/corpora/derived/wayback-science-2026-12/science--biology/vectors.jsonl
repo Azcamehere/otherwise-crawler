@@ -1,0 +1,936 @@
+{"term": "3xxxxx", "context": {}}
+{"term": "abcdefghijklmnopqrstuvwxyz", "context": {}}
+{"term": "abiotic", "context": {}}
+{"term": "able", "context": {}}
+{"term": "about", "context": {"information": 0.37306201, "justly": 0.42389685, "learn": 0.28644454, "listen": 0.12111303, "more": 0.46857474, "news": 0.15728592, "news stories": 0.32159703, "stories": 0.31011945, "why": 0.37485662}}
+{"term": "above", "context": {"listen": 1.0}}
+{"term": "access", "context": {"information": 1.0}}
+{"term": "according", "context": {}}
+{"term": "acid", "context": {}}
+{"term": "active", "context": {"transport": 1.0}}
+{"term": "active transport", "context": {}}
+{"term": "adaptation", "context": {}}
+{"term": "address", "context": {"phone": 1.0}}
+{"term": "again", "context": {"crop": 0.25434731, "crop plant": 0.2737719, "crop plant into": 0.30017895, "curing": 0.23897436, "fertile": 0.25434731, "genetically": 0.17113518, "genetically curing": 0.24375259, "infertile": 0.24375259, "infertile crop": 0.26027341, "infertile crop plant": 0.28157245, "into": 0.26027341, "into fertile": 0.2737719, "plant": 0.20302894, "plant into": 0.28157245, "plant into fertile": 0.30017895}}
+{"term": "age", "context": {"digital": 0.28449571, "engagement": 0.3092255, "engagement rising": 0.33255455, "engagement rising expectations": 0.34802604, "expectations": 0.2918008, "public": 0.2918008, "public engagement": 0.31991342, "public engagement rising": 0.34802604, "rising": 0.3092255, "rising expectations": 0.31991342}}
+{"term": "agent", "context": {}}
+{"term": "ago", "context": {"around": 0.17880996, "celled": 0.20590582, "celled certain": 0.21587577, "celled certain organisms": 0.22140895, "certain": 0.22140895, "certain organisms": 0.22738523, "life": 0.1892451, "life purportedly": 0.22140895, "life purportedly started": 0.21587577, "million": 0.17159544, "million years": 0.18212889, "multicellular": 0.21072451, "multicellular life": 0.22738523, "multicellular life purportedly": 0.22738523, "organisms": 0.22738523, "purportedly": 0.21072451, "purportedly started": 0.20590582, "purportedly started around": 0.20137937, "single": 0.15337917, "single celled": 0.19711171, "single celled certain": 0.20590582, "started": 0.19307485, "started around": 0.1892451, "years": 0.17460244}}
+{"term": "aims", "context": {}}
+{"term": "all", "context": {"articles": 0.25971646, "over": 0.22966863, "promote": 0.53565975, "see": 0.35725446, "systems": 0.53565975, "terms": 0.23421635, "tutorials": 0.25701879, "world": 0.23956259}}
+{"term": "all articles", "context": {"see": 1.0}}
+{"term": "all over", "context": {"world": 1.0}}
+{"term": "all terms", "context": {}}
+{"term": "all tutorials", "context": {"see": 1.0}}
+{"term": "allele", "context": {}}
+{"term": "amphipathic", "context": {}}
+{"term": "anaerobic", "context": {}}
+{"term": "analogous", "context": {}}
+{"term": "analysis", "context": {"data": 1.0}}
+{"term": "anatomy", "context": {}}
+{"term": "animal", "context": {"multicellularity": 0.48474553, "new": 0.34367568, "new theory": 0.48474553, "origin": 0.46518663, "theory": 0.44218998}}
+{"term": "animal multicellularity", "context": {"new": 0.39892303, "new theory": 0.55147741, "origin": 0.53032622, "theory": 0.5054574}}
+{"term": "animals", "context": {"hallucinate": 0.28384745, "hallucinate too": 0.2917575, "ones": 0.28384745, "ones seeing": 0.30050164, "ones seeing things": 0.31027677, "only": 0.2658327, "only ones": 0.2917575, "only ones seeing": 0.31027677, "seeing": 0.28384745, "seeing things": 0.2917575, "things": 0.2699832, "too": 0.27662615}}
+{"term": "animals hallucinate", "context": {"ones": 0.3110489, "ones seeing": 0.32837544, "ones seeing things": 0.33854519, "only": 0.29230687, "only ones": 0.31927828, "only ones seeing": 0.33854519, "seeing": 0.3110489, "seeing things": 0.31927828, "things": 0.29662493, "too": 0.30353607}}
+{"term": "animals hallucinate too", "context": {"ones": 0.32665306, "ones seeing": 0.34433176, "ones seeing things": 0.35470821, "only": 0.30753009, "only ones": 0.3350497, "only ones seeing": 0.35470821, "seeing": 0.32665306, "seeing things": 0.3350497, "things": 0.31193591}}
+{"term": "answers", "context": {"article": 0.212281, "biology": 0.07107912, "biology questions": 0.2140165, "biology questions search": 0.22383, "choice": 0.26888862, "find": 0.19940308, "needing": 0.24068047, "over": 0.1934948, "professionals": 0.23473603, "professionals needing": 0.24700868, "professors": 0.24344272, "professors students": 0.24068047, "questions": 0.22474497, "questions search": 0.21880053, "questions search over": 0.21880053, "search": 0.2140165, "search over": 0.2140165, "students": 0.19912413, "terms": 0.15907029, "terms news": 0.22913147, "terms news insights": 0.24068047}}
+{"term": "any", "context": {"below": 0.5346377, "contact": 0.84508137}}
+{"term": "apparatus", "context": {"golgi": 1.0}}
+{"term": "archived", "context": {"longer": 0.53310411, "longer updated": 0.57094184, "page": 0.32500067, "updated": 0.53310411}}
+{"term": "around", "context": {"ago": 0.18173896, "celled": 0.21250838, "celled certain": 0.22264164, "celled certain organisms": 0.22826545, "certain": 0.22826545, "certain organisms": 0.23433963, "life": 0.19557475, "life purportedly": 0.22826545, "life purportedly started": 0.22264164, "million": 0.17763597, "million years": 0.18834197, "million years ago": 0.19187222, "multicellular": 0.217406, "multicellular life": 0.23433963, "multicellular life purportedly": 0.23433963, "purportedly": 0.217406, "purportedly started": 0.21250838, "single": 0.15912131, "single celled": 0.20357021, "single celled certain": 0.21250838, "started": 0.19946723, "years": 0.18069223, "years ago": 0.18834197}}
+{"term": "arrive", "context": {"listen": 0.21539326, "listen listen": 0.54350446, "note": 0.63117513, "part": 0.50973189}}
+{"term": "arrive listen", "context": {"listen": 0.2777835, "listen listen": 0.63051631, "note": 0.72476583}}
+{"term": "article", "context": {"answers": 0.14955418, "facebook": 0.20451817, "facebook page": 0.2265168, "facebook page via": 0.25898442, "find": 0.14955418, "internet": 0.24638974, "love": 0.3701636, "news": 0.05970381, "page": 0.1583477, "page via": 0.24638974, "page via scitable": 0.27439907, "posted": 0.19297816, "student": 0.32955958, "talk": 0.294272, "via": 0.2265168, "via scitable": 0.24638974, "via scitable learncast": 0.25898442, "world": 0.14542881}}
+{"term": "articles", "context": {"all": 0.26492295, "biology": 0.12274267, "biology online": 0.17121469, "biology online biology": 0.23033802, "dictionary": 0.22617637, "dictionary online": 0.23033802, "fields": 0.30849481, "learn": 0.21033526, "learn biology": 0.20163797, "learn biology online": 0.21478655, "most": 0.18634074, "online": 0.198262, "online biology": 0.21478655, "over": 0.11461619, "see": 0.24475971, "see all": 0.36761813, "tutorials": 0.20163797, "tutorials dictionary": 0.25487642, "tutorials dictionary online": 0.2607613}}
+{"term": "articles tutorials", "context": {"biology": 0.19748578, "biology online": 0.28409185, "biology online biology": 0.35789444, "dictionary": 0.35269952, "dictionary online": 0.35789444, "learn": 0.28588138, "learn biology": 0.32206868, "learn biology online": 0.33848182, "online": 0.2917552, "online biology": 0.33848182}}
+{"term": "articles tutorials dictionary", "context": {"biology": 0.24181547, "biology online": 0.33157823, "biology online biology": 0.40807084, "learn": 0.33343299, "learn biology": 0.37093927, "learn biology online": 0.38795065, "online": 0.3395209, "online biology": 0.38795065}}
+{"term": "assortment", "context": {"independent": 0.75164508, "law": 0.65956779}}
+{"term": "audiences", "context": {}}
+{"term": "author", "context": {"exciting": 0.60277463, "really": 0.55329891, "really exciting": 0.57491135}}
+{"term": "authored", "context": {}}
+{"term": "authorized", "context": {"learncasting": 0.48867486, "list": 0.45564919, "reading": 0.45564919, "reading list": 0.4707795, "scitable": 0.35260626}}
+{"term": "authorized learncasting", "context": {"list": 0.52132987, "reading": 0.52132987, "reading list": 0.53784722, "scitable": 0.40884069}}
+{"term": "autotroph", "context": {}}
+{"term": "award", "context": {}}
+{"term": "aware", "context": {"yet": 1.0}}
+{"term": "back", "context": {}}
+{"term": "background", "context": {"find": 0.27212634, "image": 0.3689667, "listen": 0.12192761, "news": 0.15926985, "news page": 0.25776944, "news report": 0.23404208, "radio": 0.2878719, "radio listen": 0.28190703, "report": 0.22865364, "see": 0.33457813, "thumbnail": 0.37842065, "thumbnail image": 0.39823086}}
+{"term": "background listen", "context": {"listen": 0.2102933, "news": 0.26054355, "news page": 0.39309125, "news report": 0.36116212, "page": 0.32948718, "radio": 0.43359916, "radio listen": 0.42557243, "report": 0.35391107}}
+{"term": "bar", "context": {"bar bar": 0.44694101, "bar bar bar": 0.44694101, "com": 0.38186786, "failed": 0.39318494, "listen": 0.15602992, "news": 0.13094478, "part": 0.33579022, "www": 0.38186786}}
+{"term": "bar bar", "context": {"bar": 0.61956429, "bar bar bar": 0.78494591}}
+{"term": "bar bar bar", "context": {"bar": 0.61956429, "bar bar": 0.78494591}}
+{"term": "based", "context": {}}
+{"term": "believers", "context": {}}
+{"term": "below", "context": {"any": 0.4665522, "biology": 0.11608567, "discoveries": 0.2562446, "insights": 0.24318235, "insights discoveries": 0.281167, "news": 0.15413078, "news insights": 0.281167, "news insights discoveries": 0.29433328, "terms": 0.1986511, "terms news": 0.26439214, "terms news insights": 0.275229, "trends": 0.24592903, "use": 0.3604976}}
+{"term": "benign", "context": {}}
+{"term": "better", "context": {"changing": 0.20925067, "changing yourself": 0.20925067, "company": 0.23010052, "crispr": 0.20050962, "crispr company": 0.24288935, "ever": 0.25801533, "ever thought": 0.24288935, "genetically": 0.1766426, "genetically speaking": 0.23624875, "genetically speaking lately": 0.25801533, "lately": 0.24288935, "lately crispr": 0.25801533, "lately crispr company": 0.26675637, "speaking": 0.23010052, "speaking lately": 0.25010809, "speaking lately crispr": 0.26675637, "thought": 0.23624875, "yourself": 0.20476508}}
+{"term": "better genetically", "context": {"changing": 0.22933883, "changing yourself": 0.22933883, "company": 0.25064978, "crispr": 0.22040447, "crispr company": 0.26372144, "ever": 0.27918194, "ever thought": 0.26372144, "lately": 0.26372144, "lately crispr": 0.27918194, "lately crispr company": 0.28811629, "speaking": 0.25064978, "speaking lately": 0.27109983, "speaking lately crispr": 0.28811629, "thought": 0.25693398, "yourself": 0.22475404}}
+{"term": "better genetically speaking", "context": {"changing": 0.26163847, "changing yourself": 0.26163847, "company": 0.28409776, "crispr": 0.25222268, "crispr company": 0.29787379, "ever": 0.31416737, "ever thought": 0.29787379, "lately": 0.29787379, "lately crispr": 0.31416737, "lately crispr company": 0.32358315, "thought": 0.29072059, "yourself": 0.25680663}}
+{"term": "between", "context": {}}
+{"term": "beyond", "context": {}}
+{"term": "bible", "context": {}}
+{"term": "big", "context": {"problem": 0.50579693, "same": 0.46616708, "same sex": 0.53346746, "sex": 0.49220949}}
+{"term": "big problem", "context": {"same": 0.54248389, "same sex": 0.61617468, "sex": 0.57099912}}
+{"term": "binary", "context": {"fission": 1.0}}
+{"term": "binary fission", "context": {}}
+{"term": "binomial", "context": {"nomenclature": 1.0}}
+{"term": "binomial nomenclature", "context": {}}
+{"term": "biodiversity", "context": {}}
+{"term": "biohacking", "context": {"crispr": 0.35185973, "crispr diy": 0.50500452, "diy": 0.48377147, "genes": 0.45175472, "home": 0.4278411}}
+{"term": "biohacking genes", "context": {"crispr": 0.39935043, "crispr diy": 0.5632733, "diy": 0.54054591, "home": 0.48067925}}
+{"term": "biological", "context": {"sciences": 1.0}}
+{"term": "biological sciences", "context": {}}
+{"term": "biology", "context": {"answers": 0.05204541, "articles": 0.10331523, "articles tutorials": 0.13316554, "articles tutorials dictionary": 0.15732301, "below": 0.09058575, "biology articles": 0.08872081, "biology articles tutorials": 0.11922585, "biology online": 0.05779218, "cell": 0.18698832, "community": 0.21204186, "comprehensive": 0.11124026, "comprehensive database": 0.11922585, "database": 0.10405464, "dictionary": 0.10405464, "dictionary online": 0.10755759, "discoveries": 0.07965338, "ecology": 0.16561641, "exam": 0.12357848, "faculty": 0.19399841, "field": 0.13316554, "fields": 0.17334389, "genetics": 0.16839046, "insights": 0.06946044, "insights discoveries": 0.07844669, "latest trends": 0.14423299, "learn": 0.05899887, "learn biology": 0.08340013, "learn biology online": 0.09446758, "molecular": 0.22310931, "most": 0.09963501, "most comprehensive": 0.11922585, "most comprehensive database": 0.12821211, "needing": 0.07381306, "needing answers": 0.06535668, "new": 0.08690308, "new insights": 0.14423299, "news insights": 0.09910121, "news insights discoveries": 0.08872081, "online": 0.06295961, "online biology": 0.09446758, "online biology articles": 0.11512209, "over": 0.05991738, "paper": 0.13316554, "plants": 0.19399841, "preparing": 0.11512209, "professionals": 0.06946044, "professionals needing": 0.07844669, "professionals needing answers": 0.06946044, "professors": 0.07583563, "professors students": 0.07381306, "questions": 0.01648315, "questions search": 0.05779218, "questions search over": 0.05779218, "research": 0.14584646, "research paper": 0.14423299, "science": 0.07494374, "search": 0.05428922, "search over": 0.05428922, "set": 0.14423299, "since": 0.1099916, "students": 0.04338476, "success": 0.17334389, "terms": 0.03471114, "terms news": 0.06535668, "terms news insights": 0.07381306, "textbook": 0.27287472, "topics": 0.09717719, "topics since": 0.10071467, "trends": 0.07160377, "tutorials": 0.08340013, "tutorials dictionary": 0.12821211, "tutorials dictionary online": 0.13316554, "world": 0.09341944}}
+{"term": "biology articles", "context": {"biology": 0.13155122, "biology online": 0.26130676, "dictionary": 0.32990265, "dictionary online": 0.33509668, "learn": 0.26309598, "learn biology": 0.29927707, "learn biology online": 0.31568739, "online": 0.26896879, "tutorials": 0.29927707, "tutorials dictionary": 0.36572226, "tutorials dictionary online": 0.37306699}}
+{"term": "biology articles tutorials", "context": {"biology": 0.19137337, "biology online": 0.33183819, "dictionary": 0.4060956, "dictionary online": 0.41171831, "learn": 0.33377509, "learn biology": 0.37294236, "learn biology online": 0.39070709, "online": 0.34013261}}
+{"term": "biology below", "context": {"discoveries": 0.32239571, "insights": 0.30724712, "insights discoveries": 0.35129875, "news": 0.17327568, "news insights": 0.35129875, "news insights discoveries": 0.36656797, "terms": 0.25560327, "terms news": 0.33184458, "terms news insights": 0.34441233, "trends": 0.31043251}}
+{"term": "biology online", "context": {"articles": 0.18057919, "articles tutorials": 0.24003399, "articles tutorials dictionary": 0.27030377, "biology": 0.07241474, "biology articles": 0.22082039, "biology articles tutorials": 0.25904382, "comprehensive": 0.24903771, "comprehensive database": 0.25904382, "database": 0.24003399, "dictionary": 0.20355745, "dictionary online": 0.20794672, "learn": 0.20945873, "most": 0.2344961, "most comprehensive": 0.25904382, "most comprehensive database": 0.27030377, "online": 0.15206457, "tutorials": 0.17767694, "tutorials dictionary": 0.23382724, "tutorials dictionary online": 0.24003399, "world": 0.19537343}}
+{"term": "biology online biology", "context": {"articles": 0.27838536, "articles tutorials": 0.34651576, "articles tutorials dictionary": 0.3812025, "dictionary": 0.30471659, "dictionary online": 0.30974634, "learn": 0.31147898, "online": 0.24570989, "tutorials": 0.27505961, "tutorials dictionary": 0.33940332, "tutorials dictionary online": 0.34651576}}
+{"term": "biology questions", "context": {"answers": 0.2074304, "discoveries": 0.2166346, "insights": 0.20314235, "insights discoveries": 0.2423774, "needing": 0.23624393, "needing answers": 0.22505033, "news": 0.08381927, "news insights": 0.2423774, "news insights discoveries": 0.25597709, "over": 0.19051035, "professionals": 0.23048243, "professionals needing": 0.2423774, "professionals needing answers": 0.23048243, "professors": 0.23892117, "professors students": 0.23624393, "search": 0.21040051, "search over": 0.21040051, "students": 0.19596643, "terms": 0.15714521, "terms news": 0.22505033, "terms news insights": 0.23624393}}
+{"term": "biology questions search", "context": {"answers": 0.21791275, "discoveries": 0.22715814, "insights": 0.21360551, "insights discoveries": 0.25301614, "needing": 0.24685522, "needing answers": 0.23561153, "news": 0.09374844, "news insights": 0.25301614, "news insights discoveries": 0.26667669, "over": 0.20091697, "professionals": 0.24106793, "professionals needing": 0.25301614, "professionals needing answers": 0.24106793, "professors": 0.24954444, "professors students": 0.24685522, "students": 0.20639748, "terms": 0.16740252, "terms news": 0.23561153, "terms news insights": 0.24685522}}
+{"term": "biology terms", "context": {"comprehensive": 0.32731028, "comprehensive database": 0.33751712, "database": 0.31812593, "most": 0.31247695, "most comprehensive": 0.33751712, "most comprehensive database": 0.34900295, "since": 0.29931459, "topics": 0.30933547, "topics since": 0.31385693, "world": 0.24616973}}
+{"term": "biology tutorials", "context": {"exam": 0.36403683, "paper": 0.37540076, "preparing": 0.35401314, "research": 0.34695916, "research paper": 0.38851944, "set": 0.38851944, "success": 0.42302574}}
+{"term": "biologyonline", "context": {}}
+{"term": "biotic", "context": {}}
+{"term": "bit", "context": {"http": 1.0}}
+{"term": "blogs", "context": {}}
+{"term": "blood", "context": {"cell": 1.0}}
+{"term": "blood cell", "context": {}}
+{"term": "board", "context": {}}
+{"term": "bob", "context": {}}
+{"term": "body", "context": {}}
+{"term": "bond", "context": {"ionic": 1.0}}
+{"term": "book", "context": {}}
+{"term": "books", "context": {}}
+{"term": "botany", "context": {}}
+{"term": "both", "context": {"way": 1.0}}
+{"term": "box", "context": {}}
+{"term": "brain", "context": {"glitch": 0.39995562, "hallucination": 0.30337519, "perceiving": 0.36072195, "perceiving something": 0.36431066, "real": 0.33369057, "seems": 0.34767415, "seems real": 0.357274, "something": 0.3539562}}
+{"term": "brain glitch", "context": {"hallucination": 0.33255875, "perceiving": 0.3930802, "perceiving something": 0.39686758, "real": 0.36455237, "seems": 0.37931008, "seems real": 0.38944138, "something": 0.3859399}}
+{"term": "budding", "context": {}}
+{"term": "cancer", "context": {}}
+{"term": "carbon", "context": {}}
+{"term": "career", "context": {}}
+{"term": "careers", "context": {}}
+{"term": "catalog", "context": {}}
+{"term": "cause", "context": {}}
+{"term": "cell", "context": {"biology": 0.21688584, "blood": 0.56119394, "division": 0.56119394, "ecology": 0.41026663, "genetics": 0.39340125}}
+{"term": "cell biology", "context": {"ecology": 0.71931343, "genetics": 0.69468567}}
+{"term": "cell division", "context": {}}
+{"term": "celled", "context": {"ago": 0.22968993, "around": 0.23323463, "certain": 0.28075422, "certain organisms": 0.28742082, "life purportedly started": 0.27458191, "million": 0.22518677, "million years": 0.23693694, "million years ago": 0.2408115, "organisms": 0.28742082, "purportedly started": 0.26346033, "purportedly started around": 0.25841103, "single": 0.20486634, "started": 0.24914726, "started around": 0.24487514, "years": 0.22854111, "years ago": 0.23693694}}
+{"term": "celled certain", "context": {"ago": 0.25157819, "around": 0.25528138, "life purportedly started": 0.2984773, "million": 0.2468737, "million years": 0.25914922, "million years ago": 0.26319701, "organisms": 0.31189024, "purportedly started": 0.28685848, "purportedly started around": 0.28158341, "single": 0.22564475, "started": 0.27190546, "started around": 0.26744234, "years": 0.25037801, "years ago": 0.25914922}}
+{"term": "celled certain organisms", "context": {"ago": 0.26510108, "around": 0.26890581, "life purportedly started": 0.31328607, "million": 0.2602676, "million years": 0.27287969, "million years ago": 0.27703847, "purportedly started": 0.30134869, "purportedly started around": 0.29592899, "single": 0.23845659, "started": 0.28598569, "started around": 0.28140019, "years": 0.26386799, "years ago": 0.27287969}}
+{"term": "cells", "context": {}}
+{"term": "certain", "context": {"ago": 0.26357512, "around": 0.26735794, "celled": 0.29961408, "million": 0.25876946, "million years": 0.27130895, "million years ago": 0.27544379, "organisms": 0.32518412, "purportedly started around": 0.29422558, "single": 0.23708399, "single celled": 0.28914516, "started around": 0.27978041, "years": 0.26234912, "years ago": 0.27130895}}
+{"term": "certain organisms", "context": {"ago": 0.27898868, "around": 0.28288748, "celled": 0.31613256, "million": 0.27403568, "million years": 0.28695962, "million years ago": 0.29122123, "purportedly started around": 0.31057886, "single": 0.25168536, "single celled": 0.30534268, "started around": 0.29569081, "years": 0.2777251, "years ago": 0.28695962}}
+{"term": "change", "context": {"learncast": 0.41709805, "learncast settings": 0.69412383, "settings": 0.58670378}}
+{"term": "change learncast", "context": {"settings": 1.0}}
+{"term": "change learncast settings", "context": {}}
+{"term": "changing", "context": {"better": 0.20794389, "better genetically": 0.22297541, "better genetically speaking": 0.2413725, "crispr": 0.19925744, "crispr company": 0.2413725, "ever": 0.25640402, "ever thought": 0.2413725, "genetically": 0.17553946, "genetically speaking": 0.23477337, "genetically speaking lately": 0.25640402, "lately": 0.2413725, "lately crispr": 0.25640402, "lately crispr company": 0.26509047, "speaking": 0.22866353, "speaking lately": 0.24854616, "speaking lately crispr": 0.26509047, "thought": 0.23477337, "yourself": 0.20348632}}
+{"term": "changing yourself", "context": {"better": 0.20682179, "better genetically": 0.2217722, "better genetically speaking": 0.24007001, "company": 0.22742963, "crispr": 0.19818221, "crispr company": 0.24007001, "ever": 0.25502042, "ever thought": 0.24007001, "genetically": 0.17459222, "genetically speaking": 0.23350649, "genetically speaking lately": 0.25502042, "lately": 0.24007001, "lately crispr": 0.25502042, "lately crispr company": 0.26366, "speaking": 0.22742963, "speaking lately": 0.24720496, "speaking lately crispr": 0.26366, "thought": 0.23350649}}
+{"term": "chat", "context": {"scitable": 1.0}}
+{"term": "chief", "context": {"editor": 1.0}}
+{"term": "children", "context": {"wives": 1.0}}
+{"term": "chloroplast", "context": {}}
+{"term": "choice", "context": {"answers": 0.25923894, "needing": 0.28790046, "needing answers": 0.27676592, "professionals": 0.28216935, "professionals needing": 0.29400156, "professionals needing answers": 0.28216935, "professors": 0.29056357, "professors students": 0.28790046, "resource": 0.31509629, "since": 0.30834097, "students": 0.24783546, "topics since": 0.32332186}}
+{"term": "chromosomes", "context": {}}
+{"term": "class", "context": {}}
+{"term": "classes", "context": {}}
+{"term": "close", "context": {}}
+{"term": "codominance", "context": {}}
+{"term": "college", "context": {"science": 1.0}}
+{"term": "com", "context": {"bar": 0.57045386, "listen": 0.25572774, "news": 0.3043351, "www": 0.71872517}}
+{"term": "combining", "context": {}}
+{"term": "command", "context": {}}
+{"term": "commensalism", "context": {}}
+{"term": "communication", "context": {"scientific": 1.0}}
+{"term": "community", "context": {"biology": 0.43755174, "scientific": 0.89919324}}
+{"term": "company", "context": {"better": 0.24462263, "better genetically": 0.26070324, "better genetically speaking": 0.28038431, "changing yourself": 0.24462263, "crispr": 0.23532992, "genetically": 0.2099566, "genetically speaking": 0.27332461, "genetically speaking lately": 0.29646492, "lately": 0.28038431, "lately crispr": 0.29646492, "speaking": 0.26678835, "speaking lately": 0.28805864, "speaking lately crispr": 0.30575763, "yourself": 0.23985394}}
+{"term": "comprehensive", "context": {"biology": 0.1583093, "biology online": 0.28284701, "biology terms": 0.3644349, "database": 0.34868448, "most": 0.34239478, "online": 0.21937831, "since": 0.3277395, "terms": 0.2499997, "topics": 0.33889699, "topics since": 0.34393128, "world": 0.26856677}}
+{"term": "comprehensive database", "context": {"biology": 0.17449126, "biology online": 0.30256489, "biology terms": 0.38646924, "most": 0.36380335, "online": 0.23729416, "since": 0.34873198, "terms": 0.26878497, "topics": 0.36020625, "topics since": 0.36538348, "world": 0.2878792}}
+{"term": "conditions", "context": {}}
+{"term": "contact", "context": {"any": 1.0}}
+{"term": "content", "context": {"skip": 1.0}}
+{"term": "convergent", "context": {"evolution": 1.0}}
+{"term": "convergent evolution", "context": {}}
+{"term": "convoluted", "context": {}}
+{"term": "copy", "context": {"magazine": 1.0}}
+{"term": "coronavirus", "context": {"covid": 1.0}}
+{"term": "coronavirus covid", "context": {}}
+{"term": "country", "context": {"listen": 1.0}}
+{"term": "coverage", "context": {}}
+{"term": "covid", "context": {"coronavirus": 1.0}}
+{"term": "create", "context": {}}
+{"term": "created", "context": {}}
+{"term": "creator", "context": {}}
+{"term": "crispr", "context": {"better": 0.17449731, "better genetically": 0.18766098, "better genetically speaking": 0.20377201, "biohacking": 0.26698112, "biohacking genes": 0.28309215, "changing": 0.17449731, "changing yourself": 0.17449731, "company": 0.19264229, "diy": 0.26698112, "diy biohacking": 0.30386288, "diy biohacking genes": 0.33313758, "genes": 0.24268772, "genetically": 0.14611952, "genetically speaking": 0.19799291, "genetically speaking lately": 0.21693568, "home": 0.22454274, "lately": 0.20377201, "speaking": 0.19264229, "speaking lately": 0.21005426, "yourself": 0.17059364}}
+{"term": "crispr company", "context": {"better": 0.27062656, "better genetically": 0.28747988, "better genetically speaking": 0.30810668, "changing": 0.27062656, "changing yourself": 0.27062656, "genetically": 0.23429475, "genetically speaking": 0.30070774, "genetically speaking lately": 0.32496, "lately": 0.30810668, "speaking": 0.2938574, "speaking lately": 0.31614978, "yourself": 0.26562873}}
+{"term": "crispr diy", "context": {"biohacking": 0.51613348, "biohacking genes": 0.53783445, "genes": 0.48341117, "home": 0.45897055}}
+{"term": "crispr diy biohacking", "context": {"genes": 0.72296427, "home": 0.69088542}}
+{"term": "crop", "context": {"again": 0.26808705, "curing": 0.26305071, "fertile": 0.2792541, "fertile again": 0.28550032, "genetically": 0.19154688, "genetically curing": 0.26808705, "infertile": 0.26808705, "into": 0.28550032, "into fertile": 0.299728, "into fertile again": 0.30794993, "plant": 0.22516354, "plant into": 0.30794993, "plant into fertile": 0.32756155}}
+{"term": "crop plant", "context": {"again": 0.31069216, "curing": 0.30526956, "fertile": 0.32271566, "fertile again": 0.32944095, "genetically": 0.22828174, "genetically curing": 0.31069216, "infertile": 0.31069216, "into": 0.32944095, "into fertile": 0.34475982, "into fertile again": 0.35361233}}
+{"term": "crop plant into", "context": {"again": 0.38552754, "curing": 0.37939075, "fertile": 0.39913461, "fertile again": 0.40674566, "genetically": 0.29226314, "genetically curing": 0.38552754, "infertile": 0.38552754}}
+{"term": "cross", "context": {"linking": 1.0}}
+{"term": "cross linking", "context": {}}
+{"term": "curing", "context": {"again": 0.23313942, "crop": 0.24347545, "crop plant": 0.26242576, "crop plant into": 0.28818804, "fertile": 0.24347545, "fertile again": 0.24925685, "genetically": 0.16229508, "infertile": 0.23313942, "infertile crop": 0.24925685, "infertile crop plant": 0.27003585, "into": 0.24925685, "into fertile": 0.26242576, "into fertile again": 0.27003585, "plant": 0.19341011, "plant into": 0.27003585, "plant into fertile": 0.28818804}}
+{"term": "currently", "context": {"resources": 0.70710678, "teaching": 0.70710678}}
+{"term": "custom", "context": {"getting": 0.51818671, "getting used": 0.55662422, "phone": 0.41301573, "used": 0.50106887}}
+{"term": "cycle", "context": {}}
+{"term": "cytokinesis", "context": {}}
+{"term": "cytoplasm", "context": {}}
+{"term": "data", "context": {"analysis": 1.0}}
+{"term": "data analysis", "context": {}}
+{"term": "database", "context": {"biology": 0.14306113, "biology online": 0.26337527, "biology terms": 0.34219619, "comprehensive": 0.3368592, "most": 0.32090353, "most comprehensive": 0.34783831, "online": 0.20205905, "since": 0.30674528, "terms": 0.23164195, "topics": 0.31752437, "topics since": 0.32238793, "world": 0.24957933}}
+{"term": "daughter", "context": {}}
+{"term": "days", "context": {"focus": 0.35966297, "focus solely": 0.36697893, "gone": 0.43327282, "isolate": 0.3467019, "scientists": 0.36697893, "simpler": 0.40498207, "solely": 0.35966297}}
+{"term": "dead", "context": {}}
+{"term": "deal", "context": {"like": 0.9325029, "listen": 0.36116249}}
+{"term": "dealo", "context": {"seg": 1.0}}
+{"term": "deals", "context": {}}
+{"term": "dependent", "context": {}}
+{"term": "describes", "context": {"tutorial": 1.0}}
+{"term": "desiccation", "context": {}}
+{"term": "despite", "context": {"part": 1.0}}
+{"term": "developed", "context": {}}
+{"term": "dex", "context": {}}
+{"term": "diaphoretic", "context": {}}
+{"term": "dichotomous", "context": {}}
+{"term": "dictionary", "context": {"articles": 0.25864122, "articles tutorials": 0.32310425, "biology": 0.14136543, "biology articles": 0.30227217, "biology articles tutorials": 0.34371539, "biology online": 0.22070432, "biology online biology": 0.28831408, "learn": 0.22234369, "learn biology": 0.25549449, "learn biology online": 0.27053039, "online": 0.22772463, "online biology": 0.27053039, "online biology articles": 0.29859097, "tutorials": 0.25549449}}
+{"term": "dictionary online", "context": {"articles": 0.26229216, "articles tutorials": 0.32648401, "biology": 0.14550972, "biology articles": 0.30573957, "biology articles tutorials": 0.34700845, "biology online": 0.22451485, "biology online biology": 0.29184019, "learn": 0.22614733, "learn biology": 0.25915867, "learn biology online": 0.27413131, "online": 0.16418029, "online biology": 0.27413131, "online biology articles": 0.30207385, "tutorials": 0.25915867}}
+{"term": "differentiation", "context": {}}
+{"term": "diffusion", "context": {"facilitated": 1.0}}
+{"term": "digital", "context": {"age": 0.28449571, "engagement": 0.3092255, "engagement rising": 0.33255455, "engagement rising expectations": 0.34802604, "expectations": 0.2918008, "public": 0.2918008, "public engagement": 0.31991342, "public engagement rising": 0.34802604, "rising": 0.3092255, "rising expectations": 0.31991342}}
+{"term": "digital age", "context": {"engagement": 0.32280881, "engagement rising": 0.34660058, "engagement rising expectations": 0.36237894, "expectations": 0.3050385, "public": 0.3050385, "public engagement": 0.33370872, "public engagement rising": 0.36237894, "rising": 0.32280881, "rising expectations": 0.33370872}}
+{"term": "diploid", "context": {}}
+{"term": "director", "context": {}}
+{"term": "dis", "context": {}}
+{"term": "discoveries", "context": {"below": 0.28503507, "biology": 0.11354461, "biology below": 0.30922816, "biology questions": 0.23329496, "biology questions search": 0.24353795, "insights": 0.25492128, "news": 0.12642161, "news insights": 0.29717372, "over": 0.21187513, "questions": 0.17940301, "questions search": 0.23828836, "questions search over": 0.23828836, "search": 0.23329496, "search over": 0.23329496, "terms": 0.17594404, "terms news": 0.24907143, "terms news insights": 0.26112588, "trends": 0.25797657}}
+{"term": "disease", "context": {}}
+{"term": "distres", "context": {"quite": 0.43020666, "quite scary": 0.44208252, "real": 0.36316862, "scary": 0.44208252, "seems": 0.37731532, "seems real": 0.38702716}}
+{"term": "diversity", "context": {"dna": 0.214241, "fecundity": 0.23872407, "genetic": 0.24268471, "improve": 0.21017326, "improve genetic": 0.2185413, "increase": 0.22795792, "increase fecundity": 0.23314858, "mitochondrial": 0.22795792, "mitochondrial dna": 0.22795792, "modifying": 0.24474607, "modifying plant": 0.24474607, "modifying plant mitochondrial": 0.24474607, "plant": 0.18657531, "plant mitochondrial": 0.23872407, "plant mitochondrial dna": 0.23872407, "survival": 0.24474607, "thereby": 0.214241, "thereby increase": 0.22310238, "thereby increase fecundity": 0.22795792}}
+{"term": "division", "context": {"cell": 1.0}}
+{"term": "diy", "context": {"biohacking": 0.48377147, "biohacking genes": 0.50500452, "crispr": 0.35185973, "genes": 0.45175472, "home": 0.4278411}}
+{"term": "diy biohacking", "context": {"crispr": 0.50147033, "genes": 0.62656024, "home": 0.59661526}}
+{"term": "diy biohacking genes", "context": {"crispr": 0.64873988, "home": 0.76101023}}
+{"term": "dna", "context": {"diversity": 0.21847547, "fecundity": 0.24958347, "genetic": 0.22251439, "genetic diversity": 0.22900178, "improve": 0.22046835, "improve genetic": 0.22900178, "improve genetic diversity": 0.23365301, "increase": 0.23860452, "increase fecundity": 0.24389778, "mitochondrial": 0.23860452, "modifying": 0.25572449, "modifying plant": 0.25572449, "modifying plant mitochondrial": 0.25572449, "plant": 0.19640399, "plant mitochondrial": 0.24958347, "thereby": 0.22461649, "thereby increase": 0.23365301, "thereby increase fecundity": 0.23860452}}
+{"term": "doing", "context": {}}
+{"term": "dominance", "context": {"incomplete": 0.79989543, "law": 0.60013941}}
+{"term": "due", "context": {}}
+{"term": "each", "context": {"each other": 0.42335968, "each other wives": 0.46056271, "married": 0.36774431, "other": 0.36609104, "other wives": 0.46056271, "wives": 0.35675207}}
+{"term": "each other", "context": {"each": 0.42335968, "each other wives": 0.46056271, "married": 0.36774431, "other": 0.36609104, "other wives": 0.46056271, "wives": 0.35675207}}
+{"term": "each other wives", "context": {"each": 0.53150578, "each other": 0.53150578, "married": 0.46732367, "other": 0.46541573}}
+{"term": "early", "context": {}}
+{"term": "easily", "context": {"information": 1.0}}
+{"term": "eastern", "context": {"university": 1.0}}
+{"term": "easy", "context": {}}
+{"term": "ebooks", "context": {}}
+{"term": "ecological", "context": {}}
+{"term": "ecology", "context": {"biology": 0.1896513, "cell": 0.40504376, "cell biology": 0.48632311, "fields": 0.42933555, "genetics": 0.37765406, "molecular": 0.48632311}}
+{"term": "ecosystem", "context": {}}
+{"term": "edited", "context": {"group": 1.0}}
+{"term": "editor", "context": {"chief": 1.0}}
+{"term": "education", "context": {"nature": 0.40405145, "other": 0.33267454, "science": 0.32275243, "sciences": 0.38810958, "scientific": 0.40405145, "textbooks": 0.55499039}}
+{"term": "educational", "context": {"learning": 1.0}}
+{"term": "effects", "context": {}}
+{"term": "endemic", "context": {}}
+{"term": "endocytosis", "context": {}}
+{"term": "endosymbiotic", "context": {"theory": 1.0}}
+{"term": "endosymbiotic theory", "context": {}}
+{"term": "eng", "context": {"eng eng": 0.70710678, "eng eng eng": 0.70710678}}
+{"term": "eng eng", "context": {"eng": 0.70710678, "eng eng eng": 0.70710678}}
+{"term": "eng eng eng", "context": {"eng": 0.70710678, "eng eng": 0.70710678}}
+{"term": "engagement", "context": {"age": 0.36389022, "digital": 0.36389022, "digital age": 0.37248671, "expectations": 0.37248671, "public": 0.37248671, "rising": 0.39299173, "rising expectations": 0.40556906}}
+{"term": "engagement rising", "context": {"age": 0.44137112, "digital": 0.44137112, "digital age": 0.45106654, "expectations": 0.45106654, "public": 0.45106654}}
+{"term": "engagement rising expectations", "context": {"age": 0.4947803, "digital": 0.4947803, "digital age": 0.50516577, "public": 0.50516577}}
+{"term": "engaging", "context": {"exclusively": 0.44264514, "focus": 0.39464752, "focus solely": 0.40239588, "isolate": 0.3809204, "solely": 0.39464752, "work": 0.43075417}}
+{"term": "engaging exclusively", "context": {"focus": 0.44040287, "focus solely": 0.44870791, "isolate": 0.42568954, "solely": 0.44040287, "work": 0.47910359}}
+{"term": "english", "context": {"listen": 0.24077533, "news": 0.28971412, "news news": 0.75025726, "news report": 0.3877067, "report": 0.38064488}}
+{"term": "enthusiastically", "context": {}}
+{"term": "entire", "context": {}}
+{"term": "environment", "context": {"life": 1.0}}
+{"term": "environmental", "context": {}}
+{"term": "epistasis", "context": {}}
+{"term": "equal", "context": {}}
+{"term": "erb", "context": {}}
+{"term": "erv", "context": {"erv erv": 1.0}}
+{"term": "erv erv", "context": {"erv": 1.0}}
+{"term": "erv erv erv", "context": {}}
+{"term": "eukaryotic", "context": {}}
+{"term": "even", "context": {"same": 0.54248389, "same sex": 0.61617468, "sex": 0.57099912}}
+{"term": "ever", "context": {"better": 0.30176737, "better genetically": 0.31945828, "better genetically speaking": 0.34111021, "changing": 0.30176737, "changing yourself": 0.30176737, "genetically": 0.2636299, "genetically speaking": 0.33334355, "genetically speaking lately": 0.35880112, "thought": 0.33334355, "yourself": 0.29652115}}
+{"term": "ever thought", "context": {"better": 0.26834278, "better genetically": 0.28505387, "better genetically speaking": 0.3055066, "changing": 0.26834278, "changing yourself": 0.26834278, "genetically": 0.23231757, "genetically speaking": 0.2981701, "genetically speaking lately": 0.32221769, "speaking": 0.29137757, "speaking lately": 0.31348182, "speaking lately crispr": 0.33187475, "yourself": 0.26338712}}
+{"term": "evolution", "context": {"convergent": 1.0}}
+{"term": "evolutionary", "context": {}}
+{"term": "exam", "context": {"biology": 0.15781182, "biology tutorials": 0.3921925, "paper": 0.3921925, "preparing": 0.36915071, "research": 0.36155115, "research paper": 0.40632583, "set": 0.40632583, "tutorials": 0.26508994}}
+{"term": "exchange", "context": {}}
+{"term": "exciting", "context": {"author": 0.698593, "news": 0.31743193, "really": 0.64125252}}
+{"term": "exclusively", "context": {"engaging": 0.41423446, "focus": 0.35647145, "focus solely": 0.36372249, "isolate": 0.3436254, "solely": 0.35647145, "work": 0.39026064, "work engaging": 0.41423446}}
+{"term": "expectations", "context": {"age": 0.30785128, "digital": 0.30785128, "digital age": 0.31555818, "engagement": 0.33394133, "engagement rising": 0.35855359, "public": 0.31555818, "public engagement": 0.34521714, "public engagement rising": 0.37487609, "rising": 0.33394133}}
+{"term": "experience", "context": {}}
+{"term": "experimental", "context": {}}
+{"term": "expert", "context": {}}
+{"term": "exudate", "context": {}}
+{"term": "facebook", "context": {"article": 0.25034962, "learncast": 0.25084558, "page": 0.20895349, "page via": 0.33891077, "page via scitable": 0.37319685, "posted": 0.27352994, "scitable": 0.237103, "scitable learncast": 0.32587581, "via": 0.31458442, "via scitable": 0.33891077, "via scitable learncast": 0.35432786}}
+{"term": "facebook page", "context": {"article": 0.30356216, "learncast": 0.30410512, "posted": 0.32893982, "scitable": 0.28905984, "scitable learncast": 0.38624773, "via": 0.37388599, "via scitable": 0.40051832, "via scitable learncast": 0.41739684}}
+{"term": "facebook page via", "context": {"article": 0.4223463, "learncast": 0.42300702, "posted": 0.45322787, "scitable": 0.40469871, "scitable learncast": 0.52296474}}
+{"term": "facilitated", "context": {"diffusion": 1.0}}
+{"term": "facilitated diffusion", "context": {}}
+{"term": "fact", "context": {}}
+{"term": "faculty", "context": {"biology": 0.29883733, "future": 0.80979668, "science": 0.50490156}}
+{"term": "failed", "context": {"bar": 0.45175862, "get": 0.42442218, "listen": 0.19052441, "real": 0.40279539, "yfrog": 0.6459383}}
+{"term": "failed failed", "context": {}}
+{"term": "family", "context": {}}
+{"term": "fastidious", "context": {}}
+{"term": "featured", "context": {"terms": 1.0}}
+{"term": "featured terms", "context": {}}
+{"term": "fecundity", "context": {"diversity": 0.26232658, "dna": 0.26894396, "genetic": 0.2666788, "genetic diversity": 0.27366943, "improve": 0.26447405, "improve genetic": 0.27366943, "improve genetic diversity": 0.27868146, "increase": 0.28401706, "mitochondrial dna": 0.28401706, "plant mitochondrial dna": 0.29584766, "survival": 0.30246505, "thereby": 0.26894396, "thereby increase": 0.27868146}}
+{"term": "fertile", "context": {"again": 0.26808705, "crop": 0.2792541, "crop plant": 0.299728, "crop plant into": 0.32756155, "curing": 0.26305071, "genetically": 0.19154688, "genetically curing": 0.26808705, "infertile": 0.26808705, "infertile crop": 0.28550032, "infertile crop plant": 0.30794993, "into": 0.28550032, "plant": 0.22516354, "plant into": 0.30794993}}
+{"term": "fertile again", "context": {"crop": 0.28989066, "crop plant": 0.3106794, "crop plant into": 0.33894097, "curing": 0.2734381, "genetically": 0.20083471, "genetically curing": 0.27855189, "infertile": 0.27855189, "infertile crop": 0.29623294, "infertile crop plant": 0.31902777, "into": 0.29623294, "plant": 0.23496831, "plant into": 0.31902777}}
+{"term": "few", "context": {"years": 1.0}}
+{"term": "fff", "context": {"listen": 1.0}}
+{"term": "fibrocartilage", "context": {}}
+{"term": "field", "context": {"biology": 0.18515977, "insights": 0.32306166, "latest": 0.44523001, "latest trends": 0.45574805, "new": 0.37603378, "new insights": 0.45574805, "trends": 0.32604186}}
+{"term": "fields", "context": {"articles": 0.44688549, "biology": 0.298324, "ecology": 0.64524407, "other": 0.54309874}}
+{"term": "find", "context": {"answers": 0.11663302, "article": 0.12416545, "background": 0.16358467, "idea": 0.26003752, "information": 0.199194, "listen": 0.03785224, "more": 0.1954581, "org": 0.26003752, "out": 0.25608062, "plz": 0.23872747, "problem": 0.18143345, "questions": 0.08822516, "single": 0.14477292, "single single": 0.29979116, "single thing": 0.29979116, "student": 0.25328239, "teenager": 0.24829208, "thing": 0.22592966, "why": 0.17705328, "wrong": 0.26003752, "wrong idea": 0.29979116}}
+{"term": "find out", "context": {"listen": 0.40002754, "teenager": 0.91650312}}
+{"term": "first", "context": {"science": 1.0}}
+{"term": "fission", "context": {"binary": 1.0}}
+{"term": "five", "context": {"year": 1.0}}
+{"term": "flagella", "context": {}}
+{"term": "fluid", "context": {"model": 0.53228682, "mosaic": 0.56763455, "mosaic model": 0.62806191}}
+{"term": "fluid mosaic", "context": {"model": 1.0}}
+{"term": "fluid mosaic model", "context": {}}
+{"term": "focus", "context": {"days": 0.29171074, "engaging": 0.30222303, "engaging exclusively": 0.31465643, "exclusively": 0.29171074, "isolate": 0.24444163, "scientists": 0.26088765, "simpler": 0.29171074, "simpler days": 0.30222303, "solely": 0.25495392, "work": 0.28260458, "work engaging": 0.30222303, "work engaging exclusively": 0.31465643}}
+{"term": "focus solely", "context": {"days": 0.3016916, "engaging": 0.31234683, "engaging exclusively": 0.32494929, "exclusively": 0.3016916, "isolate": 0.25377976, "scientists": 0.2704494, "simpler": 0.3016916, "simpler days": 0.31234683, "work": 0.29246162, "work engaging": 0.31234683, "work engaging exclusively": 0.32494929}}
+{"term": "following", "context": {"following questions": 0.396867, "following questions listen": 0.42734761, "listen": 0.18929885, "part": 0.34222252, "questions": 0.301713, "questions listen": 0.43292937, "year": 0.47797669}}
+{"term": "following questions", "context": {"following": 0.43671845, "following questions listen": 0.48530005, "listen": 0.22334761, "questions": 0.29747909, "questions listen": 0.49144232, "why": 0.4403037}}
+{"term": "following questions listen", "context": {"following": 0.59456144, "following questions": 0.61357727, "listen": 0.28081897, "questions": 0.43721886}}
+{"term": "force", "context": {}}
+{"term": "forest", "context": {}}
+{"term": "form", "context": {}}
+{"term": "forum", "context": {}}
+{"term": "founded", "context": {}}
+{"term": "free", "context": {}}
+{"term": "frequency", "context": {}}
+{"term": "front", "context": {"story": 1.0}}
+{"term": "fuck", "context": {"listen": 1.0}}
+{"term": "future", "context": {"faculty": 1.0}}
+{"term": "gamete", "context": {}}
+{"term": "gandalf", "context": {"listen": 1.0}}
+{"term": "gene", "context": {}}
+{"term": "genes", "context": {"biohacking": 0.37755445, "crispr": 0.26730908, "crispr diy": 0.39529999, "crispr diy biohacking": 0.45042268, "diy": 0.37755445, "diy biohacking": 0.41817797, "home": 0.33081058}}
+{"term": "genetic", "context": {"diversity": 0.24473587, "dna": 0.22004586, "fecundity": 0.24473587, "improve": 0.21594375, "increase": 0.23387872, "increase fecundity": 0.23911325, "mitochondrial": 0.23387872, "mitochondrial dna": 0.23387872, "modifying": 0.25080876, "modifying plant": 0.25080876, "modifying plant mitochondrial": 0.25080876, "plant": 0.19214635, "plant mitochondrial": 0.24473587, "plant mitochondrial dna": 0.24473587, "survival": 0.25080876, "thereby": 0.22004586, "thereby increase": 0.22898214, "thereby increase fecundity": 0.23387872}}
+{"term": "genetic diversity", "context": {"dna": 0.22737383, "fecundity": 0.25216333, "improve": 0.22325519, "increase": 0.24126243, "increase fecundity": 0.24651805, "mitochondrial": 0.24126243, "mitochondrial dna": 0.24126243, "modifying": 0.25826069, "modifying plant": 0.25826069, "modifying plant mitochondrial": 0.25826069, "plant": 0.19936189, "plant mitochondrial": 0.25216333, "plant mitochondrial dna": 0.25216333, "survival": 0.25826069, "thereby": 0.22737383, "thereby increase": 0.23634612, "thereby increase fecundity": 0.24126243}}
+{"term": "genetically", "context": {"again": 0.16186994, "better": 0.14910225, "changing": 0.14910225, "changing yourself": 0.14910225, "company": 0.1667014, "crispr": 0.14172402, "crispr company": 0.17749633, "crop": 0.17189106, "crop plant": 0.19026401, "crop plant into": 0.21524139, "curing": 0.15735041, "ever": 0.19026401, "ever thought": 0.17749633, "fertile": 0.17189106, "fertile again": 0.17749633, "infertile": 0.16186994, "infertile crop": 0.17749633, "infertile crop plant": 0.19764224, "into": 0.17749633, "into fertile": 0.19026401, "into fertile again": 0.19764224, "lately": 0.17749633, "lately crispr": 0.19026401, "lately crispr company": 0.19764224, "plant": 0.12335107, "plant into": 0.19764224, "plant into fertile": 0.21524139, "speaking": 0.1667014, "speaking lately": 0.18358959, "speaking lately crispr": 0.19764224, "thought": 0.17189106, "yourself": 0.14531601}}
+{"term": "genetically curing", "context": {"again": 0.23668319, "crop": 0.24697064, "crop plant": 0.26583188, "crop plant into": 0.29147307, "fertile": 0.24697064, "fertile again": 0.25272487, "infertile": 0.23668319, "infertile crop": 0.25272487, "infertile crop plant": 0.2734062, "into": 0.25272487, "into fertile": 0.26583188, "into fertile again": 0.2734062, "plant": 0.19714063, "plant into": 0.2734062, "plant into fertile": 0.29147307}}
+{"term": "genetically speaking", "context": {"better": 0.25247578, "changing": 0.25247578, "changing yourself": 0.25247578, "company": 0.27475773, "crispr": 0.24313435, "crispr company": 0.28842498, "ever": 0.3045899, "ever thought": 0.28842498, "lately": 0.28842498, "lately crispr": 0.3045899, "lately crispr company": 0.31393134, "thought": 0.28132826, "yourself": 0.2476821}}
+{"term": "genetically speaking lately", "context": {"better": 0.2980562, "changing": 0.2980562, "changing yourself": 0.2980562, "company": 0.32214169, "crispr": 0.28795865, "crispr company": 0.3369152, "ever": 0.35438854, "ever thought": 0.3369152, "thought": 0.32924406, "yourself": 0.2928745}}
+{"term": "genetics", "context": {"biology": 0.19110838, "cell": 0.38492957, "cell biology": 0.46548411, "ecology": 0.37428631, "other": 0.30692646, "population": 0.52196349, "research": 0.30313589}}
+{"term": "genome", "context": {}}
+{"term": "genomics", "context": {}}
+{"term": "genotype", "context": {}}
+{"term": "genus", "context": {}}
+{"term": "get", "context": {"failed": 0.41373385, "listen": 0.16966142, "magazine": 0.51941422, "questions": 0.22465563, "real": 0.35790186, "same": 0.36650294, "see": 0.35851244, "single": 0.29804146}}
+{"term": "getting", "context": {"custom": 0.69104237, "used": 0.72281425}}
+{"term": "getting used", "context": {"custom": 1.0}}
+{"term": "given", "context": {}}
+{"term": "glitch", "context": {"brain": 0.39995562, "hallucination": 0.30337519, "perceiving": 0.36072195, "perceiving something": 0.36431066, "real": 0.33369057, "seems": 0.34767415, "seems real": 0.357274, "something": 0.3539562}}
+{"term": "global", "context": {}}
+{"term": "glossary", "context": {}}
+{"term": "glycogenolysis", "context": {}}
+{"term": "goals", "context": {"life": 0.56542524, "make": 0.82479955}}
+{"term": "god", "context": {}}
+{"term": "golgi", "context": {"apparatus": 1.0}}
+{"term": "golgi apparatus", "context": {}}
+{"term": "gone", "context": {"days": 0.46413514, "isolate": 0.40170364, "scientists": 0.42342502, "simpler": 0.46413514, "simpler days": 0.47801943}}
+{"term": "gonzaga", "context": {"maria": 0.53495491, "maria victoria": 0.62521608, "victoria": 0.56826762}}
+{"term": "got", "context": {}}
+{"term": "ground", "context": {"listen": 0.37522796, "news": 0.44357495, "news report": 0.58042951, "report": 0.57056711}}
+{"term": "ground listen", "context": {"listen": 0.37522796, "news": 0.44357495, "news report": 0.58042951, "report": 0.57056711}}
+{"term": "group", "context": {"edited": 0.54601772, "nature": 0.40345754, "nature publishing": 0.54601772, "publishing": 0.49086792}}
+{"term": "growth", "context": {}}
+{"term": "guanine", "context": {}}
+{"term": "hallucinate", "context": {"animals": 0.29014496, "ones": 0.29752648, "ones seeing": 0.31455016, "ones seeing things": 0.32454216, "only": 0.27911204, "only ones": 0.30561201, "only ones seeing": 0.32454216, "seeing": 0.29752648, "seeing things": 0.30561201, "things": 0.28335462, "too": 0.29014496}}
+{"term": "hallucinate too", "context": {"animals": 0.30353607, "ones": 0.3110489, "ones seeing": 0.32837544, "ones seeing things": 0.33854519, "only": 0.29230687, "only ones": 0.31927828, "only ones seeing": 0.33854519, "seeing": 0.3110489, "seeing things": 0.31927828, "things": 0.29662493}}
+{"term": "hallucination", "context": {"brain": 0.25303557, "brain glitch": 0.26282663, "glitch": 0.25303557, "ones": 0.22968527, "ones seeing": 0.24439925, "ones seeing things": 0.25303557, "only": 0.21376923, "only ones": 0.23667379, "only ones seeing": 0.25303557, "perceiving": 0.25004234, "perceiving something": 0.25303557, "seeing": 0.22968527, "seeing things": 0.23667379, "seems": 0.23915959, "seems real": 0.24716652, "something": 0.24439925, "things": 0.2174362}}
+{"term": "hand", "context": {}}
+{"term": "haploid", "context": {}}
+{"term": "having", "context": {}}
+{"term": "health", "context": {"leading": 0.85329838, "world": 0.52142294}}
+{"term": "hear", "context": {"listen": 1.0}}
+{"term": "heart", "context": {"word": 1.0}}
+{"term": "heed", "context": {}}
+{"term": "held", "context": {}}
+{"term": "help", "context": {}}
+{"term": "helping", "context": {}}
+{"term": "heterotroph", "context": {}}
+{"term": "high", "context": {"science": 0.61692356, "teaching": 0.78702307}}
+{"term": "him", "context": {}}
+{"term": "home", "context": {"biohacking": 0.32147637, "biohacking genes": 0.33743071, "crispr": 0.22235894, "crispr diy": 0.33743071, "crispr diy biohacking": 0.38698942, "diy": 0.32147637, "diy biohacking": 0.35799943, "diy biohacking genes": 0.38698942, "genes": 0.29741924}}
+{"term": "homeostasis", "context": {}}
+{"term": "homologous", "context": {"structures": 1.0}}
+{"term": "homologous structures", "context": {}}
+{"term": "homozygous", "context": {}}
+{"term": "hope", "context": {}}
+{"term": "hormone", "context": {}}
+{"term": "hospital", "context": {}}
+{"term": "http", "context": {"bit": 1.0}}
+{"term": "http bit", "context": {}}
+{"term": "human", "context": {}}
+{"term": "humor", "context": {"sense": 1.0}}
+{"term": "hypertonic", "context": {}}
+{"term": "hypothesis", "context": {"rna": 1.0}}
+{"term": "hypotonic", "context": {}}
+{"term": "idea", "context": {"find": 0.55953554, "wrong": 0.82880636}}
+{"term": "image", "context": {"background": 0.48359956, "listen": 0.24543273, "news": 0.26928315, "news report": 0.36728607, "report": 0.36022352, "thumbnail": 0.60722383}}
+{"term": "immunoglobulin", "context": {}}
+{"term": "improve", "context": {"diversity": 0.20993688, "dna": 0.2159521, "fecundity": 0.24040764, "genetic": 0.21389306, "genetic diversity": 0.22024756, "increase": 0.22965359, "increase fecundity": 0.23483841, "mitochondrial": 0.22965359, "mitochondrial dna": 0.22965359, "modifying": 0.24642286, "modifying plant": 0.24642286, "modifying plant mitochondrial": 0.24642286, "plant": 0.18831753, "plant mitochondrial": 0.24040764, "plant mitochondrial dna": 0.24040764, "survival": 0.24642286, "thereby": 0.2159521, "thereby increase": 0.22480351, "thereby increase fecundity": 0.22965359}}
+{"term": "improve genetic", "context": {"diversity": 0.22137385, "dna": 0.2274739, "fecundity": 0.2522743, "increase": 0.2413686, "increase fecundity": 0.24662654, "mitochondrial": 0.2413686, "mitochondrial dna": 0.2413686, "modifying": 0.25837435, "modifying plant": 0.25837435, "modifying plant mitochondrial": 0.25837435, "plant": 0.19944963, "plant mitochondrial": 0.2522743, "plant mitochondrial dna": 0.2522743, "survival": 0.25837435, "thereby": 0.2274739, "thereby increase": 0.23645013, "thereby increase fecundity": 0.2413686}}
+{"term": "improve genetic diversity", "context": {"dna": 0.23358084, "fecundity": 0.25854011, "increase": 0.24756455, "increase fecundity": 0.25285617, "mitochondrial": 0.24756455, "mitochondrial dna": 0.24756455, "modifying": 0.26467923, "modifying plant": 0.26467923, "modifying plant mitochondrial": 0.26467923, "plant": 0.20537706, "plant mitochondrial": 0.25854011, "plant mitochondrial dna": 0.25854011, "survival": 0.26467923, "thereby": 0.23358084, "thereby increase": 0.24261457, "thereby increase fecundity": 0.24756455}}
+{"term": "include", "context": {}}
+{"term": "including", "context": {}}
+{"term": "incomplete", "context": {"dominance": 1.0}}
+{"term": "incomplete dominance", "context": {}}
+{"term": "increase", "context": {"diversity": 0.2398027, "dna": 0.2461376, "fecundity": 0.27189282, "genetic": 0.24396913, "genetic diversity": 0.25066134, "improve": 0.2418585, "improve genetic": 0.25066134, "improve genetic diversity": 0.25545942, "mitochondrial": 0.26056725, "mitochondrial dna": 0.26056725, "modifying plant mitochondrial": 0.27822772, "plant mitochondrial": 0.27189282, "plant mitochondrial dna": 0.27189282, "survival": 0.27822772, "thereby": 0.2461376}}
+{"term": "increase fecundity", "context": {"diversity": 0.24957253, "dna": 0.25601874, "genetic": 0.25381218, "genetic diversity": 0.26062197, "improve": 0.25166446, "improve genetic": 0.26062197, "improve genetic diversity": 0.26550435, "mitochondrial": 0.27070194, "mitochondrial dna": 0.27070194, "modifying plant mitochondrial": 0.28867272, "plant mitochondrial": 0.28222651, "plant mitochondrial dna": 0.28222651, "survival": 0.28867272, "thereby": 0.25601874}}
+{"term": "independent", "context": {"assortment": 0.75164508, "law": 0.65956779}}
+{"term": "independent assortment", "context": {"law": 1.0}}
+{"term": "individual", "context": {}}
+{"term": "infertile", "context": {"again": 0.24375259, "crop": 0.25434731, "crop plant": 0.2737719, "crop plant into": 0.30017895, "curing": 0.23897436, "fertile": 0.25434731, "fertile again": 0.26027341, "genetically": 0.17113518, "genetically curing": 0.24375259, "into": 0.26027341, "into fertile": 0.2737719, "into fertile again": 0.28157245, "plant": 0.20302894, "plant into": 0.28157245, "plant into fertile": 0.30017895}}
+{"term": "infertile crop", "context": {"again": 0.27855189, "curing": 0.2734381, "fertile": 0.28989066, "fertile again": 0.29623294, "genetically": 0.20083471, "genetically curing": 0.27855189, "into": 0.29623294, "into fertile": 0.3106794, "into fertile again": 0.31902777, "plant": 0.23496831, "plant into": 0.31902777, "plant into fertile": 0.33894097}}
+{"term": "infertile crop plant", "context": {"again": 0.32709485, "curing": 0.32154412, "fertile": 0.33940244, "fertile again": 0.34628663, "genetically": 0.24273724, "genetically curing": 0.32709485, "into": 0.34628663, "into fertile": 0.36196745, "into fertile again": 0.37102913}}
+{"term": "information", "context": {"about": 0.29368151, "access": 0.47646214, "easily": 0.47646214, "find": 0.25268678, "more": 0.38820972, "sciences": 0.33233608, "site": 0.36703428}}
+{"term": "information about", "context": {}}
+{"term": "inheritance", "context": {}}
+{"term": "innovative", "context": {}}
+{"term": "insights", "context": {"below": 0.23718785, "biology": 0.08681937, "biology below": 0.25840114, "biology questions": 0.19182042, "biology questions search": 0.20080181, "discoveries": 0.22352336, "field": 0.2904088, "keep": 0.29939019, "latest": 0.32060349, "latest trends": 0.30424213, "new": 0.23258484, "news": 0.09811035, "over": 0.17303881, "questions": 0.14456619, "questions search": 0.1961988, "questions search over": 0.1961988, "search": 0.19182042, "search over": 0.19182042, "terms": 0.14153324, "terms news": 0.20565375, "trends": 0.21346206}}
+{"term": "insights discoveries", "context": {"below": 0.32207559, "biology": 0.11515607, "biology below": 0.34698946, "biology questions": 0.26879399, "biology questions search": 0.27934215, "news": 0.12841672, "over": 0.24673601, "questions": 0.21329645, "questions search": 0.27393616, "questions search over": 0.27393616, "search": 0.26879399, "search over": 0.26879399, "terms": 0.20973442, "terms news": 0.28504049, "trends": 0.26389108}}
+{"term": "interested", "context": {}}
+{"term": "internet", "context": {"article": 0.27843283, "org": 0.46337069, "part": 0.32109785, "site": 0.4225242, "web": 0.39792792, "web site": 0.51748006}}
+{"term": "interphase", "context": {}}
+{"term": "into", "context": {"again": 0.28654811, "crop": 0.29821237, "crop plant": 0.31959789, "curing": 0.28128752, "fertile": 0.29821237, "fertile again": 0.30473671, "genetically": 0.20659995, "genetically curing": 0.28654811, "infertile": 0.28654811, "infertile crop": 0.30473671, "infertile crop plant": 0.32818591, "plant": 0.2417134}}
+{"term": "into fertile", "context": {"again": 0.31686517, "crop": 0.32912756, "crop plant": 0.3516097, "curing": 0.31133483, "genetically": 0.23281737, "genetically curing": 0.31686517, "infertile": 0.31686517, "infertile crop": 0.33598646, "infertile crop plant": 0.3606381, "plant": 0.26973139}}
+{"term": "into fertile again", "context": {"crop": 0.34669625, "crop plant": 0.36974619, "curing": 0.32845415, "genetically": 0.2479537, "genetically curing": 0.33412417, "infertile": 0.33412417, "infertile crop": 0.35372838, "infertile crop plant": 0.3790026, "plant": 0.28580001}}
+{"term": "ionic", "context": {"bond": 1.0}}
+{"term": "ionic bond", "context": {}}
+{"term": "isolate", "context": {"days": 0.26947188, "engaging": 0.27954579, "engaging exclusively": 0.29146069, "exclusively": 0.26947188, "focus": 0.2342479, "focus solely": 0.23993418, "gone": 0.29146069, "scientists": 0.23993418, "simpler": 0.26947188, "simpler days": 0.27954579, "solely": 0.2342479, "work": 0.26074546, "work engaging": 0.27954579, "work engaging exclusively": 0.29146069}}
+{"term": "isotonic", "context": {}}
+{"term": "jan25", "context": {"listen": 0.61988962, "news": 0.78468902}}
+{"term": "joint", "context": {}}
+{"term": "just", "context": {"read": 0.45067508, "single": 0.30705663, "whole": 0.4790435, "whole word": 0.50649865, "word": 0.46538656}}
+{"term": "just read", "context": {"single": 0.35196596, "whole": 0.53520002, "whole word": 0.56445062, "word": 0.52064998}}
+{"term": "justly", "context": {"about": 0.53291302, "listen": 0.22373711, "news": 0.2692128, "world": 0.41339663, "world war": 0.65005623}}
+{"term": "keen", "context": {}}
+{"term": "keep", "context": {"insights": 0.32707186, "latest": 0.44704628, "latest trends": 0.45737543, "new": 0.40729598, "new insights": 0.45737543, "trends": 0.32999854}}
+{"term": "key", "context": {}}
+{"term": "kinetochore", "context": {}}
+{"term": "know", "context": {}}
+{"term": "language", "context": {}}
+{"term": "lanugo", "context": {}}
+{"term": "lately", "context": {"better": 0.27782305, "better genetically": 0.29512454, "better genetically speaking": 0.31629984, "changing": 0.27782305, "changing yourself": 0.27782305, "company": 0.30167164, "crispr": 0.26782482, "crispr company": 0.31629984, "genetically": 0.24052511, "genetically speaking": 0.30870415, "speaking": 0.30167164, "yourself": 0.27269232}}
+{"term": "lately crispr", "context": {"better": 0.30594212, "better genetically": 0.32387777, "better genetically speaking": 0.34582924, "changing": 0.30594212, "changing yourself": 0.30594212, "company": 0.33066486, "genetically": 0.26727705, "genetically speaking": 0.33795514, "speaking": 0.33066486, "yourself": 0.30062332}}
+{"term": "lately crispr company", "context": {"better": 0.32449517, "better genetically": 0.34289513, "better genetically speaking": 0.36541486, "changing": 0.32449517, "changing yourself": 0.32449517, "genetically": 0.28482916, "genetically speaking": 0.35733692, "speaking": 0.34985792, "yourself": 0.31903868}}
+{"term": "later", "context": {}}
+{"term": "latest", "context": {"field": 0.44100578, "insights": 0.35326755, "keep": 0.45090222, "new": 0.37729053, "new insights": 0.45624849, "trends": 0.35621947}}
+{"term": "latest trends", "context": {"biology": 0.20526538, "field": 0.46646721, "insights": 0.34641071, "keep": 0.47669344, "new": 0.40062873, "new insights": 0.48221787}}
+{"term": "law", "context": {"assortment": 0.42990486, "dominance": 0.41409916, "independent": 0.42990486, "independent assortment": 0.47900183, "segregation": 0.47900183}}
+{"term": "laws", "context": {"listen": 1.0}}
+{"term": "leader", "context": {}}
+{"term": "leading", "context": {"health": 0.85329838, "world": 0.52142294}}
+{"term": "leads", "context": {}}
+{"term": "learn", "context": {"about": 0.27795124, "articles": 0.2211408, "articles tutorials": 0.24078528, "articles tutorials dictionary": 0.27095973, "biology": 0.07369393, "biology articles": 0.22163219, "biology articles tutorials": 0.25973524, "biology online": 0.20879907, "biology online biology": 0.27095973, "dictionary": 0.20442362, "dictionary online": 0.20879907, "online": 0.15309291, "online biology": 0.25460934, "online biology articles": 0.28040835, "science": 0.25023389, "scitable": 0.20879907, "tutorials": 0.17862461, "tutorials dictionary": 0.23459808, "tutorials dictionary online": 0.24078528}}
+{"term": "learn biology", "context": {"articles": 0.22603278, "articles tutorials": 0.28922437, "articles tutorials dictionary": 0.32139664, "biology": 0.11107007, "biology articles": 0.26880317, "biology articles tutorials": 0.30942899, "dictionary": 0.25045524, "dictionary online": 0.25512038, "online": 0.19572597, "online biology": 0.3039637, "online biology articles": 0.33147084, "tutorials": 0.22294811, "tutorials dictionary": 0.28262751, "tutorials dictionary online": 0.28922437}}
+{"term": "learn biology online", "context": {"articles": 0.25530022, "articles tutorials": 0.32230476, "articles tutorials dictionary": 0.3564183, "biology": 0.13340071, "biology articles": 0.30065136, "biology articles tutorials": 0.34372852, "dictionary": 0.28119632, "dictionary online": 0.28614296, "online": 0.22316471, "tutorials": 0.25202942, "tutorials dictionary": 0.31530986, "tutorials dictionary online": 0.32230476}}
+{"term": "learn science", "context": {"scitable": 1.0}}
+{"term": "learncast", "context": {"change": 0.29655246, "facebook": 0.20622745, "facebook page": 0.22836607, "facebook page via": 0.26104031, "list": 0.23764906, "page": 0.14152382, "page via": 0.24836548, "page via scitable": 0.27655306, "posted": 0.19461399, "reading": 0.23764906, "reading list": 0.24836548, "scitable": 0.16466634, "session": 0.29655246, "settings": 0.29655246, "via": 0.22836607, "via scitable": 0.24836548, "want": 0.24836548}}
+{"term": "learncast settings", "context": {"change": 1.0}}
+{"term": "learncasting", "context": {"authorized": 0.48867486, "list": 0.45564919, "reading": 0.45564919, "reading list": 0.4707795, "scitable": 0.35260626}}
+{"term": "learning", "context": {"educational": 0.88841124, "online": 0.45904845}}
+{"term": "leukocytosis", "context": {}}
+{"term": "level", "context": {"trophic": 1.0}}
+{"term": "library", "context": {}}
+{"term": "life", "context": {"ago": 0.17191526, "around": 0.17480193, "environment": 0.38747148, "goals": 0.34045774, "make": 0.34045774, "million": 0.16824807, "million years": 0.17781694, "million years ago": 0.18097223, "multicellular": 0.20379396, "new": 0.20379396, "purportedly": 0.20379396, "purportedly started": 0.19941654, "purportedly started around": 0.19530458, "sciences": 0.26824216, "scientific": 0.24643027, "started": 0.18776054, "started around": 0.18428149, "years": 0.17097971, "years ago": 0.17781694}}
+{"term": "life purportedly", "context": {"ago": 0.26601036, "around": 0.26982813, "million": 0.2611603, "million years": 0.27381564, "million years ago": 0.27798869, "multicellular": 0.30817167, "single": 0.23927447, "single celled": 0.29181665, "single celled certain": 0.30238229, "started": 0.28696659, "started around": 0.28236537, "years": 0.26477304, "years ago": 0.27381564}}
+{"term": "life purportedly started", "context": {"ago": 0.24967557, "around": 0.25335076, "celled": 0.28468904, "celled certain": 0.29621999, "celled certain organisms": 0.30261949, "million": 0.24500666, "million years": 0.25718934, "million years ago": 0.26120652, "multicellular": 0.29026219, "single": 0.22393825, "single celled": 0.27451802, "single celled certain": 0.28468904, "years": 0.24848446, "years ago": 0.25718934}}
+{"term": "life sciences", "context": {}}
+{"term": "like", "context": {"deal": 1.0}}
+{"term": "limited", "context": {}}
+{"term": "line", "context": {}}
+{"term": "link", "context": {"listen": 1.0}}
+{"term": "linking", "context": {"cross": 0.93224692, "listen": 0.36182271}}
+{"term": "linkings", "context": {"listen": 1.0}}
+{"term": "list", "context": {"authorized": 0.41113923, "authorized learncasting": 0.43090188, "learncast": 0.30275589, "learncasting": 0.41113923, "reading": 0.38133966, "scitable": 0.28836245, "want": 0.39499197}}
+{"term": "listen", "context": {"about": 0.05360946, "above": 0.14461529, "arrive": 0.08308586, "arrive listen": 0.0996728, "background": 0.05227997, "background listen": 0.06700711, "bar": 0.0767798, "com": 0.08423829, "country": 0.14461529, "deal": 0.12056987, "english": 0.07877573, "failed": 0.08159812, "fff": 0.14461529, "find": 0.02699932, "find out": 0.11625974, "following": 0.08244162, "following questions": 0.08839411, "following questions listen": 0.08790418, "fuck": 0.14461529, "gandalf": 0.14461529, "get": 0.07454005, "ground": 0.08790418, "ground listen": 0.08790418, "hear": 0.14461529, "image": 0.08029103, "jan25": 0.10922961, "justly": 0.07877573, "laws": 0.14461529, "link": 0.14461529, "linking": 0.12371822, "linkings": 0.14461529, "listen listen": 0.0996728, "look": 0.14461529, "made": 0.11625974, "matter": 0.10650672, "matter listen": 0.0996728, "message": 0.14461529, "messenger": 0.14461529, "news": 0.01344718, "news news": 0.0996728, "news page": 0.0590645, "news page sidibouzid": 0.08790418, "news report": 0.04550792, "news stories": 0.07843624, "note": 0.10995368, "note arrive": 0.14461529, "note arrive listen": 0.14461529, "only": 0.02105449, "out": 0.09054435, "page": 0.03879792, "page sidibouzid": 0.08790418, "part": 0.07005843, "past": 0.07877573, "past listen": 0.07131725, "phone": 0.10597886, "pixbuf": 0.14461529, "pld": 0.14461529, "plg": 0.14461529, "plk": 0.14461529, "pls": 0.11179257, "plz": 0.10495865, "president": 0.14461529, "previous": 0.08790418, "program": 0.14461529, "question": 0.13130278, "question listen": 0.12371822, "questions": 0.033189, "questions listen": 0.07960219, "radio": 0.08070877, "radio listen": 0.06941419, "report": 0.04319747, "see": 0.06554594, "states": 0.0754115, "stories": 0.07335581, "talk": 0.0996728, "talk made": 0.14461529, "thhh": 0.14461529, "thumbnail": 0.05954863, "thumbnail image": 0.06804282, "united": 0.0767798, "united states": 0.08508179, "unjustly": 0.14461529, "video": 0.14461529, "war": 0.09800284, "wives": 0.05235322, "words": 0.14461529, "world": 0.01152886, "world war": 0.09485448, "www": 0.08423829, "yet": 0.08689405, "yet married": 0.11625974}}
+{"term": "listen listen", "context": {"arrive": 0.46226439, "arrive listen": 0.49883722, "listen": 0.21977028, "matter": 0.49024027, "matter listen": 0.49883722}}
+{"term": "literature", "context": {}}
+{"term": "living", "context": {"non": 1.0}}
+{"term": "longer", "context": {"archived": 0.62759807, "page": 0.41421268, "updated": 0.65920294}}
+{"term": "longer updated", "context": {"archived": 0.82595376, "page": 0.56373788}}
+{"term": "look", "context": {"listen": 1.0}}
+{"term": "love", "context": {"article": 1.0}}
+{"term": "lysosome", "context": {}}
+{"term": "made", "context": {"listen": 0.39403184, "talk": 0.91909679}}
+{"term": "magazine", "context": {"copy": 0.80651367, "get": 0.59121545}}
+{"term": "make", "context": {"goals": 0.82479955, "life": 0.56542524}}
+{"term": "management", "context": {}}
+{"term": "many", "context": {"world": 1.0}}
+{"term": "maria", "context": {"gonzaga": 0.53495491, "victoria": 0.56826762, "victoria gonzaga": 0.62521608}}
+{"term": "maria victoria", "context": {"gonzaga": 1.0}}
+{"term": "maria victoria gonzaga", "context": {}}
+{"term": "married", "context": {"each": 0.31218525, "each other": 0.31218525, "each other wives": 0.34376762, "other": 0.2635688, "other wives": 0.34376762, "same": 0.26066779, "same sex": 0.31218525, "sex": 0.28060288, "single": 0.20339723, "wives": 0.28722314, "yet": 0.36228028}}
+{"term": "match", "context": {}}
+{"term": "mate", "context": {}}
+{"term": "material", "context": {}}
+{"term": "matter", "context": {"listen": 0.30857519, "listen listen": 0.64417025, "matter listen": 0.69987573}}
+{"term": "matter listen", "context": {"listen": 0.28836453, "listen listen": 0.65453325, "matter": 0.6988792}}
+{"term": "median", "context": {}}
+{"term": "medicine", "context": {"research": 1.0}}
+{"term": "medium", "context": {}}
+{"term": "meiosis", "context": {}}
+{"term": "mendel", "context": {}}
+{"term": "message", "context": {"listen": 1.0}}
+{"term": "messenger", "context": {"listen": 1.0}}
+{"term": "metabolism", "context": {}}
+{"term": "methodical", "context": {}}
+{"term": "mexico", "context": {"university": 1.0}}
+{"term": "middle", "context": {}}
+{"term": "mighty", "context": {}}
+{"term": "million", "context": {"ago": 0.17271365, "around": 0.17591201, "celled": 0.20318445, "celled certain": 0.21321937, "celled certain organisms": 0.2187886, "certain": 0.2187886, "certain organisms": 0.22480383, "life": 0.18641516, "life purportedly": 0.2187886, "life purportedly started": 0.21321937, "multicellular": 0.20803453, "multicellular life": 0.22480383, "multicellular life purportedly": 0.22480383, "organisms": 0.22480383, "over": 0.15816884, "purportedly": 0.20803453, "purportedly started": 0.20318445, "purportedly started around": 0.19862849, "single": 0.1503155, "single celled": 0.19433302, "single celled certain": 0.20318445, "started": 0.19026986, "started around": 0.18641516, "years": 0.17167707, "years ago": 0.17925257}}
+{"term": "million years", "context": {"ago": 0.18236285, "around": 0.18554459, "celled": 0.21267526, "celled certain": 0.22265802, "celled certain organisms": 0.2281983, "certain": 0.2281983, "certain organisms": 0.23418226, "life": 0.19599314, "life purportedly": 0.2281983, "life purportedly started": 0.22265802, "multicellular": 0.21750014, "multicellular life": 0.23418226, "multicellular life purportedly": 0.23418226, "organisms": 0.23418226, "purportedly": 0.21750014, "purportedly started": 0.21267526, "purportedly started around": 0.20814299, "single": 0.16008113, "single celled": 0.20386985, "single celled certain": 0.21267526, "started": 0.19982781, "started around": 0.19599314}}
+{"term": "million years ago", "context": {"around": 0.18919063, "celled": 0.21634545, "celled certain": 0.22633709, "celled certain organisms": 0.2318823, "certain": 0.2318823, "certain organisms": 0.23787159, "life": 0.19964848, "life purportedly": 0.2318823, "life purportedly started": 0.22633709, "multicellular": 0.22117462, "multicellular life": 0.23787159, "multicellular life purportedly": 0.23787159, "organisms": 0.23787159, "purportedly": 0.22117462, "purportedly started": 0.21634545, "purportedly started around": 0.21180914, "single": 0.16370451, "single celled": 0.2075322, "single celled certain": 0.21634545, "started": 0.20348656, "started around": 0.19964848}}
+{"term": "minds", "context": {"news": 0.44485792, "news page": 0.67105267, "page": 0.59311866}}
+{"term": "mitochondrial", "context": {"diversity": 0.2445748, "dna": 0.25103577, "genetic": 0.24882415, "genetic diversity": 0.25564954, "improve": 0.24667152, "improve genetic": 0.25564954, "improve genetic diversity": 0.26054309, "increase": 0.26575257, "increase fecundity": 0.27132161, "modifying": 0.28376449, "modifying plant": 0.28376449, "plant": 0.22135341, "thereby": 0.25103577, "thereby increase": 0.26054309, "thereby increase fecundity": 0.26575257}}
+{"term": "mitochondrial dna", "context": {"diversity": 0.24289513, "fecundity": 0.27539908, "genetic": 0.24711529, "genetic diversity": 0.2538938, "improve": 0.24497744, "improve genetic": 0.2538938, "improve genetic diversity": 0.25875375, "increase": 0.26392745, "increase fecundity": 0.26945824, "modifying": 0.28181567, "modifying plant": 0.28181567, "plant": 0.21983321, "thereby": 0.24931172, "thereby increase": 0.25875375, "thereby increase fecundity": 0.26392745}}
+{"term": "model", "context": {"fluid": 0.53228682, "fluid mosaic": 0.62806191, "mosaic": 0.56763455}}
+{"term": "modifying", "context": {"diversity": 0.27637124, "dna": 0.28317137, "genetic": 0.28084365, "genetic diversity": 0.28802734, "improve": 0.27857802, "improve genetic": 0.28802734, "improve genetic diversity": 0.29317778, "mitochondrial": 0.29866074, "mitochondrial dna": 0.29866074, "plant": 0.25193083, "plant mitochondrial": 0.31081806, "plant mitochondrial dna": 0.31081806}}
+{"term": "modifying plant", "context": {"diversity": 0.27655762, "dna": 0.28336233, "genetic": 0.28103305, "genetic diversity": 0.28822158, "improve": 0.27876589, "improve genetic": 0.28822158, "improve genetic diversity": 0.2933755, "mitochondrial": 0.29886215, "mitochondrial dna": 0.29886215, "thereby": 0.28336233, "thereby increase": 0.2933755, "thereby increase fecundity": 0.29886215}}
+{"term": "modifying plant mitochondrial", "context": {"diversity": 0.27606937, "dna": 0.28286208, "genetic": 0.2805369, "genetic diversity": 0.28771274, "improve": 0.27827374, "improve genetic": 0.28771274, "improve genetic diversity": 0.29285756, "increase": 0.29833452, "increase fecundity": 0.3041895, "thereby": 0.28286208, "thereby increase": 0.29285756, "thereby increase fecundity": 0.29833452}}
+{"term": "molecular", "context": {"biology": 0.46507385, "ecology": 0.88527189}}
+{"term": "monosaccharide", "context": {}}
+{"term": "more", "context": {"about": 0.54025112, "find": 0.36314593, "information": 0.56857484, "read": 0.5029676}}
+{"term": "more about", "context": {}}
+{"term": "more information", "context": {}}
+{"term": "mosaic", "context": {"fluid": 0.70710678, "model": 0.70710678}}
+{"term": "mosaic model", "context": {"fluid": 1.0}}
+{"term": "most", "context": {"articles": 0.21460738, "biology": 0.13632643, "biology online": 0.25606238, "biology terms": 0.33450451, "comprehensive": 0.32919316, "comprehensive database": 0.34011952, "database": 0.31936138, "online": 0.19504082, "since": 0.29922396, "terms": 0.22448156, "topics": 0.30995125, "topics since": 0.31479144, "world": 0.24233274}}
+{"term": "most comprehensive", "context": {"biology": 0.17407847, "biology online": 0.30184912, "biology terms": 0.38555498, "database": 0.36939569, "online": 0.2367328, "since": 0.34790699, "terms": 0.26814911, "topics": 0.35935412, "topics since": 0.3645191, "world": 0.28719817}}
+{"term": "most comprehensive database", "context": {"biology": 0.19342994, "biology online": 0.32545342, "biology terms": 0.41194542, "online": 0.25816972, "since": 0.37304432, "terms": 0.29063171, "topics": 0.38487247, "topics since": 0.39020936, "world": 0.31031482}}
+{"term": "much", "context": {}}
+{"term": "multicellular", "context": {"ago": 0.23923676, "around": 0.24284437, "life": 0.25469145, "life purportedly": 0.29120725, "life purportedly started": 0.2849254, "million": 0.23465369, "million years": 0.24661237, "million years ago": 0.2505557, "purportedly": 0.27907715, "purportedly started": 0.27360646, "purportedly started around": 0.26846755, "started": 0.25903938, "started around": 0.25469145, "years": 0.23806755, "years ago": 0.24661237}}
+{"term": "multicellular life", "context": {"ago": 0.27391785, "around": 0.27774579, "million": 0.26905488, "million years": 0.28174392, "million years ago": 0.28592807, "purportedly": 0.31619141, "purportedly started": 0.31038661, "purportedly started around": 0.30493385, "started": 0.29492988, "started around": 0.2903164, "years": 0.27267724, "years ago": 0.28174392}}
+{"term": "multicellular life purportedly", "context": {"ago": 0.27986114, "around": 0.28377214, "million": 0.27489266, "million years": 0.28785701, "million years ago": 0.29213195, "single": 0.25247244, "single celled": 0.30629756, "single celled certain": 0.31712118, "started": 0.30132908, "started around": 0.2966155, "years": 0.27859361, "years ago": 0.28785701}}
+{"term": "multicellularity", "context": {"animal": 0.48474553, "new": 0.34367568, "new theory": 0.48474553, "origin": 0.46518663, "theory": 0.44218998}}
+{"term": "multiple", "context": {}}
+{"term": "mutation", "context": {}}
+{"term": "mutualism", "context": {}}
+{"term": "name", "context": {}}
+{"term": "national", "context": {"university": 1.0}}
+{"term": "natural", "context": {"selection": 1.0}}
+{"term": "natural selection", "context": {}}
+{"term": "nature", "context": {"education": 0.37929343, "group": 0.40099558, "other": 0.31551826, "publishing": 0.45175263, "publishing group": 0.5065659, "sciences": 0.36755655}}
+{"term": "nature education", "context": {}}
+{"term": "nature publishing", "context": {"group": 1.0}}
+{"term": "nature publishing group", "context": {}}
+{"term": "needing", "context": {"answers": 0.2444638, "biology": 0.10239213, "biology questions": 0.24757639, "biology questions search": 0.25754415, "choice": 0.30331106, "over": 0.2267321, "professionals": 0.26862162, "professors": 0.27746516, "professors students": 0.2746595, "questions": 0.1951325, "questions search": 0.25243562, "questions search over": 0.25243562, "resource": 0.30331106, "search": 0.24757639, "search over": 0.24757639, "students": 0.23244992}}
+{"term": "needing answers", "context": {"biology": 0.08975102, "biology questions": 0.23347713, "biology questions search": 0.24334479, "choice": 0.28865204, "over": 0.2128422, "professionals": 0.254311, "professors": 0.26306572, "professors students": 0.26028824, "questions": 0.18155996, "questions search": 0.23828756, "questions search over": 0.23828756, "resource": 0.28865204, "search": 0.23347713, "search over": 0.23347713, "students": 0.21850259, "terms": 0.17822773, "terms news": 0.24867551, "terms news insights": 0.26028824}}
+{"term": "nephron", "context": {}}
+{"term": "neuron", "context": {}}
+{"term": "new", "context": {"animal": 0.28602098, "animal multicellularity": 0.30700661, "biology": 0.08829621, "field": 0.27477611, "insights": 0.18906414, "keep": 0.30306255, "latest": 0.27833522, "latest trends": 0.28602098, "life": 0.21918007, "multicellularity": 0.28602098, "origin": 0.26974327, "science": 0.21562096, "theory": 0.28018209, "trends": 0.19124183, "university": 0.29932084}}
+{"term": "new insights", "context": {"biology": 0.19900685, "field": 0.45224466, "keep": 0.46215909, "latest": 0.45707789, "latest trends": 0.46751508, "trends": 0.33880596}}
+{"term": "new theory", "context": {"animal": 0.49827932, "animal multicellularity": 0.52419913, "multicellularity": 0.49827932, "origin": 0.47817435}}
+{"term": "news", "context": {"about": 0.10980467, "article": 0.05576297, "background": 0.10770783, "background listen": 0.13093514, "bar": 0.10162668, "below": 0.10808404, "biology below": 0.10477461, "biology questions": 0.05690495, "biology questions search": 0.06336231, "com": 0.15811176, "discoveries": 0.07969847, "english": 0.14949634, "exciting": 0.18245471, "ground": 0.16389352, "ground listen": 0.16389352, "image": 0.138939, "insights": 0.07053857, "insights discoveries": 0.07861407, "jan25": 0.21807408, "justly": 0.14949634, "listen": 0.02120858, "minds": 0.18245471, "news page": 0.11840823, "news page minds": 0.18245471, "news page sidibouzid": 0.16389352, "news report": 0.08481726, "news stories": 0.07807864, "over": 0.0619627, "page": 0.08644425, "page minds": 0.18245471, "page sidibouzid": 0.16389352, "past": 0.14949634, "past listen": 0.13773298, "previous": 0.16389352, "questions": 0.05143746, "questions search": 0.06005288, "questions search over": 0.06005288, "radio": 0.15254508, "radio listen": 0.13473152, "read": 0.12778721, "really": 0.14949634, "really exciting": 0.16389352, "report": 0.09338313, "search": 0.05690495, "search over": 0.05690495, "sidibouzid": 0.14949634, "states": 0.14419035, "stories": 0.14094816, "students": 0.05390349, "terms": 0.02074989, "thumbnail": 0.14533232, "thumbnail image": 0.15872918, "trends": 0.07246468, "united": 0.1463484, "united states": 0.15944211, "war": 0.16125969, "web": 0.1545264, "world": 0.0639827, "world war": 0.19540195, "www": 0.15811176}}
+{"term": "news insights", "context": {"below": 0.31878709, "biology": 0.14399057, "biology below": 0.34344659, "biology questions": 0.26604952, "biology questions search": 0.27648998, "discoveries": 0.30290275, "over": 0.24421675, "questions": 0.21111862, "questions search": 0.27113919, "questions search over": 0.27113919, "search": 0.26604952, "search over": 0.26604952, "terms": 0.20759296, "trends": 0.29120695}}
+{"term": "news insights discoveries", "context": {"below": 0.33609854, "biology": 0.12982893, "biology below": 0.36093416, "biology questions": 0.28298429, "biology questions search": 0.29349932, "over": 0.26099559, "questions": 0.22766106, "questions search": 0.28811031, "questions search over": 0.28811031, "search": 0.28298429, "search over": 0.28298429, "terms": 0.22411022, "trends": 0.27809678}}
+{"term": "news news", "context": {"english": 0.81219794, "listen": 0.32979789, "report": 0.48121497}}
+{"term": "news page", "context": {"background": 0.23422419, "background listen": 0.2654336, "listen": 0.12516807, "minds": 0.36980858, "news": 0.15909939, "news page minds": 0.36980858, "news report": 0.22704175, "page": 0.13219929, "page minds": 0.36980858, "radio": 0.29774162, "radio listen": 0.29232159, "report": 0.2221455, "sidibouzid": 0.32552401, "world": 0.15807628}}
+{"term": "news page minds", "context": {"news": 0.44485792, "news page": 0.67105267, "page": 0.59311866}}
+{"term": "news page sidibouzid", "context": {"listen": 0.37522796, "news": 0.44357495, "news report": 0.58042951, "report": 0.57056711}}
+{"term": "news report", "context": {"background": 0.17275169, "background listen": 0.19810377, "english": 0.21836289, "ground": 0.23407709, "ground listen": 0.23407709, "image": 0.2068398, "listen": 0.07833974, "news": 0.0925761, "news page": 0.18443094, "news page sidibouzid": 0.23407709, "news stories": 0.1404121, "page": 0.14954298, "page sidibouzid": 0.23407709, "past": 0.16955015, "past listen": 0.20552346, "radio": 0.20665024, "radio listen": 0.20224743, "really": 0.21836289, "really exciting": 0.23407709, "report": 0.07471796, "sidibouzid": 0.21836289, "states": 0.17879908, "stories": 0.13166638, "thumbnail": 0.21381797, "thumbnail image": 0.22844033, "united": 0.18637337, "united states": 0.19544603}}
+{"term": "news stories", "context": {"about": 0.3307665, "listen": 0.18225343, "news": 0.1150299, "news report": 0.18952583, "past": 0.38924252, "past listen": 0.37191208, "previous": 0.41045327, "report": 0.1841573, "states": 0.31996077, "united": 0.31044741, "united states": 0.34243053}}
+{"term": "nomenclature", "context": {"binomial": 1.0}}
+{"term": "non", "context": {"living": 1.0}}
+{"term": "non living", "context": {}}
+{"term": "note", "context": {"arrive": 0.6530442, "arrive listen": 0.69753435, "listen": 0.29492218}}
+{"term": "note arrive", "context": {"listen": 1.0}}
+{"term": "note arrive listen", "context": {"listen": 1.0}}
+{"term": "notice", "context": {"privacy": 1.0}}
+{"term": "novel", "context": {}}
+{"term": "npg", "context": {}}
+{"term": "nucleotide", "context": {}}
+{"term": "nucleotides", "context": {}}
+{"term": "nucleus", "context": {}}
+{"term": "number", "context": {}}
+{"term": "objective", "context": {}}
+{"term": "observation", "context": {}}
+{"term": "omnivore", "context": {}}
+{"term": "one", "context": {}}
+{"term": "ones", "context": {"animals": 0.29715724, "animals hallucinate": 0.3129981, "animals hallucinate too": 0.32215227, "hallucinate": 0.30471715, "hallucinate too": 0.3129981, "hallucination": 0.27216221, "only": 0.28585768, "seeing": 0.30471715, "seeing things": 0.3129981, "things": 0.29020279, "too": 0.29715724}}
+{"term": "ones seeing", "context": {"animals": 0.33052695, "animals hallucinate": 0.34717018, "animals hallucinate too": 0.35678802, "hallucinate": 0.33846979, "hallucinate too": 0.34717018, "hallucination": 0.30426589, "only": 0.31865505, "things": 0.32322025, "too": 0.33052695}}
+{"term": "ones seeing things", "context": {"animals": 0.34941987, "animals hallucinate": 0.36646012, "animals hallucinate too": 0.37630739, "hallucinate": 0.35755218, "hallucinate too": 0.36646012, "hallucination": 0.32253236, "only": 0.33726477, "too": 0.34941987}}
+{"term": "online", "context": {"articles": 0.18771169, "articles tutorials": 0.22128793, "articles tutorials dictionary": 0.24846073, "biology": 0.07081824, "biology articles": 0.20404012, "biology articles tutorials": 0.23835281, "biology online": 0.13650645, "biology online biology": 0.19248359, "comprehensive": 0.17339332, "comprehensive database": 0.18237567, "database": 0.16531079, "dictionary": 0.1885434, "dictionary online": 0.13650645, "learn": 0.13786376, "learn biology": 0.16531079, "learn biology online": 0.17775968, "learning": 0.32245849, "most": 0.1603395, "most comprehensive": 0.18237567, "most comprehensive database": 0.19248359, "online biology": 0.17775968, "online biology articles": 0.20099229, "students": 0.11078878, "teaching": 0.26648135, "tutorials": 0.16531079, "tutorials dictionary": 0.2157162, "tutorials dictionary online": 0.16531079, "world": 0.12521956}}
+{"term": "online biology", "context": {"articles": 0.2581299, "articles tutorials": 0.32587711, "articles tutorials dictionary": 0.36036875, "biology": 0.13487928, "dictionary": 0.28431303, "dictionary online": 0.28931449, "learn": 0.29103738, "learn biology": 0.32587711, "online": 0.22563821, "tutorials": 0.25482285, "tutorials dictionary": 0.31880467, "tutorials dictionary online": 0.32587711}}
+{"term": "online biology articles", "context": {"biology": 0.17831837, "dictionary": 0.34043354, "dictionary online": 0.34585944, "learn": 0.34772854, "learn biology": 0.38552487, "online": 0.27677939, "tutorials": 0.30844072, "tutorials dictionary": 0.37785225, "tutorials dictionary online": 0.38552487}}
+{"term": "only", "context": {"animals": 0.26758701, "animals hallucinate": 0.28281821, "animals hallucinate too": 0.29162006, "hallucinate": 0.27485596, "hallucinate too": 0.28281821, "hallucination": 0.24355395, "listen": 0.04299601, "ones": 0.27485596, "ones seeing": 0.29162006, "ones seeing things": 0.30145969, "seeing": 0.27485596, "seeing things": 0.28281821, "things": 0.26090021, "too": 0.26758701}}
+{"term": "only ones", "context": {"animals": 0.31026814, "animals hallucinate": 0.32635949, "animals hallucinate too": 0.33565842, "hallucinate": 0.3179476, "hallucinate too": 0.32635949, "hallucination": 0.28487786, "seeing": 0.3179476, "seeing things": 0.32635949, "things": 0.30320372, "too": 0.31026814}}
+{"term": "only ones seeing", "context": {"animals": 0.34886654, "animals hallucinate": 0.36587981, "animals hallucinate too": 0.37571148, "hallucinate": 0.35698598, "hallucinate too": 0.36587981, "hallucination": 0.32202161, "things": 0.34139739, "too": 0.34886654}}
+{"term": "open", "context": {"resources": 1.0}}
+{"term": "opsonization", "context": {}}
+{"term": "orbits", "context": {}}
+{"term": "order", "context": {}}
+{"term": "org", "context": {"find": 0.60701643, "internet": 0.79468928}}
+{"term": "organelle", "context": {}}
+{"term": "organism", "context": {}}
+{"term": "organisms", "context": {"ago": 0.27146812, "celled": 0.30761073, "celled certain": 0.31951354, "certain": 0.32611943, "million": 0.26664864, "million years": 0.2792242, "million years ago": 0.28337093, "single": 0.2449008, "single celled": 0.29711171, "single celled certain": 0.30761073, "years": 0.2702386, "years ago": 0.2792242}}
+{"term": "organization", "context": {}}
+{"term": "origin", "context": {"animal": 0.42944916, "animal multicellularity": 0.45272778, "multicellularity": 0.42944916, "new": 0.29921685, "new theory": 0.42944916, "theory": 0.3901629}}
+{"term": "osmosis", "context": {}}
+{"term": "other", "context": {"each": 0.29361178, "each other": 0.29361178, "each other wives": 0.3234493, "education": 0.29060775, "fields": 0.3234493, "genetics": 0.27719101, "married": 0.24900723, "nature": 0.29361178, "other wives": 0.3234493, "same": 0.26136131, "sciences": 0.27968577, "wives": 0.24019125}}
+{"term": "other wives", "context": {"each": 0.53150578, "each other": 0.53150578, "married": 0.46732367, "other": 0.46541573}}
+{"term": "out", "context": {"find": 0.57914172, "listen": 0.2870835, "teenager": 0.76300585}}
+{"term": "over", "context": {"all": 0.26503458, "answers": 0.19042401, "articles": 0.12966619, "biology": 0.08053133, "biology questions": 0.19343979, "biology questions search": 0.20309755, "discoveries": 0.19976974, "insights": 0.18607002, "insights discoveries": 0.22590838, "million": 0.20309755, "needing": 0.2196806, "needing answers": 0.20831488, "news": 0.09267261, "news insights": 0.22590838, "news insights discoveries": 0.23971719, "professionals": 0.2138305, "professionals needing": 0.22590838, "professionals needing answers": 0.2138305, "questions": 0.14262694, "questions search": 0.1981479, "search": 0.19343979, "terms": 0.16712607, "terms news": 0.20831488, "terms news insights": 0.2196806, "trends": 0.18895074, "world": 0.14553508}}
+{"term": "own", "context": {"why": 1.0}}
+{"term": "page", "context": {"archived": 0.24477525, "article": 0.1611081, "background listen": 0.18037492, "facebook": 0.17367616, "learncast": 0.14308038, "listen": 0.06665774, "longer": 0.26499462, "longer updated": 0.29349223, "minds": 0.26499462, "news": 0.09416681, "news page": 0.10717765, "news page minds": 0.26499462, "news report": 0.14924958, "page minds": 0.26499462, "posted": 0.16193498, "radio listen": 0.20217376, "report": 0.14528005, "scitable": 0.13165794, "scitable learncast": 0.20544336, "sidibouzid": 0.22909189, "updated": 0.26499462, "via": 0.19605828, "via scitable": 0.21627765, "via scitable learncast": 0.22909189, "world": 0.09333735}}
+{"term": "page minds", "context": {"news": 0.44485792, "news page": 0.67105267, "page": 0.59311866}}
+{"term": "page sidibouzid", "context": {"listen": 0.37522796, "news": 0.44357495, "news report": 0.58042951, "report": 0.57056711}}
+{"term": "page via", "context": {"article": 0.38060461, "facebook": 0.42768279, "learncast": 0.38123047, "posted": 0.40985663, "scitable": 0.36388825, "scitable learncast": 0.47591362}}
+{"term": "page via scitable", "context": {"article": 0.47780697, "facebook": 0.53087562, "learncast": 0.47851247, "posted": 0.51078117}}
+{"term": "paper", "context": {"biology": 0.17767119, "biology tutorials": 0.42254949, "exam": 0.4097583, "preparing": 0.39847568, "research": 0.39053574, "tutorials": 0.28975416, "working": 0.47615597}}
+{"term": "part", "context": {"arrive": 0.34453176, "bar": 0.28953401, "despite": 0.42328158, "following": 0.26115574, "internet": 0.29484615, "listen": 0.12275885, "part part": 0.38410469, "part part part": 0.37359598, "pls": 0.33096667, "wives": 0.22681494}}
+{"term": "part part", "context": {"part": 0.61543824, "part part part": 0.78818511}}
+{"term": "part part part", "context": {"part": 0.60481411, "part part": 0.79636668}}
+{"term": "passion", "context": {}}
+{"term": "past", "context": {"listen": 0.26466687, "news": 0.31846174, "news report": 0.33091026, "news stories": 0.56281865, "report": 0.32314772, "stories": 0.54574966}}
+{"term": "past listen", "context": {"listen": 0.23731398, "news": 0.29059376, "news report": 0.39727852, "news stories": 0.53261097, "report": 0.38959031, "stories": 0.51570541}}
+{"term": "peer", "context": {"reviewed": 1.0}}
+{"term": "peer reviewed", "context": {}}
+{"term": "people", "context": {}}
+{"term": "perceiving", "context": {"brain": 0.3248693, "brain glitch": 0.33544148, "glitch": 0.3248693, "hallucination": 0.2699903, "quite": 0.3248693, "quite scary": 0.33544148, "real": 0.29729259, "seems": 0.30988632, "seems real": 0.31853203, "something": 0.31554399}}
+{"term": "perceiving something", "context": {"brain": 0.3227257, "brain glitch": 0.33312466, "glitch": 0.3227257, "hallucination": 0.26874584, "quite": 0.3227257, "quite scary": 0.33312466, "real": 0.2956008, "scary": 0.33312466, "seems": 0.3079882, "seems real": 0.31649226}}
+{"term": "peritoneum", "context": {}}
+{"term": "person", "context": {}}
+{"term": "phagocytosis", "context": {}}
+{"term": "phenotype", "context": {}}
+{"term": "phone", "context": {"address": 0.68194464, "custom": 0.5080645, "listen": 0.25542256, "see": 0.45997965}}
+{"term": "physical", "context": {}}
+{"term": "picture", "context": {}}
+{"term": "pixbuf", "context": {"listen": 1.0}}
+{"term": "pixc", "context": {}}
+{"term": "plac", "context": {}}
+{"term": "plant", "context": {"again": 0.19076889, "crop": 0.20072384, "curing": 0.1862792, "diversity": 0.17251726, "dna": 0.17808551, "fertile": 0.20072384, "fertile again": 0.20629209, "genetic": 0.17617948, "genetic diversity": 0.18206179, "genetically": 0.12253654, "genetically curing": 0.19076889, "improve": 0.17432427, "improve genetic": 0.18206179, "improve genetic diversity": 0.1862792, "infertile": 0.19076889, "infertile crop": 0.20629209, "into": 0.20629209, "into fertile": 0.21897547, "into fertile again": 0.22630498, "mitochondrial": 0.19076889, "mitochondrial dna": 0.19076889, "modifying": 0.20629209, "plants": 0.30273102, "thereby": 0.17808551, "thereby increase": 0.1862792, "thereby increase fecundity": 0.19076889}}
+{"term": "plant into", "context": {"again": 0.33497539, "crop": 0.3475795, "curing": 0.32929093, "fertile": 0.3475795, "fertile again": 0.35462955, "genetically": 0.24858539, "genetically curing": 0.33497539, "infertile": 0.33497539, "infertile crop": 0.35462955}}
+{"term": "plant into fertile", "context": {"again": 0.38552754, "crop": 0.39913461, "curing": 0.37939075, "genetically": 0.29226314, "genetically curing": 0.38552754, "infertile": 0.38552754, "infertile crop": 0.40674566}}
+{"term": "plant mitochondrial", "context": {"diversity": 0.26279841, "dna": 0.2694277, "genetic": 0.26715846, "genetic diversity": 0.27416167, "improve": 0.26494975, "improve genetic": 0.27416167, "improve genetic diversity": 0.27918271, "increase": 0.28452791, "increase fecundity": 0.29024203, "modifying": 0.30300908, "thereby": 0.2694277, "thereby increase": 0.27918271, "thereby increase fecundity": 0.28452791}}
+{"term": "plant mitochondrial dna", "context": {"diversity": 0.26081724, "fecundity": 0.29414546, "genetic": 0.26514443, "genetic diversity": 0.27209483, "improve": 0.26295236, "improve genetic": 0.27209483, "improve genetic diversity": 0.27707803, "increase": 0.28238293, "increase fecundity": 0.28805397, "modifying": 0.30072477, "thereby": 0.26739655, "thereby increase": 0.27707803, "thereby increase fecundity": 0.28238293}}
+{"term": "plants", "context": {"biology": 0.29456072, "plant": 0.47439363, "role": 0.82956896}}
+{"term": "plc2", "context": {}}
+{"term": "pld", "context": {"listen": 1.0}}
+{"term": "plg", "context": {"listen": 1.0}}
+{"term": "plk", "context": {"listen": 1.0}}
+{"term": "pls", "context": {"listen": 0.34442871, "part": 0.58194005, "plz": 0.73669168}}
+{"term": "plus", "context": {}}
+{"term": "plz", "context": {"find": 0.5462138, "listen": 0.33667994, "pls": 0.76700528}}
+{"term": "population", "context": {"genetics": 1.0}}
+{"term": "positive", "context": {}}
+{"term": "post", "context": {}}
+{"term": "posted", "context": {"article": 0.22286752, "facebook": 0.25806461, "facebook page": 0.28347049, "facebook page via": 0.32096685, "learncast": 0.22333543, "page": 0.18381192, "page via": 0.30642144, "page via scitable": 0.33876898, "scitable": 0.21036986, "scitable learncast": 0.29412347, "via": 0.28347049, "via scitable": 0.30642144, "via scitable learncast": 0.32096685}}
+{"term": "postulate", "context": {}}
+{"term": "preparing", "context": {"biology": 0.13789522, "biology tutorials": 0.35773975, "exam": 0.3462562, "paper": 0.35773975, "research": 0.32899875, "research paper": 0.37099653, "set": 0.37099653, "tutorials": 0.23852001, "working": 0.40586607}}
+{"term": "president", "context": {"listen": 1.0}}
+{"term": "press", "context": {"room": 1.0}}
+{"term": "press room", "context": {}}
+{"term": "previous", "context": {"listen": 0.31242402, "news": 0.3693314, "news stories": 0.62782653, "stories": 0.60976995}}
+{"term": "primary", "context": {}}
+{"term": "privacy", "context": {"notice": 1.0}}
+{"term": "privacy notice", "context": {}}
+{"term": "problem", "context": {"big": 0.45068592, "find": 0.28682567, "real": 0.3455807, "same": 0.35395597, "same sex": 0.41392337, "sex": 0.42118065, "wives": 0.34810441}}
+{"term": "process", "context": {}}
+{"term": "professionals", "context": {"answers": 0.23581327, "biology": 0.0952984, "biology questions": 0.23889174, "biology questions search": 0.24875028, "choice": 0.29401568, "needing": 0.26567808, "needing answers": 0.25407607, "over": 0.21827587, "professors": 0.268453, "professors students": 0.26567808, "questions": 0.18702253, "questions search": 0.24369773, "questions search over": 0.24369773, "resource": 0.29401568, "search": 0.23889174, "search over": 0.23889174, "students": 0.22393102}}
+{"term": "professionals needing", "context": {"answers": 0.25401242, "biology": 0.11017346, "biology questions": 0.25716372, "biology questions search": 0.26725548, "choice": 0.3135917, "over": 0.23606015, "professors": 0.2874243, "professors students": 0.28458373, "questions": 0.20406746, "questions search": 0.2620834, "questions search over": 0.2620834, "resource": 0.3135917, "search": 0.25716372, "search over": 0.25716372, "students": 0.24184909}}
+{"term": "professionals needing answers", "context": {"biology": 0.09635764, "biology questions": 0.241547, "biology questions search": 0.25151512, "choice": 0.29728364, "over": 0.22070199, "professors": 0.27143683, "professors students": 0.26863107, "questions": 0.18910127, "questions search": 0.24640641, "questions search over": 0.24640641, "resource": 0.29728364, "search": 0.241547, "search over": 0.241547, "students": 0.22642, "terms": 0.18573512, "terms news": 0.25690011, "terms news insights": 0.26863107}}
+{"term": "professors", "context": {"answers": 0.24566546, "biology": 0.10451539, "biology questions": 0.24875786, "biology questions search": 0.25866096, "choice": 0.30413098, "needing": 0.27566528, "needing answers": 0.26401083, "professionals": 0.26966657, "professionals needing": 0.28205127, "professionals needing answers": 0.26966657, "questions": 0.19665416, "questions search": 0.25358557, "questions search over": 0.25358557, "resource": 0.30413098, "students": 0.27744819}}
+{"term": "professors students", "context": {"answers": 0.23996212, "biology": 0.10050662, "biology questions": 0.24301739, "biology questions search": 0.2528016, "choice": 0.29772573, "needing": 0.26960178, "needing answers": 0.25808724, "professionals": 0.26367508, "professionals needing": 0.2759111, "professionals needing answers": 0.26367508, "questions": 0.19153923, "questions search": 0.24778714, "questions search over": 0.24778714, "resource": 0.29772573, "search": 0.24301739, "search over": 0.24301739}}
+{"term": "progeny", "context": {}}
+{"term": "program", "context": {"listen": 1.0}}
+{"term": "projects", "context": {}}
+{"term": "promote", "context": {"all": 1.0}}
+{"term": "proteins", "context": {}}
+{"term": "public", "context": {"age": 0.30785128, "digital": 0.30785128, "digital age": 0.31555818, "engagement": 0.33394133, "engagement rising": 0.35855359, "engagement rising expectations": 0.37487609, "expectations": 0.31555818, "rising": 0.33394133, "rising expectations": 0.34521714}}
+{"term": "public engagement", "context": {"age": 0.39263607, "digital": 0.39263607, "digital age": 0.40160176, "expectations": 0.40160176, "rising": 0.42298743, "rising expectations": 0.43610493}}
+{"term": "public engagement rising", "context": {"age": 0.4947803, "digital": 0.4947803, "digital age": 0.50516577, "expectations": 0.50516577}}
+{"term": "published", "context": {}}
+{"term": "publishing", "context": {"group": 0.73374659, "nature": 0.67942324}}
+{"term": "publishing group", "context": {"nature": 1.0}}
+{"term": "purportedly", "context": {"ago": 0.24340782, "around": 0.24707833, "life": 0.25913196, "million": 0.23874484, "million years": 0.25091203, "million years ago": 0.2549241, "multicellular": 0.28394282, "multicellular life": 0.30318761, "single": 0.21770323, "single celled": 0.26821867, "single celled certain": 0.27837676, "started": 0.2635557, "started around": 0.25913196, "years": 0.24221823, "years ago": 0.25091203}}
+{"term": "purportedly started", "context": {"ago": 0.23031711, "around": 0.2338715, "celled": 0.26417973, "celled certain": 0.27533167, "celled certain organisms": 0.28152084, "life": 0.24554379, "million": 0.22580166, "million years": 0.23758391, "million years ago": 0.24146905, "multicellular": 0.2695697, "multicellular life": 0.28820565, "single": 0.20542575, "single celled": 0.25434302, "single celled certain": 0.26417973, "years": 0.22916516, "years ago": 0.23758391}}
+{"term": "purportedly started around", "context": {"ago": 0.21834241, "celled": 0.25116601, "celled certain": 0.26197577, "celled certain organisms": 0.26797503, "certain": 0.26797503, "certain organisms": 0.27445472, "life": 0.23310188, "million": 0.21396551, "million years": 0.22538624, "million years ago": 0.22915217, "multicellular": 0.25639059, "multicellular life": 0.27445472, "single": 0.19421481, "single celled": 0.24163113, "single celled certain": 0.25116601, "years": 0.2172258, "years ago": 0.22538624}}
+{"term": "quality", "context": {}}
+{"term": "quantify", "context": {}}
+{"term": "quantitative", "context": {}}
+{"term": "question", "context": {"listen": 0.4716724, "question listen": 0.88177386}}
+{"term": "question listen", "context": {"listen": 0.4500792, "question": 0.89298864}}
+{"term": "questions", "context": {"answers": 0.19611974, "biology": 0.01964406, "discoveries": 0.14998864, "find": 0.13162371, "following": 0.27483561, "following questions": 0.24625149, "following questions listen": 0.28626114, "get": 0.20644495, "insights": 0.13784104, "insights discoveries": 0.17316589, "listen": 0.0694184, "needing": 0.16764369, "needing answers": 0.15756566, "news": 0.06821494, "news insights": 0.17316589, "news insights discoveries": 0.18541023, "over": 0.12646795, "professionals": 0.16245639, "professionals needing": 0.17316589, "professionals needing answers": 0.16245639, "professors": 0.17005412, "professors students": 0.16764369, "questions listen": 0.29134567, "search": 0.14437585, "search over": 0.14437585, "students": 0.13138028, "terms": 0.09642801, "terms news": 0.15756566, "terms news insights": 0.16764369, "use": 0.24694153, "why": 0.24901341}}
+{"term": "questions listen", "context": {"following": 0.59888047, "following questions": 0.61778748, "listen": 0.25284221, "questions": 0.44243827}}
+{"term": "questions search", "context": {"answers": 0.21692509, "biology": 0.07825104, "discoveries": 0.22634013, "insights": 0.21253881, "insights discoveries": 0.25267263, "needing": 0.24639866, "needing answers": 0.23494865, "news": 0.09048236, "news insights": 0.25267263, "news insights discoveries": 0.26658385, "over": 0.19961744, "professionals": 0.24050517, "professionals needing": 0.25267263, "professionals needing answers": 0.24050517, "professors": 0.24913723, "professors students": 0.24639866, "students": 0.20519851, "terms": 0.165488, "terms news": 0.23494865, "terms news insights": 0.24639866}}
+{"term": "questions search over", "context": {"answers": 0.21621624, "biology": 0.07799533, "discoveries": 0.22560051, "insights": 0.21184429, "insights discoveries": 0.25184696, "needing": 0.24559349, "needing answers": 0.2341809, "news": 0.09018669, "news insights": 0.25184696, "news insights discoveries": 0.26571273, "professionals": 0.23971927, "professionals needing": 0.25184696, "professionals needing answers": 0.23971927, "professors": 0.24832311, "professors students": 0.24559349, "students": 0.20452798, "terms": 0.16494723, "terms news": 0.2341809, "terms news insights": 0.24559349, "trends": 0.21473689}}
+{"term": "quite", "context": {"distres": 0.4057652, "perceiving": 0.34419694, "perceiving something": 0.34762125, "real": 0.31840389, "scary": 0.39283443, "seems": 0.33174687, "seems real": 0.34090695, "something": 0.33774114}}
+{"term": "quite scary", "context": {"distres": 0.43929765, "perceiving": 0.374432, "perceiving something": 0.3780397, "real": 0.34725757, "seems": 0.36131515, "seems real": 0.37096581, "something": 0.36763045}}
+{"term": "radio", "context": {"background": 0.39388256, "background listen": 0.44087767, "listen": 0.25754608, "news": 0.30863984, "news page": 0.44833918, "news report": 0.38306725, "report": 0.37569448}}
+{"term": "radio listen", "context": {"background": 0.37292654, "background listen": 0.4183628, "listen": 0.21415703, "news": 0.26355599, "news page": 0.42557681, "news report": 0.36246998, "page": 0.36305026, "report": 0.35534176}}
+{"term": "read", "context": {"just": 0.42924705, "more": 0.42905788, "news": 0.18003174, "whole": 0.44225464, "whole word": 0.4684044, "word": 0.42924705}}
+{"term": "reading", "context": {"authorized": 0.41113923, "authorized learncasting": 0.43090188, "learncast": 0.30275589, "learncasting": 0.41113923, "list": 0.38133966, "scitable": 0.28836245, "want": 0.39499197}}
+{"term": "reading list", "context": {"authorized": 0.44363803, "authorized learncasting": 0.46427747, "learncast": 0.33044611, "learncasting": 0.44363803, "scitable": 0.31541408, "want": 0.42677437}}
+{"term": "real", "context": {"brain": 0.26297204, "brain glitch": 0.27222314, "distres": 0.28290276, "failed": 0.29215387, "get": 0.26629813, "glitch": 0.26297204, "perceiving": 0.26014387, "perceiving something": 0.26297204, "problem": 0.26406309, "quite": 0.26297204, "quite scary": 0.27222314, "scary": 0.27222314, "seems": 0.24986128, "something": 0.25481198}}
+{"term": "real problem", "context": {}}
+{"term": "really", "context": {"author": 0.60377904, "exciting": 0.60377904, "news": 0.24489224, "news report": 0.32772431, "report": 0.32175504}}
+{"term": "really exciting", "context": {"author": 0.7454145, "news": 0.31899582, "news report": 0.41741444, "report": 0.41032192}}
+{"term": "received", "context": {}}
+{"term": "region", "context": {}}
+{"term": "register", "context": {}}
+{"term": "regulation", "context": {}}
+{"term": "report", "context": {"background": 0.162821, "background listen": 0.18727881, "english": 0.20682331, "ground": 0.2219832, "ground listen": 0.2219832, "image": 0.19570668, "listen": 0.07173934, "news": 0.09833022, "news news": 0.24152769, "news page": 0.17408827, "news page sidibouzid": 0.2219832, "news report": 0.07208235, "news stories": 0.13162216, "page": 0.14043096, "page sidibouzid": 0.2219832, "past": 0.15973239, "past listen": 0.19443677, "radio": 0.1955238, "radio listen": 0.1912763, "really": 0.20682331, "really exciting": 0.2219832, "sidibouzid": 0.20682331, "states": 0.16865507, "stories": 0.12318494, "thumbnail": 0.2024387, "thumbnail image": 0.21654527, "united": 0.17596219, "united states": 0.18471481, "web": 0.21211984}}
+{"term": "research", "context": {"biology": 0.16203443, "biology tutorials": 0.32519738, "exam": 0.31454622, "genetics": 0.29674712, "medicine": 0.48041333, "paper": 0.32519738, "preparing": 0.30515123, "science": 0.26051335, "students": 0.21605655, "working": 0.36983526}}
+{"term": "research paper", "context": {"biology": 0.2013971, "biology tutorials": 0.45767652, "exam": 0.4442898, "preparing": 0.43248188, "tutorials": 0.31869847, "working": 0.51377883}}
+{"term": "resource", "context": {"choice": 0.30982127, "needing": 0.28308072, "needing answers": 0.27213258, "professionals": 0.27744555, "professionals needing": 0.28907968, "professionals needing answers": 0.27744555, "professors": 0.28569925, "professors students": 0.28308072, "since": 0.30317903, "students": 0.24368644, "topics": 0.3133293, "topics since": 0.31790913}}
+{"term": "resources", "context": {"currently": 0.53613862, "open": 0.59474225, "science": 0.3616592, "teaching": 0.47753499}}
+{"term": "respect", "context": {}}
+{"term": "result", "context": {}}
+{"term": "reviewed", "context": {"peer": 1.0}}
+{"term": "revolution", "context": {}}
+{"term": "ribosome", "context": {}}
+{"term": "ribosomes", "context": {}}
+{"term": "right", "context": {}}
+{"term": "rising", "context": {"age": 0.36389022, "digital": 0.36389022, "digital age": 0.37248671, "engagement": 0.39299173, "expectations": 0.37248671, "public": 0.37248671, "public engagement": 0.40556906}}
+{"term": "rising expectations", "context": {"age": 0.39263607, "digital": 0.39263607, "digital age": 0.40160176, "engagement": 0.42298743, "public": 0.40160176, "public engagement": 0.43610493}}
+{"term": "rna", "context": {"hypothesis": 1.0}}
+{"term": "robust", "context": {}}
+{"term": "rogue", "context": {}}
+{"term": "role", "context": {"plants": 1.0}}
+{"term": "room", "context": {"press": 1.0}}
+{"term": "rudimentary", "context": {}}
+{"term": "running", "context": {}}
+{"term": "same", "context": {"big": 0.3323244, "big problem": 0.35319273, "even": 0.35319273, "get": 0.28552637, "married": 0.24275658, "other": 0.25763626, "problem": 0.28318618, "sex": 0.33624641, "still": 0.35319273, "thing": 0.3394652}}
+{"term": "same sex", "context": {"big": 0.41955438, "big problem": 0.44257662, "even": 0.44257662, "married": 0.32074193, "problem": 0.36534443, "still": 0.44257662}}
+{"term": "same thing", "context": {}}
+{"term": "san", "context": {}}
+{"term": "scary", "context": {"distres": 0.43262361, "perceiving something": 0.37229633, "quite": 0.40758552, "real": 0.34198185, "seems": 0.35582586, "seems real": 0.3653299, "something": 0.36204521}}
+{"term": "science", "context": {"biology": 0.06586158, "college": 0.35736691, "education": 0.24173911, "faculty": 0.28804932, "first": 0.35736691, "high": 0.31363238, "learn": 0.17605766, "new": 0.18650089, "research": 0.2060703, "resources": 0.26989785, "science education": 0.35736691, "sciences": 0.23237446, "scitable": 0.16834942, "students": 0.16233577, "understanding": 0.28804932}}
+{"term": "science education", "context": {"science": 1.0}}
+{"term": "sciences", "context": {"biological": 0.52789096, "education": 0.37766692, "information": 0.37445184, "life": 0.32419321, "nature": 0.38101326, "other": 0.31155686, "science": 0.30190171}}
+{"term": "scientific", "context": {"communication": 0.50357768, "community": 0.46106584, "education": 0.36436359, "life": 0.27600355, "understanding": 0.42012038, "use": 0.38521149}}
+{"term": "scientific communication", "context": {}}
+{"term": "scientific community", "context": {}}
+{"term": "scientist", "context": {}}
+{"term": "scientists", "context": {"days": 0.30932181, "focus": 0.27112293, "focus solely": 0.27728946, "gone": 0.33316772, "isolate": 0.26019821, "simpler": 0.30932181, "simpler days": 0.32024653, "solely": 0.27112293, "work": 0.29985839, "work engaging": 0.32024653, "work engaging exclusively": 0.33316772}}
+{"term": "scitable", "context": {"authorized": 0.23370163, "authorized learncasting": 0.24821802, "chat": 0.33840205, "facebook": 0.1824093, "facebook page": 0.203126, "facebook page via": 0.23370163, "learn": 0.15146509, "learn science": 0.33840205, "learncast": 0.15409011, "learncasting": 0.23370163, "list": 0.21181276, "page": 0.12186147, "page via": 0.22184088, "posted": 0.17154176, "reading": 0.21181276, "reading list": 0.22184088, "science": 0.17357487, "session": 0.2669329, "via": 0.203126, "want": 0.22184088}}
+{"term": "scitable chat", "context": {}}
+{"term": "scitable learncast", "context": {"facebook": 0.36214229, "facebook page": 0.39206753, "facebook page via": 0.43623399, "page": 0.27468102, "page via": 0.41910115, "posted": 0.34644414, "via": 0.39206753}}
+{"term": "sco", "context": {}}
+{"term": "scriptures", "context": {}}
+{"term": "search", "context": {"answers": 0.21515005, "biology": 0.07453623, "biology questions": 0.21823069, "discoveries": 0.22469678, "insights": 0.21070241, "insights discoveries": 0.25139761, "needing": 0.24503589, "needing answers": 0.23342571, "news": 0.08693865, "news insights": 0.25139761, "news insights discoveries": 0.26550343, "over": 0.1976003, "professionals": 0.23905996, "professionals needing": 0.25139761, "professionals needing answers": 0.23905996, "professors students": 0.24503589, "questions": 0.16632495, "students": 0.20325944, "terms": 0.16299346, "terms news": 0.23342571, "terms news insights": 0.24503589}}
+{"term": "search over", "context": {"answers": 0.21444372, "biology": 0.07429154, "biology questions": 0.21751425, "discoveries": 0.22395911, "insights": 0.21001069, "insights discoveries": 0.25057229, "needing": 0.24423145, "needing answers": 0.23265939, "news": 0.08665323, "news insights": 0.25057229, "news insights discoveries": 0.2646318, "professionals": 0.23827514, "professionals needing": 0.25057229, "professionals needing answers": 0.23827514, "professors students": 0.24423145, "questions": 0.16577892, "students": 0.20259215, "terms": 0.16245836, "terms news": 0.23265939, "terms news insights": 0.24423145, "trends": 0.21294371}}
+{"term": "second", "context": {}}
+{"term": "see", "context": {"all": 0.3355446, "all articles": 0.48454269, "all tutorials": 0.48454269, "articles": 0.22536809, "background": 0.27542544, "get": 0.30240154, "listen": 0.12584009, "phone": 0.36641381, "tutorials": 0.22283435}}
+{"term": "see all", "context": {"articles": 0.70975819, "tutorials": 0.7044454}}
+{"term": "see all articles", "context": {}}
+{"term": "see all tutorials", "context": {}}
+{"term": "seeing", "context": {"animals": 0.29715724, "animals hallucinate": 0.3129981, "animals hallucinate too": 0.32215227, "hallucinate": 0.30471715, "hallucinate too": 0.3129981, "hallucination": 0.27216221, "ones": 0.30471715, "only": 0.28585768, "only ones": 0.3129981, "things": 0.29020279, "too": 0.29715724}}
+{"term": "seeing things", "context": {"animals": 0.31068117, "animals hallucinate": 0.32679394, "animals hallucinate too": 0.33610525, "hallucinate": 0.31837085, "hallucinate too": 0.32679394, "hallucination": 0.28525709, "ones": 0.31837085, "only": 0.29918764, "only ones": 0.32679394, "too": 0.31068117}}
+{"term": "seems", "context": {"brain": 0.29124252, "brain glitch": 0.30107607, "distres": 0.31242808, "glitch": 0.29124252, "hallucination": 0.2401976, "perceiving": 0.2882363, "perceiving something": 0.29124252, "quite": 0.29124252, "quite scary": 0.30107607, "real": 0.26559243, "scary": 0.30107607, "something": 0.28256871}}
+{"term": "seems real", "context": {"brain": 0.30209096, "brain glitch": 0.31201673, "distres": 0.32347519, "glitch": 0.30209096, "hallucination": 0.25056733, "perceiving": 0.29905654, "perceiving something": 0.30209096, "quite": 0.30209096, "quite scary": 0.31201673, "scary": 0.31201673, "something": 0.2933358}}
+{"term": "seg", "context": {"dealo": 1.0}}
+{"term": "segregation", "context": {"law": 1.0}}
+{"term": "selection", "context": {"natural": 1.0}}
+{"term": "selectively", "context": {}}
+{"term": "sense", "context": {"humor": 1.0}}
+{"term": "session", "context": {"learncast": 0.53658506, "scitable": 0.51614203, "want": 0.6675881}}
+{"term": "set", "context": {"biology": 0.2013971, "biology tutorials": 0.45767652, "exam": 0.4442898, "preparing": 0.43248188, "success": 0.51377883, "tutorials": 0.31869847}}
+{"term": "settings", "context": {"change": 0.58670378, "change learncast": 0.69412383, "learncast": 0.41709805}}
+{"term": "sex", "context": {"big": 0.38454151, "big problem": 0.4074112, "even": 0.4074112, "married": 0.28638375, "problem": 0.36928686, "same": 0.36849387, "still": 0.4074112}}
+{"term": "share", "context": {}}
+{"term": "short", "context": {"students": 1.0}}
+{"term": "show", "context": {}}
+{"term": "side", "context": {}}
+{"term": "sidibouzid", "context": {"news": 0.33109143, "news page": 0.53655445, "news report": 0.44307941, "page": 0.46576342, "report": 0.43500903}}
+{"term": "sign", "context": {}}
+{"term": "simpler", "context": {"days": 0.40498207, "focus": 0.35966297, "focus solely": 0.36697893, "gone": 0.43327282, "isolate": 0.3467019, "scientists": 0.36697893, "solely": 0.35966297}}
+{"term": "simpler days", "context": {"focus": 0.39390043, "focus solely": 0.40163412, "gone": 0.47171332, "isolate": 0.3801993, "scientists": 0.40163412, "solely": 0.39390043}}
+{"term": "since", "context": {"biology": 0.14226631, "biology terms": 0.30289098, "choice": 0.30289098, "comprehensive": 0.29787011, "comprehensive database": 0.30819891, "database": 0.28857602, "most": 0.28285954, "most comprehensive": 0.30819891, "most comprehensive database": 0.31982199, "resource": 0.30289098, "terms": 0.19888513, "topics": 0.34742578}}
+{"term": "single", "context": {"ago": 0.14695586, "around": 0.15000044, "celled": 0.17596157, "celled certain": 0.18551399, "celled certain organisms": 0.19081545, "certain": 0.19081545, "certain organisms": 0.19654145, "find": 0.18057846, "get": 0.2289816, "just": 0.23016405, "just read": 0.24763314, "life purportedly": 0.19081545, "life purportedly started": 0.18551399, "married": 0.18680298, "million": 0.14308806, "million years": 0.15318038, "million years ago": 0.15650828, "multicellular life purportedly": 0.19654145, "organisms": 0.19654145, "purportedly": 0.18057846, "purportedly started": 0.17596157, "purportedly started around": 0.17162468, "started": 0.16366794, "started around": 0.15999858, "thing": 0.31690657, "wives": 0.19419577, "years": 0.14596913, "years ago": 0.15318038}}
+{"term": "single celled", "context": {"ago": 0.20936832, "around": 0.21274357, "certain": 0.25799141, "certain organisms": 0.2643393, "life purportedly": 0.25799141, "life purportedly started": 0.25211417, "million": 0.20508044, "million years": 0.21626887, "million years ago": 0.21995821, "multicellular life purportedly": 0.2643393, "organisms": 0.2643393, "purportedly": 0.2466426, "purportedly started": 0.24152428, "purportedly started around": 0.23671636, "started": 0.22789546, "started around": 0.22382758, "years": 0.20827442, "years ago": 0.21626887}}
+{"term": "single celled certain", "context": {"ago": 0.226287, "around": 0.22977919, "life purportedly": 0.27659475, "life purportedly started": 0.27051389, "million": 0.22185056, "million years": 0.23342664, "million years ago": 0.2372438, "multicellular life purportedly": 0.28316259, "organisms": 0.28316259, "purportedly": 0.26485274, "purportedly started": 0.25955708, "purportedly started around": 0.25458258, "started": 0.24545606, "started around": 0.24124723, "years": 0.2251552, "years ago": 0.23342664}}
+{"term": "single single", "context": {"find": 1.0}}
+{"term": "single thing", "context": {"find": 1.0}}
+{"term": "site", "context": {"information": 0.52405176, "internet": 0.56225042, "web": 0.63972199}}
+{"term": "skip", "context": {"content": 1.0}}
+{"term": "smith", "context": {}}
+{"term": "society", "context": {}}
+{"term": "solely", "context": {"days": 0.29171074, "engaging": 0.30222303, "engaging exclusively": 0.31465643, "exclusively": 0.29171074, "focus": 0.25495392, "isolate": 0.24444163, "scientists": 0.26088765, "simpler": 0.29171074, "simpler days": 0.30222303, "work": 0.28260458, "work engaging": 0.30222303, "work engaging exclusively": 0.31465643}}
+{"term": "solute", "context": {}}
+{"term": "solvent", "context": {}}
+{"term": "some", "context": {}}
+{"term": "something", "context": {"brain": 0.30757222, "brain glitch": 0.31777282, "glitch": 0.30757222, "hallucination": 0.25462201, "perceiving": 0.30445379, "quite": 0.30757222, "quite scary": 0.31777282, "real": 0.28096472, "scary": 0.31777282, "seems": 0.29311584, "seems real": 0.30145768}}
+{"term": "source", "context": {}}
+{"term": "speaking", "context": {"better": 0.24868624, "better genetically": 0.26503398, "changing": 0.24868624, "changing yourself": 0.24868624, "company": 0.27122018, "crispr": 0.23923916, "crispr company": 0.28504199, "ever thought": 0.28504199, "genetically": 0.21344435, "lately": 0.28504199, "lately crispr": 0.30138973, "lately crispr company": 0.31083681, "thought": 0.27786502, "yourself": 0.24383834}}
+{"term": "speaking lately", "context": {"better": 0.29170492, "better genetically": 0.30934658, "changing": 0.29170492, "changing yourself": 0.29170492, "company": 0.31602241, "crispr": 0.2815101, "crispr company": 0.33093823, "ever thought": 0.33093823, "genetically": 0.25367362, "thought": 0.32319319, "yourself": 0.2864733}}
+{"term": "speaking lately crispr", "context": {"better": 0.32449517, "better genetically": 0.34289513, "changing": 0.32449517, "changing yourself": 0.32449517, "company": 0.34985792, "ever thought": 0.36541486, "genetically": 0.28482916, "thought": 0.35733692, "yourself": 0.31903868}}
+{"term": "species", "context": {}}
+{"term": "sponsors", "context": {}}
+{"term": "starch", "context": {}}
+{"term": "start", "context": {}}
+{"term": "started", "context": {"ago": 0.20587278, "around": 0.20926107, "celled": 0.23815298, "celled certain": 0.24878378, "celled certain organisms": 0.25468372, "life": 0.2203879, "life purportedly": 0.25468372, "million": 0.20156834, "million years": 0.21279999, "million years ago": 0.21650358, "multicellular": 0.24329107, "multicellular life": 0.26105614, "multicellular life purportedly": 0.26105614, "purportedly": 0.24329107, "single": 0.1821446, "single celled": 0.22877594, "single celled certain": 0.23815298, "years": 0.20477465, "years ago": 0.21279999}}
+{"term": "started around", "context": {"ago": 0.19677389, "celled": 0.2282518, "celled certain": 0.23861838, "celled certain organisms": 0.24437169, "certain": 0.24437169, "certain organisms": 0.25058573, "life": 0.21092826, "life purportedly": 0.24437169, "million": 0.19257644, "million years": 0.20352894, "million years ago": 0.20714048, "multicellular": 0.23326219, "multicellular life": 0.25058573, "multicellular life purportedly": 0.25058573, "purportedly": 0.23326219, "single": 0.17363546, "single celled": 0.21910782, "single celled certain": 0.2282518, "years": 0.19570306, "years ago": 0.20352894}}
+{"term": "state", "context": {"university": 1.0}}
+{"term": "states", "context": {"listen": 0.23858326, "news": 0.28923987, "news report": 0.32860381, "news stories": 0.43565247, "report": 0.32129412, "stories": 0.41957925, "united": 0.53138322}}
+{"term": "still", "context": {"same": 0.54248389, "same sex": 0.61617468, "sex": 0.57099912}}
+{"term": "stimulus", "context": {"unconditioned": 1.0}}
+{"term": "stories", "context": {"about": 0.32558689, "listen": 0.17398903, "news": 0.21196606, "news report": 0.18141248, "past": 0.38527753, "past listen": 0.36758712, "previous": 0.40692885, "report": 0.17593244, "states": 0.31455671, "united": 0.30484575, "united states": 0.3374932}}
+{"term": "story", "context": {"front": 1.0}}
+{"term": "structure", "context": {}}
+{"term": "structures", "context": {"homologous": 1.0}}
+{"term": "student", "context": {"article": 0.73384443, "find": 0.67931757}}
+{"term": "students", "context": {"answers": 0.15761962, "biology": 0.04690112, "biology questions": 0.1600453, "biology questions search": 0.16781332, "choice": 0.20348013, "needing": 0.18115156, "needing answers": 0.17200978, "news": 0.06484431, "online": 0.10647771, "professionals": 0.17644615, "professionals needing": 0.18616075, "professionals needing answers": 0.17644615, "professors": 0.2176311, "questions": 0.11917503, "questions search": 0.16383217, "questions search over": 0.16383217, "research": 0.21023356, "resource": 0.20348013, "science": 0.19969326, "search": 0.1600453, "search over": 0.1600453, "short": 0.39634728, "undergraduate": 0.39634728, "understanding": 0.31107799}}
+{"term": "study", "context": {"variations": 1.0}}
+{"term": "studying", "context": {}}
+{"term": "subject", "context": {}}
+{"term": "success", "context": {"biology": 0.28929716, "biology tutorials": 0.59560686, "set": 0.61407755, "tutorials": 0.42949783}}
+{"term": "support", "context": {}}
+{"term": "survival", "context": {"diversity": 0.27383496, "fecundity": 0.30796566, "genetic": 0.27826633, "genetic diversity": 0.28538409, "improve": 0.27602149, "improve genetic": 0.28538409, "improve genetic diversity": 0.29048727, "increase": 0.29591991, "increase fecundity": 0.3017275, "thereby": 0.28057269, "thereby increase": 0.29048727, "thereby increase fecundity": 0.29591991}}
+{"term": "symbiosis", "context": {}}
+{"term": "synonymous", "context": {}}
+{"term": "system", "context": {}}
+{"term": "systems", "context": {"all": 1.0}}
+{"term": "take", "context": {}}
+{"term": "talk", "context": {"article": 0.51648816, "listen": 0.29540961, "made": 0.80372454}}
+{"term": "talk made", "context": {"listen": 1.0}}
+{"term": "taxonomy", "context": {}}
+{"term": "teacher", "context": {}}
+{"term": "teaching", "context": {"currently": 0.57127858, "high": 0.57127858, "online": 0.29727028, "resources": 0.50883391}}
+{"term": "team", "context": {}}
+{"term": "teenager", "context": {"find": 0.44244412, "find out": 0.66543813, "out": 0.6011949}}
+{"term": "telophase", "context": {}}
+{"term": "tender", "context": {}}
+{"term": "terms", "context": {"all": 0.22313629, "answers": 0.12923901, "below": 0.17200314, "biology": 0.03851527, "biology below": 0.190835, "biology questions": 0.13172873, "biology questions search": 0.13970186, "comprehensive": 0.19492127, "comprehensive database": 0.20378203, "database": 0.18694814, "discoveries": 0.13695452, "featured": 0.37426991, "insights": 0.1256445, "insights discoveries": 0.15853372, "most": 0.18204415, "most comprehensive": 0.20378203, "most comprehensive database": 0.21375313, "needing answers": 0.14400911, "news": 0.02562058, "news insights": 0.15853372, "news insights discoveries": 0.16993381, "over": 0.1379737, "professionals needing answers": 0.14856262, "questions": 0.08977934, "questions search": 0.13561559, "questions search over": 0.13561559, "search": 0.13172873, "search over": 0.13172873, "since": 0.17061763, "topics": 0.17931697, "topics since": 0.18324214, "trends": 0.12802273, "use": 0.26791736, "world": 0.12448149}}
+{"term": "terms news", "context": {"answers": 0.22940676, "below": 0.28210507, "biology": 0.08936574, "biology below": 0.3053116, "biology questions": 0.23247486, "biology questions search": 0.24230015, "discoveries": 0.23891461, "insights": 0.22497725, "insights discoveries": 0.26550668, "needing answers": 0.24760799, "over": 0.21192851, "professionals needing answers": 0.25321929, "questions": 0.18078056, "questions search": 0.23726464, "questions search over": 0.23726464, "search": 0.23247486, "search over": 0.23247486, "trends": 0.22790794}}
+{"term": "terms news insights", "context": {"answers": 0.24515435, "below": 0.29876783, "biology": 0.10268136, "biology below": 0.32237736, "biology questions": 0.24827573, "biology questions search": 0.25827165, "discoveries": 0.25482731, "needing answers": 0.26367166, "over": 0.22737257, "professionals needing answers": 0.26938041, "questions": 0.1956837, "questions search": 0.25314869, "questions search over": 0.25314869, "search": 0.24827573, "search over": 0.24827573, "trends": 0.2436295}}
+{"term": "text", "context": {}}
+{"term": "textbook", "context": {"biology": 1.0}}
+{"term": "textbooks", "context": {"education": 1.0}}
+{"term": "theory", "context": {"animal": 0.39384378, "animal multicellularity": 0.41630264, "endosymbiotic": 0.5337235, "multicellularity": 0.39384378, "new": 0.29985159, "origin": 0.37642332}}
+{"term": "there", "context": {}}
+{"term": "thereby", "context": {"diversity": 0.21763936, "dna": 0.22375688, "fecundity": 0.24862831, "genetic": 0.22166282, "genetic diversity": 0.22812539, "improve": 0.21962462, "improve genetic": 0.22812539, "improve genetic diversity": 0.23275882, "increase": 0.23769138, "increase fecundity": 0.24296438, "mitochondrial": 0.23769138, "mitochondrial dna": 0.23769138, "modifying plant": 0.25474583, "modifying plant mitochondrial": 0.25474583, "plant": 0.19565235, "plant mitochondrial": 0.24862831, "plant mitochondrial dna": 0.24862831, "survival": 0.25474583}}
+{"term": "thereby increase", "context": {"diversity": 0.23212217, "dna": 0.23838762, "fecundity": 0.26386052, "genetic": 0.23624293, "genetic diversity": 0.24286178, "improve": 0.23415543, "improve genetic": 0.24286178, "improve genetic diversity": 0.24760726, "mitochondrial": 0.2526591, "mitochondrial dna": 0.2526591, "modifying plant": 0.27012598, "modifying plant mitochondrial": 0.27012598, "plant": 0.20960344, "plant mitochondrial": 0.26386052, "plant mitochondrial dna": 0.26386052, "survival": 0.27012598}}
+{"term": "thereby increase fecundity", "context": {"diversity": 0.24101015, "dna": 0.24737695, "genetic": 0.24519756, "genetic diversity": 0.25192347, "improve": 0.2430763, "improve genetic": 0.25192347, "improve genetic diversity": 0.2567457, "mitochondrial": 0.26187926, "mitochondrial dna": 0.26187926, "modifying plant": 0.27962865, "modifying plant mitochondrial": 0.27962865, "plant": 0.2181272, "plant mitochondrial": 0.27326185, "plant mitochondrial dna": 0.27326185, "survival": 0.27962865}}
+{"term": "thhh", "context": {"listen": 1.0}}
+{"term": "thing", "context": {"find": 0.52158065, "same": 0.61961225, "single": 0.58654435}}
+{"term": "things", "context": {"animals": 0.26826808, "animals hallucinate": 0.2833033, "animals hallucinate too": 0.2919919, "hallucinate": 0.27544351, "hallucinate too": 0.2833033, "hallucination": 0.24454426, "ones": 0.27544351, "ones seeing": 0.2919919, "only": 0.2575432, "only ones": 0.2833033, "only ones seeing": 0.30170493, "seeing": 0.27544351, "too": 0.26826808}}
+{"term": "thought", "context": {"better": 0.25481344, "better genetically": 0.27112804, "better genetically speaking": 0.29109549, "changing": 0.25481344, "changing yourself": 0.25481344, "ever": 0.30741008, "genetically": 0.21964299, "genetically speaking": 0.28393306, "genetically speaking lately": 0.30741008, "speaking": 0.27730169, "speaking lately": 0.29888149, "speaking lately crispr": 0.31683801, "yourself": 0.24997537}}
+{"term": "through", "context": {}}
+{"term": "thumbnail", "context": {"background": 0.49348072, "image": 0.60415092, "listen": 0.18110641, "news": 0.28024887, "news report": 0.37775584, "report": 0.37072902}}
+{"term": "thumbnail image", "context": {"background": 0.60933906, "listen": 0.24281368, "news": 0.3591428, "news report": 0.47355292, "report": 0.46530798}}
+{"term": "thymine", "context": {}}
+{"term": "time", "context": {}}
+{"term": "too", "context": {"animals": 0.27662615, "animals hallucinate": 0.2917575, "hallucinate": 0.28384745, "ones": 0.28384745, "ones seeing": 0.30050164, "ones seeing things": 0.31027677, "only": 0.2658327, "only ones": 0.2917575, "only ones seeing": 0.31027677, "seeing": 0.28384745, "seeing things": 0.2917575, "things": 0.2699832}}
+{"term": "tool", "context": {}}
+{"term": "topics", "context": {"biology": 0.12843899, "biology terms": 0.31987342, "comprehensive": 0.31474281, "comprehensive database": 0.32529736, "database": 0.30524558, "most": 0.29940416, "most comprehensive": 0.32529736, "most comprehensive database": 0.33717448, "resource": 0.31987342, "since": 0.35501934, "terms": 0.21359436}}
+{"term": "topics since", "context": {"biology": 0.13268222, "biology terms": 0.32349501, "choice": 0.32349501, "comprehensive": 0.31838107, "comprehensive database": 0.32890134, "database": 0.30891468, "most": 0.30309223, "most comprehensive": 0.32890134, "most comprehensive database": 0.34073989, "resource": 0.32349501, "terms": 0.21756106}}
+{"term": "translation", "context": {}}
+{"term": "translucent", "context": {}}
+{"term": "transport", "context": {"active": 1.0}}
+{"term": "transverse", "context": {}}
+{"term": "treasure", "context": {}}
+{"term": "trends", "context": {"below": 0.23277604, "biology": 0.08685266, "biology below": 0.25336224, "discoveries": 0.21951549, "field": 0.28442371, "insights": 0.20715184, "insights discoveries": 0.21805182, "keep": 0.2931396, "latest": 0.31372581, "new": 0.2283091, "new insights": 0.29784811, "news": 0.09780986, "news insights": 0.24310497, "news insights discoveries": 0.23051393, "over": 0.17052333, "questions search over": 0.19299868, "search over": 0.18874973, "terms": 0.13994911, "terms news": 0.20217413, "terms news insights": 0.21243141}}
+{"term": "trophic", "context": {"level": 1.0}}
+{"term": "trophic level", "context": {}}
+{"term": "true", "context": {}}
+{"term": "tuk", "context": {}}
+{"term": "tutorial", "context": {"describes": 1.0}}
+{"term": "tutorial describes", "context": {}}
+{"term": "tutorials", "context": {"all": 0.2374585, "articles": 0.18263123, "biology": 0.08974302, "biology articles": 0.2171891, "biology online": 0.15258334, "biology online biology": 0.2061336, "dictionary": 0.20236423, "dictionary online": 0.2061336, "exam": 0.22337294, "learn": 0.1538818, "learn biology": 0.18013887, "learn biology online": 0.19204804, "online": 0.15814377, "online biology": 0.19204804, "online biology articles": 0.21427341, "paper": 0.23368913, "preparing": 0.21427341, "research paper": 0.2455983, "see": 0.21919588, "see all": 0.33047346, "set": 0.2455983, "success": 0.2769232}}
+{"term": "tutorials dictionary", "context": {"articles": 0.30638197, "biology": 0.18310231, "biology articles": 0.35224658, "biology online": 0.26650291, "biology online biology": 0.33757391, "learn": 0.26822621, "learn biology": 0.30307414, "learn biology online": 0.31887979, "online": 0.27388262, "online biology": 0.31887979, "online biology articles": 0.34837692}}
+{"term": "tutorials dictionary online", "context": {"articles": 0.31158728, "biology": 0.1890426, "biology articles": 0.35717845, "biology online": 0.27194597, "biology online biology": 0.34259326, "learn": 0.273659, "learn biology": 0.30829917, "learn biology online": 0.32401059, "online": 0.20863441, "online biology": 0.32401059, "online biology articles": 0.35333186}}
+{"term": "unconditioned", "context": {"stimulus": 1.0}}
+{"term": "unconditioned stimulus", "context": {}}
+{"term": "undergraduate", "context": {"students": 1.0}}
+{"term": "understanding", "context": {"science": 0.55570851, "scientific": 0.67318282, "students": 0.48786571}}
+{"term": "union", "context": {}}
+{"term": "united", "context": {"listen": 0.24275837, "news": 0.29338289, "news report": 0.34230717, "news stories": 0.42243152, "report": 0.33500211, "states": 0.53104663, "stories": 0.40636847}}
+{"term": "united states", "context": {"listen": 0.29237, "news": 0.34739118, "news report": 0.39014671, "news stories": 0.50641868, "report": 0.38220721, "stories": 0.48896059}}
+{"term": "university", "context": {"eastern": 0.47875354, "mexico": 0.47875354, "national": 0.47875354, "new": 0.28840974, "state": 0.47875354}}
+{"term": "unjustly", "context": {"listen": 1.0}}
+{"term": "updated", "context": {"archived": 0.62759807, "longer": 0.65920294, "page": 0.41421268}}
+{"term": "uracil", "context": {}}
+{"term": "use", "context": {"below": 0.43005542, "questions": 0.31676995, "scientific": 0.55657319, "terms": 0.36912843, "why": 0.51834315}}
+{"term": "used", "context": {"custom": 0.67882911, "getting": 0.73429629}}
+{"term": "user", "context": {}}
+{"term": "users", "context": {}}
+{"term": "using", "context": {}}
+{"term": "variations", "context": {"study": 1.0}}
+{"term": "vascular", "context": {}}
+{"term": "vector", "context": {}}
+{"term": "vernacular", "context": {}}
+{"term": "vesicle", "context": {}}
+{"term": "via", "context": {"article": 0.32912997, "facebook": 0.37341278, "facebook page": 0.40537689, "learncast": 0.32971867, "page": 0.27999262, "posted": 0.35664508, "scitable": 0.31340618, "scitable learncast": 0.41877981}}
+{"term": "via scitable", "context": {"article": 0.38803893, "facebook": 0.43603668, "facebook page": 0.47068229, "learncast": 0.38867701, "page": 0.33477939, "posted": 0.41786232}}
+{"term": "via scitable learncast", "context": {"article": 0.42246487, "facebook": 0.47217961, "facebook page": 0.50806457, "page": 0.36730012, "posted": 0.45335512}}
+{"term": "viable", "context": {}}
+{"term": "victoria", "context": {"gonzaga": 0.70710678, "maria": 0.70710678}}
+{"term": "victoria gonzaga", "context": {"maria": 1.0}}
+{"term": "video", "context": {"listen": 1.0}}
+{"term": "view", "context": {}}
+{"term": "viewpoint", "context": {"world": 1.0}}
+{"term": "violence", "context": {}}
+{"term": "virtual", "context": {}}
+{"term": "virulence", "context": {}}
+{"term": "virus", "context": {}}
+{"term": "viscous", "context": {}}
+{"term": "walnut", "context": {}}
+{"term": "want", "context": {"learncast": 0.33515012, "list": 0.41838866, "reading": 0.41838866, "reading list": 0.43284965, "scitable": 0.3199041, "session": 0.49787428}}
+{"term": "war", "context": {"listen": 0.43112315, "news": 0.44978824, "world": 0.78219139}}
+{"term": "warrant", "context": {}}
+{"term": "water", "context": {}}
+{"term": "way", "context": {"both": 1.0}}
+{"term": "wealth", "context": {}}
+{"term": "weather", "context": {}}
+{"term": "web", "context": {"internet": 0.5720862, "news": 0.26879036, "report": 0.35040775, "site": 0.69114653}}
+{"term": "web site", "context": {"internet": 1.0}}
+{"term": "well", "context": {}}
+{"term": "wet", "context": {}}
+{"term": "whether", "context": {}}
+{"term": "whole", "context": {"just": 0.49756859, "just read": 0.52177494, "read": 0.4822882, "word": 0.49756859}}
+{"term": "whole word", "context": {"just": 0.57383253, "just read": 0.60023583, "read": 0.5571653}}
+{"term": "why", "context": {"about": 0.29177984, "find": 0.22207762, "following questions": 0.30643184, "own": 0.45181255, "questions": 0.20935429, "use": 0.33972433, "why why": 0.45181255, "why why why": 0.45181255}}
+{"term": "why why", "context": {"why": 1.0}}
+{"term": "why why why", "context": {"why": 1.0}}
+{"term": "widely", "context": {}}
+{"term": "witnesses", "context": {}}
+{"term": "wives", "context": {"children": 0.4058521, "each": 0.27782349, "each other": 0.27782349, "listen": 0.09144458, "married": 0.26348474, "other": 0.23322509, "part": 0.2260965, "problem": 0.27433723, "single": 0.1939711, "wives wives": 0.4058521, "yet": 0.30503126, "yet married": 0.35632387}}
+{"term": "wives wives", "context": {"wives": 1.0}}
+{"term": "woman", "context": {}}
+{"term": "word", "context": {"heart": 0.54425459, "just": 0.41431361, "just read": 0.43506116, "read": 0.40121661, "whole": 0.42647179}}
+{"term": "words", "context": {"listen": 1.0}}
+{"term": "work", "context": {"engaging": 0.38654994, "engaging exclusively": 0.40111955, "exclusively": 0.37423151, "focus": 0.33115943, "focus solely": 0.33811265, "isolate": 0.318841, "scientists": 0.33811265, "solely": 0.33115943}}
+{"term": "work engaging", "context": {"exclusively": 0.44796879, "focus": 0.3993939, "focus solely": 0.40723545, "isolate": 0.38550169, "scientists": 0.40723545, "solely": 0.3993939}}
+{"term": "work engaging exclusively", "context": {"focus": 0.44674739, "focus solely": 0.45517207, "isolate": 0.4318221, "scientists": 0.45517207, "solely": 0.44674739}}
+{"term": "working", "context": {"paper": 0.51067777, "preparing": 0.48485859, "research": 0.476343, "research paper": 0.52651468}}
+{"term": "works", "context": {}}
+{"term": "world", "context": {"all": 0.18735411, "all over": 0.33793616, "article": 0.13767616, "biology": 0.08509276, "biology online": 0.14202439, "biology terms": 0.17543083, "comprehensive": 0.171895, "comprehensive database": 0.17916882, "database": 0.16534985, "health": 0.29260645, "justly": 0.23268382, "leading": 0.29260645, "listen": 0.01843026, "many": 0.33793616, "most": 0.16132415, "most comprehensive": 0.17916882, "most comprehensive database": 0.18735411, "news": 0.06485254, "news page": 0.11924619, "online": 0.10140152, "over": 0.09863045, "page": 0.08684767, "terms": 0.10218708, "viewpoint": 0.33793616, "war": 0.28424653}}
+{"term": "world war", "context": {"justly": 0.82625842, "listen": 0.34242733, "news": 0.44725893}}
+{"term": "worldwide", "context": {}}
+{"term": "wrong", "context": {"find": 0.55953554, "idea": 0.82880636}}
+{"term": "wrong idea", "context": {"find": 1.0}}
+{"term": "www", "context": {"bar": 0.57045386, "com": 0.71872517, "listen": 0.25572774, "news": 0.3043351}}
+{"term": "xylem", "context": {}}
+{"term": "year", "context": {"five": 0.8394764, "following": 0.54339615}}
+{"term": "years", "context": {"ago": 0.16445626, "around": 0.16744926, "celled": 0.19297058, "celled certain": 0.20236117, "celled certain organisms": 0.20757281, "certain": 0.20757281, "certain organisms": 0.21320182, "few": 0.38795282, "life": 0.17727802, "life purportedly": 0.20757281, "life purportedly started": 0.20236117, "million": 0.16065398, "multicellular": 0.19750925, "multicellular life": 0.21320182, "multicellular life purportedly": 0.21320182, "organisms": 0.21320182, "purportedly": 0.19750925, "purportedly started": 0.19297058, "purportedly started around": 0.18870716, "single": 0.14349626, "single celled": 0.18468749, "single celled certain": 0.19297058, "started": 0.18088522, "started around": 0.17727802}}
+{"term": "years ago", "context": {"around": 0.18567999, "celled": 0.21283046, "celled certain": 0.2228205, "celled certain organisms": 0.22836483, "certain": 0.22836483, "certain organisms": 0.23435316, "life": 0.19613616, "life purportedly": 0.22836483, "life purportedly started": 0.2228205, "million": 0.17845093, "multicellular": 0.21765886, "multicellular life": 0.23435316, "multicellular life purportedly": 0.23435316, "organisms": 0.23435316, "purportedly": 0.21765886, "purportedly started": 0.21283046, "purportedly started around": 0.20829488, "single": 0.16019795, "single celled": 0.20401862, "single celled certain": 0.21283046, "started": 0.19997363, "started around": 0.19613616}}
+{"term": "yes", "context": {}}
+{"term": "yet", "context": {"aware": 0.71368418, "listen": 0.22337301, "married": 0.48911029, "wives": 0.44892151}}
+{"term": "yet aware", "context": {}}
+{"term": "yet married", "context": {"listen": 0.49513779, "wives": 0.86881446}}
+{"term": "yfrog", "context": {"failed": 1.0}}
+{"term": "yield", "context": {}}
+{"term": "yourself", "context": {"better": 0.20199795, "better genetically": 0.21691952, "better genetically speaking": 0.23518205, "changing": 0.20199795, "company": 0.22256604, "crispr": 0.19337503, "crispr company": 0.23518205, "ever": 0.25010362, "ever thought": 0.23518205, "genetically": 0.16983053, "genetically speaking": 0.22863119, "genetically speaking lately": 0.25010362, "lately": 0.23518205, "lately crispr": 0.25010362, "lately crispr company": 0.25872654, "speaking": 0.22256604, "speaking lately": 0.24230324, "speaking lately crispr": 0.25872654, "thought": 0.22863119}}
+{"term": "zenith", "context": {}}
+{"term": "zoology", "context": {}}
+{"term": "zwitterion", "context": {}}
+{"term": "zygote", "context": {}}
+{"term": "zymogen", "context": {}}

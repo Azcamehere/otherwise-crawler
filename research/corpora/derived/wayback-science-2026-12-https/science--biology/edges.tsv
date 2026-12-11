@@ -1,0 +1,3833 @@
+left	right	document_frequency	balanced_rate	context_ppmi
+abou	feet	6	0.33333333	6.29505414
+abou	made	6	0.33333333	6.00737207
+abou	walking	6	0.33333333	6.29505414
+about	big	2	0.11111111	3.89594748
+about	body	6	0.33333333	2.46883113
+about	body plan	6	0.33333333	3.85512549
+about	cetaceans	6	0.33333333	3.51865325
+about	cultural	6	0.33333333	4.07826904
+about	cultural evol	6	0.33333333	4.36595111
+about	evol	6	0.33333333	3.85512549
+about	evolutionary	2	0.11111111	1.90921534
+about	find	2	0.10555556	1.98575542
+about	find more	2	0.10555556	3.51865325
+about	find more information	2	0.10555556	3.85512549
+about	identity	2	0.10555556	3.06666813
+about	information	3	0.15555556	3.06019561
+about	justly	2	0.10555556	3.67280393
+about	learn	2	0.10555556	1.71196813
+about	listen	2	0.10555556	0.58695837
+about	more	6	0.31111111	2.37108884
+about	more information	2	0.10555556	3.67280393
+about	mouse	6	0.33333333	3.51865325
+about	mouse body	6	0.33333333	3.85512549
+about	mouse body plan	6	0.33333333	4.07826904
+about	news	3	0.16111111	1.41788894
+about	news stories	2	0.10555556	2.34987919
+about	plan	6	0.33333333	3.51865325
+about	problem	2	0.10555556	2.72202702
+about	same	2	0.11111111	3.36654547
+about	similar	2	0.10555556	2.52289835
+about	similar problem	2	0.10555556	3.16197831
+about	snakes	6	0.33333333	3.38512186
+about	snakes teach	6	0.33333333	3.51865325
+about	stories	2	0.10555556	2.28650957
+about	teach	6	0.33333333	2.82550607
+about	united	2	0.11111111	2.28027902
+about	while	2	0.10555556	4.77141622
+about cultural	cetaceans	6	0.33333333	5.44775628
+about cultural	evol	6	0.33333333	5.78422852
+about cultural	teach	6	0.33333333	4.75460910
+about cultural evol	cetaceans	6	0.33333333	5.85322139
+about cultural evol	teach	6	0.33333333	5.16007421
+access	information	2	0.10000000	6.85005099
+accommodate	order	2	0.10555556	9.64218430
+according	appearing	2	0.11111111	9.59089101
+accumulating	dogs	2	0.11111111	2.52955664
+accumulating	glitches	6	0.33333333	4.82587212
+accumulating	glitches learn	6	0.33333333	5.29587575
+accumulating	glitches learn science	6	0.33333333	5.65255070
+accumulating	learn	6	0.33333333	3.89715887
+accumulating	learn science	6	0.33333333	4.99577116
+accumulating	science	6	0.33333333	4.00389207
+accumulating	scitable	6	0.33333333	3.12112403
+accumulating glitches	dogs	2	0.11111111	3.05564974
+accumulating glitches	learn	6	0.33333333	4.42325197
+accumulating glitches	learn science	6	0.33333333	5.52186426
+accumulating glitches	science	6	0.33333333	4.52998517
+accumulating glitches	scitable	6	0.33333333	3.64721713
+accumulating glitches learn	dogs	2	0.11111111	3.67468895
+accumulating glitches learn	science	6	0.33333333	5.14902437
+accumulating glitches learn	scitable	6	0.33333333	4.26625633
+act	balancing	6	0.33333333	7.10598436
+act	wolbachia	6	0.33333333	5.85322139
+active	transport	3	0.15000000	9.29078642
+adapted	altitudes	6	0.33333333	4.75460910
+adapted	ancestors	6	0.33333333	5.09108134
+adapted	high	6	0.33333333	4.51446797
+adapted	high altitudes	6	0.33333333	4.90875978
+adapted	tibetans	6	0.33333333	4.90875978
+adapted	tibetans ancestors	6	0.33333333	5.31422489
+adapting	cheesy	6	0.33333333	6.18969363
+adapting	cheesy lifestyle	6	0.33333333	6.88284081
+adapting	evolve	6	0.33333333	5.78422852
+adapting	lifestyle	6	0.33333333	6.18969363
+adapting	pre	6	0.33333333	6.18969363
+adaptive	ecological	2	0.10555556	8.92306164
+address	email	6	0.33333333	7.10598436
+address	friend	6	0.33333333	6.70051925
+adipose	evolution	6	0.33333333	3.90969503
+adipose	fins	6	0.33333333	6.00737207
+adipose fins	evolution	6	0.33333333	4.60284221
+after	all	3	0.16666667	5.29929067
+after	human	2	0.11111111	5.96655008
+again	crop	2	0.10000000	4.42325197
+again	crop plant	2	0.10000000	4.68561623
+again	crop plant into	2	0.10000000	5.04229118
+again	curing	2	0.10000000	4.21561260
+again	fertile	2	0.10000000	4.42325197
+again	genetically	2	0.10000000	3.14517119
+again	genetically curing	2	0.10000000	4.28015112
+again	infertile	2	0.10000000	4.28015112
+again	infertile crop	2	0.10000000	4.50329467
+again	infertile crop plant	2	0.10000000	4.79097675
+again	into	2	0.10000000	4.50329467
+again	into fertile	2	0.10000000	4.68561623
+again	plant	2	0.10000000	3.23478335
+again	plant into	2	0.10000000	4.79097675
+again	plant into fertile	2	0.10000000	5.04229118
+age	digital	2	0.10000000	5.09108134
+age	engagement	2	0.10000000	5.44775628
+age	engagement rising	2	0.10000000	5.78422852
+age	engagement rising expectations	2	0.10000000	6.00737207
+age	expectations	2	0.10000000	5.19644185
+age	public	2	0.10000000	5.19644185
+age	public engagement	2	0.10000000	5.60190696
+age	public engagement rising	2	0.10000000	6.00737207
+age	rising	2	0.10000000	5.44775628
+age	rising expectations	2	0.10000000	5.60190696
+ago	around	2	0.10000000	3.35981919
+ago	celled	2	0.10000000	3.72272468
+ago	celled certain	2	0.10000000	3.85625607
+ago	celled certain organisms	2	0.10000000	3.93036404
+ago	certain	2	0.10000000	3.93036404
+ago	certain organisms	2	0.10000000	4.01040675
+ago	life	2	0.10000000	2.43391299
+ago	life purportedly	2	0.10000000	3.93036404
+ago	life purportedly started	2	0.10000000	3.85625607
+ago	million	2	0.10000000	3.27421782
+ago	million years	2	0.10000000	3.40427095
+ago	multicellular	2	0.10000000	3.78726320
+ago	multicellular life	2	0.10000000	4.01040675
+ago	multicellular life purportedly	2	0.10000000	4.01040675
+ago	organisms	2	0.10000000	3.92609964
+ago	purportedly	2	0.10000000	3.78726320
+ago	purportedly started	2	0.10000000	3.72272468
+ago	purportedly started around	2	0.10000000	3.66210006
+ago	single	2	0.10000000	3.40174888
+ago	single celled	2	0.10000000	3.60494164
+ago	single celled certain	2	0.10000000	3.72272468
+ago	started	2	0.10000000	3.55087442
+ago	started around	2	0.10000000	3.49958113
+ago	years	3	0.15555556	3.69195302
+agriculture	ants	6	0.33333333	4.66363732
+agriculture	humans	6	0.33333333	4.49224484
+alcohol	consuming	6	0.33333333	5.31422489
+alcohol	humans	6	0.33333333	3.39363255
+alcohol	humans start	6	0.33333333	5.60190696
+alcohol	humans start consuming	6	0.33333333	6.70051925
+alcohol	start	6	0.33333333	5.31422489
+alcohol	start consuming	6	0.33333333	6.00737207
+all	animals	2	0.11111111	1.73088537
+all	articles	3	0.15000000	2.58680587
+all	between	2	0.11111111	3.04065746
+all	choosing	6	0.33333333	3.86420614
+all	choosing mates	6	0.33333333	4.20067838
+all	choosing mates wisely	6	0.33333333	4.42382193
+all	high	2	0.10555556	2.47415943
+all	important	6	0.33333333	3.73067475
+all	mates	6	0.33333333	4.01835682
+all	mates wisely	6	0.33333333	4.20067838
+all	more	6	0.33333333	2.78563460
+all	more important	6	0.33333333	3.86420614
+all	over	2	0.10000000	2.12960509
+all	promote	2	0.10000000	5.81011629
+all	see	4	0.20555556	3.64338188
+all	systems	2	0.10000000	5.08957014
+all	terms	3	0.15000000	2.16573069
+all	tutorials	3	0.15000000	2.47791178
+all	use	2	0.10555556	3.26975834
+all	why	2	0.11111111	1.64422656
+all	wisely	6	0.33333333	3.86420614
+all	words	2	0.10555556	3.99238134
+all	world	2	0.10000000	1.97785825
+all articles	see	3	0.15000000	6.80897096
+all over	world	2	0.10000000	5.86399349
+all tutorials	see	3	0.15000000	6.80897096
+alternative	evolving	6	0.33333333	5.23418218
+alternative	splicing	6	0.33333333	7.10598436
+alternative splicing	evolving	6	0.33333333	5.92732936
+altitudes	ancestors	6	0.33333333	4.93693066
+altitudes	ancestors adapted	6	0.33333333	5.16007421
+altitudes	high	6	0.33333333	4.36031730
+altitudes	tibetans	6	0.33333333	4.75460910
+altitudes	tibetans ancestors	6	0.33333333	5.16007421
+altitudes	tibetans ancestors adapted	6	0.33333333	5.44775628
+altruism	gene	6	0.33333333	3.57705361
+altruism	gene transfer	6	0.33333333	4.90875978
+altruism	gene transfer promotes	6	0.33333333	5.60190696
+altruism	horizontal	6	0.33333333	4.09782957
+altruism	horizontal gene	6	0.33333333	4.50329467
+altruism	horizontal gene transfer	6	0.33333333	5.19644185
+altruism	promotes	6	0.33333333	4.34914399
+altruism	transfer	6	0.33333333	4.47860206
+altruism	transfer promotes	6	0.33333333	4.90875978
+always	armor	6	0.33333333	6.00737207
+always	body	6	0.33333333	4.11025209
+always	body armor	6	0.33333333	6.41283718
+always	protection	6	0.33333333	5.71969000
+analysis	data	2	0.10555556	8.54357202
+ancestors	high	6	0.33333333	4.69678953
+ancestors	high altitudes	6	0.33333333	5.09108134
+ancestors	tibetans	6	0.33333333	5.09108134
+ancestors adapted	high	6	0.33333333	4.91993308
+ancestors adapted	high altitudes	6	0.33333333	5.31422489
+ancestors adapted	tibetans	6	0.33333333	5.31422489
+ancient	ancient life	6	0.33333333	6.00737207
+ancient	ancient water	6	0.33333333	6.00737207
+ancient	life	6	0.33333333	4.24855676
+ancient	water	6	0.33333333	5.81583386
+ancient life	ancient water	6	0.33333333	6.29505414
+ancient life	water	6	0.33333333	6.10351593
+ancient water	life	6	0.33333333	4.53623883
+animal	first	6	0.33333333	4.99971833
+animal	multicellularity	3	0.15000000	5.77098329
+animal	new	2	0.10000000	4.09961442
+animal	new theory	2	0.10000000	5.77098329
+animal	origin	3	0.15000000	5.54783974
+animal	reefs	6	0.33333333	6.05866537
+animal	theory	2	0.10000000	5.13499453
+animal multicellularity	new	2	0.10000000	5.13451090
+animal multicellularity	new theory	2	0.10000000	6.80587977
+animal multicellularity	origin	3	0.15000000	6.58273622
+animal multicellularity	theory	2	0.10000000	6.16989100
+animal reefs	first	6	0.33333333	6.33471940
+animals	colors	6	0.33333333	4.12536572
+animals	discover	6	0.33333333	3.20907499
+animals	discover mushroom	6	0.33333333	3.56574994
+animals	discover mushroom like	6	0.33333333	4.12536572
+animals	hallucinate	3	0.15000000	3.11376481
+animals	hallucinate too	3	0.15000000	3.20907499
+animals	know	6	0.33333333	4.04917659
+animals	like	6	0.33333333	2.53443128
+animals	more	2	0.10555556	1.33727282
+animals	mushroom	6	0.33333333	3.31443551
+animals	mushroom like	6	0.33333333	3.71990062
+animals	ones	3	0.15000000	3.11376481
+animals	ones seeing	3	0.15000000	3.31443551
+animals	ones seeing things	3	0.15000000	3.43221854
+animals	only	3	0.15000000	2.51778138
+animals	only ones	3	0.15000000	3.20907499
+animals	only ones seeing	3	0.15000000	3.43221854
+animals	other	2	0.10555556	1.29525316
+animals	poss	6	0.33333333	3.02675344
+animals	prehistoric	6	0.33333333	4.41304780
+animals	scientists	6	0.33333333	2.76225470
+animals	scientists discover	6	0.33333333	3.31443551
+animals	scientists discover mushroom	6	0.33333333	3.71990062
+animals	seeing	3	0.15000000	2.52149886
+animals	seeing things	3	0.15000000	3.20907499
+animals	smaller	2	0.11111111	2.42061763
+animals	things	3	0.15000000	2.94671073
+animals	too	3	0.15000000	2.91585274
+animals hallucinate	ones	3	0.15000000	4.59030605
+animals hallucinate	ones seeing	3	0.15000000	4.79097675
+animals hallucinate	ones seeing things	3	0.15000000	4.90875978
+animals hallucinate	only	3	0.15000000	3.99432262
+animals hallucinate	only ones	3	0.15000000	4.68561623
+animals hallucinate	only ones seeing	3	0.15000000	4.90875978
+animals hallucinate	seeing	3	0.15000000	3.99804010
+animals hallucinate	seeing things	3	0.15000000	4.68561623
+animals hallucinate	things	3	0.15000000	4.42325197
+animals hallucinate	too	3	0.15000000	4.39239398
+animals hallucinate too	ones	3	0.15000000	4.69566657
+animals hallucinate too	ones seeing	3	0.15000000	4.89633726
+animals hallucinate too	ones seeing things	3	0.15000000	5.01412030
+animals hallucinate too	only	3	0.15000000	4.09968313
+animals hallucinate too	only ones	3	0.15000000	4.79097675
+animals hallucinate too	only ones seeing	3	0.15000000	5.01412030
+animals hallucinate too	seeing	3	0.15000000	4.10340061
+animals hallucinate too	seeing things	3	0.15000000	4.79097675
+animals hallucinate too	things	3	0.15000000	4.52861248
+animals poss	discover	6	0.33333333	3.99246905
+animals poss	discover mushroom	6	0.33333333	4.34914399
+animals poss	discover mushroom like	6	0.33333333	4.90875978
+animals poss	like	6	0.33333333	3.31782534
+animals poss	mushroom	6	0.33333333	4.09782957
+animals poss	mushroom like	6	0.33333333	4.50329467
+animals poss	scientists	6	0.33333333	3.54564876
+animals poss	scientists discover	6	0.33333333	4.09782957
+animals poss	scientists discover mushroom	6	0.33333333	4.50329467
+another	females	2	0.11111111	7.06516237
+another	one	3	0.16666667	6.38206552
+answers	article	2	0.10555556	2.42988166
+answers	biology	3	0.15000000	1.70584049
+answers	biology questions	3	0.15000000	3.17907274
+answers	biology questions search	3	0.15000000	3.27915620
+answers	choice	3	0.15000000	3.65013513
+answers	find	2	0.10555556	2.74478720
+answers	needing	3	0.15000000	3.45100646
+answers	over	3	0.15000000	2.94854908
+answers	professionals	3	0.15000000	3.39038184
+answers	professionals needing	3	0.15000000	3.51554498
+answers	professors	3	0.15000000	3.49115353
+answers	professors students	3	0.15000000	3.45100646
+answers	questions	6	0.31111111	3.56433514
+answers	questions search	3	0.15000000	3.22786291
+answers	questions search over	3	0.15000000	3.22786291
+answers	search	3	0.15000000	3.17907274
+answers	search over	3	0.15000000	3.17907274
+answers	students	3	0.15000000	3.32911664
+answers	terms	3	0.15000000	2.57920958
+answers	terms news	3	0.15000000	3.33322342
+answers	terms news insights	3	0.15000000	3.45100646
+ant	fungus	6	0.33333333	4.90875978
+ant	fungus makes	6	0.33333333	6.00737207
+ant	makes	6	0.33333333	5.49654645
+ant	zombies	6	0.33333333	5.31422489
+ant zombies	fungus	6	0.33333333	5.19644185
+ant zombies	fungus makes	6	0.33333333	6.29505414
+ant zombies	makes	6	0.33333333	5.78422852
+antibiotics	applied	6	0.33333333	6.70051925
+antibiotics	applied evolution	6	0.33333333	7.39366643
+antibiotics	evolution	6	0.33333333	3.50422993
+ants	crazy	6	0.33333333	4.66363732
+ants	escape	6	0.33333333	2.87187786
+ants	help	6	0.33333333	2.79183515
+ants	humans	6	0.33333333	2.04989780
+ants	invasion	6	0.33333333	4.25817222
+ants	jaws	6	0.33333333	3.05419941
+ants	jaws help	6	0.33333333	3.41087436
+ants	jumping	6	0.33333333	2.87187786
+ants	jumping jaws	6	0.33333333	3.15955993
+ants	jumping jaws help	6	0.33333333	3.56502504
+ants	making	6	0.33333333	2.64873430
+ants	manipulating	6	0.33333333	3.41087436
+ants	manipulating slave	6	0.33333333	3.97049014
+ants	manipulating slave making	6	0.33333333	4.66363732
+ants	mind	6	0.33333333	3.15955993
+ants	mind manipulating	6	0.33333333	3.56502504
+ants	mind manipulating slave	6	0.33333333	4.25817222
+ants	monster	6	0.33333333	2.79183515
+ants	pit	6	0.33333333	2.79183515
+ants	pit monster	6	0.33333333	2.87187786
+ants	slave	6	0.33333333	3.56502504
+ants	slave making	6	0.33333333	3.97049014
+ants escape	help	6	0.33333333	3.73010479
+ants escape	jaws	6	0.33333333	3.99246905
+ants escape	jaws help	6	0.33333333	4.34914399
+ants escape	jumping	6	0.33333333	3.81014749
+ants escape	jumping jaws	6	0.33333333	4.09782957
+ants escape	jumping jaws help	6	0.33333333	4.50329467
+ants escape	monster	6	0.33333333	3.73010479
+ants escape	pit	6	0.33333333	3.73010479
+ants escape	pit monster	6	0.33333333	3.81014749
+any	below	2	0.10000000	5.33811921
+any	contact	2	0.10000000	8.28255819
+any	hell	2	0.10555556	7.18394590
+any	idea	2	0.10555556	6.68370239
+any idea	hell	2	0.10555556	8.54357202
+apparatus	golgi	3	0.15000000	9.29078642
+applied	evolution	6	0.33333333	3.90969503
+archived	longer	5	0.27777778	6.06453048
+archived	longer updated	5	0.27777778	6.59515874
+archived	page	5	0.27777778	4.09865295
+archived	updated	5	0.27777778	6.18969363
+armed	crickets	6	0.33333333	5.27340290
+armed	crickets exposed	6	0.33333333	5.49654645
+armed	exposed	6	0.33333333	4.93693066
+armed	fore	6	0.33333333	4.93693066
+armed	forewarned	6	0.33333333	4.68561623
+armed crickets	exposed	6	0.33333333	5.44775628
+armed crickets	fore	6	0.33333333	5.44775628
+armed crickets	forewarned	6	0.33333333	5.19644185
+armed crickets exposed	fore	6	0.33333333	5.85322139
+armed crickets exposed	forewarned	6	0.33333333	5.60190696
+armor	body	6	0.33333333	4.39793416
+armor	protection	6	0.33333333	6.00737207
+around	celled	2	0.10000000	3.78816859
+around	celled certain	2	0.10000000	3.92169998
+around	celled certain organisms	2	0.10000000	3.99580795
+around	certain	2	0.10000000	3.99580795
+around	certain organisms	2	0.10000000	4.07585066
+around	life	2	0.10000000	2.49935690
+around	life purportedly	2	0.10000000	3.99580795
+around	life purportedly started	2	0.10000000	3.92169998
+around	million	2	0.10000000	3.33966173
+around	million years	2	0.10000000	3.46971486
+around	million years ago	2	0.10000000	3.51623487
+around	multicellular	2	0.10000000	3.85270711
+around	multicellular life	2	0.10000000	4.07585066
+around	multicellular life purportedly	2	0.10000000	4.07585066
+around	purportedly	2	0.10000000	3.85270711
+around	purportedly started	2	0.10000000	3.78816859
+around	single	2	0.10000000	3.46719279
+around	single celled	2	0.10000000	3.67038555
+around	single celled certain	2	0.10000000	3.78816859
+around	started	2	0.10000000	3.61631833
+around	years	2	0.10000000	3.31556418
+around	years ago	2	0.10000000	3.46971486
+arrive	listen	3	0.15555556	3.03418875
+arrive	listen listen	2	0.10000000	6.25551692
+arrive	note	3	0.15555556	5.91459034
+arrive	note note	2	0.10555556	6.42541596
+arrive	part	3	0.15000000	4.00752002
+arrive	plz	2	0.10555556	5.38087089
+arrive	word	2	0.10555556	5.73226878
+arrive listen	listen	2	0.10000000	3.66596699
+arrive listen	listen listen	2	0.10000000	7.32912791
+arrive listen	note	2	0.10000000	6.54636857
+article	facebook	7	0.38888889	3.45057552
+article	facebook page	7	0.38888889	3.76902925
+article	facebook page via	7	0.38888889	4.23903288
+article	find	2	0.10555556	2.36966280
+article	internet	2	0.10555556	3.90256064
+article	listen	2	0.11111111	1.02215905
+article	news	3	0.16111111	1.80179633
+article	news page	2	0.10555556	2.81910016
+article	page	9	0.49444444	3.23543119
+article	page via	7	0.38888889	4.05671132
+article	page via scitable	7	0.38888889	4.46217643
+article	posted	7	0.38888889	3.28352143
+article	via	7	0.38888889	3.66724655
+article	via scitable	7	0.38888889	4.05671132
+article	via scitable learncast	7	0.38888889	4.23903288
+articles	biology	7	0.35555556	2.41276753
+articles	biology online	3	0.15000000	3.07174372
+articles	biology online biology	3	0.15000000	3.76489090
+articles	dictionary	6	0.30000000	3.71610074
+articles	dictionary online	6	0.30000000	3.76489090
+articles	fields	2	0.10555556	4.68118163
+articles	learn	3	0.15000000	2.66627861
+articles	learn biology	3	0.15000000	3.42841867
+articles	learn biology online	3	0.15000000	3.58256935
+articles	online	7	0.35555556	3.35319524
+articles	online biology	3	0.15000000	3.58256935
+articles	over	2	0.10000000	2.38696479
+articles	see	3	0.15000000	3.58566054
+articles	see all	3	0.15000000	5.37432881
+articles	tutorials	6	0.30000000	3.42841867
+articles	tutorials dictionary	6	0.30000000	4.05257297
+articles	tutorials dictionary online	6	0.30000000	4.12156585
+articles tutorials	biology	6	0.30000000	2.82712158
+articles tutorials	biology online	3	0.15000000	3.65599681
+articles tutorials	biology online biology	3	0.15000000	4.34914399
+articles tutorials	dictionary	6	0.30000000	4.30035383
+articles tutorials	dictionary online	6	0.30000000	4.34914399
+articles tutorials	learn	3	0.15000000	3.25053171
+articles tutorials	learn biology	3	0.15000000	4.01267176
+articles tutorials	learn biology online	3	0.15000000	4.16682244
+articles tutorials	online	6	0.30000000	3.76754930
+articles tutorials	online biology	3	0.15000000	4.16682244
+articles tutorials dictionary	biology	6	0.30000000	3.16359382
+articles tutorials dictionary	biology online	3	0.15000000	3.99246905
+articles tutorials dictionary	biology online biology	3	0.15000000	4.68561623
+articles tutorials dictionary	learn	3	0.15000000	3.58700394
+articles tutorials dictionary	learn biology	3	0.15000000	4.34914399
+articles tutorials dictionary	learn biology online	3	0.15000000	4.50329467
+articles tutorials dictionary	online	6	0.30000000	4.10402154
+articles tutorials dictionary	online biology	3	0.15000000	4.50329467
+assortment	independent	3	0.15000000	7.90449206
+assortment	law	3	0.15000000	7.05719420
+attention	enough	2	0.11111111	8.49227872
+attraction	butterfly	6	0.33333333	3.57962384
+attraction	butterfly mating	6	0.33333333	3.71315523
+attraction	gone	6	0.33333333	3.40777358
+attraction	gone wrong	6	0.33333333	4.04962746
+attraction	gone wrong butterfly	6	0.33333333	4.56045309
+attraction	hab	6	0.33333333	3.17415873
+attraction	killifish	6	0.33333333	4.04962746
+attraction	killifish style	6	0.33333333	4.27277102
+attraction	laws	6	0.33333333	3.31086977
+attraction	mangrove	6	0.33333333	4.04962746
+attraction	mangrove killifish	6	0.33333333	4.56045309
+attraction	mangrove killifish style	6	0.33333333	4.96591820
+attraction	mating	6	0.33333333	3.35648028
+attraction	style	6	0.33333333	3.71315523
+attraction	wrong	6	0.33333333	3.54885218
+attraction	wrong butterfly	6	0.33333333	4.04962746
+attraction	wrong butterfly mating	6	0.33333333	4.27277102
+attraction gone	butterfly	6	0.33333333	4.46692703
+attraction gone	butterfly mating	6	0.33333333	4.60045842
+attraction gone	hab	6	0.33333333	4.06146192
+attraction gone	mating	6	0.33333333	4.24378348
+attraction gone	wrong	6	0.33333333	4.43615537
+attraction gone	wrong butterfly	6	0.33333333	4.93693066
+attraction gone	wrong butterfly mating	6	0.33333333	5.16007421
+attraction gone wrong	butterfly	6	0.33333333	5.02654282
+attraction gone wrong	butterfly mating	6	0.33333333	5.16007421
+attraction gone wrong	hab	6	0.33333333	4.62107771
+attraction gone wrong	mating	6	0.33333333	4.80339927
+attraction mangrove	killifish	6	0.33333333	5.49654645
+attraction mangrove	killifish style	6	0.33333333	5.71969000
+attraction mangrove	laws	6	0.33333333	4.75778876
+attraction mangrove	style	6	0.33333333	5.16007421
+attraction mangrove killifish	laws	6	0.33333333	5.45093594
+attraction mangrove killifish	style	6	0.33333333	5.85322139
+authorized	learncasting	7	0.38888889	5.11925222
+authorized	list	7	0.38888889	4.78277998
+authorized	reading	7	0.38888889	4.78277998
+authorized	reading list	7	0.38888889	4.93693066
+authorized	scitable	7	0.38888889	3.50411628
+authorized learncasting	list	7	0.38888889	5.00592353
+authorized learncasting	reading	7	0.38888889	5.00592353
+authorized learncasting	reading list	7	0.38888889	5.16007421
+authorized learncasting	scitable	7	0.38888889	3.72725983
+avoid	deadlock	6	0.33333333	5.27340290
+avoid	group	6	0.33333333	5.21199427
+avoid	honeybees	6	0.33333333	5.09108134
+avoid	making	6	0.33333333	4.17479061
+avoid	making group	6	0.33333333	5.49654645
+avoid deadlock	group	6	0.33333333	5.43513782
+avoid deadlock	honeybees	6	0.33333333	5.31422489
+avoid deadlock	making	6	0.33333333	4.39793416
+avoid deadlock	making group	6	0.33333333	5.71969000
+babies	become	6	0.33333333	4.39793416
+babies	gets	6	0.33333333	4.46692703
+babies	gets tough	6	0.33333333	4.46692703
+babies	going	6	0.33333333	4.29457565
+babies	going gets	6	0.33333333	4.62107771
+babies	going gets tough	6	0.33333333	4.62107771
+babies	tough	6	0.33333333	4.11025209
+babies	tough become	6	0.33333333	4.46692703
+background	find	2	0.10555556	3.50201323
+background	image	2	0.10000000	4.33385871
+background	listen	3	0.15000000	2.45461407
+background	news	3	0.15000000	2.86268779
+background	news page	2	0.10000000	3.89738336
+background	news report	3	0.15000000	3.82303308
+background	radio	2	0.10000000	4.49129562
+background	radio listen	2	0.10000000	4.36586144
+background	read	2	0.10555556	5.03491107
+background	report	3	0.15000000	3.79508095
+background	see	2	0.10000000	4.09354065
+background	thumbnail	2	0.10000000	4.90137968
+background	thumbnail image	2	0.10000000	5.10901904
+background listen	listen	3	0.15000000	2.86745929
+background listen	news	3	0.15000000	3.27553301
+background listen	news page	2	0.10000000	4.31022858
+background listen	news report	3	0.15000000	4.23587830
+background listen	page	2	0.10000000	3.18236222
+background listen	radio	2	0.10000000	4.90414084
+background listen	radio listen	2	0.10000000	4.77870665
+background listen	report	3	0.15000000	4.20792617
+bacteria	evolving	6	0.33333333	3.73010479
+bacteria	evolving gut	6	0.33333333	4.90875978
+bacteria	gut	6	0.33333333	4.34914399
+bacteria	mice	6	0.33333333	4.09782957
+bacteria	mice microbiomes	6	0.33333333	4.50329467
+bacteria	mice microbiomes evolving	6	0.33333333	5.19644185
+bacteria	microbiomes	6	0.33333333	4.34914399
+bacteria	microbiomes evolving	6	0.33333333	4.90875978
+bacteria	microbiomes evolving gut	6	0.33333333	5.60190696
+balance	sexes	6	0.33333333	7.10598436
+balance	shaping	6	0.33333333	7.10598436
+balancing	wolbachia	6	0.33333333	5.85322139
+balancing act	wolbachia	6	0.33333333	6.54636857
+bar	bar bar	2	0.11111111	5.33103201
+bar	bar bar bar	2	0.11111111	5.33103201
+bar	failed	4	0.21111111	5.26731619
+bar	failed failed	2	0.11111111	5.61871408
+bar	listen	3	0.15555556	2.22748687
+bar	news	2	0.10555556	2.24779506
+bar	note	2	0.10555556	4.72012293
+bar	note note	2	0.10555556	5.61871408
+bar	page	2	0.10555556	2.56008938
+bar	part	2	0.10555556	2.84942025
+bar	part bar	2	0.10555556	6.71732637
+bar	pix	2	0.10555556	6.02417919
+bar	pixbu	2	0.10555556	5.61871408
+bar	plz	2	0.10555556	4.57416901
+bar	see	2	0.10555556	3.88411303
+bar	want	2	0.10555556	3.57726594
+bar	wives	2	0.10555556	4.68503161
+bar bar	bar bar bar	2	0.11111111	6.81830229
+bar bar	failed	2	0.11111111	6.11273259
+bar bar	failed failed	2	0.11111111	7.10598436
+bar bar bar	failed	2	0.11111111	6.11273259
+bar bar bar	failed failed	2	0.11111111	7.10598436
+based	published	2	0.10555556	8.52618027
+bat	dinosaur	6	0.33333333	4.58025572
+bat	flew	6	0.33333333	4.93693066
+bat	like	6	0.33333333	3.90561201
+bat	like wings	6	0.33333333	5.78422852
+bat	wings	6	0.33333333	4.93693066
+bat like	dinosaur	6	0.33333333	5.09108134
+bat like	flew	6	0.33333333	5.44775628
+bat like	wings	6	0.33333333	5.44775628
+bat like wings	dinosaur	6	0.33333333	5.49654645
+bat like wings	flew	6	0.33333333	5.85322139
+battle	cheaters	6	0.33333333	4.93693066
+battle	coaxing	6	0.33333333	5.16007421
+battle	coaxing cheaters	6	0.33333333	5.44775628
+battle	conquer	6	0.33333333	4.93693066
+battle	conquer coaxing	6	0.33333333	5.44775628
+battle	conquer coaxing cheaters	6	0.33333333	5.85322139
+battle	divide	6	0.33333333	4.60045842
+battles	change	6	0.33333333	4.63154901
+battles	other	6	0.33333333	3.81633946
+battles	other species	6	0.33333333	5.49654645
+battles	song	6	0.33333333	5.27340290
+battles	species	6	0.33333333	4.55069691
+become	gets	6	0.33333333	4.53146555
+become	gets tough	6	0.33333333	4.53146555
+become	going	6	0.33333333	4.35911417
+become	going gets	6	0.33333333	4.68561623
+become	going gets tough	6	0.33333333	4.68561623
+become	more	3	0.16666667	2.75974683
+become	tough	6	0.33333333	4.17479061
+become babies	gets	6	0.33333333	4.75460910
+become babies	gets tough	6	0.33333333	4.75460910
+become babies	going	6	0.33333333	4.58225772
+become babies	going gets	6	0.33333333	4.90875978
+become babies	going gets tough	6	0.33333333	4.90875978
+become babies	tough	6	0.33333333	4.39793416
+becoming	more	2	0.10555556	5.46779703
+bedbugs	help	6	0.33333333	4.54103500
+bedbugs	learned	6	0.33333333	5.71969000
+bedbugs	wolbachia	6	0.33333333	5.16007421
+bedbugs	wolbachia learned	6	0.33333333	6.00737207
+bee	farming	6	0.33333333	6.70051925
+bee	fungus	6	0.33333333	5.19644185
+bee	fungus farming	6	0.33333333	7.39366643
+beetle	got	6	0.33333333	5.92732936
+beetle	horn	6	0.33333333	5.60190696
+beetle	rhino	6	0.33333333	6.00737207
+beetle got	horn	6	0.33333333	6.00737207
+beetle got	rhino	6	0.33333333	6.41283718
+behavioral	transplants	6	0.33333333	8.49227872
+behind	down	6	0.33333333	4.93693066
+behind	genes	6	0.33333333	4.10092076
+behind	speciation	6	0.33333333	4.80339927
+behind	tracking	6	0.33333333	4.68561623
+behind	tracking down	6	0.33333333	5.09108134
+behind speciation	down	6	0.33333333	5.16007421
+behind speciation	genes	6	0.33333333	4.32406431
+behind speciation	tracking	6	0.33333333	4.90875978
+behind speciation	tracking down	6	0.33333333	5.31422489
+believers	listen	2	0.10555556	4.76457927
+believing	interface	6	0.33333333	6.00737207
+believing	seeing	6	0.33333333	4.91433083
+believing	visual	6	0.33333333	6.00737207
+believing	visual interface	6	0.33333333	6.41283718
+below	biology	3	0.15000000	2.23405786
+below	discoveries	3	0.15000000	3.77288739
+below	insights	3	0.15000000	3.63091713
+below	insights discoveries	3	0.15000000	4.04376234
+below	news	4	0.20000000	2.92136119
+below	news insights	3	0.15000000	4.04376234
+below	news insights discoveries	3	0.15000000	4.18686319
+below	terms	3	0.15000000	3.10742694
+below	terms news	3	0.15000000	3.86144079
+below	terms news insights	3	0.15000000	3.97922382
+below	trends	3	0.15000000	3.66077009
+below	use	2	0.10000000	4.15738737
+better	bone	6	0.33333333	3.35061516
+better	bone eating	6	0.33333333	4.26690590
+better	bone eating worms	6	0.33333333	4.96005308
+better	changing	3	0.15000000	2.13999782
+better	changing yourself	3	0.15000000	2.76282850
+better	company	3	0.15000000	3.01414293
+better	crispr	3	0.15000000	2.65746798
+better	crispr company	3	0.15000000	3.16829361
+better	eating	6	0.33333333	4.04376234
+better	eating worms	6	0.33333333	4.55458797
+better	eating worms smaller	6	0.33333333	4.96005308
+better	ever	3	0.15000000	3.35061516
+better	ever thought	3	0.15000000	3.16829361
+better	genetically	3	0.15000000	2.21563523
+better	genetically speaking	3	0.15000000	3.08825090
+better	genetically speaking lately	3	0.15000000	3.35061516
+better	lately	3	0.15000000	3.16829361
+better	lately crispr	3	0.15000000	3.35061516
+better	lately crispr company	3	0.15000000	3.45597568
+better	smaller	6	0.33333333	3.66077009
+better	speaking	3	0.15000000	3.01414293
+better	speaking lately	3	0.15000000	3.25530498
+better	speaking lately crispr	3	0.15000000	3.45597568
+better	thought	3	0.15000000	3.08825090
+better	worms	6	0.33333333	4.04376234
+better	worms smaller	6	0.33333333	4.26690590
+better	yourself	3	0.15000000	2.70876128
+better genetically	changing	3	0.15000000	3.06953378
+better genetically	changing yourself	3	0.15000000	3.69236446
+better genetically	company	3	0.15000000	3.94367889
+better genetically	crispr	3	0.15000000	3.58700394
+better genetically	crispr company	3	0.15000000	4.09782957
+better genetically	ever	3	0.15000000	4.28015112
+better genetically	ever thought	3	0.15000000	4.09782957
+better genetically	lately	3	0.15000000	4.09782957
+better genetically	lately crispr	3	0.15000000	4.28015112
+better genetically	lately crispr company	3	0.15000000	4.38551164
+better genetically	speaking	3	0.15000000	3.94367889
+better genetically	speaking lately	3	0.15000000	4.18484094
+better genetically	speaking lately crispr	3	0.15000000	4.38551164
+better genetically	thought	3	0.15000000	4.01778686
+better genetically	yourself	3	0.15000000	3.63829724
+better genetically speaking	changing	3	0.15000000	3.29267733
+better genetically speaking	changing yourself	3	0.15000000	3.91550801
+better genetically speaking	company	3	0.15000000	4.16682244
+better genetically speaking	crispr	3	0.15000000	3.81014749
+better genetically speaking	crispr company	3	0.15000000	4.32097312
+better genetically speaking	ever	3	0.15000000	4.50329467
+better genetically speaking	ever thought	3	0.15000000	4.32097312
+better genetically speaking	lately	3	0.15000000	4.32097312
+better genetically speaking	lately crispr	3	0.15000000	4.50329467
+better genetically speaking	lately crispr company	3	0.15000000	4.60865519
+better genetically speaking	thought	3	0.15000000	4.24093041
+better genetically speaking	yourself	3	0.15000000	3.86144079
+between	difference	2	0.10555556	6.82143218
+between	give	6	0.33333333	4.87552203
+between	mothers	6	0.33333333	5.21199427
+between	off	6	0.33333333	4.87552203
+between	paper	2	0.11111111	4.47483020
+between	selection	2	0.11111111	3.66230636
+between	take	6	0.33333333	5.21199427
+between mothers	give	6	0.33333333	5.44775628
+between mothers	off	6	0.33333333	5.44775628
+between mothers	take	6	0.33333333	5.78422852
+big	problem	2	0.10555556	5.27973871
+big	same	2	0.10555556	5.87296387
+big	same sex	2	0.10555556	6.92366280
+big	sex	2	0.10555556	4.72449081
+big problem	same	2	0.10555556	6.39426079
+big problem	same sex	2	0.10555556	7.44495973
+big problem	sex	2	0.10555556	5.24578773
+binary	fission	3	0.15000000	9.29078642
+binomial	nomenclature	3	0.15000000	9.29078642
+biogeography	era	6	0.33333333	6.00737207
+biogeography	humans	6	0.33333333	4.08677973
+biogeography	island	6	0.33333333	6.29505414
+biohacking	crispr	3	0.15000000	4.68561623
+biohacking	crispr diy	3	0.15000000	6.29505414
+biohacking	diy	3	0.15000000	6.07191059
+biohacking	genes	3	0.15000000	4.10092076
+biohacking	home	3	0.15000000	5.48412393
+biohacking genes	crispr	3	0.15000000	4.90875978
+biohacking genes	crispr diy	3	0.15000000	6.51819769
+biohacking genes	diy	3	0.15000000	6.29505414
+biohacking genes	home	3	0.15000000	5.70726748
+biological	sciences	2	0.10000000	8.04332850
+biologists	evolutionary	6	0.33333333	4.08963280
+biologists	female	6	0.33333333	4.50948664
+biologists	female gen	6	0.33333333	5.16007421
+biologists	gen	6	0.33333333	4.75460910
+biologists	study	6	0.33333333	4.52261594
+biologists	study female	6	0.33333333	5.16007421
+biologists	study female gen	6	0.33333333	5.44775628
+biology	biology articles	4	0.20000000	2.20808237
+biology	biology articles tutorials	4	0.20000000	2.63296557
+biology	biology online	3	0.15000000	1.77729946
+biology	cell	2	0.10555556	3.39998260
+biology	community	2	0.10000000	3.08869251
+biology	comprehensive	4	0.20000000	2.52173993
+biology	comprehensive database	4	0.20000000	2.63296557
+biology	database	4	0.20000000	2.42165647
+biology	dictionary	6	0.30000000	2.42165647
+biology	dictionary online	6	0.30000000	2.47044664
+biology	discoveries	4	0.20000000	2.08178865
+biology	ecology	3	0.15555556	3.30121520
+biology	evolution	2	0.10555556	0.00000000
+biology	exam	3	0.15000000	2.69359019
+biology	faculty	2	0.10555556	3.67441944
+biology	field	3	0.15000000	2.82712158
+biology	fields	2	0.10555556	3.38673737
+biology	genetics	4	0.20555556	2.52031847
+biology	insights	4	0.20000000	1.93981839
+biology	insights discoveries	3	0.15000000	2.06498153
+biology	journal	2	0.10555556	4.05390906
+biology	latest trends	3	0.15000000	2.98127226
+biology	laws	6	0.33333333	2.42483613
+biology	learn	3	0.15000000	1.37183435
+biology	learn biology	3	0.15000000	2.13397440
+biology	learn biology online	3	0.15000000	2.28812508
+biology	molecular	2	0.10000000	4.07988455
+biology	most	4	0.20000000	2.42165647
+biology	most comprehensive	4	0.20000000	2.63296557
+biology	most comprehensive database	4	0.20000000	2.75812871
+biology	needing	3	0.15000000	2.00044301
+biology	needing answers	3	0.15000000	1.88265997
+biology	new	3	0.15000000	2.12083361
+biology	new insights	3	0.15000000	2.98127226
+biology	news	4	0.20000000	0.94258038
+biology	news insights	4	0.20000000	2.35266360
+biology	news insights discoveries	3	0.15000000	2.20808237
+biology	online	6	0.30000000	1.88885194
+biology	online biology	3	0.15000000	2.28812508
+biology	online biology articles	3	0.15000000	2.57580715
+biology	over	4	0.20000000	1.78566771
+biology	paper	3	0.15000000	2.72653434
+biology	plants	2	0.10000000	2.50434819
+biology	preparing	3	0.15000000	2.57580715
+biology	professionals	3	0.15000000	1.93981839
+biology	professionals needing	3	0.15000000	2.06498153
+biology	professionals needing answers	3	0.15000000	1.93981839
+biology	professors	3	0.15000000	2.04059008
+biology	professors students	3	0.15000000	2.00044301
+biology	questions	3	0.15000000	1.38425687
+biology	questions search	3	0.15000000	1.77729946
+biology	questions search over	3	0.15000000	1.77729946
+biology	research	5	0.25000000	3.04235995
+biology	research paper	3	0.15000000	2.98127226
+biology	science	2	0.10555556	1.12716966
+biology	search	3	0.15000000	1.72850929
+biology	search over	3	0.15000000	1.72850929
+biology	set	3	0.15000000	2.98127226
+biology	since	4	0.20000000	2.33310308
+biology	students	3	0.15000000	1.87855319
+biology	success	3	0.15000000	3.38673737
+biology	terms	4	0.20000000	1.41632820
+biology	terms news	3	0.15000000	1.88265997
+biology	terms news insights	3	0.15000000	2.00044301
+biology	textbook	2	0.10555556	4.77303173
+biology	topics	3	0.15000000	2.34202085
+biology	topics since	3	0.15000000	2.37513646
+biology	trends	4	0.20000000	1.96967135
+biology	tutorials	6	0.30000000	2.13397440
+biology	tutorials dictionary	6	0.30000000	2.75812871
+biology	tutorials dictionary online	6	0.30000000	2.82712158
+biology	world	5	0.25555556	1.87904333
+biology articles	biology online	3	0.15000000	3.44242271
+biology articles	dictionary	6	0.30000000	4.08677973
+biology articles	dictionary online	6	0.30000000	4.13556989
+biology articles	learn	3	0.15000000	3.03695761
+biology articles	learn biology	3	0.15000000	3.79909766
+biology articles	learn biology online	3	0.15000000	3.95324834
+biology articles	online	6	0.30000000	3.55397520
+biology articles	tutorials	6	0.30000000	3.79909766
+biology articles	tutorials dictionary	6	0.30000000	4.42325197
+biology articles	tutorials dictionary online	6	0.30000000	4.49224484
+biology articles tutorials	biology online	3	0.15000000	3.86730591
+biology articles tutorials	dictionary	6	0.30000000	4.51166292
+biology articles tutorials	dictionary online	6	0.30000000	4.56045309
+biology articles tutorials	learn	3	0.15000000	3.46184080
+biology articles tutorials	learn biology	3	0.15000000	4.22398085
+biology articles tutorials	learn biology online	3	0.15000000	4.37813153
+biology articles tutorials	online	6	0.30000000	3.97885839
+biology below	discoveries	3	0.15000000	4.00927617
+biology below	insights	3	0.15000000	3.86730591
+biology below	insights discoveries	3	0.15000000	4.28015112
+biology below	news	3	0.15000000	2.87006790
+biology below	news insights	3	0.15000000	4.28015112
+biology below	news insights discoveries	3	0.15000000	4.42325197
+biology below	terms	3	0.15000000	3.34381572
+biology below	terms news	3	0.15000000	4.09782957
+biology below	terms news insights	3	0.15000000	4.21561260
+biology below	trends	3	0.15000000	3.89715887
+biology online	comprehensive	3	0.15000000	3.75608027
+biology online	comprehensive database	3	0.15000000	3.86730591
+biology online	database	3	0.15000000	3.65599681
+biology online	dictionary	3	0.15000000	3.25053171
+biology online	dictionary online	3	0.15000000	3.29932187
+biology online	learn	3	0.15000000	2.89385676
+biology online	most	3	0.15000000	3.65599681
+biology online	most comprehensive	3	0.15000000	3.86730591
+biology online	most comprehensive database	3	0.15000000	3.99246905
+biology online	online	3	0.15000000	2.71772718
+biology online	tutorials	3	0.15000000	2.96284963
+biology online	tutorials dictionary	3	0.15000000	3.58700394
+biology online	tutorials dictionary online	3	0.15000000	3.65599681
+biology online	world	3	0.15000000	2.86826121
+biology online biology	dictionary	3	0.15000000	3.94367889
+biology online biology	dictionary online	3	0.15000000	3.99246905
+biology online biology	learn	3	0.15000000	3.58700394
+biology online biology	online	3	0.15000000	3.41087436
+biology online biology	tutorials	3	0.15000000	3.65599681
+biology online biology	tutorials dictionary	3	0.15000000	4.28015112
+biology online biology	tutorials dictionary online	3	0.15000000	4.34914399
+biology questions	discoveries	3	0.15000000	3.26733882
+biology questions	insights	3	0.15000000	3.12536856
+biology questions	insights discoveries	3	0.15000000	3.53821378
+biology questions	needing	3	0.15000000	3.47367526
+biology questions	needing answers	3	0.15000000	3.35589222
+biology questions	news	3	0.15000000	2.12813056
+biology questions	news insights	3	0.15000000	3.53821378
+biology questions	news insights discoveries	3	0.15000000	3.68131462
+biology questions	over	3	0.15000000	2.97121788
+biology questions	professionals	3	0.15000000	3.41305064
+biology questions	professionals needing	3	0.15000000	3.53821378
+biology questions	professionals needing answers	3	0.15000000	3.41305064
+biology questions	professors	3	0.15000000	3.51382233
+biology questions	professors students	3	0.15000000	3.47367526
+biology questions	search	3	0.15000000	3.20174154
+biology questions	search over	3	0.15000000	3.20174154
+biology questions	students	3	0.15000000	3.35178544
+biology questions	terms	3	0.15000000	2.60187838
+biology questions	terms news	3	0.15000000	3.35589222
+biology questions	terms news insights	3	0.15000000	3.47367526
+biology questions search	discoveries	3	0.15000000	3.36742228
+biology questions search	insights	3	0.15000000	3.22545202
+biology questions search	insights discoveries	3	0.15000000	3.63829724
+biology questions search	needing	3	0.15000000	3.57375872
+biology questions search	needing answers	3	0.15000000	3.45597568
+biology questions search	news	3	0.15000000	2.22821401
+biology questions search	news insights	3	0.15000000	3.63829724
+biology questions search	news insights discoveries	3	0.15000000	3.78139808
+biology questions search	over	3	0.15000000	3.07130134
+biology questions search	professionals	3	0.15000000	3.51313409
+biology questions search	professionals needing	3	0.15000000	3.63829724
+biology questions search	professionals needing answers	3	0.15000000	3.51313409
+biology questions search	professors	3	0.15000000	3.61390578
+biology questions search	professors students	3	0.15000000	3.57375872
+biology questions search	students	3	0.15000000	3.45186890
+biology questions search	terms	3	0.15000000	2.70196183
+biology questions search	terms news	3	0.15000000	3.45597568
+biology questions search	terms news insights	3	0.15000000	3.57375872
+biology terms	comprehensive	4	0.20000000	4.55458797
+biology terms	comprehensive database	4	0.20000000	4.66581360
+biology terms	database	4	0.20000000	4.45450451
+biology terms	most	4	0.20000000	4.45450451
+biology terms	most comprehensive	4	0.20000000	4.66581360
+biology terms	most comprehensive database	4	0.20000000	4.79097675
+biology terms	since	3	0.15000000	4.07826904
+biology terms	topics	3	0.15000000	4.37486889
+biology terms	topics since	3	0.15000000	4.40798449
+biology terms	world	3	0.15000000	3.37908684
+biology tutorials	exam	3	0.15000000	5.26543473
+biology tutorials	paper	3	0.15000000	5.29837888
+biology tutorials	preparing	3	0.15000000	5.14765169
+biology tutorials	research	3	0.15000000	5.10337887
+biology tutorials	research paper	3	0.15000000	5.55311680
+biology tutorials	set	3	0.15000000	5.55311680
+biology tutorials	success	3	0.15000000	5.95858191
+birds	changing	6	0.33333333	4.16814606
+birds	city	6	0.33333333	5.49654645
+birds	some	6	0.33333333	4.37188745
+birds	some city	6	0.33333333	5.78422852
+birds	tune	6	0.33333333	4.93693066
+bite	humans	6	0.33333333	4.08677973
+bite	mosquitoes	6	0.33333333	6.00737207
+bite	why	6	0.33333333	4.32638899
+bite humans	mosquitoes	6	0.33333333	6.41283718
+bite humans	why	6	0.33333333	4.73185410
+blood	cell	2	0.10000000	8.26913517
+body	evolution	6	0.33333333	1.60710994
+body	influence	6	0.33333333	3.88710853
+body	metabolism	6	0.33333333	3.55063630
+body	mouse	6	0.33333333	3.55063630
+body	percepti	6	0.33333333	3.55063630
+body	plan	6	0.33333333	3.55063630
+body	plans	6	0.33333333	3.70478698
+body	prot	6	0.33333333	3.70478698
+body	protection	6	0.33333333	4.11025209
+body	size	6	0.33333333	3.82257001
+body	size influence	6	0.33333333	4.39793416
+body	snakes	6	0.33333333	3.41710491
+body	snakes teach	6	0.33333333	3.55063630
+body	tale	6	0.33333333	3.55063630
+body	teach	6	0.33333333	2.85748912
+body	two	6	0.33333333	3.70478698
+body	two prot	6	0.33333333	3.88710853
+body armor	protection	6	0.33333333	6.41283718
+body plan	mouse	6	0.33333333	4.93693066
+body plan	snakes	6	0.33333333	4.80339927
+body plan	snakes teach	6	0.33333333	4.93693066
+body plan	teach	6	0.33333333	4.24378348
+body plans	evolution	6	0.33333333	2.99340430
+body plans	prot	6	0.33333333	5.09108134
+body plans	tale	6	0.33333333	4.93693066
+body plans	two	6	0.33333333	5.09108134
+body plans	two prot	6	0.33333333	5.27340290
+body size	influence	6	0.33333333	5.78422852
+body size	metabolism	6	0.33333333	5.44775628
+body size	percepti	6	0.33333333	5.44775628
+body size influence	metabolism	6	0.33333333	5.85322139
+body size influence	percepti	6	0.33333333	5.85322139
+bond	ionic	3	0.15000000	9.29078642
+bone	eating	6	0.33333333	4.58025572
+bone	eating worms	6	0.33333333	5.09108134
+bone	eating worms smaller	6	0.33333333	5.49654645
+bone	house	6	0.33333333	5.49654645
+bone	house wasp	6	0.33333333	6.18969363
+bone	smaller	6	0.33333333	4.19726346
+bone	wasp	6	0.33333333	5.09108134
+bone	worms	6	0.33333333	4.58025572
+bone	worms smaller	6	0.33333333	4.80339927
+bone eating	smaller	6	0.33333333	5.11355420
+bone eating	worms	6	0.33333333	5.49654645
+bone eating	worms smaller	6	0.33333333	5.71969000
+bone eating worms	smaller	6	0.33333333	5.80670138
+bone house	wasp	6	0.33333333	7.39366643
+both	dog	2	0.11111111	6.44857231
+both	groups	2	0.11111111	7.53037748
+both	males	2	0.11111111	5.35562576
+both	more	2	0.11111111	3.40728350
+both	since	2	0.11111111	4.50266216
+both	size	2	0.11111111	4.75778876
+both	study	2	0.10555556	4.35671926
+both	way	2	0.10000000	6.36030623
+box	out	2	0.10555556	7.56274276
+brain	genes	6	0.33333333	3.96406158
+brain	glitch	2	0.10000000	4.66654008
+brain	hallucination	2	0.10000000	3.56792780
+brain	organ	2	0.11111111	6.74598163
+brain	perceiving	2	0.10000000	4.22025298
+brain	perceiving something	2	0.10000000	4.26107498
+brain	real	2	0.10000000	4.18103227
+brain	seems	2	0.10000000	4.07183298
+brain	seems real	2	0.10000000	4.18103227
+brain	something	2	0.10000000	4.14329194
+brain	viral	6	0.33333333	6.05283445
+brain	viral genes	6	0.33333333	6.74598163
+brain glitch	hallucination	2	0.10000000	4.57228755
+brain glitch	perceiving	2	0.10000000	5.22461273
+brain glitch	perceiving something	2	0.10000000	5.26543473
+brain glitch	real	2	0.10000000	5.18539202
+brain glitch	seems	2	0.10000000	5.07619273
+brain glitch	seems real	2	0.10000000	5.18539202
+brain glitch	something	2	0.10000000	5.14765169
+butterfly	gone	6	0.33333333	4.16154538
+butterfly	gone wrong	6	0.33333333	4.80339927
+butterfly	hab	6	0.33333333	3.92793053
+butterfly	mating	6	0.33333333	4.11025209
+butterfly	wrong	6	0.33333333	4.30262398
+butterfly mating	gone	6	0.33333333	4.29507677
+butterfly mating	gone wrong	6	0.33333333	4.93693066
+butterfly mating	hab	6	0.33333333	4.06146192
+butterfly mating	wrong	6	0.33333333	4.43615537
+cancel	submit	6	0.33333333	8.49227872
+cat	makes	6	0.33333333	6.88284081
+causes	changes	6	0.33333333	5.31422489
+causes	heritable	6	0.33333333	5.71969000
+causes	heritable changes	6	0.33333333	6.00737207
+causes	starvation	6	0.33333333	5.31422489
+causes heritable	changes	6	0.33333333	6.00737207
+causes heritable	starvation	6	0.33333333	6.00737207
+causes heritable changes	starvation	6	0.33333333	6.70051925
+cavefish	eyes	6	0.33333333	6.70051925
+cavefish	lost	6	0.33333333	6.95900217
+cavefish lost	eyes	6	0.33333333	7.39366643
+cell	ecology	2	0.10555556	6.40955310
+cell	genetics	2	0.10555556	5.34994297
+cell biology	ecology	2	0.10555556	7.08945506
+cell biology	genetics	2	0.10555556	6.02984493
+celled	certain	2	0.10000000	4.35871345
+celled	certain organisms	2	0.10000000	4.43875615
+celled	life purportedly started	2	0.10000000	4.28460547
+celled	million	2	0.10000000	3.70256722
+celled	million years	2	0.10000000	3.83262035
+celled	million years ago	2	0.10000000	3.87914037
+celled	organisms	2	0.10000000	4.35444905
+celled	purportedly started	2	0.10000000	4.15107408
+celled	purportedly started around	2	0.10000000	4.09044946
+celled	single	2	0.10000000	3.83009828
+celled	started	2	0.10000000	3.97922382
+celled	started around	2	0.10000000	3.92793053
+celled	years	2	0.10000000	3.67846967
+celled	years ago	2	0.10000000	3.83262035
+celled certain	life purportedly started	2	0.10000000	4.41813687
+celled certain	million	2	0.10000000	3.83609861
+celled certain	million years	2	0.10000000	3.96615174
+celled certain	million years ago	2	0.10000000	4.01267176
+celled certain	organisms	2	0.10000000	4.48798044
+celled certain	purportedly started	2	0.10000000	4.28460547
+celled certain	purportedly started around	2	0.10000000	4.22398085
+celled certain	single	2	0.10000000	3.96362967
+celled certain	started	2	0.10000000	4.11275522
+celled certain	started around	2	0.10000000	4.06146192
+celled certain	years	2	0.10000000	3.81200106
+celled certain	years ago	2	0.10000000	3.96615174
+celled certain organisms	life purportedly started	2	0.10000000	4.49224484
+celled certain organisms	million	2	0.10000000	3.91020659
+celled certain organisms	million years	2	0.10000000	4.04025971
+celled certain organisms	million years ago	2	0.10000000	4.08677973
+celled certain organisms	purportedly started	2	0.10000000	4.35871345
+celled certain organisms	purportedly started around	2	0.10000000	4.29808882
+celled certain organisms	single	2	0.10000000	4.03773764
+celled certain organisms	started	2	0.10000000	4.18686319
+celled certain organisms	started around	2	0.10000000	4.13556989
+celled certain organisms	years	2	0.10000000	3.88610903
+celled certain organisms	years ago	2	0.10000000	4.04025971
+certain	million	2	0.10000000	3.91020659
+certain	million years	2	0.10000000	4.04025971
+certain	million years ago	2	0.10000000	4.08677973
+certain	organisms	2	0.10000000	4.56208841
+certain	purportedly started around	2	0.10000000	4.29808882
+certain	single	2	0.10000000	4.03773764
+certain	single celled	2	0.10000000	4.24093041
+certain	started around	2	0.10000000	4.13556989
+certain	years	2	0.10000000	3.88610903
+certain	years ago	2	0.10000000	4.04025971
+certain organisms	million	2	0.10000000	3.99024929
+certain organisms	million years	2	0.10000000	4.12030242
+certain organisms	million years ago	2	0.10000000	4.16682244
+certain organisms	purportedly started around	2	0.10000000	4.37813153
+certain organisms	single	2	0.10000000	4.11778035
+certain organisms	single celled	2	0.10000000	4.32097312
+certain organisms	started around	2	0.10000000	4.21561260
+certain organisms	years	2	0.10000000	3.96615174
+certain organisms	years ago	2	0.10000000	4.12030242
+cervix	groovy	6	0.33333333	4.34914399
+cervix	helps	6	0.33333333	4.75460910
+cervix	helps sperm	6	0.33333333	5.16007421
+cervix	helps sperm swim	6	0.33333333	5.44775628
+cervix	sperm	6	0.33333333	4.60045842
+cervix	sperm swim	6	0.33333333	4.75460910
+cervix	swim	6	0.33333333	4.34914399
+cervix helps	groovy	6	0.33333333	4.90875978
+cervix helps	sperm	6	0.33333333	5.16007421
+cervix helps	sperm swim	6	0.33333333	5.31422489
+cervix helps	swim	6	0.33333333	4.90875978
+cervix helps sperm	groovy	6	0.33333333	5.60190696
+cervix helps sperm	swim	6	0.33333333	5.60190696
+cetaceans	cultural	6	0.33333333	5.16007421
+cetaceans	cultural evol	6	0.33333333	5.44775628
+cetaceans	evol	6	0.33333333	4.93693066
+cetaceans	teach	6	0.33333333	3.90731124
+change	learncast	7	0.38888889	3.40777358
+change	learncast settings	7	0.38888889	6.24098692
+change	other	6	0.33333333	3.17448558
+change	other species	6	0.33333333	4.85469256
+change	settings	7	0.38888889	5.14237463
+change	song	6	0.33333333	4.63154901
+change	song battles	6	0.33333333	4.85469256
+change	species	6	0.33333333	3.90884303
+change learncast	settings	7	0.38888889	7.23951575
+changes	heritable	6	0.33333333	5.31422489
+changes	starvation	6	0.33333333	4.90875978
+changes	starvation causes	6	0.33333333	5.60190696
+changes	starvation causes heritable	6	0.33333333	6.70051925
+changing	city	6	0.33333333	4.39128962
+changing	city birds	6	0.33333333	4.67897169
+changing	crispr	3	0.15000000	2.78185170
+changing	crispr company	3	0.15000000	3.29267733
+changing	ever	3	0.15000000	3.47499888
+changing	ever thought	3	0.15000000	3.29267733
+changing	genetically	3	0.15000000	2.34001895
+changing	genetically speaking	3	0.15000000	3.21263462
+changing	genetically speaking lately	3	0.15000000	3.47499888
+changing	lately	3	0.15000000	3.29267733
+changing	lately crispr	3	0.15000000	3.47499888
+changing	lately crispr company	3	0.15000000	3.58035940
+changing	some	6	0.33333333	3.26663062
+changing	some city	6	0.33333333	4.67897169
+changing	some city birds	6	0.33333333	5.08443680
+changing	speaking	3	0.15000000	3.13852665
+changing	speaking lately	3	0.15000000	3.37968870
+changing	speaking lately crispr	3	0.15000000	3.58035940
+changing	thought	3	0.15000000	3.21263462
+changing	tune	6	0.33333333	3.83167383
+changing	yourself	3	0.15000000	2.83314500
+changing yourself	company	3	0.15000000	3.76135733
+changing yourself	crispr	3	0.15000000	3.40468239
+changing yourself	crispr company	3	0.15000000	3.91550801
+changing yourself	ever	3	0.15000000	4.09782957
+changing yourself	ever thought	3	0.15000000	3.91550801
+changing yourself	genetically	3	0.15000000	2.96284963
+changing yourself	genetically speaking	3	0.15000000	3.83546530
+changing yourself	genetically speaking lately	3	0.15000000	4.09782957
+changing yourself	lately	3	0.15000000	3.91550801
+changing yourself	lately crispr	3	0.15000000	4.09782957
+changing yourself	lately crispr company	3	0.15000000	4.20319008
+changing yourself	speaking	3	0.15000000	3.76135733
+changing yourself	speaking lately	3	0.15000000	4.00251939
+changing yourself	speaking lately crispr	3	0.15000000	4.20319008
+changing yourself	thought	3	0.15000000	3.83546530
+characteristics	other	2	0.10555556	5.42577738
+chat	scitable	7	0.38888889	5.11355420
+cheaters	coaxing	6	0.33333333	5.49654645
+cheaters	conquer	6	0.33333333	5.27340290
+cheaters	conquer coaxing	6	0.33333333	5.78422852
+cheaters	divide	6	0.33333333	4.93693066
+cheesy	lifestyle	6	0.33333333	7.10598436
+chickens	chimps	6	0.33333333	5.71969000
+chickens	dna	6	0.33333333	4.86527467
+chickens	little	6	0.33333333	6.00737207
+chickens	little dna	6	0.33333333	6.41283718
+chicks	counting	6	0.33333333	8.49227872
+chief	editor	2	0.10000000	9.69625153
+children	wives	2	0.11111111	7.60988954
+children wives	wives	2	0.11111111	7.60988954
+chimps	dna	6	0.33333333	4.86527467
+chimps	little	6	0.33333333	6.00737207
+chimps	little dna	6	0.33333333	6.41283718
+choice	males	2	0.11111111	4.54257465
+choice	needing	3	0.15000000	3.94473765
+choice	needing answers	3	0.15000000	3.82695461
+choice	professionals	3	0.15000000	3.88411303
+choice	professionals needing	3	0.15000000	4.00927617
+choice	professionals needing answers	3	0.15000000	3.88411303
+choice	professors	3	0.15000000	3.98488472
+choice	professors students	3	0.15000000	3.94473765
+choice	resource	3	0.15000000	4.23241972
+choice	since	4	0.20555556	4.30479669
+choice	students	3	0.15000000	3.82284783
+choice	topics since	3	0.15000000	4.31943110
+choosing	important	6	0.33333333	4.46692703
+choosing	mates	6	0.33333333	4.75460910
+choosing	mates wisely	6	0.33333333	4.93693066
+choosing	more	6	0.33333333	3.52188688
+choosing	more important	6	0.33333333	4.60045842
+choosing	wisely	6	0.33333333	4.60045842
+choosing mates	important	6	0.33333333	4.80339927
+choosing mates	more	6	0.33333333	3.85835912
+choosing mates	more important	6	0.33333333	4.93693066
+choosing mates	wisely	6	0.33333333	4.93693066
+choosing mates wisely	important	6	0.33333333	5.02654282
+choosing mates wisely	more	6	0.33333333	4.08150267
+choosing mates wisely	more important	6	0.33333333	5.16007421
+chromosomes	making	6	0.33333333	5.09108134
+chromosomes	sex	6	0.33333333	5.65125284
+cicada	cicadian	6	0.33333333	4.75460910
+cicada	cicadian rhythms	6	0.33333333	5.16007421
+cicada	cicadian rhythms why	6	0.33333333	5.44775628
+cicada	rhythms	6	0.33333333	4.93693066
+cicada	rhythms why	6	0.33333333	5.16007421
+cicada	why	6	0.33333333	3.47909113
+cicada	year	6	0.33333333	4.39267026
+cicadian	rhythms	6	0.33333333	5.09108134
+cicadian	rhythms why	6	0.33333333	5.31422489
+cicadian	why	6	0.33333333	3.63324181
+cicadian	year	6	0.33333333	4.54682094
+cicadian	year cicada	6	0.33333333	4.90875978
+cicadian rhythms	why	6	0.33333333	4.03870692
+cicadian rhythms	year	6	0.33333333	4.95228605
+cicadian rhythms	year cicada	6	0.33333333	5.31422489
+cicadian rhythms why	year	6	0.33333333	5.23996812
+cicadian rhythms why	year cicada	6	0.33333333	5.60190696
+city	some	6	0.33333333	4.59503100
+city	tune	6	0.33333333	5.16007421
+city birds	some	6	0.33333333	4.88271307
+city birds	tune	6	0.33333333	5.44775628
+clouds	ice	6	0.33333333	7.10598436
+clouds	life	6	0.33333333	4.94170394
+coaxing	conquer	6	0.33333333	5.49654645
+coaxing	divide	6	0.33333333	5.16007421
+coaxing cheaters	conquer	6	0.33333333	5.78422852
+coaxing cheaters	divide	6	0.33333333	5.44775628
+collective	environment	6	0.33333333	5.53563384
+collective	personality	6	0.33333333	6.18969363
+collective personality	environment	6	0.33333333	6.22878102
+college	science	2	0.10555556	5.99632223
+colors	know	6	0.33333333	5.64350086
+colors	prehistoric	6	0.33333333	6.00737207
+colors	prehistoric animals	6	0.33333333	6.41283718
+com	www	2	0.10000000	9.69625153
+come	genes	6	0.33333333	5.71035867
+comes	evolution	6	0.33333333	3.50422993
+comes	first	6	0.33333333	5.23610711
+comes	signal	6	0.33333333	6.00737207
+comes first	evolution	6	0.33333333	3.90969503
+comes first	signal	6	0.33333333	6.41283718
+commons	via	2	0.11111111	4.90414084
+commons	via wikimedia	2	0.11111111	8.33812804
+commons	wikimedia	3	0.16666667	6.87179097
+community	each	6	0.33333333	7.40577650
+community	scientific	2	0.10555556	6.63886317
+company	crispr	3	0.15000000	3.65599681
+company	genetically	3	0.15000000	3.21416406
+company	genetically speaking	3	0.15000000	4.08677973
+company	genetically speaking lately	3	0.15000000	4.34914399
+company	lately	3	0.15000000	4.16682244
+company	lately crispr	3	0.15000000	4.34914399
+company	speaking	3	0.15000000	4.01267176
+company	speaking lately	3	0.15000000	4.25383381
+company	speaking lately crispr	3	0.15000000	4.45450451
+company	yourself	3	0.15000000	3.70729011
+compared	one	2	0.10555556	6.89289114
+complete	incredibly	6	0.33333333	5.49654645
+complete	life	6	0.33333333	4.24855676
+complete	part	6	0.33333333	4.38798383
+complete	tree	6	0.33333333	5.49654645
+complete tree	incredibly	6	0.33333333	5.78422852
+complete tree	life	6	0.33333333	4.53623883
+complete tree	part	6	0.33333333	4.67566590
+comprehensive	database	4	0.20000000	4.40043729
+comprehensive	most	4	0.20000000	4.40043729
+comprehensive	online	3	0.15000000	3.17448558
+comprehensive	since	3	0.15000000	4.02420182
+comprehensive	terms	4	0.20000000	3.39510902
+comprehensive	topics	3	0.15000000	4.32080166
+comprehensive	topics since	3	0.15000000	4.35391727
+comprehensive	world	3	0.15000000	3.32501962
+comprehensive database	most	4	0.20000000	4.51166292
+comprehensive database	online	3	0.15000000	3.28571121
+comprehensive database	since	3	0.15000000	4.13542745
+comprehensive database	terms	4	0.20000000	3.50633465
+comprehensive database	topics	3	0.15000000	4.43202730
+comprehensive database	topics since	3	0.15000000	4.46514291
+comprehensive database	world	3	0.15000000	3.43624525
+conquer	divide	6	0.33333333	4.93693066
+conquer coaxing	divide	6	0.33333333	5.44775628
+conquer coaxing cheaters	divide	6	0.33333333	5.85322139
+constrains	evolution	6	0.33333333	3.21654785
+constrains	mammals	6	0.33333333	4.80339927
+constrains	need	6	0.33333333	5.16007421
+constrains	speed	6	0.33333333	5.49654645
+constrains evolution	mammals	6	0.33333333	5.09108134
+constrains evolution	need	6	0.33333333	5.44775628
+constrains evolution	speed	6	0.33333333	5.78422852
+constraints	evolution	6	0.33333333	2.99340430
+constraints	evolutionary	6	0.33333333	4.42610504
+constraints	gene	6	0.33333333	4.16484028
+constraints	regulatory	6	0.33333333	5.49654645
+constraints	regulatory gene	6	0.33333333	5.78422852
+consuming	humans	6	0.33333333	3.79909766
+consuming	humans start	6	0.33333333	6.00737207
+consuming	start	6	0.33333333	5.71969000
+consuming alcohol	humans	6	0.33333333	4.08677973
+consuming alcohol	humans start	6	0.33333333	6.29505414
+consuming alcohol	start	6	0.33333333	6.00737207
+content	skip	6	0.30000000	8.59763924
+continue	more	2	0.11111111	5.46779703
+convergent	evolution	9	0.48333333	3.73603154
+convergent	example	6	0.33333333	5.64446658
+convergent	whales	6	0.33333333	5.64446658
+convergent evolution	example	6	0.33333333	6.18969363
+convergent evolution	whales	6	0.33333333	6.18969363
+cooperating	reasons	6	0.33333333	6.70051925
+cooperating	selfish	6	0.33333333	5.31422489
+cooperating	selfish reasons	6	0.33333333	7.39366643
+coronavirus	covid	2	0.10000000	9.69625153
+cortical	development	6	0.33333333	5.44775628
+cortical	evolution	6	0.33333333	3.50422993
+cortical	human	6	0.33333333	5.78422852
+cortical development	evolution	6	0.33333333	3.90969503
+cortical development	human	6	0.33333333	6.18969363
+coverage	part	2	0.10555556	4.67566590
+coverage	post	2	0.10555556	6.93413410
+coverage	special	2	0.10555556	6.72583706
+crazy	invasion	6	0.33333333	6.70051925
+crazy ants	invasion	6	0.33333333	7.39366643
+credit	image	2	0.11111111	7.04928902
+credits	image	2	0.11111111	7.04928902
+crickets	exposed	6	0.33333333	4.93693066
+crickets	fore	6	0.33333333	4.93693066
+crickets	fore armed	6	0.33333333	5.49654645
+crickets	forewarned	6	0.33333333	4.68561623
+crickets exposed	fore	6	0.33333333	5.16007421
+crickets exposed	fore armed	6	0.33333333	5.71969000
+crickets exposed	forewarned	6	0.33333333	4.90875978
+crispr	diy	3	0.15000000	4.68561623
+crispr	diy biohacking	3	0.15000000	5.19644185
+crispr	diy biohacking genes	3	0.15000000	5.60190696
+crispr	genes	3	0.15000000	2.71462640
+crispr	genetically	3	0.15000000	2.85748912
+crispr	genetically speaking	3	0.15000000	3.73010479
+crispr	genetically speaking lately	3	0.15000000	3.99246905
+crispr	home	3	0.15000000	4.09782957
+crispr	lately	3	0.15000000	3.81014749
+crispr	speaking	3	0.15000000	3.65599681
+crispr	speaking lately	3	0.15000000	3.89715887
+crispr	yourself	3	0.15000000	3.35061516
+crispr company	genetically	3	0.15000000	3.36831474
+crispr company	genetically speaking	3	0.15000000	4.24093041
+crispr company	genetically speaking lately	3	0.15000000	4.50329467
+crispr company	lately	3	0.15000000	4.32097312
+crispr company	speaking	3	0.15000000	4.16682244
+crispr company	speaking lately	3	0.15000000	4.40798449
+crispr company	yourself	3	0.15000000	3.86144079
+crispr diy	genes	3	0.15000000	4.32406431
+crispr diy	home	3	0.15000000	5.70726748
+crispr diy biohacking	genes	3	0.15000000	5.01721149
+crispr diy biohacking	home	3	0.15000000	6.40041466
+critters	eat	6	0.33333333	4.93693066
+critters	eat poison	6	0.33333333	5.09108134
+critters	evolved	6	0.33333333	3.92101009
+critters	poison	6	0.33333333	4.93693066
+critters	some	6	0.33333333	4.37188745
+critters evolved	eat	6	0.33333333	5.16007421
+critters evolved	eat poison	6	0.33333333	5.31422489
+critters evolved	poison	6	0.33333333	5.16007421
+critters evolved	some	6	0.33333333	4.59503100
+crocodilians	hunt	6	0.33333333	6.41283718
+crocodilians	tools	6	0.33333333	6.70051925
+crocodilians hunt	tools	6	0.33333333	7.39366643
+crop	curing	2	0.10000000	4.35871345
+crop	fertile	2	0.10000000	4.56635281
+crop	fertile again	2	0.10000000	4.64639552
+crop	genetically	2	0.10000000	3.28827203
+crop	genetically curing	2	0.10000000	4.42325197
+crop	infertile	2	0.10000000	4.42325197
+crop	into	2	0.10000000	4.64639552
+crop	into fertile	2	0.10000000	4.82871707
+crop	into fertile again	2	0.10000000	4.93407759
+crop	plant	2	0.10000000	3.37788419
+crop	plant into	2	0.10000000	4.93407759
+crop	plant into fertile	2	0.10000000	5.18539202
+crop plant	curing	2	0.10000000	4.62107771
+crop plant	fertile	2	0.10000000	4.82871707
+crop plant	fertile again	2	0.10000000	4.90875978
+crop plant	genetically	2	0.10000000	3.55063630
+crop plant	genetically curing	2	0.10000000	4.68561623
+crop plant	infertile	2	0.10000000	4.68561623
+crop plant	into	2	0.10000000	4.90875978
+crop plant	into fertile	2	0.10000000	5.09108134
+crop plant	into fertile again	2	0.10000000	5.19644185
+crop plant into	curing	2	0.10000000	4.97775265
+crop plant into	fertile	2	0.10000000	5.18539202
+crop plant into	fertile again	2	0.10000000	5.26543473
+crop plant into	genetically	2	0.10000000	3.90731124
+crop plant into	genetically curing	2	0.10000000	5.04229118
+crop plant into	infertile	2	0.10000000	5.04229118
+cross	linking	2	0.10000000	8.77996079
+cultural	evol	6	0.33333333	5.49654645
+cultural	teach	6	0.33333333	4.46692703
+cultural evol	teach	6	0.33333333	4.75460910
+curing	fertile	2	0.10000000	4.35871345
+curing	fertile again	2	0.10000000	4.43875615
+curing	genetically	2	0.10000000	3.08063267
+curing	infertile	2	0.10000000	4.21561260
+curing	infertile crop	2	0.10000000	4.43875615
+curing	infertile crop plant	2	0.10000000	4.72643823
+curing	into	2	0.10000000	4.43875615
+curing	into fertile	2	0.10000000	4.62107771
+curing	into fertile again	2	0.10000000	4.72643823
+curing	plant	2	0.10000000	3.17024483
+curing	plant into	2	0.10000000	4.72643823
+curing	plant into fertile	2	0.10000000	4.97775265
+currently	resources	2	0.10555556	7.56274276
+currently	teaching	2	0.10555556	7.56274276
+custom	phone	2	0.10000000	7.96165047
+data	information	2	0.10555556	5.75143870
+data	species	2	0.10555556	5.06152254
+database	most	4	0.20000000	4.30035383
+database	most comprehensive	4	0.20000000	4.51166292
+database	online	3	0.15000000	3.07440212
+database	since	3	0.15000000	3.92411836
+database	terms	4	0.20000000	3.29502556
+database	topics	3	0.15000000	4.22071821
+database	topics since	3	0.15000000	4.25383381
+database	world	3	0.15000000	3.22493616
+days	focus	2	0.10000000	5.26543473
+days	focus solely	2	0.10000000	5.35244610
+days	gone	2	0.10000000	4.29507677
+days	isolate	2	0.10000000	5.11128405
+days	scientists	2	0.10000000	3.79696319
+days	simpler	2	0.10000000	5.80443123
+days	solely	2	0.10000000	5.26543473
+deadlock	group	6	0.33333333	5.21199427
+deadlock	honeybees	6	0.33333333	5.09108134
+deadlock	making	6	0.33333333	4.17479061
+deadlock	making group	6	0.33333333	5.49654645
+describes	tutorial	2	0.10000000	9.69625153
+despite	part	3	0.16111111	4.90746751
+despite	part despite	2	0.11111111	7.25390449
+despite	part part	2	0.11111111	6.67542022
+development	evolution	6	0.33333333	2.65693207
+development	human	6	0.33333333	4.93693066
+development	human cortical	6	0.33333333	5.85322139
+development	leaf	6	0.33333333	5.44775628
+development	leaf shape	6	0.33333333	5.85322139
+development	shape	6	0.33333333	4.60045842
+dictionary	learn	3	0.15000000	2.84506660
+dictionary	learn biology	3	0.15000000	3.60720665
+dictionary	learn biology online	3	0.15000000	3.76135733
+dictionary	online	6	0.30000000	3.36208419
+dictionary	online biology	3	0.15000000	3.76135733
+dictionary	online biology articles	3	0.15000000	4.04903940
+dictionary	tutorials	6	0.30000000	3.60720665
+dictionary online	learn	3	0.15000000	2.89385676
+dictionary online	learn biology	3	0.15000000	3.65599681
+dictionary online	learn biology online	3	0.15000000	3.81014749
+dictionary online	online	3	0.15000000	2.71772718
+dictionary online	online biology	3	0.15000000	3.81014749
+dictionary online	online biology articles	3	0.15000000	4.09782957
+dictionary online	tutorials	6	0.30000000	3.65599681
+didn	giant	6	0.33333333	6.00737207
+didn	giant kangaroos	6	0.33333333	6.41283718
+didn	hop	6	0.33333333	5.71969000
+didn	kangaroos	6	0.33333333	6.00737207
+died	dinosaurs	6	0.33333333	7.10598436
+died	plants	6	0.33333333	6.73442080
+differences	sexual	2	0.10555556	7.39923748
+different	genetics	6	0.33333333	5.52403185
+different	out	2	0.10555556	5.21387692
+different	sex	6	0.33333333	5.14543976
+different	sociality	6	0.33333333	6.19470617
+diffusion	facilitated	3	0.15000000	9.29078642
+digital	engagement	2	0.10000000	5.44775628
+digital	engagement rising	2	0.10000000	5.78422852
+digital	engagement rising expectations	2	0.10000000	6.00737207
+digital	expectations	2	0.10000000	5.19644185
+digital	public	2	0.10000000	5.19644185
+digital	public engagement	2	0.10000000	5.60190696
+digital	public engagement rising	2	0.10000000	6.00737207
+digital	rising	2	0.10000000	5.44775628
+digital	rising expectations	2	0.10000000	5.60190696
+digital age	engagement	2	0.10000000	5.55311680
+digital age	engagement rising	2	0.10000000	5.88958904
+digital age	engagement rising expectations	2	0.10000000	6.11273259
+digital age	expectations	2	0.10000000	5.30180237
+digital age	public	2	0.10000000	5.30180237
+digital age	public engagement	2	0.10000000	5.70726748
+digital age	public engagement rising	2	0.10000000	6.11273259
+digital age	rising	2	0.10000000	5.55311680
+digital age	rising expectations	2	0.10000000	5.70726748
+dinosaur	flew	6	0.33333333	4.24378348
+dinosaur	jurassic	6	0.33333333	5.49654645
+dinosaur	jurassic world	6	0.33333333	5.49654645
+dinosaur	like	6	0.33333333	3.21246483
+dinosaur	like wings	6	0.33333333	5.09108134
+dinosaur	wings	6	0.33333333	4.24378348
+dinosaur	world	6	0.33333333	3.56140840
+dinosaurs	plants	6	0.33333333	6.73442080
+discover	like	6	0.33333333	3.21246483
+discover	like animals	6	0.33333333	4.24378348
+discover	like animals poss	6	0.33333333	4.39793416
+discover	mushroom	6	0.33333333	3.99246905
+discover	mushroom like	6	0.33333333	4.39793416
+discover	mushroom like animals	6	0.33333333	4.80339927
+discover	poss	6	0.33333333	3.70478698
+discover	scientists	6	0.33333333	3.44028824
+discover mushroom	like	6	0.33333333	3.56913977
+discover mushroom	like animals	6	0.33333333	4.60045842
+discover mushroom	like animals poss	6	0.33333333	4.75460910
+discover mushroom	poss	6	0.33333333	4.06146192
+discover mushroom	scientists	6	0.33333333	3.79696319
+discover mushroom like	poss	6	0.33333333	4.62107771
+discover mushroom like	scientists	6	0.33333333	4.35657897
+discoveries	insights	4	0.20000000	3.47864792
+discoveries	news	4	0.20000000	2.48140991
+discoveries	news insights	4	0.20000000	3.89149313
+discoveries	over	3	0.15000000	3.03681517
+discoveries	questions	3	0.15000000	2.92308640
+discoveries	questions search	3	0.15000000	3.31612899
+discoveries	questions search over	3	0.15000000	3.31612899
+discoveries	search	3	0.15000000	3.26733882
+discoveries	search over	3	0.15000000	3.26733882
+discoveries	terms	3	0.15000000	2.66747566
+discoveries	terms news	3	0.15000000	3.42148950
+discoveries	terms news insights	3	0.15000000	3.53927254
+discoveries	trends	4	0.20000000	3.50850088
+discrimination	kin	6	0.33333333	6.00737207
+discrimination	origins	6	0.33333333	5.60190696
+discrimination	telling	6	0.33333333	6.00737207
+discrimination telling	kin	6	0.33333333	6.41283718
+discrimination telling	origins	6	0.33333333	6.00737207
+disease	personality	6	0.33333333	6.18969363
+disease	spread	6	0.33333333	7.10598436
+disguise	master	6	0.33333333	5.31422489
+disguise	mimic	6	0.33333333	5.31422489
+disguise	mimic octopus	6	0.33333333	6.00737207
+disguise	mimic octopus master	6	0.33333333	6.70051925
+disguise	octopus	6	0.33333333	5.60190696
+disguise	octopus master	6	0.33333333	6.00737207
+disruptive	selection	2	0.10555556	6.43176519
+distres	quite	2	0.10000000	5.82505051
+distres	quite scary	2	0.10000000	5.95858191
+distres	real	2	0.10000000	5.33954270
+distres	scary	2	0.10000000	5.95858191
+distres	seems	2	0.10000000	5.23034341
+distres	seems real	2	0.10000000	5.33954270
+distributed	license	2	0.11111111	7.39366643
+distributed	under	2	0.11111111	7.10598436
+distributed	wikimedia	2	0.11111111	6.62047654
+distributed under	image	2	0.11111111	5.95067673
+distributed under	license	2	0.11111111	7.39366643
+distributed under	wikimedia	2	0.11111111	6.62047654
+diversity	dna	2	0.10000000	2.57526836
+diversity	fecundity	2	0.10000000	3.45500150
+diversity	genetic	3	0.15000000	3.50764523
+diversity	improve	2	0.10000000	3.07551187
+diversity	improve genetic	2	0.10000000	3.18673751
+diversity	increase	2	0.10000000	3.24044169
+diversity	increase fecundity	2	0.10000000	3.38089352
+diversity	mitochondrial	2	0.10000000	3.31190065
+diversity	mitochondrial dna	2	0.10000000	3.31190065
+diversity	modifying	2	0.10000000	3.53504420
+diversity	modifying plant	2	0.10000000	3.53504420
+diversity	modifying plant mitochondrial	2	0.10000000	3.53504420
+diversity	much	6	0.33333333	4.08120919
+diversity	much plant	6	0.33333333	4.63365649
+diversity	plant	8	0.43333333	3.73286995
+diversity	plant mitochondrial	2	0.10000000	3.45500150
+diversity	plant mitochondrial dna	2	0.10000000	3.45500150
+diversity	survival	2	0.10000000	3.53504420
+diversity	there	6	0.33333333	3.89968732
+diversity	thereby	2	0.10000000	3.12957910
+diversity	thereby increase	2	0.10000000	3.24736213
+diversity	thereby increase fecundity	2	0.10000000	3.31190065
+diversity	tropi	6	0.33333333	4.07404070
+diversity	why	6	0.33333333	2.95267341
+diy	genes	3	0.15000000	4.10092076
+diy	home	3	0.15000000	5.48412393
+diy biohacking	genes	3	0.15000000	4.61174638
+diy biohacking	home	3	0.15000000	5.99494955
+diy biohacking genes	home	3	0.15000000	6.40041466
+dna	fecundity	2	0.10000000	3.68661967
+dna	genetic	2	0.10000000	3.33379830
+dna	genetic diversity	2	0.10000000	3.41835569
+dna	improve	2	0.10000000	3.30713005
+dna	improve genetic	2	0.10000000	3.41835569
+dna	improve genetic diversity	2	0.10000000	3.47898031
+dna	increase	2	0.10000000	3.47205987
+dna	increase fecundity	2	0.10000000	3.61251170
+dna	language	6	0.33333333	6.25156903
+dna	little	6	0.33333333	5.15295674
+dna	mitochondrial	2	0.10000000	3.54351883
+dna	modifying	2	0.10000000	3.76666238
+dna	modifying plant	2	0.10000000	3.76666238
+dna	modifying plant mitochondrial	2	0.10000000	3.76666238
+dna	plant	2	0.10000000	2.49815106
+dna	plant mitochondrial	2	0.10000000	3.68661967
+dna	thereby	2	0.10000000	3.36119727
+dna	thereby increase	2	0.10000000	3.47898031
+dna	thereby increase fecundity	2	0.10000000	3.54351883
+dog	having	2	0.10555556	8.50908584
+dog	wolves	2	0.11111111	6.20650075
+dogs	domesticated	6	0.33333333	4.92745192
+dogs	domesticated wolves	6	0.33333333	5.62059910
+dogs	evolution	2	0.11111111	0.63255030
+dogs	glitches	2	0.11111111	2.84801037
+dogs	glitches learn	2	0.11111111	3.31801400
+dogs	glitches learn science	2	0.11111111	3.67468895
+dogs	grew	6	0.33333333	4.52198681
+dogs	grew together	6	0.33333333	4.92745192
+dogs	humans	6	0.33333333	2.31371239
+dogs	humans grew	6	0.33333333	4.92745192
+dogs	humans grew together	6	0.33333333	5.62059910
+dogs	learn	2	0.11111111	1.91929712
+dogs	learn science	2	0.11111111	3.01790941
+dogs	long	2	0.11111111	4.92745192
+dogs	one	2	0.11111111	2.92259923
+dogs	only	2	0.11111111	2.32661580
+dogs	opted	6	0.33333333	4.52198681
+dogs	other	2	0.11111111	1.45548546
+dogs	parted	2	0.11111111	4.92745192
+dogs	physiology	6	0.33333333	4.52198681
+dogs	science	2	0.11111111	2.02603032
+dogs	together	6	0.33333333	4.23430473
+dogs	ways	2	0.11111111	4.92745192
+dogs	win	6	0.33333333	4.52198681
+dogs	wolves	6	0.33333333	4.41662629
+dogs	wolves parted	2	0.11111111	4.92745192
+doi	journal	2	0.11111111	8.22991446
+doi	plos	2	0.11111111	8.89774383
+doing	listen	2	0.11111111	4.76457927
+domesticated	wolves	6	0.33333333	6.59515874
+dominance	incomplete	3	0.15000000	8.77996079
+dominance	law	2	0.10000000	6.83405064
+down	genes	6	0.33333333	3.76444852
+down	genes behind	6	0.33333333	5.16007421
+down	genes behind speciation	6	0.33333333	5.44775628
+down	speciation	6	0.33333333	4.46692703
+down	tracking	6	0.33333333	4.34914399
+driving	evolution	2	0.11111111	3.90969503
+driving	selection	2	0.11111111	5.73861801
+drove	dying	6	0.33333333	6.70051925
+drove	great	6	0.33333333	6.70051925
+drove	great dying	6	0.33333333	7.39366643
+drug	evolves	6	0.33333333	4.90875978
+drug	inbred	6	0.33333333	4.75460910
+drug	inbred parasites	6	0.33333333	4.90875978
+drug	parasites	6	0.33333333	4.75460910
+drug	resistance	6	0.33333333	5.09108134
+drug	resistance evolves	6	0.33333333	5.31422489
+drug resistance	evolves	6	0.33333333	5.31422489
+drug resistance	inbred	6	0.33333333	5.16007421
+drug resistance	inbred parasites	6	0.33333333	5.31422489
+drug resistance	parasites	6	0.33333333	5.16007421
+drug resistance evolves	inbred	6	0.33333333	5.44775628
+drug resistance evolves	inbred parasites	6	0.33333333	5.60190696
+drug resistance evolves	parasites	6	0.33333333	5.44775628
+duelling	genitals	6	0.33333333	8.49227872
+during	evolution	2	0.11111111	4.60284221
+dying	great	6	0.33333333	7.10598436
+each	other	3	0.16666667	4.12649439
+each	special	2	0.11111111	6.11970126
+each other	special	2	0.11111111	7.82444935
+earliest	land	6	0.33333333	4.75460910
+earliest	land look	6	0.33333333	5.16007421
+earliest	land look like	6	0.33333333	5.44775628
+earliest	like	6	0.33333333	3.56913977
+earliest	look	6	0.33333333	4.79138835
+earliest	look like	6	0.33333333	5.16007421
+earliest	skulls	6	0.33333333	4.60045842
+earliest skulls	land	6	0.33333333	4.90875978
+earliest skulls	land look	6	0.33333333	5.31422489
+earliest skulls	land look like	6	0.33333333	5.60190696
+earliest skulls	like	6	0.33333333	3.72329045
+earliest skulls	look	6	0.33333333	4.94553903
+earliest skulls	look like	6	0.33333333	5.31422489
+early	fossils	6	0.33333333	5.31422489
+early	insects	6	0.33333333	5.71969000
+early	stick	6	0.33333333	6.00737207
+early	stick insects	6	0.33333333	6.41283718
+early stick	fossils	6	0.33333333	6.00737207
+early stick	insects	6	0.33333333	6.41283718
+early stick insects	fossils	6	0.33333333	6.70051925
+easily	information	2	0.10000000	6.85005099
+eastern	university	2	0.10555556	8.03274639
+eat	evolved	6	0.33333333	3.58453785
+eat	poison	6	0.33333333	4.60045842
+eat	some	6	0.33333333	4.03541521
+eat	some critters	6	0.33333333	5.16007421
+eat	some critters evolved	6	0.33333333	5.44775628
+eat poison	evolved	6	0.33333333	3.73868853
+eat poison	some	6	0.33333333	4.18956589
+eat poison	some critters	6	0.33333333	5.31422489
+eat poison	some critters evolved	6	0.33333333	5.60190696
+eating	smaller	6	0.33333333	4.89041064
+eating	worms	6	0.33333333	5.27340290
+eating	worms smaller	6	0.33333333	5.49654645
+eating worms	smaller	6	0.33333333	5.40123627
+ecological	just	2	0.11111111	7.00613902
+ecology	fields	2	0.10555556	6.39630788
+ecology	genetics	2	0.10555556	4.86341004
+ecology	molecular	2	0.10000000	7.08945506
+education	nature	7	0.38888889	7.48067781
+education	other	2	0.10555556	3.26427088
+education	science	2	0.10555556	3.83481574
+education	sciences	2	0.10555556	5.88182201
+education	scientific	2	0.10555556	6.10762867
+education	textbooks	2	0.10555556	7.48067781
+educational	learning	2	0.10555556	8.00165580
+email	friend	6	0.33333333	6.70051925
+email address	friend	6	0.33333333	7.39366643
+emergent	genes	6	0.33333333	4.32406431
+emergent	properties	6	0.33333333	5.31422489
+emergent	selfish	6	0.33333333	5.02654282
+emergent	selfish genes	6	0.33333333	6.00737207
+emergent properties	genes	6	0.33333333	4.61174638
+emergent properties	selfish	6	0.33333333	5.31422489
+emergent properties	selfish genes	6	0.33333333	6.29505414
+emiliania	genome	6	0.33333333	5.31422489
+emiliania	huxleyi	6	0.33333333	5.71969000
+emiliania	pan	6	0.33333333	5.71969000
+emiliania	pan genome	6	0.33333333	6.00737207
+emiliania huxleyi	genome	6	0.33333333	5.60190696
+emiliania huxleyi	pan	6	0.33333333	6.00737207
+emiliania huxleyi	pan genome	6	0.33333333	6.29505414
+endosymbiotic	theory	3	0.15000000	7.67396840
+energy	more	2	0.11111111	5.46779703
+eng	eng eng	2	0.10000000	8.30995716
+eng	eng eng eng	2	0.10000000	8.30995716
+eng eng	eng eng eng	2	0.10000000	8.30995716
+engagement	expectations	2	0.10000000	5.55311680
+engagement	public	2	0.10000000	5.55311680
+engagement	rising	2	0.10000000	5.80443123
+engagement	rising expectations	2	0.10000000	5.95858191
+engagement rising	expectations	2	0.10000000	5.88958904
+engagement rising	public	2	0.10000000	5.88958904
+engagement rising expectations	public	2	0.10000000	6.11273259
+engaging	exclusively	2	0.10000000	5.95858191
+engaging	focus	2	0.10000000	5.41958541
+engaging	focus solely	2	0.10000000	5.50659678
+engaging	isolate	2	0.10000000	5.26543473
+engaging	solely	2	0.10000000	5.41958541
+engaging	work	2	0.10000000	5.82505051
+engaging exclusively	focus	2	0.10000000	5.60190696
+engaging exclusively	focus solely	2	0.10000000	5.68891834
+engaging exclusively	isolate	2	0.10000000	5.44775628
+engaging exclusively	solely	2	0.10000000	5.60190696
+engaging exclusively	work	2	0.10000000	6.00737207
+english	listen	3	0.15555556	3.39630342
+english	news	3	0.15555556	3.80437714
+english	news news	2	0.10000000	6.35767407
+english	news report	2	0.10000000	4.32288968
+english	report	2	0.10000000	4.29493755
+enjoy	evolved	6	0.33333333	3.92101009
+enjoy	humans	6	0.33333333	3.57595411
+enjoy	humans evolved	6	0.33333333	5.49654645
+enjoy	music	6	0.33333333	5.09108134
+enjoy	songs	6	0.33333333	5.27340290
+enjoy songs	evolved	6	0.33333333	4.14415364
+enjoy songs	humans	6	0.33333333	3.79909766
+enjoy songs	humans evolved	6	0.33333333	5.71969000
+enjoy songs	music	6	0.33333333	5.31422489
+enough	evolutionary	2	0.11111111	4.93693066
+enough	interesting	2	0.11111111	7.39366643
+environment	factors	2	0.10555556	6.22878102
+environment	fish	6	0.33333333	4.43702155
+environment	fish safe	6	0.33333333	5.53563384
+environment	gmo	6	0.33333333	4.84248666
+environment	gmo fish	6	0.33333333	5.53563384
+environment	gmo fish safe	6	0.33333333	6.22878102
+environment	life	2	0.10000000	2.16738061
+environment	personality	6	0.33333333	4.61934310
+environment	safe	6	0.33333333	4.84248666
+epigenetics	evolution	6	0.33333333	4.60284221
+era	humans	6	0.33333333	3.79909766
+era	island	6	0.33333333	6.00737207
+era	island biogeography	6	0.33333333	6.41283718
+escape	help	6	0.33333333	3.44242271
+escape	help ants	6	0.33333333	4.06146192
+escape	jaws	6	0.33333333	3.70478698
+escape	jaws help	6	0.33333333	4.06146192
+escape	jaws help ants	6	0.33333333	4.39793416
+escape	jumping	6	0.33333333	3.52246542
+escape	jumping jaws	6	0.33333333	3.81014749
+escape	jumping jaws help	6	0.33333333	4.21561260
+escape	monster	6	0.33333333	3.44242271
+escape	pit	6	0.33333333	3.44242271
+escape	pit monster	6	0.33333333	3.52246542
+europe	jewelry	6	0.33333333	6.70051925
+europe	oldest	6	0.33333333	6.70051925
+europe	oldest jewelry	6	0.33333333	7.39366643
+even	selection	2	0.11111111	6.43176519
+ever	genetically	3	0.15000000	3.55063630
+ever	genetically speaking	3	0.15000000	4.42325197
+ever	genetically speaking lately	3	0.15000000	4.68561623
+ever	thought	3	0.15000000	4.42325197
+ever	yourself	3	0.15000000	4.04376234
+ever thought	genetically	3	0.15000000	3.36831474
+ever thought	genetically speaking	3	0.15000000	4.24093041
+ever thought	genetically speaking lately	3	0.15000000	4.50329467
+ever thought	speaking	3	0.15000000	4.16682244
+ever thought	speaking lately	3	0.15000000	4.40798449
+ever thought	speaking lately crispr	3	0.15000000	4.60865519
+ever thought	yourself	3	0.15000000	3.86144079
+evol	teach	6	0.33333333	4.24378348
+evolution	example	6	0.33333333	2.99340430
+evolution	fins	6	0.33333333	2.81108274
+evolution	first	6	0.33333333	2.44528289
+evolution	human	6	0.33333333	2.99340430
+evolution	human cortical	6	0.33333333	3.90969503
+evolution	human cortical development	6	0.33333333	4.60284221
+evolution	leaf	6	0.33333333	3.50422993
+evolution	leaf shape	6	0.33333333	3.90969503
+evolution	males	2	0.10555556	2.37679720
+evolution	mammals	6	0.33333333	2.30025712
+evolution	need	6	0.33333333	2.65693207
+evolution	other	2	0.10555556	0.38643529
+evolution	peace	6	0.33333333	3.90969503
+evolution	personality	6	0.33333333	2.99340430
+evolution	plans	6	0.33333333	2.81108274
+evolution	prot	6	0.33333333	2.81108274
+evolution	reservoirs	6	0.33333333	3.50422993
+evolution	retrovirus	6	0.33333333	3.90969503
+evolution	selection	3	0.16111111	1.81527995
+evolution	sex	6	0.33333333	2.45496351
+evolution	sexual	2	0.11111111	2.41118868
+evolution	sexual selection	2	0.11111111	2.99340430
+evolution	shape	6	0.33333333	2.65693207
+evolution	signal	6	0.33333333	3.21654785
+evolution	speed	6	0.33333333	2.99340430
+evolution	speed constrains	6	0.33333333	3.50422993
+evolution	suicidal	6	0.33333333	3.21654785
+evolution	suicidal sex	6	0.33333333	4.60284221
+evolution	tale	6	0.33333333	2.65693207
+evolution	tracking	6	0.33333333	2.40561764
+evolution	two	6	0.33333333	2.81108274
+evolution	two prot	6	0.33333333	2.99340430
+evolution	virus	6	0.33333333	3.90969503
+evolution	war	6	0.33333333	3.47683095
+evolution	ways	2	0.11111111	3.90969503
+evolution	whales	6	0.33333333	2.99340430
+evolutionary	female	6	0.33333333	3.99866102
+evolutionary	female gen	6	0.33333333	4.64924859
+evolutionary	gen	6	0.33333333	4.24378348
+evolutionary	gene	6	0.33333333	3.31754242
+evolutionary	regulatory	6	0.33333333	4.64924859
+evolutionary	regulatory gene	6	0.33333333	4.93693066
+evolutionary	study	6	0.33333333	4.01179031
+evolutionary	study female	6	0.33333333	4.64924859
+evolutionary	study female gen	6	0.33333333	4.93693066
+evolutionary biologists	female	6	0.33333333	4.66363732
+evolutionary biologists	female gen	6	0.33333333	5.31422489
+evolutionary biologists	gen	6	0.33333333	4.90875978
+evolutionary biologists	study	6	0.33333333	4.67676662
+evolutionary biologists	study female	6	0.33333333	5.31422489
+evolutionary biologists	study female gen	6	0.33333333	5.60190696
+evolutionary constraints	gene	6	0.33333333	4.67566590
+evolutionary constraints	regulatory	6	0.33333333	6.00737207
+evolutionary constraints	regulatory gene	6	0.33333333	6.29505414
+evolve	pre	6	0.33333333	6.70051925
+evolve	pre adapting	6	0.33333333	7.39366643
+evolved	fins	6	0.33333333	3.73868853
+evolved	functions	6	0.33333333	3.58453785
+evolved	humans	6	0.33333333	2.22356130
+evolved	limbs	6	0.33333333	4.83730082
+evolved	music	6	0.33333333	3.73868853
+evolved	other	6	0.33333333	2.46394665
+evolved	other functions	6	0.33333333	3.73868853
+evolved	poison	6	0.33333333	3.58453785
+evolved	signals	6	0.33333333	3.85647157
+evolved	some	6	0.33333333	3.01949464
+evolved	some critters	6	0.33333333	4.14415364
+evolved	songs	6	0.33333333	3.92101009
+evolved	species	2	0.11111111	2.09969182
+evolved	warning	6	0.33333333	3.73868853
+evolved	warning signals	6	0.33333333	4.14415364
+evolves	inbred	6	0.33333333	4.75460910
+evolves	inbred parasites	6	0.33333333	4.90875978
+evolves	parasites	6	0.33333333	4.75460910
+evolves	resistance	6	0.33333333	5.09108134
+evolving	gut	6	0.33333333	3.98141921
+evolving	gut bacteria	6	0.33333333	4.13556989
+evolving	mice	6	0.33333333	3.73010479
+evolving	mice microbiomes	6	0.33333333	4.13556989
+evolving	microbiomes	6	0.33333333	3.98141921
+evolving	separate	6	0.33333333	4.82871707
+evolving	separate tasks	6	0.33333333	5.23418218
+evolving	somatic	6	0.33333333	4.13556989
+evolving	splicing	6	0.33333333	5.23418218
+evolving	tasks	6	0.33333333	4.54103500
+evolving gut	mice	6	0.33333333	4.90875978
+evolving gut	mice microbiomes	6	0.33333333	5.31422489
+evolving gut	microbiomes	6	0.33333333	5.16007421
+evolving gut bacteria	mice	6	0.33333333	5.19644185
+evolving gut bacteria	mice microbiomes	6	0.33333333	5.60190696
+evolving gut bacteria	microbiomes	6	0.33333333	5.44775628
+evolving separate	somatic	6	0.33333333	6.00737207
+evolving separate	tasks	6	0.33333333	6.41283718
+evolving separate tasks	somatic	6	0.33333333	6.70051925
+exam	paper	3	0.15000000	5.16484749
+exam	preparing	3	0.15000000	5.01412030
+exam	research	3	0.15000000	4.96984747
+exam	research paper	3	0.15000000	5.41958541
+exam	set	3	0.15000000	5.41958541
+exam	tutorials	3	0.15000000	3.87914037
+example	females	2	0.11111111	5.27340290
+example	more	2	0.11111111	2.75974683
+example	selection	2	0.11111111	3.72371499
+example	whales	6	0.33333333	5.27340290
+exclusively	focus	2	0.10000000	5.26543473
+exclusively	focus solely	2	0.10000000	5.35244610
+exclusively	isolate	2	0.10000000	5.11128405
+exclusively	solely	2	0.10000000	5.26543473
+exclusively	work	2	0.10000000	5.67089983
+exclusively	work engaging	2	0.10000000	5.95858191
+exist	really	6	0.33333333	6.70051925
+exist	species	6	0.33333333	5.06152254
+exist	species really	6	0.33333333	7.39366643
+expectations	public	2	0.10000000	5.30180237
+expectations	public engagement	2	0.10000000	5.70726748
+expectations	public engagement rising	2	0.10000000	6.11273259
+expectations	rising	2	0.10000000	5.55311680
+experienced	selection	2	0.11111111	6.43176519
+exposed	fore	6	0.33333333	4.60045842
+exposed	fore armed	6	0.33333333	5.16007421
+exposed	fore armed crickets	6	0.33333333	5.85322139
+exposed	forewarned	6	0.33333333	4.34914399
+expression	gene	6	0.33333333	4.38798383
+expression	matters	6	0.33333333	5.71969000
+expression	shape	6	0.33333333	5.16007421
+expression	shape matters	6	0.33333333	6.00737207
+eyes	lost	6	0.33333333	6.55353706
+facebook	learncast	7	0.38888889	3.10701942
+facebook	page	7	0.38888889	3.08705204
+facebook	page via	7	0.38888889	4.14847330
+facebook	page via scitable	7	0.38888889	4.55393841
+facebook	posted	7	0.38888889	3.37528341
+facebook	scitable	7	0.38888889	2.71565892
+facebook	scitable learncast	7	0.38888889	3.99432262
+facebook	via	7	0.38888889	3.75900853
+facebook	via scitable	7	0.38888889	4.14847330
+facebook	via scitable learncast	7	0.38888889	4.33079486
+facebook page	learncast	7	0.38888889	3.42547316
+facebook page	posted	7	0.38888889	3.69373714
+facebook page	scitable	7	0.38888889	3.03411265
+facebook page	scitable learncast	7	0.38888889	4.31277635
+facebook page	via	7	0.38888889	4.07746226
+facebook page	via scitable	7	0.38888889	4.46692703
+facebook page	via scitable learncast	7	0.38888889	4.64924859
+facebook page via	learncast	7	0.38888889	3.89547678
+facebook page via	posted	7	0.38888889	4.16374077
+facebook page via	scitable	7	0.38888889	3.50411628
+facebook page via	scitable learncast	7	0.38888889	4.78277998
+fact	female	2	0.11111111	6.45539679
+faculty	future	2	0.10555556	8.54357202
+faculty	science	2	0.10555556	4.89770995
+failed	get	3	0.15555556	5.70726748
+failed	listen	4	0.20555556	3.28790085
+failed	picture	2	0.10555556	6.80587977
+farming	fungus	6	0.33333333	5.60190696
+farming bee	fungus	6	0.33333333	6.29505414
+featured	terms	3	0.15000000	5.64640081
+fecundity	genetic	2	0.10000000	4.21353144
+fecundity	genetic diversity	2	0.10000000	4.29808882
+fecundity	improve	2	0.10000000	4.18686319
+fecundity	improve genetic	2	0.10000000	4.29808882
+fecundity	improve genetic diversity	2	0.10000000	4.35871345
+fecundity	increase	2	0.10000000	4.35179300
+fecundity	mitochondrial dna	2	0.10000000	4.42325197
+fecundity	plant mitochondrial dna	2	0.10000000	4.56635281
+fecundity	survival	2	0.10000000	4.64639552
+fecundity	thereby	2	0.10000000	4.24093041
+fecundity	thereby increase	2	0.10000000	4.35871345
+feedback	positive	2	0.10555556	8.92306164
+feet	made	6	0.33333333	6.00737207
+feet	walking	6	0.33333333	6.29505414
+female	gen	6	0.33333333	4.66363732
+female	given	2	0.11111111	6.45539679
+female	longer	2	0.11111111	4.31533063
+female	only	2	0.11111111	3.16141350
+female	other	2	0.11111111	2.29028316
+female	other words	2	0.11111111	5.76224961
+female	study	6	0.33333333	4.43164416
+female	though	2	0.11111111	6.45539679
+female	words	2	0.11111111	4.68895513
+female gen	study	6	0.33333333	5.08223172
+females	males	2	0.11111111	5.80670138
+females	more	2	0.11111111	3.85835912
+females	since	2	0.11111111	4.95373778
+fertile	genetically	2	0.10000000	3.28827203
+fertile	genetically curing	2	0.10000000	4.42325197
+fertile	infertile	2	0.10000000	4.42325197
+fertile	infertile crop	2	0.10000000	4.64639552
+fertile	infertile crop plant	2	0.10000000	4.93407759
+fertile	into	2	0.10000000	4.64639552
+fertile	plant	2	0.10000000	3.37788419
+fertile	plant into	2	0.10000000	4.93407759
+fertile again	genetically	2	0.10000000	3.36831474
+fertile again	genetically curing	2	0.10000000	4.50329467
+fertile again	infertile	2	0.10000000	4.50329467
+fertile again	infertile crop	2	0.10000000	4.72643823
+fertile again	infertile crop plant	2	0.10000000	5.01412030
+fertile again	into	2	0.10000000	4.72643823
+fertile again	plant	2	0.10000000	3.45792690
+fertile again	plant into	2	0.10000000	5.01412030
+few	years	2	0.10555556	6.45105839
+field	insights	3	0.15000000	4.22398085
+field	latest	3	0.15000000	5.44775628
+field	latest trends	3	0.15000000	5.55311680
+field	new	3	0.15000000	4.69267814
+field	new insights	3	0.15000000	5.55311680
+field	trends	3	0.15000000	4.25383381
+fields	other	2	0.10555556	4.03948302
+find	idea	3	0.15555556	4.95228605
+find	identity	2	0.10555556	3.76548105
+find	information	4	0.20555556	4.03772193
+find	information about	2	0.10555556	4.21746617
+find	listen	3	0.15555556	1.67353682
+find	more	4	0.21111111	2.68213623
+find	more information	2	0.10555556	4.37161685
+find	more information about	2	0.10555556	4.55393841
+find	new	2	0.10555556	3.15978031
+find	org	2	0.10555556	6.16337632
+find	out	5	0.26111111	4.98964340
+find	problem	3	0.16111111	3.84369679
+find	questions	2	0.10555556	2.42320357
+find	similar	3	0.16111111	3.64456812
+find	similar problem	2	0.10555556	3.86079123
+find	single	2	0.10555556	3.12387902
+find	teenager	3	0.15555556	5.30592609
+find	whole	3	0.16666667	4.90113461
+find	why	2	0.10555556	1.94619330
+find	wrong	3	0.15555556	3.29102307
+find	wrong idea	3	0.15555556	6.16337632
+find more	identity	2	0.10555556	5.29837888
+find more	information	2	0.10555556	4.90414084
+find more	information about	2	0.10555556	5.75036401
+find more	problem	2	0.10555556	4.95373778
+find more	similar	2	0.10555556	4.75460910
+find more	similar problem	2	0.10555556	5.39368906
+find more information	identity	2	0.10555556	5.63485112
+find more information	problem	2	0.10555556	5.29021001
+find more information	similar	2	0.10555556	5.09108134
+find more information	similar problem	2	0.10555556	5.73016130
+find out	listen	2	0.10555556	4.07143209
+find out	teenager	2	0.10555556	7.70382136
+fins	limbs	6	0.33333333	6.00737207
+fins	limbs evolved	6	0.33333333	6.70051925
+fins	tinkering	6	0.33333333	6.70051925
+first	forests	6	0.33333333	6.33471940
+first	name	6	0.33333333	5.64157222
+first	reefs	6	0.33333333	5.23610711
+first	science	2	0.10555556	2.68885733
+first	signal	6	0.33333333	4.94842504
+first	time	2	0.11111111	5.27000866
+first animal	reefs	6	0.33333333	7.39366643
+fish	gmo	6	0.33333333	5.31422489
+fish	hunt	6	0.33333333	5.31422489
+fish	safe	6	0.33333333	5.31422489
+fish	spiders	6	0.33333333	5.60190696
+fish	spiders hunt	6	0.33333333	6.70051925
+fish safe	gmo	6	0.33333333	6.41283718
+fitness	meaning	6	0.33333333	8.49227872
+five	year	2	0.10555556	6.33858041
+flew	like	6	0.33333333	3.56913977
+flew	like wings	6	0.33333333	5.44775628
+flew	wings	6	0.33333333	4.60045842
+fluid	model	3	0.15000000	7.09356184
+fluid	mosaic	3	0.15000000	7.49902695
+fluid	mosaic model	3	0.15000000	8.19217413
+fluid mosaic	model	3	0.15000000	8.19217413
+focus	isolate	2	0.10000000	4.57228755
+focus	scientists	2	0.10000000	3.25796668
+focus	simpler	2	0.10000000	5.26543473
+focus	simpler days	2	0.10000000	5.41958541
+focus	solely	2	0.10000000	4.72643823
+focus	work	2	0.10000000	5.13190333
+focus	work engaging	2	0.10000000	5.41958541
+focus	work engaging exclusively	2	0.10000000	5.60190696
+focus solely	isolate	2	0.10000000	4.65929892
+focus solely	scientists	2	0.10000000	3.34497806
+focus solely	simpler	2	0.10000000	5.35244610
+focus solely	simpler days	2	0.10000000	5.50659678
+focus solely	work	2	0.10000000	5.21891471
+focus solely	work engaging	2	0.10000000	5.50659678
+focus solely	work engaging exclusively	2	0.10000000	5.68891834
+following	listen	3	0.15555556	3.56418429
+following	questions	3	0.15555556	4.70161657
+following	questions listen	2	0.10555556	6.95541150
+following	year	2	0.10000000	4.69635267
+following questions	listen	3	0.15555556	3.66596699
+following questions	questions	2	0.10555556	4.41563374
+following questions	questions listen	2	0.10555556	7.05719420
+following questions	why	2	0.10000000	3.88455624
+fore	forewarned	6	0.33333333	4.34914399
+fore armed	forewarned	6	0.33333333	4.90875978
+fore armed crickets	forewarned	6	0.33333333	5.60190696
+former	leader	2	0.10555556	5.24773515
+former	listen	2	0.10555556	2.56735470
+former	nations	2	0.10555556	5.83552181
+former	news	2	0.10555556	2.97542842
+former	news stories	2	0.10555556	4.33027551
+former	president	2	0.10555556	5.24773515
+former	stories	2	0.10555556	4.26690590
+former	united	2	0.10555556	4.20938205
+former	united nations	2	0.10555556	6.05866537
+former president	leader	2	0.10555556	5.36551818
+former president	listen	2	0.10555556	2.68513773
+former president	nations	2	0.10555556	5.95330485
+former president	news	2	0.10555556	3.09321145
+former president	news stories	2	0.10555556	4.44805855
+former president	stories	2	0.10555556	4.38468893
+former president	united	2	0.10555556	4.32716509
+former president	united nations	2	0.10555556	6.17644840
+fossils	insects	6	0.33333333	5.31422489
+fossils	stick	6	0.33333333	5.60190696
+fossils	stick insects	6	0.33333333	6.00737207
+friends	genetically	6	0.33333333	4.64924859
+friends	genetically similar	6	0.33333333	7.28830592
+friends	more	2	0.11111111	3.16521194
+friends	similar	6	0.33333333	5.49654645
+front	story	2	0.10555556	8.94903712
+fuck	listen	2	0.10555556	4.76457927
+functions	other	6	0.33333333	3.47986723
+functions	signals	6	0.33333333	4.87239214
+functions	signals evolved	6	0.33333333	5.16007421
+functions	warning	6	0.33333333	4.75460910
+functions	warning signals	6	0.33333333	5.16007421
+functions	warning signals evolved	6	0.33333333	5.44775628
+fungus	makes	6	0.33333333	4.68561623
+fungus	makes ant	6	0.33333333	5.60190696
+fungus	makes ant zombies	6	0.33333333	6.29505414
+fungus	zombies	6	0.33333333	4.50329467
+fungus makes	zombies	6	0.33333333	5.60190696
+fungus makes ant	zombies	6	0.33333333	6.70051925
+gandalf	listen	2	0.10000000	4.76457927
+gen	study	6	0.33333333	4.67676662
+gen	study female	6	0.33333333	5.31422489
+gene	horizontal	6	0.33333333	3.57705361
+gene	matters	6	0.33333333	4.38798383
+gene	promotes	6	0.33333333	3.82836804
+gene	promotes altruism	6	0.33333333	3.98251872
+gene	regulatory	6	0.33333333	4.38798383
+gene	shape	6	0.33333333	3.82836804
+gene	shape matters	6	0.33333333	4.67566590
+gene	transfer	7	0.38333333	4.09758805
+gene	transfer promotes	6	0.33333333	4.38798383
+gene	transfer promotes altruism	6	0.33333333	4.67566590
+gene expression	matters	6	0.33333333	6.00737207
+gene expression	shape	6	0.33333333	5.44775628
+gene expression	shape matters	6	0.33333333	6.29505414
+gene transfer	horizontal	6	0.33333333	4.90875978
+gene transfer	promotes	6	0.33333333	5.16007421
+gene transfer	promotes altruism	6	0.33333333	5.31422489
+gene transfer promotes	horizontal	6	0.33333333	5.60190696
+genes	home	3	0.15000000	3.51313409
+genes	properties	6	0.33333333	3.91859920
+genes	selfish	6	0.33333333	3.63091713
+genes	speciation	6	0.33333333	3.63091713
+genes	tracking	6	0.33333333	3.51313409
+genes	tracking down	6	0.33333333	3.91859920
+genes	viral	6	0.33333333	5.01721149
+genes behind	speciation	6	0.33333333	5.02654282
+genes behind	tracking	6	0.33333333	4.90875978
+genes behind	tracking down	6	0.33333333	5.31422489
+genes behind speciation	tracking	6	0.33333333	5.19644185
+genes behind speciation	tracking down	6	0.33333333	5.60190696
+genes emergent	properties	6	0.33333333	6.00737207
+genes emergent	selfish	6	0.33333333	5.71969000
+genes emergent properties	selfish	6	0.33333333	6.41283718
+genetic	improve	2	0.10000000	3.83404181
+genetic	increase	2	0.10000000	3.99897163
+genetic	increase fecundity	2	0.10000000	4.13942346
+genetic	mitochondrial	2	0.10000000	4.07043059
+genetic	mitochondrial dna	2	0.10000000	4.07043059
+genetic	modifying	2	0.10000000	4.29357414
+genetic	modifying plant	2	0.10000000	4.29357414
+genetic	modifying plant mitochondrial	2	0.10000000	4.29357414
+genetic	plant	2	0.10000000	3.02506282
+genetic	plant mitochondrial	2	0.10000000	4.21353144
+genetic	plant mitochondrial dna	2	0.10000000	4.21353144
+genetic	survival	2	0.10000000	4.29357414
+genetic	thereby	2	0.10000000	3.88810904
+genetic	thereby increase	2	0.10000000	4.00589207
+genetic	thereby increase fecundity	2	0.10000000	4.07043059
+genetic diversity	improve	2	0.10000000	3.91859920
+genetic diversity	increase	2	0.10000000	4.08352902
+genetic diversity	increase fecundity	2	0.10000000	4.22398085
+genetic diversity	mitochondrial	2	0.10000000	4.15498798
+genetic diversity	mitochondrial dna	2	0.10000000	4.15498798
+genetic diversity	modifying	2	0.10000000	4.37813153
+genetic diversity	modifying plant	2	0.10000000	4.37813153
+genetic diversity	modifying plant mitochondrial	2	0.10000000	4.37813153
+genetic diversity	plant	2	0.10000000	3.10962021
+genetic diversity	plant mitochondrial	2	0.10000000	4.29808882
+genetic diversity	plant mitochondrial dna	2	0.10000000	4.29808882
+genetic diversity	survival	2	0.10000000	4.37813153
+genetic diversity	thereby	2	0.10000000	3.97266642
+genetic diversity	thereby increase	2	0.10000000	4.09044946
+genetic diversity	thereby increase fecundity	2	0.10000000	4.15498798
+genetically	infertile	2	0.10000000	3.14517119
+genetically	infertile crop	2	0.10000000	3.36831474
+genetically	infertile crop plant	2	0.10000000	3.65599681
+genetically	into	2	0.10000000	3.36831474
+genetically	into fertile	2	0.10000000	3.55063630
+genetically	into fertile again	2	0.10000000	3.65599681
+genetically	lately	3	0.15000000	3.36831474
+genetically	lately crispr	3	0.15000000	3.55063630
+genetically	lately crispr company	3	0.15000000	3.65599681
+genetically	plant	2	0.10000000	2.09980342
+genetically	plant into	2	0.10000000	3.65599681
+genetically	plant into fertile	2	0.10000000	3.90731124
+genetically	similar	6	0.33333333	4.06146192
+genetically	speaking	3	0.15000000	3.21416406
+genetically	speaking lately	3	0.15000000	3.45532612
+genetically	speaking lately crispr	3	0.15000000	3.65599681
+genetically	thought	3	0.15000000	3.28827203
+genetically	yourself	3	0.15000000	2.90878241
+genetically curing	infertile	2	0.10000000	4.28015112
+genetically curing	infertile crop	2	0.10000000	4.50329467
+genetically curing	infertile crop plant	2	0.10000000	4.79097675
+genetically curing	into	2	0.10000000	4.50329467
+genetically curing	into fertile	2	0.10000000	4.68561623
+genetically curing	into fertile again	2	0.10000000	4.79097675
+genetically curing	plant	2	0.10000000	3.23478335
+genetically curing	plant into	2	0.10000000	4.79097675
+genetically curing	plant into fertile	2	0.10000000	5.04229118
+genetically speaking	lately	3	0.15000000	4.24093041
+genetically speaking	lately crispr	3	0.15000000	4.42325197
+genetically speaking	lately crispr company	3	0.15000000	4.52861248
+genetically speaking	thought	3	0.15000000	4.16088770
+genetically speaking	yourself	3	0.15000000	3.78139808
+genetically speaking lately	thought	3	0.15000000	4.42325197
+genetically speaking lately	yourself	3	0.15000000	4.04376234
+genetics	research	2	0.10000000	4.07602960
+genetics	sex	6	0.33333333	4.57511340
+genetics	sociality	6	0.33333333	5.62437982
+genetics	speciation	6	0.33333333	4.64355057
+genome	huxleyi	6	0.33333333	5.31422489
+genome	pan	6	0.33333333	5.31422489
+genome	secrets	6	0.33333333	5.60190696
+genome	snake	6	0.33333333	6.00737207
+get	listen	3	0.15555556	2.97281981
+get	magazine	2	0.10555556	7.46265930
+get	out	2	0.10555556	5.38321776
+get	picture	2	0.10555556	6.76951212
+get	questions	2	0.10000000	3.66841933
+get	rid	2	0.10555556	7.46265930
+get	see	2	0.10000000	4.57537874
+gets	going	6	0.33333333	4.42810704
+gets	tough	6	0.33333333	4.24378348
+gets	tough become	6	0.33333333	4.60045842
+gets	tough become babies	6	0.33333333	4.75460910
+gets tough	going	6	0.33333333	4.42810704
+gets tough	tough	6	0.33333333	4.24378348
+gets tough	tough become	6	0.33333333	4.60045842
+gets tough	tough become babies	6	0.33333333	4.75460910
+getting	use	2	0.10555556	7.10182635
+giant	hop	6	0.33333333	6.00737207
+giant	kangaroos	6	0.33333333	6.29505414
+giant kangaroos	hop	6	0.33333333	6.41283718
+give	mothers	6	0.33333333	4.93693066
+give	off	6	0.33333333	4.60045842
+give	take	6	0.33333333	4.93693066
+give	take between	6	0.33333333	5.44775628
+give	take between mothers	6	0.33333333	5.85322139
+glitch	hallucination	2	0.10000000	4.43875615
+glitch	perceiving	2	0.10000000	5.09108134
+glitch	perceiving something	2	0.10000000	5.13190333
+glitch	real	2	0.10000000	5.05186063
+glitch	seems	2	0.10000000	4.94266133
+glitch	seems real	2	0.10000000	5.05186063
+glitch	something	2	0.10000000	5.01412030
+glitches	learn	6	0.33333333	4.21561260
+glitches	learn science	6	0.33333333	5.31422489
+glitches	science	6	0.33333333	4.32234580
+glitches	scitable	6	0.33333333	3.43957776
+glitches learn	science	6	0.33333333	4.79234943
+glitches learn	scitable	6	0.33333333	3.90958139
+glitches learn science	scitable	6	0.33333333	4.26625633
+gmo	safe	6	0.33333333	5.71969000
+gmo fish	safe	6	0.33333333	6.41283718
+goals	life	2	0.10000000	4.94170394
+goals	make	2	0.10000000	6.84362010
+going	listen	2	0.10555556	1.49641216
+going	tough	6	0.33333333	4.07143209
+going	tough become	6	0.33333333	4.42810704
+going	tough become babies	6	0.33333333	4.58225772
+going gets	tough	6	0.33333333	4.39793416
+going gets	tough become	6	0.33333333	4.75460910
+going gets	tough become babies	6	0.33333333	4.90875978
+going gets tough	tough	6	0.33333333	4.39793416
+going gets tough	tough become	6	0.33333333	4.75460910
+going gets tough	tough become babies	6	0.33333333	4.90875978
+gone	hab	6	0.33333333	3.75608027
+gone	isolate	2	0.10000000	3.60192959
+gone	mating	6	0.33333333	3.93840183
+gone	scientists	2	0.10000000	2.28760873
+gone	simpler	2	0.10000000	4.29507677
+gone	simpler days	2	0.10000000	4.44922745
+gone	wrong	6	0.33333333	4.13077372
+gone	wrong butterfly	6	0.33333333	4.63154901
+gone	wrong butterfly mating	6	0.33333333	4.85469256
+gone wrong	hab	6	0.33333333	4.39793416
+gone wrong	mating	6	0.33333333	4.58025572
+gone wrong butterfly	hab	6	0.33333333	4.90875978
+gone wrong butterfly	mating	6	0.33333333	5.09108134
+gonzaga	maria	2	0.10000000	7.49902695
+gonzaga	maria victoria	2	0.10000000	8.59763924
+gonzaga	victoria	2	0.10000000	7.90449206
+got	horn	6	0.33333333	5.23418218
+got	listen	2	0.11111111	2.19962992
+got	rhino	6	0.33333333	5.63964729
+got	rhino beetle	6	0.33333333	6.33279447
+grew	humans	6	0.33333333	4.08677973
+grew	together	6	0.33333333	6.00737207
+grew together	humans	6	0.33333333	4.49224484
+groovy	helps	6	0.33333333	4.50329467
+groovy	helps sperm	6	0.33333333	4.90875978
+groovy	helps sperm swim	6	0.33333333	5.19644185
+groovy	sperm	6	0.33333333	4.34914399
+groovy	sperm swim	6	0.33333333	4.50329467
+groovy	swim	6	0.33333333	4.09782957
+groovy cervix	helps	6	0.33333333	4.90875978
+groovy cervix	helps sperm	6	0.33333333	5.31422489
+groovy cervix	helps sperm swim	6	0.33333333	5.60190696
+groovy cervix	sperm	6	0.33333333	4.75460910
+groovy cervix	sperm swim	6	0.33333333	4.90875978
+groovy cervix	swim	6	0.33333333	4.50329467
+groovy cervix helps	sperm	6	0.33333333	5.44775628
+groovy cervix helps	sperm swim	6	0.33333333	5.60190696
+groovy cervix helps	swim	6	0.33333333	5.19644185
+ground	listen	2	0.10555556	3.37828491
+ground	news	2	0.10555556	3.78635863
+ground	news report	2	0.10555556	4.74670392
+ground	report	2	0.10555556	4.71875179
+group	honeybees	6	0.33333333	5.02967271
+group	making	6	0.33333333	4.11338198
+group	taxonomic	2	0.10555556	6.82143218
+gut	mice	6	0.33333333	4.34914399
+gut	mice microbiomes	6	0.33333333	4.75460910
+gut	mice microbiomes evolving	6	0.33333333	5.44775628
+gut	microbiomes	6	0.33333333	4.60045842
+gut	microbiomes evolving	6	0.33333333	5.16007421
+gut bacteria	mice	6	0.33333333	4.50329467
+gut bacteria	mice microbiomes	6	0.33333333	4.90875978
+gut bacteria	mice microbiomes evolving	6	0.33333333	5.60190696
+gut bacteria	microbiomes	6	0.33333333	4.75460910
+gut bacteria	microbiomes evolving	6	0.33333333	5.31422489
+hab	mating	6	0.33333333	3.70478698
+hab	wrong	6	0.33333333	3.89715887
+hab	wrong butterfly	6	0.33333333	4.39793416
+hab	wrong butterfly mating	6	0.33333333	4.62107771
+hallucinate	ones	3	0.15000000	4.49499587
+hallucinate	ones seeing	3	0.15000000	4.69566657
+hallucinate	ones seeing things	3	0.15000000	4.81344960
+hallucinate	only	3	0.15000000	3.89901244
+hallucinate	only ones	3	0.15000000	4.59030605
+hallucinate	only ones seeing	3	0.15000000	4.81344960
+hallucinate	seeing	3	0.15000000	3.90272992
+hallucinate	seeing things	3	0.15000000	4.59030605
+hallucinate	things	3	0.15000000	4.32794179
+hallucinate	too	3	0.15000000	4.29708380
+hallucinate too	ones	3	0.15000000	4.59030605
+hallucinate too	ones seeing	3	0.15000000	4.79097675
+hallucinate too	ones seeing things	3	0.15000000	4.90875978
+hallucinate too	only	3	0.15000000	3.99432262
+hallucinate too	only ones	3	0.15000000	4.68561623
+hallucinate too	only ones seeing	3	0.15000000	4.90875978
+hallucinate too	seeing	3	0.15000000	3.99804010
+hallucinate too	seeing things	3	0.15000000	4.68561623
+hallucinate too	things	3	0.15000000	4.42325197
+hallucination	ones	3	0.15000000	4.12030242
+hallucination	ones seeing	3	0.15000000	4.32097312
+hallucination	ones seeing things	3	0.15000000	4.43875615
+hallucination	only	3	0.15000000	3.52431899
+hallucination	only ones	3	0.15000000	4.21561260
+hallucination	only ones seeing	3	0.15000000	4.43875615
+hallucination	perceiving	3	0.15000000	4.39793416
+hallucination	perceiving something	3	0.15000000	4.43875615
+hallucination	seeing	3	0.15000000	3.52803647
+hallucination	seeing things	3	0.15000000	4.21561260
+hallucination	seems	3	0.15000000	4.24951415
+hallucination	seems real	3	0.15000000	4.35871345
+hallucination	something	3	0.15000000	4.32097312
+hallucination	things	3	0.15000000	3.95324834
+hand	right	2	0.11111111	8.89774383
+hand	right hand	2	0.11111111	8.89774383
+heads	treehoppers	6	0.33333333	7.10598436
+heads	wings	6	0.33333333	5.85322139
+health	leading	2	0.10000000	7.86812441
+health	other	2	0.11111111	4.39615796
+health	world	2	0.10000000	4.72901356
+hear	listen	2	0.10555556	4.76457927
+heart	word	2	0.10555556	7.85042483
+heed	wives	2	0.10555556	6.91674236
+heed	wives wives	2	0.10555556	8.02227509
+hell	idea	2	0.10555556	6.94471621
+help	jaws	6	0.33333333	3.62474427
+help	jumping	6	0.33333333	3.44242271
+help	jumping jaws	6	0.33333333	3.73010479
+help	learned	6	0.33333333	4.54103500
+help	monster	6	0.33333333	3.36238001
+help	pit	6	0.33333333	3.36238001
+help	pit monster	6	0.33333333	3.44242271
+help	wolbachia	6	0.33333333	3.98141921
+help	wolbachia learned	6	0.33333333	4.82871707
+help ants	jaws	6	0.33333333	4.24378348
+help ants	jumping	6	0.33333333	4.06146192
+help ants	jumping jaws	6	0.33333333	4.34914399
+help ants	monster	6	0.33333333	3.98141921
+help ants	pit	6	0.33333333	3.98141921
+help ants	pit monster	6	0.33333333	4.06146192
+help ants escape	jaws	6	0.33333333	4.39793416
+help ants escape	jumping	6	0.33333333	4.21561260
+help ants escape	jumping jaws	6	0.33333333	4.50329467
+help ants escape	monster	6	0.33333333	4.13556989
+help ants escape	pit	6	0.33333333	4.13556989
+help ants escape	pit monster	6	0.33333333	4.21561260
+help bedbugs	learned	6	0.33333333	6.00737207
+help bedbugs	wolbachia	6	0.33333333	5.44775628
+help bedbugs	wolbachia learned	6	0.33333333	6.29505414
+helps	sperm	6	0.33333333	4.75460910
+helps	sperm swim	6	0.33333333	4.90875978
+helps	swim	6	0.33333333	4.50329467
+helps sperm	swim	6	0.33333333	4.90875978
+heritable	starvation	6	0.33333333	5.31422489
+heritable	starvation causes	6	0.33333333	6.00737207
+heritable changes	starvation	6	0.33333333	5.60190696
+heritable changes	starvation causes	6	0.33333333	6.29505414
+hiding	plain	6	0.33333333	6.70051925
+hiding	plain sight	6	0.33333333	7.39366643
+hiding	sight	6	0.33333333	6.70051925
+high	science	2	0.10555556	2.66036538
+high	systems	2	0.10555556	5.63974851
+high	teaching	2	0.10555556	4.91993308
+high	throughput	2	0.10555556	6.30622744
+high	tibetans	6	0.33333333	4.51446797
+high	tibetans ancestors	6	0.33333333	4.91993308
+high	tibetans ancestors adapted	6	0.33333333	5.20761516
+high	time	2	0.10555556	5.19022341
+high altitudes	tibetans	6	0.33333333	4.90875978
+high altitudes	tibetans ancestors	6	0.33333333	5.31422489
+high altitudes	tibetans ancestors adapted	6	0.33333333	5.60190696
+him	listen	2	0.10555556	4.76457927
+homologous	structures	3	0.15000000	9.29078642
+honeybees	making	6	0.33333333	3.99246905
+honeybees	making group	6	0.33333333	5.31422489
+hop	kangaroos	6	0.33333333	6.00737207
+horizontal	promotes	6	0.33333333	4.34914399
+horizontal	promotes altruism	6	0.33333333	4.50329467
+horizontal	transfer	6	0.33333333	4.47860206
+horizontal	transfer promotes	6	0.33333333	4.90875978
+horizontal	transfer promotes altruism	6	0.33333333	5.19644185
+horizontal gene	promotes	6	0.33333333	4.75460910
+horizontal gene	promotes altruism	6	0.33333333	4.90875978
+horizontal gene	transfer	6	0.33333333	4.88406717
+horizontal gene	transfer promotes	6	0.33333333	5.31422489
+horizontal gene	transfer promotes altruism	6	0.33333333	5.60190696
+horizontal gene transfer	promotes	6	0.33333333	5.44775628
+horizontal gene transfer	promotes altruism	6	0.33333333	5.60190696
+horn	rhino	6	0.33333333	5.31422489
+horn	rhino beetle	6	0.33333333	6.00737207
+horn	rhino beetle got	6	0.33333333	6.70051925
+house	wasp	6	0.33333333	6.70051925
+human	science	2	0.11111111	3.28827203
+human	selection	2	0.11111111	3.72371499
+humans	island	6	0.33333333	4.08677973
+humans	island biogeography	6	0.33333333	4.49224484
+humans	larger	2	0.11111111	4.49224484
+humans	mosquitoes	6	0.33333333	3.79909766
+humans	mosquitoes bite	6	0.33333333	4.49224484
+humans	much	2	0.10555556	2.09674478
+humans	music	6	0.33333333	3.39363255
+humans	other	4	0.21666667	1.68810776
+humans	some	2	0.11111111	1.57582637
+humans	songs	6	0.33333333	3.57595411
+humans	species	2	0.11111111	1.75463583
+humans	start	6	0.33333333	3.79909766
+humans	start consuming	6	0.33333333	4.49224484
+humans	start consuming alcohol	6	0.33333333	5.18539202
+humans	together	6	0.33333333	3.79909766
+humans	use	2	0.11111111	2.69632736
+humans	why	6	0.33333333	2.11811458
+humans evolved	music	6	0.33333333	5.31422489
+humans evolved	songs	6	0.33333333	5.49654645
+humans grew	together	6	0.33333333	6.41283718
+humor	sense	2	0.10555556	9.64218430
+hunt	spiders	6	0.33333333	6.00737207
+hunt	tools	6	0.33333333	6.00737207
+hunt fish	spiders	6	0.33333333	7.39366643
+huxleyi	pan	6	0.33333333	5.71969000
+huxleyi	pan genome	6	0.33333333	6.00737207
+hypothesis	rna	2	0.10000000	9.69625153
+ice	life	6	0.33333333	4.94170394
+idea	wrong	3	0.15555556	5.17097525
+identity	information	2	0.10555556	4.45215571
+identity	information about	2	0.10555556	5.29837888
+identity	more	2	0.10555556	3.06990176
+identity	more information	2	0.10555556	5.45252956
+identity	more information about	2	0.10555556	5.63485112
+identity	problem	2	0.10555556	4.50175265
+identity	similar problem	2	0.10555556	4.94170394
+image	listen	3	0.15555556	2.55944952
+image	news	3	0.15000000	2.93115559
+image	news report	3	0.15000000	3.89150088
+image	report	3	0.15000000	3.86354875
+image	thumbnail	3	0.15000000	5.37531258
+image	under	2	0.11111111	5.66299465
+image	wikimedia	2	0.11111111	5.17748684
+important	mates	6	0.33333333	4.62107771
+important	mates wisely	6	0.33333333	4.80339927
+important	more	6	0.33333333	3.38835549
+important	wisely	6	0.33333333	4.46692703
+improve	increase	2	0.10000000	3.97230338
+improve	increase fecundity	2	0.10000000	4.11275522
+improve	mitochondrial	2	0.10000000	4.04376234
+improve	mitochondrial dna	2	0.10000000	4.04376234
+improve	modifying	2	0.10000000	4.26690590
+improve	modifying plant	2	0.10000000	4.26690590
+improve	modifying plant mitochondrial	2	0.10000000	4.26690590
+improve	plant	2	0.10000000	2.99839457
+improve	plant mitochondrial	2	0.10000000	4.18686319
+improve	plant mitochondrial dna	2	0.10000000	4.18686319
+improve	survival	2	0.10000000	4.26690590
+improve	thereby	2	0.10000000	3.86144079
+improve	thereby increase	2	0.10000000	3.97922382
+improve	thereby increase fecundity	2	0.10000000	4.04376234
+improve genetic	increase	2	0.10000000	4.08352902
+improve genetic	increase fecundity	2	0.10000000	4.22398085
+improve genetic	mitochondrial	2	0.10000000	4.15498798
+improve genetic	mitochondrial dna	2	0.10000000	4.15498798
+improve genetic	modifying	2	0.10000000	4.37813153
+improve genetic	modifying plant	2	0.10000000	4.37813153
+improve genetic	modifying plant mitochondrial	2	0.10000000	4.37813153
+improve genetic	plant	2	0.10000000	3.10962021
+improve genetic	plant mitochondrial	2	0.10000000	4.29808882
+improve genetic	plant mitochondrial dna	2	0.10000000	4.29808882
+improve genetic	survival	2	0.10000000	4.37813153
+improve genetic	thereby	2	0.10000000	3.97266642
+improve genetic	thereby increase	2	0.10000000	4.09044946
+improve genetic	thereby increase fecundity	2	0.10000000	4.15498798
+improve genetic diversity	increase	2	0.10000000	4.14415364
+improve genetic diversity	increase fecundity	2	0.10000000	4.28460547
+improve genetic diversity	mitochondrial	2	0.10000000	4.21561260
+improve genetic diversity	mitochondrial dna	2	0.10000000	4.21561260
+improve genetic diversity	modifying	2	0.10000000	4.43875615
+improve genetic diversity	modifying plant	2	0.10000000	4.43875615
+improve genetic diversity	modifying plant mitochondrial	2	0.10000000	4.43875615
+improve genetic diversity	plant	2	0.10000000	3.17024483
+improve genetic diversity	plant mitochondrial	2	0.10000000	4.35871345
+improve genetic diversity	plant mitochondrial dna	2	0.10000000	4.35871345
+improve genetic diversity	survival	2	0.10000000	4.43875615
+improve genetic diversity	thereby	2	0.10000000	4.03329105
+improve genetic diversity	thereby increase	2	0.10000000	4.15107408
+improve genetic diversity	thereby increase fecundity	2	0.10000000	4.21561260
+inbred	parasites	6	0.33333333	4.60045842
+inbred	resistance	6	0.33333333	4.93693066
+inbred	resistance evolves	6	0.33333333	5.16007421
+inbred parasites	resistance	6	0.33333333	5.09108134
+inbred parasites	resistance evolves	6	0.33333333	5.31422489
+increase	mitochondrial	2	0.10000000	4.20869216
+increase	mitochondrial dna	2	0.10000000	4.20869216
+increase	modifying plant mitochondrial	2	0.10000000	4.43183571
+increase	next	2	0.11111111	6.24891299
+increase	plant mitochondrial	2	0.10000000	4.35179300
+increase	plant mitochondrial dna	2	0.10000000	4.35179300
+increase	survival	2	0.10000000	4.43183571
+increase	thereby	2	0.10000000	4.02637060
+increase fecundity	mitochondrial	2	0.10000000	4.34914399
+increase fecundity	mitochondrial dna	2	0.10000000	4.34914399
+increase fecundity	modifying plant mitochondrial	2	0.10000000	4.57228755
+increase fecundity	plant mitochondrial	2	0.10000000	4.49224484
+increase fecundity	plant mitochondrial dna	2	0.10000000	4.49224484
+increase fecundity	survival	2	0.10000000	4.57228755
+increase fecundity	thereby	2	0.10000000	4.16682244
+incredibly	life	6	0.33333333	4.02541321
+incredibly	part	6	0.33333333	4.16484028
+incredibly	tree	6	0.33333333	5.27340290
+incredibly complete	life	6	0.33333333	4.53623883
+incredibly complete	part	6	0.33333333	4.67566590
+incredibly complete	tree	6	0.33333333	5.78422852
+incredibly complete tree	life	6	0.33333333	4.94170394
+incredibly complete tree	part	6	0.33333333	5.08113101
+independent	law	3	0.15000000	7.05719420
+independent assortment	law	3	0.15000000	7.75034138
+infertile	into	2	0.10000000	4.50329467
+infertile	into fertile	2	0.10000000	4.68561623
+infertile	into fertile again	2	0.10000000	4.79097675
+infertile	plant	2	0.10000000	3.23478335
+infertile	plant into	2	0.10000000	4.79097675
+infertile	plant into fertile	2	0.10000000	5.04229118
+infertile crop	into	2	0.10000000	4.72643823
+infertile crop	into fertile	2	0.10000000	4.90875978
+infertile crop	into fertile again	2	0.10000000	5.01412030
+infertile crop	plant	2	0.10000000	3.45792690
+infertile crop	plant into	2	0.10000000	5.01412030
+infertile crop	plant into fertile	2	0.10000000	5.26543473
+infertile crop plant	into	2	0.10000000	5.01412030
+infertile crop plant	into fertile	2	0.10000000	5.19644185
+infertile crop plant	into fertile again	2	0.10000000	5.30180237
+influence	metabolism	6	0.33333333	4.93693066
+influence	percepti	6	0.33333333	4.93693066
+influence	size	6	0.33333333	5.20886437
+information	more	4	0.21111111	3.36881090
+information	problem	2	0.10555556	4.10751461
+information	sciences	2	0.10555556	5.25119518
+information	similar	2	0.10555556	3.90838593
+information	similar problem	2	0.10555556	4.54746589
+information	site	2	0.10000000	5.55076800
+information	size	2	0.11111111	4.07746226
+information about	more	2	0.10555556	3.52188688
+information about	problem	2	0.10555556	4.95373778
+information about	similar	2	0.10555556	4.75460910
+information about	similar problem	2	0.10555556	5.39368906
+insects	stick	6	0.33333333	6.00737207
+insights	keep	3	0.15000000	4.32406431
+insights	latest	4	0.20000000	4.56045309
+insights	latest trends	3	0.15000000	4.37813153
+insights	new	3	0.15000000	3.51769288
+insights	news	4	0.20000000	2.33943965
+insights	over	3	0.15000000	2.89484490
+insights	questions	3	0.15000000	2.78111614
+insights	questions search	3	0.15000000	3.17415873
+insights	questions search over	3	0.15000000	3.17415873
+insights	search	3	0.15000000	3.12536856
+insights	search over	3	0.15000000	3.12536856
+insights	terms	3	0.15000000	2.52550540
+insights	terms news	3	0.15000000	3.27951924
+insights	trends	4	0.20000000	3.36653062
+insights discoveries	news	3	0.15000000	2.46460279
+insights discoveries	over	3	0.15000000	3.30769012
+insights discoveries	questions	3	0.15000000	3.19396135
+insights discoveries	questions search	3	0.15000000	3.58700394
+insights discoveries	questions search over	3	0.15000000	3.58700394
+insights discoveries	search	3	0.15000000	3.53821378
+insights discoveries	search over	3	0.15000000	3.53821378
+insights discoveries	terms	3	0.15000000	2.93835061
+insights discoveries	terms news	3	0.15000000	3.69236446
+insights discoveries	trends	3	0.15000000	3.49169376
+interactions	social	2	0.10555556	9.64218430
+interesting	one	2	0.11111111	5.79427886
+interesting	proven	2	0.11111111	8.49227872
+interface	seeing	6	0.33333333	5.20201290
+interface	visual	6	0.33333333	6.29505414
+internet	part	2	0.10555556	3.82836804
+internet	site	2	0.10555556	6.45105839
+internet	united	2	0.10555556	4.46069648
+internet	united states	2	0.10555556	4.98822395
+internet	web	2	0.10555556	6.43602051
+internet	web site	2	0.10555556	7.69627415
+into	plant	2	0.10000000	3.45792690
+into fertile	plant	2	0.10000000	3.64024846
+into fertile again	plant	2	0.10000000	3.74560897
+introduction	selection	6	0.33333333	5.33315290
+introduction	sexual	6	0.33333333	6.30062519
+introduction	sexual selection	6	0.33333333	6.88284081
+isn	just	2	0.11111111	7.67396840
+isolate	scientists	2	0.10000000	3.10381600
+isolate	simpler	2	0.10000000	5.11128405
+isolate	simpler days	2	0.10000000	5.26543473
+isolate	solely	2	0.10000000	4.57228755
+isolate	work	2	0.10000000	4.97775265
+isolate	work engaging	2	0.10000000	5.26543473
+isolate	work engaging exclusively	2	0.10000000	5.44775628
+jan25	news	2	0.10000000	5.17265299
+jaws	jumping	6	0.33333333	3.70478698
+jaws	monster	6	0.33333333	3.62474427
+jaws	pit	6	0.33333333	3.62474427
+jaws	pit monster	6	0.33333333	3.70478698
+jaws help	jumping	6	0.33333333	4.06146192
+jaws help	monster	6	0.33333333	3.98141921
+jaws help	pit	6	0.33333333	3.98141921
+jaws help	pit monster	6	0.33333333	4.06146192
+jaws help ants	jumping	6	0.33333333	4.39793416
+jaws help ants	monster	6	0.33333333	4.31789145
+jaws help ants	pit	6	0.33333333	4.31789145
+jaws help ants	pit monster	6	0.33333333	4.39793416
+jewelry	oldest	6	0.33333333	7.10598436
+jumping	monster	6	0.33333333	3.44242271
+jumping	pit	6	0.33333333	3.44242271
+jumping	pit monster	6	0.33333333	3.52246542
+jumping jaws	monster	6	0.33333333	3.73010479
+jumping jaws	pit	6	0.33333333	3.73010479
+jumping jaws	pit monster	6	0.33333333	3.81014749
+jumping jaws help	monster	6	0.33333333	4.13556989
+jumping jaws help	pit	6	0.33333333	4.13556989
+jumping jaws help	pit monster	6	0.33333333	4.21561260
+jurassic	world	6	0.33333333	5.17084631
+jurassic world	world	6	0.33333333	5.17084631
+just	one	2	0.11111111	4.97596853
+just	read	2	0.10555556	5.72805825
+just	whole	2	0.10555556	5.95496828
+just	whole word	2	0.10555556	6.57535611
+just	word	2	0.10555556	5.88220893
+just read	whole	2	0.10555556	6.82457190
+just read	whole word	2	0.10555556	7.44495973
+just read	word	2	0.10555556	6.75181255
+justly	listen	2	0.10555556	2.97281981
+justly	news	2	0.10555556	3.38089352
+justly	part	2	0.10555556	3.98251872
+justly	world	2	0.10555556	4.07223402
+justly	world war	2	0.10555556	6.60520907
+keep	latest	3	0.15000000	5.54783974
+keep	latest trends	3	0.15000000	5.65320026
+keep	new	4	0.20000000	5.08044368
+keep	new insights	3	0.15000000	5.65320026
+keep	trends	3	0.15000000	4.35391727
+killifish	laws	6	0.33333333	4.53464520
+killifish	mangrove	6	0.33333333	5.27340290
+killifish	style	6	0.33333333	4.93693066
+killifish style	laws	6	0.33333333	4.75778876
+killifish style	mangrove	6	0.33333333	5.49654645
+kin	origins	6	0.33333333	5.31422489
+kin	telling	6	0.33333333	5.71969000
+kin discrimination	origins	6	0.33333333	6.00737207
+kin discrimination	telling	6	0.33333333	6.41283718
+kin discrimination telling	origins	6	0.33333333	6.70051925
+know	perception	2	0.10555556	7.02979522
+know	prehistoric	6	0.33333333	5.93118293
+know	prehistoric animals	6	0.33333333	6.33664804
+lager	make	6	0.33333333	6.84362010
+lager	yeasts	6	0.33333333	6.70051925
+land	like	6	0.33333333	3.72329045
+land	look	6	0.33333333	4.94553903
+land	look like	6	0.33333333	5.31422489
+land	skulls	6	0.33333333	4.75460910
+land look	like	6	0.33333333	4.12875556
+land look	skulls	6	0.33333333	5.16007421
+land look like	skulls	6	0.33333333	5.44775628
+large	size	2	0.11111111	6.81830229
+larger	signals	2	0.11111111	6.12515511
+last	name	6	0.33333333	7.79913154
+lately	speaking	3	0.15000000	4.16682244
+lately	yourself	3	0.15000000	3.86144079
+lately crispr	speaking	3	0.15000000	4.34914399
+lately crispr	yourself	3	0.15000000	4.04376234
+lately crispr company	speaking	3	0.15000000	4.45450451
+lately crispr company	yourself	3	0.15000000	4.14912286
+latest	new	3	0.15000000	4.74146831
+latest	new insights	3	0.15000000	5.60190696
+latest	trends	4	0.20000000	4.59030605
+latest trends	new	3	0.15000000	4.84682882
+latest trends	new insights	3	0.15000000	5.70726748
+laughter	listen	2	0.10555556	4.76457927
+law	segregation	3	0.15000000	7.75034138
+laws	listen	3	0.15555556	1.65424362
+laws	mangrove	6	0.33333333	4.53464520
+laws	mangrove killifish	6	0.33333333	5.04547083
+laws	mangrove killifish style	6	0.33333333	5.45093594
+laws	style	6	0.33333333	4.19817297
+leader	nations	2	0.10555556	5.83552181
+leader	news	2	0.10555556	2.97542842
+leader	news stories	2	0.10555556	4.33027551
+leader	president	2	0.10555556	5.24773515
+leader	stories	2	0.10555556	4.26690590
+leader	united	2	0.10555556	4.20938205
+leader	united nations	2	0.10555556	6.05866537
+leading	world	2	0.10000000	5.17084631
+leaf	shape	6	0.33333333	5.44775628
+learn	more	2	0.10555556	1.71520177
+learn	online	3	0.15000000	2.31226207
+learn	online biology	3	0.15000000	3.40468239
+learn	online biology articles	3	0.15000000	3.69236446
+learn	science	7	0.38888889	3.54778323
+learn	scitable	7	0.38888889	2.66501519
+learn	tutorials	3	0.15000000	2.55738453
+learn	tutorials dictionary	3	0.15000000	3.18153883
+learn	tutorials dictionary online	3	0.15000000	3.25053171
+learn biology	online	3	0.15000000	3.07440212
+learn biology	online biology	3	0.15000000	4.16682244
+learn biology	online biology articles	3	0.15000000	4.45450451
+learn biology	tutorials	3	0.15000000	3.31952458
+learn biology	tutorials dictionary	3	0.15000000	3.94367889
+learn biology	tutorials dictionary online	3	0.15000000	4.01267176
+learn biology online	online	3	0.15000000	3.22855280
+learn biology online	tutorials	3	0.15000000	3.47367526
+learn biology online	tutorials dictionary	3	0.15000000	4.09782957
+learn biology online	tutorials dictionary online	3	0.15000000	4.16682244
+learn science	scitable	7	0.38888889	3.76362748
+learncast	list	7	0.38888889	3.55900455
+learncast	page	7	0.38888889	2.65173397
+learncast	page via	7	0.38888889	3.71315523
+learncast	page via scitable	7	0.38888889	4.11862034
+learncast	posted	7	0.38888889	2.93996534
+learncast	reading	7	0.38888889	3.55900455
+learncast	reading list	7	0.38888889	3.71315523
+learncast	scitable	7	0.38888889	2.28034085
+learncast	session	7	0.38888889	4.40630241
+learncast	settings	7	0.38888889	4.40630241
+learncast	via	7	0.38888889	3.32369046
+learncast	via scitable	7	0.38888889	3.71315523
+learncast	want	7	0.38888889	3.66891053
+learncasting	list	7	0.38888889	4.78277998
+learncasting	reading	7	0.38888889	4.78277998
+learncasting	reading list	7	0.38888889	4.93693066
+learncasting	scitable	7	0.38888889	3.50411628
+learned	wolbachia	6	0.33333333	5.16007421
+learning	lice	6	0.33333333	8.00165580
+learning	online	2	0.10555556	4.07293095
+level	trophic	3	0.15000000	9.29078642
+license	under	2	0.11111111	7.10598436
+life	make	2	0.10000000	3.47536687
+life	million	2	0.10000000	2.41375554
+life	million years	2	0.10000000	2.54380867
+life	million years ago	2	0.10000000	2.59032868
+life	multicellular	2	0.10000000	2.92680092
+life	new	2	0.10555556	2.63125511
+life	part	6	0.33333333	2.91685059
+life	purportedly	2	0.10000000	2.92680092
+life	purportedly started	2	0.10000000	2.86226240
+life	purportedly started around	2	0.10000000	2.80163777
+life	scientific	2	0.10000000	4.20773476
+life	started	2	0.10000000	2.69041214
+life	started around	2	0.10000000	2.63911885
+life	tree	6	0.33333333	4.02541321
+life	water	6	0.33333333	4.34470062
+life	years	2	0.10000000	2.38965799
+life	years ago	2	0.10000000	2.54380867
+life purportedly	million	2	0.10000000	3.91020659
+life purportedly	million years	2	0.10000000	4.04025971
+life purportedly	million years ago	2	0.10000000	4.08677973
+life purportedly	multicellular	2	0.10000000	4.42325197
+life purportedly	single	2	0.10000000	4.03773764
+life purportedly	single celled	2	0.10000000	4.24093041
+life purportedly	single celled certain	2	0.10000000	4.35871345
+life purportedly	started	2	0.10000000	4.18686319
+life purportedly	started around	2	0.10000000	4.13556989
+life purportedly	years	2	0.10000000	3.88610903
+life purportedly	years ago	2	0.10000000	4.04025971
+life purportedly started	million	2	0.10000000	3.83609861
+life purportedly started	million years	2	0.10000000	3.96615174
+life purportedly started	million years ago	2	0.10000000	4.01267176
+life purportedly started	multicellular	2	0.10000000	4.34914399
+life purportedly started	single	2	0.10000000	3.96362967
+life purportedly started	single celled	2	0.10000000	4.16682244
+life purportedly started	single celled certain	2	0.10000000	4.28460547
+life purportedly started	years	2	0.10000000	3.81200106
+life purportedly started	years ago	2	0.10000000	3.96615174
+like	look	6	0.33333333	3.76006970
+like	mushroom	6	0.33333333	3.31782534
+like	poss	6	0.33333333	3.03014327
+like	scientists	6	0.33333333	2.76564453
+like	scientists discover	6	0.33333333	3.31782534
+like	scientists discover mushroom	6	0.33333333	3.72329045
+like	see	2	0.10555556	2.68183657
+like	skulls	6	0.33333333	3.56913977
+like	some	2	0.10555556	1.85419098
+like	wings	6	0.33333333	3.56913977
+like animals	mushroom	6	0.33333333	4.34914399
+like animals	poss	6	0.33333333	4.06146192
+like animals	scientists	6	0.33333333	3.79696319
+like animals	scientists discover	6	0.33333333	4.34914399
+like animals	scientists discover mushroom	6	0.33333333	4.75460910
+like animals poss	mushroom	6	0.33333333	4.50329467
+like animals poss	scientists	6	0.33333333	3.95111386
+like animals poss	scientists discover	6	0.33333333	4.50329467
+like animals poss	scientists discover mushroom	6	0.33333333	4.90875978
+likely	more	2	0.11111111	4.77464985
+likely	selection	2	0.11111111	5.73861801
+link	listen	2	0.10555556	4.76457927
+link listen	listen	2	0.10555556	4.76457927
+linking	listen	3	0.15000000	4.25375365
+linkings	listen	2	0.10555556	4.76457927
+list	reading	7	0.38888889	4.44630774
+list	scitable	7	0.38888889	3.16764405
+list	want	7	0.38888889	4.55621372
+listen	listen listen	3	0.15555556	3.93790070
+listen	listen only	2	0.10555556	4.76457927
+listen	listen only listen	2	0.10555556	4.76457927
+listen	look	3	0.15555556	2.24745901
+listen	matter	3	0.16111111	4.76457927
+listen	message	3	0.15555556	4.24663618
+listen	news	5	0.26111111	1.20075659
+listen	news news	3	0.15555556	3.67794318
+listen	news page	4	0.21111111	2.42835582
+listen	news report	5	0.26111111	2.16110188
+listen	news stories	5	0.26111111	2.55560368
+listen	note	4	0.20555556	3.43385476
+listen	note arrive	3	0.15555556	4.24663618
+listen	note arrive listen	2	0.10000000	4.76457927
+listen	note note	2	0.10555556	3.66596699
+listen	note note arrive	2	0.10555556	4.76457927
+listen	only	3	0.15555556	1.80706821
+listen	only listen	2	0.10555556	4.76457927
+listen	other	2	0.10555556	0.54817235
+listen	out	3	0.16111111	3.10799458
+listen	page	4	0.21111111	1.30048946
+listen	part	4	0.21111111	1.58982034
+listen	past	4	0.21111111	2.89277710
+listen	past listen	2	0.10555556	2.36668400
+listen	phone	3	0.15000000	3.43544333
+listen	pix	2	0.10555556	4.07143209
+listen	pixbu	2	0.10555556	3.66596699
+listen	pixbu listen	2	0.10555556	4.76457927
+listen	pixbuf	2	0.10000000	4.76457927
+listen	pixel	2	0.11111111	4.76457927
+listen	plg	2	0.10555556	3.12405078
+listen	plk	2	0.10000000	4.76457927
+listen	pls	3	0.16111111	3.56752691
+listen	pls3	2	0.11111111	4.76457927
+listen	plz	4	0.21111111	3.31456910
+listen	plz bar	2	0.10555556	4.07143209
+listen	president	2	0.10555556	2.56735470
+listen	previous	2	0.10555556	3.37828491
+listen	program	3	0.15555556	4.76457927
+listen	question	4	0.21111111	4.34172242
+listen	questions	3	0.15555556	1.41217206
+listen	radio	4	0.21111111	3.02226808
+listen	radio listen	4	0.21111111	2.89683390
+listen	report	5	0.26111111	2.13314975
+listen	see	3	0.15555556	2.31913146
+listen	share	2	0.10555556	4.76457927
+listen	states	4	0.21111111	2.78539434
+listen	states listen	2	0.10555556	2.81866913
+listen	stories	5	0.26111111	2.49223407
+listen	thhh	2	0.10000000	4.76457927
+listen	thumbnail	2	0.10000000	2.68513773
+listen	thumbnail image	2	0.10000000	2.89277710
+listen	too	2	0.10555556	1.81737404
+listen	too listen	2	0.10555556	4.07143209
+listen	treasure	2	0.10555556	4.76457927
+listen	united	5	0.26111111	2.43471022
+listen	united states	4	0.21111111	2.74967625
+listen	united states listen	2	0.10555556	2.81866913
+listen	unjustly	3	0.15555556	3.90712904
+listen	unjustly note	2	0.10555556	4.76457927
+listen	war	2	0.10555556	2.48866243
+listen	wives	2	0.10555556	2.73228451
+listen	words	2	0.10000000	2.89277710
+listen	world	3	0.16111111	1.40924531
+listen	world war	2	0.10555556	3.51936351
+living	non	2	0.10000000	9.69625153
+long	male	2	0.11111111	7.79913154
+longer	page	5	0.27777778	4.26117188
+longer	updated	5	0.27777778	6.35221256
+longer updated	page	5	0.27777778	4.79180013
+look	phone	2	0.10555556	5.05676467
+look	skulls	6	0.33333333	4.79138835
+look like	skulls	6	0.33333333	5.16007421
+lost	one	2	0.10555556	4.90285619
+love	part	2	0.11111111	5.77427819
+made	viruses	6	0.33333333	7.10598436
+made	walking	6	0.33333333	6.00737207
+magic	melatonin	6	0.33333333	6.70051925
+magic	pill	6	0.33333333	7.10598436
+magic pill	melatonin	6	0.33333333	7.39366643
+make	yeasts	6	0.33333333	6.43815499
+make lager	yeasts	6	0.33333333	7.39366643
+makes	zombies	6	0.33333333	5.09108134
+makes ant	zombies	6	0.33333333	6.00737207
+making	manipulating	6	0.33333333	3.83831837
+making	manipulating slave	6	0.33333333	4.39793416
+making	mind	6	0.33333333	3.58700394
+making	mind manipulating	6	0.33333333	3.99246905
+making	mind manipulating slave	6	0.33333333	4.68561623
+making	sex	6	0.33333333	3.63634982
+making	sex chromosomes	6	0.33333333	5.78422852
+making	slave	6	0.33333333	3.99246905
+making ants	manipulating	6	0.33333333	4.75460910
+making ants	manipulating slave	6	0.33333333	5.31422489
+making ants	mind	6	0.33333333	4.50329467
+making ants	mind manipulating	6	0.33333333	4.90875978
+making ants	mind manipulating slave	6	0.33333333	5.60190696
+making ants	slave	6	0.33333333	4.90875978
+male	males	2	0.11111111	6.31752700
+male	more	2	0.11111111	4.36918475
+males	mate	2	0.10555556	6.01677285
+males	more	2	0.10555556	3.24175202
+males	penis	2	0.11111111	7.41613929
+males	selection	2	0.10555556	4.20572017
+mammals	need	6	0.33333333	4.24378348
+mammals	reproduction	6	0.33333333	5.49654645
+mammals	speed	6	0.33333333	4.58025572
+mammals	speed constrains	6	0.33333333	5.09108134
+mammals	speed constrains evolution	6	0.33333333	5.49654645
+mammals	suicidal	6	0.33333333	4.80339927
+mammals	suicidal reproduction	6	0.33333333	6.18969363
+mangrove	style	6	0.33333333	4.93693066
+mangrove killifish	style	6	0.33333333	5.44775628
+manipulating	mind	6	0.33333333	4.34914399
+manipulating	slave	6	0.33333333	4.75460910
+manipulating	slave making	6	0.33333333	5.16007421
+manipulating	slave making ants	6	0.33333333	5.44775628
+manipulating slave	mind	6	0.33333333	4.90875978
+manipulating slave making	mind	6	0.33333333	5.60190696
+many	species	2	0.11111111	5.51828094
+many	world	2	0.10000000	5.11677909
+maria	victoria	2	0.10000000	7.90449206
+maria	victoria gonzaga	2	0.10000000	8.59763924
+master	mimic	6	0.33333333	5.71969000
+master	mimic octopus	6	0.33333333	6.41283718
+master	octopus	6	0.33333333	6.00737207
+mate	more	2	0.10555556	4.06843059
+mate	process	2	0.11111111	8.24281786
+mate	selection	2	0.10555556	5.03239875
+mates	more	6	0.33333333	3.67603756
+mates	more important	6	0.33333333	4.75460910
+mates	wisely	6	0.33333333	4.75460910
+mates wisely	more	6	0.33333333	3.85835912
+mates wisely	more important	6	0.33333333	4.93693066
+mating	wrong	6	0.33333333	4.07948043
+mating	wrong butterfly	6	0.33333333	4.58025572
+matters	shape	6	0.33333333	5.16007421
+medicine	research	2	0.10000000	7.04928902
+melatonin	pill	6	0.33333333	6.70051925
+message	page	2	0.10555556	4.57923869
+metabolism	percepti	6	0.33333333	4.60045842
+metabolism	size	6	0.33333333	4.87239214
+metabolism	size influence	6	0.33333333	5.44775628
+mexico	university	2	0.10555556	8.03274639
+mice	microbiomes	6	0.33333333	4.34914399
+mice	microbiomes evolving	6	0.33333333	4.90875978
+mice	microbiomes evolving gut	6	0.33333333	5.60190696
+microarthropods	moss	6	0.33333333	8.49227872
+million	multicellular	2	0.10000000	3.76710574
+million	multicellular life	2	0.10000000	3.99024929
+million	multicellular life purportedly	2	0.10000000	3.99024929
+million	organisms	2	0.10000000	3.90594219
+million	over	2	0.10555556	2.84871196
+million	purportedly	2	0.10000000	3.76710574
+million	purportedly started	2	0.10000000	3.70256722
+million	purportedly started around	2	0.10000000	3.64194260
+million	single	2	0.10000000	3.38159142
+million	single celled	2	0.10000000	3.58478419
+million	single celled certain	2	0.10000000	3.70256722
+million	started	2	0.10000000	3.53071696
+million	started around	2	0.10000000	3.47942367
+million	years	2	0.10000000	3.22996281
+million	years ago	2	0.10000000	3.38411349
+million years	multicellular	2	0.10000000	3.89715887
+million years	multicellular life	2	0.10000000	4.12030242
+million years	multicellular life purportedly	2	0.10000000	4.12030242
+million years	organisms	2	0.10000000	4.03599532
+million years	purportedly	2	0.10000000	3.89715887
+million years	purportedly started	2	0.10000000	3.83262035
+million years	purportedly started around	2	0.10000000	3.77199573
+million years	single	2	0.10000000	3.51164455
+million years	single celled	2	0.10000000	3.71483731
+million years	single celled certain	2	0.10000000	3.83262035
+million years	started	2	0.10000000	3.66077009
+million years	started around	2	0.10000000	3.60947680
+million years ago	multicellular	2	0.10000000	3.94367889
+million years ago	multicellular life	2	0.10000000	4.16682244
+million years ago	multicellular life purportedly	2	0.10000000	4.16682244
+million years ago	organisms	2	0.10000000	4.08251533
+million years ago	purportedly	2	0.10000000	3.94367889
+million years ago	purportedly started	2	0.10000000	3.87914037
+million years ago	purportedly started around	2	0.10000000	3.81851574
+million years ago	single	2	0.10000000	3.55816456
+million years ago	single celled	2	0.10000000	3.76135733
+million years ago	single celled certain	2	0.10000000	3.87914037
+million years ago	started	2	0.10000000	3.70729011
+million years ago	started around	2	0.10000000	3.65599681
+mimic	octopus	6	0.33333333	6.00737207
+mimic	octopus master	6	0.33333333	6.41283718
+mind	slave	6	0.33333333	4.50329467
+mind	slave making	6	0.33333333	4.90875978
+mind	slave making ants	6	0.33333333	5.19644185
+mind manipulating	slave	6	0.33333333	4.90875978
+mind manipulating	slave making	6	0.33333333	5.31422489
+mind manipulating	slave making ants	6	0.33333333	5.60190696
+minds	news	2	0.10000000	4.07404070
+minds	news page	2	0.10000000	5.51420138
+minds	page	2	0.10000000	4.38633502
+mitochondrial	modifying	2	0.10000000	4.50329467
+mitochondrial	modifying plant	2	0.10000000	4.50329467
+mitochondrial	plant	2	0.10000000	3.23478335
+mitochondrial	thereby	2	0.10000000	4.09782957
+mitochondrial	thereby increase	2	0.10000000	4.21561260
+mitochondrial	thereby increase fecundity	2	0.10000000	4.28015112
+mitochondrial dna	modifying	2	0.10000000	4.50329467
+mitochondrial dna	modifying plant	2	0.10000000	4.50329467
+mitochondrial dna	plant	2	0.10000000	3.23478335
+mitochondrial dna	thereby	2	0.10000000	4.09782957
+mitochondrial dna	thereby increase	2	0.10000000	4.21561260
+mitochondrial dna	thereby increase fecundity	2	0.10000000	4.28015112
+model	mosaic	3	0.15000000	7.49902695
+modifying	plant	2	0.10000000	3.45792690
+modifying	plant mitochondrial	2	0.10000000	4.64639552
+modifying	plant mitochondrial dna	2	0.10000000	4.64639552
+modifying plant	thereby	2	0.10000000	4.32097312
+modifying plant	thereby increase	2	0.10000000	4.43875615
+modifying plant	thereby increase fecundity	2	0.10000000	4.50329467
+modifying plant mitochondrial	thereby	2	0.10000000	4.32097312
+modifying plant mitochondrial	thereby increase	2	0.10000000	4.43875615
+modifying plant mitochondrial	thereby increase fecundity	2	0.10000000	4.50329467
+monster	pit	6	0.33333333	3.36238001
+more	much	2	0.10555556	2.37914979
+more	other	2	0.10555556	1.25139011
+more	others	2	0.11111111	4.77464985
+more	physical	2	0.11111111	5.46779703
+more	problem	2	0.10555556	2.72526066
+more	read	2	0.10555556	3.52188688
+more	result	3	0.16111111	5.46779703
+more	science	2	0.10555556	1.82193497
+more	selection	2	0.10555556	2.25737792
+more	sensitive	2	0.11111111	5.46779703
+more	similar	4	0.21666667	3.24525465
+more	similar problem	2	0.10555556	3.16521194
+more	species	2	0.10555556	1.98574756
+more	thus	2	0.11111111	5.46779703
+more	wisely	6	0.33333333	3.52188688
+more important	wisely	6	0.33333333	4.60045842
+more information	problem	2	0.10555556	5.10788846
+more information	similar	2	0.10555556	4.90875978
+more information	similar problem	2	0.10555556	5.54783974
+more information about	problem	2	0.10555556	5.29021001
+more information about	similar	2	0.10555556	5.09108134
+more information about	similar problem	2	0.10555556	5.73016130
+mosquitoes	why	6	0.33333333	4.03870692
+mosquitoes bite	why	6	0.33333333	4.73185410
+mosquitoes bite humans	why	6	0.33333333	5.42500128
+most	online	3	0.15000000	3.07440212
+most	since	3	0.15000000	3.92411836
+most	terms	4	0.20000000	3.29502556
+most	topics	3	0.15000000	4.22071821
+most	topics since	3	0.15000000	4.25383381
+most	world	3	0.15000000	3.22493616
+most comprehensive	online	3	0.15000000	3.28571121
+most comprehensive	since	3	0.15000000	4.13542745
+most comprehensive	terms	4	0.20000000	3.50633465
+most comprehensive	topics	3	0.15000000	4.43202730
+most comprehensive	topics since	3	0.15000000	4.46514291
+most comprehensive	world	3	0.15000000	3.43624525
+most comprehensive database	online	3	0.15000000	3.41087436
+most comprehensive database	since	3	0.15000000	4.26059060
+most comprehensive database	terms	4	0.20000000	3.63149779
+most comprehensive database	topics	3	0.15000000	4.55719044
+most comprehensive database	topics since	3	0.15000000	4.59030605
+most comprehensive database	world	3	0.15000000	3.56140840
+mothers	off	6	0.33333333	4.93693066
+mothers	take	6	0.33333333	5.27340290
+mothers	take between	6	0.33333333	5.78422852
+mouse	plan	6	0.33333333	4.60045842
+mouse	snakes	6	0.33333333	4.46692703
+mouse	snakes teach	6	0.33333333	4.60045842
+mouse	teach	6	0.33333333	3.90731124
+mouse body	plan	6	0.33333333	4.93693066
+mouse body	snakes	6	0.33333333	4.80339927
+mouse body	snakes teach	6	0.33333333	4.93693066
+mouse body	teach	6	0.33333333	4.24378348
+mouse body plan	snakes	6	0.33333333	5.02654282
+mouse body plan	snakes teach	6	0.33333333	5.16007421
+mouse body plan	teach	6	0.33333333	4.46692703
+much	other	2	0.10555556	2.33713013
+much	plant	6	0.33333333	4.00409189
+much	plant diversity	6	0.33333333	5.16724270
+much	there	6	0.33333333	4.43327353
+much	tropi	6	0.33333333	4.60762691
+much	why	6	0.33333333	3.48625962
+much plant	there	6	0.33333333	4.98572082
+much plant	tropi	6	0.33333333	5.16007421
+much plant	why	6	0.33333333	4.03870692
+much plant diversity	there	6	0.33333333	5.27340290
+much plant diversity	tropi	6	0.33333333	5.44775628
+much plant diversity	why	6	0.33333333	4.32638899
+multicellular	purportedly	2	0.10000000	4.28015112
+multicellular	purportedly started	2	0.10000000	4.21561260
+multicellular	purportedly started around	2	0.10000000	4.15498798
+multicellular	started	2	0.10000000	4.04376234
+multicellular	started around	2	0.10000000	3.99246905
+multicellular	years	2	0.10000000	3.74300819
+multicellular	years ago	2	0.10000000	3.89715887
+multicellular life	purportedly	2	0.10000000	4.50329467
+multicellular life	purportedly started	2	0.10000000	4.43875615
+multicellular life	purportedly started around	2	0.10000000	4.37813153
+multicellular life	started	2	0.10000000	4.26690590
+multicellular life	started around	2	0.10000000	4.21561260
+multicellular life	years	2	0.10000000	3.96615174
+multicellular life	years ago	2	0.10000000	4.12030242
+multicellular life purportedly	single	2	0.10000000	4.11778035
+multicellular life purportedly	single celled	2	0.10000000	4.32097312
+multicellular life purportedly	single celled certain	2	0.10000000	4.43875615
+multicellular life purportedly	started	2	0.10000000	4.26690590
+multicellular life purportedly	started around	2	0.10000000	4.21561260
+multicellular life purportedly	years	2	0.10000000	3.96615174
+multicellular life purportedly	years ago	2	0.10000000	4.12030242
+multicellularity	new	2	0.10000000	4.84682882
+multicellularity	new theory	2	0.10000000	6.51819769
+multicellularity	origin	3	0.15000000	6.29505414
+multicellularity	theory	2	0.10000000	5.88220893
+mushroom	poss	6	0.33333333	3.81014749
+mushroom	scientists	6	0.33333333	3.54564876
+mushroom	scientists discover	6	0.33333333	4.09782957
+mushroom like	poss	6	0.33333333	4.21561260
+mushroom like	scientists	6	0.33333333	3.95111386
+mushroom like	scientists discover	6	0.33333333	4.50329467
+mushroom like animals	poss	6	0.33333333	4.62107771
+mushroom like animals	scientists	6	0.33333333	4.35657897
+mushroom like animals	scientists discover	6	0.33333333	4.90875978
+music	songs	6	0.33333333	5.09108134
+national	university	2	0.10555556	8.03274639
+nations	president	2	0.10555556	5.83552181
+nations	united	2	0.10555556	4.79716872
+natural	selection	5	0.26111111	6.09225805
+natural	world	2	0.10555556	4.61877773
+need	speed	6	0.33333333	4.93693066
+need	speed constrains	6	0.33333333	5.44775628
+need	speed constrains evolution	6	0.33333333	5.85322139
+needing	over	3	0.15000000	3.24315160
+needing	professionals	3	0.15000000	3.68498435
+needing	professors	3	0.15000000	3.78575604
+needing	professors students	3	0.15000000	3.74560897
+needing	questions	3	0.15000000	3.12942283
+needing	questions search	3	0.15000000	3.52246542
+needing	questions search over	3	0.15000000	3.52246542
+needing	resource	3	0.15000000	4.03329105
+needing	search	3	0.15000000	3.47367526
+needing	search over	3	0.15000000	3.47367526
+needing	students	3	0.15000000	3.62371916
+needing answers	over	3	0.15000000	3.12536856
+needing answers	professionals	3	0.15000000	3.56720132
+needing answers	professors	3	0.15000000	3.66797300
+needing answers	professors students	3	0.15000000	3.62782594
+needing answers	questions	3	0.15000000	3.01163980
+needing answers	questions search	3	0.15000000	3.40468239
+needing answers	questions search over	3	0.15000000	3.40468239
+needing answers	resource	3	0.15000000	3.91550801
+needing answers	search	3	0.15000000	3.35589222
+needing answers	search over	3	0.15000000	3.35589222
+needing answers	students	3	0.15000000	3.50593612
+needing answers	terms	3	0.15000000	2.75602906
+needing answers	terms news	3	0.15000000	3.51004290
+needing answers	terms news insights	3	0.15000000	3.62782594
+new	origin	2	0.10000000	4.62368527
+new	research	2	0.10555556	4.04569301
+new	science	2	0.10555556	2.99272622
+new	theory	2	0.10000000	4.61630517
+new	trends	3	0.15000000	3.54754584
+new	university	2	0.10555556	5.02915038
+new insights	trends	3	0.15000000	4.40798449
+new theory	origin	2	0.10000000	6.29505414
+news	news news	2	0.10555556	3.69825136
+news	news page	4	0.21111111	2.83642954
+news	news page minds	2	0.10000000	4.07404070
+news	news report	5	0.26111111	2.56917560
+news	news stories	2	0.10555556	2.05796878
+news	over	4	0.20000000	2.18528897
+news	page	4	0.21111111	1.70856318
+news	page minds	2	0.10000000	4.07404070
+news	past	4	0.21111111	3.30085082
+news	past listen	2	0.10555556	2.77475772
+news	president	2	0.10555556	2.97542842
+news	previous	2	0.10555556	3.78635863
+news	questions	4	0.20555556	2.09895918
+news	questions search	3	0.15000000	2.17692072
+news	questions search over	3	0.15000000	2.17692072
+news	radio	4	0.21111111	3.43034180
+news	radio listen	4	0.21111111	3.30490762
+news	report	5	0.26111111	2.54122347
+news	search	3	0.15000000	2.12813056
+news	search over	3	0.15000000	2.12813056
+news	states	4	0.21111111	3.19346805
+news	states listen	2	0.10555556	3.22674284
+news	stories	5	0.26111111	2.90030779
+news	terms	3	0.15000000	1.52826739
+news	thumbnail	3	0.15000000	3.49867656
+news	thumbnail image	3	0.15000000	3.70631592
+news	trends	4	0.20000000	2.36929261
+news	united	5	0.26111111	2.84278394
+news	united states	4	0.21111111	3.15774997
+news	united states listen	2	0.10555556	3.22674284
+news	unjustly	2	0.10555556	3.92743723
+news	war	2	0.10000000	2.84266893
+news	web	2	0.10555556	3.91239935
+news	world	4	0.21111111	2.08760936
+news	world war	3	0.15555556	4.31520276
+news insights	over	3	0.15000000	3.30769012
+news insights	questions	3	0.15000000	3.19396135
+news insights	questions search	3	0.15000000	3.58700394
+news insights	questions search over	3	0.15000000	3.58700394
+news insights	search	3	0.15000000	3.53821378
+news insights	search over	3	0.15000000	3.53821378
+news insights	terms	3	0.15000000	2.93835061
+news insights	trends	4	0.20000000	3.77937584
+news insights discoveries	over	3	0.15000000	3.45079096
+news insights discoveries	questions	3	0.15000000	3.33706220
+news insights discoveries	questions search	3	0.15000000	3.73010479
+news insights discoveries	questions search over	3	0.15000000	3.73010479
+news insights discoveries	search	3	0.15000000	3.68131462
+news insights discoveries	search over	3	0.15000000	3.68131462
+news insights discoveries	terms	3	0.15000000	3.08145146
+news insights discoveries	trends	3	0.15000000	3.63479461
+news news	report	2	0.10000000	4.57657730
+news page	news page minds	2	0.10000000	5.51420138
+news page	news report	4	0.21111111	3.79677483
+news page	page	2	0.10000000	2.40150946
+news page	page minds	2	0.10000000	5.51420138
+news page	radio	3	0.16111111	4.60021215
+news page	radio listen	3	0.16111111	4.47477797
+news page	report	4	0.21111111	3.76882270
+news page	states listen	2	0.10555556	4.66690352
+news page	united states listen	2	0.10555556	4.66690352
+news page	world	2	0.10000000	2.78055563
+news page minds	page	2	0.10000000	4.38633502
+news report	news stories	2	0.10555556	3.01831407
+news report	page	4	0.21111111	2.66890847
+news report	past	2	0.10555556	3.56804893
+news report	past listen	2	0.10555556	3.73510301
+news report	radio	4	0.21111111	4.39068709
+news report	radio listen	4	0.21111111	4.26525291
+news report	report	4	0.20555556	3.26233907
+news report	states	2	0.10555556	3.46066617
+news report	states listen	2	0.10555556	4.18708814
+news report	stories	2	0.10555556	2.95494445
+news report	thumbnail	3	0.15000000	4.45902185
+news report	thumbnail image	3	0.15000000	4.66666122
+news report	united	3	0.15555556	3.28518614
+news report	united states	2	0.10555556	3.42494808
+news report	united states listen	2	0.10555556	4.18708814
+news stories	past	4	0.21111111	4.65569791
+news stories	past listen	2	0.10555556	4.12960481
+news stories	president	2	0.10555556	4.33027551
+news stories	previous	2	0.10555556	5.14120573
+news stories	report	2	0.10555556	2.99036194
+news stories	states	4	0.21111111	4.54831515
+news stories	stories	2	0.10555556	3.34944626
+news stories	united	4	0.21111111	3.98506959
+news stories	united states	4	0.21111111	4.51259707
+news stories	world	2	0.11111111	2.80060257
+next	time	2	0.10555556	7.80705761
+note	note arrive	2	0.10555556	6.73927224
+note	unjustly	2	0.10555556	6.39976510
+notice	privacy	7	0.38888889	8.33812804
+off	take	6	0.33333333	4.93693066
+off	take between	6	0.33333333	5.44775628
+off	take between mothers	6	0.33333333	5.85322139
+often	traits	2	0.11111111	9.59089101
+one	other	3	0.16111111	3.09934107
+one	over	2	0.11111111	3.31774046
+one	similar	2	0.11111111	4.00251939
+one	there	2	0.11111111	3.67401532
+one	wolves	2	0.11111111	4.59030605
+one	year	6	0.33333333	4.73919283
+ones	only	3	0.15000000	3.89901244
+ones	seeing	3	0.15000000	3.90272992
+ones	seeing things	3	0.15000000	4.59030605
+ones	things	3	0.15000000	4.32794179
+ones	too	3	0.15000000	4.29708380
+ones seeing	only	3	0.15000000	4.09968313
+ones seeing	things	3	0.15000000	4.52861248
+ones seeing	too	3	0.15000000	4.49775449
+ones seeing things	only	3	0.15000000	4.21746617
+ones seeing things	too	3	0.15000000	4.61553753
+online	online biology	3	0.15000000	3.22855280
+online	online biology articles	3	0.15000000	3.51623487
+online	teaching	2	0.10555556	4.32716509
+online	tutorials	6	0.30000000	3.07440212
+online	tutorials dictionary	6	0.30000000	3.69855643
+online	tutorials dictionary online	3	0.15000000	3.07440212
+online	world	3	0.15000000	2.28666652
+online biology	tutorials	3	0.15000000	3.47367526
+online biology	tutorials dictionary	3	0.15000000	4.09782957
+online biology	tutorials dictionary online	3	0.15000000	4.16682244
+online biology articles	tutorials	3	0.15000000	3.76135733
+online biology articles	tutorials dictionary	3	0.15000000	4.38551164
+online biology articles	tutorials dictionary online	3	0.15000000	4.45450451
+only	other	2	0.11111111	2.13179408
+only	other words	2	0.11111111	5.60376053
+only	question	2	0.11111111	5.23219698
+only	seeing	3	0.15000000	3.30674648
+only	seeing things	3	0.15000000	3.99432262
+only	size	2	0.11111111	3.52431899
+only	species	2	0.11111111	2.86615153
+only	things	3	0.15000000	3.73195835
+only	too	3	0.15000000	3.70110037
+only	words	2	0.11111111	4.53046605
+only ones	seeing	3	0.15000000	3.99804010
+only ones	seeing things	3	0.15000000	4.68561623
+only ones	things	3	0.15000000	4.42325197
+only ones	too	3	0.15000000	4.39239398
+only ones seeing	things	3	0.15000000	4.64639552
+only ones seeing	too	3	0.15000000	4.61553753
+open	resources	2	0.10555556	8.25588994
+opted	physiology	6	0.33333333	6.29505414
+opted	win	6	0.33333333	6.29505414
+organisms	other	2	0.10555556	2.91063084
+organisms	single	2	0.10000000	4.03347325
+organisms	single celled	2	0.10000000	4.23666601
+organisms	single celled certain	2	0.10000000	4.35444905
+organisms	years	2	0.10000000	3.88184464
+organisms	years ago	2	0.10000000	4.03599532
+origin	theory	2	0.10000000	5.65906538
+origins	telling	6	0.33333333	5.31422489
+other	particular	2	0.11111111	5.42577738
+other	science	2	0.11111111	1.83120860
+other	sciences	2	0.10555556	3.82692157
+other	selection	2	0.11111111	2.26665156
+other	sexual	2	0.11111111	3.23412384
+other	sexual selection	2	0.11111111	3.81633946
+other	shaped	2	0.11111111	5.42577738
+other	signals	6	0.33333333	3.75180094
+other	signals evolved	6	0.33333333	4.03948302
+other	song	6	0.33333333	3.81633946
+other	song battles	6	0.33333333	4.03948302
+other	special	2	0.11111111	3.65933572
+other	species	6	0.33333333	3.09363348
+other	warning	6	0.33333333	3.63401791
+other	warning signals	6	0.33333333	4.03948302
+other	warning signals evolved	6	0.33333333	4.32716509
+other	way	2	0.11111111	4.36106664
+other	words	4	0.22222222	4.35248290
+other functions	signals	6	0.33333333	5.02654282
+other functions	signals evolved	6	0.33333333	5.31422489
+other functions	warning	6	0.33333333	4.90875978
+other functions	warning signals	6	0.33333333	5.31422489
+other functions	warning signals evolved	6	0.33333333	5.60190696
+other species	song	6	0.33333333	5.49654645
+other species	song battles	6	0.33333333	5.71969000
+others	some	2	0.11111111	5.28817818
+out	teenager	2	0.10555556	6.31752700
+over	professionals	3	0.15000000	3.18252698
+over	professionals needing	3	0.15000000	3.30769012
+over	professionals needing answers	3	0.15000000	3.18252698
+over	questions	3	0.15000000	2.62696546
+over	questions search	3	0.15000000	3.02000805
+over	search	3	0.15000000	2.97121788
+over	terms	4	0.20000000	2.65903679
+over	terms news	3	0.15000000	3.12536856
+over	terms news insights	3	0.15000000	3.24315160
+over	trends	3	0.15000000	2.92469787
+over	world	2	0.10000000	2.18348228
+page	page minds	2	0.10000000	4.38633502
+page	part	2	0.10555556	1.61704120
+page	posted	7	0.38888889	2.91999795
+page	radio listen	3	0.16111111	3.34691161
+page	report	4	0.21111111	2.64095634
+page	scitable	7	0.38888889	2.26037347
+page	scitable learncast	7	0.38888889	3.53903716
+page	top	2	0.10555556	5.48494731
+page	updated	5	0.27777778	4.38633502
+page	via	7	0.38888889	3.30372308
+page	via scitable	7	0.38888889	3.69318784
+page	via scitable learncast	7	0.38888889	3.87550940
+page	world	2	0.10000000	1.65268927
+page via	posted	7	0.38888889	3.98141921
+page via	scitable	7	0.38888889	3.32179473
+page via	scitable learncast	7	0.38888889	4.60045842
+page via scitable	posted	7	0.38888889	4.38688432
+paper	preparing	3	0.15000000	5.04706445
+paper	research	3	0.15000000	5.00279163
+paper	tutorials	3	0.15000000	3.91208452
+paper	working	3	0.15000000	5.85799467
+parasites	resistance	6	0.33333333	4.93693066
+parasites	resistance evolves	6	0.33333333	5.16007421
+part	part despite	2	0.11111111	4.67566590
+part	part part	4	0.21111111	4.73903551
+part	part part part	3	0.16111111	5.08113101
+part	plg	2	0.11111111	4.18504298
+part	plg plg	2	0.11111111	5.08113101
+part	plg plg plg	2	0.11111111	5.08113101
+part	pls	2	0.10555556	4.15436898
+part	plz	2	0.10555556	3.63112083
+part	plz plz	2	0.10555556	5.77427819
+part	post	2	0.10555556	4.16484028
+part	special	2	0.10555556	3.95654323
+part	special coverage	2	0.10555556	5.08113101
+part	tree	6	0.33333333	4.16484028
+part	wives	2	0.10555556	3.74198343
+part despite	part part	2	0.11111111	6.81518216
+part part	part part part	3	0.16111111	7.22064727
+parted	wolves	2	0.11111111	6.59515874
+past	report	2	0.10555556	3.54009680
+past	stories	4	0.21111111	4.59232830
+past	united	2	0.10555556	3.84165727
+past	united states	2	0.10555556	4.36918475
+past	united states listen	2	0.10555556	5.13132480
+past listen	report	2	0.10555556	3.70715088
+past listen	states	2	0.10555556	4.57195691
+past listen	states listen	2	0.10555556	5.29837888
+past listen	stories	2	0.10555556	4.06623520
+past listen	united	2	0.10555556	4.00871136
+past listen	united states	2	0.10555556	4.53623883
+past listen	united states listen	2	0.10555556	5.29837888
+peace	war	6	0.33333333	6.67312028
+perceiving	quite	2	0.10000000	5.09108134
+perceiving	quite scary	2	0.10000000	5.22461273
+perceiving	real	3	0.15000000	5.01103863
+perceiving	seems	3	0.15000000	4.90183934
+perceiving	seems real	3	0.15000000	5.01103863
+perceiving	something	3	0.15000000	4.97329830
+perceiving something	quite	2	0.10000000	5.13190333
+perceiving something	quite scary	2	0.10000000	5.26543473
+perceiving something	real	3	0.15000000	5.05186063
+perceiving something	scary	2	0.10000000	5.26543473
+perceiving something	seems	3	0.15000000	4.94266133
+perceiving something	seems real	3	0.15000000	5.05186063
+percepti	size	6	0.33333333	4.87239214
+percepti	size influence	6	0.33333333	5.44775628
+personality	spread	6	0.33333333	6.18969363
+phone	read	2	0.10555556	6.01574032
+phone	use	2	0.10555556	5.42129252
+physiology	win	6	0.33333333	6.29505414
+pixbu	pls	2	0.10555556	6.92366280
+plain	sight	6	0.33333333	7.10598436
+plan	snakes	6	0.33333333	4.46692703
+plan	snakes teach	6	0.33333333	4.60045842
+plan	teach	6	0.33333333	3.90731124
+planaria	regenerate	6	0.33333333	7.10598436
+planaria	unravelling	6	0.33333333	6.70051925
+planaria regenerate	unravelling	6	0.33333333	7.39366643
+plans	prot	6	0.33333333	4.90875978
+plans	tale	6	0.33333333	4.75460910
+plans	two	6	0.33333333	4.90875978
+plans	two prot	6	0.33333333	5.09108134
+plant	plants	2	0.10000000	3.67415001
+plant	there	6	0.33333333	3.82257001
+plant	thereby	2	0.10000000	3.05246179
+plant	thereby increase	2	0.10000000	3.17024483
+plant	thereby increase fecundity	2	0.10000000	3.23478335
+plant	tropi	6	0.33333333	3.99692340
+plant	why	6	0.33333333	2.87555611
+plant diversity	there	6	0.33333333	4.98572082
+plant diversity	tropi	6	0.33333333	5.16007421
+plant diversity	why	6	0.33333333	4.03870692
+plant mitochondrial	thereby	2	0.10000000	4.24093041
+plant mitochondrial	thereby increase	2	0.10000000	4.35871345
+plant mitochondrial	thereby increase fecundity	2	0.10000000	4.42325197
+plant mitochondrial dna	thereby	2	0.10000000	4.24093041
+plant mitochondrial dna	thereby increase	2	0.10000000	4.35871345
+plant mitochondrial dna	thereby increase fecundity	2	0.10000000	4.42325197
+plants	role	2	0.10000000	7.42756798
+plg	plg plg	2	0.11111111	7.30850862
+plg	plg plg plg	2	0.11111111	7.30850862
+plg	plz	2	0.10555556	5.85849845
+pls	plz	3	0.16111111	6.30197459
+plz	see	2	0.10555556	4.66581360
+plz bar	see	2	0.10555556	6.11582378
+poison	some	6	0.33333333	4.03541521
+poison	some critters	6	0.33333333	5.16007421
+poison	some critters evolved	6	0.33333333	5.44775628
+positive	selection	2	0.11111111	5.76393582
+poss	scientists	6	0.33333333	3.25796668
+poss	scientists discover	6	0.33333333	3.81014749
+poss	scientists discover mushroom	6	0.33333333	4.21561260
+post	research	2	0.10555556	5.43985110
+post	special	2	0.10555556	6.21501144
+post	special coverage	2	0.10555556	7.33959921
+posted	scitable	7	0.38888889	2.54860484
+posted	scitable learncast	7	0.38888889	3.82726853
+posted	via	7	0.38888889	3.59195445
+posted	via scitable	7	0.38888889	3.98141921
+posted	via scitable learncast	7	0.38888889	4.16374077
+preparing	research	3	0.15000000	4.85206444
+preparing	research paper	3	0.15000000	5.30180237
+preparing	set	3	0.15000000	5.30180237
+preparing	tutorials	3	0.15000000	3.76135733
+preparing	working	3	0.15000000	5.70726748
+president	stories	2	0.10555556	4.26690590
+president	united	2	0.10555556	4.20938205
+president	united nations	2	0.10555556	6.05866537
+press	room	7	0.38888889	8.33812804
+previous	stories	2	0.10555556	5.07783611
+problem	same	2	0.10555556	4.75033671
+problem	same sex	2	0.10555556	5.80103564
+problem	sex	2	0.10555556	3.60186364
+problem	similar	2	0.10555556	3.95798287
+professionals	professors	3	0.15000000	3.72513142
+professionals	professors students	3	0.15000000	3.68498435
+professionals	questions	3	0.15000000	3.06879821
+professionals	questions search	3	0.15000000	3.46184080
+professionals	questions search over	3	0.15000000	3.46184080
+professionals	resource	3	0.15000000	3.97266642
+professionals	search	3	0.15000000	3.41305064
+professionals	search over	3	0.15000000	3.41305064
+professionals	students	3	0.15000000	3.56309453
+professionals needing	professors	3	0.15000000	3.85029456
+professionals needing	professors students	3	0.15000000	3.81014749
+professionals needing	questions	3	0.15000000	3.19396135
+professionals needing	questions search	3	0.15000000	3.58700394
+professionals needing	questions search over	3	0.15000000	3.58700394
+professionals needing	resource	3	0.15000000	4.09782957
+professionals needing	search	3	0.15000000	3.53821378
+professionals needing	search over	3	0.15000000	3.53821378
+professionals needing	students	3	0.15000000	3.68825768
+professionals needing answers	professors	3	0.15000000	3.72513142
+professionals needing answers	professors students	3	0.15000000	3.68498435
+professionals needing answers	questions	3	0.15000000	3.06879821
+professionals needing answers	questions search	3	0.15000000	3.46184080
+professionals needing answers	questions search over	3	0.15000000	3.46184080
+professionals needing answers	resource	3	0.15000000	3.97266642
+professionals needing answers	search	3	0.15000000	3.41305064
+professionals needing answers	search over	3	0.15000000	3.41305064
+professionals needing answers	students	3	0.15000000	3.56309453
+professionals needing answers	terms	3	0.15000000	2.81318747
+professionals needing answers	terms news	3	0.15000000	3.56720132
+professionals needing answers	terms news insights	3	0.15000000	3.68498435
+professors	questions	3	0.15000000	3.16956990
+professors	questions search	3	0.15000000	3.56261249
+professors	questions search over	3	0.15000000	3.56261249
+professors	resource	3	0.15000000	4.07343811
+professors	students	4	0.20555556	3.97894727
+professors students	questions	3	0.15000000	3.12942283
+professors students	questions search	3	0.15000000	3.52246542
+professors students	questions search over	3	0.15000000	3.52246542
+professors students	resource	3	0.15000000	4.03329105
+professors students	search	3	0.15000000	3.47367526
+professors students	search over	3	0.15000000	3.47367526
+promotes	transfer	6	0.33333333	4.72991649
+promotes altruism	transfer	6	0.33333333	4.88406717
+properties	selfish	6	0.33333333	4.62107771
+properties	selfish genes	6	0.33333333	5.60190696
+properties	selfish genes emergent	6	0.33333333	6.70051925
+prot	tale	6	0.33333333	4.75460910
+prot	two	6	0.33333333	4.90875978
+public	rising	2	0.10000000	5.55311680
+public	rising expectations	2	0.10000000	5.70726748
+public engagement	rising	2	0.10000000	5.95858191
+public engagement	rising expectations	2	0.10000000	6.11273259
+published	scientists	2	0.11111111	4.67816260
+published	study	2	0.10555556	5.35252205
+purportedly	single	2	0.10000000	3.89463680
+purportedly	single celled	2	0.10000000	4.09782957
+purportedly	single celled certain	2	0.10000000	4.21561260
+purportedly	started	2	0.10000000	4.04376234
+purportedly	started around	2	0.10000000	3.99246905
+purportedly	years	2	0.10000000	3.74300819
+purportedly	years ago	2	0.10000000	3.89715887
+purportedly started	single	2	0.10000000	3.83009828
+purportedly started	single celled	2	0.10000000	4.03329105
+purportedly started	single celled certain	2	0.10000000	4.15107408
+purportedly started	years	2	0.10000000	3.67846967
+purportedly started	years ago	2	0.10000000	3.83262035
+purportedly started around	single	2	0.10000000	3.76947366
+purportedly started around	single celled	2	0.10000000	3.97266642
+purportedly started around	single celled certain	2	0.10000000	4.09044946
+purportedly started around	years	2	0.10000000	3.61784505
+purportedly started around	years ago	2	0.10000000	3.77199573
+questions	questions listen	2	0.10555556	4.80339927
+questions	search	3	0.15000000	2.85748912
+questions	search over	3	0.15000000	2.85748912
+questions	students	3	0.15000000	3.00753302
+questions	terms	3	0.15000000	2.25762595
+questions	terms news	3	0.15000000	3.01163980
+questions	terms news insights	3	0.15000000	3.12942283
+questions	use	2	0.10000000	3.30758638
+questions	why	2	0.10000000	1.63076131
+questions search	students	3	0.15000000	3.40057560
+questions search	terms	3	0.15000000	2.65066854
+questions search	terms news	3	0.15000000	3.40468239
+questions search	terms news insights	3	0.15000000	3.52246542
+questions search over	students	3	0.15000000	3.40057560
+questions search over	terms	3	0.15000000	2.65066854
+questions search over	terms news	3	0.15000000	3.40468239
+questions search over	terms news insights	3	0.15000000	3.52246542
+questions search over	trends	3	0.15000000	3.20401169
+quite	real	2	0.10000000	5.05186063
+quite	scary	2	0.10000000	5.67089983
+quite	seems	2	0.10000000	4.94266133
+quite	seems real	2	0.10000000	5.05186063
+quite	something	2	0.10000000	5.01412030
+quite scary	real	2	0.10000000	5.18539202
+quite scary	seems	2	0.10000000	5.07619273
+quite scary	seems real	2	0.10000000	5.18539202
+quite scary	something	2	0.10000000	5.14765169
+radio	report	4	0.21111111	4.36273496
+radio listen	report	4	0.21111111	4.23730078
+range	wide	2	0.10555556	9.64218430
+read	whole	2	0.10555556	5.97727404
+read	whole word	2	0.10555556	6.59766187
+read	word	2	0.10555556	5.90451469
+reading	scitable	7	0.38888889	3.16764405
+reading	want	7	0.38888889	4.55621372
+reading list	scitable	7	0.38888889	3.32179473
+reading list	want	7	0.38888889	4.71036440
+real	scary	2	0.10000000	5.18539202
+real	seems	3	0.15000000	4.86261863
+real	something	3	0.15000000	4.93407759
+really	species	6	0.33333333	5.46698765
+really exist	species	6	0.33333333	6.16013483
+reasons	selfish	6	0.33333333	5.71969000
+recombination	regulation	6	0.33333333	8.49227872
+regenerate	unravelling	6	0.33333333	6.70051925
+report	states	2	0.10555556	3.43271404
+report	states listen	2	0.10555556	4.15913600
+report	stories	2	0.10555556	2.92699232
+report	thumbnail	3	0.15000000	4.43106972
+report	thumbnail image	3	0.15000000	4.63870909
+report	united	3	0.15555556	3.25723401
+report	united states	2	0.10555556	3.39699595
+report	united states listen	2	0.10555556	4.15913600
+reproduction	suicidal	6	0.33333333	6.41283718
+research	working	3	0.15000000	5.66299465
+research paper	tutorials	3	0.15000000	4.16682244
+research paper	working	3	0.15000000	6.11273259
+reservoirs	retrovirus	6	0.33333333	6.70051925
+reservoirs	retrovirus evolution	6	0.33333333	7.39366643
+resource	since	3	0.15000000	4.07826904
+resource	students	3	0.15000000	3.91140123
+resource	topics	3	0.15000000	4.37486889
+resource	topics since	3	0.15000000	4.40798449
+resources	science	2	0.10555556	4.61002787
+resources	teaching	2	0.10555556	6.86959558
+reverse	speciation	6	0.33333333	6.41283718
+rhythms	why	6	0.33333333	3.81556337
+rhythms	year	6	0.33333333	4.72914250
+rhythms	year cicada	6	0.33333333	5.09108134
+rhythms why	year	6	0.33333333	4.95228605
+rhythms why	year cicada	6	0.33333333	5.31422489
+same	sex	4	0.20555556	4.86156773
+same	thing	3	0.16111111	6.98896790
+same	way	2	0.11111111	6.42816235
+scary	seems	2	0.10000000	5.07619273
+scary	seems real	2	0.10000000	5.18539202
+scary	something	2	0.10000000	5.14765169
+science	science education	2	0.10555556	5.99632223
+science	sciences	2	0.10555556	4.39746643
+science	scitable	7	0.38888889	2.77174839
+science	study	2	0.10555556	2.82266402
+scientific	use	2	0.10555556	5.72877722
+scientists	simpler	2	0.10000000	3.79696319
+scientists	simpler days	2	0.10000000	3.95111386
+scientists	solely	2	0.10000000	3.25796668
+scientists	work	2	0.10000000	3.66343179
+scientists	work engaging	2	0.10000000	3.95111386
+scientists	work engaging exclusively	2	0.10000000	4.13343542
+scitable	session	7	0.38888889	4.01494191
+scitable	via	7	0.38888889	2.93232996
+scitable	want	7	0.38888889	3.27755002
+scitable learncast	via	7	0.38888889	4.21099366
+search	students	3	0.15000000	3.35178544
+search	terms	3	0.15000000	2.60187838
+search	terms news	3	0.15000000	3.35589222
+search	terms news insights	3	0.15000000	3.47367526
+search over	students	3	0.15000000	3.35178544
+search over	terms	3	0.15000000	2.60187838
+search over	terms news	3	0.15000000	3.35589222
+search over	terms news insights	3	0.15000000	3.47367526
+search over	trends	3	0.15000000	3.15522153
+secrets	snake	6	0.33333333	6.70051925
+secrets	snake genome	6	0.33333333	7.39366643
+sedeer	showk	5	0.27777778	8.67460028
+see	too	2	0.10555556	3.86176573
+see	too listen	2	0.10555556	6.11582378
+see	tutorials	3	0.15000000	3.47676645
+see all	tutorials	3	0.15000000	5.26543473
+seeing	things	3	0.15000000	3.73567583
+seeing	too	3	0.15000000	3.70481784
+seeing	visual	6	0.33333333	5.20201290
+seeing	visual interface	6	0.33333333	5.60747801
+seeing things	too	3	0.15000000	4.39239398
+seems	something	3	0.15000000	4.82487830
+seems real	something	3	0.15000000	4.93407759
+selection	sexual	6	0.33333333	5.33872395
+selection	theory	2	0.10555556	4.46354928
+separate	somatic	6	0.33333333	5.60190696
+separate	tasks	6	0.33333333	6.00737207
+separate tasks	somatic	6	0.33333333	6.00737207
+session	want	7	0.38888889	5.40351158
+set	success	3	0.15000000	6.11273259
+set	tutorials	3	0.15000000	4.16682244
+sex	sociality	6	0.33333333	5.24578773
+sex	suicidal	6	0.33333333	4.95810566
+sexes	shaping	6	0.33333333	7.10598436
+side	story	2	0.10555556	8.94903712
+signals	warning	6	0.33333333	5.02654282
+signals evolved	warning	6	0.33333333	5.31422489
+simpler	solely	2	0.10000000	5.26543473
+simpler days	solely	2	0.10000000	5.41958541
+simply	wanted	2	0.11111111	9.59089101
+since	species	2	0.11111111	3.13241951
+since	terms	3	0.15000000	2.91879009
+since	topics	4	0.20555556	4.44724586
+single	started	2	0.10000000	3.65824802
+single	started around	2	0.10000000	3.60695473
+single	years	2	0.10000000	3.35749387
+single	years ago	2	0.10000000	3.51164455
+single celled	started	2	0.10000000	3.86144079
+single celled	started around	2	0.10000000	3.81014749
+single celled	years	2	0.10000000	3.56068663
+single celled	years ago	2	0.10000000	3.71483731
+single celled certain	started	2	0.10000000	3.97922382
+single celled certain	started around	2	0.10000000	3.92793053
+single celled certain	years	2	0.10000000	3.67846967
+single celled certain	years ago	2	0.10000000	3.83262035
+site	web	3	0.16111111	7.55957175
+smaller	worms	6	0.33333333	4.89041064
+snakes	teach	6	0.33333333	3.77377985
+solely	work	2	0.10000000	5.13190333
+solely	work engaging	2	0.10000000	5.41958541
+solely	work engaging exclusively	2	0.10000000	5.60190696
+somatic	tasks	6	0.33333333	5.31422489
+some	tune	6	0.33333333	4.03541521
+some	use	2	0.11111111	3.49226070
+some city	tune	6	0.33333333	5.44775628
+some city birds	tune	6	0.33333333	5.85322139
+sometime	wolves	2	0.11111111	6.59515874
+sometime	wolves parted	2	0.11111111	8.20459665
+song	species	6	0.33333333	4.55069691
+song battles	species	6	0.33333333	4.77384046
+speaking	thought	3	0.15000000	4.08677973
+speaking	yourself	3	0.15000000	3.70729011
+speaking lately	thought	3	0.15000000	4.32794179
+speaking lately	yourself	3	0.15000000	3.94845217
+speaking lately crispr	thought	3	0.15000000	4.52861248
+speaking lately crispr	yourself	3	0.15000000	4.14912286
+speciation	tracking	6	0.33333333	4.21561260
+speciation	tracking down	6	0.33333333	4.62107771
+sperm	swim	6	0.33333333	4.34914399
+started	years	2	0.10000000	3.50661941
+started	years ago	2	0.10000000	3.66077009
+started around	years	2	0.10000000	3.45532612
+started around	years ago	2	0.10000000	3.60947680
+state	university	2	0.10555556	8.03274639
+states	stories	4	0.21111111	4.48494554
+states	united	5	0.26111111	4.63998313
+states	united states	2	0.10555556	4.26180198
+states listen	united	2	0.10555556	4.46069648
+still	why	2	0.10555556	5.42500128
+stimulus	unconditioned	3	0.15000000	9.29078642
+stories	united	4	0.21111111	3.92169998
+stories	united states	4	0.21111111	4.44922745
+stories	world	2	0.11111111	2.73723295
+students	undergraduate	2	0.10555556	6.39630788
+study	variations	2	0.10000000	6.46852609
+study	years	2	0.10555556	3.27740017
+studying	whether	2	0.10555556	9.64218430
+success	tutorials	3	0.15000000	4.57228755
+surface	water	2	0.10555556	7.20212822
+survival	thereby	2	0.10000000	4.32097312
+survival	thereby increase	2	0.10000000	4.43875615
+survival	thereby increase fecundity	2	0.10000000	4.50329467
+tale	two	6	0.33333333	4.75460910
+tale	two prot	6	0.33333333	4.93693066
+taste	whales	6	0.33333333	6.88284081
+terms	topics	3	0.15000000	3.21538993
+terms	topics since	3	0.15000000	3.24850554
+terms	trends	3	0.15000000	2.55535836
+terms	use	7	0.38888889	4.41009912
+terms	world	3	0.15000000	2.21960789
+terms news	trends	3	0.15000000	3.30937221
+terms news insights	trends	3	0.15000000	3.42715524
+there	tropi	6	0.33333333	4.42610504
+there	why	6	0.33333333	3.30473774
+thing	wrong	2	0.10555556	5.45530349
+things	too	3	0.15000000	4.13002971
+thought	yourself	3	0.15000000	3.78139808
+tough	tough become	6	0.33333333	4.24378348
+tough	tough become babies	6	0.33333333	4.39793416
+tracking	virus	6	0.33333333	5.60190696
+treehoppers	wings	6	0.33333333	5.85322139
+under	wikimedia	2	0.11111111	6.33279447
+united	united states	2	0.10555556	3.69855643
+use	why	2	0.10555556	2.88464333
+via	wikimedia	2	0.11111111	4.28510163
+via	wikimedia commons	2	0.11111111	6.15690381
+viewpoint	world	2	0.10000000	5.86399349
+war	world	3	0.15555556	3.97584217
+water	while	2	0.10555556	6.50898104
+whole	word	2	0.10555556	6.13142472
+why	why why	2	0.10000000	5.42500128
+why	why why why	2	0.10000000	5.42500128
+why	year	6	0.33333333	3.27130297
+why	year cicada	6	0.33333333	3.63324181
+wives	wives wives	3	0.16111111	7.10598436

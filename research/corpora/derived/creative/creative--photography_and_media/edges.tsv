@@ -1,0 +1,677 @@
+left	right	document_frequency	balanced_rate	context_ppmi
+adams	castle	2	0.00400802	3.49883585
+adams	counties	4	0.00801603	3.27569230
+adams	curiosities	4	0.00801603	3.18038212
+adams	juneau	4	0.00801603	3.27569230
+adams	juneau counties	4	0.00801603	3.49883585
+adams	series	4	0.00801603	1.30857994
+adams	series curiosities	4	0.00801603	3.38105282
+ajas	untitled	2	0.00400802	3.74877760
+alfred	stieglitz	2	0.00400802	7.45007957
+american	lake	2	0.00400802	3.90912025
+american	prospects	2	0.00400802	4.96517292
+american	series	2	0.00400802	2.08176983
+american prospects	lake	2	0.00400802	4.31458535
+american prospects	series	2	0.00400802	2.48723494
+analogue	series	4	0.00801603	3.18038212
+animals	cantos	2	0.00400802	3.29119649
+animals	dead	2	0.00400802	3.29119649
+animals	desert	2	0.00400802	3.42472788
+animals	desert cantos	2	0.00400802	3.57887856
+animals	nevada	2	0.00400802	3.06805294
+animals	series	2	0.00400802	1.10094058
+animals	series desert	2	0.00400802	3.57887856
+animals	series desert cantos	2	0.00400802	3.76120012
+anniversary	fiftieth	2	0.00400802	5.65832010
+anniversary	portfolio	2	0.00400802	4.40555713
+anniversary portfolio	fiftieth	2	0.00400802	6.35146728
+anti	demonstrators	2	0.00400802	4.74202937
+anti	war	2	0.00400802	5.65832010
+anti	war demonstrators	2	0.00400802	6.35146728
+anti war	demonstrators	2	0.00400802	5.84064166
+arizona	rock	2	0.00400802	5.43517655
+augustine	church	2	0.00400802	7.45007957
+ball	charming	2	0.00400802	1.73305187
+ball	cinderella	2	0.00400802	1.78711909
+ball	hickory	2	0.00400802	1.96944065
+ball	hickory hills	2	0.00400802	2.11254149
+ball	hickory hills illinois	2	0.00400802	2.19258420
+ball	hills	2	0.00400802	1.90490213
+ball	hills illinois	2	0.00400802	1.96944065
+ball	house	2	0.00400802	1.43881240
+ball	house hickory	2	0.00400802	2.19258420
+ball	house hickory hills	2	0.00400802	2.37490575
+ball	illinois	2	0.00400802	1.84427750
+ball	lexington	2	0.00400802	1.96944065
+ball	lexington house	2	0.00400802	2.19258420
+ball	lexington house hickory	2	0.00400802	2.48026627
+ball	prince	2	0.00400802	1.78711909
+ball	prince charming	2	0.00400802	1.78711909
+ball lexington	charming	2	0.00400802	1.94069123
+ball lexington	cinderella	2	0.00400802	1.99475845
+ball lexington	hickory	2	0.00400802	2.17708001
+ball lexington	hickory hills	2	0.00400802	2.32018085
+ball lexington	hickory hills illinois	2	0.00400802	2.40022356
+ball lexington	hills	2	0.00400802	2.11254149
+ball lexington	hills illinois	2	0.00400802	2.17708001
+ball lexington	house	2	0.00400802	1.64645176
+ball lexington	house hickory	2	0.00400802	2.40022356
+ball lexington	house hickory hills	2	0.00400802	2.58254512
+ball lexington	illinois	2	0.00400802	2.05191687
+ball lexington	prince	2	0.00400802	1.99475845
+ball lexington	prince charming	2	0.00400802	1.99475845
+ball lexington house	charming	2	0.00400802	2.20305550
+ball lexington house	cinderella	2	0.00400802	2.25712272
+ball lexington house	hickory	2	0.00400802	2.43944428
+ball lexington house	hickory hills	2	0.00400802	2.58254512
+ball lexington house	hickory hills illinois	2	0.00400802	2.66258783
+ball lexington house	hills	2	0.00400802	2.37490575
+ball lexington house	hills illinois	2	0.00400802	2.43944428
+ball lexington house	illinois	2	0.00400802	2.31428113
+ball lexington house	prince	2	0.00400802	2.25712272
+ball lexington house	prince charming	2	0.00400802	2.25712272
+bank	building	2	0.00400802	3.76120012
+bank	first	2	0.00400802	3.82573864
+bank	first national	2	0.00400802	4.45434730
+bank	national	2	0.00400802	3.20158433
+bank	untitled	2	0.00400802	2.13933968
+bank building	first	2	0.00400802	4.04888219
+bank building	first national	2	0.00400802	4.67749085
+bank building	national	2	0.00400802	3.42472788
+bank building	untitled	2	0.00400802	2.36248323
+baseball	cards	6	0.01202405	2.50784209
+baseball	photographer	6	0.01202405	2.85411832
+baseball	photographer trading	6	0.01202405	3.38820081
+baseball	photographer trading cards	6	0.01202405	3.82351888
+baseball	series	5	0.01002004	1.07624797
+baseball	trading	6	0.01202405	2.85411832
+baseball	trading cards	6	0.01202405	3.08591994
+baseball photographer	cards	6	0.01202405	3.08591994
+baseball photographer	series	5	0.01002004	1.65432582
+baseball photographer	trading	6	0.01202405	3.43219617
+baseball photographer	trading cards	6	0.01202405	3.66399779
+baseball photographer trading	cards	6	0.01202405	3.82351888
+baseball photographer trading	series	5	0.01002004	2.39192476
+bay	provincetown	2	0.00400802	6.06378521
+bay	sky	2	0.00400802	5.50416942
+black	panthers	2	0.00400802	5.65832010
+black	series	2	0.00400802	2.48723494
+black panthers	series	2	0.00400802	3.18038212
+blind	section	9	0.01803607	5.94600217
+bridge	series	2	0.00400802	3.18038212
+broke	police	2	0.00400802	5.37063803
+broke	thousands	2	0.00400802	6.75693239
+building	first	2	0.00400802	3.35573501
+building	first national	2	0.00400802	3.98434367
+building	first national bank	2	0.00400802	4.67749085
+building	national	2	0.00400802	2.73158070
+building	national bank	2	0.00400802	4.27202574
+building	untitled	4	0.00801603	2.36248323
+california	landscape	2	0.00400802	6.35146728
+california	series	2	0.00400802	2.08176983
+california	valley	2	0.00400802	5.25285499
+camera	life	2	0.00400802	4.23120374
+camera	obscura	2	0.00400802	5.84064166
+camera	raftman	2	0.00400802	4.23120374
+camera	series	2	0.00400802	1.57094421
+camera	story	2	0.00400802	4.23120374
+cantos	dead	2	0.00400802	3.29119649
+cantos	dead animals	2	0.00400802	3.42472788
+cantos	desert	2	0.00400802	3.42472788
+cantos	nevada	2	0.00400802	3.06805294
+cantos	pit	2	0.00400802	3.42472788
+cantos	series	2	0.00400802	1.10094058
+cantos	series desert	2	0.00400802	3.57887856
+cards	photographer	6	0.01202405	2.85411832
+cards	photographer trading	6	0.01202405	3.38820081
+cards	series	5	0.01002004	1.07624797
+cards	trading	6	0.01202405	2.85411832
+castle	curiosities	2	0.00400802	3.66588994
+castle	series	2	0.00400802	1.79408776
+castle	series curiosities	2	0.00400802	3.86656063
+cellar	door	2	0.00400802	6.06378521
+cellar	emma	2	0.00400802	5.65832010
+cellar door	emma	2	0.00400802	6.35146728
+central	series	2	0.00400802	3.18038212
+charming	cinderella	2	0.00400802	1.61526883
+charming	cinderella ball	2	0.00400802	1.79759039
+charming	cinderella ball lexington	2	0.00400802	2.02073394
+charming	hickory	2	0.00400802	1.79759039
+charming	hickory hills	2	0.00400802	1.94069123
+charming	hickory hills illinois	2	0.00400802	2.02073394
+charming	hills	2	0.00400802	1.73305187
+charming	hills illinois	2	0.00400802	1.79759039
+charming	house	2	0.00400802	1.26696214
+charming	house hickory	2	0.00400802	2.02073394
+charming	house hickory hills	2	0.00400802	2.20305550
+charming	illinois	2	0.00400802	1.67242725
+charming	lexington	2	0.00400802	1.79759039
+charming	lexington house	2	0.00400802	2.02073394
+charming	lexington house hickory	2	0.00400802	2.30841601
+charming	prince	2	0.00400802	1.61526883
+chicago	woman	2	0.00400802	5.57827739
+cinderella	hickory	2	0.00400802	1.85165761
+cinderella	hickory hills	2	0.00400802	1.99475845
+cinderella	hickory hills illinois	2	0.00400802	2.07480116
+cinderella	hills	2	0.00400802	1.78711909
+cinderella	hills illinois	2	0.00400802	1.85165761
+cinderella	house	2	0.00400802	1.32102936
+cinderella	house hickory	2	0.00400802	2.07480116
+cinderella	house hickory hills	2	0.00400802	2.25712272
+cinderella	illinois	2	0.00400802	1.72649447
+cinderella	lexington	2	0.00400802	1.85165761
+cinderella	lexington house	2	0.00400802	2.07480116
+cinderella	lexington house hickory	2	0.00400802	2.36248323
+cinderella	prince	2	0.00400802	1.66933605
+cinderella	prince charming	2	0.00400802	1.66933605
+cinderella ball	hickory	2	0.00400802	2.03397917
+cinderella ball	hickory hills	2	0.00400802	2.17708001
+cinderella ball	hickory hills illinois	2	0.00400802	2.25712272
+cinderella ball	hills	2	0.00400802	1.96944065
+cinderella ball	hills illinois	2	0.00400802	2.03397917
+cinderella ball	house	2	0.00400802	1.50335092
+cinderella ball	house hickory	2	0.00400802	2.25712272
+cinderella ball	house hickory hills	2	0.00400802	2.43944428
+cinderella ball	illinois	2	0.00400802	1.90881602
+cinderella ball	lexington	2	0.00400802	2.03397917
+cinderella ball	lexington house	2	0.00400802	2.25712272
+cinderella ball	lexington house hickory	2	0.00400802	2.54480479
+cinderella ball	prince	2	0.00400802	1.85165761
+cinderella ball	prince charming	2	0.00400802	1.85165761
+cinderella ball lexington	hickory	2	0.00400802	2.25712272
+cinderella ball lexington	hickory hills	2	0.00400802	2.40022356
+cinderella ball lexington	hickory hills illinois	2	0.00400802	2.48026627
+cinderella ball lexington	hills	2	0.00400802	2.19258420
+cinderella ball lexington	hills illinois	2	0.00400802	2.25712272
+cinderella ball lexington	house	2	0.00400802	1.72649447
+cinderella ball lexington	house hickory	2	0.00400802	2.48026627
+cinderella ball lexington	house hickory hills	2	0.00400802	2.66258783
+cinderella ball lexington	illinois	2	0.00400802	2.13195958
+cinderella ball lexington	prince	2	0.00400802	2.07480116
+cinderella ball lexington	prince charming	2	0.00400802	2.07480116
+city	county	2	0.00400802	2.63586476
+city	new	5	0.01002004	2.72979658
+city	new york	5	0.01002004	4.72222674
+city	york	5	0.01002004	3.82840887
+clear	sky	3	0.00601202	6.19731660
+coal	mine	3	0.00601202	6.02296321
+coal	pennsylvania	2	0.00400802	5.84064166
+columbus	drive	2	0.00400802	4.19198303
+columbus	drive view	2	0.00400802	5.37063803
+columbus	east	2	0.00400802	4.04888219
+columbus	view	2	0.00400802	3.53805656
+columbus drive	east	2	0.00400802	4.74202937
+columbus drive	view	2	0.00400802	4.23120374
+columbus drive view	east	2	0.00400802	5.43517655
+condensing	points	4	0.00801603	4.96517292
+condensing	room	4	0.00801603	3.64341708
+convention	march	2	0.00400802	5.25285499
+convention	national	2	0.00400802	3.71240995
+convention	park	2	0.00400802	4.47966510
+counties	curiosities	4	0.00801603	3.44274638
+counties	juneau	4	0.00801603	3.53805656
+counties	series	4	0.00801603	1.57094421
+counties	series curiosities	4	0.00801603	3.64341708
+county	court	7	0.01402806	4.08278374
+county	court house	7	0.01402806	4.77593092
+county	house	7	0.01402806	2.79001544
+county	nebraska	3	0.00601202	3.67731863
+county	webster	3	0.00601202	3.67731863
+county court	house	7	0.01402806	4.21140112
+county nebraska	webster	3	0.00601202	5.94600217
+court	house	7	0.01402806	3.51825394
+creek	near	2	0.00400802	6.35146728
+crimea	taken	5	0.01002004	6.19731660
+curiosities	juneau	4	0.00801603	3.44274638
+curiosities	juneau counties	4	0.00801603	3.66588994
+curiosities	series	4	0.00801603	1.47563403
+day	spectators	2	0.00400802	7.45007957
+dead	desert	2	0.00400802	3.42472788
+dead	desert cantos	2	0.00400802	3.57887856
+dead	nevada	2	0.00400802	3.06805294
+dead	series	2	0.00400802	1.10094058
+dead	series desert	2	0.00400802	3.57887856
+dead	series desert cantos	2	0.00400802	3.76120012
+dead animals	desert	2	0.00400802	3.55825927
+dead animals	desert cantos	2	0.00400802	3.71240995
+dead animals	nevada	2	0.00400802	3.20158433
+dead animals	series	2	0.00400802	1.23447197
+dead animals	series desert	2	0.00400802	3.71240995
+dead animals	series desert cantos	2	0.00400802	3.89473151
+death	valley	2	0.00400802	6.35146728
+demonstrators	march	2	0.00400802	4.74202937
+demonstrators	park	2	0.00400802	3.96883948
+demonstrators	war	2	0.00400802	5.14749448
+desert	nevada	2	0.00400802	3.20158433
+desert	pit	2	0.00400802	3.55825927
+desert	series	2	0.00400802	1.23447197
+desert cantos	nevada	2	0.00400802	3.35573501
+desert cantos	pit	2	0.00400802	3.71240995
+desert cantos	series	2	0.00400802	1.38862265
+desiderio	settignano	2	0.00400802	7.45007957
+distortion	untitled	2	0.00400802	3.74877760
+door	emma	2	0.00400802	5.65832010
+drive	east	2	0.00400802	3.56337437
+drive	rodeo	6	0.01202405	5.57827739
+drive	view	3	0.00601202	3.45801386
+drive view	east	2	0.00400802	4.74202937
+earthquake	fire	2	0.00400802	4.04888219
+earthquake	francisco	2	0.00400802	3.96883948
+earthquake	ruins	2	0.00400802	4.04888219
+earthquake	san	2	0.00400802	3.70057549
+earthquake	san francisco	2	0.00400802	4.74202937
+east	street	2	0.00400802	2.87022719
+east	view	3	0.00601202	3.31491301
+edward	untitled	2	0.00400802	3.74877760
+ellis	island	2	0.00400802	7.45007957
+falls	series	2	0.00400802	3.18038212
+femme	woman	2	0.00400802	5.57827739
+field	series	3	0.00601202	2.08176983
+field	series space	3	0.00601202	5.94600217
+field	space	3	0.00601202	5.25285499
+fiftieth	portfolio	2	0.00400802	4.00009202
+fiftieth anniversary	portfolio	2	0.00400802	5.09870431
+fire	francisco	2	0.00400802	3.78651792
+fire	francisco earthquake	2	0.00400802	4.55970781
+fire	san	2	0.00400802	3.51825394
+fire	san francisco	2	0.00400802	4.55970781
+fire	san francisco earthquake	2	0.00400802	4.96517292
+first	national	2	0.00400802	2.79611922
+first	national bank	2	0.00400802	4.33656426
+first	national bank building	2	0.00400802	4.74202937
+first	untitled	3	0.00601202	2.13933968
+first national	untitled	2	0.00400802	2.36248323
+first national bank	untitled	2	0.00400802	3.05563042
+francisco	ruins	2	0.00400802	3.78651792
+francisco	san	7	0.01402806	4.69097420
+francisco earthquake	ruins	2	0.00400802	4.55970781
+francisco earthquake	san	2	0.00400802	4.21140112
+garden	middle shoin music	2	0.00400802	2.80568867
+garden	music	2	0.00400802	2.44278318
+garden	music room	2	0.00400802	2.58254512
+garden	new	2	0.00400802	1.38862265
+garden	new palace	2	0.00400802	2.35940157
+garden	new palace seen	2	0.00400802	2.58254512
+garden	palace	2	0.00400802	2.24607288
+garden	palace seen	2	0.00400802	2.48723494
+garden	room	3	0.00601202	2.17708001
+garden	seen	3	0.00601202	2.54975530
+garden	shoin music	2	0.00400802	2.68790564
+garden	shoin music room	2	0.00400802	2.80568867
+gems	imperial	4	0.00801603	4.58787869
+gems	rock	2	0.00400802	3.48926640
+gems	series	4	0.00801603	1.92761915
+gems	series imperial	4	0.00801603	5.09870431
+general	sir	2	0.00400802	6.75693239
+general	taken	2	0.00400802	5.50416942
+gold	series	2	0.00400802	3.18038212
+grant	park	2	0.00400802	4.88513021
+grant	police	2	0.00400802	5.37063803
+grant park	police	2	0.00400802	6.06378521
+hat	man	4	0.00801603	2.73158070
+hat	man wearing	3	0.00601202	3.13704581
+hat	portrait	5	0.01002004	2.59804931
+hat	seated	3	0.00601202	2.78037086
+hat	seated man	3	0.00601202	3.13704581
+hat	seated man wearing	2	0.00400802	3.29119649
+hat	untitled	4	0.00801603	1.66933605
+hat	untitled portrait	5	0.01002004	2.95472425
+hat	wearing	3	0.00601202	2.73158070
+hickory	hills	2	0.00400802	1.96944065
+hickory	hills illinois	2	0.00400802	2.03397917
+hickory	house	2	0.00400802	1.50335092
+hickory	illinois	2	0.00400802	1.90881602
+hickory	lexington	2	0.00400802	2.03397917
+hickory	lexington house	2	0.00400802	2.25712272
+hickory	prince	2	0.00400802	1.85165761
+hickory	prince charming	2	0.00400802	1.85165761
+hickory hills	house	2	0.00400802	1.64645176
+hickory hills	illinois	2	0.00400802	2.05191687
+hickory hills	lexington	2	0.00400802	2.17708001
+hickory hills	lexington house	2	0.00400802	2.40022356
+hickory hills	prince	2	0.00400802	1.99475845
+hickory hills	prince charming	2	0.00400802	1.99475845
+hickory hills illinois	house	2	0.00400802	1.72649447
+hickory hills illinois	lexington	2	0.00400802	2.25712272
+hickory hills illinois	lexington house	2	0.00400802	2.48026627
+hickory hills illinois	prince	2	0.00400802	2.07480116
+hickory hills illinois	prince charming	2	0.00400802	2.07480116
+hills	house	2	0.00400802	1.43881240
+hills	house hickory	2	0.00400802	2.19258420
+hills	illinois	2	0.00400802	1.84427750
+hills	lexington	2	0.00400802	1.96944065
+hills	lexington house	2	0.00400802	2.19258420
+hills	lexington house hickory	2	0.00400802	2.48026627
+hills	prince	2	0.00400802	1.78711909
+hills	prince charming	2	0.00400802	1.78711909
+hills illinois	house	2	0.00400802	1.50335092
+hills illinois	house hickory	2	0.00400802	2.25712272
+hills illinois	lexington	2	0.00400802	2.03397917
+hills illinois	lexington house	2	0.00400802	2.25712272
+hills illinois	lexington house hickory	2	0.00400802	2.54480479
+hills illinois	prince	2	0.00400802	1.85165761
+hills illinois	prince charming	2	0.00400802	1.85165761
+holding	man	2	0.00400802	3.20158433
+holding	portrait	2	0.00400802	2.84490938
+holding	untitled	2	0.00400802	2.13933968
+holding	untitled portrait	2	0.00400802	3.20158433
+holding	wearing	2	0.00400802	3.48926640
+hollywood	suites	2	0.00400802	7.45007957
+house	illinois	2	0.00400802	1.37818777
+house	lexington	2	0.00400802	1.50335092
+house	prince	2	0.00400802	1.32102936
+house	prince charming	2	0.00400802	1.32102936
+house hickory	illinois	2	0.00400802	2.13195958
+house hickory	lexington	2	0.00400802	2.25712272
+house hickory	prince	2	0.00400802	2.07480116
+house hickory	prince charming	2	0.00400802	2.07480116
+house hickory hills	illinois	2	0.00400802	2.31428113
+house hickory hills	lexington	2	0.00400802	2.43944428
+house hickory hills	prince	2	0.00400802	2.25712272
+house hickory hills	prince charming	2	0.00400802	2.25712272
+illinois	lexington	2	0.00400802	1.90881602
+illinois	lexington house	2	0.00400802	2.13195958
+illinois	lexington house hickory	2	0.00400802	2.41964165
+illinois	prince charming	2	0.00400802	1.72649447
+imperial	rock	2	0.00400802	3.82573864
+imperial	series	4	0.00801603	2.26409139
+imperial gems	rock	2	0.00400802	4.33656426
+imperial gems	series	4	0.00801603	2.77491701
+john	public	2	0.00400802	6.75693239
+juneau	series	4	0.00801603	1.57094421
+juneau	series curiosities	4	0.00801603	3.64341708
+juneau counties	series	4	0.00801603	1.79408776
+juneau counties	series curiosities	4	0.00801603	3.86656063
+kazakhstan	nuclear	3	0.00601202	2.65016531
+kazakhstan	nuclear test	3	0.00601202	2.90147974
+kazakhstan	nuclear test site	3	0.00601202	3.05563042
+kazakhstan	opytnoe	3	0.00601202	2.36248323
+kazakhstan	opytnoe pole	3	0.00601202	2.65016531
+kazakhstan	pole	3	0.00601202	2.54480479
+kazakhstan	site	3	0.00601202	2.36248323
+kazakhstan	test	3	0.00601202	2.54480479
+kazakhstan	test site	3	0.00601202	2.65016531
+kazakhstan nuclear	opytnoe	3	0.00601202	2.76794834
+kazakhstan nuclear	opytnoe pole	3	0.00601202	3.05563042
+kazakhstan nuclear	pole	3	0.00601202	2.95026990
+kazakhstan nuclear	site	3	0.00601202	2.76794834
+kazakhstan nuclear	test	3	0.00601202	2.95026990
+kazakhstan nuclear	test site	3	0.00601202	3.05563042
+kazakhstan nuclear test	opytnoe	3	0.00601202	3.17341345
+kazakhstan nuclear test	opytnoe pole	3	0.00601202	3.46109552
+kazakhstan nuclear test	pole	3	0.00601202	3.35573501
+kazakhstan nuclear test	site	3	0.00601202	3.17341345
+kelmscott	manor	5	0.01002004	5.86084436
+kelmscott	thames	2	0.00400802	5.50416942
+knoxville	tennessee	3	0.00601202	7.04461446
+lake	prospects	2	0.00400802	3.62143817
+lake	series	2	0.00400802	0.73803508
+lake	series american	2	0.00400802	4.31458535
+lake	series american prospects	2	0.00400802	5.00773253
+lake	south	2	0.00400802	3.75496957
+lake	street	2	0.00400802	2.44278318
+lake	street view	2	0.00400802	4.09144180
+lake	view	3	0.00601202	2.88746900
+lake	view south	2	0.00400802	4.31458535
+lake street	street	2	0.00400802	4.19198303
+lake street	view	2	0.00400802	4.23120374
+lexington	prince	2	0.00400802	1.85165761
+lexington	prince charming	2	0.00400802	1.85165761
+lexington house	prince	2	0.00400802	2.07480116
+lexington house	prince charming	2	0.00400802	2.07480116
+lexington house hickory	prince	2	0.00400802	2.36248323
+lexington house hickory	prince charming	2	0.00400802	2.36248323
+life	raftman	2	0.00400802	4.23120374
+life	series	2	0.00400802	1.57094421
+life	story	2	0.00400802	4.23120374
+life	wisonsin	2	0.00400802	4.74202937
+looking	west	2	0.00400802	6.53378884
+man	portrait	5	0.01002004	2.73158070
+man	seated	4	0.00801603	3.20158433
+man	untitled	5	0.01002004	2.02601100
+man	untitled portrait	5	0.01002004	3.08825564
+man	wearing	3	0.00601202	2.86511209
+man wearing	portrait	3	0.00601202	2.91390226
+man wearing	seated	2	0.00400802	3.20158433
+man wearing	untitled	3	0.00601202	2.20833255
+man wearing	untitled portrait	3	0.00601202	3.27057720
+manor	thames	2	0.00400802	5.50416942
+march	park	2	0.00400802	4.47966510
+mexico	new	3	0.00601202	3.95357201
+middle	music	2	0.00400802	2.29968233
+middle	music room	2	0.00400802	2.43944428
+middle	new	3	0.00601202	1.65098692
+middle	new palace	3	0.00601202	2.62176583
+middle	new palace seen	2	0.00400802	2.43944428
+middle	palace	3	0.00601202	2.50843715
+middle	palace seen	2	0.00400802	2.34413410
+middle	room	2	0.00400802	1.62851406
+middle	seen	2	0.00400802	2.00118934
+middle	shoin	3	0.00601202	2.37490575
+middle	shoin music	2	0.00400802	2.54480479
+middle	shoin music room	2	0.00400802	2.66258783
+middle	untitled	2	0.00400802	1.04072739
+middle shoin	music	2	0.00400802	2.65635728
+middle shoin	music room	2	0.00400802	2.79611922
+middle shoin	new	3	0.00601202	2.00766186
+middle shoin	new palace	3	0.00601202	2.97844078
+middle shoin	new palace seen	2	0.00400802	2.79611922
+middle shoin	palace	3	0.00601202	2.86511209
+middle shoin	palace seen	2	0.00400802	2.70080904
+middle shoin	room	2	0.00400802	1.98518900
+middle shoin	seen	2	0.00400802	2.35786429
+middle shoin music	new	2	0.00400802	1.87413047
+middle shoin music	new palace	2	0.00400802	2.84490938
+middle shoin music	new palace seen	2	0.00400802	3.06805294
+middle shoin music	palace	2	0.00400802	2.73158070
+middle shoin music	palace seen	2	0.00400802	2.97274276
+middle shoin music	room	2	0.00400802	2.25712272
+middle shoin music	seen	2	0.00400802	2.62979800
+milwaukee	wegman	2	0.00400802	7.45007957
+mine	pennsylvania	2	0.00400802	5.84064166
+monument	national	2	0.00400802	3.71240995
+monument	portfolio	2	0.00400802	4.00009202
+monument	valley	2	0.00400802	5.25285499
+monuments	national	2	0.00400802	3.01926277
+monuments	national parks	2	0.00400802	4.27202574
+monuments	parks	2	0.00400802	4.04888219
+monuments	portfolio	2	0.00400802	3.30694484
+monuments	portfolio two	2	0.00400802	4.27202574
+monuments	two	2	0.00400802	4.04888219
+music	new	2	0.00400802	1.51122497
+music	new palace	2	0.00400802	2.48200389
+music	new palace seen	2	0.00400802	2.70514744
+music	palace	2	0.00400802	2.36867520
+music	palace seen	2	0.00400802	2.60983726
+music	room	3	0.00601202	2.29968233
+music	seen	2	0.00400802	2.26689251
+music	shoin	2	0.00400802	2.23514381
+music room	new	2	0.00400802	1.65098692
+music room	new palace	2	0.00400802	2.62176583
+music room	new palace seen	2	0.00400802	2.84490938
+music room	palace	2	0.00400802	2.50843715
+music room	palace seen	2	0.00400802	2.74959920
+music room	seen	2	0.00400802	2.40665445
+music room	shoin	2	0.00400802	2.37490575
+national	park	3	0.00601202	3.34468517
+national	parks	2	0.00400802	3.20158433
+national	portfolio	3	0.00601202	2.86511209
+national	portfolio two	2	0.00400802	3.42472788
+national	two	2	0.00400802	3.20158433
+national	untitled	2	0.00400802	1.10972027
+national bank	untitled	2	0.00400802	2.65016531
+national bank building	untitled	2	0.00400802	3.05563042
+national monument	portfolio	2	0.00400802	5.09870431
+national parks	portfolio	2	0.00400802	3.71240995
+national parks	portfolio two	2	0.00400802	4.67749085
+national parks	two	2	0.00400802	4.45434730
+near	water	2	0.00400802	6.35146728
+near	wisconsin	2	0.00400802	6.35146728
+nebraska	webster	3	0.00601202	4.84738988
+nebraska	webster county	3	0.00601202	5.94600217
+nevada	pit	2	0.00400802	3.20158433
+nevada	series	2	0.00400802	0.87779703
+nevada	series desert	2	0.00400802	3.35573501
+nevada	series desert cantos	2	0.00400802	3.53805656
+new	new york	2	0.00400802	2.44949461
+new	palace	3	0.00601202	1.71997979
+new	palace seen	2	0.00400802	1.55567674
+new	room	2	0.00400802	0.84005670
+new	seen	2	0.00400802	1.21273198
+new	shoin	3	0.00601202	1.58644839
+new	shoin music	2	0.00400802	1.75634743
+new	shoin music room	2	0.00400802	1.87413047
+new	street	2	0.00400802	1.38862265
+new	untitled	2	0.00400802	0.25227003
+new	year	2	0.00400802	3.95357201
+new	york	15	0.03006012	3.57057976
+new	york city	5	0.01002004	3.95357201
+new palace	room	2	0.00400802	1.81083562
+new palace	seen	2	0.00400802	2.18351090
+new palace	shoin	3	0.00601202	2.55722731
+new palace	shoin music	2	0.00400802	2.72712635
+new palace	shoin music room	2	0.00400802	2.84490938
+new palace seen	room	2	0.00400802	2.03397917
+new palace seen	shoin	2	0.00400802	2.37490575
+new palace seen	shoin music	2	0.00400802	2.95026990
+new palace seen	shoin music room	2	0.00400802	3.06805294
+new york	street	2	0.00400802	3.38105282
+north	view	2	0.00400802	4.92435093
+nuclear	opytnoe	3	0.00601202	2.36248323
+nuclear	opytnoe pole	3	0.00601202	2.65016531
+nuclear	opytnoe pole kazakhstan	3	0.00601202	3.05563042
+nuclear	pole	3	0.00601202	2.54480479
+nuclear	pole kazakhstan	3	0.00601202	2.90147974
+nuclear	site	3	0.00601202	2.36248323
+nuclear	test	3	0.00601202	2.54480479
+nuclear	test site	3	0.00601202	2.65016531
+nuclear test	opytnoe	3	0.00601202	2.61379766
+nuclear test	opytnoe pole	3	0.00601202	2.90147974
+nuclear test	opytnoe pole kazakhstan	3	0.00601202	3.30694484
+nuclear test	pole	3	0.00601202	2.79611922
+nuclear test	pole kazakhstan	3	0.00601202	3.15279416
+nuclear test	site	3	0.00601202	2.61379766
+nuclear test site	opytnoe	3	0.00601202	2.76794834
+nuclear test site	opytnoe pole	3	0.00601202	3.05563042
+nuclear test site	opytnoe pole kazakhstan	3	0.00601202	3.46109552
+nuclear test site	pole	3	0.00601202	2.95026990
+nuclear test site	pole kazakhstan	3	0.00601202	3.30694484
+old	san	2	0.00400802	5.31001341
+opposite	seen	2	0.00400802	4.70923955
+opytnoe	pole	3	0.00601202	2.25712272
+opytnoe	pole kazakhstan	3	0.00601202	2.61379766
+opytnoe	pole kazakhstan nuclear	3	0.00601202	3.17341345
+opytnoe	site	3	0.00601202	2.07480116
+opytnoe	test	3	0.00601202	2.25712272
+opytnoe	test site	3	0.00601202	2.36248323
+opytnoe pole	site	3	0.00601202	2.36248323
+opytnoe pole	test	3	0.00601202	2.54480479
+opytnoe pole	test site	3	0.00601202	2.65016531
+opytnoe pole kazakhstan	site	3	0.00601202	2.76794834
+opytnoe pole kazakhstan	test	3	0.00601202	2.95026990
+opytnoe pole kazakhstan	test site	3	0.00601202	3.05563042
+outside	place	2	0.00400802	5.25285499
+outside	resting	2	0.00400802	5.65832010
+outside	resting place	2	0.00400802	6.35146728
+outside resting	place	2	0.00400802	6.35146728
+palace	room	2	0.00400802	1.69750693
+palace	seen	2	0.00400802	2.07018222
+palace	shoin	3	0.00601202	2.44389863
+palace	shoin music	2	0.00400802	2.61379766
+palace	shoin music room	2	0.00400802	2.73158070
+palace seen	room	2	0.00400802	1.93866899
+palace seen	shoin	2	0.00400802	2.27959557
+palace seen	shoin music	2	0.00400802	2.85495972
+palace seen	shoin music room	2	0.00400802	2.97274276
+panthers	series	2	0.00400802	2.08176983
+panthers	series black	2	0.00400802	6.35146728
+par	versailles	2	0.00400802	7.45007957
+park	police	2	0.00400802	4.19198303
+parks	portfolio	2	0.00400802	3.48926640
+parks	portfolio two	2	0.00400802	4.45434730
+parks	two	2	0.00400802	4.23120374
+path	stone	2	0.00400802	7.45007957
+photographer	series	5	0.01002004	1.42252420
+photographer	trading	6	0.01202405	3.20039456
+photographer	trading cards	6	0.01202405	3.43219617
+photographer trading	series	5	0.01002004	1.95660669
+photographer trading cards	series	5	0.01002004	2.39192476
+pit	series	2	0.00400802	1.23447197
+pit	series desert	2	0.00400802	3.71240995
+pit	series desert cantos	2	0.00400802	3.89473151
+place	resting	2	0.00400802	5.65832010
+plaza	untitled	2	0.00400802	3.74877760
+points	room	4	0.00801603	3.23795197
+points	room condensing	4	0.00801603	5.65832010
+pole	site	3	0.00601202	2.25712272
+pole	test	3	0.00601202	2.43944428
+pole	test site	3	0.00601202	2.54480479
+pole kazakhstan	site	3	0.00601202	2.61379766
+pole kazakhstan	test	3	0.00601202	2.79611922
+pole kazakhstan	test site	3	0.00601202	2.90147974
+pole kazakhstan nuclear	site	3	0.00601202	3.17341345
+pole kazakhstan nuclear	test	3	0.00601202	3.35573501
+pole kazakhstan nuclear	test site	3	0.00601202	3.46109552
+portfolio	two	2	0.00400802	3.48926640
+portrait	seated	3	0.00601202	2.55722731
+portrait	seated man	3	0.00601202	2.91390226
+portrait	seated man wearing	2	0.00400802	3.06805294
+portrait	self	2	0.00400802	4.45434730
+portrait	untitled	10	0.02004008	2.36248323
+portrait	wearing	3	0.00601202	2.50843715
+portrait	woman	2	0.00400802	2.58254512
+prospects	series	2	0.00400802	1.79408776
+prospects	series american	2	0.00400802	5.37063803
+provincetown	sky	2	0.00400802	5.50416942
+public	visits	2	0.00400802	6.75693239
+raftman	series	2	0.00400802	1.57094421
+raftman	story	2	0.00400802	4.23120374
+raftman	wisonsin	2	0.00400802	4.74202937
+rock	series	3	0.00601202	1.57094421
+rock	series imperial	2	0.00400802	4.33656426
+rock	series imperial gems	2	0.00400802	5.43517655
+room	seen	3	0.00601202	2.00118934
+room	shoin	3	0.00601202	1.96944065
+room	shoin music	2	0.00400802	2.13933968
+room	untitled	3	0.00601202	1.04072739
+room	untitled variant	2	0.00400802	3.64341708
+room	variant	2	0.00400802	3.08380129
+ruins	san	2	0.00400802	3.51825394
+ruins	san francisco	2	0.00400802	4.55970781
+ruins	san francisco earthquake	2	0.00400802	4.96517292
+seated	untitled	3	0.00601202	1.85165761
+seated	untitled portrait	3	0.00601202	2.91390226
+seated	wearing	2	0.00400802	2.79611922
+seated man	untitled	3	0.00601202	2.20833255
+seated man	untitled portrait	3	0.00601202	3.27057720
+seated man	wearing	2	0.00400802	3.15279416
+seated man wearing	untitled	2	0.00400802	2.36248323
+seated man wearing	untitled portrait	2	0.00400802	3.42472788
+seen	shoin	3	0.00601202	2.34211593
+seen	shoin music	2	0.00400802	2.51201497
+seen	shoin music room	2	0.00400802	2.62979800
+series	space	3	0.00601202	2.48723494
+series	space field	3	0.00601202	3.18038212
+series	story	2	0.00400802	1.57094421
+series	trading	5	0.01002004	1.42252420
+series	trading cards	5	0.01002004	1.65432582
+shoin	untitled	2	0.00400802	0.97618887
+shoin	untitled variant	2	0.00400802	3.98434367
+shoin	variant	2	0.00400802	3.42472788
+site	test	3	0.00601202	2.25712272
+south	street	2	0.00400802	3.63236724
+south	view	3	0.00601202	4.07705307
+standing	woman	2	0.00400802	5.57827739
+store	window	2	0.00400802	7.45007957
+story	wisonsin	2	0.00400802	4.74202937
+street	street view	3	0.00601202	4.37430459
+street	untitled	2	0.00400802	1.18382824
+street	view	5	0.01002004	3.27569230
+street	view south	2	0.00400802	4.19198303
+street	york	2	0.00400802	2.48723494
+untitled	variant	3	0.00601202	2.90147974
+untitled	wearing	3	0.00601202	1.80286745
+untitled	woman	3	0.00601202	2.28244053
+untitled portrait	wearing	3	0.00601202	2.86511209
+untitled portrait	woman	2	0.00400802	2.93922006
+virginia	west	3	0.00601202	6.53378884

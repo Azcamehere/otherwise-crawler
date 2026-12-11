@@ -1,0 +1,630 @@
+{"term": "abatement", "context": {"pollution": 0.95645617, "productivity": 0.29187598}}
+{"term": "academic", "context": {"commercialization": 0.42939902, "driving": 0.36461955, "evidence": 0.14942679, "industrial": 0.28377946, "life": 0.29984007, "science": 0.37275137, "science driving": 0.4941785, "scientific": 0.32672599}}
+{"term": "academic science", "context": {"driving": 0.90973009, "evidence": 0.41520014}}
+{"term": "academic science driving", "context": {}}
+{"term": "access", "context": {"internet": 1.0}}
+{"term": "accounting", "context": {"firm": 0.39663245, "firm level": 0.61996346, "growth": 0.48900278, "level": 0.46819258}}
+{"term": "across", "context": {"countries": 0.40255557, "european": 0.4172202, "european countries": 0.59442284, "evidence": 0.13892641, "knowledge": 0.24621196, "time": 0.48022591}}
+{"term": "activity", "context": {"inventive": 1.0}}
+{"term": "adjustment", "context": {}}
+{"term": "adoption", "context": {"change": 0.68708131, "technology": 0.72658054}}
+{"term": "advanced", "context": {"joint": 0.36453859, "joint ventures": 0.38821704, "program": 0.3942823, "success": 0.38821704, "technology": 0.28865434, "technology program": 0.44047525, "ventures": 0.36453859}}
+{"term": "advanced technology", "context": {"joint": 0.43083754, "joint ventures": 0.4556751, "program": 0.46203726, "success": 0.4556751, "ventures": 0.43083754}}
+{"term": "advanced technology program", "context": {"joint": 0.48686491, "joint ventures": 0.51279875, "success": 0.51279875, "ventures": 0.48686491}}
+{"term": "advantage", "context": {}}
+{"term": "advertising", "context": {}}
+{"term": "after", "context": {}}
+{"term": "age", "context": {"growth": 0.47404107, "internet": 0.88050273}}
+{"term": "agglomeration", "context": {}}
+{"term": "aggregation", "context": {}}
+{"term": "agricultural", "context": {"evidence": 1.0}}
+{"term": "allocation", "context": {"theory": 1.0}}
+{"term": "american", "context": {}}
+{"term": "among", "context": {}}
+{"term": "analysis", "context": {"empirical": 0.42557918, "innovations": 0.70128852, "level": 0.30248281, "patent": 0.26729419, "using": 0.40513546}}
+{"term": "analyzing", "context": {}}
+{"term": "application", "context": {"canadian": 0.38763806, "data": 0.21496236, "dynamic": 0.34963055, "empirical": 0.37551043, "margins": 0.5273142, "patent": 0.21193282, "spillovers": 0.26799131, "theory": 0.38142259}}
+{"term": "approach", "context": {}}
+{"term": "approaches", "context": {}}
+{"term": "appropriability", "context": {}}
+{"term": "artificial", "context": {"decision": 0.61118184, "impact": 0.43090899, "intelligence": 0.66390827}}
+{"term": "artificial intelligence", "context": {"decision": 0.64097467, "impact": 0.47136513, "prediction": 0.60577751}}
+{"term": "assessing", "context": {"productivity": 1.0}}
+{"term": "assets", "context": {}}
+{"term": "auto", "context": {}}
+{"term": "automobile", "context": {"industry": 0.50055069, "prices": 0.67373272, "quality": 0.54362969}}
+{"term": "automobile industry", "context": {}}
+{"term": "banking", "context": {}}
+{"term": "based", "context": {"data": 0.76350588, "firm": 0.64580087}}
+{"term": "basic", "context": {"research": 1.0}}
+{"term": "behavior", "context": {"firm": 0.41014151, "markup": 0.9120219}}
+{"term": "bell", "context": {"productivity": 0.27553275, "system": 0.96129168}}
+{"term": "bell system", "context": {"productivity": 1.0}}
+{"term": "best", "context": {}}
+{"term": "better", "context": {}}
+{"term": "between", "context": {}}
+{"term": "beyond", "context": {}}
+{"term": "biotechnology", "context": {"enterprises": 0.67189812, "firms": 0.3411821, "japanese": 0.35912349, "organizational": 0.55061603}}
+{"term": "biotechnology enterprises", "context": {}}
+{"term": "black", "context": {"gap": 0.70710678, "pink": 0.70710678}}
+{"term": "boundaries", "context": {}}
+{"term": "breakthrough", "context": {}}
+{"term": "burden", "context": {"knowledge": 1.0}}
+{"term": "business", "context": {}}
+{"term": "buyouts", "context": {}}
+{"term": "canada", "context": {"comparison": 1.0}}
+{"term": "canadian", "context": {"application": 0.30973999, "growth": 0.13162044, "industries": 0.33571447, "insurance": 0.41057807, "life": 0.31560993, "life insurance": 0.51695048, "margins": 0.41057807, "productivity": 0.07170558, "productivity growth": 0.25474531}}
+{"term": "canadian life", "context": {"insurance": 1.0}}
+{"term": "canadian life insurance", "context": {}}
+{"term": "capacity", "context": {"economic": 0.57408032, "measurement": 0.42487911, "productivity": 0.19727739, "utilization": 0.67155875}}
+{"term": "capacity utilization", "context": {"economic": 0.76259556, "measurement": 0.59200628, "productivity": 0.26072317}}
+{"term": "capital", "context": {"change": 0.08954913, "depreciation": 0.29737752, "economic": 0.15824184, "endogenous": 0.28180742, "evidence": 0.02597458, "firms": 0.08516873, "growth": 0.07939074, "high": 0.17898923, "high tech": 0.34100156, "human": 0.26275116, "intellectual": 0.23004397, "investment": 0.17898923, "level": 0.05054237, "manufacturing": 0.08516873, "manufacturing industries": 0.23401674, "market": 0.09416642, "measurement": 0.10973652, "physical": 0.34100156, "price": 0.08100209, "production": 0.07702932, "productivity measurement": 0.12879278, "public": 0.14874327, "retirement": 0.34100156, "structure": 0.13622347, "tech": 0.22261327, "utilization": 0.21255471}}
+{"term": "capital utilization", "context": {}}
+{"term": "case", "context": {}}
+{"term": "century", "context": {"twentieth": 1.0}}
+{"term": "ceo", "context": {}}
+{"term": "challenges", "context": {}}
+{"term": "change", "context": {"adoption": 0.32029474, "capital": 0.09005205, "efficiency": 0.3046372, "embodied": 0.3046372, "germany": 0.39898461, "growth": 0.05721466, "impact": 0.15076319, "model": 0.27993143, "organizational": 0.3046372, "production": 0.13352985, "productivity": 0.02877872, "quality": 0.21519848, "structure": 0.19305644, "system": 0.29139893, "technical": 0.32621976, "technological": 0.23187234}}
+{"term": "changing", "context": {}}
+{"term": "characteristics", "context": {}}
+{"term": "chinese", "context": {"productivity": 1.0}}
+{"term": "choice", "context": {}}
+{"term": "choosing", "context": {}}
+{"term": "citations", "context": {"evidence": 0.0522805, "flow": 0.34547907, "flows": 0.3339514, "international": 0.31431134, "international knowledge": 0.37363511, "knowledge": 0.24297577, "knowledge flows": 0.37363511, "knowledge spillovers": 0.37363511, "localization": 0.3339514, "patent": 0.22642792, "spillovers": 0.16418237}}
+{"term": "clinical", "context": {}}
+{"term": "clusters", "context": {"innovation": 1.0}}
+{"term": "collaboration", "context": {}}
+{"term": "collaborations", "context": {}}
+{"term": "collaborative", "context": {}}
+{"term": "commercial", "context": {}}
+{"term": "commercialization", "context": {"academic": 0.87717068, "evidence": 0.48017871}}
+{"term": "comparative", "context": {}}
+{"term": "comparing", "context": {"growth": 0.52562852, "productivity": 0.31130871, "productivity growth": 0.79170799}}
+{"term": "comparison", "context": {"canada": 0.59378878, "growth": 0.16994983, "investment": 0.34856181, "korean": 0.59378878, "manufacturing": 0.20092047, "productivity": 0.10404723, "productivity growth": 0.30537949}}
+{"term": "comparisons", "context": {}}
+{"term": "competition", "context": {"dynamic": 0.45737489, "effects": 0.49351205, "evidence": 0.20709689, "innovation": 0.34686244, "model": 0.6197188}}
+{"term": "complementarities", "context": {}}
+{"term": "computer", "context": {"productivity": 1.0}}
+{"term": "computers", "context": {"mainframe": 1.0}}
+{"term": "conditions", "context": {}}
+{"term": "consequences", "context": {}}
+{"term": "constraints", "context": {"financing": 1.0}}
+{"term": "consumer", "context": {}}
+{"term": "consumption", "context": {}}
+{"term": "contracts", "context": {"role": 0.77072409, "university": 0.63716903}}
+{"term": "contribution", "context": {"growth": 1.0}}
+{"term": "contributions", "context": {}}
+{"term": "convergence", "context": {}}
+{"term": "corporate", "context": {"research": 1.0}}
+{"term": "cost", "context": {"evidence": 0.5466577, "price": 0.83735617}}
+{"term": "costs", "context": {"effects": 1.0}}
+{"term": "countries", "context": {"across": 0.39714745, "developing": 0.5475204, "european": 0.41427886, "evidence": 0.09814333, "oecd": 0.47643812, "panel": 0.3166503, "patent": 0.16795168, "productivity": 0.0759459}}
+{"term": "country", "context": {}}
+{"term": "covid", "context": {}}
+{"term": "cpi", "context": {}}
+{"term": "creation", "context": {}}
+{"term": "creative", "context": {"destruction": 1.0}}
+{"term": "creative destruction", "context": {}}
+{"term": "credit", "context": {}}
+{"term": "cross", "context": {}}
+{"term": "crowd", "context": {}}
+{"term": "crowdfunding", "context": {}}
+{"term": "crowds", "context": {}}
+{"term": "cycle", "context": {"life": 1.0}}
+{"term": "data", "context": {"application": 0.1661137, "based": 0.31867414, "estimates": 0.22566705, "evidence": 0.02108439, "exploration": 0.15569865, "firm": 0.11397451, "firm level": 0.19123367, "french": 0.18209091, "french manufacturing": 0.19872879, "innovation": 0.05119716, "level": 0.1508956, "manufacturing": 0.08599, "missing": 0.36650734, "panel": 0.24149919, "patent": 0.12279411, "patent renewal": 0.36650734, "renewal": 0.30160174, "research": 0.00902061, "technology": 0.07290283, "using": 0.25981186, "using patent": 0.36650734}}
+{"term": "data evidence", "context": {"panel": 0.92605919, "productivity": 0.37737828}}
+{"term": "database", "context": {}}
+{"term": "death", "context": {}}
+{"term": "decision", "context": {"artificial": 0.56094925, "artificial intelligence": 0.62527931, "intelligence": 0.54255113}}
+{"term": "decline", "context": {}}
+{"term": "declining", "context": {}}
+{"term": "decomposition", "context": {}}
+{"term": "deflators", "context": {"errors": 0.72485914, "output": 0.68889711}}
+{"term": "demand", "context": {"dynamic": 0.25305802, "dynamic factor": 0.33258089, "estimation": 0.51686402, "factor": 0.29476026, "measurement": 0.19663781, "models": 0.23170223, "production": 0.19894915, "productivity": 0.04390851, "productivity measurement": 0.26129044, "rates": 0.42262317, "spillovers": 0.18376473, "theory": 0.23834004}}
+{"term": "demand models", "context": {"dynamic": 0.40013461, "dynamic factor": 0.50059939, "factor": 0.40013461, "measurement": 0.32885644, "productivity": 0.08322242, "productivity measurement": 0.41053499, "theory": 0.38154073}}
+{"term": "depreciation", "context": {"capital": 0.55864305, "rate": 0.82940819}}
+{"term": "depreciation rate", "context": {}}
+{"term": "design", "context": {}}
+{"term": "destruction", "context": {"creative": 1.0}}
+{"term": "detailed", "context": {}}
+{"term": "determinants", "context": {"research": 1.0}}
+{"term": "developing", "context": {"countries": 1.0}}
+{"term": "developing countries", "context": {}}
+{"term": "development", "context": {"evidence": 0.26781926, "impact": 0.56672572, "productivity": 0.14319539, "research": 0.56451149, "technology": 0.51760666}}
+{"term": "differentiation", "context": {"product": 1.0}}
+{"term": "diffusion", "context": {"knowledge": 1.0}}
+{"term": "digital", "context": {"innovation": 1.0}}
+{"term": "direction", "context": {}}
+{"term": "disclosure", "context": {"evidence": 0.16966767, "knowledge": 0.29328949, "patent": 0.25120103, "scientific": 0.43135094, "scientific knowledge": 0.69452212, "university": 0.39200458}}
+{"term": "dispersion", "context": {}}
+{"term": "distribution", "context": {"wealth": 1.0}}
+{"term": "doing", "context": {"learning": 1.0}}
+{"term": "drive", "context": {}}
+{"term": "driven", "context": {"innovation": 1.0}}
+{"term": "driving", "context": {"academic": 0.46060409, "academic science": 0.65061303, "innovation": 0.28703632, "science": 0.53118425}}
+{"term": "drugs", "context": {}}
+{"term": "durable", "context": {}}
+{"term": "during", "context": {}}
+{"term": "dynamic", "context": {"application": 0.32136335, "competition": 0.36984835, "demand": 0.27404058, "demand models": 0.34298812, "factor": 0.27404058, "factor demand": 0.35124214, "factor demand models": 0.38046383, "measurement": 0.21294223, "models": 0.29607408, "productivity": 0.10444413, "productivity measurement": 0.2829556}}
+{"term": "dynamic factor", "context": {"demand": 0.44301503, "demand models": 0.52782467, "measurement": 0.36786037, "models": 0.41456801, "productivity": 0.10886746, "productivity measurement": 0.45398104}}
+{"term": "dynamic factor demand", "context": {"measurement": 0.44033904, "models": 0.49269436, "productivity": 0.15002991, "productivity measurement": 0.53687303, "theory": 0.50260539}}
+{"term": "dynamics", "context": {}}
+{"term": "early", "context": {}}
+{"term": "econometric", "context": {"firm": 0.37879525, "firm level": 0.5723225, "level": 0.4408056, "using": 0.57849075}}
+{"term": "economic", "context": {"capacity": 0.40591293, "capacity utilization": 0.47160141, "capital": 0.20081092, "growth": 0.20331386, "impact": 0.27742387, "measurement": 0.25324123, "performance": 0.5155427, "utilization": 0.35254199}}
+{"term": "economic growth", "context": {}}
+{"term": "economic performance", "context": {}}
+{"term": "economics", "context": {}}
+{"term": "economies", "context": {}}
+{"term": "economy", "context": {}}
+{"term": "education", "context": {}}
+{"term": "effect", "context": {}}
+{"term": "effective", "context": {}}
+{"term": "effects", "context": {"competition": 0.35163419, "costs": 0.51893685, "estimating": 0.43578369, "evidence": 0.08888815, "industry": 0.27507004, "innovation": 0.14868101, "licensing": 0.37132786, "productivity": 0.06764547, "welfare": 0.41111989}}
+{"term": "efficiency", "context": {"change": 0.44929988, "technical": 0.57577337, "technical change": 0.68309198}}
+{"term": "effort", "context": {}}
+{"term": "elasticities", "context": {"models": 0.73078651, "price": 0.68260609}}
+{"term": "embodied", "context": {"change": 0.44929988, "technical": 0.57577337, "technical change": 0.68309198}}
+{"term": "empirical", "context": {"analysis": 0.41373759, "application": 0.35325024, "evidence": 0.14390458, "firm": 0.16454537, "innovation": 0.1671362, "investment": 0.3347244, "models": 0.28114777, "patents": 0.29236915, "survey": 0.51818734, "theory": 0.28850464}}
+{"term": "empirical analysis", "context": {}}
+{"term": "empirical application", "context": {}}
+{"term": "empirical evidence", "context": {"patents": 1.0}}
+{"term": "employee", "context": {"firm": 0.29588727, "social": 0.63633977, "spinoffs": 0.71240608}}
+{"term": "employee spinoffs", "context": {}}
+{"term": "endogenous", "context": {"capital": 0.86738091, "productivity": 0.49764481}}
+{"term": "energy", "context": {}}
+{"term": "engineers", "context": {}}
+{"term": "enhancing", "context": {}}
+{"term": "enough", "context": {}}
+{"term": "enterprises", "context": {"biotechnology": 1.0}}
+{"term": "entrepreneurial", "context": {"evidence": 0.34259714, "strategy": 0.93948241}}
+{"term": "entrepreneurial strategy", "context": {}}
+{"term": "entrepreneurs", "context": {}}
+{"term": "entrepreneurship", "context": {"evidence": 0.21413561, "growth": 0.26802099, "high": 0.43832843, "high growth": 0.74670975, "innovation": 0.36414754}}
+{"term": "entrepreneurship evidence", "context": {}}
+{"term": "entry", "context": {"firm": 0.30011168, "scientists": 0.51003123, "star": 0.53800434, "star scientists": 0.60029364}}
+{"term": "equipment", "context": {}}
+{"term": "errors", "context": {"deflators": 0.57461981, "output": 0.50593134, "output deflators": 0.64330828}}
+{"term": "estimates", "context": {"data": 0.35112517, "european": 0.63837442, "patent": 0.4065576, "value": 0.55127138}}
+{"term": "estimating", "context": {"effects": 0.4751687, "welfare": 0.56061605, "welfare effects": 0.67817723}}
+{"term": "estimation", "context": {"demand": 1.0}}
+{"term": "ethnic", "context": {"inventors": 1.0}}
+{"term": "ethnic inventors", "context": {}}
+{"term": "european", "context": {"across": 0.48237594, "countries": 0.48549766, "estimates": 0.52656891, "patent": 0.26250763, "value": 0.43060468}}
+{"term": "european countries", "context": {"across": 1.0}}
+{"term": "evaluating", "context": {}}
+{"term": "evaluation", "context": {}}
+{"term": "evidence", "context": {"academic": 0.11514535, "academic science": 0.18113309, "across": 0.09625089, "agricultural": 0.23105088, "capital": 0.02190409, "citations": 0.03846899, "commercialization": 0.18113309, "competition": 0.10828148, "cost": 0.18113309, "countries": 0.06892151, "data": 0.01621565, "development": 0.09625089, "disclosure": 0.10201526, "effects": 0.06522756, "empirical": 0.09091392, "entrepreneurial": 0.18113309, "entrepreneurship": 0.11514535, "experiment": 0.23105088, "experimental": 0.23105088, "firms": 0.01530977, "funds": 0.23105088, "human": 0.11514535, "human capital": 0.15193305, "impact": 0.02289743, "industry": 0.05209747, "information": 0.10201526, "innovation": 0.07525668, "inventions": 0.18113309, "japanese": 0.02701376, "knowledge": 0.03972147, "life": 0.11049754, "market": 0.08888516, "market value": 0.19426318, "micro": 0.23105088, "new": 0.11514535, "oil": 0.23105088, "opportunity": 0.16506315, "panel": 0.09812154, "panel data": 0.19426318, "patent": 0.04361519, "patent citations": 0.07281522, "patents": 0.11758681, "price": 0.01179609, "production": 0.0084459, "products": 0.23105088, "quality": 0.07693155, "science": 0.10828148, "scientists": 0.12273301, "spillovers": 0.02701376, "startup": 0.18113309, "technological": 0.12011396, "technological opportunity": 0.19426318, "technology": 0.00524465, "time": 0.15193305, "value": 0.0944276}}
+{"term": "evolution", "context": {"firm": 1.0}}
+{"term": "examination", "context": {"spillovers": 1.0}}
+{"term": "exit", "context": {}}
+{"term": "expectations", "context": {}}
+{"term": "expenditure", "context": {}}
+{"term": "experiment", "context": {"evidence": 1.0}}
+{"term": "experimental", "context": {"evidence": 1.0}}
+{"term": "experimental evidence", "context": {}}
+{"term": "experimentation", "context": {}}
+{"term": "exploration", "context": {"data": 0.2402471, "firm": 0.22302586, "french": 0.38671585, "manufacturing": 0.23842962, "productivity": 0.14857006, "research": 0.2198149, "united": 0.49026676, "united states": 0.61269064}}
+{"term": "exploratory", "context": {}}
+{"term": "exploring", "context": {}}
+{"term": "externalities", "context": {"network": 1.0}}
+{"term": "factor", "context": {"demand": 0.36721757, "demand models": 0.39458342, "dynamic": 0.31526418, "growth": 0.18594392, "measurement": 0.24497487, "models": 0.28865876, "productivity": 0.14351691, "productivity measurement": 0.32552028, "theory": 0.29692826, "total": 0.46628857}}
+{"term": "factor demand", "context": {"dynamic": 0.46404494, "measurement": 0.38332461, "models": 0.43349124, "productivity": 0.164815, "productivity measurement": 0.47582305, "theory": 0.44298795}}
+{"term": "factor demand models", "context": {"dynamic": 0.51627454, "measurement": 0.43336646, "productivity": 0.14765425, "productivity measurement": 0.52837187, "theory": 0.49464684}}
+{"term": "factor productivity", "context": {"growth": 0.50573373, "total": 0.86268963}}
+{"term": "facts", "context": {}}
+{"term": "failure", "context": {}}
+{"term": "federal", "context": {}}
+{"term": "field", "context": {}}
+{"term": "financial", "context": {}}
+{"term": "financing", "context": {"constraints": 1.0}}
+{"term": "financing constraints", "context": {}}
+{"term": "firm", "context": {"accounting": 0.17925648, "based": 0.23611105, "behavior": 0.25441414, "data": 0.09983688, "econometric": 0.19755956, "empirical": 0.11839994, "employee": 0.22115634, "entry": 0.22115634, "evolution": 0.31126872, "exploration": 0.12660917, "french": 0.16237171, "french manufacturing": 0.19755956, "growth": 0.01809783, "innovation": 0.03507026, "intensity": 0.23611105, "investment": 0.1556597, "knowledge": 0.06975459, "large": 0.31126872, "level": 0.17925648, "level data": 0.31126872, "management": 0.19755956, "manufacturing": 0.06554732, "pharmaceutical": 0.17925648, "productivity": 0.02419611, "size": 0.31126872, "technical": 0.15165774}}
+{"term": "firm entry", "context": {}}
+{"term": "firm growth", "context": {}}
+{"term": "firm innovation", "context": {}}
+{"term": "firm level", "context": {"accounting": 0.44609841, "data": 0.26670158, "econometric": 0.47523926, "french": 0.34613412, "french manufacturing": 0.4222886, "investment": 0.35557865, "manufacturing": 0.22748979, "productivity": 0.16640271}}
+{"term": "firm size", "context": {}}
+{"term": "firms", "context": {"biotechnology": 0.32267231, "capital": 0.1041249, "evidence": 0.02219558, "french": 0.15938303, "innovation": 0.08580691, "japanese": 0.22623503, "manufacturing": 0.20926699, "market": 0.17793411, "multi": 0.36500552, "multi product": 0.47970783, "new": 0.31167198, "patent": 0.09326769, "patents": 0.20050922, "product": 0.20797, "research": 0.08111369, "why": 0.40733873}}
+{"term": "flow", "context": {"citations": 0.53877652, "knowledge": 0.43563457, "patent": 0.38199999, "patent citations": 0.61157043}}
+{"term": "flows", "context": {"citations": 0.52446764, "knowledge": 0.48292206, "patent": 0.36658675, "patent citations": 0.59777432}}
+{"term": "formation", "context": {}}
+{"term": "framework", "context": {}}
+{"term": "france", "context": {"states": 0.56914549, "united": 0.5299218, "united states": 0.62869412}}
+{"term": "french", "context": {"data": 0.28879792, "exploration": 0.3974884, "firm": 0.29399023, "firm level": 0.39363072, "firms": 0.22671324, "level": 0.26943758, "manufacturing": 0.30982309, "manufacturing firms": 0.44824239, "productivity": 0.09162617, "using": 0.29651458}}
+{"term": "french manufacturing", "context": {"data": 0.40143719, "firm": 0.45558731, "firm level": 0.61165277, "level": 0.45347384, "productivity": 0.22700386}}
+{"term": "function", "context": {}}
+{"term": "functions", "context": {"production": 1.0}}
+{"term": "funding", "context": {"private": 0.50206422, "public": 0.46373799, "public private": 0.67074232, "research": 0.28806828}}
+{"term": "funds", "context": {"evidence": 1.0}}
+{"term": "game", "context": {}}
+{"term": "gap", "context": {"black": 0.70710678, "pink": 0.70710678}}
+{"term": "gdp", "context": {}}
+{"term": "general", "context": {"purpose": 0.56628342, "purpose technologies": 0.63397538, "technologies": 0.52668616}}
+{"term": "general purpose", "context": {"technologies": 1.0}}
+{"term": "general purpose technologies", "context": {}}
+{"term": "geographic", "context": {"patent": 0.56229975, "patent citations": 0.82693348}}
+{"term": "geography", "context": {}}
+{"term": "german", "context": {"manufacturing": 1.0}}
+{"term": "germany", "context": {"change": 1.0}}
+{"term": "global", "context": {}}
+{"term": "goods", "context": {}}
+{"term": "government", "context": {}}
+{"term": "grant", "context": {}}
+{"term": "great", "context": {}}
+{"term": "growing", "context": {}}
+{"term": "growth", "context": {"accounting": 0.22920835, "age": 0.26370095, "canadian": 0.11564085, "capital": 0.07908407, "change": 0.05667535, "comparing": 0.21369839, "comparison": 0.13575025, "contribution": 0.30715649, "economic": 0.15959532, "entrepreneurship": 0.17024286, "factor": 0.12345084, "factor productivity": 0.26370095, "firm": 0.01876978, "high": 0.14576997, "industries": 0.14792373, "industry": 0.13026001, "japanese": 0.10062983, "level": 0.05231187, "levels": 0.30715649, "manufacturing": 0.09991795, "manufacturing firms": 0.17920579, "manufacturing industries": 0.20058492, "panel": 0.11564085, "production": 0.1031694, "production structure": 0.21369839, "productivity": 0.07299031, "public": 0.11564085, "spillovers": 0.03164463, "structure": 0.16213489, "total": 0.1892255, "total factor": 0.248191, "total factor productivity": 0.30715649}}
+{"term": "growth accounting", "context": {}}
+{"term": "growth entrepreneurship", "context": {"high": 1.0}}
+{"term": "hedonic", "context": {"indexes": 0.55545595, "price": 0.45707953, "price indexes": 0.69465602}}
+{"term": "hedonic price", "context": {"indexes": 0.94397031, "productivity": 0.3300304}}
+{"term": "hedonic price indexes", "context": {"productivity": 1.0}}
+{"term": "high", "context": {"capital": 0.20744416, "entrepreneurship": 0.32393277, "growth": 0.16959897, "growth entrepreneurship": 0.52335877, "human": 0.36406388, "human capital": 0.41462309, "tech": 0.4948853}}
+{"term": "high growth", "context": {"entrepreneurship": 1.0}}
+{"term": "high growth entrepreneurship", "context": {}}
+{"term": "high tech", "context": {"capital": 1.0}}
+{"term": "household", "context": {}}
+{"term": "human", "context": {"capital": 0.54213958, "evidence": 0.28173206, "high": 0.64814135, "level": 0.45455969}}
+{"term": "human capital", "context": {"evidence": 0.37558997, "high": 0.74579161, "level": 0.55020637}}
+{"term": "ict", "context": {}}
+{"term": "ideas", "context": {}}
+{"term": "impact", "context": {"artificial": 0.32286091, "artificial intelligence": 0.3753768, "change": 0.17104665, "development": 0.27555656, "economic": 0.24941888, "evidence": 0.03097859, "innovation": 0.17961769, "intelligence": 0.30784159, "investment": 0.23358422, "nanobank": 0.45793133, "prediction": 0.32286091, "productivity": 0.00988883, "quality": 0.28892444, "research": 0.08596126}}
+{"term": "impacts", "context": {}}
+{"term": "implications", "context": {}}
+{"term": "implicit", "context": {}}
+{"term": "importance", "context": {}}
+{"term": "incentive", "context": {}}
+{"term": "incentives", "context": {"research": 1.0}}
+{"term": "income", "context": {}}
+{"term": "increase", "context": {}}
+{"term": "index", "context": {"price": 1.0}}
+{"term": "indexes", "context": {"hedonic": 0.45091582, "hedonic price": 0.51418458, "measurement": 0.2340337, "personal": 0.56916934, "price": 0.39067934, "productivity": 0.03054962}}
+{"term": "india", "context": {}}
+{"term": "indicators", "context": {"innovation": 0.44979293, "multiple": 0.89313287}}
+{"term": "industrial", "context": {"academic": 0.41158002, "influence": 0.62973217, "innovation": 0.21230422, "productivity": 0.10038151, "research": 0.30016427, "spillovers": 0.37864974, "university": 0.3813339}}
+{"term": "industrial innovation", "context": {}}
+{"term": "industrial research", "context": {}}
+{"term": "industries", "context": {"canadian": 0.67886048, "growth": 0.34045553, "manufacturing": 0.6124918, "productivity": 0.21929951}}
+{"term": "industry", "context": {"automobile": 0.5083346, "effects": 0.35559007, "evidence": 0.09177738, "growth": 0.1942619, "information": 0.42039703, "innovation": 0.16907315, "life": 0.38389965, "productivity": 0.12912338, "productivity growth": 0.3041499, "university": 0.3272805}}
+{"term": "inequality", "context": {}}
+{"term": "influence", "context": {"industrial": 0.83352, "research": 0.55248928}}
+{"term": "information", "context": {"evidence": 0.19845852, "industry": 0.46424281, "productivity": 0.1113283, "scale": 0.71526622, "technology": 0.47020536}}
+{"term": "information technology", "context": {"productivity": 1.0}}
+{"term": "infrastructure", "context": {"public": 1.0}}
+{"term": "initial", "context": {}}
+{"term": "innovate", "context": {}}
+{"term": "innovation", "context": {"clusters": 0.2919449, "competition": 0.19258393, "data": 0.04181203, "digital": 0.2919449, "driven": 0.2919449, "driving": 0.18592985, "effects": 0.11585772, "empirical": 0.11212655, "entrepreneurship": 0.20792996, "evidence": 0.0799148, "firm": 0.03269724, "firms": 0.06285019, "impact": 0.14097964, "indicators": 0.23893738, "industrial": 0.1197803, "industry": 0.10191491, "inventions": 0.23893738, "joint": 0.13785783, "knowledge": 0.06677278, "measuring": 0.20792996, "multiple": 0.23893738, "multiple indicators": 0.2919449, "patent": 0.07896481, "policy": 0.2919449, "production": 0.05556147, "research": 0.03099775, "survey": 0.23893738, "university": 0.0987931, "using": 0.12980052, "welfare": 0.20792996}}
+{"term": "innovation evidence", "context": {"patent": 1.0}}
+{"term": "innovations", "context": {"analysis": 1.0}}
+{"term": "inside", "context": {"public": 1.0}}
+{"term": "institutional", "context": {}}
+{"term": "institutions", "context": {}}
+{"term": "insurance", "context": {"canadian": 0.4753086, "canadian life": 0.7276545, "life": 0.49457119}}
+{"term": "intellectual", "context": {"capital": 0.27660076, "property": 0.56271302, "property rights": 0.60434713, "rights": 0.49153904}}
+{"term": "intellectual capital", "context": {}}
+{"term": "intellectual property", "context": {"rights": 1.0}}
+{"term": "intellectual property rights", "context": {}}
+{"term": "intelligence", "context": {"artificial": 0.59013776, "decision": 0.52545178, "impact": 0.36521004, "prediction": 0.49219862}}
+{"term": "intensity", "context": {"firm": 0.66168629, "research": 0.7497808}}
+{"term": "interaction", "context": {}}
+{"term": "international", "context": {"citations": 0.48176614, "knowledge": 0.3803926, "patent": 0.3276776, "patent citations": 0.55331197, "spillovers": 0.45790403}}
+{"term": "international knowledge", "context": {"citations": 0.59764215, "patent": 0.43684155, "patent citations": 0.67230449}}
+{"term": "internet", "context": {"access": 0.75717041, "age": 0.6532174}}
+{"term": "internet access", "context": {}}
+{"term": "interpretation", "context": {}}
+{"term": "into", "context": {}}
+{"term": "introduction", "context": {}}
+{"term": "invention", "context": {}}
+{"term": "inventions", "context": {"evidence": 0.62706703, "innovation": 0.7789653}}
+{"term": "inventive", "context": {"activity": 1.0}}
+{"term": "inventive activity", "context": {}}
+{"term": "inventor", "context": {}}
+{"term": "inventors", "context": {"ethnic": 1.0}}
+{"term": "investment", "context": {"capital": 0.27205783, "comparison": 0.42482973, "empirical": 0.38115433, "firm": 0.2463337, "firm level": 0.35343158, "impact": 0.3111905, "level": 0.24488336, "model": 0.50642556, "productivity": 0.03684035}}
+{"term": "investments", "context": {}}
+{"term": "italian", "context": {}}
+{"term": "japan", "context": {"japanese": 0.38496775, "states": 0.52472941, "united": 0.48630249, "united states": 0.58306841}}
+{"term": "japanese", "context": {"biotechnology": 0.3000443, "evidence": 0.03459784, "firms": 0.19986003, "growth": 0.10910587, "japan": 0.31090797, "manufacturing": 0.16246213, "manufacturing sectors": 0.43877226, "productivity": 0.04116748, "productivity growth": 0.22639427, "scientists": 0.3000443, "sectors": 0.39165647, "star": 0.32322418, "star scientists": 0.37484011}}
+{"term": "japanese firms", "context": {}}
+{"term": "joint", "context": {"advanced": 0.37427925, "advanced technology": 0.4217065, "advanced technology program": 0.45640156, "innovation": 0.19639961, "technology": 0.26582886, "technology program": 0.4217065, "ventures": 0.4320904}}
+{"term": "joint ventures", "context": {"advanced": 0.3925755, "advanced technology": 0.43928705, "advanced technology program": 0.47345854, "program": 0.3925755, "technology": 0.28576167, "technology program": 0.43928705}}
+{"term": "judgment", "context": {"prediction": 1.0}}
+{"term": "knowledge", "context": {"across": 0.21002363, "burden": 0.37599338, "citations": 0.22012689, "diffusion": 0.37599338, "disclosure": 0.21712089, "evidence": 0.04890626, "firm": 0.07540529, "flow": 0.25307284, "flows": 0.27858116, "innovation": 0.07742057, "international": 0.22483605, "localization": 0.24262921, "management": 0.25307284, "patent": 0.12905083, "patent citations": 0.24262921, "private": 0.24262921, "public": 0.17637489, "research": 0.03748285, "scientific": 0.24262921, "spillovers": 0.15028514}}
+{"term": "knowledge flows", "context": {"citations": 0.59764215, "patent": 0.43684155, "patent citations": 0.67230449}}
+{"term": "knowledge management", "context": {}}
+{"term": "knowledge spillovers", "context": {"citations": 0.55545227, "localization": 0.72569565, "patent": 0.40600321}}
+{"term": "korean", "context": {"comparison": 1.0}}
+{"term": "labor", "context": {"market": 0.71711621, "product": 0.69695362}}
+{"term": "labor market", "context": {"product": 1.0}}
+{"term": "laboratory", "context": {"research": 1.0}}
+{"term": "lags", "context": {}}
+{"term": "large", "context": {"firm": 1.0}}
+{"term": "law", "context": {"moore": 1.0}}
+{"term": "learning", "context": {"doing": 0.87791716, "technology": 0.47881256}}
+{"term": "lessons", "context": {}}
+{"term": "level", "context": {"accounting": 0.30126876, "analysis": 0.30126876, "capital": 0.06911706, "data": 0.18819271, "econometric": 0.32732834, "firm": 0.25522183, "french": 0.21187445, "french manufacturing": 0.27997654, "growth": 0.07181427, "human": 0.30126876, "human capital": 0.36092497, "investment": 0.22032034, "manufacturing": 0.13937191, "plant": 0.39027444, "productivity": 0.06674172, "productivity growth": 0.17296855, "research": 0.04337789}}
+{"term": "level data", "context": {"firm": 1.0}}
+{"term": "level productivity", "context": {"plant": 1.0}}
+{"term": "levels", "context": {"growth": 1.0}}
+{"term": "licensing", "context": {"effects": 0.46523857, "life": 0.49267611, "role": 0.55046735, "university": 0.48765667}}
+{"term": "life", "context": {"academic": 0.32355758, "canadian": 0.32873048, "cycle": 0.55577219, "evidence": 0.15473785, "industry": 0.30517054, "insurance": 0.44497766, "licensing": 0.4040867}}
+{"term": "life cycle", "context": {}}
+{"term": "life insurance", "context": {"canadian": 1.0}}
+{"term": "local", "context": {}}
+{"term": "localization", "context": {"citations": 0.46181751, "knowledge": 0.37035659, "knowledge spillovers": 0.67506032, "spillovers": 0.44028871}}
+{"term": "long", "context": {"run": 1.0}}
+{"term": "long run", "context": {}}
+{"term": "low", "context": {}}
+{"term": "mainframe", "context": {"computers": 1.0}}
+{"term": "mainframe computers", "context": {}}
+{"term": "making", "context": {}}
+{"term": "management", "context": {"firm": 0.32813525, "knowledge": 0.3888404, "practices": 0.84522101, "productivity": 0.16349878}}
+{"term": "management practices", "context": {}}
+{"term": "managing", "context": {}}
+{"term": "manufacturing", "context": {"capital": 0.12068025, "comparison": 0.2282869, "data": 0.11112212, "exploration": 0.19968228, "firm": 0.09669952, "firm level": 0.2107916, "firms": 0.24253943, "french": 0.25244141, "german": 0.47210361, "growth": 0.14212825, "industries": 0.37854247, "japanese": 0.21314132, "level": 0.14441146, "panel": 0.19968228, "production": 0.09806684, "productivity": 0.08340756, "productivity growth": 0.25528876, "sectors": 0.36122632}}
+{"term": "manufacturing firms", "context": {"french": 0.57900167, "growth": 0.40411875, "productivity": 0.28541091, "productivity growth": 0.64806305}}
+{"term": "manufacturing industries", "context": {"capital": 0.68307984, "growth": 0.5877649, "productivity": 0.43351396}}
+{"term": "manufacturing sectors", "context": {"japanese": 1.0}}
+{"term": "margins", "context": {"application": 0.62292902, "canadian": 0.60700739, "price": 0.49345867}}
+{"term": "market", "context": {"capital": 0.13187922, "evidence": 0.14761584, "firms": 0.20382858, "labor": 0.50102506, "patents": 0.32519106, "product": 0.36042571, "productivity": 0.01213875, "regulations": 0.40672504, "research": 0.10551922, "technology": 0.18711296, "upstream": 0.329388, "value": 0.33522334}}
+{"term": "market regulations", "context": {"product": 0.63086395, "productivity": 0.24134255, "upstream": 0.73740386}}
+{"term": "market value", "context": {"evidence": 0.55912494, "patents": 0.82908341}}
+{"term": "markets", "context": {"scientific": 1.0}}
+{"term": "markup", "context": {"behavior": 1.0}}
+{"term": "markup behavior", "context": {}}
+{"term": "matter", "context": {}}
+{"term": "measurement", "context": {"capacity": 0.27057625, "capacity utilization": 0.32973967, "capital": 0.12542417, "demand": 0.18661412, "demand models": 0.24703701, "dynamic": 0.18661412, "dynamic factor": 0.26208328, "dynamic factor demand": 0.27987924, "economic": 0.22808592, "factor": 0.18661412, "factor demand": 0.25427051, "factor demand models": 0.27987924, "indexes": 0.21222285, "models": 0.16634695, "price": 0.13980417, "price indexes": 0.3146934, "productivity": 0.07082874, "theory": 0.1726464, "utilization": 0.26208328}}
+{"term": "measures", "context": {"new": 1.0}}
+{"term": "measuring", "context": {"innovation": 0.38768362, "output": 0.72795685, "using": 0.56549114}}
+{"term": "media", "context": {"news": 1.0}}
+{"term": "methods", "context": {}}
+{"term": "micro", "context": {"evidence": 1.0}}
+{"term": "micro evidence", "context": {}}
+{"term": "missing", "context": {"data": 1.0}}
+{"term": "missing data", "context": {}}
+{"term": "model", "context": {"change": 0.45296494, "competition": 0.62523583, "investment": 0.54215874, "research": 0.33161246}}
+{"term": "modeling", "context": {}}
+{"term": "models", "context": {"demand": 0.21506519, "dynamic": 0.25377306, "dynamic factor": 0.28887803, "dynamic factor demand": 0.30628342, "elasticities": 0.39375744, "empirical": 0.23545411, "factor": 0.21506519, "factor demand": 0.28123673, "measurement": 0.16269615, "price": 0.16928258, "price elasticities": 0.45992898, "productivity": 0.04839703, "productivity measurement": 0.22270649, "theory": 0.24011188}}
+{"term": "models theory", "context": {}}
+{"term": "monopoly", "context": {}}
+{"term": "moore", "context": {"law": 1.0}}
+{"term": "more", "context": {}}
+{"term": "movement", "context": {}}
+{"term": "multi", "context": {"firms": 0.4193848, "product": 0.46653467, "product firms": 0.77875657}}
+{"term": "multi product", "context": {"firms": 1.0}}
+{"term": "multi product firms", "context": {}}
+{"term": "multiple", "context": {"indicators": 0.89313287, "innovation": 0.44979293}}
+{"term": "multiple indicators", "context": {"innovation": 1.0}}
+{"term": "nanobank", "context": {"impact": 1.0}}
+{"term": "national", "context": {}}
+{"term": "nature", "context": {}}
+{"term": "network", "context": {"externalities": 1.0}}
+{"term": "network externalities", "context": {}}
+{"term": "networks", "context": {"social": 1.0}}
+{"term": "new", "context": {"evidence": 0.2131089, "firms": 0.39788276, "measures": 0.79717243, "productivity": 0.13021561, "technology": 0.37925443}}
+{"term": "new evidence", "context": {}}
+{"term": "news", "context": {"media": 1.0}}
+{"term": "nowcasting", "context": {}}
+{"term": "number", "context": {}}
+{"term": "obsolescence", "context": {}}
+{"term": "oecd", "context": {"countries": 0.92605919, "productivity": 0.37737828}}
+{"term": "oecd countries", "context": {"productivity": 1.0}}
+{"term": "oil", "context": {"evidence": 1.0}}
+{"term": "open", "context": {}}
+{"term": "operating", "context": {"systems": 1.0}}
+{"term": "operating systems", "context": {}}
+{"term": "opportunity", "context": {"evidence": 0.38671395, "spillovers": 0.4626724, "technological": 0.79773841}}
+{"term": "optimal", "context": {}}
+{"term": "organization", "context": {}}
+{"term": "organizational", "context": {"biotechnology": 0.71234267, "change": 0.50662865, "production": 0.48569058}}
+{"term": "organizational change", "context": {}}
+{"term": "other", "context": {}}
+{"term": "out", "context": {}}
+{"term": "outcomes", "context": {}}
+{"term": "output", "context": {"deflators": 0.52890145, "errors": 0.4899875, "measuring": 0.4899875, "prices": 0.4899875}}
+{"term": "output deflators", "context": {"errors": 1.0}}
+{"term": "outsourcing", "context": {}}
+{"term": "over", "context": {}}
+{"term": "panel", "context": {"countries": 0.461601, "data": 0.38555087, "data evidence": 0.69453372, "evidence": 0.20368414, "growth": 0.2032177, "manufacturing": 0.24669078, "productivity": 0.1107111}}
+{"term": "panel data", "context": {"evidence": 0.85023238, "productivity": 0.52640753}}
+{"term": "panel data evidence", "context": {"productivity": 1.0}}
+{"term": "patent", "context": {"analysis": 0.19032129, "application": 0.14601986, "citations": 0.19315169, "countries": 0.13673379, "data": 0.10948338, "disclosure": 0.17509952, "estimates": 0.23296943, "european": 0.18236398, "evidence": 0.05056328, "firms": 0.07458146, "flow": 0.20895125, "flows": 0.1991177, "geographic": 0.26682116, "innovation": 0.08620826, "innovation evidence": 0.32469108, "international": 0.18236398, "international knowledge": 0.23296943, "knowledge": 0.12151201, "knowledge flows": 0.23296943, "knowledge spillovers": 0.23296943, "patents": 0.13528177, "protection": 0.32469108, "quality": 0.14601986, "renewal": 0.26682116, "research": 0.0398072, "spillovers": 0.05429822, "using": 0.11382143, "value": 0.19032129}}
+{"term": "patent citations", "context": {"evidence": 0.0954251, "flow": 0.37815605, "flows": 0.36703993, "geographic": 0.44357383, "international": 0.34810105, "international knowledge": 0.40530688, "knowledge": 0.25825245, "knowledge flows": 0.40530688}}
+{"term": "patent data", "context": {}}
+{"term": "patent protection", "context": {}}
+{"term": "patent renewal", "context": {"data": 1.0}}
+{"term": "patenting", "context": {"university": 1.0}}
+{"term": "patents", "context": {"empirical": 0.25512259, "empirical evidence": 0.48901356, "evidence": 0.16241279, "firms": 0.19102849, "market": 0.27045594, "market value": 0.39787025, "patent": 0.16117713, "stock": 0.48901356, "value": 0.36925455}}
+{"term": "patterns", "context": {}}
+{"term": "performance", "context": {"economic": 0.60848739, "startup": 0.79356354}}
+{"term": "personal", "context": {"indexes": 1.0}}
+{"term": "pharmaceutical", "context": {"firm": 0.24517204, "preparations": 0.51544835, "price": 0.32941949, "producer": 0.51544835, "producer price": 0.54772206}}
+{"term": "pharmaceutical preparations", "context": {"price": 0.42103542, "producer": 0.62356799, "producer price": 0.65870489}}
+{"term": "physical", "context": {"capital": 1.0}}
+{"term": "pink", "context": {"black": 0.70710678, "gap": 0.70710678}}
+{"term": "plant", "context": {"level": 0.4585564, "level productivity": 0.86961958, "productivity": 0.18299678}}
+{"term": "plant level", "context": {"productivity": 1.0}}
+{"term": "plant level productivity", "context": {}}
+{"term": "platforms", "context": {}}
+{"term": "policy", "context": {"innovation": 1.0}}
+{"term": "pollution", "context": {"abatement": 0.95645617, "productivity": 0.29187598}}
+{"term": "pollution abatement", "context": {"productivity": 1.0}}
+{"term": "poor", "context": {}}
+{"term": "post", "context": {}}
+{"term": "practices", "context": {"management": 1.0}}
+{"term": "prediction", "context": {"artificial intelligence": 0.51587747, "impact": 0.34525415, "intelligence": 0.4436581, "judgment": 0.64640351}}
+{"term": "preparations", "context": {"pharmaceutical": 0.51251154, "price": 0.3524334, "producer": 0.53740235, "producer price": 0.56949217}}
+{"term": "price", "context": {"capital": 0.08010617, "cost": 0.3253761, "elasticities": 0.3253761, "evidence": 0.01383347, "hedonic": 0.29113273, "index": 0.38391553, "indexes": 0.30653061, "margins": 0.29113273, "measurement": 0.12096502, "models": 0.14975782, "pharmaceutical": 0.24799118, "pharmaceutical preparations": 0.29113273, "preparations": 0.26683667, "producer": 0.26683667, "quality": 0.20317722, "research": 0.06149238}}
+{"term": "price cost", "context": {}}
+{"term": "price elasticities", "context": {"models": 1.0}}
+{"term": "price index", "context": {}}
+{"term": "price indexes", "context": {"hedonic": 0.83231676, "measurement": 0.5122086, "productivity": 0.21187535}}
+{"term": "prices", "context": {"automobile": 0.626564, "output": 0.59314157, "quality": 0.50556962}}
+{"term": "pricing", "context": {}}
+{"term": "private", "context": {"funding": 0.62899792, "knowledge": 0.38446122, "public": 0.59578513, "research": 0.31873385}}
+{"term": "problems", "context": {}}
+{"term": "process", "context": {}}
+{"term": "producer", "context": {"pharmaceutical": 0.51251154, "pharmaceutical preparations": 0.56949217, "preparations": 0.53740235, "price": 0.3524334}}
+{"term": "producer price", "context": {"pharmaceutical": 0.54934264, "pharmaceutical preparations": 0.60681934, "preparations": 0.57445014}}
+{"term": "product", "context": {"differentiation": 0.43132975, "firms": 0.17226054, "labor": 0.35208945, "labor market": 0.43132975, "market": 0.26061235, "market regulations": 0.33632239, "multi": 0.33632239, "production": 0.16401817, "productivity": 0.05853431, "regulations": 0.28390411, "upstream": 0.26304855}}
+{"term": "product differentiation", "context": {}}
+{"term": "product firms", "context": {"multi": 1.0}}
+{"term": "product market", "context": {"productivity": 0.219857, "regulations": 0.70739397, "upstream": 0.6717564}}
+{"term": "product market regulations", "context": {"productivity": 0.35715612, "upstream": 0.9340447}}
+{"term": "production", "context": {"capital": 0.09875659, "change": 0.17023785, "demand": 0.2117871, "evidence": 0.01284042, "functions": 0.49261618, "growth": 0.13278278, "innovation": 0.07954721, "manufacturing": 0.08873116, "organizational": 0.37233222, "product": 0.20765502, "productivity growth": 0.24051262, "rate": 0.32793898, "return": 0.31640336, "spillovers": 0.18241563, "structure": 0.35036135, "theory": 0.19611939}}
+{"term": "production functions", "context": {}}
+{"term": "production structure", "context": {"growth": 0.52562852, "productivity": 0.31130871, "productivity growth": 0.79170799}}
+{"term": "productive", "context": {}}
+{"term": "productivity", "context": {"abatement": 0.14073751, "assessing": 0.19226352, "bell": 0.12414983, "bell system": 0.19226352, "canadian": 0.05505155, "capacity": 0.0956796, "capacity utilization": 0.11059672, "change": 0.02491076, "chinese": 0.19226352, "comparing": 0.11059672, "comparison": 0.07262382, "computer": 0.19226352, "countries": 0.05505155, "data evidence": 0.14073751, "demand": 0.0317354, "demand models": 0.04761171, "development": 0.05312062, "dynamic": 0.0697083, "dynamic factor": 0.05907071, "dynamic factor demand": 0.07262382, "effects": 0.05123859, "endogenous": 0.14073751, "exploration": 0.07643677, "factor": 0.08326141, "factor demand": 0.08326141, "factor demand models": 0.07262382, "firm": 0.02192839, "firm level": 0.09472041, "french": 0.04586254, "french manufacturing": 0.08921149, "growth": 0.06378137, "hedonic price": 0.12414983, "hedonic price indexes": 0.19226352, "impact": 0.00754469, "indexes": 0.02109781, "industrial": 0.05505155, "industries": 0.08326141, "industry": 0.07565838, "information": 0.05907071, "information technology": 0.19226352, "investment": 0.02109781, "japanese": 0.03317887, "level": 0.04248303, "management": 0.08921149, "manufacturing": 0.05123859, "manufacturing firms": 0.11059672, "manufacturing industries": 0.12927851, "market": 0.00754469, "market regulations": 0.11059672, "measurement": 0.05394203, "models": 0.03768548, "new": 0.07262382, "oecd": 0.14073751, "oecd countries": 0.19226352, "panel": 0.05505155, "panel data": 0.12414983, "panel data evidence": 0.19226352, "plant": 0.09913772, "plant level": 0.19226352, "pollution": 0.14073751, "pollution abatement": 0.19226352, "price indexes": 0.09913772, "product": 0.05031515, "product market": 0.11059672, "product market regulations": 0.14073751, "production structure": 0.11059672, "regulation": 0.19226352, "regulations": 0.06553881, "research": 0.00159461, "slowdown": 0.19226352, "some": 0.19226352, "spillovers": 0.01962575, "structure": 0.04415358, "study": 0.19226352, "system": 0.09913772, "technical": 0.04761171, "technical change": 0.11059672, "total": 0.08921149, "total factor": 0.14073751, "united": 0.04761171, "university": 0.00451013, "upstream": 0.04761171, "using": 0.00451013, "utilization": 0.05907071}}
+{"term": "productivity growth", "context": {"canadian": 0.27813036, "comparing": 0.39998311, "comparison": 0.30311964, "industry": 0.25343433, "japanese": 0.2594767, "level": 0.15657086, "manufacturing": 0.22302271, "manufacturing firms": 0.35712034, "production": 0.23222091, "production structure": 0.39998311, "spillovers": 0.17375116, "structure": 0.3054953}}
+{"term": "productivity measurement", "context": {"capital": 0.15301074, "demand": 0.25775159, "demand models": 0.32055769, "dynamic": 0.25775159, "dynamic factor": 0.33619742, "dynamic factor demand": 0.35469528, "factor": 0.25775159, "factor demand": 0.32807649, "factor demand models": 0.35469528, "models": 0.23668504, "theory": 0.24323295, "utilization": 0.29505998}}
+{"term": "productivity slowdown", "context": {}}
+{"term": "products", "context": {"evidence": 1.0}}
+{"term": "professional", "context": {}}
+{"term": "program", "context": {"advanced": 0.35968974, "advanced technology": 0.40182993, "joint ventures": 0.35415662, "sbir": 0.5276047, "success": 0.35415662, "technology": 0.26332911, "ventures": 0.33255561}}
+{"term": "promotion", "context": {"scientific": 1.0}}
+{"term": "property", "context": {"intellectual": 0.71274246, "rights": 0.70142582}}
+{"term": "property rights", "context": {"intellectual": 1.0}}
+{"term": "protection", "context": {"patent": 1.0}}
+{"term": "provision", "context": {}}
+{"term": "public", "context": {"capital": 0.17026709, "funding": 0.40423212, "growth": 0.13288791, "infrastructure": 0.52192856, "inside": 0.52192856, "knowledge": 0.1944529, "private": 0.41453182, "research": 0.18835844}}
+{"term": "public private", "context": {"funding": 1.0}}
+{"term": "public research", "context": {}}
+{"term": "publication", "context": {"scientific": 1.0}}
+{"term": "purpose", "context": {"general": 0.70710678, "technologies": 0.70710678}}
+{"term": "purpose technologies", "context": {"general": 1.0}}
+{"term": "quality", "context": {"automobile": 0.53728491, "change": 0.3093873, "evidence": 0.13189351, "impact": 0.36612411, "patent": 0.21594014, "price": 0.29703036, "prices": 0.53728491, "research": 0.20156737}}
+{"term": "quasi", "context": {}}
+{"term": "rate", "context": {"depreciation": 0.64282518, "production": 0.37242075, "research": 0.28206802, "return": 0.60705535}}
+{"term": "rates", "context": {"demand": 0.60061202, "return": 0.79954062}}
+{"term": "real", "context": {}}
+{"term": "recent", "context": {}}
+{"term": "reform", "context": {}}
+{"term": "regulation", "context": {"productivity": 1.0}}
+{"term": "regulations", "context": {"market": 0.43344349, "product": 0.41843117, "product market": 0.61013701, "productivity": 0.11237317, "upstream": 0.5021426}}
+{"term": "related", "context": {}}
+{"term": "renewal", "context": {"data": 0.70985644, "patent": 0.70434639}}
+{"term": "rent", "context": {"sharing": 1.0}}
+{"term": "research", "context": {"basic": 0.28213841, "corporate": 0.28213841, "data": 0.00720438, "determinants": 0.28213841, "development": 0.21068, "exploration": 0.1137744, "firms": 0.05810104, "funding": 0.19209869, "impact": 0.06598048, "incentives": 0.28213841, "industrial": 0.16561177, "influence": 0.23030104, "innovation": 0.03031347, "intensity": 0.24393605, "knowledge": 0.03161412, "laboratory": 0.28213841, "level": 0.02777812, "market": 0.06598048, "model": 0.17846368, "patent": 0.03565756, "price": 0.05445224, "private": 0.16965521, "productivity": 0.00160425, "public": 0.14409732, "quality": 0.12209247, "rate": 0.16965521, "restructuring": 0.28213841, "science": 0.15464795, "scientific": 0.14814076, "spillovers": 0.0702551, "structure": 0.10281058, "technological": 0.13661252, "technology": 0.04764887, "university": 0.0932505, "why": 0.23030104}}
+{"term": "resources", "context": {}}
+{"term": "restructuring", "context": {"research": 1.0}}
+{"term": "results", "context": {}}
+{"term": "retirement", "context": {"capital": 1.0}}
+{"term": "return", "context": {"production": 0.34632213, "rate": 0.58509532, "rates": 0.65553578, "spillovers": 0.32862941}}
+{"term": "returns", "context": {}}
+{"term": "review", "context": {}}
+{"term": "revisited", "context": {}}
+{"term": "revisiting", "context": {}}
+{"term": "revolution", "context": {}}
+{"term": "rights", "context": {"intellectual": 0.49336319, "intellectual property": 0.66906035, "property": 0.55583362}}
+{"term": "risk", "context": {}}
+{"term": "role", "context": {"contracts": 0.57867862, "licensing": 0.48993257, "science": 0.4679717, "university": 0.45398196}}
+{"term": "run", "context": {"long": 1.0}}
+{"term": "saving", "context": {}}
+{"term": "sbir", "context": {"program": 1.0}}
+{"term": "sbir program", "context": {}}
+{"term": "scale", "context": {"information": 0.59495689, "scope": 0.80375761}}
+{"term": "science", "context": {"academic": 0.51078067, "driving": 0.57619905, "evidence": 0.19255351, "research": 0.26482188, "role": 0.54762239}}
+{"term": "science driving", "context": {"academic": 1.0}}
+{"term": "scientific", "context": {"academic": 0.31412675, "disclosure": 0.32359373, "knowledge": 0.245871, "markets": 0.48458892, "promotion": 0.48458892, "publication": 0.48458892, "research": 0.17798783}}
+{"term": "scientific knowledge", "context": {"disclosure": 1.0}}
+{"term": "scientific research", "context": {}}
+{"term": "scientists", "context": {"entry": 0.58226718, "evidence": 0.21656113, "japanese": 0.41337155, "star": 0.6657253}}
+{"term": "scope", "context": {"scale": 1.0}}
+{"term": "search", "context": {}}
+{"term": "sector", "context": {}}
+{"term": "sectors", "context": {"japanese": 0.81807525, "manufacturing": 0.57511119}}
+{"term": "selection", "context": {}}
+{"term": "series", "context": {"time": 1.0}}
+{"term": "service", "context": {}}
+{"term": "services", "context": {}}
+{"term": "sharing", "context": {"rent": 1.0}}
+{"term": "short", "context": {}}
+{"term": "size", "context": {"firm": 1.0}}
+{"term": "skilled", "context": {}}
+{"term": "slowdown", "context": {"productivity": 1.0}}
+{"term": "small", "context": {}}
+{"term": "social", "context": {"employee": 0.64351344, "networks": 0.76543481}}
+{"term": "social networks", "context": {}}
+{"term": "software", "context": {}}
+{"term": "some", "context": {"productivity": 1.0}}
+{"term": "source", "context": {}}
+{"term": "sourcing", "context": {}}
+{"term": "specific", "context": {}}
+{"term": "spillovers", "context": {"application": 0.21867422, "citations": 0.16586632, "demand": 0.1766635, "evidence": 0.03708905, "examination": 0.43027523, "growth": 0.03678054, "industrial": 0.27621225, "international": 0.30180743, "knowledge": 0.16758594, "localization": 0.32164893, "opportunity": 0.27114057, "patent": 0.06430559, "production": 0.1647363, "productivity": 0.02610452, "productivity growth": 0.16251427, "research": 0.09288614, "return": 0.27114057, "technological": 0.27796231, "technological opportunity": 0.33967614}}
+{"term": "spinoffs", "context": {"employee": 1.0}}
+{"term": "star", "context": {"entry": 0.608529, "japanese": 0.44119339, "scientists": 0.65957626}}
+{"term": "star scientists", "context": {"entry": 0.79863713, "japanese": 0.60181287}}
+{"term": "stars", "context": {}}
+{"term": "startup", "context": {"evidence": 0.37570725, "performance": 0.9267384}}
+{"term": "startup performance", "context": {}}
+{"term": "startups", "context": {}}
+{"term": "states", "context": {"france": 0.57819661, "japan": 0.54412724, "united": 0.60795907}}
+{"term": "stock", "context": {"patents": 1.0}}
+{"term": "strategy", "context": {"entrepreneurial": 1.0}}
+{"term": "structure", "context": {"capital": 0.28169872, "change": 0.39699495, "growth": 0.33658151, "production": 0.56511798, "productivity": 0.10489411, "productivity growth": 0.51034518, "research": 0.24277647}}
+{"term": "studies", "context": {}}
+{"term": "study", "context": {"productivity": 1.0}}
+{"term": "success", "context": {"advanced": 0.3925755, "advanced technology": 0.43928705, "advanced technology program": 0.47345854, "program": 0.3925755, "technology": 0.28576167, "technology program": 0.43928705}}
+{"term": "surge", "context": {}}
+{"term": "survey", "context": {"empirical": 0.82411094, "innovation": 0.56642842}}
+{"term": "system", "context": {"bell": 0.84773019, "change": 0.49366582, "productivity": 0.19402983}}
+{"term": "systems", "context": {"operating": 1.0}}
+{"term": "taiwan", "context": {}}
+{"term": "tax", "context": {}}
+{"term": "teams", "context": {}}
+{"term": "tech", "context": {"capital": 0.46228761, "high": 0.88673004}}
+{"term": "technical", "context": {"change": 0.49209371, "efficiency": 0.58889214, "embodied": 0.58889214, "firm": 0.23952326, "productivity": 0.08297281}}
+{"term": "technical change", "context": {"efficiency": 0.6940257, "embodied": 0.6940257, "productivity": 0.19145928}}
+{"term": "technological", "context": {"change": 0.40858878, "evidence": 0.25239839, "opportunity": 0.71550703, "research": 0.27643693, "spillovers": 0.42542047}}
+{"term": "technological change", "context": {}}
+{"term": "technological opportunity", "context": {"evidence": 0.61757653, "spillovers": 0.78651079}}
+{"term": "technologies", "context": {"general": 0.52668616, "general purpose": 0.63397538, "purpose": 0.56628342}}
+{"term": "technology", "context": {"adoption": 0.32504534, "advanced": 0.2241884, "data": 0.06416404, "development": 0.21288103, "evidence": 0.00600193, "information": 0.27660315, "joint": 0.20108743, "joint ventures": 0.21947771, "learning": 0.31001938, "market": 0.12893604, "new": 0.23450367, "program": 0.2241884, "research": 0.05250966, "success": 0.21947771, "universities": 0.36714482, "university": 0.15898795, "use": 0.36714482, "using": 0.15898795, "ventures": 0.20108743}}
+{"term": "technology adoption", "context": {}}
+{"term": "technology program", "context": {"advanced": 0.46203726, "joint": 0.43083754, "joint ventures": 0.4556751, "success": 0.4556751, "ventures": 0.43083754}}
+{"term": "testing", "context": {}}
+{"term": "tfp", "context": {}}
+{"term": "theory", "context": {"allocation": 0.46891005, "application": 0.30231389, "demand": 0.22256482, "demand models": 0.28201915, "dynamic factor demand": 0.31433493, "empirical": 0.2430771, "factor": 0.22256482, "factor demand": 0.2891367, "factor demand models": 0.31433493, "measurement": 0.16987894, "models": 0.24156458, "production": 0.1720373, "productivity measurement": 0.23025235}}
+{"term": "there", "context": {}}
+{"term": "through", "context": {}}
+{"term": "time", "context": {"across": 0.56050773, "evidence": 0.25595778, "series": 0.78760187}}
+{"term": "time series", "context": {}}
+{"term": "timing", "context": {}}
+{"term": "total", "context": {"factor": 0.52750833, "factor productivity": 0.7664906, "growth": 0.32243498, "productivity": 0.1739621}}
+{"term": "total factor", "context": {"growth": 0.83885504, "productivity": 0.54435487}}
+{"term": "total factor productivity", "context": {"growth": 1.0}}
+{"term": "trade", "context": {}}
+{"term": "transformation", "context": {}}
+{"term": "transition", "context": {}}
+{"term": "trends", "context": {}}
+{"term": "twentieth", "context": {"century": 1.0}}
+{"term": "twentieth century", "context": {}}
+{"term": "under", "context": {}}
+{"term": "united", "context": {"exploration": 0.38649928, "france": 0.51779629, "japan": 0.4850276, "productivity": 0.07295565, "states": 0.58474867}}
+{"term": "united states", "context": {"exploration": 0.495856, "france": 0.63064453, "japan": 0.59700444}}
+{"term": "universities", "context": {"technology": 1.0}}
+{"term": "university", "context": {"contracts": 0.41693963, "disclosure": 0.31215683, "industrial": 0.26832782, "industry": 0.24604624, "innovation": 0.12321402, "licensing": 0.37826742, "patenting": 0.48305022, "productivity": 0.00578674, "research": 0.11892667, "role": 0.39565678, "technology": 0.18399488}}
+{"term": "university industry", "context": {}}
+{"term": "university patenting", "context": {}}
+{"term": "unobserved", "context": {}}
+{"term": "upstream", "context": {"market": 0.27733685, "market regulations": 0.45776866, "product": 0.3063067, "product market": 0.45776866, "product market regulations": 0.49859936, "productivity": 0.06449797, "regulations": 0.39673023}}
+{"term": "use", "context": {"technology": 1.0}}
+{"term": "using", "context": {"analysis": 0.4411375, "data": 0.35424645, "econometric": 0.46962718, "french": 0.25490995, "innovation": 0.21670434, "measuring": 0.50635677, "patent": 0.17406036, "productivity": 0.00774625, "technology": 0.24629944}}
+{"term": "using patent", "context": {"data": 1.0}}
+{"term": "utility", "context": {}}
+{"term": "utilization", "context": {"capacity": 0.60601435, "capital": 0.34425116, "economic": 0.44993475, "measurement": 0.37137608, "productivity": 0.10990793, "productivity measurement": 0.40223938}}
+{"term": "valuation", "context": {}}
+{"term": "value", "context": {"estimates": 0.50694529, "european": 0.48005905, "evidence": 0.17567713, "market": 0.37553191, "patent": 0.30542612, "patents": 0.49737108}}
+{"term": "values", "context": {}}
+{"term": "venture", "context": {}}
+{"term": "ventures", "context": {"advanced": 0.35661623, "advanced technology": 0.40180529, "advanced technology program": 0.43486302, "joint": 0.41169915, "program": 0.35661623, "technology": 0.25328384, "technology program": 0.40180529}}
+{"term": "versus", "context": {}}
+{"term": "vintage", "context": {}}
+{"term": "wealth", "context": {"distribution": 1.0}}
+{"term": "welfare", "context": {"effects": 0.57877185, "estimating": 0.72381501, "innovation": 0.37565273}}
+{"term": "welfare effects", "context": {"estimating": 1.0}}
+{"term": "why", "context": {"firms": 0.78494328, "research": 0.61956763}}
+{"term": "within", "context": {}}
+{"term": "work", "context": {}}
+{"term": "years", "context": {}}

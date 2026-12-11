@@ -1,0 +1,2026 @@
+{"term": "100mg", "context": {}}
+{"term": "100nm", "context": {}}
+{"term": "10c", "context": {}}
+{"term": "10min", "context": {}}
+{"term": "10ml", "context": {}}
+{"term": "10nm", "context": {}}
+{"term": "10wt", "context": {}}
+{"term": "15g", "context": {}}
+{"term": "15min", "context": {}}
+{"term": "1bar", "context": {"pressure": 1.0}}
+{"term": "1mg", "context": {"solution": 1.0}}
+{"term": "1min", "context": {}}
+{"term": "1wt", "context": {}}
+{"term": "20ml", "context": {}}
+{"term": "20nm", "context": {}}
+{"term": "25mg", "context": {}}
+{"term": "260nm", "context": {}}
+{"term": "30min", "context": {}}
+{"term": "30nm", "context": {}}
+{"term": "33g", "context": {"corresponding": 1.0}}
+{"term": "35nm", "context": {}}
+{"term": "3h2o", "context": {"complex": 0.59881604, "h2o": 0.8008866}}
+{"term": "500nm", "context": {}}
+{"term": "51ppm", "context": {}}
+{"term": "5min", "context": {}}
+{"term": "5nm", "context": {}}
+{"term": "60min", "context": {"temperature": 1.0}}
+{"term": "6nm", "context": {}}
+{"term": "7nm", "context": {}}
+{"term": "ability", "context": {}}
+{"term": "able", "context": {"thus": 1.0}}
+{"term": "about", "context": {"weight": 1.0}}
+{"term": "above", "context": {"lower": 1.0}}
+{"term": "absence", "context": {}}
+{"term": "absolute", "context": {}}
+{"term": "absorbance", "context": {}}
+{"term": "absorbed", "context": {}}
+{"term": "absorption", "context": {"band": 0.23041446, "bands": 0.20763901, "charge": 0.23292961, "coefficients": 0.4038674, "due": 0.1614451, "optical": 0.29660846, "positions": 0.4038674, "result": 0.25041455, "shift": 0.4038674, "spectra": 0.18546626, "vis": 0.29660846, "well": 0.24716299}}
+{"term": "absorption band", "context": {}}
+{"term": "absorption bands", "context": {}}
+{"term": "absorption coefficients", "context": {}}
+{"term": "absorption spectra", "context": {}}
+{"term": "absorptions", "context": {}}
+{"term": "abstract", "context": {"graphical": 1.0}}
+{"term": "abundance", "context": {}}
+{"term": "abundant", "context": {"most": 1.0}}
+{"term": "access", "context": {}}
+{"term": "accessible", "context": {}}
+{"term": "accommodate", "context": {}}
+{"term": "according", "context": {"knowledge": 0.88172076, "one": 0.47177166}}
+{"term": "account", "context": {"into": 0.4029946, "taking": 0.57768835, "taking into": 0.70983908}}
+{"term": "accurate", "context": {}}
+{"term": "acetate", "context": {"added": 0.69655107, "sodium": 0.71750722}}
+{"term": "acetone", "context": {}}
+{"term": "achieve", "context": {}}
+{"term": "achieved", "context": {"results": 0.81579779, "using": 0.57833725}}
+{"term": "achieved using", "context": {}}
+{"term": "acid", "context": {"digestion": 0.74685879, "prepared": 0.50697749, "solution": 0.43032054}}
+{"term": "acidic", "context": {}}
+{"term": "acknowledgements", "context": {}}
+{"term": "acknowledgments", "context": {}}
+{"term": "across", "context": {}}
+{"term": "act", "context": {}}
+{"term": "activation", "context": {}}
+{"term": "active", "context": {}}
+{"term": "acts", "context": {}}
+{"term": "actual", "context": {}}
+{"term": "added", "context": {"acetate": 0.47811536, "ethanol": 0.40582399, "solution": 0.30698642, "stock": 0.47811536, "stock solution": 0.53280168}}
+{"term": "addition", "context": {"after": 0.28673896, "complexes": 0.27227887, "fig": 0.18529191, "formation": 0.32536507, "ions": 0.39469306, "previously": 0.39469306, "solution": 0.27291706, "some": 0.3067471, "strong": 0.31872018, "upon": 0.34888993}}
+{"term": "additional", "context": {}}
+{"term": "additionally", "context": {"observed": 1.0}}
+{"term": "additives", "context": {}}
+{"term": "adhesion", "context": {"properties": 1.0}}
+{"term": "adjacent", "context": {"between": 0.50414415, "chains": 0.86361952}}
+{"term": "adjusted", "context": {}}
+{"term": "adsorbed", "context": {"between": 0.14216871, "clearly": 0.47165219, "comparison": 0.3036239, "energy": 0.22188197, "fig": 0.13816105, "further": 0.3036239, "leading": 0.41564276, "molecules": 0.21829007, "observed": 0.17561983, "only": 0.21485106, "show": 0.225641, "spectra": 0.20684406, "state": 0.26439267, "surface": 0.11909408, "within": 0.17157876}}
+{"term": "adsorbs", "context": {}}
+{"term": "adsorption", "context": {"analysis": 0.14764672, "crystal": 0.23679895, "fast": 0.43732566, "high": 0.14194788, "higher": 0.20843899, "information": 0.26682298, "kinetics": 0.43732566, "loading": 0.30464879, "model": 0.22753082, "molecules": 0.20514741, "observed": 0.16604488, "onto": 0.38599924, "range": 0.16894911, "surface": 0.11424531}}
+{"term": "advanced", "context": {"grant": 1.0}}
+{"term": "advantage", "context": {"takes": 1.0}}
+{"term": "advantages", "context": {}}
+{"term": "affect", "context": {}}
+{"term": "affected", "context": {}}
+{"term": "affecting", "context": {}}
+{"term": "affinity", "context": {}}
+{"term": "affords", "context": {}}
+{"term": "afm", "context": {"agreement": 0.24705558, "coated": 0.29787944, "fig": 0.11307541, "force": 0.27054053, "measurements": 0.23609757, "mechanical": 0.3913518, "mode": 0.30688294, "morphology": 0.25549484, "performed": 0.20031941, "results": 0.18192106, "shown": 0.18607167, "tapping": 0.30688294, "tapping mode": 0.34461562, "topography": 0.26514357, "using": 0.06939826}}
+{"term": "afm measurements", "context": {}}
+{"term": "after", "context": {"addition": 0.21830321, "before": 0.37881902, "chemical": 0.33150157, "deposition": 0.30382263, "during": 0.19171653, "enhanced": 0.2689513, "extraction": 0.37881902, "film": 0.13611443, "however": 0.16937946, "into": 0.18676252, "samples": 0.19705839, "shown": 0.17098576, "solution": 0.13611443, "surface": 0.08097362, "temperature": 0.15134724, "test": 0.28418412, "transferred": 0.2689513, "using": 0.05286125}}
+{"term": "again", "context": {}}
+{"term": "against", "context": {}}
+{"term": "agency", "context": {}}
+{"term": "agent", "context": {"oxidizing": 0.81147087, "use": 0.58439287}}
+{"term": "agreement", "context": {"afm": 0.33148963, "between": 0.21055905, "earlier": 0.57945253, "found": 0.23209854, "good": 0.47422266, "results": 0.26176416, "work": 0.40340667}}
+{"term": "agreement between", "context": {"good": 1.0}}
+{"term": "agriculture", "context": {"department": 1.0}}
+{"term": "air", "context": {"sample": 1.0}}
+{"term": "alcohol", "context": {}}
+{"term": "aldrich", "context": {"purchased": 0.6751567, "sigma": 0.73767434}}
+{"term": "alfa", "context": {"using": 1.0}}
+{"term": "alignment", "context": {}}
+{"term": "alkaline", "context": {}}
+{"term": "all", "context": {"atoms": 0.23735821, "compounds": 0.23526848, "concentrations": 0.37857474, "data": 0.14321386, "diffraction": 0.15475183, "fig": 0.09829776, "filled": 0.26927653, "final": 0.33150257, "found": 0.11783448, "materials": 0.13154337, "other": 0.16865959, "pore": 0.19935426, "refined": 0.33150257, "remained": 0.37857474, "samples": 0.17022082, "stable": 0.33150257, "used": 0.11856865, "using": 0.0543066}}
+{"term": "all compounds", "context": {}}
+{"term": "all other", "context": {}}
+{"term": "all samples", "context": {}}
+{"term": "allow", "context": {}}
+{"term": "allowed", "context": {"neutron": 1.0}}
+{"term": "allowing", "context": {"free": 1.0}}
+{"term": "allows", "context": {"based": 0.27525806, "fig": 0.21437815, "formation": 0.3651895, "measurement": 0.50674782, "method": 0.34925291, "surface": 0.19159846, "through": 0.42495076, "well": 0.38580768}}
+{"term": "almost", "context": {}}
+{"term": "alone", "context": {}}
+{"term": "along", "context": {}}
+{"term": "already", "context": {"described": 1.0}}
+{"term": "alternating", "context": {"layers": 1.0}}
+{"term": "alternating layers", "context": {}}
+{"term": "alternative", "context": {}}
+{"term": "although", "context": {"fig": 0.37250821, "lower": 0.53557159, "overall": 0.75789228}}
+{"term": "aluminium", "context": {}}
+{"term": "always", "context": {}}
+{"term": "among", "context": {}}
+{"term": "amount", "context": {"other": 0.32118026, "out": 0.35388635, "presence": 0.38591463, "present": 0.48039001, "significant": 0.4281264, "small": 0.33008147, "solution": 0.31568504}}
+{"term": "amounts", "context": {"high": 0.64038544, "solid": 0.7680537}}
+{"term": "analysed", "context": {"icp": 0.78491324, "samples": 0.61960569}}
+{"term": "analyses", "context": {"spectroscopic": 1.0}}
+{"term": "analysis", "context": {"adsorption": 0.12389356, "based": 0.0958092, "carried": 0.11559651, "carried out": 0.1513471, "carried out using": 0.23093868, "confirmed": 0.20173473, "crystal": 0.14480046, "data": 0.09040269, "diffraction": 0.10827799, "elemental": 0.20173473, "fig": 0.03143101, "gas": 0.15369212, "however": 0.09723766, "icp": 0.17654091, "indicates": 0.18786957, "material": 0.10491849, "method": 0.09304716, "molar": 0.20173473, "out": 0.11756923, "out using": 0.18786957, "performed": 0.11182956, "performed using": 0.21961002, "prepared": 0.1100284, "range": 0.08786619, "ray": 0.13887831, "ray diffraction": 0.17654091, "result": 0.18786957, "shows": 0.16696267, "software": 0.16131008, "solid": 0.08786619, "solid state": 0.17654091, "spectroscopy": 0.18009248, "state": 0.1284983, "statistical": 0.28787295, "structural": 0.20173473, "structure": 0.06695929, "system": 0.11182956, "table": 0.1334718, "thermal": 0.21961002, "used": 0.04997805, "using": 0.03425001, "vis": 0.18786957}}
+{"term": "analysis shows", "context": {}}
+{"term": "analysis table", "context": {}}
+{"term": "analytical", "context": {"base": 0.68620671, "techniques": 0.7274066}}
+{"term": "analytical techniques", "context": {}}
+{"term": "angle", "context": {"diffraction": 0.79914861, "using": 0.60113351}}
+{"term": "anhydrous", "context": {}}
+{"term": "anion", "context": {}}
+{"term": "anions", "context": {}}
+{"term": "anomalous", "context": {}}
+{"term": "another", "context": {"one": 1.0}}
+{"term": "anti", "context": {}}
+{"term": "any", "context": {"remove": 0.79916607, "significant": 0.6011103}}
+{"term": "any significant", "context": {}}
+{"term": "apical", "context": {}}
+{"term": "apparent", "context": {"fig": 1.0}}
+{"term": "appear", "context": {"composed": 0.83808693, "transition": 0.5455367}}
+{"term": "appearance", "context": {"sample": 0.67390345, "some": 0.73881943}}
+{"term": "appeared", "context": {"small": 1.0}}
+{"term": "appears", "context": {"fig": 0.46104808, "higher": 0.60496231, "some": 0.64919586}}
+{"term": "appleton", "context": {"facility": 0.48702637, "isis": 0.47455067, "laboratory": 0.51846262, "rutherford": 0.51846262}}
+{"term": "appleton laboratory", "context": {"facility": 0.56997672, "isis": 0.55613979, "rutherford": 0.60484301}}
+{"term": "applicable", "context": {}}
+{"term": "application", "context": {}}
+{"term": "applications", "context": {"considerable": 0.61845843, "optical": 0.4847869, "relevant": 0.61845843}}
+{"term": "applied", "context": {"using": 1.0}}
+{"term": "approach", "context": {"one": 1.0}}
+{"term": "approaches", "context": {"phase": 1.0}}
+{"term": "appropriate", "context": {}}
+{"term": "approximately", "context": {"average": 0.3272574, "diameter": 0.45501246, "film": 0.23449958, "film thickness": 0.50841468, "shows": 0.30509348, "test": 0.40161024, "thickness": 0.34353731}}
+{"term": "aqueous", "context": {"solution": 0.51491541, "solutions": 0.857241}}
+{"term": "aqueous solution", "context": {}}
+{"term": "aqueous solutions", "context": {}}
+{"term": "architecture", "context": {}}
+{"term": "architectures", "context": {"complex": 1.0}}
+{"term": "area", "context": {"bet": 0.51499471, "high": 0.22420281, "high surface": 0.57615114, "low": 0.22420281, "over": 0.36458468, "pore": 0.34330694, "surface": 0.22696887}}
+{"term": "areas", "context": {"surface": 0.74998419, "using": 0.66145575}}
+{"term": "argon", "context": {"box": 0.33078692, "filled": 0.35470616, "filled glove": 0.41984373, "filled glove box": 0.4691184, "glove": 0.34174523, "glove box": 0.35470616, "transferred": 0.35470616}}
+{"term": "argon filled", "context": {"box": 0.56051486, "glove": 0.57622326, "glove box": 0.59480236}}
+{"term": "argon filled glove", "context": {"box": 1.0}}
+{"term": "arise", "context": {}}
+{"term": "arithmetic", "context": {"average": 0.84446361, "surface": 0.53561292}}
+{"term": "arithmetic average", "context": {"surface": 1.0}}
+{"term": "aromatic", "context": {}}
+{"term": "around", "context": {"band": 0.41250253, "due": 0.31397733, "only": 0.35772617, "strong": 0.40904023, "strong band": 0.66028628}}
+{"term": "arrangement", "context": {"phase": 1.0}}
+{"term": "article", "context": {"associated": 0.31540335, "data": 0.21339087, "data associated": 0.38224576, "found": 0.21617535, "online": 0.29701012, "online version": 0.31252757, "supplementary": 0.27743963, "supplementary data": 0.37619484, "supplementary data associated": 0.41175558, "version": 0.29701012}}
+{"term": "aspects", "context": {}}
+{"term": "assembled", "context": {}}
+{"term": "assembly", "context": {"self": 1.0}}
+{"term": "assessment", "context": {}}
+{"term": "assigned", "context": {"iron": 0.63891089, "peaks": 0.55598048, "transition": 0.53167526}}
+{"term": "assignments", "context": {}}
+{"term": "assistance", "context": {}}
+{"term": "assisted", "context": {}}
+{"term": "associated", "context": {"article": 0.35396537, "data": 0.28366915, "fe3": 0.43806242, "found": 0.28679406, "peaks": 0.32591197, "phase": 0.26447869, "supplementary": 0.35554867, "supplementary data": 0.46637794}}
+{"term": "assumes", "context": {}}
+{"term": "assuming", "context": {}}
+{"term": "asymmetric", "context": {}}
+{"term": "atmosphere", "context": {"inert": 1.0}}
+{"term": "atom", "context": {"hydrogen": 1.0}}
+{"term": "atomic", "context": {"force": 1.0}}
+{"term": "atomic force", "context": {}}
+{"term": "atoms", "context": {"all": 0.25630865, "charge": 0.28604251, "coordination": 0.28327491, "groups": 0.27314397, "oxygen": 0.42330686, "six": 0.37247649, "six oxygen": 0.47413723, "via": 0.393573}}
+{"term": "attractive", "context": {}}
+{"term": "attributed", "context": {}}
+{"term": "authors", "context": {"thank": 1.0}}
+{"term": "available", "context": {"data": 0.23390676, "energy": 0.30253832, "information": 0.40756921, "species": 0.40327708, "supplementary": 0.31778125, "supplementary information": 0.57446131, "there": 0.30663074}}
+{"term": "average", "context": {"approximately": 0.32534304, "arithmetic": 0.42129521, "content": 0.30609425, "height": 0.39023965, "height deviations": 0.42129521, "increase": 0.22939087, "region": 0.2907244, "results": 0.20542721, "size": 0.2907244, "surface": 0.17126024}}
+{"term": "avoid", "context": {}}
+{"term": "axis", "context": {}}
+{"term": "back", "context": {}}
+{"term": "background", "context": {}}
+{"term": "balance", "context": {}}
+{"term": "band", "context": {"absorption": 0.25888168, "around": 0.32443452, "complex": 0.22646994, "gap": 0.44494508, "intensity": 0.31078275, "more": 0.19153067, "negative": 0.28924186, "observed": 0.17062704, "region": 0.26539687, "solution": 0.17872979, "spectrum": 0.23734079, "stretching": 0.31078275, "strong": 0.27769946}}
+{"term": "band around", "context": {"strong": 1.0}}
+{"term": "band gap", "context": {}}
+{"term": "bands", "context": {"absorption": 0.22802563, "between": 0.11146575, "charge": 0.22216754, "charge transfer": 0.40988851, "complex": 0.1963456, "complexes": 0.1788371, "due": 0.14366447, "negative": 0.25770041, "positive": 0.26747317, "region": 0.23439373, "relatively": 0.23779839, "show": 0.18706902, "spectra": 0.17004409, "stretching": 0.278755, "strong": 0.2167438, "three": 0.23114044, "transfer": 0.278755, "transition": 0.20929463, "two": 0.11862752}}
+{"term": "bands due", "context": {}}
+{"term": "bare", "context": {}}
+{"term": "base", "context": {"analytical": 0.80264095, "metal": 0.43127807, "two": 0.41202758}}
+{"term": "based", "context": {"allows": 0.16714876, "analysis": 0.09039231, "between": 0.05692003, "both": 0.11475088, "calculated": 0.26600977, "chemistry": 0.25532162, "considered": 0.20160632, "content": 0.16714876, "contents": 0.29595567, "determined": 0.20160632, "element": 0.23155222, "elements": 0.17405351, "energy": 0.11475088, "further": 0.17405351, "high": 0.08588065, "interactions": 0.25532162, "investigated": 0.20160632, "mass": 0.12986548, "materials": 0.08271109, "method": 0.112145, "model": 0.12986548, "molecular": 0.16714876, "most": 0.13528064, "non": 0.20160632, "porous": 0.16097226, "powders": 0.29595567, "range": 0.08348756, "studied": 0.21468756, "table": 0.15028411, "through": 0.15811206, "water": 0.1412474}}
+{"term": "basis", "context": {"calculations": 1.0}}
+{"term": "beam", "context": {"incident": 1.0}}
+{"term": "because", "context": {"charge": 0.57628881, "energy": 0.51029024, "high": 0.39764313, "only": 0.49937463}}
+{"term": "become", "context": {"increases": 0.82270949, "more": 0.56846204}}
+{"term": "become more", "context": {}}
+{"term": "becomes", "context": {}}
+{"term": "before", "context": {"after": 1.0}}
+{"term": "beginning", "context": {}}
+{"term": "behavior", "context": {}}
+{"term": "behaviour", "context": {"between": 0.53373442, "investigate": 0.84565216}}
+{"term": "believed", "context": {}}
+{"term": "below", "context": {"detection": 0.70710678, "limit": 0.70710678}}
+{"term": "beneficial", "context": {}}
+{"term": "best", "context": {}}
+{"term": "bet", "context": {"area": 0.85836201, "surface": 0.51304451}}
+{"term": "better", "context": {}}
+{"term": "between", "context": {"adjacent": 0.18540998, "adsorbed": 0.08642968, "agreement": 0.11433139, "bands": 0.0748173, "based": 0.04769743, "behaviour": 0.18540998, "bonding": 0.14039802, "both": 0.08753364, "complexes": 0.06437541, "difference": 0.18540998, "during": 0.08481891, "energy": 0.06761554, "existence": 0.2194602, "experiment": 0.2194602, "explained": 0.2194602, "fe3": 0.15135975, "fig": 0.01671846, "found": 0.05076869, "good": 0.13722762, "good agreement": 0.2194602, "greatly": 0.2194602, "group": 0.0898189, "high": 0.02350497, "independent": 0.14039802, "interaction": 0.13144164, "intermediate": 0.2194602, "investigate": 0.12750961, "ionic": 0.15135975, "ionic radii": 0.2194602, "lower": 0.08809507, "minimum": 0.18540998, "molecules": 0.06543188, "more": 0.05320509, "optical": 0.14039802, "other": 0.06761554, "peak": 0.05320509, "phase": 0.04480694, "radii": 0.18540998, "range": 0.04141773, "residues": 0.2194602, "see": 0.15791936, "significant": 0.12386913, "solid": 0.06133584, "solution": 0.06472505, "species": 0.12386913, "structure": 0.04480694, "tests": 0.16549187, "there": 0.10395102, "thus": 0.09538607, "time": 0.10166577, "trace": 0.2194602, "transfer": 0.13144164, "two": 0.05801217, "very": 0.06334118}}
+{"term": "between adjacent", "context": {}}
+{"term": "bind", "context": {}}
+{"term": "binding", "context": {"metal": 0.61711968, "sites": 0.7868693}}
+{"term": "biological", "context": {"derived": 1.0}}
+{"term": "biology", "context": {}}
+{"term": "biomass", "context": {}}
+{"term": "biomedical", "context": {}}
+{"term": "biopolymer", "context": {}}
+{"term": "blank", "context": {"sample": 1.0}}
+{"term": "blends", "context": {}}
+{"term": "block", "context": {}}
+{"term": "blocking", "context": {}}
+{"term": "blue", "context": {"half": 1.0}}
+{"term": "boiling", "context": {}}
+{"term": "bond", "context": {"length": 1.0}}
+{"term": "bond length", "context": {}}
+{"term": "bonded", "context": {"group": 0.55862678, "groups": 0.54679933, "hydrogen": 0.62365585}}
+{"term": "bonding", "context": {"between": 0.33374861, "same": 0.58267121, "strong": 0.50172836, "structure": 0.39472772, "within": 0.37625098}}
+{"term": "bonds", "context": {}}
+{"term": "both", "context": {"based": 0.13371595, "between": 0.12172291, "co2": 0.29751904, "compared": 0.1922894, "compounds": 0.18106566, "demonstrate": 0.32521685, "demonstrated": 0.32521685, "deposition": 0.29751904, "fig": 0.09063707, "form": 0.23963911, "found": 0.11028898, "material": 0.17142841, "most": 0.21303431, "peak": 0.14137481, "results": 0.13268869, "samples": 0.1629842, "show": 0.16459159, "so2": 0.37256656, "solution": 0.12969648, "temperature": 0.14493969, "tests": 0.29751904}}
+{"term": "both compounds", "context": {"temperature": 1.0}}
+{"term": "bound", "context": {}}
+{"term": "boundary", "context": {}}
+{"term": "box", "context": {"argon": 0.32458414, "argon filled": 0.38368765, "argon filled glove": 0.46032168, "filled": 0.34805486, "filled glove": 0.41197099, "glove": 0.33533696, "inside": 0.3636203}}
+{"term": "bridged", "context": {}}
+{"term": "broad", "context": {"observed": 0.31781915, "peak": 0.39011705, "peaks": 0.43797479, "region": 0.45147405, "some": 0.41190627, "strong": 0.42600724}}
+{"term": "broad peak", "context": {}}
+{"term": "broadening", "context": {}}
+{"term": "bruker", "context": {"using": 1.0}}
+{"term": "bubbler", "context": {}}
+{"term": "build", "context": {}}
+{"term": "built", "context": {}}
+{"term": "bulk", "context": {"film": 1.0}}
+{"term": "cadmium", "context": {}}
+{"term": "calculate", "context": {}}
+{"term": "calculated", "context": {"based": 0.81166228, "surface": 0.58412699}}
+{"term": "calculated based", "context": {}}
+{"term": "calculation", "context": {}}
+{"term": "calculations", "context": {"basis": 0.65461545, "data": 0.29469856, "dft": 0.57583969, "performed": 0.39120331}}
+{"term": "calibrated", "context": {}}
+{"term": "calibration", "context": {}}
+{"term": "called", "context": {}}
+{"term": "cambridge", "context": {}}
+{"term": "camera", "context": {}}
+{"term": "cannot", "context": {"interaction": 0.73114305, "provide": 0.68222419}}
+{"term": "capacity", "context": {"low": 0.43959603, "materials": 0.48832995, "observed": 0.48472752, "small": 0.57734602}}
+{"term": "carbon", "context": {"hydrogen": 0.71435726, "use": 0.69978118}}
+{"term": "carbonate", "context": {}}
+{"term": "carbonyl", "context": {"stretching": 1.0}}
+{"term": "carefully", "context": {}}
+{"term": "carried", "context": {"analysis": 0.15813806, "method": 0.25861059, "nitrogen": 0.33836594, "out": 0.36417973, "out under": 0.49067012, "out using": 0.43175082, "software": 0.28306431, "solid": 0.21705736, "under": 0.28306431, "using": 0.16267726}}
+{"term": "carried out", "context": {"analysis": 0.26224438, "method": 0.38950316, "nitrogen": 0.49052149, "software": 0.4204763, "solid": 0.33687172, "under": 0.4204763, "using": 0.26799374}}
+{"term": "carried out under", "context": {}}
+{"term": "carried out using", "context": {"analysis": 0.6044326, "method": 0.79665628}}
+{"term": "carrier", "context": {}}
+{"term": "case", "context": {"decreases": 0.79417929, "there": 0.46947209, "used": 0.38584351}}
+{"term": "cases", "context": {}}
+{"term": "catalysis", "context": {}}
+{"term": "cation", "context": {}}
+{"term": "cations", "context": {}}
+{"term": "cause", "context": {}}
+{"term": "caused", "context": {"increased": 1.0}}
+{"term": "causes", "context": {}}
+{"term": "causing", "context": {}}
+{"term": "cavity", "context": {}}
+{"term": "cell", "context": {"temperature": 1.0}}
+{"term": "cells", "context": {"performance": 1.0}}
+{"term": "center", "context": {"research": 1.0}}
+{"term": "centered", "context": {}}
+{"term": "central", "context": {}}
+{"term": "centre", "context": {}}
+{"term": "certain", "context": {"exposure": 1.0}}
+{"term": "chain", "context": {}}
+{"term": "chains", "context": {"adjacent": 0.51319606, "helical": 0.56821377, "linked": 0.4404666, "mode": 0.46877724}}
+{"term": "chains linked", "context": {}}
+{"term": "challenge", "context": {"remains": 1.0}}
+{"term": "challenging", "context": {}}
+{"term": "change", "context": {"chemical": 0.40753682, "due": 0.18751922, "film": 0.1936643, "further": 0.30394861, "further information": 0.45933093, "increasing": 0.24335339, "information": 0.28727463, "loading": 0.32544511, "observed": 0.18557825, "only": 0.2218569, "structural": 0.35574272}}
+{"term": "changes", "context": {"during": 0.39896922, "induced": 0.55516499, "result": 0.44065258, "structural": 0.52780294, "surface": 0.24467275}}
+{"term": "channel", "context": {}}
+{"term": "channels", "context": {}}
+{"term": "characterisation", "context": {}}
+{"term": "characterised", "context": {}}
+{"term": "characteristic", "context": {"peaks": 1.0}}
+{"term": "characteristic peaks", "context": {}}
+{"term": "characteristics", "context": {}}
+{"term": "characterization", "context": {"film": 0.62194618, "under": 0.78305999}}
+{"term": "characterized", "context": {"spectroscopy": 1.0}}
+{"term": "charge", "context": {"absorption": 0.26604071, "atoms": 0.29690357, "bands": 0.23106241, "because": 0.34966398, "due": 0.178302, "increasing": 0.23517785, "low": 0.15155459, "most": 0.24655979, "positive": 0.3070676, "relatively": 0.27620474, "surface": 0.12307804, "transfer": 0.31880112, "transfer bands": 0.45518479}}
+{"term": "charge transfer", "context": {"bands": 1.0}}
+{"term": "charge transfer bands", "context": {}}
+{"term": "charged", "context": {}}
+{"term": "chelate", "context": {}}
+{"term": "chemical", "context": {"after": 0.66498771, "change": 0.7468543}}
+{"term": "chemicals", "context": {}}
+{"term": "chemistry", "context": {"based": 0.62401161, "research": 0.78141507}}
+{"term": "chen", "context": {}}
+{"term": "cheng", "context": {}}
+{"term": "china", "context": {"people": 0.70710678, "republic": 0.70710678}}
+{"term": "chiral", "context": {}}
+{"term": "chirality", "context": {}}
+{"term": "chloride", "context": {}}
+{"term": "choice", "context": {}}
+{"term": "circuit", "context": {"open": 1.0}}
+{"term": "class", "context": {"metal": 1.0}}
+{"term": "clean", "context": {}}
+{"term": "cleaned", "context": {}}
+{"term": "clear", "context": {"increase": 0.67550276, "some": 0.73735746}}
+{"term": "clear increase", "context": {}}
+{"term": "clearly", "context": {"adsorbed": 1.0}}
+{"term": "close", "context": {"cubic": 0.54510839, "packed": 0.59281399, "volume": 0.59281399}}
+{"term": "close packed", "context": {"cubic": 1.0}}
+{"term": "closer", "context": {}}
+{"term": "clusters", "context": {}}
+{"term": "co2", "context": {"both": 0.59250586, "high": 0.470349, "pore": 0.65399436}}
+{"term": "co3", "context": {}}
+{"term": "coated", "context": {"afm": 0.50398342, "film": 0.41106564, "layer": 0.51974339, "measurements": 0.55397885}}
+{"term": "coefficients", "context": {"absorption": 1.0}}
+{"term": "coherent", "context": {"scattering": 1.0}}
+{"term": "collected", "context": {"collection": 0.57553116, "data": 0.35251837, "each": 0.38652009, "line": 0.59753341, "using": 0.19506597}}
+{"term": "collection", "context": {"collected": 0.81414728, "data": 0.58065843}}
+{"term": "column", "context": {}}
+{"term": "combination", "context": {}}
+{"term": "combined", "context": {}}
+{"term": "combining", "context": {}}
+{"term": "common", "context": {"two": 1.0}}
+{"term": "comparable", "context": {}}
+{"term": "compared", "context": {"both": 0.23019865, "data": 0.16639842, "due": 0.1855031, "fig": 0.17862691, "groups": 0.25883769, "highly": 0.426295, "ligand": 0.32384589, "lower": 0.29744995, "method": 0.22656345, "performance": 0.35136209, "solid": 0.21974462, "solid state": 0.3364521, "state": 0.27322177}}
+{"term": "comparing", "context": {"film": 0.68459521, "spectra": 0.72892346}}
+{"term": "comparison", "context": {"adsorbed": 0.30209584, "diffraction": 0.25483905, "frequencies": 0.43149119, "more": 0.24771955, "spectra": 0.25634186, "used": 0.21200271, "vibrational": 0.46408972, "vibrational frequencies": 0.51981726}}
+{"term": "complete", "context": {"phase": 1.0}}
+{"term": "completely", "context": {}}
+{"term": "complex", "context": {"3h2o": 0.31055976, "architectures": 0.35418763, "band": 0.19036988, "bands": 0.1688596, "crystalline": 0.35418763, "each": 0.17586033, "fig": 0.09441872, "h2o": 0.30085725, "large": 0.24141122, "mainly": 0.25288685, "metal": 0.11389428, "molecules": 0.15683425, "positive": 0.23170871, "significant": 0.23170871, "spectra": 0.14791853, "spectrum": 0.17967615, "two": 0.10369965, "weaker": 0.35418763}}
+{"term": "complexation", "context": {"upon": 1.0}}
+{"term": "complexed", "context": {"show": 1.0}}
+{"term": "complexes", "context": {"addition": 0.23651697, "bands": 0.19032439, "between": 0.10206956, "coordination": 0.21694258, "due": 0.13633651, "indicate": 0.31168524, "indicates": 0.29430502, "metal": 0.15388772, "more": 0.15605745, "observed": 0.13431333, "one": 0.13531835, "other": 0.17890574, "result": 0.24031714, "same": 0.26809786, "solution": 0.14274188, "some": 0.20370947, "spectra": 0.16441059, "spectrum": 0.20370947, "studied": 0.31168524, "studies": 0.21410997, "two": 0.10969136, "type": 0.21137678, "without": 0.26809786}}
+{"term": "component", "context": {}}
+{"term": "components", "context": {}}
+{"term": "composed", "context": {"appear": 1.0}}
+{"term": "composition", "context": {}}
+{"term": "compositions", "context": {"over": 0.66856114, "range": 0.50614564, "temperature": 0.54483262}}
+{"term": "compound", "context": {}}
+{"term": "compounds", "context": {"all": 0.24358406, "both": 0.18636663, "contain": 0.3549653, "dft": 0.31561809, "form": 0.26688215, "low": 0.12323136, "many": 0.40370125, "model": 0.20449488, "number": 0.29053988, "other": 0.18636663, "performed": 0.20449488, "related": 0.3264566, "reported": 0.25749341, "temperature": 0.16941026, "used": 0.16301393}}
+{"term": "comprising", "context": {}}
+{"term": "computational", "context": {}}
+{"term": "concentrated", "context": {"dissolution": 1.0}}
+{"term": "concentration", "context": {"low": 0.62824172, "samples": 0.77801821}}
+{"term": "concentrations", "context": {"all": 1.0}}
+{"term": "conclude", "context": {"reasonable": 1.0}}
+{"term": "concluded", "context": {}}
+{"term": "conclusion", "context": {}}
+{"term": "conclusions", "context": {}}
+{"term": "condensation", "context": {}}
+{"term": "conditions", "context": {"phase": 0.56398914, "under": 0.82578221}}
+{"term": "conducted", "context": {}}
+{"term": "configuration", "context": {}}
+{"term": "confined", "context": {}}
+{"term": "confirm", "context": {"fig": 0.61247284, "shown": 0.79049163}}
+{"term": "confirmed", "context": {"analysis": 0.40130018, "icp": 0.66337118, "studies": 0.55864259, "using": 0.29464436}}
+{"term": "confirming", "context": {"low": 1.0}}
+{"term": "confirms", "context": {}}
+{"term": "conjugated", "context": {}}
+{"term": "connection", "context": {}}
+{"term": "consequence", "context": {}}
+{"term": "considerable", "context": {"applications": 1.0}}
+{"term": "considerably", "context": {}}
+{"term": "considered", "context": {"based": 0.37999281, "due": 0.36440457, "therefore": 0.49647049, "very": 0.41517982, "work": 0.55132344}}
+{"term": "consisted", "context": {}}
+{"term": "consistent", "context": {"observed": 0.53523748, "peak": 0.57641583, "results": 0.61746711}}
+{"term": "consists", "context": {}}
+{"term": "constant", "context": {}}
+{"term": "constants", "context": {"using": 1.0}}
+{"term": "constituents", "context": {}}
+{"term": "construction", "context": {}}
+{"term": "contact", "context": {}}
+{"term": "contain", "context": {"compounds": 0.54082382, "seem": 0.84113589}}
+{"term": "contained", "context": {}}
+{"term": "containing", "context": {}}
+{"term": "contains", "context": {"supplementary": 1.0}}
+{"term": "contamination", "context": {}}
+{"term": "content", "context": {"average": 0.42297842, "based": 0.30177787, "high": 0.24965426, "higher": 0.3446922, "increase": 0.3333006, "increasing": 0.36593115, "low": 0.24965426, "more": 0.31364434, "some": 0.37839728}}
+{"term": "contents", "context": {"based": 1.0}}
+{"term": "continuous", "context": {"layer": 1.0}}
+{"term": "contrast", "context": {"phase": 1.0}}
+{"term": "contribution", "context": {}}
+{"term": "contributions", "context": {}}
+{"term": "control", "context": {"polymer": 1.0}}
+{"term": "controlled", "context": {"temperature": 0.79670514, "using": 0.6043682}}
+{"term": "cooled", "context": {"room": 0.61005448, "room temperature": 0.6703983, "temperature": 0.42237384}}
+{"term": "cooling", "context": {}}
+{"term": "coordinated", "context": {"group": 0.30827589, "ion": 0.40427508, "ions": 0.37763592, "metal": 0.21179088, "molecules": 0.26763743, "six": 0.4108274, "water": 0.30827589, "water molecules": 0.46756861}}
+{"term": "coordinated water", "context": {"molecules": 1.0}}
+{"term": "coordinated water molecules", "context": {}}
+{"term": "coordination", "context": {"atoms": 0.29969948, "complexes": 0.21609747, "groups": 0.27984298, "hydroxyl": 0.33616454, "ion": 0.3158091, "metal": 0.16483638, "octahedral": 0.33616454, "sites": 0.25092911, "surface": 0.12252278, "three": 0.27154359, "through": 0.2786016, "transition": 0.24838512, "via": 0.37579676}}
+{"term": "coordination sites", "context": {}}
+{"term": "core", "context": {}}
+{"term": "corporation", "context": {}}
+{"term": "correct", "context": {}}
+{"term": "corrected", "context": {"data": 0.45218001, "diamagnetism": 0.8919267}}
+{"term": "correlation", "context": {"found": 0.48893048, "long": 0.87232275}}
+{"term": "corresponding", "context": {"33g": 1.0}}
+{"term": "corresponds", "context": {}}
+{"term": "corrosion", "context": {"steel": 0.86575289, "within": 0.5004717}}
+{"term": "cost", "context": {"low": 0.54737759, "potential": 0.83688576}}
+{"term": "council", "context": {"engineering": 0.38094772, "epsrc": 0.39356776, "national": 0.45031448, "physical": 0.38094772, "research": 0.34394451, "science": 0.48350918}}
+{"term": "council epsrc", "context": {"engineering": 0.59313939, "physical": 0.59313939, "research": 0.54439998}}
+{"term": "counterpart", "context": {}}
+{"term": "coupled", "context": {"inductively": 0.49499231, "mass": 0.39893929, "plasma": 0.53238826, "plasma mass": 0.5589211}}
+{"term": "coupled plasma", "context": {"inductively": 0.77018264, "mass": 0.63782341}}
+{"term": "coupled plasma mass", "context": {"inductively": 1.0}}
+{"term": "coupling", "context": {}}
+{"term": "covalent", "context": {}}
+{"term": "coverage", "context": {"surface": 1.0}}
+{"term": "covering", "context": {}}
+{"term": "created", "context": {}}
+{"term": "criteria", "context": {}}
+{"term": "cross", "context": {}}
+{"term": "crucial", "context": {}}
+{"term": "crucible", "context": {}}
+{"term": "crystal", "context": {"adsorption": 0.26059539, "analysis": 0.18990307, "diffraction": 0.20707465, "fig": 0.1393325, "group": 0.26059539, "microbalance": 0.36268261, "quartz": 0.34449872, "ray": 0.24720639, "single": 0.38612572, "situ": 0.29660019, "structure": 0.2424115, "studies": 0.26059539, "thickness": 0.301258}}
+{"term": "crystal microbalance", "context": {"quartz": 0.61601933, "situ": 0.5539856, "thickness": 0.56001798}}
+{"term": "crystal structure", "context": {}}
+{"term": "crystalline", "context": {"complex": 1.0}}
+{"term": "crystallized", "context": {}}
+{"term": "crystallographic", "context": {}}
+{"term": "crystallographically", "context": {"sites": 1.0}}
+{"term": "crystals", "context": {}}
+{"term": "cubic", "context": {"close": 0.48123617, "close packed": 0.57181288, "packed": 0.48123617, "peaks": 0.36357546, "structure": 0.27868697}}
+{"term": "cubic close", "context": {"packed": 1.0}}
+{"term": "cubic close packed", "context": {}}
+{"term": "cuk", "context": {"diffractometer": 0.91872981, "using": 0.39488673}}
+{"term": "current", "context": {}}
+{"term": "curves", "context": {}}
+{"term": "cut", "context": {}}
+{"term": "cycle", "context": {"during": 0.62013937, "test": 0.78449166}}
+{"term": "cycle test", "context": {}}
+{"term": "cycles", "context": {"over": 0.60602257, "release": 0.79544745}}
+{"term": "cyclic", "context": {}}
+{"term": "dark", "context": {}}
+{"term": "data", "context": {"all": 0.12267149, "analysis": 0.08463273, "article": 0.14153244, "associated": 0.16764777, "available": 0.15466756, "calculations": 0.18438217, "collected": 0.20796799, "collection": 0.24215941, "compared": 0.11836064, "corrected": 0.23155381, "determined": 0.15466756, "each": 0.10706663, "electronic": 0.23155381, "employed": 0.20796799, "fitted": 0.23155381, "found": 0.10183436, "general": 0.23155381, "good": 0.15091337, "interpretation": 0.27187402, "obtained": 0.14853876, "over": 0.13238899, "performed": 0.10706663, "performed using": 0.20796799, "plot": 0.27187402, "range": 0.06104691, "resolution": 0.20796799, "results": 0.0676082, "show": 0.09477483, "software": 0.15338905, "standard": 0.1629917, "supplementary": 0.16605398, "there": 0.09477483, "time": 0.13238899, "using": 0.06699134, "well": 0.13509504}}
+{"term": "data associated", "context": {"article": 0.60647885, "found": 0.51151412, "supplementary": 0.60871727}}
+{"term": "data collected", "context": {}}
+{"term": "data collection", "context": {}}
+{"term": "database", "context": {}}
+{"term": "debye", "context": {}}
+{"term": "decomposition", "context": {}}
+{"term": "decrease", "context": {"fig": 0.33237744, "most": 0.43691378, "shown": 0.40454745, "size": 0.47346468, "weight": 0.55749811}}
+{"term": "decreased", "context": {}}
+{"term": "decreases", "context": {"case": 1.0}}
+{"term": "decreasing", "context": {"fig": 1.0}}
+{"term": "dedicated", "context": {}}
+{"term": "deep", "context": {}}
+{"term": "defined", "context": {"two": 1.0}}
+{"term": "deformation", "context": {}}
+{"term": "degassed", "context": {"vacuum": 1.0}}
+{"term": "degradation", "context": {}}
+{"term": "delivered", "context": {}}
+{"term": "delivers", "context": {}}
+{"term": "demonstrate", "context": {"both": 0.65112999, "measurements": 0.75896623}}
+{"term": "demonstrated", "context": {"both": 0.64405806, "situ": 0.76497661}}
+{"term": "demonstrates", "context": {}}
+{"term": "demonstrating", "context": {}}
+{"term": "dense", "context": {}}
+{"term": "density", "context": {"energy": 0.45926808, "functional": 0.73000731, "high": 0.35788417, "low": 0.35788417}}
+{"term": "dentate", "context": {"two": 1.0}}
+{"term": "department", "context": {"agriculture": 0.48640766, "states": 0.4377956, "united": 0.40935937, "united states": 0.48640766, "university": 0.40935937}}
+{"term": "depending", "context": {"differ": 0.77261606, "upon": 0.63487355}}
+{"term": "depending upon", "context": {"differ": 1.0}}
+{"term": "deposited", "context": {"evaporation": 0.48936712, "layer": 0.43344676, "polymer": 0.61511524, "vacuum": 0.44076862}}
+{"term": "deposited polymer", "context": {}}
+{"term": "deposition", "context": {"after": 0.60612035, "both": 0.59314037, "film": 0.52990813}}
+{"term": "deprotonation", "context": {"due": 1.0}}
+{"term": "derived", "context": {"biological": 0.58183028, "experiments": 0.44681321, "materials": 0.27667017, "support": 0.47673496, "use": 0.3975033}}
+{"term": "describe", "context": {}}
+{"term": "described", "context": {"already": 0.79163837, "solvent": 0.61098992}}
+{"term": "design", "context": {"materials": 1.0}}
+{"term": "despite", "context": {}}
+{"term": "detailed", "context": {"understanding": 1.0}}
+{"term": "details", "context": {}}
+{"term": "detected", "context": {"iii": 1.0}}
+{"term": "detection", "context": {"below": 0.70710678, "limit": 0.70710678}}
+{"term": "detector", "context": {}}
+{"term": "determination", "context": {"mass": 0.72871189, "method": 0.6848204}}
+{"term": "determine", "context": {"order": 0.59919985, "species": 0.62955116, "used": 0.40217317, "using": 0.28789168}}
+{"term": "determined", "context": {"based": 0.3954776, "data": 0.30576254, "method": 0.39036583, "sample": 0.38077728, "surface": 0.24919632, "total": 0.59151669, "using": 0.20183935}}
+{"term": "determined using", "context": {}}
+{"term": "determining", "context": {}}
+{"term": "detrimental", "context": {}}
+{"term": "developed", "context": {}}
+{"term": "development", "context": {"materials": 1.0}}
+{"term": "deviations", "context": {"height": 0.88844837, "surface": 0.45897658}}
+{"term": "devices", "context": {"show": 1.0}}
+{"term": "dft", "context": {"calculations": 0.69952579, "compounds": 0.50698673, "performed": 0.50361505}}
+{"term": "dft calculations", "context": {"performed": 1.0}}
+{"term": "diamagnetic", "context": {}}
+{"term": "diamagnetism", "context": {"corrected": 1.0}}
+{"term": "diameter", "context": {"approximately": 0.83688576, "high": 0.54737759}}
+{"term": "differ", "context": {"depending": 0.59804501, "depending upon": 0.65942784, "upon": 0.45551848}}
+{"term": "differ depending", "context": {"upon": 1.0}}
+{"term": "differ depending upon", "context": {}}
+{"term": "difference", "context": {"between": 0.56124439, "however": 0.60828403, "peak": 0.56124439}}
+{"term": "difference between", "context": {}}
+{"term": "differences", "context": {}}
+{"term": "different", "context": {"during": 0.2252446, "fig": 0.12439061, "found": 0.1453197, "groups": 0.2547425, "hydroxyl": 0.30755498, "hydroxyl groups": 0.42464284, "model": 0.21852437, "peak": 0.17842582, "previous": 0.35798198, "provide": 0.26479305, "ratio": 0.29429095, "shown": 0.20315147, "techniques": 0.37421585, "two": 0.16461581}}
+{"term": "differently", "context": {}}
+{"term": "difficult", "context": {}}
+{"term": "diffraction", "context": {"all": 0.14470959, "analysis": 0.1106624, "angle": 0.27515444, "comparison": 0.20128984, "crystal": 0.16137074, "experiments": 0.2311369, "investigated": 0.2311369, "layered": 0.24530738, "low": 0.08002646, "neutron": 0.2311369, "pattern": 0.33334247, "peaks": 0.17294887, "phase": 0.10756403, "powder": 0.2311369, "prepared": 0.17733019, "ray": 0.19933572, "single": 0.2378277, "single crystal": 0.26357631, "situ": 0.19381016, "structure": 0.10756403, "studied": 0.24530738, "study": 0.17554123, "using": 0.03011692, "xrd": 0.2311369}}
+{"term": "diffraction analysis", "context": {"ray": 1.0}}
+{"term": "diffraction experiments", "context": {"ray": 1.0}}
+{"term": "diffraction pattern", "context": {}}
+{"term": "diffraction peaks", "context": {}}
+{"term": "diffraction xrd", "context": {"ray": 1.0}}
+{"term": "diffractometer", "context": {"cuk": 0.91872981, "using": 0.39488673}}
+{"term": "diffuse", "context": {}}
+{"term": "diffusion", "context": {}}
+{"term": "digested", "context": {}}
+{"term": "digestion", "context": {"acid": 0.82460443, "sample": 0.56570976}}
+{"term": "diluted", "context": {}}
+{"term": "dilution", "context": {}}
+{"term": "dimensions", "context": {}}
+{"term": "direct", "context": {}}
+{"term": "directly", "context": {"metal": 1.0}}
+{"term": "disadvantages", "context": {}}
+{"term": "disappeared", "context": {}}
+{"term": "disc", "context": {}}
+{"term": "discarded", "context": {}}
+{"term": "discovered", "context": {}}
+{"term": "discussed", "context": {}}
+{"term": "discussion", "context": {"results": 1.0}}
+{"term": "disk", "context": {"used": 1.0}}
+{"term": "disks", "context": {}}
+{"term": "dispersion", "context": {}}
+{"term": "display", "context": {}}
+{"term": "displayed", "context": {}}
+{"term": "displays", "context": {"fig": 1.0}}
+{"term": "dissolution", "context": {"concentrated": 1.0}}
+{"term": "dissolved", "context": {}}
+{"term": "distance", "context": {}}
+{"term": "distances", "context": {"interatomic": 1.0}}
+{"term": "distinct", "context": {"sites": 0.79893114, "two": 0.60142251}}
+{"term": "distorted", "context": {"geometry": 0.53935534, "octahedral": 0.51949531, "octahedral geometry": 0.66273708}}
+{"term": "distorted octahedral", "context": {"geometry": 1.0}}
+{"term": "distorted octahedral geometry", "context": {}}
+{"term": "distributed", "context": {}}
+{"term": "distribution", "context": {"surface": 0.64455578, "within": 0.76455729}}
+{"term": "distributions", "context": {}}
+{"term": "doi", "context": {"found": 0.30178393, "http": 0.40952522, "online": 0.41999315, "online version": 0.43893769, "org": 0.44244861, "version": 0.41999315}}
+{"term": "doi org", "context": {"found": 0.33305221, "http": 0.47357312, "online": 0.46390804, "online version": 0.48413158, "version": 0.46390804}}
+{"term": "doing", "context": {}}
+{"term": "domains", "context": {"fig": 1.0}}
+{"term": "dominant", "context": {}}
+{"term": "donor", "context": {}}
+{"term": "down", "context": {}}
+{"term": "draw", "context": {}}
+{"term": "dried", "context": {"finally": 0.75823687, "surface": 0.34618412, "vacuum": 0.55247932}}
+{"term": "drop", "context": {}}
+{"term": "dry", "context": {}}
+{"term": "drying", "context": {"ethanol": 1.0}}
+{"term": "due", "context": {"absorption": 0.12966555, "around": 0.17652526, "bands": 0.10506895, "change": 0.13432285, "charge": 0.12538124, "compared": 0.12141459, "complexes": 0.09369153, "considered": 0.17652526, "deprotonation": 0.26267088, "during": 0.11596664, "energy": 0.09722195, "enhanced": 0.17652526, "fact": 0.26267088, "film": 0.07236986, "group": 0.12141459, "high": 0.07086201, "higher": 0.09722195, "increased": 0.15602549, "increases": 0.18846908, "ions": 0.16676645, "lack": 0.26267088, "low": 0.08626027, "lower": 0.11953631, "mainly": 0.17652526, "molecules": 0.09484266, "nature": 0.22556998, "negative": 0.15136818, "provides": 0.26267088, "range": 0.068677, "region": 0.13432285, "release": 0.22556998, "result": 0.13942436, "rings": 0.22556998, "surface": 0.02913478, "transitions": 0.22556998, "while": 0.26267088}}
+{"term": "during", "context": {"after": 0.21411196, "between": 0.13163621, "changes": 0.31980166, "cycle": 0.38965876, "different": 0.23604455, "due": 0.16517765, "energy": 0.23775786, "film": 0.17144741, "including": 0.3368139, "one": 0.16418105, "phase": 0.17144741, "process": 0.38965876, "solvent": 0.30590165, "species": 0.29414935, "surface": 0.10986531}}
+{"term": "each", "context": {"collected": 0.33201003, "complex": 0.23664162, "data": 0.1558901, "into": 0.21113929, "ion": 0.32523075, "linked": 0.3474519, "mean": 0.27330339, "measured": 0.40615855, "one": 0.17456914, "other": 0.22196624, "sample": 0.24548048, "three": 0.27690801, "two": 0.22430821, "used": 0.15949472, "using": 0.0793495}}
+{"term": "each other", "context": {"linked": 1.0}}
+{"term": "each sample", "context": {}}
+{"term": "earlier", "context": {"agreement": 1.0}}
+{"term": "early", "context": {}}
+{"term": "earth", "context": {"elements": 0.48803114, "metal": 0.32101289, "rare": 0.68783009, "type": 0.4308899}}
+{"term": "edge", "context": {"octahedra": 1.0}}
+{"term": "education", "context": {"ministry": 0.82130709, "research": 0.57048634}}
+{"term": "effect", "context": {"investigate": 0.37106668, "ligand": 0.33232856, "order": 0.31202832, "roughness": 0.24957293, "see": 0.42107035, "small": 0.24752785, "study": 0.28879044, "taken": 0.35180873, "thus": 0.28549299, "using": 0.1038123, "very": 0.2328006}}
+{"term": "effective", "context": {}}
+{"term": "effectively", "context": {"substitution": 1.0}}
+{"term": "effects", "context": {}}
+{"term": "efficiencies", "context": {}}
+{"term": "efficiency", "context": {}}
+{"term": "efficient", "context": {}}
+{"term": "eight", "context": {}}
+{"term": "either", "context": {"octahedral": 1.0}}
+{"term": "electrode", "context": {"off": 1.0}}
+{"term": "electrodes", "context": {}}
+{"term": "electron", "context": {"microscope": 0.47001424, "microscopy": 0.43536738, "phase": 0.23861225, "scanning": 0.43139226, "sem": 0.42395717, "spectroscopy": 0.35954762, "using": 0.19363003}}
+{"term": "electron microscope", "context": {"scanning": 1.0}}
+{"term": "electron microscopy", "context": {"spectroscopy": 0.88038334, "using": 0.47426277}}
+{"term": "electronic", "context": {"data": 0.65642706, "spectra": 0.7543895}}
+{"term": "electrons", "context": {"presence": 1.0}}
+{"term": "electrostatic", "context": {"repulsion": 1.0}}
+{"term": "electrostatic repulsion", "context": {}}
+{"term": "element", "context": {"based": 0.59156245, "some": 0.69998166, "using": 0.40009941}}
+{"term": "elemental", "context": {"analysis": 0.35144091, "investigated": 0.60068668, "result": 0.52565623, "studies": 0.48923443}}
+{"term": "elemental analysis", "context": {}}
+{"term": "elements", "context": {"based": 0.25698161, "earth": 0.43962767, "form": 0.39119104, "icp": 0.4045333, "less": 0.4045333, "more": 0.26668574, "most": 0.32238718, "other": 0.29207598}}
+{"term": "elsewhere", "context": {}}
+{"term": "emission", "context": {}}
+{"term": "emphasize", "context": {}}
+{"term": "employed", "context": {"data": 0.53965577, "peak": 0.61313725, "range": 0.57691798}}
+{"term": "employing", "context": {}}
+{"term": "energies", "context": {}}
+{"term": "energy", "context": {"adsorbed": 0.18902556, "available": 0.23674108, "based": 0.13474899, "because": 0.28001383, "between": 0.0947515, "density": 0.28001383, "due": 0.12503729, "during": 0.21468013, "film": 0.13069847, "force": 0.25210204, "high": 0.10084743, "large": 0.25210204, "levels": 0.34028018, "low": 0.10084743, "one": 0.12413742, "order": 0.22419025, "promising": 0.32772935, "storage": 0.32772935, "surface": 0.07509377, "system": 0.18040946, "transfer": 0.25210204}}
+{"term": "energy density", "context": {}}
+{"term": "energy levels", "context": {}}
+{"term": "engineering", "context": {"council": 0.34735353, "council epsrc": 0.41060312, "epsrc": 0.35886066, "physical": 0.34735353, "research": 0.31361348, "research council": 0.41060312, "research council epsrc": 0.44087052}}
+{"term": "enhance", "context": {"material": 1.0}}
+{"term": "enhanced", "context": {"after": 0.52465212, "due": 0.43917895, "fig": 0.37398772, "results": 0.4559633, "within": 0.4290602}}
+{"term": "enhancement", "context": {}}
+{"term": "enhances", "context": {}}
+{"term": "ensure", "context": {"into": 1.0}}
+{"term": "entirely", "context": {"peak": 0.5517301, "still": 0.83402272}}
+{"term": "environment", "context": {"octahedral": 0.75306404, "over": 0.65794723}}
+{"term": "epsrc", "context": {"council": 0.38960579, "engineering": 0.38960579, "grant": 0.45827425, "physical": 0.38960579, "research": 0.35297508, "research council": 0.45827425}}
+{"term": "equal", "context": {}}
+{"term": "equation", "context": {}}
+{"term": "equilibrium", "context": {}}
+{"term": "equipped", "context": {}}
+{"term": "equivalent", "context": {}}
+{"term": "especially", "context": {"non": 1.0}}
+{"term": "essential", "context": {}}
+{"term": "established", "context": {}}
+{"term": "estimated", "context": {"three": 1.0}}
+{"term": "estimates", "context": {}}
+{"term": "estimation", "context": {}}
+{"term": "estimations", "context": {}}
+{"term": "etc", "context": {}}
+{"term": "ethanol", "context": {"added": 0.38108454, "drying": 0.51382903, "filtered": 0.51382903, "solution": 0.25042712, "washed": 0.51382903}}
+{"term": "europe", "context": {}}
+{"term": "european", "context": {}}
+{"term": "evaluate", "context": {}}
+{"term": "evaluated", "context": {"one": 1.0}}
+{"term": "evaluation", "context": {"more": 0.63677477, "therefore": 0.77104987}}
+{"term": "evaporation", "context": {"deposited": 0.4136846, "high": 0.2043663, "high vacuum": 0.52517572, "leybold": 0.46943016, "solvent": 0.38107554, "using": 0.14115887, "vacuum": 0.35465598}}
+{"term": "even", "context": {"increase": 0.3366204, "only": 0.33857306, "samples": 0.34899023, "small": 0.35583904, "though": 0.63953707, "very": 0.33857306}}
+{"term": "even though", "context": {}}
+{"term": "evidence", "context": {}}
+{"term": "examine", "context": {}}
+{"term": "example", "context": {"given": 0.55184323, "low": 0.33741306, "mgo": 0.6871336, "one": 0.33086084}}
+{"term": "examples", "context": {}}
+{"term": "excellent", "context": {}}
+{"term": "except", "context": {}}
+{"term": "exception", "context": {}}
+{"term": "excess", "context": {}}
+{"term": "exchange", "context": {}}
+{"term": "excitation", "context": {}}
+{"term": "exciton", "context": {}}
+{"term": "exhibit", "context": {}}
+{"term": "exhibits", "context": {}}
+{"term": "existence", "context": {"between": 1.0}}
+{"term": "exists", "context": {}}
+{"term": "expected", "context": {"found": 0.30017402, "higher": 0.38158071, "lower": 0.42692745, "solution": 0.33107686, "surface": 0.24321551, "therefore": 0.45214118, "values": 0.45697632}}
+{"term": "expensive", "context": {}}
+{"term": "experiment", "context": {"between": 1.0}}
+{"term": "experimental", "context": {"fig": 0.35321108, "procedure": 0.79239066, "spectrum": 0.49735196}}
+{"term": "experimental spectrum", "context": {}}
+{"term": "experimentally", "context": {}}
+{"term": "experiments", "context": {"derived": 0.47807507, "diffraction": 0.3267033, "initial": 0.56032165, "ray": 0.37090816, "ray diffraction": 0.46170982}}
+{"term": "explain", "context": {}}
+{"term": "explained", "context": {"between": 1.0}}
+{"term": "exposed", "context": {"film": 1.0}}
+{"term": "exposure", "context": {"certain": 1.0}}
+{"term": "extend", "context": {}}
+{"term": "extended", "context": {"structure": 1.0}}
+{"term": "extending", "context": {}}
+{"term": "extensively", "context": {}}
+{"term": "external", "context": {}}
+{"term": "extraction", "context": {"after": 1.0}}
+{"term": "extremely", "context": {"note": 1.0}}
+{"term": "fabricated", "context": {}}
+{"term": "fabrication", "context": {}}
+{"term": "facilitate", "context": {}}
+{"term": "facility", "context": {"appleton": 0.37543501, "appleton laboratory": 0.39615439, "isis": 0.32551332, "laboratory": 0.35936382, "rutherford": 0.35936382, "rutherford appleton": 0.39615439, "rutherford appleton laboratory": 0.42535671}}
+{"term": "fact", "context": {"due": 1.0}}
+{"term": "factor", "context": {"low": 0.65406647, "more": 0.75643708}}
+{"term": "factors", "context": {"fit": 1.0}}
+{"term": "far", "context": {"reports": 0.7718396, "thus": 0.6358173}}
+{"term": "fashion", "context": {}}
+{"term": "fast", "context": {"adsorption": 1.0}}
+{"term": "fe2o3", "context": {}}
+{"term": "fe3", "context": {"associated": 0.62622388, "between": 0.43353202, "low": 0.44599181, "metal": 0.47009036}}
+{"term": "feature", "context": {}}
+{"term": "features", "context": {"surface": 1.0}}
+{"term": "fecl3", "context": {"films": 0.7603745, "however": 0.64948489}}
+{"term": "fed", "context": {}}
+{"term": "few", "context": {"only": 1.0}}
+{"term": "fifty", "context": {}}
+{"term": "fig", "context": {"addition": 0.11759722, "adsorbed": 0.09730004, "afm": 0.09543408, "all": 0.08236977, "allows": 0.12636942, "although": 0.18888777, "analysis": 0.02878598, "apparent": 0.25140612, "appears": 0.18888777, "between": 0.0193671, "both": 0.07550523, "compared": 0.12429986, "complex": 0.08536555, "confirm": 0.21196143, "crystal": 0.09730004, "decrease": 0.17746827, "decreasing": 0.25140612, "different": 0.09730004, "displays": 0.25140612, "domains": 0.25140612, "enhanced": 0.15981839, "experimental": 0.18888777, "groups": 0.09543408, "however": 0.07681349, "images": 0.15981839, "increase": 0.06938033, "increases": 0.17251675, "increasing": 0.08692473, "mass": 0.09017743, "most": 0.09543408, "number": 0.15981839, "observed": 0.04292508, "obtained": 0.10767535, "one": 0.04365937, "peak": 0.05881179, "phase": 0.04908315, "prepared": 0.08852784, "rather": 0.25140612, "sem": 0.17251675, "show": 0.13029557, "shown": 0.14067088, "shows": 0.15336924, "size": 0.11494992, "solid": 0.06823066, "spectra": 0.06491477, "spectrum": 0.13307206, "studies": 0.10122619, "table": 0.10999839, "topography": 0.14488812, "type": 0.09922927, "upon": 0.1203737, "very": 0.07055371, "water": 0.10122619, "within": 0.06315282}}
+{"term": "figs", "context": {"shown": 1.0}}
+{"term": "figures", "context": {}}
+{"term": "fill", "context": {}}
+{"term": "filled", "context": {"all": 0.36145222, "argon": 0.45484322, "box": 0.45484322, "glove": 0.46889517, "glove box": 0.4855151}}
+{"term": "filled glove", "context": {"argon": 0.70710678, "box": 0.70710678}}
+{"term": "filled glove box", "context": {"argon": 1.0}}
+{"term": "film", "context": {"after": 0.10311501, "approximately": 0.1574062, "bulk": 0.25803827, "change": 0.13403195, "characterization": 0.2221924, "coated": 0.18634654, "comparing": 0.2221924, "deposition": 0.20122391, "due": 0.06992176, "during": 0.11629668, "energy": 0.09818608, "exposed": 0.25803827, "increase": 0.09262, "layer": 0.12344107, "leads": 0.25803827, "less": 0.16537805, "morphology": 0.15383826, "order": 0.14440956, "properties": 0.14161349, "roughness": 0.10442431, "seen": 0.25803827, "show": 0.10059185, "significant": 0.1574062, "slightly": 0.18025543, "soft": 0.2221924, "substrate": 0.18634654, "substrates": 0.20122391, "surface": 0.03240214, "surfaces": 0.17480674, "table": 0.12953218, "thickness": 0.16833398, "thin": 0.19577523, "topography": 0.16123867, "well": 0.13643771}}
+{"term": "film thickness", "context": {"approximately": 1.0}}
+{"term": "films", "context": {"fecl3": 0.45562296, "increased": 0.3169365, "layer": 0.30027585, "model": 0.28152205, "solution": 0.22277419, "substrates": 0.42263714, "surface": 0.15706122, "therefore": 0.31332022, "thin": 0.41406574}}
+{"term": "filter", "context": {"glass": 0.81902696, "through": 0.57375504}}
+{"term": "filtered", "context": {"ethanol": 1.0}}
+{"term": "final", "context": {"all": 0.7506495, "solution": 0.66070063}}
+{"term": "finally", "context": {"dried": 0.78518694, "vacuum": 0.6192588}}
+{"term": "financial", "context": {"project": 0.69325039, "support": 0.72069681}}
+{"term": "financial support", "context": {"project": 1.0}}
+{"term": "finding", "context": {}}
+{"term": "findings", "context": {}}
+{"term": "fine", "context": {}}
+{"term": "firing", "context": {}}
+{"term": "first", "context": {"found": 0.2657269, "increasing": 0.35711426, "levels": 0.54719932, "one": 0.35064939, "report": 0.52964351, "temperature": 0.31457}}
+{"term": "first one", "context": {}}
+{"term": "firstly", "context": {}}
+{"term": "fit", "context": {"factors": 1.0}}
+{"term": "fits", "context": {}}
+{"term": "fitted", "context": {"data": 0.62142846, "model": 0.78347091}}
+{"term": "fitting", "context": {}}
+{"term": "five", "context": {}}
+{"term": "flexible", "context": {}}
+{"term": "flow", "context": {"min": 0.70710678, "rate": 0.70710678}}
+{"term": "flow rate", "context": {"min": 1.0}}
+{"term": "fluid", "context": {}}
+{"term": "fluoride", "context": {}}
+{"term": "focused", "context": {}}
+{"term": "foil", "context": {}}
+{"term": "followed", "context": {"overnight": 0.83837169, "surface": 0.34714063, "within": 0.4202693}}
+{"term": "following", "context": {}}
+{"term": "follows", "context": {}}
+{"term": "food", "context": {}}
+{"term": "force", "context": {"afm": 0.33002917, "atomic": 0.55546941, "energy": 0.30122424, "surface": 0.19659477, "tapping": 0.45242685, "tapping mode": 0.4984565}}
+{"term": "forces", "context": {}}
+{"term": "form", "context": {"both": 0.36049354, "compounds": 0.39005627, "elements": 0.46444747, "organic": 0.51274589, "pore": 0.40694035, "surface": 0.27144109}}
+{"term": "formation", "context": {"addition": 0.27439143, "allows": 0.28604791, "otherwise": 0.45219645, "phase": 0.2140103, "results": 0.18666231, "shown": 0.25263764, "small": 0.22566679, "stability": 0.39978242, "temperature": 0.20022361, "understanding": 0.34736839, "within": 0.17138557, "without": 0.30505167}}
+{"term": "formed", "context": {"higher": 0.48688252, "indicates": 0.66422435, "surface": 0.33462274, "temperature": 0.45801643}}
+{"term": "former", "context": {}}
+{"term": "forming", "context": {}}
+{"term": "forms", "context": {"only": 0.55988709, "other": 0.51811481, "solution": 0.45721083, "structure": 0.45721083}}
+{"term": "formula", "context": {}}
+{"term": "found", "context": {"agreement": 0.17848532, "all": 0.12071651, "article": 0.17148337, "associated": 0.20271763, "between": 0.07190092, "both": 0.1123242, "correlation": 0.27915005, "data": 0.12179516, "data associated": 0.25574107, "different": 0.13896966, "doi": 0.19608674, "doi org": 0.20271763, "expected": 0.1919931, "first": 0.1919931, "however": 0.11392363, "http": 0.17848532, "online": 0.188127, "online version": 0.20043639, "only": 0.10627067, "other": 0.1123242, "positive": 0.1919931, "potential": 0.1919931, "similar": 0.18719314, "slightly": 0.22273219, "supplementary": 0.17260251, "supplementary data": 0.25094112, "supplementary data associated": 0.27915005, "time": 0.16054769, "version": 0.188127}}
+{"term": "foundation", "context": {}}
+{"term": "four", "context": {"groups": 0.49433122, "main": 0.64589622, "there": 0.4603511, "two": 0.35571277}}
+{"term": "four main", "context": {}}
+{"term": "fraction", "context": {}}
+{"term": "free", "context": {"allowing": 0.72567302, "into": 0.41198395, "solvent": 0.5510607}}
+{"term": "freedom", "context": {}}
+{"term": "freely", "context": {}}
+{"term": "frequencies", "context": {"comparison": 0.56017352, "spectra": 0.43516365, "vibrational": 0.70486753}}
+{"term": "frequency", "context": {}}
+{"term": "ftir", "context": {"range": 0.30725299, "recorded": 0.49193388, "spectra": 0.34224216, "spectrometer": 0.53279518, "spectroscopy": 0.4568328, "using": 0.23216383}}
+{"term": "ftir spectra", "context": {"range": 0.57213978, "recorded": 0.82015613}}
+{"term": "fuels", "context": {}}
+{"term": "full", "context": {"therefore": 1.0}}
+{"term": "fully", "context": {"metal": 0.65340444, "very": 0.75700901}}
+{"term": "function", "context": {}}
+{"term": "functional", "context": {"density": 0.85845589, "high": 0.5128874}}
+{"term": "functionality", "context": {"provide": 1.0}}
+{"term": "functions", "context": {}}
+{"term": "fund", "context": {}}
+{"term": "fundamental", "context": {}}
+{"term": "funding", "context": {}}
+{"term": "furnace", "context": {"transferred": 1.0}}
+{"term": "further", "context": {"adsorbed": 0.33658084, "based": 0.2659544, "change": 0.36436312, "information": 0.37290057, "studies": 0.34276091, "suggests": 0.57915573, "surface": 0.1883291, "used": 0.23620336}}
+{"term": "further information", "context": {"change": 1.0}}
+{"term": "furthermore", "context": {}}
+{"term": "future", "context": {"metal": 1.0}}
+{"term": "gap", "context": {"band": 1.0}}
+{"term": "gas", "context": {"analysis": 0.18142432, "low": 0.14603964, "power": 0.438621, "provided": 0.3877805, "sample": 0.20252503, "samples": 0.21358749, "show": 0.21531339, "solids": 0.438621, "used": 0.18754014, "using": 0.08839385, "very": 0.20551922, "very low": 0.438621}}
+{"term": "gases", "context": {}}
+{"term": "gaussian", "context": {"using": 1.0}}
+{"term": "gave", "context": {}}
+{"term": "general", "context": {"data": 0.48597822, "moderate": 0.87397092}}
+{"term": "generally", "context": {}}
+{"term": "generate", "context": {}}
+{"term": "generated", "context": {}}
+{"term": "generating", "context": {}}
+{"term": "geometries", "context": {}}
+{"term": "geometry", "context": {"distorted": 0.51479894, "distorted octahedral": 0.60812492, "octahedral": 0.47140483, "sites": 0.37807885}}
+{"term": "germany", "context": {"used": 1.0}}
+{"term": "give", "context": {}}
+{"term": "given", "context": {"example": 0.51974077, "results": 0.335226, "table": 0.42958866, "unexpected": 0.65798681}}
+{"term": "gives", "context": {}}
+{"term": "giving", "context": {}}
+{"term": "glass", "context": {"filter": 1.0}}
+{"term": "glove", "context": {"argon": 0.39792534, "argon filled": 0.46806013, "box": 0.39792534, "filled": 0.42577672, "inside": 0.44424735, "into": 0.29255605}}
+{"term": "glove box", "context": {"argon": 0.43438836, "argon filled": 0.50815224, "filled": 0.46368089, "inside": 0.48310727, "into": 0.32356677}}
+{"term": "gold", "context": {}}
+{"term": "good", "context": {"agreement": 0.51561819, "agreement between": 0.63599718, "between": 0.27478683, "data": 0.25519916, "results": 0.29057736, "very": 0.3233819}}
+{"term": "good agreement", "context": {"between": 1.0}}
+{"term": "good agreement between", "context": {}}
+{"term": "grade", "context": {"used": 1.0}}
+{"term": "gradually", "context": {"solution": 1.0}}
+{"term": "grain", "context": {}}
+{"term": "grant", "context": {"advanced": 0.70077386, "epsrc": 0.53215281, "research": 0.47510986}}
+{"term": "graphical", "context": {"abstract": 1.0}}
+{"term": "graphical abstract", "context": {}}
+{"term": "grateful", "context": {}}
+{"term": "gratefully", "context": {}}
+{"term": "gravimetric", "context": {"volumetric": 1.0}}
+{"term": "great", "context": {}}
+{"term": "greater", "context": {}}
+{"term": "greatly", "context": {"between": 1.0}}
+{"term": "green", "context": {}}
+{"term": "grits", "context": {}}
+{"term": "ground", "context": {}}
+{"term": "group", "context": {"between": 0.13092972, "bonded": 0.34424633, "coordinated": 0.26966929, "crystal": 0.22899676, "due": 0.16243401, "indicate": 0.32364582, "ion": 0.2888793, "ions": 0.29461104, "ligand": 0.28357253, "moiety": 0.37328111, "space": 0.35268061, "structure": 0.19735774, "water": 0.23393724}}
+{"term": "groups", "context": {"atoms": 0.28599541, "bonded": 0.36130646, "compared": 0.24302641, "coordination": 0.27695167, "different": 0.26886177, "fig": 0.12876734, "four": 0.33921736, "hydroxyl": 0.32208372, "indicates": 0.32208372, "into": 0.22963903, "other": 0.20832162, "stretching": 0.30808452, "structure": 0.17267083, "two": 0.14008921}}
+{"term": "grow", "context": {}}
+{"term": "growing", "context": {}}
+{"term": "growth", "context": {}}
+{"term": "h2o", "context": {"3h2o": 0.72294215, "complex": 0.52365016, "only": 0.45071628}}
+{"term": "half", "context": {"blue": 1.0}}
+{"term": "hand", "context": {}}
+{"term": "hardness", "context": {}}
+{"term": "having", "context": {}}
+{"term": "health", "context": {}}
+{"term": "heated", "context": {"under": 1.0}}
+{"term": "heating", "context": {"oven": 0.86667563, "temperature": 0.49887208}}
+{"term": "heavy", "context": {"metals": 1.0}}
+{"term": "heavy metals", "context": {}}
+{"term": "height", "context": {"average": 0.56586079, "deviations": 0.75002633, "surface": 0.34243548}}
+{"term": "height deviations", "context": {"average": 0.84446361, "surface": 0.53561292}}
+{"term": "helical", "context": {"chains": 1.0}}
+{"term": "helical chains", "context": {}}
+{"term": "helix", "context": {}}
+{"term": "help", "context": {}}
+{"term": "hence", "context": {}}
+{"term": "here", "context": {}}
+{"term": "herein", "context": {"report": 1.0}}
+{"term": "high", "context": {"adsorption": 0.10384999, "amounts": 0.20926826, "area": 0.1376631, "based": 0.07936403, "because": 0.17171751, "between": 0.02592138, "co2": 0.18730248, "content": 0.12778596, "density": 0.17171751, "diameter": 0.20926826, "due": 0.0717212, "energy": 0.07936403, "evaporation": 0.1376631, "functional": 0.20926826, "icp": 0.14975174, "iii": 0.20926826, "inorganic": 0.13416677, "intensity": 0.14975174, "large": 0.14975174, "level": 0.20926826, "loadings": 0.20926826, "low": 0.08035808, "low cost": 0.20926826, "materials": 0.04975542, "observed": 0.070314, "phase": 0.05421061, "pore": 0.10384999, "porous": 0.12207813, "potential": 0.14140074, "present": 0.17171751, "relatively": 0.11943496, "resulting": 0.1653367, "scale": 0.15962887, "showing": 0.17171751, "shows": 0.12581577, "small": 0.08452739, "solid": 0.07243875, "spin": 0.20926826, "surface": 0.01045131, "surface area": 0.18730248, "system": 0.09333173, "temperature": 0.10384999, "temperatures": 0.246819, "under": 0.11450663, "use": 0.12778596, "vacuum": 0.13195527, "very": 0.07465025, "within": 0.04563894}}
+{"term": "high co2", "context": {}}
+{"term": "high energy", "context": {}}
+{"term": "high intensity", "context": {}}
+{"term": "high level", "context": {}}
+{"term": "high loadings", "context": {"peak": 1.0}}
+{"term": "high surface", "context": {"area": 1.0}}
+{"term": "high surface area", "context": {}}
+{"term": "high temperature", "context": {}}
+{"term": "high vacuum", "context": {"evaporation": 1.0}}
+{"term": "higher", "context": {"adsorption": 0.20089734, "appears": 0.31083765, "content": 0.23243059, "due": 0.12963315, "expected": 0.25036669, "formed": 0.29030602, "increased": 0.2470466, "loading": 0.2613683, "lower": 0.19839291, "magnitude": 0.27438044, "more": 0.14770354, "other": 0.16863953, "range": 0.13057846, "sample": 0.18845389, "showing": 0.29030602, "shown": 0.17195963, "solid": 0.15951617, "some": 0.19136732, "temperature": 0.15142799, "times": 0.25565572, "value": 0.18497177}}
+{"term": "higher loading", "context": {}}
+{"term": "highest", "context": {}}
+{"term": "highlights", "context": {}}
+{"term": "highly", "context": {"compared": 0.58864908, "sensitive": 0.80838868}}
+{"term": "highly sensitive", "context": {}}
+{"term": "hno3", "context": {}}
+{"term": "host", "context": {}}
+{"term": "however", "context": {"after": 0.18291719, "analysis": 0.11536756, "difference": 0.30156613, "fecl3": 0.35266545, "fig": 0.09950939, "found": 0.12071753, "increasing": 0.19068444, "layer": 0.21189258, "level": 0.35266545, "little": 0.30156613, "only": 0.19936749, "present": 0.30156613, "range": 0.1365757, "relatively": 0.23041966, "show": 0.17932034, "solution": 0.1416619, "some": 0.22925868, "there": 0.20921153, "value": 0.19276122, "very": 0.16947631}}
+{"term": "however there", "context": {"little": 1.0}}
+{"term": "http", "context": {"doi": 0.38665344, "doi org": 0.41884697, "found": 0.25935321, "online": 0.37508733, "online version": 0.39297383, "org": 0.41472014, "version": 0.37508733}}
+{"term": "human", "context": {}}
+{"term": "hydrogen", "context": {"atom": 0.4649764, "bonded": 0.38596875, "carbon": 0.41512812, "metal": 0.19042234, "organic": 0.32007292, "sensitive": 0.41512812, "strong": 0.27518632, "water": 0.27518632}}
+{"term": "hydrogen atom", "context": {}}
+{"term": "hydrogen bonded", "context": {}}
+{"term": "hydroxide", "context": {}}
+{"term": "hydroxyl", "context": {"coordination": 0.44470982, "different": 0.43389602, "groups": 0.4305306, "surface": 0.26402815, "via": 0.5990826}}
+{"term": "hydroxyl groups", "context": {"different": 1.0}}
+{"term": "icp", "context": {"analysed": 0.56929666, "analysis": 0.26690951, "confirmed": 0.50418113, "elements": 0.4390656, "high": 0.25967964, "solution": 0.30041621}}
+{"term": "ideal", "context": {}}
+{"term": "identical", "context": {}}
+{"term": "identification", "context": {}}
+{"term": "identified", "context": {"metal": 1.0}}
+{"term": "identify", "context": {}}
+{"term": "iii", "context": {"detected": 0.89729098, "high": 0.44143958}}
+{"term": "illustrates", "context": {}}
+{"term": "image", "context": {}}
+{"term": "imaged", "context": {}}
+{"term": "images", "context": {"fig": 0.36536279, "peak": 0.46199008, "performed": 0.53369545, "shown": 0.50620519, "surface": 0.33466502}}
+{"term": "imaging", "context": {}}
+{"term": "immediately", "context": {"transferred": 1.0}}
+{"term": "immersed", "context": {}}
+{"term": "immobilise", "context": {}}
+{"term": "impact", "context": {"within": 1.0}}
+{"term": "implies", "context": {}}
+{"term": "imply", "context": {"thus": 1.0}}
+{"term": "importance", "context": {}}
+{"term": "important", "context": {"materials": 0.385719, "note": 0.68021125, "understanding": 0.62332455}}
+{"term": "improve", "context": {}}
+{"term": "improved", "context": {}}
+{"term": "improves", "context": {}}
+{"term": "improving", "context": {"performance": 1.0}}
+{"term": "impurities", "context": {"metal": 1.0}}
+{"term": "impurity", "context": {"phases": 1.0}}
+{"term": "impurity phases", "context": {}}
+{"term": "incidence", "context": {}}
+{"term": "incident", "context": {"beam": 1.0}}
+{"term": "include", "context": {}}
+{"term": "included", "context": {"model": 1.0}}
+{"term": "including", "context": {"during": 0.50513231, "increasing": 0.48803508, "most": 0.50513231, "some": 0.50150221}}
+{"term": "incorporated", "context": {}}
+{"term": "incorporating", "context": {"modelling": 1.0}}
+{"term": "increase", "context": {"average": 0.19806028, "clear": 0.30772108, "content": 0.20825446, "even": 0.2350684, "fig": 0.08062699, "film": 0.11843997, "large": 0.2350684, "mass": 0.16619569, "metal": 0.10108948, "observed": 0.13809761, "observed suggesting": 0.35355981, "only": 0.14339094, "other": 0.14914511, "over": 0.19498385, "presence": 0.19498385, "resulting": 0.28090714, "results": 0.1213367, "roughness": 0.1571224, "showed": 0.30772108, "small": 0.1554481, "suggesting": 0.30772108, "there": 0.17903548, "value": 0.16427871}}
+{"term": "increased", "context": {"caused": 0.47851964, "due": 0.2269162, "films": 0.30326855, "higher": 0.26946173, "mass": 0.25796905, "number": 0.35323346, "reduced": 0.47851964, "surface": 0.13887561, "thus": 0.2819051, "within": 0.1894378}}
+{"term": "increases", "context": {"become": 0.73828742, "due": 0.40206878, "fig": 0.3461684, "results": 0.41646107}}
+{"term": "increasing", "context": {"change": 0.22062777, "charge": 0.20931068, "content": 0.23422221, "fig": 0.10348036, "first": 0.25124753, "however": 0.17522789, "including": 0.28915873, "interest": 0.30864777, "loading": 0.26169047, "materials": 0.13664483, "minor": 0.38307332, "observed": 0.13488512, "resulted": 0.38307332, "results": 0.14518347, "shows": 0.20429023, "temperature": 0.15733293, "there": 0.17682197, "upon": 0.22708456}}
+{"term": "increasing temperature", "context": {}}
+{"term": "indeed", "context": {}}
+{"term": "independent", "context": {"between": 0.37337371, "more": 0.46392669, "samples": 0.50525311, "two": 0.38615762, "very": 0.49088256}}
+{"term": "indicate", "context": {"complexes": 0.51752533, "group": 0.5845089, "low": 0.40992813, "results": 0.47167341}}
+{"term": "indicated", "context": {"xrd": 1.0}}
+{"term": "indicates", "context": {"analysis": 0.30957178, "complexes": 0.38687637, "formed": 0.56817388, "groups": 0.42948584, "negative": 0.49720453}}
+{"term": "indicating", "context": {"type": 1.0}}
+{"term": "indicative", "context": {}}
+{"term": "individual", "context": {}}
+{"term": "induce", "context": {}}
+{"term": "induced", "context": {"changes": 0.60208019, "molecule": 0.69659535, "observed": 0.39019785}}
+{"term": "induces", "context": {}}
+{"term": "inductively", "context": {"coupled": 0.39217581, "coupled plasma": 0.44282573, "coupled plasma mass": 0.49347566, "mass": 0.28644598, "plasma": 0.39217581, "plasma mass": 0.41319743}}
+{"term": "inductively coupled", "context": {"mass": 0.46528855, "plasma": 0.6112259, "plasma mass": 0.64024173}}
+{"term": "inductively coupled plasma", "context": {"mass": 1.0}}
+{"term": "inert", "context": {"atmosphere": 1.0}}
+{"term": "inferred", "context": {}}
+{"term": "influence", "context": {}}
+{"term": "influenced", "context": {}}
+{"term": "information", "context": {"adsorption": 0.31859293, "available": 0.40962725, "change": 0.3399154, "further": 0.36807164, "provide": 0.41894275, "scale": 0.40962725, "supplementary": 0.32979975, "surface": 0.16616095}}
+{"term": "infrared", "context": {"spectrum": 0.61776012, "visible": 0.78636661}}
+{"term": "initial", "context": {"experiments": 0.83040846, "observed": 0.55715509}}
+{"term": "initial experiments", "context": {}}
+{"term": "initially", "context": {}}
+{"term": "injection", "context": {}}
+{"term": "inner", "context": {"surface": 1.0}}
+{"term": "inorganic", "context": {"high": 0.27151237, "materials": 0.35448884, "more": 0.33779525, "organic": 0.58838989, "other": 0.36995559, "well": 0.45104685}}
+{"term": "inside", "context": {"box": 0.51540146, "glove": 0.5306427, "glove box": 0.54866925, "into": 0.38954039}}
+{"term": "insights", "context": {"into": 1.0}}
+{"term": "insights into", "context": {}}
+{"term": "instead", "context": {}}
+{"term": "institute", "context": {"research": 0.64477723, "technology": 0.76437054}}
+{"term": "instrument", "context": {"used": 1.0}}
+{"term": "instruments", "context": {}}
+{"term": "integrated", "context": {}}
+{"term": "integration", "context": {}}
+{"term": "intense", "context": {}}
+{"term": "intensities", "context": {"peaks": 1.0}}
+{"term": "intensity", "context": {"band": 0.38996065, "high": 0.25971291, "medium": 0.63449345, "peak": 0.31651684, "region": 0.40920188, "sample": 0.33206757}}
+{"term": "interact", "context": {}}
+{"term": "interaction", "context": {"between": 0.24046085, "cannot": 0.54460988, "porous": 0.39997261, "strong": 0.36973446, "therefore": 0.38741245, "weak": 0.44587958}}
+{"term": "interaction between", "context": {}}
+{"term": "interactions", "context": {"based": 0.55083753, "likely": 0.83461249}}
+{"term": "interatomic", "context": {"distances": 1.0}}
+{"term": "interatomic distances", "context": {}}
+{"term": "interest", "context": {"increasing": 0.60131904, "materials": 0.50269911, "most": 0.62105476}}
+{"term": "interesting", "context": {"makes": 0.65207521, "observation": 0.75815429}}
+{"term": "interesting observation", "context": {}}
+{"term": "interestingly", "context": {"surface": 1.0}}
+{"term": "interface", "context": {}}
+{"term": "interference", "context": {}}
+{"term": "intermediate", "context": {"between": 1.0}}
+{"term": "intermolecular", "context": {}}
+{"term": "internal", "context": {"standard": 0.88919788, "using": 0.45752282}}
+{"term": "internal standard", "context": {"using": 1.0}}
+{"term": "interpretation", "context": {"data": 1.0}}
+{"term": "into", "context": {"account": 0.24458669, "after": 0.15828565, "each": 0.14422978, "ensure": 0.3081479, "free": 0.24458669, "glove": 0.20448404, "glove box": 0.21503241, "groups": 0.17303267, "inside": 0.22794259, "insights": 0.3081479, "layer": 0.15756693, "layers": 0.26804524, "loaded": 0.3081479, "pore": 0.15546285, "sample": 0.14537548, "samples": 0.13064292, "solution": 0.10245002, "taking": 0.22794259, "transferred": 0.21503241, "two": 0.11800248, "using": 0.05534954, "vessel": 0.3081479}}
+{"term": "into account", "context": {"taking": 1.0}}
+{"term": "into two", "context": {}}
+{"term": "introduce", "context": {}}
+{"term": "introduced", "context": {}}
+{"term": "introduction", "context": {}}
+{"term": "investigate", "context": {"behaviour": 0.57208024, "between": 0.24831344, "effect": 0.43946076, "order": 0.42819307, "study": 0.40067204, "used": 0.27212402}}
+{"term": "investigated", "context": {"based": 0.39036701, "diffraction": 0.41314512, "elemental": 0.62989706, "ray": 0.46904606, "using": 0.24525536}}
+{"term": "investigated using", "context": {}}
+{"term": "investigation", "context": {}}
+{"term": "investigations", "context": {}}
+{"term": "ion", "context": {"coordinated": 0.48552775, "coordination": 0.40018349, "each": 0.37752006, "group": 0.39660809, "ligand": 0.46475335, "one": 0.29715473}}
+{"term": "ionic", "context": {"between": 0.29138993, "radii": 0.61145565, "structures": 0.61145565, "system": 0.4090671}}
+{"term": "ionic radii", "context": {"between": 1.0}}
+{"term": "ions", "context": {"addition": 0.48142598, "coordinated": 0.50453655, "due": 0.34075495, "group": 0.4499626, "metal": 0.32105481, "two": 0.30334045}}
+{"term": "iron", "context": {"assigned": 0.50399601, "metal": 0.26164323, "most": 0.35762462, "process": 0.54013502, "sites": 0.36054717, "transition": 0.35762462}}
+{"term": "isis", "context": {"appleton": 0.3522676, "appleton laboratory": 0.37221951, "facility": 0.31345599, "laboratory": 0.33679169, "neutron": 0.33679169, "rutherford": 0.33679169, "rutherford appleton": 0.37221951, "rutherford appleton laboratory": 0.40034014}}
+{"term": "islands", "context": {}}
+{"term": "isolated", "context": {}}
+{"term": "isotherm", "context": {"sorption": 1.0}}
+{"term": "isotherms", "context": {}}
+{"term": "isotropic", "context": {}}
+{"term": "issues", "context": {}}
+{"term": "itself", "context": {}}
+{"term": "kept", "context": {}}
+{"term": "key", "context": {}}
+{"term": "kind", "context": {"one": 1.0}}
+{"term": "kinetic", "context": {}}
+{"term": "kinetics", "context": {"adsorption": 1.0}}
+{"term": "knowledge", "context": {"according": 1.0}}
+{"term": "known", "context": {}}
+{"term": "lab", "context": {}}
+{"term": "laboratory", "context": {"appleton": 0.46615964, "facility": 0.41914981, "isis": 0.40793267, "rutherford": 0.44741474, "rutherford appleton": 0.49032602}}
+{"term": "lack", "context": {"due": 1.0}}
+{"term": "large", "context": {"complex": 0.38104791, "energy": 0.36383365, "high": 0.27462463, "increase": 0.35314072, "number": 0.51102863, "scale": 0.51102863}}
+{"term": "large scale", "context": {}}
+{"term": "largely", "context": {"remain": 1.0}}
+{"term": "larger", "context": {"layer": 0.55576959, "sizes": 0.83133637}}
+{"term": "last", "context": {"one": 1.0}}
+{"term": "later", "context": {}}
+{"term": "lateral", "context": {}}
+{"term": "latter", "context": {}}
+{"term": "lattice", "context": {}}
+{"term": "layer", "context": {"coated": 0.30742219, "continuous": 0.40096387, "deposited": 0.30742219, "film": 0.161063, "films": 0.24905557, "however": 0.19394375, "into": 0.18376682, "larger": 0.35419303, "oxide": 0.35419303, "structure": 0.18842218, "thickness": 0.25656064, "thin": 0.29236534, "thus": 0.23053766}}
+{"term": "layer structure", "context": {}}
+{"term": "layered", "context": {"diffraction": 0.41408215, "nafeo2": 0.61877636, "reported": 0.54447416, "structure": 0.38626374}}
+{"term": "layers", "context": {"alternating": 0.86125077, "into": 0.50818019}}
+{"term": "lead", "context": {}}
+{"term": "leading", "context": {"adsorbed": 0.77914873, "within": 0.6268391}}
+{"term": "leads", "context": {"film": 1.0}}
+{"term": "least", "context": {}}
+{"term": "left", "context": {}}
+{"term": "length", "context": {"bond": 0.73897161, "longer": 0.67373657}}
+{"term": "lengths", "context": {}}
+{"term": "less", "context": {"elements": 0.46553836, "film": 0.31852932, "materials": 0.31033792, "sample": 0.35204395, "slightly": 0.52284803, "values": 0.43381848}}
+{"term": "level", "context": {"high": 0.62824172, "however": 0.77801821}}
+{"term": "levels", "context": {"energy": 0.65629724, "first": 0.75450244}}
+{"term": "leybold", "context": {"evaporation": 0.73869118, "vacuum": 0.67404402}}
+{"term": "lifeo2", "context": {}}
+{"term": "ligand", "context": {"compared": 0.37256267, "effect": 0.38706526, "group": 0.37256267, "ion": 0.44474652, "molecules": 0.32585757, "one": 0.27739061, "positive": 0.4377744}}
+{"term": "ligands", "context": {"mainly": 0.4378763, "metal": 0.24408514, "spectrum": 0.33580187, "three": 0.36478284, "transition": 0.33858804, "transition metal": 0.57911548, "two": 0.22987122}}
+{"term": "light", "context": {"reflectance": 0.65207521, "transmission": 0.75815429}}
+{"term": "like", "context": {}}
+{"term": "likely", "context": {"interactions": 0.77033301, "phase": 0.43621923, "within": 0.46508047}}
+{"term": "limit", "context": {"below": 0.70710678, "detection": 0.70710678}}
+{"term": "limited", "context": {}}
+{"term": "line", "context": {"collected": 0.64611169, "recently": 0.76324287}}
+{"term": "linear", "context": {}}
+{"term": "linearly", "context": {}}
+{"term": "link", "context": {"presence": 1.0}}
+{"term": "linked", "context": {"chains": 0.49644781, "each": 0.36700382, "each other": 0.62046822, "molecules": 0.33996122, "other": 0.34393796}}
+{"term": "linking", "context": {}}
+{"term": "liquid", "context": {"nitrogen": 0.75354199, "state": 0.65739978}}
+{"term": "literature", "context": {"using": 0.48820155, "well": 0.87273092}}
+{"term": "little", "context": {"however": 0.40753466, "however there": 0.71319175, "there": 0.4098789, "very": 0.39657574}}
+{"term": "liu", "context": {}}
+{"term": "loaded", "context": {"into": 1.0}}
+{"term": "loaded into", "context": {}}
+{"term": "loading", "context": {"adsorption": 0.45596146, "change": 0.48268865, "higher": 0.40586947, "increasing": 0.42810913, "low": 0.30635361, "observed": 0.34241908}}
+{"term": "loadings", "context": {"high": 0.65406647, "peak": 0.75643708}}
+{"term": "local", "context": {"possibly": 1.0}}
+{"term": "located", "context": {"two": 1.0}}
+{"term": "locations", "context": {}}
+{"term": "long", "context": {"correlation": 0.86106511, "range": 0.50849472}}
+{"term": "long range", "context": {}}
+{"term": "longer", "context": {"length": 0.67373657, "period": 0.73897161}}
+{"term": "loop", "context": {}}
+{"term": "low", "context": {"area": 0.13228519, "capacity": 0.16500924, "charge": 0.10365092, "compounds": 0.09123974, "concentration": 0.20109304, "confirming": 0.23717683, "content": 0.12279391, "cost": 0.20109304, "density": 0.16500924, "diffraction": 0.06560244, "due": 0.08389548, "energy": 0.07626361, "example": 0.17998537, "factor": 0.20109304, "fe3": 0.16500924, "gas": 0.10365092, "high": 0.07721883, "indicate": 0.16500924, "loading": 0.14390157, "mass": 0.08968566, "materials": 0.04781169, "means": 0.23717683, "moderate": 0.20109304, "molar": 0.16500924, "molecular": 0.12279391, "molecular mass": 0.23717683, "molecules": 0.07394955, "observed": 0.04645946, "one": 0.04713118, "phase": 0.0732005, "potential": 0.13587681, "presence": 0.11234741, "region": 0.11234741, "relatively": 0.13587681, "reported": 0.12892545, "samples": 0.0774604, "scale": 0.15339285, "small": 0.08122526, "spin": 0.20109304, "suitable": 0.20109304, "surface": 0.03115069, "surface area": 0.17998537, "system": 0.08968566, "therefore": 0.11003334, "transfer": 0.14390157, "unpaired": 0.20109304, "values": 0.13345508, "very": 0.07173398, "weak": 0.14390157}}
+{"term": "low cost", "context": {"high": 0.54737759, "potential": 0.83688576}}
+{"term": "low energy", "context": {"transfer": 1.0}}
+{"term": "low molecular", "context": {"mass": 1.0}}
+{"term": "low molecular mass", "context": {}}
+{"term": "low spin", "context": {}}
+{"term": "lower", "context": {"above": 0.40972136, "although": 0.33305025, "between": 0.12515388, "compared": 0.25384108, "due": 0.15585767, "expected": 0.27391814, "higher": 0.19400044, "more": 0.17352797, "slightly": 0.33305025, "slightly lower": 0.40972136, "times": 0.27909006, "value": 0.20997107, "values": 0.27067155}}
+{"term": "lowest", "context": {"value": 1.0}}
+{"term": "made", "context": {"solutions": 0.70043276, "two": 0.37702592, "using": 0.28271316, "water": 0.53602115}}
+{"term": "magnetic", "context": {"measurements": 0.45551848, "susceptibility": 0.59804501, "susceptibility measurements": 0.65942784}}
+{"term": "magnetic susceptibility", "context": {"measurements": 1.0}}
+{"term": "magnetic susceptibility measurements", "context": {}}
+{"term": "magnification", "context": {}}
+{"term": "magnitude", "context": {"higher": 0.3131109, "order": 0.38590645, "orders": 0.5084036, "several": 0.4189289, "several orders": 0.56485585}}
+{"term": "main", "context": {"four": 0.57383147, "one": 0.34873272, "parameters": 0.57383147, "three": 0.46885005}}
+{"term": "mainly", "context": {"complex": 0.44685695, "due": 0.36679946, "ligands": 0.55494676, "three": 0.49973332, "two": 0.32875178}}
+{"term": "mainly due", "context": {}}
+{"term": "maintain", "context": {}}
+{"term": "major", "context": {}}
+{"term": "make", "context": {}}
+{"term": "makes", "context": {"interesting": 0.71320324, "more": 0.42898377, "use": 0.55435914}}
+{"term": "manipulation", "context": {}}
+{"term": "manufactured", "context": {}}
+{"term": "manufacturer", "context": {}}
+{"term": "many", "context": {"compounds": 1.0}}
+{"term": "mass", "context": {"based": 0.13193236, "coupled": 0.25760729, "coupled plasma": 0.29888805, "determination": 0.29888805, "fig": 0.09437502, "increase": 0.14967006, "increased": 0.19736083, "inductively": 0.23345958, "inductively coupled": 0.27474035, "inductively coupled plasma": 0.34016882, "low": 0.10260265, "low molecular": 0.34016882, "molecular": 0.20931188, "plasma": 0.25760729, "removal": 0.34016882, "spectrometer": 0.25760729, "using": 0.05579621}}
+{"term": "mass spectrometer", "context": {}}
+{"term": "match", "context": {}}
+{"term": "material", "context": {"analysis": 0.11955765, "both": 0.17768742, "enhance": 0.39654961, "materials": 0.13898923, "porous": 0.23351438, "range": 0.13992706, "ratio": 0.26968355, "reference": 0.30784736, "sample": 0.16863614, "soft": 0.34747112, "species": 0.25876886, "supplementary": 0.23903447, "used": 0.15417059, "using": 0.05846046, "wide": 0.31130196, "wide range": 0.34747112, "within": 0.13360903}}
+{"term": "materials", "context": {"all": 0.11207182, "based": 0.08163292, "capacity": 0.20372644, "derived": 0.19081572, "design": 0.28393519, "development": 0.28393519, "high": 0.05313903, "important": 0.21145236, "increasing": 0.11670296, "inorganic": 0.18708163, "interest": 0.22037126, "less": 0.18026689, "low": 0.05313903, "material": 0.11357472, "metal": 0.08650809, "method": 0.10252057, "methods": 0.28393519, "one": 0.07271401, "organic": 0.19081572, "porous": 0.15071135, "prepared": 0.11833288, "promising": 0.24383082, "properties": 0.15367909, "relatively": 0.14788843, "sites": 0.12725179, "spectra": 0.0943249, "starting": 0.28393519, "supplementary": 0.1151177, "surface": 0.03149337, "systems": 0.17134798, "type": 0.12921328, "using": 0.00766645, "very": 0.1235177, "very small": 0.28393519, "within": 0.06907392}}
+{"term": "matrix", "context": {}}
+{"term": "maximum", "context": {"value": 1.0}}
+{"term": "maximum value", "context": {}}
+{"term": "mean", "context": {"each": 0.24420665, "rms": 0.3113567, "root": 0.3113567, "roughness": 0.23382343, "roughness taken": 0.45862086, "samples": 0.25711939, "square": 0.3012512, "square rms": 0.35370776, "surface": 0.12842676, "taken": 0.32960756, "value": 0.27269803}}
+{"term": "mean square", "context": {"rms": 0.61288856, "root": 0.61288856, "roughness": 0.49873363}}
+{"term": "mean square rms", "context": {"root": 0.77079404, "roughness": 0.63708441}}
+{"term": "mean value", "context": {}}
+{"term": "means", "context": {"low": 1.0}}
+{"term": "measure", "context": {}}
+{"term": "measured", "context": {"each": 0.8270608, "using": 0.56211248}}
+{"term": "measured using", "context": {}}
+{"term": "measurement", "context": {"allows": 0.78957393, "surface": 0.46378548, "using": 0.40184081}}
+{"term": "measurements", "context": {"afm": 0.22640742, "coated": 0.31399056, "demonstrate": 0.35880854, "magnetic": 0.3325917, "magnetic susceptibility": 0.40362653, "performed": 0.22043468, "results": 0.17657462, "revealed": 0.35880854, "susceptibility": 0.35880854, "thermal": 0.3325917}}
+{"term": "measurements demonstrate", "context": {}}
+{"term": "mechanical", "context": {"afm": 1.0}}
+{"term": "mechanism", "context": {}}
+{"term": "medical", "context": {}}
+{"term": "medium", "context": {"intensity": 1.0}}
+{"term": "melting", "context": {}}
+{"term": "member", "context": {}}
+{"term": "members", "context": {}}
+{"term": "mentioned", "context": {}}
+{"term": "merck", "context": {}}
+{"term": "mercury", "context": {}}
+{"term": "mesoporous", "context": {}}
+{"term": "metal", "context": {"base": 0.18112687, "binding": 0.20136581, "class": 0.23596452, "complex": 0.09032288, "complexes": 0.09862058, "coordinated": 0.1291423, "coordination": 0.10605027, "directly": 0.23596452, "earth": 0.16676711, "fe3": 0.16676711, "fully": 0.20136581, "future": 0.23596452, "hydrogen": 0.1321684, "identified": 0.23596452, "impurities": 0.23596452, "increase": 0.07630153, "ions": 0.14652816, "iron": 0.14652816, "ligands": 0.13883367, "materials": 0.07463196, "molecules": 0.07945512, "more": 0.06703138, "most": 0.09915444, "new": 0.20136581, "nitrogen": 0.14652816, "partial": 0.18112687, "prepared": 0.09309667, "respectively": 0.13883367, "sites": 0.10079116, "sodium": 0.15562881, "solid": 0.0752931, "solid state": 0.14652816, "state": 0.10793409, "strong": 0.10423496, "studies": 0.10423496, "substrate": 0.16676711, "tested": 0.23596452, "transition": 0.13375315, "type": 0.13708207, "using": 0.03222162, "usually": 0.23596452}}
+{"term": "metal complex", "context": {}}
+{"term": "metal complexes", "context": {"studies": 1.0}}
+{"term": "metal impurities", "context": {}}
+{"term": "metal ions", "context": {}}
+{"term": "metal substrate", "context": {}}
+{"term": "metallic", "context": {"surface": 1.0}}
+{"term": "metals", "context": {"heavy": 0.74806642, "method": 0.42641519, "transition": 0.50849455}}
+{"term": "meter", "context": {"model": 1.0}}
+{"term": "method", "context": {"allows": 0.22914452, "analysis": 0.0948492, "based": 0.12116752, "carried": 0.19270154, "carried out": 0.22914452, "carried out using": 0.31027755, "compared": 0.17547754, "determination": 0.29872949, "determined": 0.21501083, "materials": 0.11223175, "metals": 0.263284, "nature": 0.29872949, "out": 0.19471247, "out using": 0.26637432, "performance": 0.24069258, "self": 0.29872949, "using": 0.08409787, "utilises": 0.34263272, "very": 0.14133806}}
+{"term": "method allows", "context": {}}
+{"term": "methods", "context": {"materials": 1.0}}
+{"term": "methyl", "context": {"phenyl": 1.0}}
+{"term": "mgo", "context": {"example": 1.0}}
+{"term": "micro", "context": {}}
+{"term": "microbalance", "context": {"crystal": 0.42065313, "quartz": 0.52448827, "quartz crystal": 0.57276886, "situ": 0.46893372}}
+{"term": "micropores", "context": {}}
+{"term": "microscope", "context": {"electron": 0.55049861, "scanning": 0.55920688, "scanning electron": 0.61987011}}
+{"term": "microscopy", "context": {"electron": 0.65209982, "spectroscopy": 0.6594154, "using": 0.37408174}}
+{"term": "migration", "context": {"sites": 1.0}}
+{"term": "milli", "context": {"system": 1.0}}
+{"term": "min", "context": {"flow": 0.56802251, "flow rate": 0.62632385, "rate": 0.5339184}}
+{"term": "minimal", "context": {}}
+{"term": "minimise", "context": {}}
+{"term": "minimized", "context": {}}
+{"term": "minimum", "context": {"between": 0.43323734, "reaches": 0.90127987}}
+{"term": "ministry", "context": {"education": 1.0}}
+{"term": "minor", "context": {"increasing": 1.0}}
+{"term": "minority", "context": {}}
+{"term": "mixed", "context": {}}
+{"term": "mixture", "context": {}}
+{"term": "mixtures", "context": {}}
+{"term": "mode", "context": {"afm": 0.46180884, "chains": 0.59924812, "tapping": 0.65393753}}
+{"term": "model", "context": {"adsorption": 0.21665522, "based": 0.15619728, "compounds": 0.20507038, "different": 0.2117906, "films": 0.24399617, "fitted": 0.35385937, "included": 0.40273247, "meter": 0.40273247, "number": 0.28925264, "only": 0.17865113, "pore": 0.21665522, "solution": 0.15204849, "structure": 0.15204849, "taking": 0.30498626, "used": 0.13277886, "using": 0.11493132}}
+{"term": "modelling", "context": {"incorporating": 0.9310625, "using": 0.36485974}}
+{"term": "models", "context": {}}
+{"term": "moderate", "context": {"general": 0.88005086, "low": 0.47487944}}
+{"term": "module", "context": {}}
+{"term": "moieties", "context": {}}
+{"term": "moiety", "context": {"group": 0.55309986, "nearly": 0.83311496}}
+{"term": "molar", "context": {"analysis": 0.42321815, "low": 0.41318597, "species": 0.67950864, "used": 0.43408727}}
+{"term": "molecular", "context": {"based": 0.22912714, "low": 0.1895519, "mass": 0.28242924, "molecule": 0.45440422, "molecules": 0.25813805, "packing": 0.51010529, "structure": 0.22439874, "systems": 0.32114958, "weight": 0.38077141}}
+{"term": "molecular mass", "context": {"low": 1.0}}
+{"term": "molecular packing", "context": {}}
+{"term": "molecular systems", "context": {}}
+{"term": "molecular weight", "context": {}}
+{"term": "molecule", "context": {"induced": 0.7667156, "molecular": 0.64198691}}
+{"term": "molecules", "context": {"adsorbed": 0.20438897, "adsorption": 0.20960889, "between": 0.10077528, "complex": 0.18852178, "coordinated": 0.24736194, "coordinated water": 0.40927667, "due": 0.13406144, "ligand": 0.26205154, "linked": 0.28750861, "low": 0.10747512, "metal": 0.12043332, "molecular": 0.2430374, "one": 0.13307243, "other": 0.17541226, "sites": 0.20438897, "small": 0.21330029, "solvent": 0.27371439, "strong": 0.20960889, "surface": 0.07917008, "three": 0.22449174, "water": 0.24028587, "within": 0.12831245}}
+{"term": "moment", "context": {}}
+{"term": "mono", "context": {}}
+{"term": "more", "context": {"band": 0.14479976, "become": 0.25289579, "between": 0.06131108, "comparison": 0.17441997, "complexes": 0.11342115, "content": 0.16775247, "elements": 0.17441997, "evaluation": 0.25289579, "factor": 0.25289579, "higher": 0.11715493, "independent": 0.20102609, "inorganic": 0.17441997, "lower": 0.14075459, "makes": 0.22994308, "metal": 0.07601935, "much": 0.2921337, "one": 0.10842871, "peak": 0.10054899, "peaks": 0.1491564, "pronounced": 0.2921337, "relative": 0.22994308, "since": 0.2921337, "structure": 0.09087136, "times": 0.20912679, "toxic": 0.2921337, "two": 0.10608845, "value": 0.13010927}}
+{"term": "more independent", "context": {}}
+{"term": "more pronounced", "context": {}}
+{"term": "more toxic", "context": {}}
+{"term": "moreover", "context": {}}
+{"term": "morphological", "context": {}}
+{"term": "morphology", "context": {"afm": 0.43918106, "film": 0.34477832, "peak": 0.36459259, "performed": 0.42847485, "properties": 0.49592045, "surface": 0.25115878, "using": 0.2504229}}
+{"term": "most", "context": {"abundant": 0.42939403, "based": 0.17072116, "both": 0.23071407, "charge": 0.23963817, "decrease": 0.30327616, "elements": 0.27555621, "fig": 0.12406716, "including": 0.32683548, "interest": 0.34811831, "iron": 0.29683903, "metal": 0.14695832, "one": 0.15931704, "solid": 0.19126046, "species": 0.28543491, "surface": 0.10661045}}
+{"term": "mostly", "context": {}}
+{"term": "much", "context": {"more": 1.0}}
+{"term": "much more", "context": {}}
+{"term": "multiple", "context": {"through": 1.0}}
+{"term": "nafeo2", "context": {"layered": 0.58143514, "powder": 0.51811758, "reported": 0.51161684, "structure": 0.36295393}}
+{"term": "nafeo2 structure", "context": {}}
+{"term": "nano", "context": {"show": 1.0}}
+{"term": "nanotechnology", "context": {}}
+{"term": "nanotubes", "context": {"observed": 1.0}}
+{"term": "narrow", "context": {}}
+{"term": "national", "context": {"council": 0.5554735, "standard": 0.56295739, "technology": 0.61198706}}
+{"term": "naturally", "context": {}}
+{"term": "nature", "context": {"due": 0.6663001, "method": 0.7456837}}
+{"term": "near", "context": {}}
+{"term": "nearly", "context": {"moiety": 1.0}}
+{"term": "necessary", "context": {}}
+{"term": "need", "context": {"without": 1.0}}
+{"term": "negative", "context": {"band": 0.37104006, "bands": 0.33821404, "due": 0.27163524, "indicates": 0.46644478, "positive": 0.43412564, "solution": 0.27953445, "spectrum": 0.35472076, "used": 0.25328383}}
+{"term": "negative band", "context": {}}
+{"term": "negatively", "context": {}}
+{"term": "negligible", "context": {}}
+{"term": "neither", "context": {}}
+{"term": "network", "context": {"phase": 0.72024433, "within": 0.69372048}}
+{"term": "networks", "context": {}}
+{"term": "neutral", "context": {}}
+{"term": "neutron", "context": {"allowed": 0.57954649, "diffraction": 0.30414128, "isis": 0.40578515, "powder": 0.41117809, "scattering": 0.48774475}}
+{"term": "neutron scattering", "context": {}}
+{"term": "nevertheless", "context": {}}
+{"term": "new", "context": {"metal": 0.72144125, "two": 0.69247565}}
+{"term": "next", "context": {}}
+{"term": "nh2", "context": {}}
+{"term": "nir", "context": {}}
+{"term": "nitrogen", "context": {"carried": 0.34289347, "carried out": 0.39245532, "liquid": 0.5220165, "metal": 0.25286656, "out": 0.34562831, "sorption": 0.5220165}}
+{"term": "non", "context": {"based": 0.2969075, "especially": 0.5987749, "porous": 0.39998358, "relation": 0.5987749, "using": 0.18653768}}
+{"term": "nonetheless", "context": {}}
+{"term": "nor", "context": {}}
+{"term": "normal", "context": {}}
+{"term": "notably", "context": {}}
+{"term": "note", "context": {"extremely": 0.70177683, "important": 0.62023617, "one": 0.35045167}}
+{"term": "noted", "context": {}}
+{"term": "nottingham", "context": {"university": 1.0}}
+{"term": "novel", "context": {}}
+{"term": "number", "context": {"compounds": 0.43840492, "fig": 0.29795954, "increased": 0.48142261, "large": 0.5457304, "model": 0.43523768}}
+{"term": "objective", "context": {}}
+{"term": "observation", "context": {"interesting": 1.0}}
+{"term": "observed", "context": {"additionally": 0.27626917, "adsorbed": 0.12300485, "adsorption": 0.12690956, "band": 0.12896781, "broad": 0.17033299, "capacity": 0.19781071, "change": 0.14055832, "complexes": 0.09759614, "consistent": 0.20536803, "fig": 0.04269062, "high": 0.07345698, "increase": 0.11818527, "increasing": 0.11268621, "induced": 0.21409231, "initial": 0.23703994, "loading": 0.17486308, "low": 0.05050935, "nanotubes": 0.27626917, "profile": 0.27626917, "range": 0.09409425, "sample": 0.09409425, "similar": 0.18518171, "small": 0.12967088, "some": 0.14229987, "spectra": 0.11374411, "structure": 0.07505133, "suggested": 0.27626917, "suggesting": 0.23703994, "total": 0.19781071, "trend": 0.21409231, "two": 0.05103582, "type": 0.14787117, "upon": 0.14595248, "value": 0.11428057, "weak": 0.17486308}}
+{"term": "observed suggesting", "context": {"increase": 1.0}}
+{"term": "obtain", "context": {"order": 0.71976285, "values": 0.69422002}}
+{"term": "obtained", "context": {"data": 0.24712871, "fig": 0.18311927, "other": 0.28339114, "peak": 0.25500126, "ratio": 0.40913436, "results": 0.24269531, "sample": 0.27101957, "several": 0.40913436, "solution": 0.23845614, "spectrum": 0.31421076, "using": 0.12042796, "values": 0.35047319}}
+{"term": "obtaining", "context": {}}
+{"term": "occur", "context": {}}
+{"term": "occurs", "context": {"structure": 1.0}}
+{"term": "octahedra", "context": {"edge": 0.70710678, "sharing": 0.70710678}}
+{"term": "octahedral", "context": {"coordination": 0.33162645, "distorted": 0.44674443, "either": 0.53082922, "environment": 0.47777762, "geometry": 0.42472603}}
+{"term": "octahedral geometry", "context": {"distorted": 1.0}}
+{"term": "off", "context": {"electrode": 0.60559427, "turned": 0.60559427, "voltage": 0.51624718}}
+{"term": "offers", "context": {}}
+{"term": "often", "context": {}}
+{"term": "oligomer", "context": {}}
+{"term": "one", "context": {"according": 0.23477521, "another": 0.2735103, "approach": 0.2735103, "complexes": 0.09708788, "during": 0.12034414, "each": 0.11518205, "energy": 0.1007738, "evaluated": 0.2735103, "example": 0.18945805, "fig": 0.04287395, "first": 0.20350224, "ion": 0.16890852, "kind": 0.2735103, "last": 0.2735103, "ligand": 0.16476715, "low": 0.0505942, "main": 0.19604011, "materials": 0.07023134, "molecules": 0.09828971, "more": 0.10703925, "most": 0.12034414, "note": 0.20350224, "only": 0.11856993, "peak": 0.10703925, "positive": 0.16476715, "rings": 0.23477521, "shown": 0.10337348, "study": 0.13464644, "system": 0.11518205, "three": 0.1370248, "transition": 0.12034414, "two": 0.08984914, "used": 0.05955462, "water": 0.12603205, "water molecules": 0.23477521}}
+{"term": "one example", "context": {}}
+{"term": "one kind", "context": {}}
+{"term": "ones", "context": {}}
+{"term": "online", "context": {"article": 0.34735981, "doi": 0.40233405, "doi org": 0.4162973, "found": 0.27735987, "http": 0.38057105, "org": 0.41211013, "version": 0.39059884}}
+{"term": "online version", "context": {"article": 0.37889832, "doi": 0.43588656, "doi org": 0.45036136, "found": 0.30633391, "http": 0.41332626, "org": 0.4460208}}
+{"term": "only", "context": {"adsorbed": 0.19327371, "around": 0.27313115, "because": 0.28935132, "change": 0.21581868, "even": 0.25987831, "few": 0.3901202, "forms": 0.31026275, "found": 0.11103279, "h2o": 0.29905763, "however": 0.19657834, "increase": 0.15761063, "model": 0.18417568, "one": 0.15422912, "out": 0.19089024, "peak": 0.14411097, "peaks": 0.20652655, "phase": 0.16115716, "range": 0.1266691, "samples": 0.16710533, "solid": 0.15614211, "two": 0.10083961, "within": 0.12018295}}
+{"term": "only one", "context": {"peak": 1.0}}
+{"term": "onset", "context": {}}
+{"term": "onto", "context": {"adsorption": 0.83105133, "surface": 0.55619573}}
+{"term": "open", "context": {"circuit": 1.0}}
+{"term": "open circuit", "context": {}}
+{"term": "operating", "context": {}}
+{"term": "optical", "context": {"absorption": 0.41987951, "applications": 0.5506639, "between": 0.26962915, "properties": 0.44191897, "thin": 0.5024721}}
+{"term": "optical absorption", "context": {}}
+{"term": "optically", "context": {}}
+{"term": "optimal", "context": {}}
+{"term": "optimization", "context": {}}
+{"term": "optimum", "context": {}}
+{"term": "orbitals", "context": {}}
+{"term": "order", "context": {"determine": 0.39180298, "effect": 0.30504676, "energy": 0.25718088, "film": 0.22051517, "investigate": 0.35346296, "magnitude": 0.37418157, "obtain": 0.44654005, "performed": 0.27754136, "values": 0.31191796}}
+{"term": "ordered", "context": {}}
+{"term": "ordering", "context": {}}
+{"term": "orders", "context": {"magnitude": 0.71750722, "several": 0.69655107}}
+{"term": "org", "context": {"doi": 0.45143734, "http": 0.44817595, "online": 0.43893818, "online version": 0.4582676, "version": 0.43893818}}
+{"term": "organic", "context": {"form": 0.51787872, "hydrogen": 0.46193601, "inorganic": 0.55703828, "materials": 0.34229884, "range": 0.30159015}}
+{"term": "organisms", "context": {}}
+{"term": "origin", "context": {}}
+{"term": "original", "context": {}}
+{"term": "originally", "context": {}}
+{"term": "other", "context": {"all": 0.17811463, "amount": 0.24664188, "between": 0.09871413, "complexes": 0.16473308, "compounds": 0.1900954, "each": 0.1879544, "elements": 0.24201331, "forms": 0.28327721, "found": 0.11578909, "groups": 0.19457922, "higher": 0.16946345, "increase": 0.16174441, "inorganic": 0.24201331, "linked": 0.27572097, "molecules": 0.16627546, "obtained": 0.21000655, "oxides": 0.39114644, "some": 0.19230227, "studies": 0.20187886, "surfaces": 0.27572097, "there": 0.17279977, "two": 0.10573214}}
+{"term": "other elements", "context": {}}
+{"term": "other studies", "context": {}}
+{"term": "other two", "context": {}}
+{"term": "others", "context": {}}
+{"term": "otherwise", "context": {"formation": 1.0}}
+{"term": "out", "context": {"amount": 0.35076881, "analysis": 0.1751539, "carried": 0.39659773, "method": 0.28457015, "nitrogen": 0.37142504, "only": 0.24309685, "software": 0.31120065, "solid": 0.23931799, "under": 0.31120065, "using": 0.18009717, "without": 0.35715543}}
+{"term": "out under", "context": {"carried": 1.0}}
+{"term": "out using", "context": {"analysis": 0.41678348, "carried": 0.70015716, "method": 0.57971673}}
+{"term": "oven", "context": {"heating": 1.0}}
+{"term": "over", "context": {"area": 0.32341851, "compositions": 0.39513456, "cycles": 0.42686941, "data": 0.17813017, "environment": 0.42686941, "increase": 0.23076744, "pressure": 0.34769365, "range": 0.25170246, "size": 0.29344255, "surface": 0.13963044}}
+{"term": "overall", "context": {"although": 0.77261606, "porous": 0.63487355}}
+{"term": "overlap", "context": {}}
+{"term": "overnight", "context": {"followed": 1.0}}
+{"term": "owing", "context": {}}
+{"term": "oxidation", "context": {}}
+{"term": "oxide", "context": {"layer": 0.71193611, "type": 0.70224424}}
+{"term": "oxide layer", "context": {}}
+{"term": "oxides", "context": {"other": 1.0}}
+{"term": "oxidizing", "context": {"agent": 1.0}}
+{"term": "oxidizing agent", "context": {}}
+{"term": "oxygen", "context": {"atoms": 0.66598955, "six": 0.74596107}}
+{"term": "oxygen atoms", "context": {"six": 1.0}}
+{"term": "packed", "context": {"close": 0.55713776, "cubic": 0.51230314, "cubic close": 0.65356179}}
+{"term": "packing", "context": {"molecular": 1.0}}
+{"term": "paper", "context": {}}
+{"term": "parallel", "context": {}}
+{"term": "parameter", "context": {}}
+{"term": "parameters", "context": {"main": 0.53942971, "refined": 0.60420403, "roughness": 0.39139435, "table": 0.43676485}}
+{"term": "parent", "context": {}}
+{"term": "park", "context": {}}
+{"term": "part", "context": {}}
+{"term": "partial", "context": {"metal": 0.42207114, "structure": 0.45258814, "substitution": 0.78550616}}
+{"term": "partially", "context": {}}
+{"term": "particle", "context": {"primary": 0.82130709, "size": 0.57048634}}
+{"term": "particle size", "context": {}}
+{"term": "particles", "context": {}}
+{"term": "particular", "context": {}}
+{"term": "particularly", "context": {}}
+{"term": "parts", "context": {}}
+{"term": "passed", "context": {}}
+{"term": "passes", "context": {"through": 1.0}}
+{"term": "passes through", "context": {}}
+{"term": "passing", "context": {}}
+{"term": "path", "context": {}}
+{"term": "pattern", "context": {"diffraction": 1.0}}
+{"term": "patterns", "context": {}}
+{"term": "peak", "context": {"between": 0.06313034, "both": 0.12063121, "broad": 0.21533212, "consistent": 0.22778094, "difference": 0.21999765, "different": 0.14295508, "employed": 0.23676608, "entirely": 0.26039985, "fig": 0.06023943, "high loadings": 0.30080205, "images": 0.20699105, "intensity": 0.19636388, "loadings": 0.26039985, "more": 0.10353254, "morphology": 0.18335728, "obtained": 0.15358225, "one": 0.11164607, "only": 0.11555949, "only one": 0.30080205, "sample": 0.11318005, "shoulder": 0.30080205, "split": 0.30080205, "study": 0.15596169, "surface": 0.04648554, "thus": 0.15358225, "using": 0.07589048, "very": 0.11555949}}
+{"term": "peaks", "context": {"assigned": 0.33544206, "associated": 0.2257265, "broad": 0.28273362, "characteristic": 0.41033458, "cubic": 0.30061902, "diffraction": 0.18565702, "intensities": 0.41033458, "more": 0.17962033, "only": 0.1936863, "regarding": 0.41033458, "two": 0.13903925, "very": 0.1936863}}
+{"term": "pellets", "context": {"using": 1.0}}
+{"term": "people", "context": {"china": 0.70710678, "republic": 0.70710678}}
+{"term": "per", "context": {"size": 1.0}}
+{"term": "percentage", "context": {}}
+{"term": "perfect", "context": {}}
+{"term": "performance", "context": {"cells": 0.56970182, "compared": 0.35292413, "improving": 0.56970182, "method": 0.31214576, "state": 0.35901151}}
+{"term": "performed", "context": {"afm": 0.21297234, "analysis": 0.12901615, "calculations": 0.30162959, "compounds": 0.20849057, "data": 0.13194248, "dft": 0.31964505, "dft calculations": 0.40944928, "images": 0.29407683, "measurements": 0.24438861, "morphology": 0.26501108, "order": 0.25194138, "software": 0.23436979, "system": 0.20635056, "temperature": 0.17058041, "test": 0.31007286, "using": 0.11684815}}
+{"term": "performed using", "context": {"analysis": 0.49827201, "data": 0.50402705, "software": 0.70546562}}
+{"term": "perhaps", "context": {}}
+{"term": "period", "context": {"longer": 1.0}}
+{"term": "perpendicular", "context": {}}
+{"term": "phase", "context": {"approaches": 0.28897813, "arrangement": 0.28897813, "associated": 0.15562287, "between": 0.05282569, "complete": 0.28897813, "conditions": 0.2253515, "contrast": 0.28897813, "diffraction": 0.09809824, "during": 0.13024113, "electron": 0.16172487, "fig": 0.04995326, "formation": 0.16391062, "high": 0.0579543, "likely": 0.21642379, "low": 0.081437, "network": 0.24883419, "only": 0.12840239, "range": 0.07907278, "resulting": 0.2018688, "separation": 0.24883419, "separation within": 0.28897813, "small": 0.11547893, "sodium": 0.1957668, "study": 0.14506363, "surface": 0.03628729, "system": 0.12489129, "temperature": 0.09599199, "two": 0.05849306, "using": 0.03591957, "well": 0.17627986, "within": 0.07390491, "xrd": 0.1957668}}
+{"term": "phases", "context": {"impurity": 0.69401911, "related": 0.59162616, "shown": 0.41026328}}
+{"term": "phenyl", "context": {"methyl": 0.75815429, "ring": 0.65207521}}
+{"term": "phenyl ring", "context": {}}
+{"term": "philips", "context": {"using": 1.0}}
+{"term": "physical", "context": {"council": 0.34735353, "council epsrc": 0.41060312, "engineering": 0.34735353, "epsrc": 0.35886066, "research": 0.31361348, "research council": 0.41060312, "research council epsrc": 0.44087052}}
+{"term": "pitch", "context": {}}
+{"term": "pixel", "context": {"pixels": 1.0}}
+{"term": "pixels", "context": {"pixel": 1.0}}
+{"term": "place", "context": {"takes": 1.0}}
+{"term": "placed", "context": {}}
+{"term": "planar", "context": {}}
+{"term": "plane", "context": {}}
+{"term": "plant", "context": {}}
+{"term": "plants", "context": {}}
+{"term": "plasma", "context": {"coupled": 0.53238826, "inductively": 0.49499231, "inductively coupled": 0.5589211, "mass": 0.39893929}}
+{"term": "plasma mass", "context": {"coupled": 0.58046817, "inductively": 0.54163057, "inductively coupled": 0.60802388}}
+{"term": "platform", "context": {}}
+{"term": "play", "context": {"role": 1.0}}
+{"term": "plot", "context": {"data": 1.0}}
+{"term": "plots", "context": {}}
+{"term": "plus", "context": {}}
+{"term": "point", "context": {}}
+{"term": "points", "context": {}}
+{"term": "polarization", "context": {}}
+{"term": "polish", "context": {}}
+{"term": "poly", "context": {}}
+{"term": "polymer", "context": {"control": 0.77196269, "deposited": 0.63566784}}
+{"term": "polymeric", "context": {}}
+{"term": "polymers", "context": {}}
+{"term": "polymorph", "context": {}}
+{"term": "polystyrene", "context": {"used": 1.0}}
+{"term": "pore", "context": {"all": 0.23547978, "area": 0.31212814, "co2": 0.38563032, "form": 0.31766255, "high": 0.15377309, "into": 0.21554894, "model": 0.24648566, "size": 0.28140561, "structure": 0.18855811, "surface": 0.1237627, "surface area": 0.38563032, "using": 0.09072815, "volume": 0.38563032, "within": 0.17586584}}
+{"term": "pore size", "context": {}}
+{"term": "pore volume", "context": {}}
+{"term": "pores", "context": {}}
+{"term": "porosity", "context": {"porous": 0.80163824, "within": 0.59780945}}
+{"term": "porous", "context": {"based": 0.22666638, "high": 0.18601397, "interaction": 0.36738805, "material": 0.27223793, "materials": 0.21502078, "non": 0.38243813, "overall": 0.45807509, "porosity": 0.45807509, "structure": 0.22180928, "within": 0.20874838}}
+{"term": "position", "context": {}}
+{"term": "positions", "context": {"absorption": 1.0}}
+{"term": "positive", "context": {"bands": 0.36262772, "charge": 0.40028203, "complex": 0.36527384, "found": 0.27382132, "ligand": 0.4617053, "negative": 0.44845584, "one": 0.29255414}}
+{"term": "positive bands", "context": {}}
+{"term": "positive charge", "context": {}}
+{"term": "possible", "context": {"sites": 0.68302928, "through": 0.73039099}}
+{"term": "possibly", "context": {"local": 1.0}}
+{"term": "post", "context": {}}
+{"term": "potential", "context": {"cost": 0.53352045, "found": 0.24929532, "high": 0.2357872, "low": 0.2357872, "low cost": 0.53352045, "properties": 0.39276365, "show": 0.32110624}}
+{"term": "potentially", "context": {}}
+{"term": "potentials", "context": {}}
+{"term": "powder", "context": {"diffraction": 0.33678976, "nafeo2": 0.47596441, "neutron": 0.45531658, "prepared": 0.33939646, "ray": 0.34484106, "ray diffraction": 0.43844608, "using": 0.1624102}}
+{"term": "powder diffraction", "context": {}}
+{"term": "powders", "context": {"based": 1.0}}
+{"term": "power", "context": {"gas": 1.0}}
+{"term": "practical", "context": {"use": 1.0}}
+{"term": "practical use", "context": {}}
+{"term": "pre", "context": {}}
+{"term": "precursors", "context": {}}
+{"term": "predicted", "context": {}}
+{"term": "predominant", "context": {}}
+{"term": "predominantly", "context": {"surface": 1.0}}
+{"term": "preparation", "context": {"sodium": 0.87292281, "surface": 0.48785835}}
+{"term": "prepared", "context": {"acid": 0.35654303, "analysis": 0.1377253, "diffraction": 0.21718594, "fig": 0.12099465, "materials": 0.15907009, "metal": 0.14506047, "powder": 0.28527698, "properties": 0.26689145, "pure": 0.33416807, "ratio": 0.30263235, "ray": 0.22395339, "ray diffraction": 0.30263235, "solid": 0.19163598, "solid state": 0.30263235, "state": 0.24249621, "using": 0.07061259, "water": 0.23673234}}
+{"term": "prepared using", "context": {}}
+{"term": "preparing", "context": {}}
+{"term": "presence", "context": {"amount": 0.30161661, "electrons": 0.4486878, "increase": 0.21521123, "link": 0.4486878, "low": 0.1575251, "small": 0.23002423, "some": 0.24631185, "strong": 0.28565412, "unpaired": 0.39809381, "water": 0.28565412}}
+{"term": "present", "context": {"amount": 0.61407519, "high": 0.37840645, "however": 0.48834858, "there": 0.49115769}}
+{"term": "presented", "context": {}}
+{"term": "presenting", "context": {}}
+{"term": "pressure", "context": {"1bar": 0.59780351, "over": 0.38823965, "temperature": 0.34202136, "total": 0.47664843, "under": 0.38435479}}
+{"term": "pressures", "context": {}}
+{"term": "presumably", "context": {"structure": 1.0}}
+{"term": "prevent", "context": {}}
+{"term": "prevents", "context": {}}
+{"term": "previous", "context": {"different": 0.62858566, "work": 0.77774036}}
+{"term": "previous work", "context": {}}
+{"term": "previously", "context": {"addition": 0.51529782, "reported": 0.62827351, "temperature": 0.40047858, "used": 0.42350616}}
+{"term": "previously reported", "context": {}}
+{"term": "primary", "context": {"particle": 1.0}}
+{"term": "primary particle", "context": {}}
+{"term": "principle", "context": {}}
+{"term": "prior", "context": {}}
+{"term": "probably", "context": {}}
+{"term": "probe", "context": {}}
+{"term": "problems", "context": {}}
+{"term": "procedure", "context": {"experimental": 1.0}}
+{"term": "process", "context": {"during": 0.64470952, "iron": 0.76442765}}
+{"term": "processed", "context": {}}
+{"term": "processes", "context": {}}
+{"term": "processing", "context": {"solution": 1.0}}
+{"term": "produce", "context": {"surface": 1.0}}
+{"term": "produced", "context": {}}
+{"term": "produces", "context": {}}
+{"term": "product", "context": {}}
+{"term": "production", "context": {}}
+{"term": "products", "context": {"using": 1.0}}
+{"term": "profile", "context": {"observed": 1.0}}
+{"term": "profiler", "context": {}}
+{"term": "profiles", "context": {}}
+{"term": "program", "context": {"research": 1.0}}
+{"term": "project", "context": {"financial": 0.50151508, "financial support": 0.55627813, "science": 0.44675202, "support": 0.48933619}}
+{"term": "promising", "context": {"energy": 0.74877947, "materials": 0.66281921}}
+{"term": "pronounced", "context": {"more": 1.0}}
+{"term": "properties", "context": {"adhesion": 0.53638538, "film": 0.23337867, "materials": 0.22636987, "morphology": 0.36466404, "optical": 0.39922005, "potential": 0.370544, "prepared": 0.29245256, "range": 0.22749871, "surface": 0.19909364}}
+{"term": "property", "context": {}}
+{"term": "proposed", "context": {}}
+{"term": "protection", "context": {}}
+{"term": "proved", "context": {}}
+{"term": "provide", "context": {"cannot": 0.44825898, "different": 0.28853178, "functionality": 0.50320676, "information": 0.37562196, "range": 0.21589476, "results": 0.22483639, "scale": 0.37562196, "sites": 0.28853178}}
+{"term": "provided", "context": {"gas": 0.70177446, "table": 0.71239919}}
+{"term": "provides", "context": {"due": 1.0}}
+{"term": "pseudo", "context": {}}
+{"term": "publication", "context": {}}
+{"term": "purchased", "context": {"aldrich": 0.53114389, "sigma": 0.54639946, "sigma aldrich": 0.58914228, "used": 0.2687846}}
+{"term": "pure", "context": {"prepared": 0.48952032, "ultra": 0.73665031, "used": 0.37940944, "using": 0.27159649}}
+{"term": "purely", "context": {}}
+{"term": "purification", "context": {}}
+{"term": "purified", "context": {}}
+{"term": "purity", "context": {"used": 0.79432286, "using": 0.60749584}}
+{"term": "purposes", "context": {}}
+{"term": "pyramid", "context": {"square": 1.0}}
+{"term": "pyramidal", "context": {"square": 1.0}}
+{"term": "quality", "context": {}}
+{"term": "quantification", "context": {}}
+{"term": "quantified", "context": {}}
+{"term": "quantity", "context": {}}
+{"term": "quantum", "context": {}}
+{"term": "quartz", "context": {"crystal": 0.37339334, "crystal microbalance": 0.51554621, "microbalance": 0.49013682, "situ": 0.41851178, "thickness": 0.42356027}}
+{"term": "quartz crystal", "context": {"microbalance": 0.6303183, "situ": 0.54597242, "thickness": 0.55191754}}
+{"term": "quartz crystal microbalance", "context": {"situ": 0.70354205, "thickness": 0.71065363}}
+{"term": "radiation", "context": {}}
+{"term": "radii", "context": {"between": 0.50414415, "ionic": 0.86361952}}
+{"term": "radius", "context": {}}
+{"term": "raman", "context": {}}
+{"term": "range", "context": {"adsorption": 0.15810474, "analysis": 0.09799093, "based": 0.09868737, "between": 0.05842466, "compositions": 0.26485051, "data": 0.07272283, "due": 0.08891127, "employed": 0.26485051, "ftir": 0.211272, "ftir spectra": 0.29294739, "higher": 0.12678424, "however": 0.12837731, "long": 0.29294739, "material": 0.13694319, "observed": 0.11520816, "only": 0.12075475, "organic": 0.20135577, "over": 0.22284808, "phase": 0.09460999, "properties": 0.18497511, "provide": 0.18872172, "size": 0.17481616, "spectra": 0.14198508, "step": 0.26485051, "structure": 0.09460999, "systems": 0.17803979, "table": 0.16878667, "there": 0.13000786, "transition": 0.15105166, "using": 0.03819661, "wide": 0.29294739, "within": 0.13167771}}
+{"term": "range between", "context": {}}
+{"term": "ranges", "context": {}}
+{"term": "ranging", "context": {}}
+{"term": "rapidly", "context": {}}
+{"term": "rare", "context": {"earth": 1.0}}
+{"term": "rare earth", "context": {}}
+{"term": "rate", "context": {"flow": 0.60116203, "min": 0.56506823, "voltage": 0.56506823}}
+{"term": "rates", "context": {}}
+{"term": "rather", "context": {"fig": 1.0}}
+{"term": "ratio", "context": {"different": 0.3927482, "material": 0.36979719, "obtained": 0.41044982, "prepared": 0.3777817, "structure": 0.31048397, "volume": 0.54900868}}
+{"term": "ratios", "context": {"synthesised": 0.78276502, "weight": 0.62231738}}
+{"term": "ray", "context": {"analysis": 0.14468895, "crystal": 0.19638062, "diffraction": 0.20320117, "diffraction analysis": 0.37168716, "diffraction experiments": 0.37168716, "diffraction xrd": 0.37168716, "experiments": 0.26749966, "investigated": 0.26749966, "powder": 0.24125173, "prepared": 0.18640162, "single": 0.2743202, "single crystal": 0.30056812, "using": 0.10745268, "xrd": 0.26749966}}
+{"term": "ray diffraction", "context": {"analysis": 0.28064139, "experiments": 0.50807911, "powder": 0.46802932, "prepared": 0.38433752, "using": 0.19540949, "xrd": 0.50807911}}
+{"term": "ray diffraction experiments", "context": {}}
+{"term": "ray diffraction xrd", "context": {}}
+{"term": "reach", "context": {}}
+{"term": "reaches", "context": {"minimum": 1.0}}
+{"term": "reaction", "context": {"temperature": 1.0}}
+{"term": "reactions", "context": {"result": 1.0}}
+{"term": "reagent", "context": {}}
+{"term": "reagents", "context": {}}
+{"term": "real", "context": {"time": 1.0}}
+{"term": "real time", "context": {}}
+{"term": "reality", "context": {}}
+{"term": "reasonable", "context": {"conclude": 1.0}}
+{"term": "reasons", "context": {}}
+{"term": "received", "context": {"used": 1.0}}
+{"term": "recent", "context": {"years": 1.0}}
+{"term": "recent years", "context": {}}
+{"term": "recently", "context": {"line": 0.77845225, "reported": 0.62770383}}
+{"term": "recorded", "context": {"ftir": 0.44216207, "ftir spectra": 0.54892491, "spectra": 0.37765125, "spectrometer": 0.48613948, "value": 0.35245153}}
+{"term": "redox", "context": {}}
+{"term": "reduce", "context": {}}
+{"term": "reduced", "context": {"increased": 1.0}}
+{"term": "reduces", "context": {}}
+{"term": "reducing", "context": {}}
+{"term": "reduction", "context": {"surface": 1.0}}
+{"term": "refer", "context": {}}
+{"term": "reference", "context": {"material": 0.54666978, "standard": 0.68153753, "used": 0.48647585}}
+{"term": "reference material", "context": {"used": 1.0}}
+{"term": "referred", "context": {}}
+{"term": "refined", "context": {"all": 0.60254627, "parameters": 0.79808395}}
+{"term": "reflectance", "context": {"light": 0.75082321, "spectroscopy": 0.58995527, "using": 0.29701394}}
+{"term": "reflected", "context": {}}
+{"term": "reflection", "context": {}}
+{"term": "reflections", "context": {}}
+{"term": "reflects", "context": {}}
+{"term": "regard", "context": {}}
+{"term": "regarded", "context": {}}
+{"term": "regarding", "context": {"peaks": 1.0}}
+{"term": "region", "context": {"average": 0.29282434, "band": 0.27343652, "bands": 0.24707204, "broad": 0.32982133, "due": 0.19359873, "intensity": 0.33599628, "low": 0.1664899, "resolution": 0.38946959, "two": 0.16720754, "vibrations": 0.42074947, "visible": 0.36727616}}
+{"term": "regions", "context": {}}
+{"term": "related", "context": {"compounds": 0.49931308, "phases": 0.68264228, "study": 0.53355971}}
+{"term": "related compounds", "context": {}}
+{"term": "relation", "context": {"non": 1.0}}
+{"term": "relationship", "context": {}}
+{"term": "relative", "context": {"more": 0.4578463, "size": 0.56903858, "total": 0.68306066}}
+{"term": "relatively", "context": {"bands": 0.31505173, "charge": 0.35184826, "high": 0.2137693, "however": 0.30306572, "low": 0.25308449, "materials": 0.24784196, "show": 0.30534732, "shows": 0.34466251, "substrates": 0.49402899, "within": 0.24047412}}
+{"term": "relatively low", "context": {}}
+{"term": "release", "context": {"cycles": 0.86176242, "due": 0.50731206}}
+{"term": "released", "context": {}}
+{"term": "relevant", "context": {"applications": 1.0}}
+{"term": "reliable", "context": {}}
+{"term": "remain", "context": {"largely": 1.0}}
+{"term": "remain largely", "context": {}}
+{"term": "remained", "context": {"all": 1.0}}
+{"term": "remaining", "context": {}}
+{"term": "remains", "context": {"challenge": 1.0}}
+{"term": "remarkable", "context": {}}
+{"term": "removal", "context": {"mass": 1.0}}
+{"term": "remove", "context": {"any": 1.0}}
+{"term": "remove any", "context": {}}
+{"term": "removed", "context": {}}
+{"term": "repeated", "context": {}}
+{"term": "replaced", "context": {}}
+{"term": "replacing", "context": {}}
+{"term": "report", "context": {"first": 0.46297331, "herein": 0.62675981, "synthesis": 0.62675981}}
+{"term": "reported", "context": {"compounds": 0.30733138, "layered": 0.42625136, "low": 0.20783401, "nafeo2": 0.42625136, "previously": 0.4503936, "recently": 0.48442017, "results": 0.24790059}}
+{"term": "reported previously", "context": {}}
+{"term": "reports", "context": {"far": 0.56394894, "there": 0.35885374, "thus": 0.40410476, "thus far": 0.62440767}}
+{"term": "representing", "context": {}}
+{"term": "represents", "context": {}}
+{"term": "republic", "context": {"china": 0.70710678, "people": 0.70710678}}
+{"term": "repulsion", "context": {"electrostatic": 1.0}}
+{"term": "repulsive", "context": {}}
+{"term": "required", "context": {}}
+{"term": "requiring", "context": {}}
+{"term": "research", "context": {"center": 0.36240759, "chemistry": 0.32154255, "council": 0.24768492, "council epsrc": 0.29763804, "education": 0.32154255, "engineering": 0.24768492, "epsrc": 0.256773, "grant": 0.29763804, "institute": 0.32154255, "physical": 0.24768492, "program": 0.36240759}}
+{"term": "research center", "context": {}}
+{"term": "research council", "context": {"engineering": 0.57195779, "epsrc": 0.58798688, "physical": 0.57195779}}
+{"term": "research council epsrc", "context": {"engineering": 0.70710678, "physical": 0.70710678}}
+{"term": "residue", "context": {}}
+{"term": "residues", "context": {"between": 1.0}}
+{"term": "resolution", "context": {"data": 0.53056925, "region": 0.74921241, "using": 0.39645559}}
+{"term": "resonance", "context": {}}
+{"term": "respect", "context": {}}
+{"term": "respective", "context": {}}
+{"term": "respectively", "context": {"metal": 0.29049473, "ring": 0.57448474, "shown": 0.41359658, "transition": 0.40296613, "two": 0.31592608, "value": 0.39029088}}
+{"term": "responsible", "context": {}}
+{"term": "restricted", "context": {}}
+{"term": "result", "context": {"absorption": 0.30823741, "analysis": 0.24802821, "changes": 0.38005415, "complexes": 0.25310399, "due": 0.21368042, "elemental": 0.39835914, "reactions": 0.5120801, "shows": 0.29559207, "spectrum": 0.28463818}}
+{"term": "resulted", "context": {"increasing": 1.0}}
+{"term": "resulting", "context": {"high": 0.40830598, "increase": 0.56828366, "phase": 0.46632025, "small": 0.54118882}}
+{"term": "results", "context": {"achieved": 0.26022028, "afm": 0.16176166, "agreement": 0.17347126, "average": 0.16080237, "both": 0.11645614, "consistent": 0.25097829, "data": 0.06968228, "discussion": 0.30177744, "enhanced": 0.20528471, "formation": 0.14799769, "given": 0.21866313, "good": 0.17710597, "increase": 0.11000322, "increases": 0.21866313, "increasing": 0.12848721, "indicate": 0.21866313, "measurements": 0.16372755, "obtained": 0.15034914, "provide": 0.17004437, "reported": 0.17710597, "show": 0.11924522, "studies": 0.14355459, "table": 0.15279659, "turn": 0.30177744, "two": 0.06317839, "very": 0.11123943, "very good": 0.30177744, "work": 0.20942113}}
+{"term": "results achieved", "context": {}}
+{"term": "results indicate", "context": {}}
+{"term": "results show", "context": {}}
+{"term": "retention", "context": {}}
+{"term": "reveal", "context": {}}
+{"term": "revealed", "context": {"measurements": 0.71881655, "study": 0.6951998}}
+{"term": "reversible", "context": {}}
+{"term": "rietveld", "context": {"using": 1.0}}
+{"term": "right", "context": {}}
+{"term": "ring", "context": {"phenyl": 0.65032379, "respectively": 0.52968523, "stretching": 0.54452963}}
+{"term": "rings", "context": {"due": 0.7082043, "one": 0.70600755}}
+{"term": "rinsed", "context": {}}
+{"term": "risk", "context": {}}
+{"term": "rms", "context": {"mean": 0.32079296, "mean square": 0.42888566, "root": 0.36281981, "root mean": 0.4064544, "root mean square": 0.46050075, "roughness": 0.28293675, "square": 0.35240805}}
+{"term": "rms roughness", "context": {}}
+{"term": "robust", "context": {}}
+{"term": "rock", "context": {}}
+{"term": "role", "context": {"play": 1.0}}
+{"term": "room", "context": {"cooled": 0.62637963, "slowly": 0.62637963, "temperature": 0.46400121}}
+{"term": "room temperature", "context": {"cooled": 0.70710678, "slowly": 0.70710678}}
+{"term": "root", "context": {"mean": 0.32079296, "mean square": 0.42888566, "mean square rms": 0.46050075, "rms": 0.36281981, "roughness": 0.28293675, "square": 0.35240805, "square rms": 0.4064544}}
+{"term": "root mean", "context": {"rms": 0.51156341, "roughness": 0.41102261, "square": 0.49845917, "square rms": 0.56648189}}
+{"term": "root mean square", "context": {"rms": 0.77079404, "roughness": 0.63708441}}
+{"term": "rotation", "context": {}}
+{"term": "roughness", "context": {"effect": 0.19534443, "film": 0.12766601, "increase": 0.15021671, "mean": 0.19534443, "mean square": 0.28299257, "mean square rms": 0.30862801, "parameters": 0.26480394, "rms": 0.22942236, "root": 0.22942236, "root mean": 0.26480394, "root mean square": 0.30862801, "samples": 0.15847514, "square": 0.22097987, "square rms": 0.26480394, "substrate": 0.26480394, "surface": 0.10223161, "taken": 0.24466978, "topography": 0.23410782, "value": 0.17149009}}
+{"term": "roughness parameters", "context": {}}
+{"term": "roughness taken", "context": {"mean": 1.0}}
+{"term": "route", "context": {}}
+{"term": "routine", "context": {}}
+{"term": "row", "context": {}}
+{"term": "rutherford", "context": {"appleton": 0.46615964, "appleton laboratory": 0.49032602, "facility": 0.41914981, "isis": 0.40793267, "laboratory": 0.44741474}}
+{"term": "rutherford appleton", "context": {"facility": 0.56997672, "isis": 0.55613979, "laboratory": 0.60484301}}
+{"term": "rutherford appleton laboratory", "context": {"facility": 0.71514516, "isis": 0.69897597}}
+{"term": "salt", "context": {}}
+{"term": "same", "context": {"bonding": 0.42559893, "complexes": 0.29359763, "shows": 0.33777624, "time": 0.35834646, "trend": 0.46917045, "two": 0.22342599, "whilst": 0.46917045}}
+{"term": "same time", "context": {"whilst": 1.0}}
+{"term": "same trend", "context": {}}
+{"term": "sample", "context": {"air": 0.3287712, "appearance": 0.28598461, "blank": 0.3287712, "determined": 0.20439526, "digestion": 0.28598461, "each": 0.17891114, "gas": 0.17044199, "higher": 0.16299587, "intensity": 0.21816946, "into": 0.15510497, "less": 0.21816946, "material": 0.14701685, "observed": 0.10262685, "obtained": 0.17286301, "peak": 0.11985954, "suitable": 0.28598461, "surface": 0.08447438, "system": 0.15388259, "times": 0.21322859, "using": 0.07681194, "value": 0.15209325, "wet": 0.3287712}}
+{"term": "sample using", "context": {}}
+{"term": "samples", "context": {"after": 0.20337294, "all": 0.17659076, "analysed": 0.33702908, "both": 0.16809226, "concentration": 0.33702908, "even": 0.25962951, "gas": 0.20515664, "independent": 0.27247445, "into": 0.15908613, "low": 0.10483036, "mean": 0.2393617, "only": 0.16196212, "roughness": 0.17659076, "showed": 0.33702908, "solid": 0.15908613, "taken": 0.26575965, "used": 0.11612685, "using": 0.07802588, "value": 0.18421464, "weight": 0.27247445}}
+{"term": "saturated", "context": {}}
+{"term": "saturation", "context": {}}
+{"term": "scale", "context": {"high": 0.31457202, "information": 0.49460913, "large": 0.54914401, "low": 0.31457202, "provide": 0.50585724}}
+{"term": "scan", "context": {}}
+{"term": "scanned", "context": {}}
+{"term": "scanning", "context": {"electron": 0.43052495, "electron microscope": 0.58332239, "microscope": 0.47648943, "sem": 0.46510216, "using": 0.17612796}}
+{"term": "scanning electron", "context": {"microscope": 0.68304534, "sem": 0.66831924, "using": 0.29461577}}
+{"term": "scanning electron microscope", "context": {}}
+{"term": "scans", "context": {}}
+{"term": "scattering", "context": {"coherent": 0.75741244, "neutron": 0.59370785, "using": 0.27173036}}
+{"term": "scherrer", "context": {}}
+{"term": "science", "context": {"council": 0.59007607, "project": 0.56496669, "technology": 0.57673466}}
+{"term": "science council", "context": {}}
+{"term": "scientific", "context": {"used": 1.0}}
+{"term": "scope", "context": {}}
+{"term": "screw", "context": {}}
+{"term": "second", "context": {}}
+{"term": "section", "context": {}}
+{"term": "see", "context": {"between": 0.42713535, "effect": 0.69262101, "supplementary": 0.58123277}}
+{"term": "see supplementary", "context": {}}
+{"term": "seem", "context": {"contain": 1.0}}
+{"term": "seems", "context": {}}
+{"term": "seen", "context": {"film": 1.0}}
+{"term": "selected", "context": {}}
+{"term": "selection", "context": {}}
+{"term": "self", "context": {"assembly": 0.85724004, "method": 0.51491699}}
+{"term": "self assembly", "context": {}}
+{"term": "sem", "context": {"electron": 0.49546212, "fig": 0.30273809, "scanning": 0.54464165, "scanning electron": 0.60517139}}
+{"term": "sensitive", "context": {"highly": 0.77845225, "hydrogen": 0.62770383}}
+{"term": "sensitivity", "context": {}}
+{"term": "separate", "context": {}}
+{"term": "separation", "context": {"phase": 0.72024433, "within": 0.69372048}}
+{"term": "separation within", "context": {"phase": 1.0}}
+{"term": "separations", "context": {}}
+{"term": "series", "context": {}}
+{"term": "set", "context": {"used": 1.0}}
+{"term": "seven", "context": {}}
+{"term": "several", "context": {"magnitude": 0.46043172, "obtained": 0.37841281, "orders": 0.54245063, "there": 0.3319746, "use": 0.40781783, "within": 0.27208671}}
+{"term": "several orders", "context": {"magnitude": 1.0}}
+{"term": "shape", "context": {}}
+{"term": "sharing", "context": {"octahedra": 1.0}}
+{"term": "shift", "context": {"absorption": 1.0}}
+{"term": "shifted", "context": {}}
+{"term": "shifting", "context": {}}
+{"term": "shifts", "context": {}}
+{"term": "short", "context": {}}
+{"term": "shoulder", "context": {"peak": 1.0}}
+{"term": "show", "context": {"adsorbed": 0.20386792, "bands": 0.1866098, "both": 0.17590667, "complexed": 0.40157547, "data": 0.11894937, "devices": 0.40157547, "fig": 0.1671603, "film": 0.14200895, "gas": 0.21431533, "however": 0.17758507, "nano": 0.40157547, "potential": 0.25950974, "relatively": 0.22990781, "results": 0.14520686, "shown": 0.17930297, "spectra": 0.19192177, "spectrum": 0.19915613, "surface": 0.08303723, "two": 0.11102948}}
+{"term": "showed", "context": {"increase": 0.69725271, "samples": 0.7168254}}
+{"term": "showing", "context": {"high": 0.36320485, "higher": 0.46609604, "similar": 0.58940615, "systems": 0.55085127}}
+{"term": "showing higher", "context": {}}
+{"term": "shown", "context": {"afm": 0.19103867, "after": 0.17339351, "confirm": 0.3327921, "decrease": 0.26276309, "different": 0.19330857, "fig": 0.17112361, "figs": 0.38077586, "formation": 0.23128356, "higher": 0.16679558, "images": 0.26936103, "one": 0.12805566, "phases": 0.3047234, "respectively": 0.27413712, "show": 0.17001597, "studies": 0.19808467, "table": 0.20875589, "there": 0.17001597, "topography": 0.25119862}}
+{"term": "shows", "context": {"analysis": 0.25170124, "approximately": 0.37094155, "fig": 0.25245362, "high": 0.21754466, "increasing": 0.28247263, "relatively": 0.33296112, "result": 0.33753136, "same": 0.37094155, "small": 0.27260338, "spectra": 0.24624312, "well": 0.33296112}}
+{"term": "side", "context": {"without": 1.0}}
+{"term": "sigma", "context": {"aldrich": 0.72806851, "purchased": 0.68550437}}
+{"term": "sigma aldrich", "context": {"purchased": 1.0}}
+{"term": "signal", "context": {}}
+{"term": "signals", "context": {}}
+{"term": "significant", "context": {"amount": 0.4305085, "any": 0.55463668, "between": 0.23680324, "complex": 0.34571877, "film": 0.28584287, "there": 0.33381531, "water": 0.37189318}}
+{"term": "significant amount", "context": {}}
+{"term": "significantly", "context": {}}
+{"term": "silica", "context": {}}
+{"term": "silicon", "context": {"wafer": 1.0}}
+{"term": "silicon wafer", "context": {}}
+{"term": "similar", "context": {"found": 0.25258524, "observed": 0.30716016, "showing": 0.48287608, "spectra": 0.30537201, "spectrum": 0.35273733, "trend": 0.5098823, "type": 0.36197842}}
+{"term": "similar trend", "context": {}}
+{"term": "similarly", "context": {}}
+{"term": "simple", "context": {}}
+{"term": "simultaneously", "context": {}}
+{"term": "since", "context": {"more": 1.0}}
+{"term": "single", "context": {"crystal": 0.5515258, "diffraction": 0.43591486, "ray": 0.49323735, "studies": 0.51236164}}
+{"term": "single crystal", "context": {"diffraction": 0.52756658, "ray": 0.59016405, "studies": 0.6110482}}
+{"term": "sio2", "context": {}}
+{"term": "site", "context": {"space": 1.0}}
+{"term": "sites", "context": {"binding": 0.31560243, "coordination": 0.19844087, "crystallographically": 0.35813104, "distinct": 0.31560243, "geometry": 0.27307381, "iron": 0.24819616, "materials": 0.13494395, "metal": 0.12389216, "migration": 0.35813104, "molecules": 0.16575021, "possible": 0.31560243, "provide": 0.22331852, "two": 0.1139544, "vacant": 0.35813104, "within": 0.13028177}}
+{"term": "sites within", "context": {}}
+{"term": "situ", "context": {"crystal": 0.26325038, "crystal microbalance": 0.37965609, "demonstrated": 0.40898214, "diffraction": 0.22073757, "microbalance": 0.35884892, "quartz": 0.34270964, "quartz crystal": 0.37965609, "quartz crystal microbalance": 0.40898214, "using": 0.11376053}}
+{"term": "six", "context": {"atoms": 0.42321889, "coordinated": 0.41816747, "oxygen": 0.53872885, "oxygen atoms": 0.59648383}}
+{"term": "six oxygen", "context": {"atoms": 1.0}}
+{"term": "six oxygen atoms", "context": {}}
+{"term": "size", "context": {"average": 0.2660718, "decrease": 0.31139882, "fig": 0.14159531, "over": 0.26281086, "particle": 0.38230964, "per": 0.43089761, "pore": 0.24590597, "range": 0.17683994, "relative": 0.3538875, "step": 0.3538875, "time": 0.26281086}}
+{"term": "sized", "context": {}}
+{"term": "sizes", "context": {"larger": 1.0}}
+{"term": "slightly", "context": {"film": 0.40872174, "found": 0.37540744, "less": 0.61552162, "lower": 0.55959711}}
+{"term": "slightly lower", "context": {"lower": 1.0}}
+{"term": "slowly", "context": {"room": 0.61005448, "room temperature": 0.6703983, "temperature": 0.42237384}}
+{"term": "small", "context": {"amount": 0.26841734, "appeared": 0.42143903, "capacity": 0.31615699, "effect": 0.23272294, "even": 0.28536396, "formation": 0.2266441, "high": 0.11849587, "increase": 0.17851599, "low": 0.11849587, "molecules": 0.21410713, "observed": 0.17400308, "phase": 0.15142833, "presence": 0.23933102, "resulting": 0.30721196, "shows": 0.22101598, "surface": 0.09008376, "value": 0.20406935, "very": 0.23272294}}
+{"term": "small amount", "context": {}}
+{"term": "small increase", "context": {}}
+{"term": "smaller", "context": {}}
+{"term": "smooth", "context": {}}
+{"term": "so2", "context": {"both": 1.0}}
+{"term": "sodium", "context": {"acetate": 0.55713411, "metal": 0.27826751, "phase": 0.30168345, "preparation": 0.55713411, "solvent": 0.45908326}}
+{"term": "sodium acetate", "context": {}}
+{"term": "soft", "context": {"film": 0.65872323, "material": 0.75238535}}
+{"term": "software", "context": {"analysis": 0.26180516, "carried": 0.33582276, "carried out": 0.39384572, "data": 0.26592188, "out": 0.33902447, "performed": 0.32970903, "performed using": 0.50463598, "used": 0.27021384, "using": 0.20379796}}
+{"term": "solid", "context": {"amounts": 0.3544295, "analysis": 0.10818096, "between": 0.09551887, "carried": 0.19534929, "carried out": 0.23936546, "compared": 0.20556463, "fig": 0.09172463, "high": 0.10229333, "higher": 0.17098713, "metal": 0.11539586, "most": 0.19777811, "only": 0.16433064, "out": 0.19777811, "prepared": 0.18849383, "samples": 0.17274586, "solution": 0.13546709, "spectrophotometer": 0.32341085, "stability": 0.3544295, "state": 0.29527939, "surface": 0.07367304, "using": 0.04216866, "vis spectrophotometer": 0.3544295, "within": 0.12336274}}
+{"term": "solid samples", "context": {}}
+{"term": "solid solution", "context": {}}
+{"term": "solid state", "context": {"analysis": 0.26216028, "compared": 0.37961721, "metal": 0.27086235, "prepared": 0.35902769, "spectrophotometer": 0.52175455, "vis spectrophotometer": 0.55916694}}
+{"term": "solids", "context": {"gas": 1.0}}
+{"term": "solubility", "context": {}}
+{"term": "solution", "context": {"1mg": 0.29119377, "acid": 0.22707931, "added": 0.22707931, "addition": 0.17763142, "after": 0.11636433, "amount": 0.19726778, "aqueous": 0.2377195, "band": 0.1393021, "between": 0.07689346, "both": 0.11080207, "complexes": 0.1069528, "ethanol": 0.19726778, "expected": 0.17763142, "films": 0.1598095, "final": 0.25074205, "forms": 0.20341656, "gradually": 0.29119377, "however": 0.11214373, "icp": 0.18662758, "into": 0.10334178, "model": 0.12584885, "negative": 0.1698386, "obtained": 0.14379351, "processing": 0.29119377, "solid": 0.10334178, "spectrum": 0.12938687, "stock": 0.25074205, "surface": 0.03656551, "there": 0.11351696, "used": 0.06775617, "using": 0.03619497, "water": 0.1371797}}
+{"term": "solution processing", "context": {}}
+{"term": "solutions", "context": {"aqueous": 0.72619008, "made": 0.63244021, "using": 0.26956882}}
+{"term": "solvent", "context": {"described": 0.50017257, "during": 0.33116539, "evaporation": 0.3910809, "free": 0.46670734, "molecules": 0.29859244, "sodium": 0.42454614}}
+{"term": "solvent free", "context": {}}
+{"term": "solvents", "context": {}}
+{"term": "some", "context": {"addition": 0.23338627, "appearance": 0.34651205, "appears": 0.31885086, "broad": 0.26610317, "clear": 0.34651205, "complexes": 0.17842582, "content": 0.24390257, "element": 0.31885086, "higher": 0.18292553, "however": 0.21215508, "including": 0.29922494, "observed": 0.17152895, "other": 0.18292553, "presence": 0.23021264, "upon": 0.23671478}}
+{"term": "somewhat", "context": {}}
+{"term": "sorption", "context": {"isotherm": 0.79163837, "nitrogen": 0.61098992}}
+{"term": "sorption isotherm", "context": {}}
+{"term": "source", "context": {}}
+{"term": "sources", "context": {}}
+{"term": "space", "context": {"group": 0.51467025, "site": 0.74807865, "structure": 0.41891869}}
+{"term": "space group", "context": {"structure": 1.0}}
+{"term": "spacing", "context": {}}
+{"term": "speciation", "context": {}}
+{"term": "species", "context": {"available": 0.41027143, "between": 0.22567175, "determine": 0.46653005, "during": 0.34530222, "material": 0.32708071, "molar": 0.46653005, "most": 0.34530222}}
+{"term": "specific", "context": {}}
+{"term": "spectra", "context": {"absorption": 0.19794089, "adsorbed": 0.18206953, "bands": 0.16525609, "comparing": 0.32538202, "comparison": 0.22678011, "complex": 0.1671529, "complexes": 0.15013739, "electronic": 0.32538202, "fig": 0.0811354, "frequencies": 0.29654281, "ftir": 0.24154871, "materials": 0.11595513, "observed": 0.1429468, "range": 0.14573642, "recorded": 0.29654281, "show": 0.18697674, "shows": 0.18697674, "similar": 0.23137049, "state": 0.19224776, "surface": 0.06435215, "two": 0.09162316, "upon": 0.21090874, "weak": 0.24724185, "within": 0.11055054}}
+{"term": "spectral", "context": {}}
+{"term": "spectrometer", "context": {"ftir": 0.58689843, "mass": 0.48017236, "recorded": 0.59578395, "using": 0.26462467}}
+{"term": "spectrophotometer", "context": {"solid": 0.46148842, "solid state": 0.61727679, "vis": 0.63717957}}
+{"term": "spectroscopic", "context": {"analyses": 1.0}}
+{"term": "spectroscopy", "context": {"analysis": 0.20597814, "characterized": 0.45517755, "electron": 0.29902811, "electron microscopy": 0.40591789, "ftir": 0.3221548, "microscopy": 0.36614786, "reflectance": 0.37710283, "vis": 0.34080015}}
+{"term": "spectrum", "context": {"band": 0.22384163, "complex": 0.20159103, "complexes": 0.18469696, "experimental": 0.33005752, "fig": 0.16513653, "infrared": 0.35869092, "ligands": 0.2702225, "negative": 0.2607927, "obtained": 0.22927651, "result": 0.2450346, "show": 0.19264, "similar": 0.26535032, "solution": 0.15656619, "transitions": 0.35869092, "visible": 0.30974181}}
+{"term": "spectrum fig", "context": {}}
+{"term": "spectrum obtained", "context": {}}
+{"term": "spin", "context": {"high": 0.70710678, "low": 0.70710678}}
+{"term": "split", "context": {"peak": 1.0}}
+{"term": "spring", "context": {}}
+{"term": "square", "context": {"mean": 0.29125678, "pyramid": 0.47307258, "pyramidal": 0.47307258, "rms": 0.33069411, "root": 0.33069411, "root mean": 0.37164011, "roughness": 0.25573312, "structure": 0.21293466}}
+{"term": "square pyramid", "context": {}}
+{"term": "square pyramidal", "context": {}}
+{"term": "square rms", "context": {"mean": 0.46766025, "root": 0.5215922, "root mean": 0.57758731, "roughness": 0.41908038}}
+{"term": "stability", "context": {"formation": 0.75208746, "solid": 0.65906332}}
+{"term": "stable", "context": {"all": 0.69724033, "system": 0.71683744}}
+{"term": "stacking", "context": {}}
+{"term": "stainless", "context": {"steel": 1.0}}
+{"term": "stainless steel", "context": {}}
+{"term": "standard", "context": {"data": 0.2604237, "internal": 0.55579865, "national": 0.51811388, "reference": 0.50378679, "used": 0.26437928, "using": 0.17643082}}
+{"term": "standard reference", "context": {}}
+{"term": "standards", "context": {}}
+{"term": "starting", "context": {"materials": 1.0}}
+{"term": "starting materials", "context": {}}
+{"term": "starts", "context": {}}
+{"term": "state", "context": {"adsorbed": 0.29654461, "analysis": 0.18742747, "compared": 0.30279749, "liquid": 0.47915708, "metal": 0.19597493, "performance": 0.39611282, "prepared": 0.28257379, "solid": 0.34981624, "spectra": 0.24496706, "transition": 0.29357283, "using": 0.10922297}}
+{"term": "stated", "context": {}}
+{"term": "states", "context": {"department": 0.67878807, "united": 0.73433423}}
+{"term": "states department", "context": {"united": 1.0}}
+{"term": "statistical", "context": {"analysis": 1.0}}
+{"term": "steel", "context": {"corrosion": 0.67373657, "stainless": 0.73897161}}
+{"term": "step", "context": {"range": 0.47195628, "size": 0.62340086, "time": 0.62340086}}
+{"term": "step size", "context": {"time": 1.0}}
+{"term": "steps", "context": {}}
+{"term": "stfc", "context": {}}
+{"term": "still", "context": {"entirely": 0.64895971, "systems": 0.48961062, "understanding": 0.58235104}}
+{"term": "stirred", "context": {}}
+{"term": "stock", "context": {"added": 0.81577427, "solution": 0.57837042}}
+{"term": "stock solution", "context": {"added": 1.0}}
+{"term": "stoichiometry", "context": {}}
+{"term": "storage", "context": {"energy": 0.68822522, "system": 0.72549711}}
+{"term": "strategy", "context": {}}
+{"term": "stream", "context": {}}
+{"term": "stretching", "context": {"band": 0.3259581, "bands": 0.29911929, "carbonyl": 0.5303568, "groups": 0.31510865, "ring": 0.44407878, "vibrations": 0.47592143}}
+{"term": "stretching band", "context": {}}
+{"term": "stretching vibrations", "context": {}}
+{"term": "strong", "context": {"addition": 0.26072807, "around": 0.31514924, "band": 0.27203504, "band around": 0.43320167, "bands": 0.21722679, "bonding": 0.31514924, "broad": 0.2959048, "hydrogen": 0.28067443, "interaction": 0.30177594, "metal": 0.15317211, "molecules": 0.20321287, "presence": 0.28705673, "two": 0.14129164}}
+{"term": "strong band", "context": {"around": 1.0}}
+{"term": "strong band around", "context": {}}
+{"term": "stronger", "context": {}}
+{"term": "strongly", "context": {}}
+{"term": "structural", "context": {"analysis": 0.35334347, "change": 0.51812911, "changes": 0.60393855, "studies": 0.49188295}}
+{"term": "structural analysis", "context": {}}
+{"term": "structural change", "context": {}}
+{"term": "structural changes", "context": {}}
+{"term": "structure", "context": {"analysis": 0.06190223, "between": 0.05239461, "bonding": 0.19416927, "crystal": 0.1708782, "cubic": 0.19416927, "diffraction": 0.09729772, "extended": 0.28661995, "forms": 0.20022147, "group": 0.15831607, "groups": 0.12917831, "layer": 0.16040513, "layered": 0.20698727, "model": 0.12387213, "molecular": 0.16040513, "more": 0.09221096, "nafeo2": 0.20698727, "observed": 0.07617456, "occurs": 0.28661995, "partial": 0.22351254, "pore": 0.135025, "porous": 0.15435292, "presumably": 0.28661995, "range": 0.07842751, "ratio": 0.1836962, "space": 0.23027833, "space group": 0.28661995, "square": 0.16717092, "structures": 0.24680361, "surface": 0.03599117, "type": 0.13300926, "within": 0.09659289}}
+{"term": "structure occurs", "context": {}}
+{"term": "structures", "context": {"ionic": 0.8328738, "structure": 0.55346295}}
+{"term": "studied", "context": {"based": 0.44588892, "complexes": 0.4872254, "diffraction": 0.47032145, "through": 0.58531377}}
+{"term": "studies", "context": {"complexes": 0.19416454, "confirmed": 0.31923372, "crystal": 0.22587496, "elemental": 0.31923372, "fig": 0.12564167, "further": 0.27027509, "metal": 0.14749688, "metal complexes": 0.41715099, "other": 0.19882331, "results": 0.16912218, "shown": 0.20210913, "single": 0.31091442, "single crystal": 0.33955339, "structural": 0.31923372}}
+{"term": "study", "context": {"diffraction": 0.23864461, "effect": 0.30865401, "investigate": 0.36158467, "one": 0.2080121, "peak": 0.2309996, "phase": 0.21624044, "related": 0.42833586, "revealed": 0.46334056, "system": 0.27858392, "two": 0.21461148, "used": 0.22765112}}
+{"term": "sub", "context": {}}
+{"term": "subsequent", "context": {}}
+{"term": "subsequently", "context": {}}
+{"term": "substitution", "context": {"effectively": 0.75815429, "partial": 0.65207521}}
+{"term": "substrate", "context": {"film": 0.51214019, "metal": 0.47485076, "roughness": 0.59527592, "surface": 0.39733582}}
+{"term": "substrate surface", "context": {}}
+{"term": "substrates", "context": {"film": 0.47155165, "films": 0.62958896, "relatively": 0.61745994}}
+{"term": "successfully", "context": {"used": 1.0}}
+{"term": "successfully used", "context": {}}
+{"term": "sufficient", "context": {}}
+{"term": "sufficiently", "context": {}}
+{"term": "sugar", "context": {}}
+{"term": "suggest", "context": {}}
+{"term": "suggested", "context": {"observed": 1.0}}
+{"term": "suggesting", "context": {"increase": 0.74326001, "observed": 0.66900265}}
+{"term": "suggestive", "context": {}}
+{"term": "suggests", "context": {"further": 1.0}}
+{"term": "suitable", "context": {"low": 0.64038544, "sample": 0.7680537}}
+{"term": "sum", "context": {}}
+{"term": "summarized", "context": {"table": 1.0}}
+{"term": "summary", "context": {}}
+{"term": "supplementary", "context": {"article": 0.25862014, "associated": 0.29532379, "available": 0.29532379, "contains": 0.46005097, "data": 0.23337965, "data associated": 0.35763209, "found": 0.20282669, "information": 0.30495307, "material": 0.27599797, "materials": 0.16266231, "see": 0.35763209}}
+{"term": "supplementary data", "context": {"article": 0.58446618, "associated": 0.6456395, "found": 0.49147626}}
+{"term": "supplementary data associated", "context": {"article": 0.76019657, "found": 0.64969314}}
+{"term": "supplementary information", "context": {"available": 1.0}}
+{"term": "supplementary material", "context": {}}
+{"term": "supplementary materials", "context": {}}
+{"term": "supplied", "context": {}}
+{"term": "support", "context": {"derived": 0.53176925, "financial": 0.61751133, "project": 0.57956986}}
+{"term": "supported", "context": {"work": 1.0}}
+{"term": "supporting", "context": {}}
+{"term": "supports", "context": {}}
+{"term": "surface", "context": {"adsorbed": 0.06869096, "adsorption": 0.07190647, "after": 0.05528315, "allows": 0.09249868, "area": 0.11989328, "areas": 0.16259825, "arithmetic": 0.16259825, "arithmetic average": 0.19490331, "average": 0.10421153, "bet": 0.16259825, "calculated": 0.15219834, "changes": 0.11989328, "charge": 0.07536037, "coordination": 0.07360143, "coverage": 0.19490331, "determined": 0.10099603, "deviations": 0.16259825, "distribution": 0.16259825, "dried": 0.143701, "due": 0.02536868, "during": 0.06716275, "energy": 0.05084109, "expected": 0.10421153, "features": 0.19490331, "film": 0.0292015, "films": 0.08997881, "followed": 0.143701, "force": 0.11139593, "form": 0.12310878, "formed": 0.13029319, "further": 0.09798812, "height": 0.143701, "height deviations": 0.16259825, "high": 0.00899131, "hydroxyl": 0.11989328, "images": 0.11989328, "increased": 0.08314615, "information": 0.08758821, "inner": 0.19490331, "interestingly": 0.19490331, "low": 0.02788856, "materials": 0.02536868, "mean": 0.07909087, "measurement": 0.143701, "metallic": 0.19490331, "molecules": 0.04876936, "morphology": 0.10099603, "most": 0.06716275, "onto": 0.16259825, "over": 0.08314615, "peak": 0.03716922, "phase": 0.0292015, "pore": 0.07190647, "predominantly": 0.19490331, "preparation": 0.16259825, "produce": 0.19490331, "properties": 0.10887606, "reduction": 0.19490331, "roughness": 0.07536037, "sample": 0.0637805, "show": 0.05300922, "small": 0.05528315, "solid": 0.04488324, "solution": 0.0292015, "spectra": 0.04216754, "structure": 0.0292015, "substrate": 0.13029319, "table": 0.07909087, "topography": 0.12656269, "value": 0.06150656, "values": 0.08314615, "within": 0.02182726, "without": 0.10421153}}
+{"term": "surface area", "context": {"high": 0.50421925, "low": 0.50421925, "pore": 0.70108908}}
+{"term": "surface coverage", "context": {}}
+{"term": "surface energy", "context": {}}
+{"term": "surface roughness", "context": {}}
+{"term": "surface topography", "context": {}}
+{"term": "surfaces", "context": {"film": 0.48158833, "other": 0.54773916, "two": 0.42113242, "used": 0.44265152, "using": 0.30783374}}
+{"term": "surprising", "context": {}}
+{"term": "surprisingly", "context": {}}
+{"term": "susceptibilities", "context": {"temperature": 1.0}}
+{"term": "susceptibility", "context": {"magnetic": 0.77261606, "measurements": 0.63487355}}
+{"term": "susceptibility measurements", "context": {"magnetic": 1.0}}
+{"term": "switzerland", "context": {}}
+{"term": "synthesis", "context": {"report": 1.0}}
+{"term": "synthesised", "context": {"ratios": 1.0}}
+{"term": "synthetic", "context": {}}
+{"term": "system", "context": {"analysis": 0.1360259, "energy": 0.1980754, "high": 0.1302092, "ionic": 0.32691983, "low": 0.1302092, "milli": 0.4316956, "one": 0.15577978, "performed": 0.21756206, "phase": 0.1629833, "sample": 0.18841379, "stable": 0.37930772, "storage": 0.37930772, "study": 0.24388699, "under": 0.24710363, "using": 0.12319678, "vacuum": 0.24080167}}
+{"term": "systematic", "context": {}}
+{"term": "systems", "context": {"materials": 0.23581149, "molecular": 0.31821566, "range": 0.20458078, "showing": 0.3827864, "still": 0.40569323, "use": 0.31821566, "wide": 0.36501848, "wide range": 0.4379786, "within": 0.25266791}}
+{"term": "table", "context": {"analysis": 0.17264014, "based": 0.20603501, "fig": 0.15535168, "film": 0.20130602, "given": 0.37563235, "parameters": 0.37563235, "provided": 0.43134042, "range": 0.19576108, "results": 0.20482642, "shown": 0.24236095, "summarized": 0.48704849, "surface": 0.1363873}}
+{"term": "tables", "context": {}}
+{"term": "take", "context": {}}
+{"term": "taken", "context": {"effect": 0.4585449, "mean": 0.4585449, "roughness": 0.4074291, "samples": 0.39714941, "therefore": 0.50571437}}
+{"term": "takes", "context": {"advantage": 0.70710678, "place": 0.70710678}}
+{"term": "takes place", "context": {}}
+{"term": "taking", "context": {"account": 0.54819705, "into": 0.35639775, "into account": 0.64757765, "model": 0.39128483}}
+{"term": "taking into", "context": {"account": 1.0}}
+{"term": "taking into account", "context": {}}
+{"term": "tapping", "context": {"afm": 0.47321206, "force": 0.5718886, "mode": 0.6700849}}
+{"term": "tapping mode", "context": {"afm": 0.64470952, "force": 0.76442765}}
+{"term": "target", "context": {}}
+{"term": "technical", "context": {}}
+{"term": "technique", "context": {"used": 1.0}}
+{"term": "techniques", "context": {"analytical": 0.81209688, "different": 0.58352263}}
+{"term": "technology", "context": {"institute": 0.53043863, "national": 0.49717403, "science": 0.47357241, "university": 0.49717403}}
+{"term": "temperature", "context": {"60min": 0.28202074, "after": 0.11994683, "both": 0.1147904, "both compounds": 0.28202074, "cell": 0.28202074, "compositions": 0.22258406, "compounds": 0.13035446, "controlled": 0.23244795, "cooled": 0.22258406, "first": 0.17674389, "formation": 0.14325287, "formed": 0.20702, "heating": 0.24452037, "high": 0.10371069, "higher": 0.1147904, "increasing": 0.125647, "performed": 0.12873936, "phase": 0.08967072, "pressure": 0.21172745, "previously": 0.18508369, "reaction": 0.28202074, "room": 0.23814812, "slowly": 0.22258406, "susceptibilities": 0.28202074, "using": 0.0236903}}
+{"term": "temperatures", "context": {"high": 1.0}}
+{"term": "ten", "context": {}}
+{"term": "tend", "context": {}}
+{"term": "tendency", "context": {}}
+{"term": "terms", "context": {}}
+{"term": "test", "context": {"after": 0.40623194, "approximately": 0.50867578, "cycle": 0.63092302, "performed": 0.42209088}}
+{"term": "tested", "context": {"metal": 1.0}}
+{"term": "testing", "context": {}}
+{"term": "tests", "context": {"between": 0.45096563, "both": 0.58302106, "values": 0.67580799}}
+{"term": "thank", "context": {"authors": 1.0}}
+{"term": "thanks", "context": {}}
+{"term": "theoretical", "context": {}}
+{"term": "theory", "context": {}}
+{"term": "there", "context": {"available": 0.25609043, "between": 0.15547222, "case": 0.32341164, "data": 0.11970553, "four": 0.30227522, "however": 0.20850409, "increase": 0.19890724, "increasing": 0.19176848, "little": 0.30227522, "other": 0.17702491, "present": 0.30227522, "range": 0.13784269, "reports": 0.30227522, "several": 0.27248511, "shown": 0.1804428, "significant": 0.26115944, "solution": 0.1429117, "thus": 0.21855933, "two": 0.1117353}}
+{"term": "thereby", "context": {}}
+{"term": "therefore", "context": {"considered": 0.31950115, "evaluation": 0.38465623, "expected": 0.29557548, "films": 0.27386058, "full": 0.43394414, "interaction": 0.30653674, "low": 0.15029776, "taken": 0.34155547, "very": 0.20796092, "weak": 0.30653674, "within": 0.16988159}}
+{"term": "thermal", "context": {"analysis": 0.43868927, "measurements": 0.63845433, "well": 0.63239844}}
+{"term": "thermally", "context": {}}
+{"term": "thermo", "context": {}}
+{"term": "thick", "context": {}}
+{"term": "thickness", "context": {"approximately": 0.341452, "crystal": 0.28309078, "crystal microbalance": 0.40633423, "film": 0.24925723, "layer": 0.29115881, "quartz": 0.36721752, "quartz crystal": 0.40633423, "quartz crystal microbalance": 0.4373829}}
+{"term": "thin", "context": {"film": 0.40498826, "films": 0.54449482, "layer": 0.46352641, "optical": 0.56978344}}
+{"term": "thin film", "context": {}}
+{"term": "thin films", "context": {}}
+{"term": "third", "context": {"two": 1.0}}
+{"term": "though", "context": {"even": 1.0}}
+{"term": "thought", "context": {}}
+{"term": "three", "context": {"bands": 0.24295641, "coordination": 0.26924662, "each": 0.25151281, "estimated": 0.46946724, "ligands": 0.31977158, "main": 0.3628219, "mainly": 0.34565584, "molecules": 0.22825885, "one": 0.18862813, "times": 0.32547259, "two": 0.19450866}}
+{"term": "three times", "context": {}}
+{"term": "through", "context": {"allows": 0.29213752, "based": 0.17899899, "coordination": 0.23831874, "filter": 0.3650488, "multiple": 0.4110507, "passes": 0.4110507, "possible": 0.3650488, "studied": 0.3190469, "type": 0.23357625, "well": 0.25499766}}
+{"term": "through multiple", "context": {}}
+{"term": "throughout", "context": {}}
+{"term": "thus", "context": {"able": 0.42517455, "between": 0.13715558, "effect": 0.24965189, "far": 0.37621374, "imply": 0.42517455, "increased": 0.25579798, "layer": 0.24133222, "peak": 0.1861164, "reports": 0.32725293, "there": 0.21012313, "transition": 0.2315739, "very": 0.22933131}}
+{"term": "thus far", "context": {"reports": 1.0}}
+{"term": "thus imply", "context": {}}
+{"term": "time", "context": {"between": 0.15412764, "data": 0.16949418, "found": 0.17185861, "real": 0.45779514, "same": 0.31287687, "size": 0.27921606, "step": 0.3759779, "step size": 0.45779514, "used": 0.17266374, "using": 0.10219181, "whilst": 0.3759779}}
+{"term": "times", "context": {"higher": 0.40160473, "lower": 0.44834373, "more": 0.41417448, "sample": 0.38727301, "three": 0.47433159, "two": 0.30197716}}
+{"term": "times lower", "context": {}}
+{"term": "times more", "context": {}}
+{"term": "tip", "context": {}}
+{"term": "together", "context": {}}
+{"term": "tool", "context": {}}
+{"term": "top", "context": {}}
+{"term": "topography", "context": {"afm": 0.48433686, "fig": 0.31359122, "film": 0.38401639, "roughness": 0.45606088, "shown": 0.44693323, "surface": 0.33446812}}
+{"term": "total", "context": {"determined": 0.5016372, "observed": 0.34085575, "pressure": 0.53188431, "relative": 0.59099624}}
+{"term": "toxic", "context": {"more": 1.0}}
+{"term": "trace", "context": {"between": 1.0}}
+{"term": "transfer", "context": {"bands": 0.3701755, "between": 0.26005031, "charge": 0.40705787, "energy": 0.35592719, "low": 0.26865677, "low energy": 0.65634381}}
+{"term": "transfer bands", "context": {"charge": 1.0}}
+{"term": "transferred", "context": {"after": 0.3212186, "argon": 0.40681167, "furnace": 0.56546372, "immediately": 0.56546372, "into": 0.30302548}}
+{"term": "transferred into", "context": {}}
+{"term": "transition", "context": {"appear": 0.38279331, "assigned": 0.3524257, "bands": 0.21418114, "coordination": 0.23977671, "iron": 0.30051193, "ligands": 0.2889667, "metal": 0.20069046, "metals": 0.37124808, "one": 0.16128832, "range": 0.16325938, "respectively": 0.2889667, "state": 0.2426033, "thus": 0.24554076, "two": 0.13664587}}
+{"term": "transition metal", "context": {"ligands": 1.0}}
+{"term": "transition metals", "context": {}}
+{"term": "transitions", "context": {"due": 0.63853287, "spectrum": 0.76959456}}
+{"term": "transmission", "context": {"light": 1.0}}
+{"term": "transparent", "context": {}}
+{"term": "transport", "context": {}}
+{"term": "treatment", "context": {}}
+{"term": "trend", "context": {"observed": 0.43954855, "same": 0.63913232, "similar": 0.63111564}}
+{"term": "true", "context": {}}
+{"term": "tube", "context": {}}
+{"term": "turn", "context": {"results": 1.0}}
+{"term": "turned", "context": {"off": 1.0}}
+{"term": "turned off", "context": {}}
+{"term": "two", "context": {"bands": 0.08772093, "base": 0.18761569, "between": 0.0639111, "common": 0.24707176, "complex": 0.0891642, "complexes": 0.07621727, "defined": 0.24707176, "dentate": 0.24707176, "different": 0.12245758, "distinct": 0.20955916, "each": 0.14332935, "four": 0.17204655, "groups": 0.09873955, "independent": 0.15997019, "into": 0.11038122, "ions": 0.15010308, "ligands": 0.14176056, "located": 0.24707176, "made": 0.17204655, "mainly": 0.15997019, "more": 0.1014237, "new": 0.20955916, "observed": 0.04880255, "one": 0.08701348, "only": 0.07507787, "other": 0.07978686, "peaks": 0.11038122, "phase": 0.05465899, "region": 0.11729947, "respectively": 0.16370403, "results": 0.05702956, "same": 0.14176056, "show": 0.08230449, "sites": 0.10051412, "spectra": 0.06971515, "strong": 0.10424796, "study": 0.13453394, "surfaces": 0.15997019, "there": 0.08230449, "third": 0.24707176, "three": 0.13683724, "times": 0.14577123, "transition": 0.09873955, "type": 0.10234884, "types": 0.24707176, "work": 0.14176056}}
+{"term": "two different", "context": {}}
+{"term": "two distinct", "context": {}}
+{"term": "two surfaces", "context": {}}
+{"term": "type", "context": {"complexes": 0.21273067, "earth": 0.35153087, "fig": 0.13668484, "indicating": 0.46019823, "materials": 0.17505903, "metal": 0.21527317, "observed": 0.20480605, "oxide": 0.40586455, "similar": 0.30225617, "structure": 0.18150542, "through": 0.27588115, "two": 0.14824321, "without": 0.30766431}}
+{"term": "types", "context": {"two": 1.0}}
+{"term": "typical", "context": {}}
+{"term": "typically", "context": {}}
+{"term": "ultra", "context": {"pure": 0.84904492, "used": 0.52832067}}
+{"term": "ultra pure", "context": {"used": 1.0}}
+{"term": "ultrasonically", "context": {}}
+{"term": "ultraviolet", "context": {"visible": 1.0}}
+{"term": "ultraviolet visible", "context": {}}
+{"term": "under", "context": {"carried": 0.24354166, "carried out": 0.28562044, "characterization": 0.39561987, "conditions": 0.41665926, "heated": 0.44631261, "high": 0.15458161, "out": 0.24586358, "pressure": 0.32163729, "system": 0.23910793, "vacuum": 0.29124892}}
+{"term": "under conditions", "context": {}}
+{"term": "underlying", "context": {}}
+{"term": "understand", "context": {}}
+{"term": "understanding", "context": {"detailed": 0.59665292, "formation": 0.3828735, "important": 0.49223958, "still": 0.50508749}}
+{"term": "unexpected", "context": {"given": 1.0}}
+{"term": "unexpected given", "context": {}}
+{"term": "unfortunately", "context": {}}
+{"term": "uniform", "context": {}}
+{"term": "unique", "context": {}}
+{"term": "unit", "context": {"using": 1.0}}
+{"term": "united", "context": {"department": 0.5021324, "states": 0.58095765, "states department": 0.64058665}}
+{"term": "united states", "context": {"department": 1.0}}
+{"term": "united states department", "context": {}}
+{"term": "units", "context": {}}
+{"term": "university", "context": {"department": 0.51949531, "nottingham": 0.66273708, "technology": 0.53935534}}
+{"term": "unpaired", "context": {"low": 0.57798244, "presence": 0.8160492}}
+{"term": "unreacted", "context": {}}
+{"term": "until", "context": {}}
+{"term": "unusual", "context": {}}
+{"term": "upon", "context": {"addition": 0.27970493, "complexation": 0.44873194, "depending": 0.39890553, "differ": 0.36975894, "differ depending": 0.44873194, "fig": 0.1520557, "increasing": 0.24095954, "observed": 0.18537931, "some": 0.24942629, "spectra": 0.21315663}}
+{"term": "upon addition", "context": {}}
+{"term": "usa", "context": {}}
+{"term": "use", "context": {"agent": 0.39640784, "carbon": 0.39640784, "derived": 0.33217291, "high": 0.16535907, "makes": 0.36798343, "practical": 0.44499969, "several": 0.31939158, "systems": 0.28016071, "within": 0.18466633}}
+{"term": "used", "context": {"all": 0.07937056, "analysis": 0.03656514, "case": 0.16446249, "comparison": 0.1198741, "compounds": 0.10539722, "determine": 0.15138449, "disk": 0.21440528, "each": 0.08560771, "further": 0.1198741, "gas": 0.11623536, "germany": 0.21440528, "grade": 0.21440528, "instrument": 0.21440528, "investigate": 0.12931336, "material": 0.09898381, "model": 0.08560771, "molar": 0.15138449, "negative": 0.1198741, "one": 0.04844675, "polystyrene": 0.21440528, "previously": 0.16446249, "purchased": 0.14603009, "pure": 0.15138449, "purity": 0.18289489, "received": 0.21440528, "reference": 0.17588721, "reference material": 0.21440528, "samples": 0.07493193, "scientific": 0.21440528, "set": 0.21440528, "software": 0.12180885, "solution": 0.05277955, "standard": 0.12931336, "study": 0.1198741, "successfully": 0.21440528, "surfaces": 0.14124041, "technique": 0.21440528, "time": 0.10539722, "ultra": 0.18289489, "ultra pure": 0.21440528, "within": 0.0455867}}
+{"term": "useful", "context": {}}
+{"term": "using", "context": {"achieved": 0.1396879, "afm": 0.04672617, "after": 0.0351545, "alfa": 0.17115559, "all": 0.03630389, "analysis": 0.02502417, "angle": 0.14796498, "applied": 0.17115559, "areas": 0.1396879, "bruker": 0.17115559, "carried": 0.08688286, "carried out": 0.1130034, "collected": 0.08981279, "confirmed": 0.10822021, "constants": 0.17115559, "controlled": 0.14796498, "cuk": 0.1396879, "data": 0.05228301, "determine": 0.10822021, "determined": 0.07968246, "diffraction": 0.02153027, "diffractometer": 0.1396879, "each": 0.04253258, "effect": 0.05834511, "electron": 0.10287306, "electron microscopy": 0.1396879, "element": 0.12128048, "evaporation": 0.07968246, "ftir": 0.10458641, "gas": 0.05471131, "gaussian": 0.17115559, "internal": 0.1396879, "internal standard": 0.17115559, "into": 0.04343159, "investigated": 0.09808988, "literature": 0.1396879, "made": 0.10822021, "mass": 0.04253258, "material": 0.03748313, "materials": 0.00601544, "measured": 0.14796498, "measurement": 0.12128048, "metal": 0.02930571, "method": 0.06027724, "microscopy": 0.13268972, "model": 0.07400027, "modelling": 0.1396879, "morphology": 0.09808988, "non": 0.09808988, "obtained": 0.05649186, "out": 0.08832419, "peak": 0.05910812, "pellets": 0.17115559, "performed": 0.07400027, "phase": 0.02815633, "philips": 0.17115559, "pore": 0.05134693, "powder": 0.07968246, "prepared": 0.0412166, "products": 0.17115559, "pure": 0.10822021, "purity": 0.1396879, "range": 0.02502417, "ray": 0.07535554, "ray diffraction": 0.08981279, "reflectance": 0.12128048, "resolution": 0.12128048, "rietveld": 0.17115559, "sample": 0.05649186, "samples": 0.05027869, "scanning": 0.09376296, "scanning electron": 0.12128048, "scattering": 0.12128048, "situ": 0.07140538, "software": 0.09174493, "solid": 0.02502417, "solution": 0.02815633, "solutions": 0.11428231, "spectrometer": 0.10822021, "standard": 0.08617899, "state": 0.05471131, "surfaces": 0.09808988, "system": 0.07400027, "temperature": 0.01987924, "time": 0.06229527, "unit": 0.17115559, "vacuum": 0.05649186, "vis": 0.09808988, "voltage": 0.12128048, "water": 0.05134693, "within": 0.02097323}}
+{"term": "usually", "context": {"metal": 1.0}}
+{"term": "utilised", "context": {}}
+{"term": "utilises", "context": {"method": 1.0}}
+{"term": "vacant", "context": {"sites": 1.0}}
+{"term": "vacuum", "context": {"degassed": 0.3987985, "deposited": 0.30695153, "dried": 0.3260115, "evaporation": 0.29216747, "finally": 0.35287502, "high": 0.16137752, "leybold": 0.35287502, "system": 0.21108796, "under": 0.26384777, "using": 0.0824434, "vacuum evaporation": 0.3987985}}
+{"term": "vacuum deposited", "context": {}}
+{"term": "vacuum evaporation", "context": {"vacuum": 1.0}}
+{"term": "valuable", "context": {}}
+{"term": "value", "context": {"higher": 0.18042962, "however": 0.18203008, "increase": 0.17293674, "lower": 0.20945237, "lowest": 0.39561765, "maximum": 0.39561765, "mean": 0.25085389, "more": 0.16000773, "observed": 0.14057275, "recorded": 0.27088135, "respectively": 0.2601499, "roughness": 0.18882734, "sample": 0.17153029, "samples": 0.18203008, "small": 0.1870648, "surface": 0.09187333, "whereas": 0.39561765}}
+{"term": "values", "context": {"expected": 0.34156414, "less": 0.35409684, "low": 0.2084239, "lower": 0.31532214, "obtain": 0.4434158, "obtained": 0.29442396, "order": 0.32113187, "surface": 0.14504281, "tests": 0.41045083, "within": 0.19785037}}
+{"term": "vanadium", "context": {}}
+{"term": "variation", "context": {}}
+{"term": "varied", "context": {}}
+{"term": "various", "context": {}}
+{"term": "vary", "context": {}}
+{"term": "varying", "context": {}}
+{"term": "verify", "context": {}}
+{"term": "version", "context": {"article": 0.34735981, "doi": 0.40233405, "doi org": 0.4162973, "found": 0.27735987, "http": 0.38057105, "online": 0.39059884, "org": 0.41211013}}
+{"term": "vertical", "context": {}}
+{"term": "very", "context": {"between": 0.09500348, "considered": 0.27685236, "effect": 0.21234807, "even": 0.26341896, "fig": 0.09134919, "fully": 0.3443644, "gas": 0.20645054, "good": 0.24222262, "high": 0.10152807, "however": 0.16938201, "independent": 0.27685236, "little": 0.29329351, "low": 0.10152807, "materials": 0.15729352, "method": 0.16441296, "peak": 0.14607437, "peaks": 0.20934031, "results": 0.13670561, "small": 0.22578147, "therefore": 0.21548385, "thus": 0.23921487, "weak": 0.26341896}}
+{"term": "very good", "context": {"results": 1.0}}
+{"term": "very high", "context": {}}
+{"term": "very little", "context": {}}
+{"term": "very low", "context": {"gas": 1.0}}
+{"term": "very small", "context": {"materials": 1.0}}
+{"term": "very weak", "context": {}}
+{"term": "vessel", "context": {"into": 1.0}}
+{"term": "via", "context": {"atoms": 0.5776071, "coordination": 0.52129357, "hydroxyl": 0.6281903}}
+{"term": "vibration", "context": {}}
+{"term": "vibrational", "context": {"comparison": 0.64974735, "frequencies": 0.76015024}}
+{"term": "vibrational frequencies", "context": {"comparison": 1.0}}
+{"term": "vibrations", "context": {"region": 0.66895618, "stretching": 0.74330184}}
+{"term": "virtually", "context": {}}
+{"term": "vis", "context": {"absorption": 0.46736431, "analysis": 0.31750261, "spectrophotometer": 0.6129393, "spectroscopy": 0.50357607, "using": 0.2268904}}
+{"term": "vis absorption", "context": {}}
+{"term": "vis spectrophotometer", "context": {"solid": 0.6073499, "solid state": 0.79443445}}
+{"term": "visible", "context": {"infrared": 0.55656179, "region": 0.40981542, "spectrum": 0.37756145, "ultraviolet": 0.61622857}}
+{"term": "vitro", "context": {}}
+{"term": "voids", "context": {}}
+{"term": "voigt", "context": {}}
+{"term": "voltage", "context": {"off": 0.6777338, "rate": 0.6777338, "using": 0.28522588}}
+{"term": "volume", "context": {"close": 0.64997105, "pore": 0.49223954, "ratio": 0.5789973}}
+{"term": "volume ratio", "context": {}}
+{"term": "volumetric", "context": {"gravimetric": 1.0}}
+{"term": "wafer", "context": {"silicon": 1.0}}
+{"term": "washed", "context": {"ethanol": 1.0}}
+{"term": "water", "context": {"based": 0.21040718, "coordinated": 0.32886011, "fig": 0.1553369, "group": 0.28528509, "hydrogen": 0.33415423, "made": 0.39468418, "molecules": 0.27734086, "one": 0.19694578, "prepared": 0.2657988, "presence": 0.34175261, "significant": 0.34581503, "solution": 0.20526886, "using": 0.09876883}}
+{"term": "water molecules", "context": {"coordinated": 0.80555999, "one": 0.59251423}}
+{"term": "wavelength", "context": {}}
+{"term": "way", "context": {}}
+{"term": "ways", "context": {}}
+{"term": "weak", "context": {"interaction": 0.53735047, "low": 0.29938141, "observed": 0.33462608, "spectra": 0.37647673, "therefore": 0.46688898, "very": 0.38720871}}
+{"term": "weak interaction", "context": {}}
+{"term": "weaker", "context": {"complex": 1.0}}
+{"term": "weakly", "context": {}}
+{"term": "weighed", "context": {}}
+{"term": "weight", "context": {"about": 0.56284342, "decrease": 0.42449763, "molecular": 0.38453158, "ratios": 0.5065923, "samples": 0.31386105}}
+{"term": "weight ratios", "context": {}}
+{"term": "well", "context": {"absorption": 0.30093256, "allows": 0.32427562, "data": 0.18844604, "film": 0.21407494, "inorganic": 0.33383275, "literature": 0.44631927, "phase": 0.24697514, "shows": 0.28842448, "thermal": 0.41341907, "through": 0.31176754}}
+{"term": "wet", "context": {"sample": 1.0}}
+{"term": "whereas", "context": {"value": 1.0}}
+{"term": "whereby", "context": {}}
+{"term": "while", "context": {"due": 1.0}}
+{"term": "whilst", "context": {"same": 0.52163314, "same time": 0.70617179, "time": 0.47876954}}
+{"term": "white", "context": {}}
+{"term": "whole", "context": {}}
+{"term": "wide", "context": {"material": 0.5762253, "range": 0.55406585, "systems": 0.60081232}}
+{"term": "wide range", "context": {"material": 0.66573443, "systems": 0.74618876}}
+{"term": "widely", "context": {}}
+{"term": "within", "context": {"adsorbed": 0.12711669, "bonding": 0.19288538, "corrosion": 0.24773935, "distribution": 0.24773935, "enhanced": 0.19288538, "fig": 0.06643614, "followed": 0.22346608, "formation": 0.13568346, "high": 0.05043328, "impact": 0.28923477, "increased": 0.14568419, "leading": 0.24773935, "likely": 0.23851108, "material": 0.11296522, "materials": 0.0714698, "molecules": 0.10152765, "network": 0.24773935, "only": 0.09897981, "phase": 0.076393, "pore": 0.13124697, "porosity": 0.24773935, "porous": 0.15138996, "range": 0.11375815, "relatively": 0.14846912, "separation": 0.24773935, "several": 0.18197066, "sites": 0.12711669, "solid": 0.09653599, "spectra": 0.09304771, "structure": 0.10066627, "surface": 0.02803682, "systems": 0.18996455, "therefore": 0.14302308, "use": 0.15769739, "used": 0.06003223, "using": 0.02765672, "values": 0.14568419}}
+{"term": "without", "context": {"complexes": 0.28056972, "formation": 0.32882862, "need": 0.53790121, "out": 0.31449153, "side": 0.53790121, "surface": 0.18225898, "type": 0.31992764}}
+{"term": "work", "context": {"agreement": 0.37099726, "considered": 0.41514627, "previous": 0.50655235, "results": 0.29062352, "supported": 0.54905376, "two": 0.21793867}}
+{"term": "xrd", "context": {"diffraction": 0.33749049, "indicated": 0.64309397, "phase": 0.31342755, "ray": 0.38315492, "ray diffraction": 0.4769547}}
+{"term": "years", "context": {"recent": 1.0}}
+{"term": "yellow", "context": {}}
+{"term": "zeiss", "context": {}}
+{"term": "zero", "context": {}}
+{"term": "zinc", "context": {}}

@@ -1,0 +1,2792 @@
+left	right	document_frequency	balanced_rate	context_ppmi
+16th	street	5	0.11904762	4.85554922
+16th	washington	5	0.11904762	4.71897368
+16th street	washington	5	0.11904762	5.41212086
+21st	century	4	0.09523810	2.68301725
+21st	century challenges	4	0.09523810	2.74017567
+21st	century challenges underrepresented	4	0.09523810	2.80080029
+21st	challenges	4	0.09523810	2.57765674
+21st	challenges underrepresented	4	0.09523810	2.62895003
+21st	diverse	4	0.09523810	2.74017567
+21st	diverse scientific	4	0.09523810	2.80080029
+21st	diverse scientific leaders	4	0.09523810	2.86533881
+21st	generation	4	0.09523810	2.86533881
+21st	leaders	4	0.09523810	2.68301725
+21st	make	4	0.09523810	2.62895003
+21st	now	4	0.09523810	2.68301725
+21st	now make	4	0.09523810	2.74017567
+21st	scientific	4	0.09523810	2.74017567
+21st	scientific leaders	4	0.09523810	2.80080029
+21st	students	4	0.09523810	1.14257221
+21st	students now	4	0.09523810	2.74017567
+21st	students now make	4	0.09523810	2.80080029
+21st	tackle	4	0.09523810	2.48234656
+21st	underrepresented	4	0.09523810	1.81218890
+21st century	challenges	4	0.09523810	2.74017567
+21st century	challenges underrepresented	4	0.09523810	2.79146896
+21st century	diverse	4	0.09523810	2.90269460
+21st century	diverse scientific	4	0.09523810	2.96331922
+21st century	diverse scientific leaders	4	0.09523810	3.02785774
+21st century	generation	4	0.09523810	3.02785774
+21st century	leaders	4	0.09523810	2.84553618
+21st century	make	4	0.09523810	2.79146896
+21st century	now	4	0.09523810	2.84553618
+21st century	now make	4	0.09523810	2.90269460
+21st century	scientific	4	0.09523810	2.90269460
+21st century	scientific leaders	4	0.09523810	2.96331922
+21st century	students	4	0.09523810	1.30509114
+21st century	students now	4	0.09523810	2.90269460
+21st century	students now make	4	0.09523810	2.96331922
+21st century	tackle	4	0.09523810	2.64486549
+21st century	underrepresented	4	0.09523810	1.97470782
+21st century challenges	diverse	4	0.09523810	2.96331922
+21st century challenges	diverse scientific	4	0.09523810	3.02394384
+21st century challenges	diverse scientific leaders	4	0.09523810	3.08848236
+21st century challenges	generation	4	0.09523810	3.08848236
+21st century challenges	leaders	4	0.09523810	2.90616080
+21st century challenges	make	4	0.09523810	2.85209358
+21st century challenges	now	4	0.09523810	2.90616080
+21st century challenges	now make	4	0.09523810	2.96331922
+21st century challenges	scientific	4	0.09523810	2.96331922
+21st century challenges	scientific leaders	4	0.09523810	3.02394384
+21st century challenges	students	4	0.09523810	1.36571576
+21st century challenges	students now	4	0.09523810	2.96331922
+21st century challenges	students now make	4	0.09523810	3.02394384
+21st century challenges	tackle	4	0.09523810	2.70549011
+21st century challenges	third	4	0.09523810	2.90616080
+21st century challenges	underrepresented	4	0.09523810	2.03533245
+25th	acs	4	0.09523810	0.83620421
+25th	acs scholars	4	0.09523810	1.39210252
+25th	acs scholars alumni	4	0.09523810	3.43332285
+25th	alumni	4	0.09523810	2.18772837
+25th	alumni survey	4	0.09523810	3.02785774
+25th	anniversary	4	0.09523810	2.84553618
+25th	annual	4	0.09523810	2.74017567
+25th	annual report	4	0.09523810	2.74017567
+25th	annual report acs	4	0.09523810	3.02785774
+25th	awardees	4	0.09523810	2.90269460
+25th	report	4	0.09523810	2.74017567
+25th	report acs	4	0.09523810	3.02785774
+25th	report acs scholars	4	0.09523810	3.25100129
+25th	scholars	4	0.09523810	1.25573424
+25th	scholars alumni	4	0.09523810	3.17095858
+25th	scholars alumni survey	4	0.09523810	3.25100129
+25th	survey	4	0.09523810	2.90269460
+25th anniversary	acs	4	0.09523810	0.89682883
+25th anniversary	acs scholars	4	0.09523810	1.45272714
+25th anniversary	acs scholars alumni	4	0.09523810	3.49394747
+25th anniversary	alumni	4	0.09523810	2.24835299
+25th anniversary	alumni survey	4	0.09523810	3.08848236
+25th anniversary	annual	4	0.09523810	2.80080029
+25th anniversary	annual report	4	0.09523810	2.80080029
+25th anniversary	annual report acs	4	0.09523810	3.08848236
+25th anniversary	awardees	4	0.09523810	2.96331922
+25th anniversary	report	4	0.09523810	2.80080029
+25th anniversary	report acs	4	0.09523810	3.08848236
+25th anniversary	report acs scholars	4	0.09523810	3.31162591
+25th anniversary	scholars	4	0.09523810	1.31635887
+25th anniversary	scholars alumni	4	0.09523810	3.23158320
+25th anniversary	scholars alumni survey	4	0.09523810	3.31162591
+25th anniversary	survey	4	0.09523810	2.96331922
+about	acs	7	0.16666667	0.68085377
+about	age	4	0.09523810	2.34679306
+about	bachelor	4	0.09523810	2.41825203
+about	chemical	4	0.09523810	0.88178313
+about	chemical science	4	0.09523810	2.69366401
+about	chemical science bachelor	4	0.09523810	2.53603506
+about	chemistry	4	0.09523810	0.78683521
+about	chemistry phds	4	0.09523810	2.24835299
+about	chemistry phds graduation	4	0.09523810	2.31289151
+about	citizens	4	0.09523810	2.94150017
+about	citizens yet	4	0.09523810	2.71835662
+about	college	4	0.09523810	2.38188438
+about	college age	4	0.09523810	2.45599235
+about	cookies	2	0.04761905	1.14974070
+about	data	4	0.09523810	2.31289151
+about	data shows	4	0.09523810	2.38188438
+about	degrees	4	0.09523810	2.10317098
+about	earn	4	0.09523810	2.45599235
+about	experience	2	0.04761905	2.31289151
+about	experience learn	2	0.04761905	2.53603506
+about	experience learn more	2	0.04761905	2.82371713
+about	graduation	4	0.09523810	2.45599235
+about	graduation data	4	0.09523810	2.53603506
+about	graduation data shows	4	0.09523810	2.62304644
+about	job	2	0.04761905	3.92232942
+about	learn	2	0.04761905	1.35738007
+about	learn more	2	0.04761905	2.71835662
+about	love	2	0.04761905	4.32779453
+about	managing	2	0.04761905	2.45599235
+about	more	2	0.04761905	1.27143764
+about	optimize	2	0.04761905	2.13056995
+about	phds	4	0.09523810	2.31289151
+about	phds graduation	4	0.09523810	2.38188438
+about	phds graduation data	4	0.09523810	2.45599235
+about	proposition	2	0.04761905	2.24835299
+about	science	4	0.09523810	2.45599235
+about	science bachelor	4	0.09523810	2.62304644
+about	shows	4	0.09523810	2.24835299
+about	value	2	0.04761905	2.31289151
+about	value proposition	2	0.04761905	2.31289151
+about	yet	4	0.09523810	2.62304644
+about managing	cookies	2	0.04761905	2.99317218
+about managing	experience	2	0.04761905	4.15632299
+about managing	experience learn	2	0.04761905	4.37946654
+about managing	experience learn more	2	0.04761905	4.66714861
+about managing	learn	2	0.04761905	3.20081155
+about managing	learn more	2	0.04761905	4.56178810
+about managing	more	2	0.04761905	3.11486912
+about managing	optimize	2	0.04761905	3.97400143
+about managing	proposition	2	0.04761905	4.09178447
+about managing	value	2	0.04761905	4.15632299
+about managing	value proposition	2	0.04761905	4.15632299
+academic	awarded	4	0.09523810	2.90963907
+academic	careers selected recipients	4	0.09523810	3.46925486
+academic	date	4	0.09523810	3.55060050
+academic	date over	4	0.09523810	3.93925849
+academic	over	4	0.09523810	2.80785637
+academic	per	4	0.09523810	3.60278625
+academic	recipients	4	0.09523810	3.20929733
+academic	selected recipients	4	0.09523810	3.29740460
+academic	students	4	0.09523810	1.81102678
+academic	year	5	0.11904762	2.75141506
+academic year	awarded	4	0.09523810	2.83902150
+academic year	careers selected recipients	4	0.09523810	3.39863729
+academic year	date	4	0.09523810	3.47998293
+academic year	date over	4	0.09523810	3.86864092
+academic year	over	4	0.09523810	2.73723881
+academic year	per	4	0.09523810	3.53216868
+academic year	received	4	0.09523810	3.53216868
+academic year	received funding	4	0.09523810	3.60627665
+academic year	recipients	4	0.09523810	3.13867976
+academic year	selected recipients	4	0.09523810	3.22678703
+academic year	students	4	0.09523810	1.74040921
+accept	close	2	0.04761905	9.26226846
+acs	acs scholars	2	0.04761905	0.00000000
+acs	acs scholars application	2	0.04761905	0.83620421
+acs	alumni	4	0.09523810	0.12123798
+acs	alumni survey	4	0.09523810	0.96136735
+acs	american	4	0.09523810	0.80721667
+acs	american chemical	4	0.09523810	1.34213985
+acs	american chemical society	4	0.09523810	1.52935139
+acs	anniversary	4	0.09523810	0.77904579
+acs	annual	4	0.09523810	0.67368528
+acs	annual report	4	0.09523810	0.67368528
+acs	application	2	0.04761905	0.11406949
+acs	application reviewers	2	0.04761905	0.89682883
+acs	application reviewers originally	2	0.04761905	1.03036022
+acs	application tips	2	0.04761905	0.62489511
+acs	applying	2	0.04761905	0.67368528
+acs	awardees	4	0.09523810	0.83620421
+acs	awardees 25th	4	0.09523810	0.89682883
+acs	awardees 25th anniversary	4	0.09523810	0.96136735
+acs	awards	4	0.09523810	0.33721304
+acs	awards renewable	4	0.09523810	0.89682883
+acs	awards renewable scholarships	4	0.09523810	0.96136735
+acs	becoming	5	0.11904762	2.33441648
+acs	better	4	0.09523810	0.99526890
+acs	better chemist	4	0.09523810	1.47219297
+acs	broadcast	2	0.04761905	0.72497857
+acs	canada	7	0.16666667	1.18451090
+acs	career	3	0.07142857	1.00682972
+acs	chemical	4	0.09523810	0.00000000
+acs	chemical society	4	0.09523810	1.16389161
+acs	chemist	4	0.09523810	1.36683246
+acs	contributing	4	0.09523810	1.72350740
+acs	degree	4	0.09523810	1.58997601
+acs	demystifying	2	0.04761905	1.18451090
+acs	email	5	0.11904762	1.78234790
+acs	email scholars	5	0.11904762	2.38848371
+acs	explains	2	0.04761905	0.83620421
+acs	fax	3	0.07142857	1.47219297
+acs	funding	4	0.09523810	0.33721304
+acs	graduate	4	0.09523810	0.58980379
+acs	graduate degree	4	0.09523810	1.72350740
+acs	impacted	2	0.04761905	2.05997964
+acs	info	2	0.04761905	1.47219297
+acs	info session	2	0.04761905	1.72350740
+acs	info session demystifying	2	0.04761905	1.87765808
+acs	ins	2	0.04761905	0.67368528
+acs	inspire	4	0.09523810	1.58997601
+acs	inspire one	4	0.09523810	2.05997964
+acs	interested	4	0.09523810	1.36683246
+acs	internships	5	0.11904762	0.94812212
+acs	internships inspire	4	0.09523810	1.72350740
+acs	internships inspire one	4	0.09523810	2.28312319
+acs	january	2	0.04761905	0.77904579
+acs	jobs	7	0.16666667	3.66941755
+acs	join	7	0.16666667	3.66941755
+acs	learn	2	0.04761905	0.00585590
+acs	learn application	2	0.04761905	0.67368528
+acs	learn application tips	2	0.04761905	0.67368528
+acs	life	2	0.04761905	1.72350740
+acs	made	4	0.09523810	1.47219297
+acs	mahalia randle explains	2	0.04761905	1.27152228
+acs	network	7	0.16666667	3.66941755
+acs	news	4	0.09523810	1.47219297
+acs	obtain	4	0.09523810	1.36683246
+acs	one	5	0.11904762	1.07416284
+acs	org	7	0.16666667	1.03036022
+acs	originally	2	0.04761905	0.77904579
+acs	originally broadcast	2	0.04761905	0.83620421
+acs	outs	2	0.04761905	0.49136372
+acs	over	4	0.09523810	0.23543035
+acs	plan	4	0.09523810	1.58997601
+acs	privacy	2	0.04761905	1.58997601
+acs	privacy seriously	2	0.04761905	1.72350740
+acs	profiles	4	0.09523810	1.92021770
+acs	program	7	0.16666667	0.28260891
+acs	program american	4	0.09523810	1.87765808
+acs	program american chemical	4	0.09523810	2.28312319
+acs	program awards	4	0.09523810	1.03036022
+acs	program awards renewable	4	0.09523810	1.10446819
+acs	program made	4	0.09523810	1.87765808
+acs	randle explains	2	0.04761905	1.03036022
+acs	received	4	0.09523810	1.03036022
+acs	received funding	4	0.09523810	1.10446819
+acs	relates	2	0.04761905	0.96136735
+acs	renewable	5	0.11904762	0.90940761
+acs	renewable scholarships	4	0.09523810	0.77904579
+acs	report	4	0.09523810	0.67368528
+acs	reviewers	2	0.04761905	0.77904579
+acs	reviewers originally	2	0.04761905	0.89682883
+acs	reviewers originally broadcast	2	0.04761905	0.96136735
+acs	scholar	5	0.11904762	0.06936931
+acs	scholar success	4	0.09523810	2.05997964
+acs	scholar success stories	4	0.09523810	2.28312319
+acs	scholars	7	0.16666667	0.00000000
+acs	scholars alumni	4	0.09523810	1.10446819
+acs	scholars alumni survey	4	0.09523810	1.18451090
+acs	scholars application	2	0.04761905	0.77904579
+acs	scholars application reviewers	2	0.04761905	0.96136735
+acs	scholars impacted	2	0.04761905	2.57080526
+acs	scholars info	2	0.04761905	1.72350740
+acs	scholars info session	2	0.04761905	2.05997964
+acs	scholars internships	4	0.09523810	1.72350740
+acs	scholars plan	4	0.09523810	1.87765808
+acs	scholars program	7	0.16666667	0.81953715
+acs	scholars program american	4	0.09523810	2.28312319
+acs	scholars program awards	4	0.09523810	1.18451090
+acs	scholars program made	4	0.09523810	2.28312319
+acs	scholarship	3	0.07142857	0.76069665
+acs	scholarship application	2	0.04761905	1.18451090
+acs	scholarships	5	0.11904762	0.57837510
+acs	scholarships through	4	0.09523810	1.72350740
+acs	scholarships through sci	4	0.09523810	1.87765808
+acs	sci	4	0.09523810	1.47219297
+acs	seriously	2	0.04761905	1.58997601
+acs	service	7	0.16666667	1.58997601
+acs	session	2	0.04761905	1.36683246
+acs	session demystifying	2	0.04761905	1.47219297
+acs	sixteenth	7	0.16666667	1.36683246
+acs	sixteenth street	7	0.16666667	1.36683246
+acs	society	4	0.09523810	0.85101929
+acs	store	7	0.16666667	3.66941755
+acs	stories	4	0.09523810	1.47219297
+acs	street	7	0.16666667	1.20860845
+acs	students	4	0.09523810	0.00000000
+acs	success	4	0.09523810	1.72350740
+acs	success stories	4	0.09523810	1.87765808
+acs	survey	4	0.09523810	0.83620421
+acs	takes	2	0.04761905	1.87765808
+acs	through	5	0.11904762	1.69533652
+acs	through sci	4	0.09523810	1.72350740
+acs	tips	2	0.04761905	0.62489511
+acs	two	4	0.09523810	0.57837510
+acs	two acs	2	0.04761905	0.67368528
+acs	two acs scholars	2	0.04761905	0.77904579
+acs	undergraduate	4	0.09523810	0.00000000
+acs	undergraduate students	4	0.09523810	0.37358068
+acs	usa	7	0.16666667	1.36683246
+acs	usa service	7	0.16666667	1.72350740
+acs	washington	7	0.16666667	1.07203292
+acs	years	4	0.09523810	1.36683246
+acs org	canada	7	0.16666667	3.16644390
+acs org	email	5	0.11904762	3.76428090
+acs org	email scholars	5	0.11904762	4.37041671
+acs org	fax	3	0.07142857	3.45412597
+acs org	scholars	5	0.11904762	1.39432041
+acs org	service	7	0.16666667	3.57190901
+acs org	sixteenth	7	0.16666667	3.34876546
+acs org	sixteenth street	7	0.16666667	3.34876546
+acs org	street	7	0.16666667	3.19054145
+acs org	usa	7	0.16666667	3.34876546
+acs org	usa service	7	0.16666667	3.70544040
+acs org	washington	7	0.16666667	3.05396592
+acs scholar	becoming	5	0.11904762	4.50954071
+acs scholar	inspire	4	0.09523810	3.76510024
+acs scholar	inspire one	4	0.09523810	4.23510387
+acs scholar	interested	4	0.09523810	3.54195669
+acs scholar	internships	4	0.09523810	2.90010280
+acs scholar	internships inspire	4	0.09523810	3.89863163
+acs scholar	internships inspire one	4	0.09523810	4.45824742
+acs scholar	news	4	0.09523810	3.64731720
+acs scholar	one	4	0.09523810	3.02614352
+acs scholar	over	4	0.09523810	2.41055458
+acs scholar	stories	4	0.09523810	3.64731720
+acs scholar	success	4	0.09523810	3.89863163
+acs scholar	success stories	4	0.09523810	4.05278231
+acs scholar	two	4	0.09523810	2.75349933
+acs scholar	years	4	0.09523810	3.54195669
+acs scholar success	news	4	0.09523810	4.98560235
+acs scholar success	over	4	0.09523810	3.74883972
+acs scholar success	stories	4	0.09523810	4.98560235
+acs scholar success	years	4	0.09523810	4.88024183
+acs scholars	acs scholars application	2	0.04761905	1.39210252
+acs scholars	alumni	4	0.09523810	0.67713629
+acs scholars	alumni survey	4	0.09523810	1.51726566
+acs scholars	american	4	0.09523810	1.36311498
+acs scholars	american chemical	4	0.09523810	1.89803816
+acs scholars	american chemical society	4	0.09523810	2.08524970
+acs scholars	anniversary	4	0.09523810	1.33494410
+acs scholars	annual	4	0.09523810	1.22958359
+acs scholars	annual report	4	0.09523810	1.22958359
+acs scholars	application	2	0.04761905	0.66996780
+acs scholars	application reviewers	2	0.04761905	1.45272714
+acs scholars	application reviewers originally	2	0.04761905	1.58625853
+acs scholars	application tips	2	0.04761905	1.18079342
+acs scholars	applying	2	0.04761905	1.22958359
+acs scholars	awardees	4	0.09523810	1.39210252
+acs scholars	awardees 25th	4	0.09523810	1.45272714
+acs scholars	awardees 25th anniversary	4	0.09523810	1.51726566
+acs scholars	awards	4	0.09523810	0.89311135
+acs scholars	awards renewable	4	0.09523810	1.45272714
+acs scholars	awards renewable scholarships	4	0.09523810	1.51726566
+acs scholars	better	4	0.09523810	1.55116721
+acs scholars	better chemist	4	0.09523810	2.02809129
+acs scholars	broadcast	2	0.04761905	1.28087688
+acs scholars	career	3	0.07142857	1.56272804
+acs scholars	chemical	4	0.09523810	0.08615728
+acs scholars	chemical society	4	0.09523810	1.71978993
+acs scholars	chemist	4	0.09523810	1.92273077
+acs scholars	contributing	4	0.09523810	2.27940571
+acs scholars	degree	4	0.09523810	2.14587432
+acs scholars	demystifying	2	0.04761905	1.74040921
+acs scholars	explains	2	0.04761905	1.39210252
+acs scholars	funding	4	0.09523810	0.89311135
+acs scholars	graduate	4	0.09523810	1.14570210
+acs scholars	graduate degree	4	0.09523810	2.27940571
+acs scholars	impacted	2	0.04761905	2.61587795
+acs scholars	info	2	0.04761905	2.02809129
+acs scholars	info session	2	0.04761905	2.27940571
+acs scholars	info session demystifying	2	0.04761905	2.43355639
+acs scholars	ins	2	0.04761905	1.22958359
+acs scholars	interested	4	0.09523810	1.92273077
+acs scholars	internships	5	0.11904762	1.50402043
+acs scholars	january	2	0.04761905	1.33494410
+acs scholars	learn	2	0.04761905	0.56175422
+acs scholars	learn application	2	0.04761905	1.22958359
+acs scholars	learn application tips	2	0.04761905	1.22958359
+acs scholars	life	2	0.04761905	2.27940571
+acs scholars	made	4	0.09523810	2.02809129
+acs scholars	mahalia randle explains	2	0.04761905	1.82742059
+acs scholars	obtain	4	0.09523810	1.92273077
+acs scholars	originally	2	0.04761905	1.33494410
+acs scholars	originally broadcast	2	0.04761905	1.39210252
+acs scholars	outs	2	0.04761905	1.04726203
+acs scholars	over	4	0.09523810	0.79132866
+acs scholars	plan	4	0.09523810	2.14587432
+acs scholars	profiles	4	0.09523810	2.47611601
+acs scholars	program	7	0.16666667	0.83850722
+acs scholars	program american	4	0.09523810	2.43355639
+acs scholars	program american chemical	4	0.09523810	2.83902150
+acs scholars	program awards	4	0.09523810	1.58625853
+acs scholars	program awards renewable	4	0.09523810	1.66036650
+acs scholars	program made	4	0.09523810	2.43355639
+acs scholars	randle explains	2	0.04761905	1.58625853
+acs scholars	received	4	0.09523810	1.58625853
+acs scholars	received funding	4	0.09523810	1.66036650
+acs scholars	renewable	5	0.11904762	1.46530592
+acs scholars	renewable scholarships	4	0.09523810	1.33494410
+acs scholars	report	4	0.09523810	1.22958359
+acs scholars	reviewers	2	0.04761905	1.33494410
+acs scholars	reviewers originally	2	0.04761905	1.45272714
+acs scholars	reviewers originally broadcast	2	0.04761905	1.51726566
+acs scholars	scholars	2	0.04761905	0.00000000
+acs scholars	scholars application	2	0.04761905	1.33494410
+acs scholars	scholars application reviewers	2	0.04761905	1.51726566
+acs scholars	scholarship	3	0.07142857	1.31659497
+acs scholars	scholarship application	2	0.04761905	1.74040921
+acs scholars	scholarships	4	0.09523810	0.91112986
+acs scholars	scholarships through	4	0.09523810	2.27940571
+acs scholars	scholarships through sci	4	0.09523810	2.43355639
+acs scholars	sci	4	0.09523810	2.02809129
+acs scholars	session	2	0.04761905	1.92273077
+acs scholars	session demystifying	2	0.04761905	2.02809129
+acs scholars	society	4	0.09523810	1.40691760
+acs scholars	students	4	0.09523810	0.00000000
+acs scholars	survey	4	0.09523810	1.39210252
+acs scholars	through	5	0.11904762	2.25123484
+acs scholars	through sci	4	0.09523810	2.27940571
+acs scholars	tips	2	0.04761905	1.18079342
+acs scholars	two	2	0.04761905	0.44112623
+acs scholars	two acs	2	0.04761905	1.22958359
+acs scholars	two acs scholars	2	0.04761905	1.33494410
+acs scholars	undergraduate	4	0.09523810	0.53643641
+acs scholars	undergraduate students	4	0.09523810	0.92947900
+acs scholars alumni	anniversary	4	0.09523810	3.37616443
+acs scholars alumni	annual	4	0.09523810	3.27080392
+acs scholars alumni	annual report	4	0.09523810	3.27080392
+acs scholars alumni	awardees	4	0.09523810	3.43332285
+acs scholars alumni	awardees 25th	4	0.09523810	3.49394747
+acs scholars alumni	awardees 25th anniversary	4	0.09523810	3.55848599
+acs scholars alumni	report	4	0.09523810	3.27080392
+acs scholars alumni	survey	4	0.09523810	3.43332285
+acs scholars application	application	2	0.04761905	2.87370706
+acs scholars application	application tips	2	0.04761905	3.38453268
+acs scholars application	broadcast	2	0.04761905	3.48461614
+acs scholars application	january	2	0.04761905	3.53868336
+acs scholars application	learn	2	0.04761905	2.76549347
+acs scholars application	learn application	2	0.04761905	3.43332285
+acs scholars application	learn application tips	2	0.04761905	3.43332285
+acs scholars application	originally	2	0.04761905	3.53868336
+acs scholars application	originally broadcast	2	0.04761905	3.59584178
+acs scholars application	reviewers	2	0.04761905	3.53868336
+acs scholars application	reviewers originally	2	0.04761905	3.65646640
+acs scholars application	reviewers originally broadcast	2	0.04761905	3.72100492
+acs scholars application	scholars	2	0.04761905	1.25573424
+acs scholars application	tips	2	0.04761905	3.38453268
+acs scholars application	two	2	0.04761905	2.64486549
+acs scholars impacted	career	2	0.04761905	5.50106835
+acs scholars impacted	life	2	0.04761905	6.62321114
+acs scholars info	application	2	0.04761905	3.91516093
+acs scholars info	demystifying	2	0.04761905	4.98560235
+acs scholars info	scholarship	2	0.04761905	4.15632299
+acs scholars info	scholarship application	2	0.04761905	4.98560235
+acs scholars info	session	2	0.04761905	5.16792390
+acs scholars info	session demystifying	2	0.04761905	5.27328442
+acs scholars internships	scholarships	4	0.09523810	3.46317581
+acs scholars internships	scholarships through	4	0.09523810	4.83145167
+acs scholars internships	scholarships through sci	4	0.09523810	4.98560235
+acs scholars internships	sci	4	0.09523810	4.58013724
+acs scholars internships	through	4	0.09523810	4.58013724
+acs scholars internships	through sci	4	0.09523810	4.83145167
+acs scholars plan	degree	4	0.09523810	4.88024183
+acs scholars plan	graduate	4	0.09523810	3.88006961
+acs scholars plan	graduate degree	4	0.09523810	5.01377322
+acs scholars plan	obtain	4	0.09523810	4.65709828
+acs scholars plan	over	4	0.09523810	3.52569617
+acs scholars program	american	4	0.09523810	2.41108354
+acs scholars program	american chemical	4	0.09523810	2.94600671
+acs scholars program	american chemical society	4	0.09523810	3.13321825
+acs scholars program	awards	4	0.09523810	1.94107991
+acs scholars program	awards renewable	4	0.09523810	2.50069570
+acs scholars program	awards renewable scholarships	4	0.09523810	2.56523422
+acs scholars program	better	4	0.09523810	2.59913577
+acs scholars program	better chemist	4	0.09523810	3.07605984
+acs scholars program	chemical	4	0.09523810	1.13412584
+acs scholars program	chemical society	4	0.09523810	2.76775848
+acs scholars program	chemist	4	0.09523810	2.97069933
+acs scholars program	contributing	4	0.09523810	3.32737427
+acs scholars program	funding	4	0.09523810	1.94107991
+acs scholars program	historically	4	0.09523810	2.09523059
+acs scholars program	historically underrepresented	4	0.09523810	2.05440859
+acs scholars program	historically underrepresented groups	4	0.09523810	2.01518788
+acs scholars program	interested	4	0.09523810	2.97069933
+acs scholars program	made	4	0.09523810	3.07605984
+acs scholars program	received	4	0.09523810	2.63422709
+acs scholars program	received funding	4	0.09523810	2.70833506
+acs scholars program	renewable	4	0.09523810	2.29013093
+acs scholars program	renewable scholarships	4	0.09523810	2.38291266
+acs scholars program	scholarships	4	0.09523810	1.95909841
+acs scholars program	society	4	0.09523810	2.45488616
+acs scholars program	students	4	0.09523810	0.84246762
+acs scholars program	undergraduate	4	0.09523810	1.58440496
+acs scholars program	undergraduate students	4	0.09523810	1.97744755
+acs takes	cookies	2	0.04761905	3.78162954
+acs takes	privacy	2	0.04761905	5.57338901
+acs takes	privacy seriously	2	0.04761905	5.70692040
+acs takes	relates	2	0.04761905	4.94478035
+acs takes	seriously	2	0.04761905	5.57338901
+age	citizens	4	0.09523810	3.81553109
+age	citizens yet	4	0.09523810	3.59238754
+age	college	4	0.09523810	3.25591531
+age	earn	4	0.09523810	3.33002328
+age	earn about	4	0.09523810	3.41006599
+age	make	4	0.09523810	2.95053366
+age	now	4	0.09523810	3.00460088
+age	now make	4	0.09523810	3.06175929
+age	students now	4	0.09523810	3.06175929
+age	students now make	4	0.09523810	3.12238391
+age	tell	2	0.04761905	5.20182545
+age	tell yourself	2	0.04761905	5.89497263
+age	third	4	0.09523810	3.00460088
+age	yet	4	0.09523810	3.49707736
+age	yourself	2	0.04761905	5.20182545
+all	back	2	0.04761905	5.91236438
+all	one	2	0.35714286	5.51433425
+all	profiles	2	0.04761905	4.56862963
+all profiles	back	2	0.04761905	8.16365618
+alumni	anniversary	4	0.09523810	2.13056995
+alumni	annual	4	0.09523810	2.02520944
+alumni	annual report	4	0.09523810	2.02520944
+alumni	annual report acs	4	0.09523810	2.31289151
+alumni	awardees	4	0.09523810	2.18772837
+alumni	awardees 25th	4	0.09523810	2.24835299
+alumni	awardees 25th anniversary	4	0.09523810	2.31289151
+alumni	chemistry	4	0.09523810	0.78683521
+alumni	chemistry related	4	0.09523810	1.25394448
+alumni	chemistry related roles	4	0.09523810	2.53603506
+alumni	completed	4	0.09523810	3.41150380
+alumni	full	4	0.09523810	2.34679306
+alumni	full time	4	0.09523810	2.43694416
+alumni	more	4	0.09523810	1.96458482
+alumni	nearly	4	0.09523810	2.53603506
+alumni	profiles	7	0.16666667	3.83135765
+alumni	program	4	0.09523810	1.07451728
+alumni	related	4	0.09523810	1.11896904
+alumni	related roles	4	0.09523810	2.45599235
+alumni	report	4	0.09523810	2.02520944
+alumni	report acs	4	0.09523810	2.31289151
+alumni	report acs scholars	4	0.09523810	2.53603506
+alumni	roles	4	0.09523810	2.31289151
+alumni	scholar	4	0.09523810	1.19774992
+alumni	scholars	4	0.09523810	0.54076802
+alumni	survey	4	0.09523810	2.18772837
+alumni	time	4	0.09523810	2.01278692
+alumni	working	4	0.09523810	2.41825203
+alumni	working full	4	0.09523810	2.62304644
+alumni	working full time	4	0.09523810	2.71835662
+alumni survey	anniversary	4	0.09523810	2.97069933
+alumni survey	annual	4	0.09523810	2.86533881
+alumni survey	annual report	4	0.09523810	2.86533881
+alumni survey	annual report acs	4	0.09523810	3.15302088
+alumni survey	awardees	4	0.09523810	3.02785774
+alumni survey	awardees 25th	4	0.09523810	3.08848236
+alumni survey	awardees 25th anniversary	4	0.09523810	3.15302088
+alumni survey	report	4	0.09523810	2.86533881
+alumni survey	report acs	4	0.09523810	3.15302088
+alumni survey	report acs scholars	4	0.09523810	3.37616443
+alumni survey	scholars	4	0.09523810	1.38089739
+alumni working	chemistry	4	0.09523810	1.93711951
+alumni working	chemistry related	4	0.09523810	2.40422878
+alumni working	chemistry related roles	4	0.09523810	3.68631936
+alumni working	full	4	0.09523810	3.49707736
+alumni working	full time	4	0.09523810	3.58722846
+alumni working	nearly	4	0.09523810	3.68631936
+alumni working	related	4	0.09523810	2.26925334
+alumni working	related roles	4	0.09523810	3.60627665
+alumni working	roles	4	0.09523810	3.46317581
+alumni working	scholar	4	0.09523810	2.34803422
+alumni working	time	4	0.09523810	3.16307122
+alumni working full	chemistry	4	0.09523810	2.13779020
+alumni working full	chemistry related	4	0.09523810	2.60489947
+alumni working full	chemistry related roles	4	0.09523810	3.88699006
+alumni working full	nearly	4	0.09523810	3.88699006
+alumni working full	related	4	0.09523810	2.46992404
+alumni working full	related roles	4	0.09523810	3.80694735
+alumni working full	roles	4	0.09523810	3.66384651
+alumni working full	scholar	4	0.09523810	2.54870492
+alumni working full	time	4	0.09523810	3.36374191
+america	canada	7	0.16666667	4.13830449
+america	north	7	0.16666667	5.52459885
+america	outside	7	0.16666667	5.23691677
+america	outside north	7	0.16666667	5.93006395
+american	chemical	7	0.16666667	2.12737761
+american	chemical society	7	0.16666667	3.76101025
+american	copyright	7	0.16666667	3.91516093
+american	program	5	0.11904762	1.98363952
+american	scholars	5	0.11904762	1.44989026
+american	scholars program	5	0.11904762	2.52056777
+american	society	7	0.16666667	3.44813793
+american	student	2	0.35714286	5.27947639
+american chemical	copyright	7	0.16666667	4.45008411
+american chemical	program	5	0.11904762	2.51856270
+american chemical	scholars	5	0.11904762	1.98481343
+american chemical	scholars program	5	0.11904762	3.05549095
+american chemical	society	7	0.16666667	3.98306111
+american chemical society	copyright	7	0.16666667	4.63729565
+american chemical society	program	5	0.11904762	2.70577424
+american chemical society	scholars	5	0.11904762	2.17202498
+american chemical society	scholars program	5	0.11904762	3.24270249
+amounts	award	4	0.09523810	3.07195306
+amounts	awards	4	0.09523810	2.46432805
+amounts	demonstrated	4	0.09523810	3.23158320
+amounts	demonstrated financial	4	0.09523810	3.39863729
+amounts	demonstrated financial need	4	0.09523810	3.49394747
+amounts	determined	4	0.09523810	2.85209358
+amounts	financial	4	0.09523810	3.13977566
+amounts	financial need	4	0.09523810	3.23158320
+amounts	need	4	0.09523810	3.07195306
+amounts	number	4	0.09523810	4.18709465
+amounts	school	4	0.09523810	2.58770707
+amounts	school year	4	0.09523810	3.15747523
+amounts	school year demonstrated	4	0.09523810	3.39863729
+amounts	year	4	0.09523810	2.08296050
+amounts	year demonstrated	4	0.09523810	3.31162591
+amounts	year demonstrated financial	4	0.09523810	3.49394747
+anniversary	annual	4	0.09523810	2.68301725
+anniversary	annual report	4	0.09523810	2.68301725
+anniversary	annual report acs	4	0.09523810	2.97069933
+anniversary	awardees	4	0.09523810	2.84553618
+anniversary	awardees 25th	4	0.09523810	2.90616080
+anniversary	report	4	0.09523810	2.68301725
+anniversary	report acs	4	0.09523810	2.97069933
+anniversary	report acs scholars	4	0.09523810	3.19384288
+anniversary	scholars	4	0.09523810	1.19857583
+anniversary	scholars alumni	4	0.09523810	3.11380017
+anniversary	scholars alumni survey	4	0.09523810	3.19384288
+anniversary	survey	4	0.09523810	2.84553618
+annual	annual report	4	0.09523810	2.57765674
+annual	annual report acs	4	0.09523810	2.86533881
+annual	awardees	4	0.09523810	2.74017567
+annual	awardees 25th	4	0.09523810	2.80080029
+annual	awardees 25th anniversary	4	0.09523810	2.86533881
+annual	report	4	0.09523810	2.57765674
+annual	report acs	4	0.09523810	2.86533881
+annual	report acs scholars	4	0.09523810	3.08848236
+annual	scholars	4	0.09523810	1.09321531
+annual	scholars alumni	4	0.09523810	3.00843965
+annual	scholars alumni survey	4	0.09523810	3.08848236
+annual	survey	4	0.09523810	2.74017567
+annual report	annual report acs	4	0.09523810	2.86533881
+annual report	awardees	4	0.09523810	2.74017567
+annual report	awardees 25th	4	0.09523810	2.80080029
+annual report	awardees 25th anniversary	4	0.09523810	2.86533881
+annual report	report	4	0.09523810	2.57765674
+annual report	report acs	4	0.09523810	2.86533881
+annual report	report acs scholars	4	0.09523810	3.08848236
+annual report	scholars	4	0.09523810	1.09321531
+annual report	scholars alumni	4	0.09523810	3.00843965
+annual report	scholars alumni survey	4	0.09523810	3.08848236
+annual report	survey	4	0.09523810	2.74017567
+annual report acs	awardees	4	0.09523810	3.02785774
+annual report acs	awardees 25th	4	0.09523810	3.08848236
+annual report acs	awardees 25th anniversary	4	0.09523810	3.15302088
+annual report acs	report	4	0.09523810	2.86533881
+annual report acs	scholars	4	0.09523810	1.38089739
+annual report acs	scholars alumni	4	0.09523810	3.29612173
+annual report acs	scholars alumni survey	4	0.09523810	3.37616443
+annual report acs	survey	4	0.09523810	3.02785774
+annually	awarded	4	0.09523810	3.62747886
+annually	funds	4	0.09523810	5.16792390
+annually	scholarship	4	0.09523810	4.33864455
+annually	scholarship funds	4	0.09523810	5.35024546
+annually	students	4	0.09523810	2.52886657
+applicants	returning	4	0.09523810	8.56912128
+application	application reviewers	2	0.04761905	2.93433168
+application	application reviewers originally	2	0.04761905	3.06786307
+application	application tips	2	0.04761905	2.66239797
+application	applying	2	0.04761905	2.71118813
+application	broadcast	2	0.04761905	2.76248142
+application	demystifying	2	0.04761905	3.22201375
+application	info	2	0.04761905	3.50969583
+application	info session	2	0.04761905	3.76101025
+application	info session demystifying	2	0.04761905	3.91516093
+application	january	2	0.04761905	2.81654865
+application	learn	2	0.04761905	2.04335876
+application	learn application	2	0.04761905	2.71118813
+application	learn application tips	2	0.04761905	2.71118813
+application	originally	2	0.04761905	2.81654865
+application	originally broadcast	2	0.04761905	2.87370706
+application	outs	2	0.04761905	2.52886657
+application	reviewers	2	0.04761905	2.81654865
+application	reviewers originally	2	0.04761905	2.93433168
+application	reviewers originally broadcast	2	0.04761905	2.99887020
+application	scholars	2	0.04761905	0.53359953
+application	scholars application	2	0.04761905	2.81654865
+application	scholars application reviewers	2	0.04761905	2.99887020
+application	scholars info	2	0.04761905	3.76101025
+application	scholars info session	2	0.04761905	4.09748249
+application	scholarship	2	0.04761905	2.39273440
+application	session	2	0.04761905	3.40433531
+application	session demystifying	2	0.04761905	3.50969583
+application	tips	2	0.04761905	2.66239797
+application	two	2	0.04761905	1.92273077
+application	two acs	2	0.04761905	2.71118813
+application	two acs scholars	2	0.04761905	2.81654865
+application reviewers	application tips	2	0.04761905	3.44515730
+application reviewers	broadcast	2	0.04761905	3.54524076
+application reviewers	january	2	0.04761905	3.59930798
+application reviewers	learn	2	0.04761905	2.82611810
+application reviewers	learn application	2	0.04761905	3.49394747
+application reviewers	learn application tips	2	0.04761905	3.49394747
+application reviewers	originally	2	0.04761905	3.59930798
+application reviewers	originally broadcast	2	0.04761905	3.65646640
+application reviewers	scholars	2	0.04761905	1.31635887
+application reviewers	tips	2	0.04761905	3.44515730
+application reviewers	two	2	0.04761905	2.70549011
+application reviewers	two acs	2	0.04761905	3.49394747
+application reviewers	two acs scholars	2	0.04761905	3.59930798
+application reviewers originally	application tips	2	0.04761905	3.57868870
+application reviewers originally	broadcast	2	0.04761905	3.67877216
+application reviewers originally	january	2	0.04761905	3.73283938
+application reviewers originally	learn	2	0.04761905	2.95964949
+application reviewers originally	learn application	2	0.04761905	3.62747886
+application reviewers originally	learn application tips	2	0.04761905	3.62747886
+application reviewers originally	scholars	2	0.04761905	1.44989026
+application reviewers originally	tips	2	0.04761905	3.57868870
+application reviewers originally	two	2	0.04761905	2.83902150
+application reviewers originally	two acs	2	0.04761905	3.62747886
+application reviewers originally	two acs scholars	2	0.04761905	3.73283938
+application tips	applying	2	0.04761905	3.22201375
+application tips	broadcast	2	0.04761905	3.27330705
+application tips	learn	2	0.04761905	2.55418438
+application tips	originally	2	0.04761905	3.32737427
+application tips	originally broadcast	2	0.04761905	3.38453268
+application tips	outs	2	0.04761905	3.03969220
+application tips	reviewers	2	0.04761905	3.32737427
+application tips	reviewers originally	2	0.04761905	3.44515730
+application tips	reviewers originally broadcast	2	0.04761905	3.50969583
+application tips	scholars	2	0.04761905	1.04442515
+application tips	scholars application	2	0.04761905	3.32737427
+application tips	scholars application reviewers	2	0.04761905	3.50969583
+application tips	two	2	0.04761905	2.43355639
+application tips	two acs	2	0.04761905	3.22201375
+application tips	two acs scholars	2	0.04761905	3.32737427
+applying	explains	2	0.04761905	3.43332285
+applying	ins	2	0.04761905	3.27080392
+applying	learn	2	0.04761905	2.60297455
+applying	learn application	2	0.04761905	3.27080392
+applying	learn application tips	2	0.04761905	3.27080392
+applying	mahalia	2	0.04761905	3.78162954
+applying	mahalia randle	2	0.04761905	3.96395110
+applying	mahalia randle explains	2	0.04761905	3.86864092
+applying	manager mahalia	2	0.04761905	4.06931161
+applying	manager mahalia randle	2	0.04761905	4.32062604
+applying	outs	2	0.04761905	3.08848236
+applying	program manager mahalia	2	0.04761905	4.32062604
+applying	randle	2	0.04761905	3.70158683
+applying	randle explains	2	0.04761905	3.62747886
+applying	scholars	2	0.04761905	1.09321531
+applying	tips	2	0.04761905	3.22201375
+available	demonstrated	4	0.09523810	3.34741502
+available	demonstrated financial	4	0.09523810	3.51446910
+available	demonstrated financial need	4	0.09523810	3.60977928
+available	determined	4	0.09523810	2.96792540
+available	financial	4	0.09523810	3.25560747
+available	financial need	4	0.09523810	3.34741502
+available	funding	4	0.09523810	2.58015987
+available	need	4	0.09523810	3.18778487
+available	school	4	0.09523810	2.70353889
+available	school year	4	0.09523810	3.27330705
+available	school year demonstrated	4	0.09523810	3.51446910
+available	year	5	0.11904762	2.42193586
+available	year demonstrated	4	0.09523810	3.42745773
+available	year demonstrated financial	4	0.09523810	3.60977928
+available funding	demonstrated	4	0.09523810	3.43922257
+available funding	demonstrated financial	4	0.09523810	3.60627665
+available funding	demonstrated financial need	4	0.09523810	3.70158683
+available funding	determined	4	0.09523810	3.05973295
+available funding	financial	4	0.09523810	3.34741502
+available funding	financial need	4	0.09523810	3.43922257
+available funding	need	4	0.09523810	3.27959242
+available funding	school	4	0.09523810	2.79534644
+available funding	school year	4	0.09523810	3.36511460
+available funding	school year demonstrated	4	0.09523810	3.60627665
+available funding	year	4	0.09523810	2.29059986
+available funding	year demonstrated	4	0.09523810	3.51926528
+available funding	year demonstrated financial	4	0.09523810	3.70158683
+award	awards	4	0.09523810	2.51233727
+award	demonstrated	4	0.09523810	3.27959242
+award	demonstrated financial	4	0.09523810	3.44664651
+award	demonstrated financial need	4	0.09523810	3.54195669
+award	determined	4	0.09523810	2.90010280
+award	financial	4	0.09523810	3.18778487
+award	financial need	4	0.09523810	3.27959242
+award	number	4	0.09523810	4.23510387
+award	school	5	0.11904762	2.85885984
+award	school year	4	0.09523810	3.20548445
+award	school year demonstrated	4	0.09523810	3.44664651
+award	year	4	0.09523810	2.13096971
+award	year demonstrated	4	0.09523810	3.35963513
+award	year demonstrated financial	4	0.09523810	3.54195669
+award amounts	awards	4	0.09523810	2.52886657
+award amounts	demonstrated	4	0.09523810	3.29612173
+award amounts	demonstrated financial	4	0.09523810	3.46317581
+award amounts	demonstrated financial need	4	0.09523810	3.55848599
+award amounts	determined	4	0.09523810	2.91663210
+award amounts	financial	4	0.09523810	3.20431418
+award amounts	financial need	4	0.09523810	3.29612173
+award amounts	need	4	0.09523810	3.13649158
+award amounts	number	4	0.09523810	4.25163317
+award amounts	school	4	0.09523810	2.65224559
+award amounts	school year	4	0.09523810	3.22201375
+award amounts	school year demonstrated	4	0.09523810	3.46317581
+award amounts	year	4	0.09523810	2.14749902
+award amounts	year demonstrated	4	0.09523810	3.37616443
+award amounts	year demonstrated financial	4	0.09523810	3.55848599
+awarded	careers	4	0.09523810	2.58015987
+awarded	careers selected	4	0.09523810	2.52886657
+awarded	careers selected recipients	4	0.09523810	2.46432805
+awarded	chemistry	4	0.09523810	1.00281027
+awarded	chemistry related	4	0.09523810	1.46991954
+awarded	chemistry related careers	4	0.09523810	2.75201012
+awarded	funds	4	0.09523810	3.44515730
+awarded	over	4	0.09523810	1.80292957
+awarded	per	4	0.09523810	2.59785944
+awarded	per academic	4	0.09523810	2.75201012
+awarded	per academic year	4	0.09523810	2.67196742
+awarded	pursue	4	0.09523810	2.24118450
+awarded	pursue chemistry	4	0.09523810	2.29247779
+awarded	pursue chemistry related	4	0.09523810	2.40370343
+awarded	recipients	4	0.09523810	2.20437053
+awarded	related	4	0.09523810	1.33494410
+awarded	related careers	4	0.09523810	2.67196742
+awarded	related careers selected	4	0.09523810	2.59785944
+awarded	scholarship	4	0.09523810	2.61587795
+awarded	scholarship funds	4	0.09523810	3.62747886
+awarded	selected	4	0.09523810	2.34654502
+awarded	selected recipients	4	0.09523810	2.29247779
+awarded	students	4	0.09523810	0.80609998
+awarded	students annually	4	0.09523810	3.85062241
+awarded	year	4	0.09523810	1.52334471
+awardees	report	4	0.09523810	2.74017567
+awardees	report acs	4	0.09523810	3.02785774
+awardees	report acs scholars	4	0.09523810	3.25100129
+awardees	scholars	4	0.09523810	1.25573424
+awardees	scholars alumni	4	0.09523810	3.17095858
+awardees	scholars alumni survey	4	0.09523810	3.25100129
+awardees 25th	report	4	0.09523810	2.80080029
+awardees 25th	report acs	4	0.09523810	3.08848236
+awardees 25th	report acs scholars	4	0.09523810	3.31162591
+awardees 25th	scholars	4	0.09523810	1.31635887
+awardees 25th	scholars alumni	4	0.09523810	3.23158320
+awardees 25th	scholars alumni survey	4	0.09523810	3.31162591
+awardees 25th	survey	4	0.09523810	2.96331922
+awardees 25th anniversary	report	4	0.09523810	2.86533881
+awardees 25th anniversary	report acs	4	0.09523810	3.15302088
+awardees 25th anniversary	report acs scholars	4	0.09523810	3.37616443
+awardees 25th anniversary	scholars	4	0.09523810	1.38089739
+awardees 25th anniversary	scholars alumni	4	0.09523810	3.29612173
+awardees 25th anniversary	scholars alumni survey	4	0.09523810	3.37616443
+awardees 25th anniversary	survey	4	0.09523810	3.02785774
+awards	determined	4	0.09523810	2.29247779
+awards	historically	4	0.09523810	2.05886294
+awards	historically underrepresented	4	0.09523810	2.01804095
+awards	historically underrepresented groups	4	0.09523810	1.97882024
+awards	number	4	0.09523810	3.62747886
+awards	program	4	0.09523810	1.29049234
+awards	renewable	4	0.09523810	2.25376328
+awards	renewable scholarships	4	0.09523810	2.34654502
+awards	scholars	4	0.09523810	0.75674308
+awards	scholars program	4	0.09523810	1.82742059
+awards	scholarships	4	0.09523810	1.92273077
+awards	school	4	0.09523810	2.02809129
+awards	school year	4	0.09523810	2.59785944
+awards	school year demonstrated	4	0.09523810	2.83902150
+awards	students	4	0.09523810	0.80609998
+awards	undergraduate	4	0.09523810	1.54803732
+awards	undergraduate students	4	0.09523810	1.94107991
+awards	underrepresented	4	0.09523810	1.47571666
+awards	underrepresented groups	4	0.09523810	2.05886294
+awards	year	4	0.09523810	1.52334471
+awards	year demonstrated	4	0.09523810	2.75201012
+awards	year demonstrated financial	4	0.09523810	2.93433168
+awards renewable	groups	4	0.09523810	2.66103835
+awards renewable	historically	4	0.09523810	2.61847873
+awards renewable	historically underrepresented	4	0.09523810	2.57765674
+awards renewable	historically underrepresented groups	4	0.09523810	2.53843602
+awards renewable	program	4	0.09523810	1.85010813
+awards renewable	scholars	4	0.09523810	1.31635887
+awards renewable	scholars program	4	0.09523810	2.38703638
+awards renewable	scholarships	4	0.09523810	2.48234656
+awards renewable	students	4	0.09523810	1.36571576
+awards renewable	undergraduate	4	0.09523810	2.10765311
+awards renewable	undergraduate students	4	0.09523810	2.50069570
+awards renewable	underrepresented	4	0.09523810	2.03533245
+awards renewable	underrepresented groups	4	0.09523810	2.61847873
+awards renewable scholarships	groups	4	0.09523810	2.72557687
+awards renewable scholarships	historically	4	0.09523810	2.68301725
+awards renewable scholarships	historically underrepresented	4	0.09523810	2.64219526
+awards renewable scholarships	historically underrepresented groups	4	0.09523810	2.60297455
+awards renewable scholarships	program	4	0.09523810	1.91464665
+awards renewable scholarships	scholars	4	0.09523810	1.38089739
+awards renewable scholarships	scholars program	4	0.09523810	2.45157490
+awards renewable scholarships	students	4	0.09523810	1.43025428
+awards renewable scholarships	undergraduate	4	0.09523810	2.17219163
+awards renewable scholarships	undergraduate students	4	0.09523810	2.56523422
+awards renewable scholarships	underrepresented	4	0.09523810	2.09987097
+awards renewable scholarships	underrepresented groups	4	0.09523810	2.68301725
+bachelor	chemical	5	0.11904762	2.05041657
+bachelor	chemical science	4	0.09523810	3.63915389
+bachelor	chemistry	4	0.09523810	1.73232509
+bachelor	chemistry phds	4	0.09523810	3.19384288
+bachelor	chemistry phds graduation	4	0.09523810	3.25838140
+bachelor	degrees	5	0.11904762	3.27180442
+bachelor	earn	4	0.09523810	3.40148224
+bachelor	earn about	4	0.09523810	3.48152495
+bachelor	phds	4	0.09523810	3.25838140
+bachelor	phds graduation	4	0.09523810	3.32737427
+bachelor	phds graduation data	4	0.09523810	3.40148224
+bachelor	science	4	0.09523810	3.40148224
+back	profiles	2	0.04761905	5.72130914
+becoming	interested	4	0.09523810	4.70839157
+becoming	scholar	5	0.11904762	3.41092843
+benefits	member	7	0.16666667	8.00950550
+better	chemist	4	0.09523810	3.59238754
+better	cookies	2	0.04761905	2.02377162
+better	made	4	0.09523810	3.69774806
+better	program	4	0.09523810	1.94854820
+better	program made	4	0.09523810	4.10321317
+better	remember	2	0.04761905	3.33002328
+better	remember users	2	0.04761905	3.59238754
+better	scholars	4	0.09523810	1.41479894
+better	scholars program	4	0.09523810	2.48547645
+better	scholars program made	4	0.09523810	4.50867827
+better	understand	2	0.04761905	3.59238754
+better	understand ways	2	0.04761905	3.69774806
+better	use	2	0.04761905	1.99299997
+better	use cookies	2	0.04761905	3.06175929
+better	users	2	0.04761905	3.49707736
+better	ways	2	0.04761905	3.41006599
+better chemist	made	4	0.09523810	4.17467213
+better chemist	program	4	0.09523810	2.42547227
+better chemist	program made	4	0.09523810	4.58013724
+better chemist	scholars	4	0.09523810	1.89172301
+better chemist	scholars program	4	0.09523810	2.96240052
+better chemist	scholars program made	4	0.09523810	4.98560235
+better understand	cookies	2	0.04761905	3.44515730
+better understand	remember	2	0.04761905	4.75140896
+better understand	remember users	2	0.04761905	5.01377322
+better understand	use	2	0.04761905	3.41438565
+better understand	use cookies	2	0.04761905	4.48314497
+better understand	users	2	0.04761905	4.91846304
+better understand	ways	2	0.04761905	4.83145167
+better understand ways	cookies	2	0.04761905	3.59930798
+better understand ways	remember	2	0.04761905	4.90555964
+better understand ways	remember users	2	0.04761905	5.16792390
+better understand ways	use	2	0.04761905	3.56853633
+better understand ways	use cookies	2	0.04761905	4.63729565
+better understand ways	users	2	0.04761905	5.07261372
+broadcast	january	2	0.04761905	3.42745773
+broadcast	learn application tips	2	0.04761905	3.32209721
+broadcast	originally	2	0.04761905	3.42745773
+broadcast	reviewers	2	0.04761905	3.42745773
+broadcast	reviewers originally	2	0.04761905	3.54524076
+broadcast	scholars	2	0.04761905	1.14450861
+broadcast	scholars application	2	0.04761905	3.42745773
+broadcast	scholars application reviewers	2	0.04761905	3.60977928
+broadcast	tips	2	0.04761905	3.27330705
+broadcast	two	2	0.04761905	2.53363985
+broadcast	two acs	2	0.04761905	3.32209721
+broadcast	two acs scholars	2	0.04761905	3.42745773
+bronx	cambridge	4	0.09523810	4.83145167
+bronx	high	4	0.09523810	4.96498306
+bronx	high school	4	0.09523810	5.01377322
+bronx	rhodes	4	0.09523810	4.83145167
+bronx	rhodes scholar	4	0.09523810	5.01377322
+bronx	scholar	4	0.09523810	2.80001934
+bronx	school	4	0.09523810	3.41438565
+cambridge	high school	4	0.09523810	5.16792390
+cambridge	rhodes	4	0.09523810	4.98560235
+cambridge	rhodes scholar	4	0.09523810	5.16792390
+cambridge	scholar	4	0.09523810	2.95417002
+cambridge	school	4	0.09523810	3.56853633
+canada	north	7	0.16666667	4.42598656
+canada	north america	7	0.16666667	4.83145167
+canada	org	7	0.16666667	2.88554152
+canada	outside	7	0.16666667	4.13830449
+canada	outside north	7	0.16666667	4.83145167
+canada	outside north america	7	0.16666667	5.52459885
+canada	service acs	7	0.16666667	3.57868870
+canada	service acs org	7	0.16666667	3.73283938
+canada	usa service acs	7	0.16666667	3.73283938
+career	exciting	2	0.04761905	4.80792117
+career	exciting part	2	0.04761905	5.09560324
+career	far	2	0.04761905	4.24830538
+career	impacted	2	0.04761905	4.58477762
+career	influence	4	0.09523810	5.09560324
+career	life	2	0.04761905	4.24830538
+career	most	2	0.04761905	4.24830538
+career	most exciting	2	0.04761905	5.09560324
+career	most exciting part	2	0.04761905	5.50106835
+career	part	2	0.04761905	4.58477762
+career	rest	4	0.09523810	5.09560324
+career	scholars	3	0.07142857	1.42635976
+career	scholars impacted	2	0.04761905	5.09560324
+career	stay	4	0.09523810	5.09560324
+careers	chemistry	5	0.11904762	1.90140142
+careers	chemistry related	4	0.09523810	2.14536714
+careers	chemistry related disciplines	4	0.09523810	2.65426784
+careers	disciplines	4	0.09523810	2.86784194
+careers	intending	4	0.09523810	2.73431055
+careers	pursue	4	0.09523810	2.91663210
+careers	pursue chemistry	4	0.09523810	2.96792540
+careers	pursue chemistry related	4	0.09523810	3.07915103
+careers	recipients	4	0.09523810	2.87981813
+careers	related	4	0.09523810	2.01039171
+careers	related disciplines	4	0.09523810	2.73431055
+careers	selected	4	0.09523810	3.02199262
+careers	selected recipients	4	0.09523810	2.96792540
+careers selected	chemistry	4	0.09523810	1.62696458
+careers selected	chemistry related	4	0.09523810	2.09407385
+careers selected	chemistry related disciplines	4	0.09523810	2.60297455
+careers selected	disciplines	4	0.09523810	2.81654865
+careers selected	intending	4	0.09523810	2.68301725
+careers selected	per	4	0.09523810	3.22201375
+careers selected	per academic	4	0.09523810	3.37616443
+careers selected	per academic year	4	0.09523810	3.29612173
+careers selected	pursue	4	0.09523810	2.86533881
+careers selected	pursue chemistry	4	0.09523810	2.91663210
+careers selected	pursue chemistry related	4	0.09523810	3.02785774
+careers selected	recipients	4	0.09523810	2.82852484
+careers selected	related	4	0.09523810	1.95909841
+careers selected	related disciplines	4	0.09523810	2.68301725
+careers selected recipients	chemistry	4	0.09523810	1.56242606
+careers selected recipients	chemistry related	4	0.09523810	2.02953533
+careers selected recipients	chemistry related disciplines	4	0.09523810	2.53843602
+careers selected recipients	disciplines	4	0.09523810	2.75201012
+careers selected recipients	intending	4	0.09523810	2.61847873
+careers selected recipients	per	4	0.09523810	3.15747523
+careers selected recipients	per academic	4	0.09523810	3.31162591
+careers selected recipients	per academic year	4	0.09523810	3.23158320
+careers selected recipients	pursue	4	0.09523810	2.80080029
+careers selected recipients	pursue chemistry	4	0.09523810	2.85209358
+careers selected recipients	pursue chemistry related	4	0.09523810	2.96331922
+careers selected recipients	related	4	0.09523810	1.89455989
+careers selected recipients	related disciplines	4	0.09523810	2.61847873
+century	challenges	4	0.09523810	2.68301725
+century	challenges underrepresented	4	0.09523810	2.73431055
+century	diverse	4	0.09523810	2.84553618
+century	diverse scientific	4	0.09523810	2.90616080
+century	diverse scientific leaders	4	0.09523810	2.97069933
+century	leaders	4	0.09523810	2.78837777
+century	make	4	0.09523810	2.73431055
+century	now	4	0.09523810	2.78837777
+century	now make	4	0.09523810	2.84553618
+century	scientific	4	0.09523810	2.84553618
+century	scientific leaders	4	0.09523810	2.90616080
+century	students	4	0.09523810	1.24793273
+century	students now	4	0.09523810	2.84553618
+century	students now make	4	0.09523810	2.90616080
+century	tackle	4	0.09523810	2.58770707
+century	tackle 21st	4	0.09523810	2.73431055
+century	underrepresented	4	0.09523810	1.91754941
+century challenges	diverse	4	0.09523810	2.90269460
+century challenges	diverse scientific	4	0.09523810	2.96331922
+century challenges	diverse scientific leaders	4	0.09523810	3.02785774
+century challenges	leaders	4	0.09523810	2.84553618
+century challenges	make	4	0.09523810	2.79146896
+century challenges	now	4	0.09523810	2.84553618
+century challenges	now make	4	0.09523810	2.90269460
+century challenges	scientific	4	0.09523810	2.90269460
+century challenges	scientific leaders	4	0.09523810	2.96331922
+century challenges	students	4	0.09523810	1.30509114
+century challenges	students now	4	0.09523810	2.90269460
+century challenges	students now make	4	0.09523810	2.96331922
+century challenges	tackle	4	0.09523810	2.64486549
+century challenges	tackle 21st	4	0.09523810	2.79146896
+century challenges	third	4	0.09523810	2.84553618
+century challenges	underrepresented	4	0.09523810	1.97470782
+century challenges underrepresented	diverse	4	0.09523810	2.96331922
+century challenges underrepresented	diverse scientific	4	0.09523810	3.02394384
+century challenges underrepresented	diverse scientific leaders	4	0.09523810	3.08848236
+century challenges underrepresented	leaders	4	0.09523810	2.90616080
+century challenges underrepresented	make	4	0.09523810	2.85209358
+century challenges underrepresented	now	4	0.09523810	2.90616080
+century challenges underrepresented	now make	4	0.09523810	2.96331922
+century challenges underrepresented	scientific	4	0.09523810	2.96331922
+century challenges underrepresented	scientific leaders	4	0.09523810	3.02394384
+century challenges underrepresented	students	4	0.09523810	1.36571576
+century challenges underrepresented	students now	4	0.09523810	2.96331922
+century challenges underrepresented	students now make	4	0.09523810	3.02394384
+century challenges underrepresented	tackle	4	0.09523810	2.70549011
+century challenges underrepresented	tackle 21st	4	0.09523810	2.85209358
+century challenges underrepresented	third	4	0.09523810	2.90616080
+challenge	diverse	4	0.09523810	3.17095858
+challenge	diverse scientific	4	0.09523810	3.23158320
+challenge	diverse scientific leaders	4	0.09523810	3.29612173
+challenge	faced	4	0.09523810	3.70158683
+challenge	fields	4	0.09523810	3.70158683
+challenge	generation	4	0.09523810	3.29612173
+challenge	leaders	4	0.09523810	3.11380017
+challenge	nation	4	0.09523810	3.60627665
+challenge	producing	4	0.09523810	3.70158683
+challenge	related	4	0.09523810	2.10219926
+challenge	related fields	4	0.09523810	3.70158683
+challenge	scientific	4	0.09523810	3.17095858
+challenge	scientific leaders	4	0.09523810	3.23158320
+challenges	diverse	4	0.09523810	2.74017567
+challenges	diverse scientific	4	0.09523810	2.80080029
+challenges	diverse scientific leaders	4	0.09523810	2.86533881
+challenges	leaders	4	0.09523810	2.68301725
+challenges	make	4	0.09523810	2.62895003
+challenges	now	4	0.09523810	2.68301725
+challenges	now make	4	0.09523810	2.74017567
+challenges	scientific	4	0.09523810	2.74017567
+challenges	scientific leaders	4	0.09523810	2.80080029
+challenges	students	4	0.09523810	1.14257221
+challenges	students now	4	0.09523810	2.74017567
+challenges	students now make	4	0.09523810	2.80080029
+challenges	tackle	4	0.09523810	2.48234656
+challenges	tackle 21st	4	0.09523810	2.62895003
+challenges	tackle 21st century	4	0.09523810	2.80080029
+challenges	third	4	0.09523810	2.68301725
+challenges	underrepresented	4	0.09523810	1.81218890
+challenges underrepresented	diverse	4	0.09523810	2.79146896
+challenges underrepresented	diverse scientific	4	0.09523810	2.85209358
+challenges underrepresented	diverse scientific leaders	4	0.09523810	2.91663210
+challenges underrepresented	leaders	4	0.09523810	2.73431055
+challenges underrepresented	make	4	0.09523810	2.68024333
+challenges underrepresented	now	4	0.09523810	2.73431055
+challenges underrepresented	now make	4	0.09523810	2.79146896
+challenges underrepresented	scientific	4	0.09523810	2.79146896
+challenges underrepresented	scientific leaders	4	0.09523810	2.85209358
+challenges underrepresented	students	4	0.09523810	1.19386551
+challenges underrepresented	students now	4	0.09523810	2.79146896
+challenges underrepresented	students now make	4	0.09523810	2.85209358
+challenges underrepresented	tackle	4	0.09523810	2.53363985
+challenges underrepresented	tackle 21st	4	0.09523810	2.68024333
+challenges underrepresented	tackle 21st century	4	0.09523810	2.85209358
+challenges underrepresented	third	4	0.09523810	2.73431055
+chemical	chemistry	5	0.11904762	0.41899975
+chemical	chemistry related	4	0.09523810	0.66296547
+chemical	chemistry related disciplines	4	0.09523810	1.17186617
+chemical	citizens yet	4	0.09523810	2.12737761
+chemical	copyright	7	0.16666667	2.63820324
+chemical	degrees	5	0.11904762	1.73533553
+chemical	disciplines	4	0.09523810	1.38544027
+chemical	discoveries	4	0.09523810	2.23273813
+chemical	earn	4	0.09523810	1.86501335
+chemical	earn about	4	0.09523810	1.94505606
+chemical	era	4	0.09523810	2.35052116
+chemical	faced	4	0.09523810	2.12737761
+chemical	fields	4	0.09523810	2.12737761
+chemical	groups	4	0.09523810	1.29446849
+chemical	historically	4	0.09523810	1.25190888
+chemical	historically underrepresented	4	0.09523810	1.21108688
+chemical	historically underrepresented groups	4	0.09523810	1.17186617
+chemical	industry	2	0.35714286	4.42996271
+chemical	intending	4	0.09523810	1.25190888
+chemical	majoring	4	0.09523810	1.48552373
+chemical	nation	4	0.09523810	2.03206743
+chemical	phenomenal	4	0.09523810	2.35052116
+chemical	phenomenal discoveries	4	0.09523810	2.35052116
+chemical	program	5	0.11904762	0.70668183
+chemical	program american	4	0.09523810	2.63820324
+chemical	related	4	0.09523810	0.52799004
+chemical	related disciplines	4	0.09523810	1.25190888
+chemical	related fields	4	0.09523810	2.12737761
+chemical	scholars	5	0.11904762	0.17293256
+chemical	scholars program	5	0.11904762	1.24361007
+chemical	scholars program american	4	0.09523810	3.04366835
+chemical	science	6	0.45238095	3.42315797
+chemical	science bachelor	4	0.09523810	2.03206743
+chemical	sciences	6	0.45238095	2.60371706
+chemical	sciences majoring	4	0.09523810	1.48552373
+chemical	society	7	0.16666667	2.17118024
+chemical	students	5	0.11904762	0.22228946
+chemical	undergraduate	5	0.11904762	0.96422680
+chemical	undergraduate students	5	0.11904762	1.35726939
+chemical	underrepresented	4	0.09523810	0.66876259
+chemical	underrepresented groups	4	0.09523810	1.25190888
+chemical	yet	4	0.09523810	2.03206743
+chemical science	chemistry	5	0.11904762	2.23088063
+chemical science	chemistry phds	4	0.09523810	3.46925486
+chemical science	chemistry phds graduation	4	0.09523810	3.53379338
+chemical science	citizens yet	4	0.09523810	3.93925849
+chemical science	degrees	4	0.09523810	3.32407285
+chemical science	earn	4	0.09523810	3.67689422
+chemical science	earn about	4	0.09523810	3.75693693
+chemical science	yet	4	0.09523810	3.84394831
+chemical science bachelor	chemistry	4	0.09523810	1.85010813
+chemical science bachelor	chemistry phds	4	0.09523810	3.31162591
+chemical science bachelor	chemistry phds graduation	4	0.09523810	3.37616443
+chemical science bachelor	citizens yet	4	0.09523810	3.78162954
+chemical science bachelor	degrees	4	0.09523810	3.16644390
+chemical science bachelor	earn	4	0.09523810	3.51926528
+chemical science bachelor	earn about	4	0.09523810	3.59930798
+chemical science bachelor	phds	4	0.09523810	3.37616443
+chemical science bachelor	phds graduation	4	0.09523810	3.44515730
+chemical science bachelor	phds graduation data	4	0.09523810	3.51926528
+chemical science bachelor	yet	4	0.09523810	3.68631936
+chemical sciences	chemistry	5	0.11904762	1.30006179
+chemical sciences	chemistry related	4	0.09523810	1.54402751
+chemical sciences	chemistry related disciplines	4	0.09523810	2.05292821
+chemical sciences	disciplines	4	0.09523810	2.26650231
+chemical sciences	discoveries	4	0.09523810	3.11380017
+chemical sciences	era	4	0.09523810	3.23158320
+chemical sciences	faced	4	0.09523810	3.00843965
+chemical sciences	fields	4	0.09523810	3.00843965
+chemical sciences	groups	4	0.09523810	2.17553053
+chemical sciences	historically	4	0.09523810	2.13297092
+chemical sciences	historically underrepresented	4	0.09523810	2.09214892
+chemical sciences	historically underrepresented groups	4	0.09523810	2.05292821
+chemical sciences	intending	4	0.09523810	2.13297092
+chemical sciences	majoring	4	0.09523810	2.36658577
+chemical sciences	nation	4	0.09523810	2.91312947
+chemical sciences	phenomenal	4	0.09523810	3.23158320
+chemical sciences	phenomenal discoveries	4	0.09523810	3.23158320
+chemical sciences	related	4	0.09523810	1.40905208
+chemical sciences	related disciplines	4	0.09523810	2.13297092
+chemical sciences	related fields	4	0.09523810	3.00843965
+chemical sciences	students	5	0.11904762	1.10335150
+chemical sciences	undergraduate	5	0.11904762	1.84528884
+chemical sciences	undergraduate students	5	0.11904762	2.23833143
+chemical sciences	underrepresented	4	0.09523810	1.54982463
+chemical sciences	underrepresented groups	4	0.09523810	2.13297092
+chemical sciences majoring	chemistry	4	0.09523810	1.39057580
+chemical sciences majoring	chemistry related	4	0.09523810	1.85768507
+chemical sciences majoring	chemistry related disciplines	4	0.09523810	2.36658577
+chemical sciences majoring	disciplines	4	0.09523810	2.58015987
+chemical sciences majoring	groups	4	0.09523810	2.48918809
+chemical sciences majoring	historically	4	0.09523810	2.44662847
+chemical sciences majoring	historically underrepresented	4	0.09523810	2.40580648
+chemical sciences majoring	historically underrepresented groups	4	0.09523810	2.36658577
+chemical sciences majoring	intending	4	0.09523810	2.44662847
+chemical sciences majoring	pursue	4	0.09523810	2.62895003
+chemical sciences majoring	pursue chemistry	4	0.09523810	2.68024333
+chemical sciences majoring	pursue chemistry related	4	0.09523810	2.79146896
+chemical sciences majoring	related	4	0.09523810	1.72270964
+chemical sciences majoring	related disciplines	4	0.09523810	2.44662847
+chemical sciences majoring	students	4	0.09523810	1.19386551
+chemical sciences majoring	undergraduate	4	0.09523810	1.93580285
+chemical sciences majoring	undergraduate students	4	0.09523810	2.32884544
+chemical sciences majoring	underrepresented	4	0.09523810	1.86348219
+chemical sciences majoring	underrepresented groups	4	0.09523810	2.44662847
+chemical society	copyright	7	0.16666667	4.27183588
+chemical society	program	5	0.11904762	2.34031447
+chemical society	program american	4	0.09523810	4.27183588
+chemical society	scholars	5	0.11904762	1.80656520
+chemical society	scholars program	5	0.11904762	2.87724271
+chemical society	scholars program american	4	0.09523810	4.67730099
+chemist	made	4	0.09523810	4.06931161
+chemist	program	4	0.09523810	2.32011176
+chemist	program made	4	0.09523810	4.47477672
+chemist	scholars	4	0.09523810	1.78636250
+chemist	scholars program	4	0.09523810	2.85704001
+chemist	scholars program made	4	0.09523810	4.88024183
+chemistry	chemistry related	4	0.09523810	0.56801755
+chemistry	chemistry related careers	4	0.09523810	1.85010813
+chemistry	chemistry related disciplines	4	0.09523810	1.07691824
+chemistry	cures	4	0.09523810	2.94872042
+chemistry	current	4	0.09523810	1.16743225
+chemistry	current paradigm	4	0.09523810	1.29049234
+chemistry	data	4	0.09523810	1.62696458
+chemistry	data shows	4	0.09523810	1.69595745
+chemistry	degrees	4	0.09523810	1.41724405
+chemistry	disciplines	4	0.09523810	1.29049234
+chemistry	find	4	0.09523810	2.94872042
+chemistry	find cures	4	0.09523810	3.23640249
+chemistry	full	4	0.09523810	1.66086613
+chemistry	full time	4	0.09523810	1.75101723
+chemistry	graduation	4	0.09523810	1.77006542
+chemistry	graduation data	4	0.09523810	1.85010813
+chemistry	graduation data shows	4	0.09523810	1.93711951
+chemistry	groups	4	0.09523810	1.19952056
+chemistry	historically underrepresented	4	0.09523810	1.11613895
+chemistry	historically underrepresented groups	4	0.09523810	1.07691824
+chemistry	intending	4	0.09523810	1.15696095
+chemistry	majoring	4	0.09523810	1.39057580
+chemistry	paradigm	4	0.09523810	1.24397233
+chemistry	phds	4	0.09523810	1.62696458
+chemistry	phds graduation	4	0.09523810	1.69595745
+chemistry	phds graduation data	4	0.09523810	1.77006542
+chemistry	pursue	4	0.09523810	1.33928251
+chemistry	pursue chemistry	4	0.09523810	1.39057580
+chemistry	pursue chemistry related	4	0.09523810	1.50180144
+chemistry	recipients	4	0.09523810	1.30246853
+chemistry	related	5	0.11904762	0.65618566
+chemistry	related careers	4	0.09523810	1.77006542
+chemistry	related careers selected	4	0.09523810	1.69595745
+chemistry	related disciplines	4	0.09523810	1.15696095
+chemistry	related roles	4	0.09523810	1.77006542
+chemistry	roles	4	0.09523810	1.62696458
+chemistry	scholar	5	0.11904762	0.73496654
+chemistry	scholar alumni	4	0.09523810	1.56242606
+chemistry	scholar alumni working	4	0.09523810	2.03242969
+chemistry	science	5	0.11904762	1.99320897
+chemistry	science bachelor	4	0.09523810	1.93711951
+chemistry	sciences	5	0.11904762	1.17376807
+chemistry	sciences majoring	4	0.09523810	1.39057580
+chemistry	selected	4	0.09523810	1.44464302
+chemistry	selected recipients	4	0.09523810	1.39057580
+chemistry	shows	4	0.09523810	1.56242606
+chemistry	time	4	0.09523810	1.32685999
+chemistry	underrepresented	4	0.09523810	0.57381466
+chemistry	underrepresented groups	4	0.09523810	1.15696095
+chemistry	using	4	0.09523810	2.94872042
+chemistry	working	4	0.09523810	1.73232509
+chemistry	working full	4	0.09523810	1.93711951
+chemistry	working full time	4	0.09523810	2.03242969
+chemistry phds	current	4	0.09523810	2.62895003
+chemistry phds	current paradigm	4	0.09523810	2.75201012
+chemistry phds	data	4	0.09523810	3.08848236
+chemistry phds	data shows	4	0.09523810	3.15747523
+chemistry phds	degrees	4	0.09523810	2.87876183
+chemistry phds	graduation	4	0.09523810	3.23158320
+chemistry phds	graduation data	4	0.09523810	3.31162591
+chemistry phds	graduation data shows	4	0.09523810	3.39863729
+chemistry phds	paradigm	4	0.09523810	2.70549011
+chemistry phds	science	4	0.09523810	3.23158320
+chemistry phds	science bachelor	4	0.09523810	3.39863729
+chemistry phds	shows	4	0.09523810	3.02394384
+chemistry phds graduation	current	4	0.09523810	2.69348855
+chemistry phds graduation	current paradigm	4	0.09523810	2.81654865
+chemistry phds graduation	data	4	0.09523810	3.15302088
+chemistry phds graduation	data shows	4	0.09523810	3.22201375
+chemistry phds graduation	degrees	4	0.09523810	2.94330035
+chemistry phds graduation	moving	4	0.09523810	2.86533881
+chemistry phds graduation	moving students	4	0.09523810	2.81654865
+chemistry phds graduation	paradigm	4	0.09523810	2.77002863
+chemistry phds graduation	science	4	0.09523810	3.29612173
+chemistry phds graduation	science bachelor	4	0.09523810	3.46317581
+chemistry phds graduation	shows	4	0.09523810	3.08848236
+chemistry related	chemistry related careers	4	0.09523810	2.31721740
+chemistry related	chemistry related disciplines	4	0.09523810	1.54402751
+chemistry related	disciplines	4	0.09523810	1.75760161
+chemistry related	full	4	0.09523810	2.12797540
+chemistry related	full time	4	0.09523810	2.21812650
+chemistry related	groups	4	0.09523810	1.66662983
+chemistry related	historically underrepresented	4	0.09523810	1.58324823
+chemistry related	historically underrepresented groups	4	0.09523810	1.54402751
+chemistry related	intending	4	0.09523810	1.62407022
+chemistry related	majoring	4	0.09523810	1.85768507
+chemistry related	pursue	4	0.09523810	1.80639178
+chemistry related	pursue chemistry	4	0.09523810	1.85768507
+chemistry related	pursue chemistry related	4	0.09523810	1.96891071
+chemistry related	recipients	4	0.09523810	1.76957780
+chemistry related	related	4	0.09523810	0.90015138
+chemistry related	related careers	4	0.09523810	2.23717469
+chemistry related	related careers selected	4	0.09523810	2.16306672
+chemistry related	related disciplines	4	0.09523810	1.62407022
+chemistry related	roles	4	0.09523810	2.09407385
+chemistry related	scholar	5	0.11904762	1.20207581
+chemistry related	scholar alumni	4	0.09523810	2.02953533
+chemistry related	scholar alumni working	4	0.09523810	2.49953896
+chemistry related	sciences	4	0.09523810	1.41773379
+chemistry related	sciences majoring	4	0.09523810	1.85768507
+chemistry related	selected	4	0.09523810	1.91175229
+chemistry related	selected recipients	4	0.09523810	1.85768507
+chemistry related	time	4	0.09523810	1.79396926
+chemistry related	underrepresented	4	0.09523810	1.04092394
+chemistry related	underrepresented groups	4	0.09523810	1.62407022
+chemistry related	working	4	0.09523810	2.19943437
+chemistry related	working full	4	0.09523810	2.40422878
+chemistry related	working full time	4	0.09523810	2.49953896
+chemistry related careers	chemistry related disciplines	4	0.09523810	2.82611810
+chemistry related careers	disciplines	4	0.09523810	3.03969220
+chemistry related careers	intending	4	0.09523810	2.90616080
+chemistry related careers	pursue	4	0.09523810	3.08848236
+chemistry related careers	recipients	4	0.09523810	3.05166839
+chemistry related careers	related	4	0.09523810	2.18224196
+chemistry related careers	related disciplines	4	0.09523810	2.90616080
+chemistry related careers	selected	4	0.09523810	3.19384288
+chemistry related careers	selected recipients	4	0.09523810	3.13977566
+chemistry related disciplines	groups	4	0.09523810	2.17553053
+chemistry related disciplines	historically underrepresented	4	0.09523810	2.09214892
+chemistry related disciplines	historically underrepresented groups	4	0.09523810	2.05292821
+chemistry related disciplines	intending	4	0.09523810	2.13297092
+chemistry related disciplines	majoring	4	0.09523810	2.36658577
+chemistry related disciplines	pursue	4	0.09523810	2.31529247
+chemistry related disciplines	pursue chemistry	4	0.09523810	2.36658577
+chemistry related disciplines	pursue chemistry related	4	0.09523810	2.47781140
+chemistry related disciplines	related	4	0.09523810	1.40905208
+chemistry related disciplines	related careers	4	0.09523810	2.74607539
+chemistry related disciplines	related careers selected	4	0.09523810	2.67196742
+chemistry related disciplines	sciences	4	0.09523810	1.92663448
+chemistry related disciplines	sciences majoring	4	0.09523810	2.36658577
+chemistry related disciplines	selected	4	0.09523810	2.42065299
+chemistry related disciplines	selected recipients	4	0.09523810	2.36658577
+chemistry related disciplines	underrepresented	4	0.09523810	1.54982463
+chemistry related disciplines	underrepresented groups	4	0.09523810	2.13297092
+chemistry related roles	full	4	0.09523810	3.41006599
+chemistry related roles	full time	4	0.09523810	3.50021708
+chemistry related roles	scholar	4	0.09523810	2.26102284
+chemistry related roles	scholar alumni	4	0.09523810	3.31162591
+chemistry related roles	scholar alumni working	4	0.09523810	3.78162954
+chemistry related roles	time	4	0.09523810	3.07605984
+chemistry related roles	working	4	0.09523810	3.48152495
+chemistry related roles	working full	4	0.09523810	3.68631936
+chemistry related roles	working full time	4	0.09523810	3.78162954
+citizens	college	4	0.09523810	3.85062241
+citizens	college age	4	0.09523810	3.92473039
+citizens	earn	4	0.09523810	3.92473039
+citizens	earn about	4	0.09523810	4.00477309
+citizens	third	4	0.09523810	3.59930798
+citizens	yet	4	0.09523810	4.09178447
+citizens yet	college	4	0.09523810	3.62747886
+citizens yet	college age	4	0.09523810	3.70158683
+citizens yet	earn	4	0.09523810	3.70158683
+citizens yet	earn about	4	0.09523810	3.78162954
+citizens yet	third	4	0.09523810	3.37616443
+college	earn	4	0.09523810	3.36511460
+college	earn about	4	0.09523810	3.44515730
+college	make	4	0.09523810	2.98562498
+college	now	4	0.09523810	3.03969220
+college	now make	4	0.09523810	3.09685061
+college	students	4	0.09523810	1.49924716
+college	students now	4	0.09523810	3.09685061
+college	students now make	4	0.09523810	3.15747523
+college	third	4	0.09523810	3.03969220
+college	yet	4	0.09523810	3.53216868
+college age	earn	4	0.09523810	3.43922257
+college age	earn about	4	0.09523810	3.51926528
+college age	make	4	0.09523810	3.05973295
+college age	now	4	0.09523810	3.11380017
+college age	now make	4	0.09523810	3.17095858
+college age	students	4	0.09523810	1.57335513
+college age	students now	4	0.09523810	3.17095858
+college age	students now make	4	0.09523810	3.23158320
+college age	third	4	0.09523810	3.11380017
+college age	yet	4	0.09523810	3.60627665
+completed	more	4	0.09523810	3.90332648
+completed	program	4	0.09523810	3.01325894
+completed	scholar	4	0.09523810	3.13649158
+completed	scholar alumni	4	0.09523810	4.18709465
+content	main	9	0.83333333	5.01377322
+content	skip	9	0.83333333	4.60830811
+contributing	interested	4	0.09523810	4.32062604
+contributing	program	4	0.09523810	2.67678670
+contributing	scholars	4	0.09523810	2.14303744
+contributing	scholars program	4	0.09523810	3.21371495
+cookies	experience	2	0.04761905	2.68301725
+cookies	experience learn	2	0.04761905	2.90616080
+cookies	experience learn more	2	0.04761905	3.19384288
+cookies	learn	2	0.04761905	1.72750581
+cookies	learn more	2	0.04761905	3.08848236
+cookies	learn more about	2	0.04761905	3.31162591
+cookies	managing	2	0.04761905	2.82611810
+cookies	more	2	0.04761905	1.64156338
+cookies	more about	2	0.04761905	3.19384288
+cookies	more about managing	2	0.04761905	3.31162591
+cookies	optimize	2	0.04761905	2.50069570
+cookies	policy	3	0.38095238	5.39106745
+cookies	privacy	2	0.04761905	3.31162591
+cookies	privacy seriously	2	0.04761905	3.44515730
+cookies	relates	2	0.04761905	2.68301725
+cookies	remember	2	0.04761905	2.82611810
+cookies	remember users	2	0.04761905	3.08848236
+cookies	remember users better	2	0.04761905	3.44515730
+cookies	seriously	2	0.04761905	3.31162591
+cookies	takes	2	0.04761905	3.59930798
+cookies	understand	2	0.04761905	3.08848236
+cookies	understand ways	2	0.04761905	3.19384288
+cookies	use	3	0.38095238	3.56853633
+cookies	use cookies	2	0.04761905	2.55785411
+cookies	users	2	0.04761905	2.99317218
+cookies	users better	2	0.04761905	3.31162591
+cookies	users better understand	2	0.04761905	3.59930798
+cookies	ways	2	0.04761905	2.90616080
+copyright	society	7	0.16666667	3.95896356
+cures	find	4	0.09523810	5.79653256
+cures	using	4	0.09523810	5.79653256
+cures	using chemistry	4	0.09523810	6.08421463
+current	data	4	0.09523810	2.69348855
+current	data shows	4	0.09523810	2.76248142
+current	graduate	4	0.09523810	2.32192500
+current	graduate education	4	0.09523810	3.00364348
+current	graduate education fails	4	0.09523810	3.09895366
+current	graduation	4	0.09523810	2.83658940
+current	graduation data	4	0.09523810	2.91663210
+current	graduation data shows	4	0.09523810	3.00364348
+current	moving	4	0.09523810	2.40580648
+current	moving students	4	0.09523810	2.35701632
+current	new	4	0.09523810	4.22288376
+current	paradigm	4	0.09523810	2.31049630
+current	phds	4	0.09523810	2.69348855
+current	phds graduation	4	0.09523810	2.76248142
+current	phds graduation data	4	0.09523810	2.83658940
+current	recipients	7	0.16666667	2.92860830
+current	scholars	4	0.09523810	0.92136506
+current	shows	4	0.09523810	2.62895003
+current	students	4	0.09523810	0.97072195
+current	undergraduate	4	0.09523810	1.71265930
+current paradigm	data	4	0.09523810	2.81654865
+current paradigm	data shows	4	0.09523810	2.88554152
+current paradigm	education	4	0.09523810	3.12670357
+current paradigm	education fails	4	0.09523810	3.22201375
+current paradigm	graduate	4	0.09523810	2.44498509
+current paradigm	graduate education	4	0.09523810	3.12670357
+current paradigm	graduate education fails	4	0.09523810	3.22201375
+current paradigm	graduation	4	0.09523810	2.95964949
+current paradigm	graduation data	4	0.09523810	3.03969220
+current paradigm	graduation data shows	4	0.09523810	3.12670357
+current paradigm	moving	4	0.09523810	2.52886657
+current paradigm	moving students	4	0.09523810	2.48007641
+current paradigm	phds	4	0.09523810	2.81654865
+current paradigm	phds graduation	4	0.09523810	2.88554152
+current paradigm	phds graduation data	4	0.09523810	2.95964949
+current paradigm	shows	4	0.09523810	2.75201012
+current paradigm	students	4	0.09523810	1.09378205
+current paradigm	undergraduate	4	0.09523810	1.83571939
+current scholars	new	4	0.09523810	7.39046629
+currently	working	2	0.04761905	5.96643160
+data	degrees	4	0.09523810	2.94330035
+data	graduation	4	0.09523810	3.29612173
+data	moving	4	0.09523810	2.86533881
+data	moving students	4	0.09523810	2.81654865
+data	paradigm	4	0.09523810	2.77002863
+data	phds	4	0.09523810	3.15302088
+data	phds graduation	4	0.09523810	3.22201375
+data	shows	4	0.09523810	3.08848236
+data	students	4	0.09523810	1.43025428
+data shows	degrees	4	0.09523810	3.01229322
+data shows	graduation	4	0.09523810	3.36511460
+data shows	moving	4	0.09523810	2.93433168
+data shows	moving students	4	0.09523810	2.88554152
+data shows	paradigm	4	0.09523810	2.83902150
+data shows	phds	4	0.09523810	3.22201375
+data shows	phds graduation	4	0.09523810	3.29100663
+data shows	students	4	0.09523810	1.49924716
+date	funding	4	0.09523810	2.54567369
+date	keep	2	0.35714286	5.87787820
+date	over	4	0.09523810	2.44389100
+date	per	4	0.09523810	3.23882087
+date	per academic	4	0.09523810	3.39297155
+date	per academic year	4	0.09523810	3.31292884
+date	received	4	0.09523810	3.23882087
+date	received funding	4	0.09523810	3.31292884
+date	students	4	0.09523810	1.44706140
+date	year	4	0.09523810	2.16430613
+date over	funding	4	0.09523810	2.93433168
+date over	per	4	0.09523810	3.62747886
+date over	per academic	4	0.09523810	3.78162954
+date over	per academic year	4	0.09523810	3.70158683
+date over	received	4	0.09523810	3.62747886
+date over	received funding	4	0.09523810	3.70158683
+date over	students	4	0.09523810	1.83571939
+date over	year	4	0.09523810	2.55296412
+deadlines	looking	4	0.09523810	7.18282692
+deadlines	requirements	4	0.09523810	7.18282692
+degree	graduate	4	0.09523810	3.41006599
+degree	obtain	4	0.09523810	4.18709465
+degree	plan	4	0.09523810	4.41023820
+degree	scholars	4	0.09523810	2.00950605
+degree	scholars plan	4	0.09523810	4.69792027
+degrees	graduation	4	0.09523810	3.08640119
+degrees	graduation data	4	0.09523810	3.16644390
+degrees	graduation data shows	4	0.09523810	3.25345528
+degrees	phds	4	0.09523810	2.94330035
+degrees	phds graduation	4	0.09523810	3.01229322
+degrees	phds graduation data	4	0.09523810	3.08640119
+degrees	science	4	0.09523810	3.08640119
+degrees	science bachelor	4	0.09523810	3.25345528
+demonstrated	determined	4	0.09523810	3.05973295
+demonstrated	financial	4	0.09523810	3.34741502
+demonstrated	financial need	4	0.09523810	3.43922257
+demonstrated	funding	4	0.09523810	2.67196742
+demonstrated	need	4	0.09523810	3.27959242
+demonstrated	school	4	0.09523810	2.79534644
+demonstrated	school year	4	0.09523810	3.36511460
+demonstrated	year	4	0.09523810	2.29059986
+demonstrated financial	determined	4	0.09523810	3.22678703
+demonstrated financial	funding	4	0.09523810	2.83902150
+demonstrated financial	need	4	0.09523810	3.44664651
+demonstrated financial	school	4	0.09523810	2.96240052
+demonstrated financial	school year	4	0.09523810	3.53216868
+demonstrated financial	year	4	0.09523810	2.45765394
+demonstrated financial need	determined	4	0.09523810	3.32209721
+demonstrated financial need	funding	4	0.09523810	2.93433168
+demonstrated financial need	school	4	0.09523810	3.05771070
+demonstrated financial need	school year	4	0.09523810	3.62747886
+demonstrated financial need	year	4	0.09523810	2.55296412
+demystifying	info	2	0.04761905	4.58013724
+demystifying	info session	2	0.04761905	4.83145167
+demystifying	scholars	2	0.04761905	1.60404094
+demystifying	scholars info	2	0.04761905	4.83145167
+demystifying	scholars info session	2	0.04761905	5.16792390
+demystifying	scholarship	2	0.04761905	3.46317581
+demystifying	scholarship application	2	0.04761905	4.29245517
+demystifying	session	2	0.04761905	4.47477672
+determined	financial	4	0.09523810	2.96792540
+determined	financial need	4	0.09523810	3.05973295
+determined	need	4	0.09523810	2.90010280
+determined	number	4	0.09523810	4.01524439
+determined	school	4	0.09523810	2.41585682
+determined	school year	4	0.09523810	2.98562498
+determined	school year demonstrated	4	0.09523810	3.22678703
+determined	year	4	0.09523810	1.91111024
+determined	year demonstrated	4	0.09523810	3.13977566
+determined	year demonstrated financial	4	0.09523810	3.32209721
+disciplines	intending	4	0.09523810	2.34654502
+disciplines	majoring	4	0.09523810	2.58015987
+disciplines	pursue	4	0.09523810	2.52886657
+disciplines	pursue chemistry	4	0.09523810	2.58015987
+disciplines	pursue chemistry related	4	0.09523810	2.69138550
+disciplines	related	4	0.09523810	1.62262618
+disciplines	related careers	4	0.09523810	2.95964949
+disciplines	related careers selected	4	0.09523810	2.88554152
+disciplines	sciences	4	0.09523810	2.14020858
+disciplines	sciences majoring	4	0.09523810	2.58015987
+disciplines	selected	4	0.09523810	2.63422709
+disciplines	selected recipients	4	0.09523810	2.58015987
+discoveries	era	4	0.09523810	4.29245517
+discoveries	fields	4	0.09523810	4.06931161
+discoveries	nation	4	0.09523810	3.97400143
+discoveries	phenomenal	4	0.09523810	4.29245517
+discoveries	related	4	0.09523810	2.46992404
+discoveries	related fields	4	0.09523810	4.06931161
+discoveries	sciences	4	0.09523810	2.98750644
+diverse	generation	4	0.09523810	3.02785774
+diverse	leaders	4	0.09523810	2.84553618
+diverse	producing	4	0.09523810	3.43332285
+diverse	scientific	4	0.09523810	2.90269460
+diverse	scientific leaders	4	0.09523810	2.96331922
+diverse	tackle	4	0.09523810	2.64486549
+diverse	tackle 21st	4	0.09523810	2.79146896
+diverse	tackle 21st century	4	0.09523810	2.96331922
+diverse scientific	generation	4	0.09523810	3.08848236
+diverse scientific	leaders	4	0.09523810	2.90616080
+diverse scientific	producing	4	0.09523810	3.49394747
+diverse scientific	tackle	4	0.09523810	2.70549011
+diverse scientific	tackle 21st	4	0.09523810	2.85209358
+diverse scientific	tackle 21st century	4	0.09523810	3.02394384
+diverse scientific	underrepresented	4	0.09523810	2.03533245
+diverse scientific leaders	generation	4	0.09523810	3.15302088
+diverse scientific leaders	producing	4	0.09523810	3.55848599
+diverse scientific leaders	tackle	4	0.09523810	2.77002863
+diverse scientific leaders	tackle 21st	4	0.09523810	2.91663210
+diverse scientific leaders	tackle 21st century	4	0.09523810	3.08848236
+diverse scientific leaders	underrepresented	4	0.09523810	2.09987097
+during	scholarship	2	0.04761905	5.94808246
+earn	science	4	0.09523810	3.43922257
+earn	science bachelor	4	0.09523810	3.60627665
+earn	yet	4	0.09523810	3.60627665
+earn about	science	4	0.09523810	3.51926528
+earn about	science bachelor	4	0.09523810	3.68631936
+earn about	yet	4	0.09523810	3.68631936
+education	fails	4	0.09523810	3.86864092
+education	graduate	4	0.09523810	3.09161225
+education	include	4	0.09523810	3.70737277
+education	include many	4	0.09523810	3.97400143
+education	many	4	0.09523810	4.09178447
+education	moving	4	0.09523810	3.17549374
+education	moving students	4	0.09523810	3.12670357
+education	paradigm	4	0.09523810	3.08018356
+education	students	4	0.09523810	1.74040921
+education	undergraduate	4	0.09523810	2.48234656
+education fails	graduate	4	0.09523810	3.18692243
+education fails	include	4	0.09523810	3.80268295
+education fails	include many	4	0.09523810	4.06931161
+education fails	many	4	0.09523810	4.18709465
+education fails	moving	4	0.09523810	3.27080392
+education fails	moving students	4	0.09523810	3.22201375
+education fails	paradigm	4	0.09523810	3.17549374
+education fails	students	4	0.09523810	1.83571939
+education fails	undergraduate	4	0.09523810	2.57765674
+educators	students	7	0.16666667	4.13830449
+email	fax	3	0.07142857	4.26168351
+email	org	5	0.11904762	3.48337852
+email	scholars	5	0.11904762	2.20187794
+email	scholars acs	5	0.11904762	5.50339664
+email	scholars acs org	5	0.11904762	5.98890445
+email scholars	fax	3	0.07142857	4.86781931
+email scholars	org	5	0.11904762	4.08951432
+email scholars acs	fax	3	0.07142857	5.67874953
+email scholars acs	org	5	0.11904762	4.90044454
+era	phenomenal	4	0.09523810	4.41023820
+era	phenomenal discoveries	4	0.09523810	4.41023820
+era	related	4	0.09523810	2.58770707
+era	related fields	4	0.09523810	4.18709465
+era	sciences	4	0.09523810	3.10528948
+exciting	far	2	0.04761905	5.93006395
+exciting	most	2	0.04761905	5.93006395
+exciting	part	2	0.04761905	6.26653619
+exciting part	far	2	0.04761905	6.21774603
+exciting part	most	2	0.04761905	6.21774603
+experience	improve	2	0.04761905	4.15632299
+experience	learn	2	0.04761905	2.89065662
+experience	learn more	2	0.04761905	4.25163317
+experience	learn more about	2	0.04761905	4.47477672
+experience	managing	2	0.04761905	3.98926891
+experience	more	2	0.04761905	2.80471419
+experience	more about	2	0.04761905	4.35699369
+experience	more about managing	2	0.04761905	4.47477672
+experience	optimize	2	0.04761905	3.66384651
+experience	proposition	2	0.04761905	3.78162954
+experience	value	2	0.04761905	3.84616806
+experience	value proposition	2	0.04761905	3.84616806
+experience learn	improve	2	0.04761905	4.37946654
+experience learn	managing	2	0.04761905	4.21241246
+experience learn	more	2	0.04761905	3.02785774
+experience learn	more about	2	0.04761905	4.58013724
+experience learn	more about managing	2	0.04761905	4.69792027
+experience learn	optimize	2	0.04761905	3.88699006
+experience learn	proposition	2	0.04761905	4.00477309
+experience learn	value	2	0.04761905	4.06931161
+experience learn	value proposition	2	0.04761905	4.06931161
+experience learn more	improve	2	0.04761905	4.66714861
+experience learn more	managing	2	0.04761905	4.50009453
+experience learn more	optimize	2	0.04761905	4.17467213
+experience learn more	proposition	2	0.04761905	4.29245517
+experience learn more	value	2	0.04761905	4.35699369
+experience learn more	value proposition	2	0.04761905	4.35699369
+explains	ins	2	0.04761905	3.43332285
+explains	mahalia	2	0.04761905	3.94414847
+explains	mahalia randle	2	0.04761905	4.12647003
+explains	manager	2	0.04761905	3.94414847
+explains	manager mahalia	2	0.04761905	4.23183054
+explains	manager mahalia randle	2	0.04761905	4.48314497
+explains	outs	2	0.04761905	3.25100129
+explains	program	2	0.04761905	1.78948351
+explains	program manager	2	0.04761905	4.23183054
+explains	program manager mahalia	2	0.04761905	4.48314497
+explains	randle	2	0.04761905	3.86410576
+explains	webinar	2	0.04761905	3.86410576
+explains	webinar program	2	0.04761905	4.03115985
+explains	webinar program manager	2	0.04761905	4.34961358
+ext	phone	3	0.07142857	8.85680336
+faced	fields	4	0.09523810	3.96395110
+faced	generation	4	0.09523810	3.55848599
+faced	nation	4	0.09523810	3.86864092
+faced	producing	4	0.09523810	3.96395110
+faced	related	4	0.09523810	2.36456352
+faced	related fields	4	0.09523810	3.96395110
+faced	sciences	4	0.09523810	2.88214593
+faculty	joined	4	0.09523810	5.57338901
+faculty	joined university	4	0.09523810	6.08421463
+faculty	more	4	0.09523810	4.12647003
+faculty	university	4	0.09523810	5.47807883
+fails	graduate	4	0.09523810	3.18692243
+fails	graduate education	4	0.09523810	3.86864092
+fails	include	4	0.09523810	3.80268295
+fails	include many	4	0.09523810	4.06931161
+fails	many	4	0.09523810	4.18709465
+fails	moving	4	0.09523810	3.27080392
+fails	moving students	4	0.09523810	3.22201375
+fails	students	4	0.09523810	1.83571939
+fails	undergraduate	4	0.09523810	2.57765674
+far	most	2	0.04761905	5.37044817
+far	most exciting	2	0.04761905	6.21774603
+far	most exciting part	2	0.04761905	6.62321114
+far	part	2	0.04761905	5.70692040
+fax	org	3	0.07142857	3.17322359
+fax	scholars	3	0.07142857	1.89172301
+fax	scholars acs	3	0.07142857	5.19324171
+fax	scholars acs org	3	0.07142857	5.67874953
+fields	nation	4	0.09523810	3.86864092
+fields	phenomenal	4	0.09523810	4.18709465
+fields	phenomenal discoveries	4	0.09523810	4.18709465
+fields	related	4	0.09523810	2.36456352
+fields	sciences	4	0.09523810	2.88214593
+financial	funding	4	0.09523810	2.58015987
+financial	need	5	0.11904762	3.41092843
+financial	school	4	0.09523810	2.70353889
+financial	school year	4	0.09523810	3.27330705
+financial	school year demonstrated	4	0.09523810	3.51446910
+financial	year	4	0.09523810	2.19879231
+financial	year demonstrated	4	0.09523810	3.42745773
+financial need	funding	4	0.09523810	2.67196742
+financial need	school	4	0.09523810	2.79534644
+financial need	school year	4	0.09523810	3.36511460
+financial need	school year demonstrated	4	0.09523810	3.60627665
+financial need	year	4	0.09523810	2.29059986
+financial need	year demonstrated	4	0.09523810	3.51926528
+find	using	4	0.09523810	5.79653256
+find	using chemistry	4	0.09523810	6.08421463
+find cures	using	4	0.09523810	6.08421463
+find cures	using chemistry	4	0.09523810	6.37189671
+focus	year	2	0.04761905	4.85554922
+full	nearly	4	0.09523810	3.41006599
+full	related	4	0.09523810	1.99299997
+full	related roles	4	0.09523810	3.33002328
+full	roles	4	0.09523810	3.18692243
+full	scholar	5	0.11904762	2.29492439
+full	scholar alumni	4	0.09523810	3.12238391
+full	scholar alumni working	4	0.09523810	3.59238754
+full	time	5	0.11904762	3.10996139
+full	working	4	0.09523810	3.29228295
+full time	nearly	4	0.09523810	3.50021708
+full time	related	4	0.09523810	2.08315106
+full time	related roles	4	0.09523810	3.42017437
+full time	roles	4	0.09523810	3.27707353
+full time	scholar	5	0.11904762	2.38507549
+full time	scholar alumni	4	0.09523810	3.21253501
+full time	scholar alumni working	4	0.09523810	3.68253864
+full time	working	4	0.09523810	3.38243405
+funding	need	4	0.09523810	2.51233727
+funding	over	4	0.09523810	1.80292957
+funding	program	5	0.11904762	1.51363589
+funding	received	4	0.09523810	2.59785944
+funding	scholars	4	0.09523810	0.75674308
+funding	scholars program	4	0.09523810	1.82742059
+funding	school	4	0.09523810	2.02809129
+funding	school year	4	0.09523810	2.59785944
+funding	school year demonstrated	4	0.09523810	2.83902150
+funding	students	5	0.11904762	1.02924353
+funding	year	5	0.42857143	3.02742210
+funding	year demonstrated	4	0.09523810	2.75201012
+funding	year demonstrated financial	4	0.09523810	2.93433168
+funds	over	4	0.09523810	3.34337461
+funds	scholarship	4	0.09523810	4.15632299
+funds	students	4	0.09523810	2.34654502
+funds	students annually	4	0.09523810	5.39106745
+gain	studies	2	0.35714286	5.86107108
+gain	year	2	0.35714286	4.16240204
+generation	leaders	4	0.09523810	2.97069933
+generation	producing	4	0.09523810	3.55848599
+generation	scientific	4	0.09523810	3.02785774
+generation	scientific leaders	4	0.09523810	3.08848236
+generation	tackle	4	0.09523810	2.77002863
+generation	tackle 21st	4	0.09523810	2.91663210
+generation	tackle 21st century	4	0.09523810	3.08848236
+get	involved	7	0.16666667	7.31635832
+get	know	7	0.16666667	7.31635832
+graduate	include	4	0.09523810	3.02565429
+graduate	include many	4	0.09523810	3.29228295
+graduate	many	4	0.09523810	3.41006599
+graduate	moving	4	0.09523810	2.49377525
+graduate	moving students	4	0.09523810	2.44498509
+graduate	obtain	4	0.09523810	3.18692243
+graduate	paradigm	4	0.09523810	2.39846507
+graduate	plan	4	0.09523810	3.41006599
+graduate	scholars	5	0.11904762	1.23247738
+graduate	scholars plan	4	0.09523810	3.69774806
+graduate	school	2	0.04761905	1.58753486
+graduate	students	4	0.09523810	1.05869073
+graduate	undergraduate	4	0.09523810	1.80062807
+graduate degree	obtain	4	0.09523810	4.32062604
+graduate degree	plan	4	0.09523810	4.54376959
+graduate degree	scholars	4	0.09523810	2.14303744
+graduate degree	scholars plan	4	0.09523810	4.83145167
+graduate education	include	4	0.09523810	3.70737277
+graduate education	include many	4	0.09523810	3.97400143
+graduate education	many	4	0.09523810	4.09178447
+graduate education	moving	4	0.09523810	3.17549374
+graduate education	moving students	4	0.09523810	3.12670357
+graduate education	paradigm	4	0.09523810	3.08018356
+graduate education	students	4	0.09523810	1.74040921
+graduate education	undergraduate	4	0.09523810	2.48234656
+graduate education fails	include	4	0.09523810	3.80268295
+graduate education fails	include many	4	0.09523810	4.06931161
+graduate education fails	many	4	0.09523810	4.18709465
+graduate education fails	moving	4	0.09523810	3.27080392
+graduate education fails	moving students	4	0.09523810	3.22201375
+graduate education fails	paradigm	4	0.09523810	3.17549374
+graduate education fails	students	4	0.09523810	1.83571939
+graduate education fails	undergraduate	4	0.09523810	2.57765674
+graduation	moving	4	0.09523810	3.00843965
+graduation	moving students	4	0.09523810	2.95964949
+graduation	paradigm	4	0.09523810	2.91312947
+graduation	phds	4	0.09523810	3.29612173
+graduation	shows	4	0.09523810	3.23158320
+graduation data	moving	4	0.09523810	3.08848236
+graduation data	moving students	4	0.09523810	3.03969220
+graduation data	paradigm	4	0.09523810	2.99317218
+graduation data	phds	4	0.09523810	3.37616443
+graduation data	shows	4	0.09523810	3.31162591
+graduation data	students	4	0.09523810	1.65339784
+graduation data shows	moving	4	0.09523810	3.17549374
+graduation data shows	moving students	4	0.09523810	3.12670357
+graduation data shows	paradigm	4	0.09523810	3.08018356
+graduation data shows	phds	4	0.09523810	3.46317581
+graduation data shows	students	4	0.09523810	1.74040921
+groups	historically	4	0.09523810	2.25557324
+groups	historically underrepresented	4	0.09523810	2.21475124
+groups	majoring	4	0.09523810	2.48918809
+groups	program awards renewable	4	0.09523810	2.86867771
+groups	related	4	0.09523810	1.53165440
+groups	related disciplines	4	0.09523810	2.25557324
+groups	renewable	4	0.09523810	2.45047358
+groups	renewable scholarships	4	0.09523810	2.54325531
+groups	scholarships	4	0.09523810	2.11944106
+groups	sciences	4	0.09523810	2.04923681
+groups	sciences majoring	4	0.09523810	2.48918809
+groups	students	4	0.09523810	1.00281027
+groups	undergraduate	4	0.09523810	1.74474761
+groups	undergraduate students	4	0.09523810	2.13779020
+groups	underrepresented	4	0.09523810	1.67242695
+high	rhodes	4	0.09523810	5.11913374
+high	rhodes scholar	4	0.09523810	5.30145530
+high	scholar	4	0.09523810	3.08770142
+high	school	5	0.11904762	3.92521127
+high school	rhodes	4	0.09523810	5.16792390
+high school	rhodes scholar	4	0.09523810	5.35024546
+high school	scholar	4	0.09523810	3.13649158
+historically	majoring	4	0.09523810	2.44662847
+historically	program	4	0.09523810	1.44464302
+historically	program awards	4	0.09523810	2.75201012
+historically	program awards renewable	4	0.09523810	2.82611810
+historically	renewable	4	0.09523810	2.40791396
+historically	renewable scholarships	4	0.09523810	2.50069570
+historically	scholars program	4	0.09523810	1.98157127
+historically	scholars program awards	4	0.09523810	2.90616080
+historically	scholarships	4	0.09523810	2.07688145
+historically	sciences	4	0.09523810	2.00667719
+historically	sciences majoring	4	0.09523810	2.44662847
+historically	students	4	0.09523810	0.96025066
+historically	undergraduate	4	0.09523810	1.70218800
+historically	undergraduate students	4	0.09523810	2.09523059
+historically	underrepresented	4	0.09523810	1.62986734
+historically	underrepresented groups	4	0.09523810	2.21301362
+historically underrepresented	majoring	4	0.09523810	2.40580648
+historically underrepresented	program	4	0.09523810	1.40382103
+historically underrepresented	program awards	4	0.09523810	2.71118813
+historically underrepresented	program awards renewable	4	0.09523810	2.78529610
+historically underrepresented	renewable	4	0.09523810	2.36709197
+historically underrepresented	renewable scholarships	4	0.09523810	2.45987370
+historically underrepresented	scholars program	4	0.09523810	1.94074927
+historically underrepresented	scholars program awards	4	0.09523810	2.86533881
+historically underrepresented	scholarships	4	0.09523810	2.03605945
+historically underrepresented	sciences	4	0.09523810	1.96585520
+historically underrepresented	sciences majoring	4	0.09523810	2.40580648
+historically underrepresented	students	4	0.09523810	0.91942866
+historically underrepresented	undergraduate	4	0.09523810	1.66136601
+historically underrepresented	undergraduate students	4	0.09523810	2.05440859
+historically underrepresented groups	majoring	4	0.09523810	2.36658577
+historically underrepresented groups	program	4	0.09523810	1.36460031
+historically underrepresented groups	program awards	4	0.09523810	2.67196742
+historically underrepresented groups	program awards renewable	4	0.09523810	2.74607539
+historically underrepresented groups	related	4	0.09523810	1.40905208
+historically underrepresented groups	related disciplines	4	0.09523810	2.13297092
+historically underrepresented groups	renewable	4	0.09523810	2.32787125
+historically underrepresented groups	renewable scholarships	4	0.09523810	2.42065299
+historically underrepresented groups	scholars program	4	0.09523810	1.90152856
+historically underrepresented groups	scholars program awards	4	0.09523810	2.82611810
+historically underrepresented groups	scholarships	4	0.09523810	1.99683874
+historically underrepresented groups	sciences	4	0.09523810	1.92663448
+historically underrepresented groups	sciences majoring	4	0.09523810	2.36658577
+historically underrepresented groups	students	4	0.09523810	0.88020795
+historically underrepresented groups	undergraduate	4	0.09523810	1.62214529
+historically underrepresented groups	undergraduate students	4	0.09523810	2.01518788
+impacted	life	2	0.04761905	5.70692040
+impacted	scholars	2	0.04761905	2.47950968
+improve	learn	2	0.04761905	3.20081155
+improve	learn more	2	0.04761905	4.56178810
+improve	learn more about	2	0.04761905	4.78493165
+improve	optimize	2	0.04761905	3.97400143
+improve	proposition	2	0.04761905	4.09178447
+improve	serve	2	0.04761905	5.25493528
+improve	value	2	0.04761905	4.15632299
+improve	value proposition	2	0.04761905	4.15632299
+include	many	4	0.09523810	4.02582650
+include	moving students	4	0.09523810	3.06074561
+include	students	5	0.26190476	2.68605216
+include	undergraduate	4	0.09523810	2.41638859
+include many	moving students	4	0.09523810	3.32737427
+include many	students	4	0.09523810	1.94107991
+include many	undergraduate	4	0.09523810	2.68301725
+influence	rest	4	0.09523810	6.37189671
+influence	stay	4	0.09523810	6.37189671
+info	scholars	2	0.04761905	1.89172301
+info	scholarship	2	0.04761905	3.75085788
+info	scholarship application	2	0.04761905	4.58013724
+info	session	2	0.04761905	4.76245879
+info	session demystifying	2	0.04761905	4.86781931
+info session	scholars	2	0.04761905	2.14303744
+info session	scholarship	2	0.04761905	4.00217231
+info session	scholarship application	2	0.04761905	4.83145167
+info session demystifying	scholars	2	0.04761905	2.29718812
+info session demystifying	scholarship	2	0.04761905	4.15632299
+info session demystifying	scholarship application	2	0.04761905	4.98560235
+information	more	5	0.11904762	4.12647003
+information	use	2	0.35714286	5.07261372
+ins	mahalia	2	0.04761905	3.78162954
+ins	mahalia randle	2	0.04761905	3.96395110
+ins	mahalia randle explains	2	0.04761905	3.86864092
+ins	manager	2	0.04761905	3.78162954
+ins	manager mahalia	2	0.04761905	4.06931161
+ins	manager mahalia randle	2	0.04761905	4.32062604
+ins	outs	2	0.04761905	3.08848236
+ins	program	2	0.04761905	1.62696458
+ins	program manager	2	0.04761905	4.06931161
+ins	program manager mahalia	2	0.04761905	4.32062604
+ins	randle	2	0.04761905	3.70158683
+ins	randle explains	2	0.04761905	3.62747886
+ins	scholars	2	0.04761905	1.09321531
+ins	webinar	2	0.04761905	3.70158683
+ins	webinar program	2	0.04761905	3.86864092
+ins	webinar program manager	2	0.04761905	4.18709465
+inspire	internships	4	0.09523810	3.54524076
+inspire	one	4	0.09523810	3.67128148
+inspire	one acs	4	0.09523810	4.88024183
+inspire	one acs scholar	4	0.09523810	5.10338538
+inspire	scholar	4	0.09523810	2.66648795
+inspire	two	4	0.09523810	3.39863729
+inspire one	internships	4	0.09523810	4.01524439
+inspire one	scholar	4	0.09523810	3.13649158
+inspire one	two	4	0.09523810	3.86864092
+inspire one acs	internships	4	0.09523810	4.52607002
+inspire one acs	scholar	4	0.09523810	3.64731720
+inspire one acs	two	4	0.09523810	4.37946654
+intending	majoring	4	0.09523810	2.44662847
+intending	pursue	4	0.09523810	2.39533518
+intending	pursue chemistry	4	0.09523810	2.44662847
+intending	pursue chemistry related	4	0.09523810	2.55785411
+intending	recipients	4	0.09523810	2.35852121
+intending	related	4	0.09523810	1.48909478
+intending	related careers	4	0.09523810	2.82611810
+intending	related careers selected	4	0.09523810	2.75201012
+intending	related disciplines	4	0.09523810	2.21301362
+intending	sciences	4	0.09523810	2.00667719
+intending	sciences majoring	4	0.09523810	2.44662847
+intending	selected	4	0.09523810	2.50069570
+intending	selected recipients	4	0.09523810	2.44662847
+interested	program	4	0.09523810	2.32011176
+interested	scholar	4	0.09523810	2.44334440
+interested	scholars	4	0.09523810	1.78636250
+interested	scholars program	4	0.09523810	2.85704001
+internships	one	4	0.09523810	2.80628405
+internships	one acs	4	0.09523810	4.01524439
+internships	one acs scholar	4	0.09523810	4.23838794
+internships	scholar	4	0.09523810	1.80149051
+internships	scholars	5	0.11904762	1.36765216
+internships	scholarships	4	0.09523810	2.31049630
+internships	scholarships through	4	0.09523810	3.67877216
+internships	scholarships through sci	4	0.09523810	3.83292284
+internships	sci	4	0.09523810	3.42745773
+internships	through	5	0.11904762	3.65060128
+internships	through sci	4	0.09523810	3.67877216
+internships	two	4	0.09523810	2.53363985
+internships inspire	one	4	0.09523810	3.80481288
+internships inspire	one acs	4	0.09523810	5.01377322
+internships inspire	one acs scholar	4	0.09523810	5.23691677
+internships inspire	scholar	4	0.09523810	2.80001934
+internships inspire	two	4	0.09523810	3.53216868
+internships inspire one	scholar	4	0.09523810	3.35963513
+internships inspire one	two	4	0.09523810	4.09178447
+january	originally	2	0.04761905	3.48152495
+january	originally broadcast	2	0.04761905	3.53868336
+january	reviewers	2	0.04761905	3.48152495
+january	reviewers originally	2	0.04761905	3.59930798
+january	reviewers originally broadcast	2	0.04761905	3.66384651
+january	scholars	2	0.04761905	1.19857583
+january	scholars application	2	0.04761905	3.48152495
+january	scholars application reviewers	2	0.04761905	3.66384651
+january	two	2	0.04761905	2.58770707
+january	two acs	2	0.04761905	3.37616443
+january	two acs scholars	2	0.04761905	3.48152495
+job	love	2	0.04761905	7.47050900
+job	love about	2	0.04761905	8.16365618
+joined	more	4	0.09523810	3.90332648
+joined	program	4	0.09523810	3.01325894
+joined	university	4	0.09523810	5.25493528
+joined	university faculty	4	0.09523810	5.86107108
+joined university	more	4	0.09523810	4.41415210
+joined university	program	4	0.09523810	3.52408456
+joined university faculty	more	4	0.09523810	4.81961721
+joined university faculty	program	4	0.09523810	3.92954967
+leaders	producing	4	0.09523810	3.37616443
+leaders	scientific	4	0.09523810	2.84553618
+leaders	tackle	4	0.09523810	2.58770707
+leaders	tackle 21st	4	0.09523810	2.73431055
+leaders	tackle 21st century	4	0.09523810	2.90616080
+leaders	underrepresented	4	0.09523810	1.91754941
+learn	managing	2	0.04761905	3.03375746
+learn	more	3	0.38095238	3.92864428
+learn	more about	2	0.04761905	3.40148224
+learn	more about managing	2	0.04761905	3.51926528
+learn	optimize	2	0.04761905	2.70833506
+learn	outs	2	0.04761905	2.42065299
+learn	proposition	2	0.04761905	2.82611810
+learn	reviewers	2	0.04761905	2.70833506
+learn	reviewers originally	2	0.04761905	2.82611810
+learn	reviewers originally broadcast	2	0.04761905	2.89065662
+learn	scholars	2	0.04761905	0.42538594
+learn	scholars application	2	0.04761905	2.70833506
+learn	scholars application reviewers	2	0.04761905	2.89065662
+learn	tips	2	0.04761905	2.55418438
+learn	two	2	0.04761905	1.81451718
+learn	two acs	2	0.04761905	2.60297455
+learn	two acs scholars	2	0.04761905	2.70833506
+learn	value	2	0.04761905	2.89065662
+learn	value proposition	2	0.04761905	2.89065662
+learn application	originally	2	0.04761905	3.37616443
+learn application	originally broadcast	2	0.04761905	3.43332285
+learn application	outs	2	0.04761905	3.08848236
+learn application	reviewers	2	0.04761905	3.37616443
+learn application	reviewers originally	2	0.04761905	3.49394747
+learn application	reviewers originally broadcast	2	0.04761905	3.55848599
+learn application	scholars	2	0.04761905	1.09321531
+learn application	scholars application	2	0.04761905	3.37616443
+learn application	scholars application reviewers	2	0.04761905	3.55848599
+learn application	tips	2	0.04761905	3.22201375
+learn application	two	2	0.04761905	2.48234656
+learn application	two acs	2	0.04761905	3.27080392
+learn application	two acs scholars	2	0.04761905	3.37616443
+learn application tips	originally	2	0.04761905	3.37616443
+learn application tips	originally broadcast	2	0.04761905	3.43332285
+learn application tips	outs	2	0.04761905	3.08848236
+learn application tips	reviewers	2	0.04761905	3.37616443
+learn application tips	reviewers originally	2	0.04761905	3.49394747
+learn application tips	reviewers originally broadcast	2	0.04761905	3.55848599
+learn application tips	scholars	2	0.04761905	1.09321531
+learn application tips	scholars application	2	0.04761905	3.37616443
+learn application tips	scholars application reviewers	2	0.04761905	3.55848599
+learn application tips	two	2	0.04761905	2.48234656
+learn application tips	two acs	2	0.04761905	3.27080392
+learn application tips	two acs scholars	2	0.04761905	3.37616443
+learn more	managing	2	0.04761905	4.39473401
+learn more	optimize	2	0.04761905	4.06931161
+learn more	proposition	2	0.04761905	4.18709465
+learn more	value	2	0.04761905	4.25163317
+learn more	value proposition	2	0.04761905	4.25163317
+learn more about	managing	2	0.04761905	4.61787757
+learn more about	optimize	2	0.04761905	4.29245517
+learn more about	proposition	2	0.04761905	4.41023820
+learn more about	value	2	0.04761905	4.47477672
+learn more about	value proposition	2	0.04761905	4.47477672
+life	scholars	2	0.04761905	2.14303744
+life	scholars impacted	2	0.04761905	6.21774603
+likely	most	2	0.04761905	6.21774603
+likely	voted	2	0.04761905	7.06504389
+likely	voted most	2	0.04761905	8.16365618
+looking	requirements	4	0.09523810	7.18282692
+made	program	4	0.09523810	2.42547227
+made	scholars	4	0.09523810	1.89172301
+made	scholars program	4	0.09523810	2.96240052
+mahalia	manager	2	0.04761905	4.29245517
+mahalia	outs	2	0.04761905	3.59930798
+mahalia	program	2	0.04761905	2.13779020
+mahalia	program manager	2	0.04761905	4.58013724
+mahalia	randle	2	0.04761905	4.21241246
+mahalia	randle explains	2	0.04761905	4.13830449
+mahalia	webinar	2	0.04761905	4.21241246
+mahalia	webinar program	2	0.04761905	4.37946654
+mahalia	webinar program manager	2	0.04761905	4.69792027
+mahalia randle	manager	2	0.04761905	4.47477672
+mahalia randle	outs	2	0.04761905	3.78162954
+mahalia randle	program	2	0.04761905	2.32011176
+mahalia randle	program manager	2	0.04761905	4.76245879
+mahalia randle	webinar	2	0.04761905	4.39473401
+mahalia randle	webinar program	2	0.04761905	4.56178810
+mahalia randle	webinar program manager	2	0.04761905	4.88024183
+mahalia randle explains	manager	2	0.04761905	4.37946654
+mahalia randle explains	outs	2	0.04761905	3.68631936
+mahalia randle explains	program	2	0.04761905	2.22480158
+mahalia randle explains	program manager	2	0.04761905	4.66714861
+mahalia randle explains	webinar	2	0.04761905	4.29942383
+mahalia randle explains	webinar program	2	0.04761905	4.46647792
+mahalia randle explains	webinar program manager	2	0.04761905	4.78493165
+main	skip	9	0.83333333	4.60830811
+main content	skip	9	0.83333333	5.30145530
+majoring	pursue	4	0.09523810	2.62895003
+majoring	pursue chemistry	4	0.09523810	2.68024333
+majoring	pursue chemistry related	4	0.09523810	2.79146896
+majoring	related	4	0.09523810	1.72270964
+majoring	related disciplines	4	0.09523810	2.44662847
+majoring	sciences	4	0.09523810	2.24029204
+majoring	underrepresented	4	0.09523810	1.86348219
+majoring	underrepresented groups	4	0.09523810	2.44662847
+make	now	4	0.09523810	2.73431055
+make	students	4	0.09523810	1.19386551
+make	students now	4	0.09523810	2.79146896
+make	tackle	4	0.09523810	2.53363985
+make	tackle 21st	4	0.09523810	2.68024333
+make	tackle 21st century	4	0.09523810	2.85209358
+make	third	4	0.09523810	2.73431055
+make	underrepresented	4	0.09523810	1.86348219
+manager	outs	2	0.04761905	3.59930798
+manager	program	4	0.09523810	2.83093738
+manager	randle	2	0.04761905	4.21241246
+manager	randle explains	2	0.04761905	4.13830449
+manager	webinar	2	0.04761905	4.21241246
+manager	webinar program	2	0.04761905	4.37946654
+manager mahalia	outs	2	0.04761905	3.88699006
+manager mahalia	program	2	0.04761905	2.42547227
+manager mahalia	randle	2	0.04761905	4.50009453
+manager mahalia	randle explains	2	0.04761905	4.42598656
+manager mahalia	webinar	2	0.04761905	4.50009453
+manager mahalia	webinar program	2	0.04761905	4.66714861
+manager mahalia randle	outs	2	0.04761905	4.13830449
+manager mahalia randle	program	2	0.04761905	2.67678670
+manager mahalia randle	webinar	2	0.04761905	4.75140896
+manager mahalia randle	webinar program	2	0.04761905	4.91846304
+managing	more	2	0.04761905	2.94781503
+managing	more about	2	0.04761905	4.50009453
+managing	optimize	2	0.04761905	3.80694735
+managing	proposition	2	0.04761905	3.92473039
+managing	value proposition	2	0.04761905	3.98926891
+many	undergraduate	4	0.09523810	2.80080029
+map	site	7	0.16666667	6.86437319
+membership	renew	7	0.16666667	8.00950550
+more	optimize	2	0.04761905	2.62239263
+more	program	4	0.09523810	1.56633996
+more	proposition	2	0.04761905	2.74017567
+more	scholar	4	0.09523810	1.68957260
+more	scholar alumni	4	0.09523810	2.74017567
+more	university	4	0.09523810	3.80801630
+more	university faculty	4	0.09523810	4.41415210
+more	value	2	0.04761905	2.80471419
+more	value proposition	2	0.04761905	2.80471419
+more about	optimize	2	0.04761905	4.17467213
+more about	proposition	2	0.04761905	4.29245517
+more about	value	2	0.04761905	4.35699369
+more about	value proposition	2	0.04761905	4.35699369
+more about managing	optimize	2	0.04761905	4.29245517
+more about managing	proposition	2	0.04761905	4.41023820
+more about managing	value	2	0.04761905	4.47477672
+more about managing	value proposition	2	0.04761905	4.47477672
+most	part	2	0.04761905	5.70692040
+most	voted	2	0.04761905	6.21774603
+most exciting	part	2	0.04761905	6.55421826
+most likely	voted	2	0.04761905	8.16365618
+moving	paradigm	4	0.09523810	2.48234656
+moving	phds graduation	4	0.09523810	2.93433168
+moving	phds graduation data	4	0.09523810	3.00843965
+moving	shows	4	0.09523810	2.80080029
+moving	students	4	0.09523810	1.14257221
+moving	undergraduate	4	0.09523810	1.88450956
+moving students	paradigm	4	0.09523810	2.43355639
+moving students	phds graduation	4	0.09523810	2.88554152
+moving students	phds graduation data	4	0.09523810	2.95964949
+moving students	shows	4	0.09523810	2.75201012
+moving students	undergraduate	4	0.09523810	1.83571939
+nation	phenomenal discoveries	4	0.09523810	4.09178447
+nation	producing	4	0.09523810	3.86864092
+nation	related	4	0.09523810	2.26925334
+nation	related fields	4	0.09523810	3.86864092
+nation	sciences	4	0.09523810	2.78683575
+nearly	scholar	4	0.09523810	2.26102284
+nearly	scholar alumni	4	0.09523810	3.31162591
+nearly	scholar alumni working	4	0.09523810	3.78162954
+nearly	time	4	0.09523810	3.07605984
+nearly	working	4	0.09523810	3.48152495
+nearly	working full	4	0.09523810	3.68631936
+nearly	working full time	4	0.09523810	3.78162954
+need	school	4	0.09523810	2.63571629
+need	school year	4	0.09523810	3.20548445
+need	school year demonstrated	4	0.09523810	3.44664651
+need	year	4	0.09523810	2.13096971
+need	year demonstrated	4	0.09523810	3.35963513
+need	year demonstrated financial	4	0.09523810	3.54195669
+new	scholars	5	0.11904762	3.13343614
+new current	scholars	4	0.09523810	4.08894759
+news	scholar	4	0.09523810	2.54870492
+news	scholar success	4	0.09523810	4.76245879
+news	scholar success stories	4	0.09523810	4.98560235
+news	stories	4	0.09523810	4.17467213
+news	success	4	0.09523810	4.42598656
+news	success stories	4	0.09523810	4.58013724
+north	outside	7	0.16666667	5.52459885
+north america	outside	7	0.16666667	5.93006395
+now	students	4	0.09523810	1.24793273
+now	tackle	4	0.09523810	2.58770707
+now	tackle 21st	4	0.09523810	2.73431055
+now	tackle 21st century	4	0.09523810	2.90616080
+now	third	4	0.09523810	2.78837777
+now	underrepresented	4	0.09523810	1.91754941
+now make	students	4	0.09523810	1.30509114
+now make	tackle	4	0.09523810	2.64486549
+now make	tackle 21st	4	0.09523810	2.79146896
+now make	tackle 21st century	4	0.09523810	2.96331922
+now make	third	4	0.09523810	2.84553618
+now make	underrepresented	4	0.09523810	1.97470782
+obtain	over	4	0.09523810	2.83254899
+obtain	plan	4	0.09523810	4.18709465
+obtain	scholars	4	0.09523810	1.78636250
+obtain	scholars plan	4	0.09523810	4.47477672
+old	year	2	0.35714286	4.85554922
+one	scholar	4	0.09523810	1.92753123
+one	student	2	0.19047619	4.69467035
+one	time	2	0.35714286	4.06432407
+one	two	4	0.09523810	2.65968057
+one acs	scholar	4	0.09523810	3.13649158
+one acs	two	4	0.09523810	3.86864092
+one acs scholar	two	4	0.09523810	4.09178447
+optimize	proposition	2	0.04761905	3.59930798
+optimize	serve	2	0.04761905	4.76245879
+optimize	value	2	0.04761905	3.66384651
+optimize	value proposition	2	0.04761905	3.66384651
+org	scholars	5	0.11904762	1.11341802
+org	scholars acs	5	0.11904762	4.41493672
+org	service	7	0.16666667	3.29100663
+org	service acs	7	0.16666667	3.42453802
+org	sixteenth street	7	0.16666667	3.06786307
+org	street	7	0.16666667	2.90963907
+org	usa	7	0.16666667	3.06786307
+org	usa service	7	0.16666667	3.42453802
+org	usa service acs	7	0.16666667	3.57868870
+org	washington	7	0.16666667	2.77306353
+originally	reviewers	2	0.04761905	3.48152495
+originally	scholars	2	0.04761905	1.19857583
+originally	scholars application	2	0.04761905	3.48152495
+originally	scholars application reviewers	2	0.04761905	3.66384651
+originally	tips	2	0.04761905	3.32737427
+originally	two	2	0.04761905	2.58770707
+originally	two acs	2	0.04761905	3.37616443
+originally	two acs scholars	2	0.04761905	3.48152495
+originally broadcast	reviewers	2	0.04761905	3.53868336
+originally broadcast	scholars	2	0.04761905	1.25573424
+originally broadcast	scholars application	2	0.04761905	3.53868336
+originally broadcast	scholars application reviewers	2	0.04761905	3.72100492
+originally broadcast	tips	2	0.04761905	3.38453268
+originally broadcast	two	2	0.04761905	2.64486549
+originally broadcast	two acs	2	0.04761905	3.43332285
+originally broadcast	two acs scholars	2	0.04761905	3.53868336
+other	site	2	0.35714286	6.86437319
+outs	program	2	0.04761905	1.44464302
+outs	program manager	2	0.04761905	3.88699006
+outs	program manager mahalia	2	0.04761905	4.13830449
+outs	randle	2	0.04761905	3.51926528
+outs	randle explains	2	0.04761905	3.44515730
+outs	scholars	2	0.04761905	0.91089376
+outs	webinar program	2	0.04761905	3.68631936
+outs	webinar program manager	2	0.04761905	4.00477309
+over	per	4	0.09523810	2.49607675
+over	per academic	4	0.09523810	2.65022743
+over	per academic year	4	0.09523810	2.57018472
+over	plan	4	0.09523810	3.05569254
+over	received	4	0.09523810	2.49607675
+over	received funding	4	0.09523810	2.57018472
+over	scholar	4	0.09523810	1.31194229
+over	scholar success	4	0.09523810	3.52569617
+over	scholar success stories	4	0.09523810	3.74883972
+over	scholars	4	0.09523810	0.65496038
+over	scholars plan	4	0.09523810	3.34337461
+over	scholarship	4	0.09523810	2.51409526
+over	scholarship funds	4	0.09523810	3.52569617
+over	stories	4	0.09523810	2.93790950
+over	students	4	0.09523810	0.70431728
+over	success	4	0.09523810	3.18922393
+over	success stories	4	0.09523810	3.34337461
+over	year	4	0.09523810	1.42156201
+over	years	4	0.09523810	2.83254899
+page	share	2	0.04761905	9.26226846
+paradigm	phds	4	0.09523810	2.77002863
+paradigm	phds graduation	4	0.09523810	2.83902150
+paradigm	phds graduation data	4	0.09523810	2.91312947
+paradigm	shows	4	0.09523810	2.70549011
+paradigm	students	4	0.09523810	1.04726203
+paradigm	undergraduate	4	0.09523810	1.78919938
+per	recipients	4	0.09523810	2.89751771
+per	related careers selected	4	0.09523810	3.29100663
+per	selected	4	0.09523810	3.03969220
+per	selected recipients	4	0.09523810	2.98562498
+per	students	4	0.09523810	1.49924716
+per	year	4	0.09523810	2.21649189
+per academic	recipients	4	0.09523810	3.05166839
+per academic	related careers selected	4	0.09523810	3.44515730
+per academic	selected	4	0.09523810	3.19384288
+per academic	selected recipients	4	0.09523810	3.13977566
+per academic	students	4	0.09523810	1.65339784
+per academic	year	4	0.09523810	2.37064257
+per academic year	received	4	0.09523810	3.36511460
+per academic year	received funding	4	0.09523810	3.43922257
+per academic year	recipients	4	0.09523810	2.97162568
+per academic year	related careers selected	4	0.09523810	3.36511460
+per academic year	selected	4	0.09523810	3.11380017
+per academic year	selected recipients	4	0.09523810	3.05973295
+per academic year	students	4	0.09523810	1.57335513
+phds	science bachelor	4	0.09523810	3.46317581
+phds	shows	4	0.09523810	3.08848236
+phds graduation	science bachelor	4	0.09523810	3.53216868
+phds graduation	shows	4	0.09523810	3.15747523
+phds graduation data	science bachelor	4	0.09523810	3.60627665
+phds graduation data	shows	4	0.09523810	3.23158320
+phds graduation data	students	4	0.09523810	1.57335513
+phenomenal	related	4	0.09523810	2.58770707
+phenomenal	related fields	4	0.09523810	4.18709465
+phenomenal	sciences	4	0.09523810	3.10528948
+phenomenal discoveries	related	4	0.09523810	2.58770707
+phenomenal discoveries	related fields	4	0.09523810	4.18709465
+phenomenal discoveries	sciences	4	0.09523810	3.10528948
+plan	scholars	4	0.09523810	2.00950605
+press	room	7	0.16666667	8.00950550
+privacy	relates	2	0.04761905	4.47477672
+privacy	seriously	2	0.04761905	5.10338538
+privacy	takes	2	0.04761905	5.39106745
+privacy	use	2	0.04761905	3.28085425
+privacy	use cookies	2	0.04761905	4.34961358
+privacy seriously	relates	2	0.04761905	4.60830811
+privacy seriously	takes	2	0.04761905	5.52459885
+privacy seriously	use	2	0.04761905	3.41438565
+privacy seriously	use cookies	2	0.04761905	4.48314497
+producing	scientific	4	0.09523810	3.43332285
+producing	scientific leaders	4	0.09523810	3.49394747
+professor	university	2	0.04761905	6.86437319
+profile	scholar	2	0.04761905	4.74592949
+profiles	scholars	4	0.09523810	2.33974773
+program	randle	2	0.04761905	2.05774749
+program	randle explains	2	0.04761905	1.98363952
+program	received	4	0.09523810	1.98363952
+program	received funding	4	0.09523810	2.05774749
+program	renewable	4	0.09523810	1.63954336
+program	renewable scholarships	4	0.09523810	1.73232509
+program	scholar	5	0.11904762	1.02264861
+program	scholar alumni	4	0.09523810	1.85010813
+program	scholars	7	0.16666667	0.70213894
+program	scholarships	5	0.11904762	1.53165440
+program	society	5	0.11904762	2.02744215
+program	students	5	0.11904762	0.41502360
+program	undergraduate	5	0.11904762	1.15696095
+program	undergraduate students	5	0.11904762	1.55000354
+program	university	4	0.09523810	2.91794876
+program	university faculty	4	0.09523810	3.52408456
+program	webinar	2	0.04761905	2.05774749
+program american	scholars	4	0.09523810	2.29718812
+program american	society	4	0.09523810	3.95896356
+program american chemical	scholars	4	0.09523810	2.70265323
+program american chemical	society	4	0.09523810	4.36442866
+program awards	renewable	4	0.09523810	2.94691046
+program awards	renewable scholarships	4	0.09523810	3.03969220
+program awards	scholars	4	0.09523810	1.44989026
+program awards	scholarships	4	0.09523810	2.61587795
+program awards	students	4	0.09523810	1.49924716
+program awards	undergraduate	4	0.09523810	2.24118450
+program awards	undergraduate students	4	0.09523810	2.63422709
+program awards	underrepresented	4	0.09523810	2.16886384
+program awards	underrepresented groups	4	0.09523810	2.75201012
+program awards renewable	scholars	4	0.09523810	1.52399823
+program awards renewable	scholarships	4	0.09523810	2.68998592
+program awards renewable	students	4	0.09523810	1.57335513
+program awards renewable	undergraduate	4	0.09523810	2.31529247
+program awards renewable	undergraduate students	4	0.09523810	2.70833506
+program awards renewable	underrepresented	4	0.09523810	2.24297181
+program awards renewable	underrepresented groups	4	0.09523810	2.82611810
+program made	scholars	4	0.09523810	2.29718812
+program manager	randle	2	0.04761905	4.50009453
+program manager	randle explains	2	0.04761905	4.42598656
+program manager	webinar	2	0.04761905	4.50009453
+program manager mahalia	randle	2	0.04761905	4.75140896
+program manager mahalia	randle explains	2	0.04761905	4.67730099
+program manager mahalia	webinar	2	0.04761905	4.75140896
+proposition	serve	2	0.04761905	4.88024183
+proposition	value	2	0.04761905	3.78162954
+pursue	recipients	4	0.09523810	2.54084276
+pursue	related	4	0.09523810	1.67141634
+pursue	related careers	4	0.09523810	3.00843965
+pursue	related careers selected	4	0.09523810	2.93433168
+pursue	related disciplines	4	0.09523810	2.39533518
+pursue	sciences majoring	4	0.09523810	2.62895003
+pursue	selected	4	0.09523810	2.68301725
+pursue	selected recipients	4	0.09523810	2.62895003
+pursue chemistry	recipients	4	0.09523810	2.59213606
+pursue chemistry	related	4	0.09523810	1.72270964
+pursue chemistry	related careers	4	0.09523810	3.05973295
+pursue chemistry	related careers selected	4	0.09523810	2.98562498
+pursue chemistry	related disciplines	4	0.09523810	2.44662847
+pursue chemistry	sciences majoring	4	0.09523810	2.68024333
+pursue chemistry	selected	4	0.09523810	2.73431055
+pursue chemistry	selected recipients	4	0.09523810	2.68024333
+pursue chemistry related	recipients	4	0.09523810	2.70336169
+pursue chemistry related	related	4	0.09523810	1.83393527
+pursue chemistry related	related disciplines	4	0.09523810	2.55785411
+pursue chemistry related	sciences majoring	4	0.09523810	2.79146896
+pursue chemistry related	selected	4	0.09523810	2.84553618
+pursue chemistry related	selected recipients	4	0.09523810	2.79146896
+randle	webinar	2	0.04761905	4.13236975
+randle	webinar program	2	0.04761905	4.29942383
+randle	webinar program manager	2	0.04761905	4.61787757
+randle explains	webinar	2	0.04761905	4.05826178
+randle explains	webinar program	2	0.04761905	4.22531586
+randle explains	webinar program manager	2	0.04761905	4.54376959
+received	scholars	4	0.09523810	1.44989026
+received	scholars program	4	0.09523810	2.52056777
+received	students	4	0.09523810	1.49924716
+received	year	4	0.09523810	2.21649189
+received funding	scholars	4	0.09523810	1.52399823
+received funding	scholars program	4	0.09523810	2.59467574
+received funding	students	4	0.09523810	1.57335513
+received funding	year	4	0.09523810	2.29059986
+recipients	related	4	0.09523810	1.63460237
+recipients	related careers	4	0.09523810	2.97162568
+recipients	related careers selected	4	0.09523810	2.89751771
+recipients	selected	4	0.09523810	2.64620328
+recording	view	2	0.04761905	9.26226846
+related	related careers	4	0.09523810	2.10219926
+related	related careers selected	4	0.09523810	2.02809129
+related	related disciplines	4	0.09523810	1.48909478
+related	roles	4	0.09523810	1.95909841
+related	scholar	5	0.11904762	1.06710037
+related	scholar alumni	4	0.09523810	1.89455989
+related	scholar alumni working	4	0.09523810	2.36456352
+related	sciences	4	0.09523810	1.28275835
+related	sciences majoring	4	0.09523810	1.72270964
+related	selected	4	0.09523810	1.77677686
+related	selected recipients	4	0.09523810	1.72270964
+related	time	4	0.09523810	1.65899382
+related	underrepresented groups	4	0.09523810	1.48909478
+related	working	4	0.09523810	2.06445893
+related	working full	4	0.09523810	2.26925334
+related	working full time	4	0.09523810	2.36456352
+related careers	related disciplines	4	0.09523810	2.82611810
+related careers	selected	4	0.09523810	3.11380017
+related careers	selected recipients	4	0.09523810	3.05973295
+related careers selected	related disciplines	4	0.09523810	2.75201012
+related disciplines	sciences	4	0.09523810	2.00667719
+related disciplines	sciences majoring	4	0.09523810	2.44662847
+related disciplines	selected	4	0.09523810	2.50069570
+related disciplines	selected recipients	4	0.09523810	2.44662847
+related disciplines	underrepresented groups	4	0.09523810	2.21301362
+related fields	sciences	4	0.09523810	2.88214593
+related roles	scholar	4	0.09523810	2.18098014
+related roles	scholar alumni	4	0.09523810	3.23158320
+related roles	scholar alumni working	4	0.09523810	3.70158683
+related roles	time	4	0.09523810	2.99601713
+related roles	working	4	0.09523810	3.40148224
+related roles	working full	4	0.09523810	3.60627665
+related roles	working full time	4	0.09523810	3.70158683
+relates	remember	2	0.04761905	3.98926891
+relates	remember users	2	0.04761905	4.25163317
+relates	remember users better	2	0.04761905	4.60830811
+relates	seriously	2	0.04761905	4.47477672
+relates	takes	2	0.04761905	4.76245879
+relates	use	2	0.04761905	2.65224559
+relates	use cookies	2	0.04761905	3.72100492
+relates	users	2	0.04761905	4.15632299
+relates	users better	2	0.04761905	4.47477672
+relates	users better understand	2	0.04761905	4.76245879
+remember	understand	2	0.04761905	4.39473401
+remember	understand ways	2	0.04761905	4.50009453
+remember	use	2	0.04761905	2.79534644
+remember	use cookies	2	0.04761905	3.86410576
+remember	users	2	0.04761905	4.29942383
+remember	users better	2	0.04761905	4.61787757
+remember	users better understand	2	0.04761905	4.90555964
+remember	ways	2	0.04761905	4.21241246
+remember users	understand	2	0.04761905	4.65709828
+remember users	understand ways	2	0.04761905	4.76245879
+remember users	use	2	0.04761905	3.05771070
+remember users	use cookies	2	0.04761905	4.12647003
+remember users	ways	2	0.04761905	4.47477672
+remember users better	understand	2	0.04761905	5.01377322
+remember users better	understand ways	2	0.04761905	5.11913374
+remember users better	use	2	0.04761905	3.41438565
+remember users better	use cookies	2	0.04761905	4.48314497
+remember users better	ways	2	0.04761905	4.83145167
+renewable	scholars	5	0.11904762	1.32893765
+renewable	scholars program	4	0.09523810	2.17647161
+renewable	scholars program awards	4	0.09523810	3.10106114
+renewable	scholarships	4	0.09523810	2.27178179
+renewable	students	4	0.09523810	1.15515099
+renewable	undergraduate	4	0.09523810	1.89708834
+renewable	undergraduate students	4	0.09523810	2.29013093
+renewable	underrepresented	4	0.09523810	1.82476768
+renewable	underrepresented groups	4	0.09523810	2.40791396
+renewable scholarships	scholars	4	0.09523810	1.19857583
+renewable scholarships	scholars program	4	0.09523810	2.26925334
+renewable scholarships	scholars program awards	4	0.09523810	3.19384288
+renewable scholarships	students	4	0.09523810	1.24793273
+renewable scholarships	undergraduate	4	0.09523810	1.98987007
+renewable scholarships	undergraduate students	4	0.09523810	2.38291266
+renewable scholarships	underrepresented	4	0.09523810	1.91754941
+renewable scholarships	underrepresented groups	4	0.09523810	2.50069570
+report	report acs	4	0.09523810	2.86533881
+report	report acs scholars	4	0.09523810	3.08848236
+report	scholars	4	0.09523810	1.09321531
+report	scholars alumni	4	0.09523810	3.00843965
+report	scholars alumni survey	4	0.09523810	3.08848236
+report	survey	4	0.09523810	2.74017567
+report acs	scholars	4	0.09523810	1.38089739
+report acs	scholars alumni	4	0.09523810	3.29612173
+report acs	scholars alumni survey	4	0.09523810	3.37616443
+report acs	survey	4	0.09523810	3.02785774
+report acs scholars	survey	4	0.09523810	3.25100129
+rest	stay	4	0.09523810	6.37189671
+reviewers	scholars	2	0.04761905	1.19857583
+reviewers	scholars application	2	0.04761905	3.48152495
+reviewers	tips	2	0.04761905	3.32737427
+reviewers	two	2	0.04761905	2.58770707
+reviewers	two acs	2	0.04761905	3.37616443
+reviewers	two acs scholars	2	0.04761905	3.48152495
+reviewers originally	scholars	2	0.04761905	1.31635887
+reviewers originally	scholars application	2	0.04761905	3.59930798
+reviewers originally	tips	2	0.04761905	3.44515730
+reviewers originally	two	2	0.04761905	2.70549011
+reviewers originally	two acs	2	0.04761905	3.49394747
+reviewers originally	two acs scholars	2	0.04761905	3.59930798
+reviewers originally broadcast	scholars	2	0.04761905	1.38089739
+reviewers originally broadcast	scholars application	2	0.04761905	3.66384651
+reviewers originally broadcast	tips	2	0.04761905	3.50969583
+reviewers originally broadcast	two	2	0.04761905	2.77002863
+reviewers originally broadcast	two acs	2	0.04761905	3.55848599
+reviewers originally broadcast	two acs scholars	2	0.04761905	3.66384651
+rhodes	scholar	4	0.09523810	2.95417002
+rhodes	school	4	0.09523810	3.56853633
+rhodes scholar	school	4	0.09523810	3.75085788
+roles	scholar	4	0.09523810	2.03787929
+roles	scholar alumni	4	0.09523810	3.08848236
+roles	scholar alumni working	4	0.09523810	3.55848599
+roles	time	4	0.09523810	2.85291629
+roles	working	4	0.09523810	3.25838140
+roles	working full	4	0.09523810	3.46317581
+roles	working full time	4	0.09523810	3.55848599
+scholar	school	4	0.09523810	1.53710400
+scholar	stories	4	0.09523810	2.54870492
+scholar	success	4	0.09523810	2.80001934
+scholar	success stories	4	0.09523810	2.95417002
+scholar	time	5	0.11904762	1.96091825
+scholar	two	4	0.09523810	1.65488704
+scholar	working	4	0.09523810	2.14323981
+scholar	working full	4	0.09523810	2.34803422
+scholar	working full time	4	0.09523810	2.44334440
+scholar	years	4	0.09523810	2.44334440
+scholar alumni	time	4	0.09523810	2.78837777
+scholar alumni	working	4	0.09523810	3.19384288
+scholar alumni	working full	4	0.09523810	3.39863729
+scholar alumni	working full time	4	0.09523810	3.49394747
+scholar alumni working	time	4	0.09523810	3.25838140
+scholar success	stories	4	0.09523810	4.76245879
+scholar success	years	4	0.09523810	4.65709828
+scholar success stories	years	4	0.09523810	4.88024183
+scholars	scholars application	2	0.04761905	1.19857583
+scholars	scholars application reviewers	2	0.04761905	1.38089739
+scholars	scholarship	3	0.07142857	1.18022669
+scholars	scholarship application	2	0.04761905	1.60404094
+scholars	scholarships	4	0.09523810	0.77476158
+scholars	scholarships through	4	0.09523810	2.14303744
+scholars	scholarships through sci	4	0.09523810	2.29718812
+scholars	sci	4	0.09523810	1.89172301
+scholars	session	2	0.04761905	1.78636250
+scholars	session demystifying	2	0.04761905	1.89172301
+scholars	society	5	0.11904762	1.49369288
+scholars	students	4	0.09523810	0.00000000
+scholars	survey	4	0.09523810	1.25573424
+scholars	through	5	0.11904762	2.11486656
+scholars	through sci	4	0.09523810	2.14303744
+scholars	tips	2	0.04761905	1.04442515
+scholars	two	2	0.04761905	0.30475795
+scholars	two acs	2	0.04761905	1.09321531
+scholars	two acs scholars	2	0.04761905	1.19857583
+scholars	undergraduate	4	0.09523810	0.40006813
+scholars	undergraduate students	4	0.09523810	0.79311072
+scholars alumni	survey	4	0.09523810	3.17095858
+scholars application	tips	2	0.04761905	3.32737427
+scholars application	two	2	0.04761905	2.58770707
+scholars application	two acs	2	0.04761905	3.37616443
+scholars application reviewers	tips	2	0.04761905	3.50969583
+scholars application reviewers	two	2	0.04761905	2.77002863
+scholars application reviewers	two acs	2	0.04761905	3.55848599
+scholars info	scholarship	2	0.04761905	4.00217231
+scholars info	scholarship application	2	0.04761905	4.83145167
+scholars info	session	2	0.04761905	5.01377322
+scholars info	session demystifying	2	0.04761905	5.11913374
+scholars info session	scholarship	2	0.04761905	4.33864455
+scholars info session	scholarship application	2	0.04761905	5.16792390
+scholars internships	scholarships	4	0.09523810	3.30902513
+scholars internships	scholarships through	4	0.09523810	4.67730099
+scholars internships	scholarships through sci	4	0.09523810	4.83145167
+scholars internships	sci	4	0.09523810	4.42598656
+scholars internships	through	4	0.09523810	4.42598656
+scholars internships	through sci	4	0.09523810	4.67730099
+scholars program	scholarships	4	0.09523810	1.84543910
+scholars program	society	5	0.11904762	2.56437039
+scholars program	students	4	0.09523810	0.72880830
+scholars program	undergraduate	4	0.09523810	1.47074565
+scholars program	undergraduate students	4	0.09523810	1.86378823
+scholars program american	society	4	0.09523810	4.36442866
+scholars program awards	scholarships	4	0.09523810	2.77002863
+scholars program awards	students	4	0.09523810	1.65339784
+scholars program awards	undergraduate	4	0.09523810	2.39533518
+scholars program awards	undergraduate students	4	0.09523810	2.78837777
+scholars program awards	underrepresented	4	0.09523810	2.32301452
+scholars program awards	underrepresented groups	4	0.09523810	2.90616080
+scholarship	session	2	0.04761905	3.64549737
+scholarship	session demystifying	2	0.04761905	3.75085788
+scholarship	students	4	0.09523810	1.51726566
+scholarship	students annually	4	0.09523810	4.56178810
+scholarship application	session	2	0.04761905	4.47477672
+scholarship application	session demystifying	2	0.04761905	4.58013724
+scholarship funds	students	4	0.09523810	2.52886657
+scholarship funds	students annually	4	0.09523810	5.57338901
+scholarships	sci	4	0.09523810	3.05771070
+scholarships	students	4	0.09523810	0.82411848
+scholarships	through	4	0.09523810	3.05771070
+scholarships	through sci	4	0.09523810	3.30902513
+scholarships	undergraduate	4	0.09523810	1.56605583
+scholarships	undergraduate students	4	0.09523810	1.95909841
+scholarships	underrepresented	4	0.09523810	1.49373516
+scholarships	underrepresented groups	4	0.09523810	2.07688145
+scholarships through	sci	4	0.09523810	4.42598656
+school	university	2	0.04761905	2.96240052
+school	year	5	0.11904762	1.86986728
+school	year demonstrated	4	0.09523810	2.87538915
+school	year demonstrated financial	4	0.09523810	3.05771070
+sci	through	4	0.09523810	4.17467213
+sciences	students	5	0.11904762	0.97705777
+sciences	undergraduate students	5	0.11904762	2.11203771
+sciences	underrepresented	4	0.09523810	1.42353091
+sciences	underrepresented groups	4	0.09523810	2.00667719
+sciences majoring	students	4	0.09523810	1.19386551
+sciences majoring	undergraduate students	4	0.09523810	2.32884544
+sciences majoring	underrepresented	4	0.09523810	1.86348219
+sciences majoring	underrepresented groups	4	0.09523810	2.44662847
+scientific	tackle	4	0.09523810	2.64486549
+scientific	tackle 21st	4	0.09523810	2.79146896
+scientific	tackle 21st century	4	0.09523810	2.96331922
+scientific	underrepresented	4	0.09523810	1.97470782
+scientific leaders	tackle	4	0.09523810	2.70549011
+scientific leaders	tackle 21st	4	0.09523810	2.85209358
+scientific leaders	tackle 21st century	4	0.09523810	3.02394384
+scientific leaders	underrepresented	4	0.09523810	2.03533245
+seriously	takes	2	0.04761905	5.39106745
+seriously	use	2	0.04761905	3.28085425
+seriously	use cookies	2	0.04761905	4.34961358
+serve	value	2	0.04761905	4.94478035
+serve	value proposition	2	0.04761905	4.94478035
+service	sixteenth	7	0.16666667	3.62747886
+service	sixteenth street	7	0.16666667	3.62747886
+service	street	7	0.16666667	3.46925486
+service	usa	7	0.16666667	3.62747886
+service	washington	7	0.16666667	3.33267932
+service acs	sixteenth	7	0.16666667	3.76101025
+service acs	sixteenth street	7	0.16666667	3.76101025
+service acs	street	7	0.16666667	3.60278625
+service acs	usa	7	0.16666667	3.76101025
+service acs	washington	7	0.16666667	3.46621071
+service acs org	sixteenth	7	0.16666667	3.91516093
+service acs org	sixteenth street	7	0.16666667	3.91516093
+service acs org	street	7	0.16666667	3.75693693
+service acs org	usa	7	0.16666667	3.91516093
+service acs org	washington	7	0.16666667	3.62036139
+shared	use	2	0.35714286	5.36029580
+shows	students	4	0.09523810	1.36571576
+sixteenth	street	7	0.16666667	3.24611131
+sixteenth	usa	7	0.16666667	3.40433531
+sixteenth	usa service	7	0.16666667	3.76101025
+sixteenth	usa service acs	7	0.16666667	3.91516093
+sixteenth	washington	7	0.16666667	3.10953577
+sixteenth street	usa	7	0.16666667	3.40433531
+sixteenth street	usa service	7	0.16666667	3.76101025
+sixteenth street	usa service acs	7	0.16666667	3.91516093
+sixteenth street	washington	7	0.16666667	3.10953577
+state	university	2	0.04761905	6.86437319
+stories	success	4	0.09523810	4.42598656
+stories	years	4	0.09523810	4.06931161
+street	usa	7	0.16666667	3.24611131
+street	usa service	7	0.16666667	3.60278625
+street	usa service acs	7	0.16666667	3.75693693
+street	washington	7	0.16666667	2.95131176
+students	tackle	4	0.09523810	1.04726203
+students	tackle 21st	4	0.09523810	1.19386551
+students	tackle 21st century	4	0.09523810	1.36571576
+students	third	4	0.09523810	1.24793273
+students	undergraduate	5	0.11904762	0.67256858
+students	underrepresented	4	0.09523810	0.37710437
+students	underrepresented groups	4	0.09523810	0.96025066
+students	year	4	0.09523810	0.42473242
+students now	tackle	4	0.09523810	2.64486549
+students now	tackle 21st	4	0.09523810	2.79146896
+students now	tackle 21st century	4	0.09523810	2.96331922
+students now	third	4	0.09523810	2.84553618
+students now	underrepresented	4	0.09523810	1.97470782
+students now make	tackle	4	0.09523810	2.70549011
+students now make	tackle 21st	4	0.09523810	2.85209358
+students now make	tackle 21st century	4	0.09523810	3.02394384
+students now make	third	4	0.09523810	2.90616080
+students now make	underrepresented	4	0.09523810	2.03533245
+studies	year	2	0.35714286	4.16240204
+success	years	4	0.09523810	4.32062604
+success stories	years	4	0.09523810	4.47477672
+tackle	underrepresented	4	0.09523810	1.71687872
+tackle 21st	underrepresented	4	0.09523810	1.86348219
+tackle 21st century	underrepresented	4	0.09523810	2.03533245
+tell	yourself	2	0.04761905	7.87597410
+terms	use	8	0.50000000	5.36029580
+third	underrepresented	4	0.09523810	1.91754941
+third	yet	4	0.09523810	3.28085425
+time	working	4	0.09523810	2.95827681
+time	working full	4	0.09523810	3.16307122
+tips	two	2	0.04761905	2.43355639
+tips	two acs	2	0.04761905	3.22201375
+tips	two acs scholars	2	0.04761905	3.32737427
+undergraduate	underrepresented	4	0.09523810	1.11904171
+undergraduate	underrepresented groups	4	0.09523810	1.70218800
+undergraduate students	underrepresented	4	0.09523810	1.51208430
+undergraduate students	underrepresented groups	4	0.09523810	2.09523059
+understand	use	2	0.04761905	3.05771070
+understand	use cookies	2	0.04761905	4.12647003
+understand	users	2	0.04761905	4.56178810
+understand	users better	2	0.04761905	4.88024183
+understand	ways	2	0.04761905	4.47477672
+understand ways	use	2	0.04761905	3.16307122
+understand ways	use cookies	2	0.04761905	4.23183054
+understand ways	users	2	0.04761905	4.66714861
+understand ways	users better	2	0.04761905	4.98560235
+usa	washington	7	0.16666667	3.10953577
+usa service	washington	7	0.16666667	3.46621071
+usa service acs	washington	7	0.16666667	3.62036139
+use	users	2	0.04761905	2.96240052
+use	users better	2	0.04761905	3.28085425
+use	users better understand	2	0.04761905	3.56853633
+use	ways	2	0.04761905	2.87538915
+use cookies	users	2	0.04761905	4.03115985
+use cookies	users better	2	0.04761905	4.34961358
+use cookies	users better understand	2	0.04761905	4.63729565
+use cookies	ways	2	0.04761905	3.94414847
+users	ways	2	0.04761905	4.37946654
+users better	ways	2	0.04761905	4.69792027
+users better understand	ways	2	0.04761905	4.98560235

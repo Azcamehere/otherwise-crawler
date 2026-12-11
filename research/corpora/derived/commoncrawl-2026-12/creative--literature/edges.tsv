@@ -1,0 +1,164 @@
+left	right	document_frequency	balanced_rate	context_ppmi
+academy	american	5	1.00000000	0.00924506
+academy	american poets	5	1.00000000	0.31462671
+academy	american poets educator	5	1.00000000	2.26053686
+academy	american poets newsletter	5	1.00000000	2.95368404
+academy	educator	5	1.00000000	1.34424612
+academy	educator newsletter	5	1.00000000	1.56738968
+academy	lane	5	1.00000000	0.75645946
+academy	lane suite	5	1.00000000	0.87424250
+academy	maiden	5	1.00000000	0.65109894
+academy	maiden lane	5	1.00000000	0.87424250
+academy	maiden lane suite	5	1.00000000	1.00777389
+academy	newsletter	5	1.00000000	0.87424250
+academy	poets	5	1.00000000	0.00924506
+academy	poets educator	5	1.00000000	1.85507175
+academy	poets educator newsletter	5	1.00000000	2.26053686
+academy	poets newsletter	5	1.00000000	2.26053686
+academy	suite	5	1.00000000	0.65109894
+account	menu	5	1.00000000	3.99513791
+account	user	5	1.00000000	3.99513791
+account menu	user	5	1.00000000	4.68828509
+address	email	5	1.00000000	5.78689738
+ambroggio	prize	5	1.00000000	5.78689738
+american	educator	5	1.00000000	1.23302049
+american	educator newsletter	5	1.00000000	1.45616404
+american	lane	5	1.00000000	0.64523382
+american	lane suite	5	1.00000000	0.76301686
+american	magazine	5	1.00000000	1.74384611
+american	maiden	5	1.00000000	0.53987331
+american	maiden lane	5	1.00000000	0.76301686
+american	maiden lane suite	5	1.00000000	0.89654825
+american	new	5	1.00000000	0.53987331
+american	new york	5	1.00000000	0.64523382
+american	newsletter	5	1.00000000	0.76301686
+american	poets	5	1.00000000	0.00000000
+american	poets educator	5	1.00000000	1.74384611
+american	poets educator newsletter	5	1.00000000	2.14931122
+american	poets magazine	5	1.00000000	2.84245840
+american	poets newsletter	5	1.00000000	2.14931122
+american	suite	5	1.00000000	0.53987331
+american	york	5	1.00000000	0.53987331
+american poets	educator	5	1.00000000	1.53840214
+american poets	educator newsletter	5	1.00000000	1.76154569
+american poets	lane	5	1.00000000	0.95061547
+american poets	lane suite	5	1.00000000	1.06839851
+american poets	magazine	5	1.00000000	2.04922776
+american poets	maiden	5	1.00000000	0.84525496
+american poets	maiden lane	5	1.00000000	1.06839851
+american poets	maiden lane suite	5	1.00000000	1.20192990
+american poets	new	5	1.00000000	0.84525496
+american poets	new york	5	1.00000000	0.95061547
+american poets	newsletter	5	1.00000000	1.06839851
+american poets	suite	5	1.00000000	0.84525496
+american poets	york	5	1.00000000	0.84525496
+american poets educator	newsletter	5	1.00000000	3.01430866
+award	book	5	1.00000000	3.30199073
+award	first	5	1.00000000	2.89652562
+award	first book	5	1.00000000	3.99513791
+award	james	5	1.00000000	2.89652562
+award	james laughlin	5	1.00000000	3.99513791
+award	laughlin	5	1.00000000	3.30199073
+become	member	5	1.00000000	5.78689738
+bequest	make	5	1.00000000	5.78689738
+block	page	5	1.00000000	3.58967280
+block	page submenu	5	1.00000000	4.68828509
+block	submenu	5	1.00000000	3.99513791
+book	first	5	1.00000000	3.99513791
+book award	first	5	1.00000000	4.68828509
+books	library	5	1.00000000	2.38570000
+books	library texts	5	1.00000000	3.07884718
+books	more	5	1.00000000	2.38570000
+books	noted	5	1.00000000	4.17745947
+books	texts	5	1.00000000	2.79116511
+books more	library	5	1.00000000	2.89652562
+books more	library texts	5	1.00000000	3.58967280
+books more	texts	5	1.00000000	3.30199073
+celebrate	ways	5	1.00000000	5.78689738
+center	press	5	1.00000000	5.78689738
+content	main	5	1.00000000	3.99513791
+content	skip	5	1.00000000	3.99513791
+creative	mind	5	1.00000000	4.40060302
+creative	poetry	5	1.00000000	3.30199073
+creative mind	poetry	5	1.00000000	3.99513791
+day	poem	5	1.00000000	5.09375020
+dear	poet	5	1.00000000	3.99513791
+dear	poet project	5	1.00000000	4.68828509
+dear	project	5	1.00000000	3.58967280
+dear poet	project	5	1.00000000	4.68828509
+donate	now	5	1.00000000	5.78689738
+educator	newsletter	5	1.00000000	2.09801793
+educator	poets	5	1.00000000	1.23302049
+educator newsletter	poets	5	1.00000000	1.45616404
+find	poems	5	1.00000000	5.09375020
+find	poets	5	1.00000000	2.14931122
+get	involved	5	1.00000000	5.78689738
+james	laughlin	5	1.00000000	3.99513791
+james	laughlin award	5	1.00000000	4.68828509
+jobs	poets	5	1.00000000	2.84245840
+lane	maiden	5	1.00000000	1.28708771
+lane	new	5	1.00000000	1.28708771
+lane	new york	5	1.00000000	1.39244823
+lane	poets	5	1.00000000	0.64523382
+lane	suite	5	1.00000000	1.28708771
+lane	york	5	1.00000000	1.28708771
+lane suite	maiden	5	1.00000000	1.40487075
+lane suite	new	5	1.00000000	1.40487075
+lane suite	new york	5	1.00000000	1.51023126
+lane suite	poets	5	1.00000000	0.76301686
+lane suite	york	5	1.00000000	1.40487075
+library	more	5	1.00000000	2.20337844
+library	texts	5	1.00000000	2.60884355
+library	texts books	5	1.00000000	3.30199073
+library	texts books more	5	1.00000000	3.99513791
+library texts	more	5	1.00000000	2.89652562
+library texts books	more	5	1.00000000	3.99513791
+magazine	poets	5	1.00000000	1.74384611
+maiden	new	5	1.00000000	1.18172720
+maiden	new york	5	1.00000000	1.28708771
+maiden	poets	5	1.00000000	0.53987331
+maiden	suite	5	1.00000000	1.18172720
+maiden	york	5	1.00000000	1.18172720
+maiden lane	new	5	1.00000000	1.40487075
+maiden lane	new york	5	1.00000000	1.51023126
+maiden lane	poets	5	1.00000000	0.76301686
+maiden lane	suite	5	1.00000000	1.40487075
+maiden lane	york	5	1.00000000	1.40487075
+maiden lane suite	new	5	1.00000000	1.53840214
+maiden lane suite	new york	5	1.00000000	1.64376265
+maiden lane suite	poets	5	1.00000000	0.89654825
+maiden lane suite	york	5	1.00000000	1.53840214
+main	navigation	5	1.00000000	4.68828509
+main	skip	5	1.00000000	3.58967280
+main content	skip	5	1.00000000	4.68828509
+materials	teachers	5	1.00000000	5.78689738
+menu	user	5	1.00000000	3.58967280
+menu	user account	5	1.00000000	4.68828509
+mind	poetry	5	1.00000000	3.30199073
+month	national	5	1.00000000	3.58967280
+month	national poetry	5	1.00000000	4.68828509
+month	poetry	5	1.00000000	2.89652562
+more	texts	5	1.00000000	2.60884355
+more	texts books	5	1.00000000	3.30199073
+national	poetry	5	1.00000000	2.89652562
+national	poetry month	5	1.00000000	4.68828509
+near	poetry	5	1.00000000	3.99513791
+new	poets	5	1.00000000	0.53987331
+new	suite	5	1.00000000	1.18172720
+new	york	5	1.00000000	1.18172720
+new york	poets	5	1.00000000	0.64523382
+new york	suite	5	1.00000000	1.28708771
+newsletter	poets	5	1.00000000	0.76301686
+newsletter	poets educator	5	1.00000000	2.60884355
+newsletter	sign	5	1.00000000	3.70745584
+org	poets	5	1.00000000	2.84245840
+page	submenu	5	1.00000000	3.99513791
+page	submenu block	5	1.00000000	4.68828509
+poem	teach	5	1.00000000	5.09375020
+poet	project	5	1.00000000	3.99513791
+poets	shop	5	1.00000000	2.84245840
+poets	suite	5	1.00000000	0.53987331
+poets	york	5	1.00000000	0.53987331
+policy	privacy	5	1.00000000	5.78689738
+read	stanza	5	1.00000000	5.78689738
+suite	york	5	1.00000000	1.18172720

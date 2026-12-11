@@ -1,0 +1,1528 @@
+left	right	document_frequency	balanced_rate	context_ppmi
+about	accesskeys	2	0.50000000	5.82698291
+about	ncbi	2	0.50000000	3.14140556
+about	ncbi accesskeys	2	0.50000000	6.92559520
+about ncbi	accesskeys	2	0.50000000	6.92559520
+access	books	2	0.50000000	2.85372349
+access	bookshelf	2	0.50000000	2.53526976
+access	bookshelf provides	2	0.50000000	3.68040206
+access	bookshelf provides free	2	0.50000000	3.83455274
+access	documents	2	0.50000000	2.98725488
+access	free	2	0.50000000	3.42908764
+access	life	2	0.50000000	3.14140556
+access	life science	2	0.50000000	3.22841694
+access	provides	2	0.50000000	3.54687067
+access	provides free	2	0.50000000	3.68040206
+access	science	2	0.50000000	3.22841694
+accessibility	contact	2	0.50000000	6.23244802
+accessibility	privacy	2	0.50000000	4.76611095
+accessibility contact	privacy	2	0.50000000	5.45925813
+accesskeys	ncbi	2	0.50000000	3.14140556
+alignment	basic	2	0.50000000	3.15667304
+alignment	basic local	2	0.50000000	3.51334798
+alignment	blast	2	0.50000000	2.51481915
+alignment	blast basic	2	0.50000000	3.26203355
+alignment	blast basic local	2	0.50000000	3.66749866
+alignment	local	2	0.50000000	3.26203355
+alignment	search	2	0.50000000	2.12705362
+alignment	search tool	2	0.50000000	2.97435148
+alignment	search tool vast	2	0.50000000	4.36064584
+alignment	tool	2	0.50000000	2.51481915
+alignment	tool vast	2	0.50000000	3.66749866
+alignment	vast	2	0.50000000	3.26203355
+alignment	vector	2	0.50000000	3.26203355
+alignment search	basic	2	0.50000000	3.41903730
+alignment search	basic local	2	0.50000000	3.77571224
+alignment search	blast	2	0.50000000	2.77718341
+alignment search	blast basic	2	0.50000000	3.52439782
+alignment search	blast basic local	2	0.50000000	3.92986292
+alignment search	local	2	0.50000000	3.52439782
+alignment search	tool	2	0.50000000	2.77718341
+alignment search	tool vast	2	0.50000000	3.92986292
+alignment search	vast	2	0.50000000	3.52439782
+alignment search	vector	2	0.50000000	3.52439782
+alignment search tool	basic	2	0.50000000	3.64218085
+alignment search tool	basic local	2	0.50000000	3.99885580
+alignment search tool	blast	2	0.50000000	3.00032696
+alignment search tool	blast basic	2	0.50000000	3.74754137
+alignment search tool	blast basic local	2	0.50000000	4.15300647
+alignment search tool	local	2	0.50000000	3.74754137
+alignment search tool	vast	2	0.50000000	3.74754137
+alignment search tool	vector	2	0.50000000	3.74754137
+all	analysis	2	0.50000000	2.25588649
+all	analysis resources	2	0.50000000	2.54356856
+all	bioassays	2	0.50000000	2.25588649
+all	bioassays resources	2	0.50000000	2.54356856
+all	catalogomiaomimpmcpopsetprobeprotein	2	0.50000000	0.24098347
+all	catalogomiaomimpmcpopsetprobeprotein clusterspubchem	2	0.50000000	0.34634399
+all	catalogomiaomimpmcpopsetprobeprotein clusterspubchem bioassaypubchem	2	0.50000000	0.46412702
+all	chemicals	2	0.50000000	2.25588649
+all	chemicals bioassays	2	0.50000000	2.94903367
+all	chemicals bioassays resources	2	0.50000000	3.64218085
+all	clusterspubchem	2	0.50000000	0.24098347
+all	clusterspubchem bioassaypubchem	2	0.50000000	0.34634399
+all	clusterspubchem bioassaypubchem compoundpubchem	2	0.50000000	0.46412702
+all	data	2	0.50000000	0.55113840
+all	data software	2	0.50000000	2.94903367
+all	data software resources	2	0.50000000	3.64218085
+all	databasespubmedproteinnucleotidegsseststructuregenomeassemblybioprojectbiosamplebiosystemsbooksconserved	2	0.50000000	0.42330503
+all	databasespubmedproteinnucleotidegsseststructuregenomeassemblybioprojectbiosamplebiosystemsbooksconserved domainsclonedbgapdbvarepigenomicsgenegeo	2	0.50000000	0.42330503
+all	databasespubmedproteinnucleotidegsseststructuregenomeassemblybioprojectbiosamplebiosystemsbooksconserved domainsclonedbgapdbvarepigenomicsgenegeo datasetsgeo	2	0.50000000	0.46412702
+all	datasetsgeo	2	0.50000000	0.27488502
+all	datasetsgeo profileshomologenemeshncbi	2	0.50000000	0.34634399
+all	datasetsgeo profileshomologenemeshncbi web	2	0.50000000	0.46412702
+all	dna	2	0.50000000	2.25588649
+all	dna rna	2	0.50000000	2.94903367
+all	dna rna resources	2	0.50000000	3.64218085
+all	domains	2	0.50000000	2.25588649
+all	domains structures	2	0.50000000	2.94903367
+all	domains structures resources	2	0.50000000	3.64218085
+all	domainsclonedbgapdbvarepigenomicsgenegeo	2	0.50000000	0.34634399
+all	domainsclonedbgapdbvarepigenomicsgenegeo datasetsgeo	2	0.50000000	0.38408431
+all	domainsclonedbgapdbvarepigenomicsgenegeo datasetsgeo profileshomologenemeshncbi	2	0.50000000	0.46412702
+all	expression	2	0.50000000	0.80896751
+all	expression resources	2	0.50000000	2.54356856
+all	genes	2	0.50000000	2.25588649
+all	genes expression	2	0.50000000	2.94903367
+all	genes expression resources	2	0.50000000	3.64218085
+all	genetics	2	0.50000000	2.25588649
+all	genetics medicine	2	0.50000000	2.94903367
+all	genetics medicine resources	2	0.50000000	3.64218085
+all	genomes	2	0.50000000	2.25588649
+all	genomes maps	2	0.50000000	2.94903367
+all	genomes maps resources	2	0.50000000	3.64218085
+all	homology	2	0.50000000	2.94903367
+all	homology resources	2	0.50000000	3.64218085
+all	literature	2	0.50000000	1.56273931
+all	literature resources	2	0.50000000	3.64218085
+all	maps	2	0.50000000	2.25588649
+all	maps resources	2	0.50000000	2.54356856
+all	medicine	2	0.50000000	1.69627070
+all	medicine resources	2	0.50000000	2.54356856
+all	profileshomologenemeshncbi	2	0.50000000	0.24098347
+all	profileshomologenemeshncbi web	2	0.50000000	0.34634399
+all	profileshomologenemeshncbi web sitenlm	2	0.50000000	0.46412702
+all	proteins	2	0.50000000	2.94903367
+all	proteins resources	2	0.50000000	3.64218085
+all	resources	2	0.50000000	0.00000000
+all	rna	2	0.50000000	2.25588649
+all	rna resources	2	0.50000000	2.54356856
+all	sequence	2	0.50000000	1.15727420
+all	sequence analysis	2	0.50000000	2.94903367
+all	sequence analysis resources	2	0.50000000	3.64218085
+all	sitenlm	2	0.50000000	0.24098347
+all	sitenlm catalogomiaomimpmcpopsetprobeprotein	2	0.50000000	0.34634399
+all	sitenlm catalogomiaomimpmcpopsetprobeprotein clusterspubchem	2	0.50000000	0.46412702
+all	software	2	0.50000000	2.25588649
+all	software resources	2	0.50000000	2.54356856
+all	structures	2	0.50000000	2.25588649
+all	structures resources	2	0.50000000	2.54356856
+all	taxonomy	2	0.50000000	1.85042138
+all	taxonomy resources	2	0.50000000	3.64218085
+all	training	2	0.50000000	2.25588649
+all	training tutorials	2	0.50000000	2.94903367
+all	training tutorials resources	2	0.50000000	3.64218085
+all	tutorials	2	0.50000000	2.25588649
+all	tutorials resources	2	0.50000000	2.54356856
+all	variation	2	0.50000000	1.69627070
+all	variation resources	2	0.50000000	3.64218085
+all	web	2	0.50000000	0.24098347
+all	web sitenlm	2	0.50000000	0.34634399
+all	web sitenlm catalogomiaomimpmcpopsetprobeprotein	2	0.50000000	0.46412702
+all chemicals	bioassays	2	0.50000000	5.53930084
+all chemicals	bioassays resources	2	0.50000000	5.82698291
+all chemicals	resources	2	0.50000000	2.90024351
+all chemicals bioassays	resources	2	0.50000000	3.99885580
+all data	resources	2	0.50000000	2.90024351
+all data	software	2	0.50000000	5.53930084
+all data	software resources	2	0.50000000	5.82698291
+all data software	resources	2	0.50000000	3.99885580
+all databasespubmedproteinnucleotidegsseststructuregenomeassemblybioprojectbiosamplebiosystemsbooksconserved	bioassaypubchem	2	0.50000000	1.47885783
+all databasespubmedproteinnucleotidegsseststructuregenomeassemblybioprojectbiosamplebiosystemsbooksconserved	bioassaypubchem compoundpubchem	2	0.50000000	1.58805712
+all databasespubmedproteinnucleotidegsseststructuregenomeassemblybioprojectbiosamplebiosystemsbooksconserved	bioassaypubchem compoundpubchem substancepubmed	2	0.50000000	1.66809983
+all databasespubmedproteinnucleotidegsseststructuregenomeassemblybioprojectbiosamplebiosystemsbooksconserved	catalogomiaomimpmcpopsetprobeprotein	2	0.50000000	1.44495627
+all databasespubmedproteinnucleotidegsseststructuregenomeassemblybioprojectbiosamplebiosystemsbooksconserved	catalogomiaomimpmcpopsetprobeprotein clusterspubchem	2	0.50000000	1.55031679
+all databasespubmedproteinnucleotidegsseststructuregenomeassemblybioprojectbiosamplebiosystemsbooksconserved	catalogomiaomimpmcpopsetprobeprotein clusterspubchem bioassaypubchem	2	0.50000000	1.66809983
+all databasespubmedproteinnucleotidegsseststructuregenomeassemblybioprojectbiosamplebiosystemsbooksconserved	clusterspubchem	2	0.50000000	1.44495627
+all databasespubmedproteinnucleotidegsseststructuregenomeassemblybioprojectbiosamplebiosystemsbooksconserved	clusterspubchem bioassaypubchem	2	0.50000000	1.55031679
+all databasespubmedproteinnucleotidegsseststructuregenomeassemblybioprojectbiosamplebiosystemsbooksconserved	clusterspubchem bioassaypubchem compoundpubchem	2	0.50000000	1.66809983
+all databasespubmedproteinnucleotidegsseststructuregenomeassemblybioprojectbiosamplebiosystemsbooksconserved	datasetsgeo	2	0.50000000	1.47885783
+all databasespubmedproteinnucleotidegsseststructuregenomeassemblybioprojectbiosamplebiosystemsbooksconserved	datasetsgeo profileshomologenemeshncbi	2	0.50000000	1.55031679
+all databasespubmedproteinnucleotidegsseststructuregenomeassemblybioprojectbiosamplebiosystemsbooksconserved	datasetsgeo profileshomologenemeshncbi web	2	0.50000000	1.66809983
+all databasespubmedproteinnucleotidegsseststructuregenomeassemblybioprojectbiosamplebiosystemsbooksconserved	domainsclonedbgapdbvarepigenomicsgenegeo	2	0.50000000	1.55031679
+all databasespubmedproteinnucleotidegsseststructuregenomeassemblybioprojectbiosamplebiosystemsbooksconserved	domainsclonedbgapdbvarepigenomicsgenegeo datasetsgeo	2	0.50000000	1.58805712
+all databasespubmedproteinnucleotidegsseststructuregenomeassemblybioprojectbiosamplebiosystemsbooksconserved	domainsclonedbgapdbvarepigenomicsgenegeo datasetsgeo profileshomologenemeshncbi	2	0.50000000	1.66809983
+all databasespubmedproteinnucleotidegsseststructuregenomeassemblybioprojectbiosamplebiosystemsbooksconserved	profileshomologenemeshncbi	2	0.50000000	1.44495627
+all databasespubmedproteinnucleotidegsseststructuregenomeassemblybioprojectbiosamplebiosystemsbooksconserved	profileshomologenemeshncbi web	2	0.50000000	1.55031679
+all databasespubmedproteinnucleotidegsseststructuregenomeassemblybioprojectbiosamplebiosystemsbooksconserved	profileshomologenemeshncbi web sitenlm	2	0.50000000	1.66809983
+all databasespubmedproteinnucleotidegsseststructuregenomeassemblybioprojectbiosamplebiosystemsbooksconserved	sitenlm	2	0.50000000	1.44495627
+all databasespubmedproteinnucleotidegsseststructuregenomeassemblybioprojectbiosamplebiosystemsbooksconserved	sitenlm catalogomiaomimpmcpopsetprobeprotein	2	0.50000000	1.55031679
+all databasespubmedproteinnucleotidegsseststructuregenomeassemblybioprojectbiosamplebiosystemsbooksconserved	sitenlm catalogomiaomimpmcpopsetprobeprotein clusterspubchem	2	0.50000000	1.66809983
+all databasespubmedproteinnucleotidegsseststructuregenomeassemblybioprojectbiosamplebiosystemsbooksconserved	web	2	0.50000000	1.44495627
+all databasespubmedproteinnucleotidegsseststructuregenomeassemblybioprojectbiosamplebiosystemsbooksconserved	web sitenlm	2	0.50000000	1.55031679
+all databasespubmedproteinnucleotidegsseststructuregenomeassemblybioprojectbiosamplebiosystemsbooksconserved	web sitenlm catalogomiaomimpmcpopsetprobeprotein	2	0.50000000	1.66809983
+all databasespubmedproteinnucleotidegsseststructuregenomeassemblybioprojectbiosamplebiosystemsbooksconserved domainsclonedbgapdbvarepigenomicsgenegeo	bioassaypubchem	2	0.50000000	1.47885783
+all databasespubmedproteinnucleotidegsseststructuregenomeassemblybioprojectbiosamplebiosystemsbooksconserved domainsclonedbgapdbvarepigenomicsgenegeo	bioassaypubchem compoundpubchem	2	0.50000000	1.58805712
+all databasespubmedproteinnucleotidegsseststructuregenomeassemblybioprojectbiosamplebiosystemsbooksconserved domainsclonedbgapdbvarepigenomicsgenegeo	bioassaypubchem compoundpubchem substancepubmed	2	0.50000000	1.66809983
+all databasespubmedproteinnucleotidegsseststructuregenomeassemblybioprojectbiosamplebiosystemsbooksconserved domainsclonedbgapdbvarepigenomicsgenegeo	catalogomiaomimpmcpopsetprobeprotein	2	0.50000000	1.44495627
+all databasespubmedproteinnucleotidegsseststructuregenomeassemblybioprojectbiosamplebiosystemsbooksconserved domainsclonedbgapdbvarepigenomicsgenegeo	catalogomiaomimpmcpopsetprobeprotein clusterspubchem	2	0.50000000	1.55031679
+all databasespubmedproteinnucleotidegsseststructuregenomeassemblybioprojectbiosamplebiosystemsbooksconserved domainsclonedbgapdbvarepigenomicsgenegeo	catalogomiaomimpmcpopsetprobeprotein clusterspubchem bioassaypubchem	2	0.50000000	1.66809983
+all databasespubmedproteinnucleotidegsseststructuregenomeassemblybioprojectbiosamplebiosystemsbooksconserved domainsclonedbgapdbvarepigenomicsgenegeo	clusterspubchem	2	0.50000000	1.44495627
+all databasespubmedproteinnucleotidegsseststructuregenomeassemblybioprojectbiosamplebiosystemsbooksconserved domainsclonedbgapdbvarepigenomicsgenegeo	clusterspubchem bioassaypubchem	2	0.50000000	1.55031679
+all databasespubmedproteinnucleotidegsseststructuregenomeassemblybioprojectbiosamplebiosystemsbooksconserved domainsclonedbgapdbvarepigenomicsgenegeo	clusterspubchem bioassaypubchem compoundpubchem	2	0.50000000	1.66809983
+all databasespubmedproteinnucleotidegsseststructuregenomeassemblybioprojectbiosamplebiosystemsbooksconserved domainsclonedbgapdbvarepigenomicsgenegeo	compoundpubchem	2	0.50000000	1.55031679
+all databasespubmedproteinnucleotidegsseststructuregenomeassemblybioprojectbiosamplebiosystemsbooksconserved domainsclonedbgapdbvarepigenomicsgenegeo	compoundpubchem substancepubmed	2	0.50000000	1.62727783
+all databasespubmedproteinnucleotidegsseststructuregenomeassemblybioprojectbiosamplebiosystemsbooksconserved domainsclonedbgapdbvarepigenomicsgenegeo	compoundpubchem substancepubmed healthsnpsrataxonomytoolkittoolkitallunigeneunists	2	0.50000000	1.66809983
+all databasespubmedproteinnucleotidegsseststructuregenomeassemblybioprojectbiosamplebiosystemsbooksconserved domainsclonedbgapdbvarepigenomicsgenegeo	datasetsgeo	2	0.50000000	1.47885783
+all databasespubmedproteinnucleotidegsseststructuregenomeassemblybioprojectbiosamplebiosystemsbooksconserved domainsclonedbgapdbvarepigenomicsgenegeo	datasetsgeo profileshomologenemeshncbi	2	0.50000000	1.55031679
+all databasespubmedproteinnucleotidegsseststructuregenomeassemblybioprojectbiosamplebiosystemsbooksconserved domainsclonedbgapdbvarepigenomicsgenegeo	datasetsgeo profileshomologenemeshncbi web	2	0.50000000	1.66809983
+all databasespubmedproteinnucleotidegsseststructuregenomeassemblybioprojectbiosamplebiosystemsbooksconserved domainsclonedbgapdbvarepigenomicsgenegeo	profileshomologenemeshncbi	2	0.50000000	1.44495627
+all databasespubmedproteinnucleotidegsseststructuregenomeassemblybioprojectbiosamplebiosystemsbooksconserved domainsclonedbgapdbvarepigenomicsgenegeo	profileshomologenemeshncbi web	2	0.50000000	1.55031679
+all databasespubmedproteinnucleotidegsseststructuregenomeassemblybioprojectbiosamplebiosystemsbooksconserved domainsclonedbgapdbvarepigenomicsgenegeo	profileshomologenemeshncbi web sitenlm	2	0.50000000	1.66809983
+all databasespubmedproteinnucleotidegsseststructuregenomeassemblybioprojectbiosamplebiosystemsbooksconserved domainsclonedbgapdbvarepigenomicsgenegeo	sitenlm	2	0.50000000	1.44495627
+all databasespubmedproteinnucleotidegsseststructuregenomeassemblybioprojectbiosamplebiosystemsbooksconserved domainsclonedbgapdbvarepigenomicsgenegeo	sitenlm catalogomiaomimpmcpopsetprobeprotein	2	0.50000000	1.55031679
+all databasespubmedproteinnucleotidegsseststructuregenomeassemblybioprojectbiosamplebiosystemsbooksconserved domainsclonedbgapdbvarepigenomicsgenegeo	sitenlm catalogomiaomimpmcpopsetprobeprotein clusterspubchem	2	0.50000000	1.66809983
+all databasespubmedproteinnucleotidegsseststructuregenomeassemblybioprojectbiosamplebiosystemsbooksconserved domainsclonedbgapdbvarepigenomicsgenegeo	web	2	0.50000000	1.44495627
+all databasespubmedproteinnucleotidegsseststructuregenomeassemblybioprojectbiosamplebiosystemsbooksconserved domainsclonedbgapdbvarepigenomicsgenegeo	web sitenlm	2	0.50000000	1.55031679
+all databasespubmedproteinnucleotidegsseststructuregenomeassemblybioprojectbiosamplebiosystemsbooksconserved domainsclonedbgapdbvarepigenomicsgenegeo	web sitenlm catalogomiaomimpmcpopsetprobeprotein	2	0.50000000	1.66809983
+all dna	resources	2	0.50000000	2.90024351
+all dna	rna	2	0.50000000	5.53930084
+all dna	rna resources	2	0.50000000	5.82698291
+all dna rna	resources	2	0.50000000	3.99885580
+all domains	resources	2	0.50000000	2.90024351
+all domains	structures	2	0.50000000	5.53930084
+all domains	structures resources	2	0.50000000	5.82698291
+all domains structures	resources	2	0.50000000	3.99885580
+all genes	expression	2	0.50000000	4.09238185
+all genes	expression resources	2	0.50000000	5.82698291
+all genes	resources	2	0.50000000	2.90024351
+all genes expression	resources	2	0.50000000	3.99885580
+all genetics	medicine	2	0.50000000	4.97968505
+all genetics	medicine resources	2	0.50000000	5.82698291
+all genetics	resources	2	0.50000000	2.90024351
+all genetics medicine	resources	2	0.50000000	3.99885580
+all genomes	maps	2	0.50000000	5.53930084
+all genomes	maps resources	2	0.50000000	5.82698291
+all genomes	resources	2	0.50000000	2.90024351
+all genomes maps	resources	2	0.50000000	3.99885580
+all homology	resources	2	0.50000000	3.99885580
+all literature	resources	2	0.50000000	3.99885580
+all proteins	resources	2	0.50000000	3.99885580
+all sequence	analysis	2	0.50000000	5.53930084
+all sequence	analysis resources	2	0.50000000	5.82698291
+all sequence	resources	2	0.50000000	2.90024351
+all sequence analysis	resources	2	0.50000000	3.99885580
+all taxonomy	resources	2	0.50000000	3.99885580
+all training	resources	2	0.50000000	2.90024351
+all training	tutorials	2	0.50000000	5.53930084
+all training	tutorials resources	2	0.50000000	5.82698291
+all training tutorials	resources	2	0.50000000	3.99885580
+all variation	resources	2	0.50000000	3.99885580
+alone	blast	2	0.50000000	3.98115622
+alone	blast stand	2	0.50000000	6.92559520
+alone	stand	2	0.50000000	6.23244802
+analysis	resources	2	0.50000000	2.61256143
+analysis	sequence	2	0.50000000	4.15300647
+analysis resources	sequence	2	0.50000000	4.44068855
+archive	litarch	2	0.50000000	3.66749866
+archive	litarch nlm	2	0.50000000	4.07296377
+archive	litarch nlm literature	2	0.50000000	4.76611095
+archive	literature	2	0.50000000	3.37981659
+archive	nlm	2	0.50000000	3.26203355
+archive	nlm litarch	2	0.50000000	3.66749866
+archive	nlm litarch nlm	2	0.50000000	4.36064584
+archive	nlm literature	2	0.50000000	4.07296377
+archive	read	2	0.50000000	2.82020080
+archive	sequence	2	0.50000000	2.97435148
+archive	sequence read	2	0.50000000	4.36064584
+archive	sra	2	0.50000000	3.66749866
+archive	trace	2	0.50000000	5.45925813
+archive sra	read	2	0.50000000	4.28653787
+archive sra	sequence	2	0.50000000	4.44068855
+archive sra	sequence read	2	0.50000000	5.82698291
+authors	publishers	2	0.50000000	8.02420749
+bankit	genbank	2	0.50000000	6.92559520
+basic	blast	2	0.50000000	2.77718341
+basic	local	2	0.50000000	3.52439782
+basic	local alignment	2	0.50000000	3.92986292
+basic	local alignment search	2	0.50000000	4.33532803
+basic	search	2	0.50000000	2.38941788
+basic	search tool	2	0.50000000	3.23671574
+basic	tool	2	0.50000000	2.77718341
+basic local	blast	2	0.50000000	3.13385836
+basic local	search	2	0.50000000	2.74609283
+basic local	search tool	2	0.50000000	3.59339069
+basic local	tool	2	0.50000000	3.13385836
+basic local alignment	blast	2	0.50000000	3.69347415
+basic local alignment	search	2	0.50000000	3.30570861
+basic local alignment	search tool	2	0.50000000	4.15300647
+basic local alignment	tool	2	0.50000000	3.69347415
+bethesda	pike	2	0.50000000	6.23244802
+bethesda	rockville	2	0.50000000	5.82698291
+bethesda	rockville pike	2	0.50000000	6.92559520
+bioassay	pubchem	2	0.50000000	6.23244802
+bioassaypubchem	catalogomiaomimpmcpopsetprobeprotein	2	0.50000000	1.25571427
+bioassaypubchem	catalogomiaomimpmcpopsetprobeprotein clusterspubchem	2	0.50000000	1.36107479
+bioassaypubchem	clusterspubchem	2	0.50000000	1.25571427
+bioassaypubchem	compoundpubchem	2	0.50000000	1.36107479
+bioassaypubchem	compoundpubchem substancepubmed	2	0.50000000	1.43803583
+bioassaypubchem	compoundpubchem substancepubmed healthsnpsrataxonomytoolkittoolkitallunigeneunists	2	0.50000000	1.47885783
+bioassaypubchem	databasespubmedproteinnucleotidegsseststructuregenomeassemblybioprojectbiosamplebiosystemsbooksconserved	2	0.50000000	1.43803583
+bioassaypubchem	databasespubmedproteinnucleotidegsseststructuregenomeassemblybioprojectbiosamplebiosystemsbooksconserved domainsclonedbgapdbvarepigenomicsgenegeo	2	0.50000000	1.43803583
+bioassaypubchem	databasespubmedproteinnucleotidegsseststructuregenomeassemblybioprojectbiosamplebiosystemsbooksconserved domainsclonedbgapdbvarepigenomicsgenegeo datasetsgeo	2	0.50000000	1.47885783
+bioassaypubchem	datasetsgeo	2	0.50000000	1.28961583
+bioassaypubchem	datasetsgeo profileshomologenemeshncbi	2	0.50000000	1.36107479
+bioassaypubchem	datasetsgeo profileshomologenemeshncbi web	2	0.50000000	1.47885783
+bioassaypubchem	domainsclonedbgapdbvarepigenomicsgenegeo	2	0.50000000	1.36107479
+bioassaypubchem	domainsclonedbgapdbvarepigenomicsgenegeo datasetsgeo	2	0.50000000	1.39881512
+bioassaypubchem	domainsclonedbgapdbvarepigenomicsgenegeo datasetsgeo profileshomologenemeshncbi	2	0.50000000	1.47885783
+bioassaypubchem	healthsnpsrataxonomytoolkittoolkitallunigeneunists	2	0.50000000	1.47885783
+bioassaypubchem	profileshomologenemeshncbi	2	0.50000000	1.25571427
+bioassaypubchem	profileshomologenemeshncbi web	2	0.50000000	1.36107479
+bioassaypubchem	profileshomologenemeshncbi web sitenlm	2	0.50000000	1.47885783
+bioassaypubchem	sitenlm	2	0.50000000	1.25571427
+bioassaypubchem	sitenlm catalogomiaomimpmcpopsetprobeprotein	2	0.50000000	1.36107479
+bioassaypubchem	sitenlm catalogomiaomimpmcpopsetprobeprotein clusterspubchem	2	0.50000000	1.47885783
+bioassaypubchem	substancepubmed	2	0.50000000	1.43803583
+bioassaypubchem	substancepubmed healthsnpsrataxonomytoolkittoolkitallunigeneunists	2	0.50000000	1.47885783
+bioassaypubchem	web	2	0.50000000	1.25571427
+bioassaypubchem	web sitenlm	2	0.50000000	1.36107479
+bioassaypubchem	web sitenlm catalogomiaomimpmcpopsetprobeprotein	2	0.50000000	1.47885783
+bioassaypubchem compoundpubchem	catalogomiaomimpmcpopsetprobeprotein	2	0.50000000	1.36491357
+bioassaypubchem compoundpubchem	catalogomiaomimpmcpopsetprobeprotein clusterspubchem	2	0.50000000	1.47027408
+bioassaypubchem compoundpubchem	clusterspubchem	2	0.50000000	1.36491357
+bioassaypubchem compoundpubchem	databasespubmedproteinnucleotidegsseststructuregenomeassemblybioprojectbiosamplebiosystemsbooksconserved	2	0.50000000	1.54723512
+bioassaypubchem compoundpubchem	databasespubmedproteinnucleotidegsseststructuregenomeassemblybioprojectbiosamplebiosystemsbooksconserved domainsclonedbgapdbvarepigenomicsgenegeo	2	0.50000000	1.54723512
+bioassaypubchem compoundpubchem	databasespubmedproteinnucleotidegsseststructuregenomeassemblybioprojectbiosamplebiosystemsbooksconserved domainsclonedbgapdbvarepigenomicsgenegeo datasetsgeo	2	0.50000000	1.58805712
+bioassaypubchem compoundpubchem	datasetsgeo	2	0.50000000	1.39881512
+bioassaypubchem compoundpubchem	datasetsgeo profileshomologenemeshncbi	2	0.50000000	1.47027408
+bioassaypubchem compoundpubchem	datasetsgeo profileshomologenemeshncbi web	2	0.50000000	1.58805712
+bioassaypubchem compoundpubchem	domainsclonedbgapdbvarepigenomicsgenegeo	2	0.50000000	1.47027408
+bioassaypubchem compoundpubchem	domainsclonedbgapdbvarepigenomicsgenegeo datasetsgeo	2	0.50000000	1.50801441
+bioassaypubchem compoundpubchem	domainsclonedbgapdbvarepigenomicsgenegeo datasetsgeo profileshomologenemeshncbi	2	0.50000000	1.58805712
+bioassaypubchem compoundpubchem	healthsnpsrataxonomytoolkittoolkitallunigeneunists	2	0.50000000	1.58805712
+bioassaypubchem compoundpubchem	profileshomologenemeshncbi	2	0.50000000	1.36491357
+bioassaypubchem compoundpubchem	profileshomologenemeshncbi web	2	0.50000000	1.47027408
+bioassaypubchem compoundpubchem	profileshomologenemeshncbi web sitenlm	2	0.50000000	1.58805712
+bioassaypubchem compoundpubchem	sitenlm	2	0.50000000	1.36491357
+bioassaypubchem compoundpubchem	sitenlm catalogomiaomimpmcpopsetprobeprotein	2	0.50000000	1.47027408
+bioassaypubchem compoundpubchem	sitenlm catalogomiaomimpmcpopsetprobeprotein clusterspubchem	2	0.50000000	1.58805712
+bioassaypubchem compoundpubchem	substancepubmed	2	0.50000000	1.54723512
+bioassaypubchem compoundpubchem	substancepubmed healthsnpsrataxonomytoolkittoolkitallunigeneunists	2	0.50000000	1.58805712
+bioassaypubchem compoundpubchem	web	2	0.50000000	1.36491357
+bioassaypubchem compoundpubchem	web sitenlm	2	0.50000000	1.47027408
+bioassaypubchem compoundpubchem	web sitenlm catalogomiaomimpmcpopsetprobeprotein	2	0.50000000	1.58805712
+bioassaypubchem compoundpubchem substancepubmed	catalogomiaomimpmcpopsetprobeprotein	2	0.50000000	1.44495627
+bioassaypubchem compoundpubchem substancepubmed	catalogomiaomimpmcpopsetprobeprotein clusterspubchem	2	0.50000000	1.55031679
+bioassaypubchem compoundpubchem substancepubmed	clusterspubchem	2	0.50000000	1.44495627
+bioassaypubchem compoundpubchem substancepubmed	databasespubmedproteinnucleotidegsseststructuregenomeassemblybioprojectbiosamplebiosystemsbooksconserved	2	0.50000000	1.62727783
+bioassaypubchem compoundpubchem substancepubmed	databasespubmedproteinnucleotidegsseststructuregenomeassemblybioprojectbiosamplebiosystemsbooksconserved domainsclonedbgapdbvarepigenomicsgenegeo	2	0.50000000	1.62727783
+bioassaypubchem compoundpubchem substancepubmed	databasespubmedproteinnucleotidegsseststructuregenomeassemblybioprojectbiosamplebiosystemsbooksconserved domainsclonedbgapdbvarepigenomicsgenegeo datasetsgeo	2	0.50000000	1.66809983
+bioassaypubchem compoundpubchem substancepubmed	datasetsgeo	2	0.50000000	1.47885783
+bioassaypubchem compoundpubchem substancepubmed	datasetsgeo profileshomologenemeshncbi	2	0.50000000	1.55031679
+bioassaypubchem compoundpubchem substancepubmed	datasetsgeo profileshomologenemeshncbi web	2	0.50000000	1.66809983
+bioassaypubchem compoundpubchem substancepubmed	domainsclonedbgapdbvarepigenomicsgenegeo	2	0.50000000	1.55031679
+bioassaypubchem compoundpubchem substancepubmed	domainsclonedbgapdbvarepigenomicsgenegeo datasetsgeo	2	0.50000000	1.58805712
+bioassaypubchem compoundpubchem substancepubmed	domainsclonedbgapdbvarepigenomicsgenegeo datasetsgeo profileshomologenemeshncbi	2	0.50000000	1.66809983
+bioassaypubchem compoundpubchem substancepubmed	healthsnpsrataxonomytoolkittoolkitallunigeneunists	2	0.50000000	1.66809983
+bioassaypubchem compoundpubchem substancepubmed	profileshomologenemeshncbi	2	0.50000000	1.44495627
+bioassaypubchem compoundpubchem substancepubmed	profileshomologenemeshncbi web	2	0.50000000	1.55031679
+bioassaypubchem compoundpubchem substancepubmed	profileshomologenemeshncbi web sitenlm	2	0.50000000	1.66809983
+bioassaypubchem compoundpubchem substancepubmed	sitenlm	2	0.50000000	1.44495627
+bioassaypubchem compoundpubchem substancepubmed	sitenlm catalogomiaomimpmcpopsetprobeprotein	2	0.50000000	1.55031679
+bioassaypubchem compoundpubchem substancepubmed	sitenlm catalogomiaomimpmcpopsetprobeprotein clusterspubchem	2	0.50000000	1.66809983
+bioassaypubchem compoundpubchem substancepubmed	web	2	0.50000000	1.44495627
+bioassaypubchem compoundpubchem substancepubmed	web sitenlm	2	0.50000000	1.55031679
+bioassaypubchem compoundpubchem substancepubmed	web sitenlm catalogomiaomimpmcpopsetprobeprotein	2	0.50000000	1.66809983
+bioassays	chemicals	2	0.50000000	5.25161876
+bioassays	resources	2	0.50000000	2.61256143
+bioassays resources	chemicals	2	0.50000000	5.53930084
+biotechnology	information	2	0.50000000	5.72162239
+blast	blink	2	0.50000000	3.98115622
+blast	link	2	0.50000000	2.88254393
+blast	link blink	2	0.50000000	5.07976851
+blast	local	2	0.50000000	2.88254393
+blast	local alignment	2	0.50000000	3.28800904
+blast	local alignment search	2	0.50000000	3.69347415
+blast	primer	2	0.50000000	4.38662133
+blast	search	2	0.50000000	1.74756400
+blast	search tool	2	0.50000000	2.59486186
+blast	stand	2	0.50000000	4.38662133
+blast	stand alone	2	0.50000000	5.07976851
+blast	tool	2	0.50000000	2.13532953
+blast basic	local	2	0.50000000	3.62975833
+blast basic	local alignment	2	0.50000000	4.03522344
+blast basic	local alignment search	2	0.50000000	4.44068855
+blast basic	search	2	0.50000000	2.49477840
+blast basic	search tool	2	0.50000000	3.34207626
+blast basic	tool	2	0.50000000	2.88254393
+blast basic local	search	2	0.50000000	2.90024351
+blast basic local	search tool	2	0.50000000	3.74754137
+blast basic local	tool	2	0.50000000	3.28800904
+blast link	blink	2	0.50000000	6.92559520
+blink	link	2	0.50000000	4.72837062
+books	bookshelf	2	0.50000000	2.16057631
+books	bookshelf provides	2	0.50000000	3.30570861
+books	bookshelf provides free	2	0.50000000	3.45985929
+books	documents	2	0.50000000	2.61256143
+books	free	2	0.50000000	3.05439419
+books	free access	2	0.50000000	3.17217722
+books	healthcare	2	0.50000000	3.64218085
+books	home	2	0.50000000	4.15300647
+books	life	2	0.50000000	2.76671211
+books	life science	2	0.50000000	2.85372349
+books	ncbi	2	0.50000000	1.46742913
+books	provides	2	0.50000000	3.17217722
+books	provides free	2	0.50000000	3.30570861
+books	provides free access	2	0.50000000	3.45985929
+books	science	2	0.50000000	2.85372349
+books ncbi	home	2	0.50000000	6.92559520
+bookshelf	data	2	0.50000000	1.84212258
+bookshelf	data rich	2	0.50000000	2.22511483
+bookshelf	data rich resource	2	0.50000000	2.29410770
+bookshelf	documents	2	0.50000000	2.29410770
+bookshelf	easily	2	0.50000000	2.22511483
+bookshelf	enables	2	0.50000000	2.29410770
+bookshelf	enables users	2	0.50000000	2.36821567
+bookshelf	free	2	0.50000000	2.73594046
+bookshelf	free access	2	0.50000000	2.85372349
+bookshelf	ncbi	2	0.50000000	1.14897540
+bookshelf	network	2	0.50000000	1.98872605
+bookshelf	provides	2	0.50000000	2.85372349
+bookshelf	provides free	2	0.50000000	2.98725488
+bookshelf	provides free access	2	0.50000000	3.14140556
+bookshelf	resource	2	0.50000000	2.09995169
+bookshelf	resource network	2	0.50000000	2.16057631
+bookshelf	rich	2	0.50000000	2.16057631
+bookshelf	rich resource	2	0.50000000	2.22511483
+bookshelf	rich resource network	2	0.50000000	2.29410770
+bookshelf	users	2	0.50000000	2.16057631
+bookshelf enables	data	2	0.50000000	2.44825838
+bookshelf enables	data rich	2	0.50000000	2.83125063
+bookshelf enables	data rich resource	2	0.50000000	2.90024351
+bookshelf enables	easily	2	0.50000000	2.83125063
+bookshelf enables	ncbi	2	0.50000000	1.75511120
+bookshelf enables	network	2	0.50000000	2.59486186
+bookshelf enables	resource	2	0.50000000	2.70608749
+bookshelf enables	resource network	2	0.50000000	2.76671211
+bookshelf enables	rich	2	0.50000000	2.76671211
+bookshelf enables	rich resource	2	0.50000000	2.83125063
+bookshelf enables	rich resource network	2	0.50000000	2.90024351
+bookshelf enables	users	2	0.50000000	2.76671211
+bookshelf enables users	data	2	0.50000000	2.53526976
+bookshelf enables users	data rich	2	0.50000000	2.91826201
+bookshelf enables users	data rich resource	2	0.50000000	2.98725488
+bookshelf enables users	easily	2	0.50000000	2.91826201
+bookshelf enables users	ncbi	2	0.50000000	1.84212258
+bookshelf enables users	network	2	0.50000000	2.68187323
+bookshelf enables users	resource	2	0.50000000	2.79309887
+bookshelf enables users	resource network	2	0.50000000	2.85372349
+bookshelf enables users	rich	2	0.50000000	2.85372349
+bookshelf enables users	rich resource	2	0.50000000	2.91826201
+bookshelf enables users	rich resource network	2	0.50000000	2.98725488
+bookshelf provides	documents	2	0.50000000	3.43924001
+bookshelf provides	free	2	0.50000000	3.88107276
+bookshelf provides	free access	2	0.50000000	3.99885580
+bookshelf provides	life	2	0.50000000	3.59339069
+bookshelf provides	life science	2	0.50000000	3.68040206
+bookshelf provides free	documents	2	0.50000000	3.59339069
+bookshelf provides free	life	2	0.50000000	3.74754137
+bookshelf provides free	life science	2	0.50000000	3.83455274
+bookshelf provides free	science	2	0.50000000	3.83455274
+browse	content	2	0.50000000	3.64218085
+browse	discovery	2	0.50000000	3.64218085
+browse	read	2	0.50000000	3.30570861
+browse	read content	2	0.50000000	3.74754137
+browse	retrieve	2	0.50000000	3.74754137
+browse	spurs	2	0.50000000	3.64218085
+browse	spurs discovery	2	0.50000000	3.74754137
+browse	titles	2	0.50000000	5.94476594
+browse retrieve	content	2	0.50000000	3.64218085
+browse retrieve	discovery	2	0.50000000	3.64218085
+browse retrieve	read	2	0.50000000	3.30570861
+browse retrieve	read content	2	0.50000000	3.74754137
+browse retrieve	related	2	0.50000000	3.74754137
+browse retrieve	related information	2	0.50000000	3.86532440
+browse retrieve	spurs	2	0.50000000	3.64218085
+browse retrieve	spurs discovery	2	0.50000000	3.74754137
+browser	taxonomy	2	0.50000000	6.23244802
+catalogomiaomimpmcpopsetprobeprotein	clusterspubchem	2	0.50000000	1.22181272
+catalogomiaomimpmcpopsetprobeprotein	clusterspubchem bioassaypubchem	2	0.50000000	1.32717324
+catalogomiaomimpmcpopsetprobeprotein	clusterspubchem bioassaypubchem compoundpubchem	2	0.50000000	1.44495627
+catalogomiaomimpmcpopsetprobeprotein	compoundpubchem	2	0.50000000	1.32717324
+catalogomiaomimpmcpopsetprobeprotein	compoundpubchem substancepubmed	2	0.50000000	1.40413428
+catalogomiaomimpmcpopsetprobeprotein	compoundpubchem substancepubmed healthsnpsrataxonomytoolkittoolkitallunigeneunists	2	0.50000000	1.44495627
+catalogomiaomimpmcpopsetprobeprotein	databasespubmedproteinnucleotidegsseststructuregenomeassemblybioprojectbiosamplebiosystemsbooksconserved	2	0.50000000	1.40413428
+catalogomiaomimpmcpopsetprobeprotein	databasespubmedproteinnucleotidegsseststructuregenomeassemblybioprojectbiosamplebiosystemsbooksconserved domainsclonedbgapdbvarepigenomicsgenegeo	2	0.50000000	1.40413428
+catalogomiaomimpmcpopsetprobeprotein	databasespubmedproteinnucleotidegsseststructuregenomeassemblybioprojectbiosamplebiosystemsbooksconserved domainsclonedbgapdbvarepigenomicsgenegeo datasetsgeo	2	0.50000000	1.44495627
+catalogomiaomimpmcpopsetprobeprotein	datasetsgeo	2	0.50000000	1.25571427
+catalogomiaomimpmcpopsetprobeprotein	datasetsgeo profileshomologenemeshncbi	2	0.50000000	1.32717324
+catalogomiaomimpmcpopsetprobeprotein	datasetsgeo profileshomologenemeshncbi web	2	0.50000000	1.44495627
+catalogomiaomimpmcpopsetprobeprotein	domainsclonedbgapdbvarepigenomicsgenegeo	2	0.50000000	1.32717324
+catalogomiaomimpmcpopsetprobeprotein	domainsclonedbgapdbvarepigenomicsgenegeo datasetsgeo	2	0.50000000	1.36491357
+catalogomiaomimpmcpopsetprobeprotein	domainsclonedbgapdbvarepigenomicsgenegeo datasetsgeo profileshomologenemeshncbi	2	0.50000000	1.44495627
+catalogomiaomimpmcpopsetprobeprotein	healthsnpsrataxonomytoolkittoolkitallunigeneunists	2	0.50000000	1.44495627
+catalogomiaomimpmcpopsetprobeprotein	profileshomologenemeshncbi	2	0.50000000	1.22181272
+catalogomiaomimpmcpopsetprobeprotein	profileshomologenemeshncbi web	2	0.50000000	1.32717324
+catalogomiaomimpmcpopsetprobeprotein	profileshomologenemeshncbi web sitenlm	2	0.50000000	1.44495627
+catalogomiaomimpmcpopsetprobeprotein	sitenlm	2	0.50000000	1.22181272
+catalogomiaomimpmcpopsetprobeprotein	substancepubmed	2	0.50000000	1.40413428
+catalogomiaomimpmcpopsetprobeprotein	substancepubmed healthsnpsrataxonomytoolkittoolkitallunigeneunists	2	0.50000000	1.44495627
+catalogomiaomimpmcpopsetprobeprotein	web	2	0.50000000	1.22181272
+catalogomiaomimpmcpopsetprobeprotein	web sitenlm	2	0.50000000	1.32717324
+catalogomiaomimpmcpopsetprobeprotein clusterspubchem	compoundpubchem	2	0.50000000	1.43253375
+catalogomiaomimpmcpopsetprobeprotein clusterspubchem	compoundpubchem substancepubmed	2	0.50000000	1.50949479
+catalogomiaomimpmcpopsetprobeprotein clusterspubchem	compoundpubchem substancepubmed healthsnpsrataxonomytoolkittoolkitallunigeneunists	2	0.50000000	1.55031679
+catalogomiaomimpmcpopsetprobeprotein clusterspubchem	databasespubmedproteinnucleotidegsseststructuregenomeassemblybioprojectbiosamplebiosystemsbooksconserved	2	0.50000000	1.50949479
+catalogomiaomimpmcpopsetprobeprotein clusterspubchem	databasespubmedproteinnucleotidegsseststructuregenomeassemblybioprojectbiosamplebiosystemsbooksconserved domainsclonedbgapdbvarepigenomicsgenegeo	2	0.50000000	1.50949479
+catalogomiaomimpmcpopsetprobeprotein clusterspubchem	databasespubmedproteinnucleotidegsseststructuregenomeassemblybioprojectbiosamplebiosystemsbooksconserved domainsclonedbgapdbvarepigenomicsgenegeo datasetsgeo	2	0.50000000	1.55031679
+catalogomiaomimpmcpopsetprobeprotein clusterspubchem	datasetsgeo	2	0.50000000	1.36107479
+catalogomiaomimpmcpopsetprobeprotein clusterspubchem	datasetsgeo profileshomologenemeshncbi	2	0.50000000	1.43253375
+catalogomiaomimpmcpopsetprobeprotein clusterspubchem	datasetsgeo profileshomologenemeshncbi web	2	0.50000000	1.55031679
+catalogomiaomimpmcpopsetprobeprotein clusterspubchem	domainsclonedbgapdbvarepigenomicsgenegeo	2	0.50000000	1.43253375
+catalogomiaomimpmcpopsetprobeprotein clusterspubchem	domainsclonedbgapdbvarepigenomicsgenegeo datasetsgeo	2	0.50000000	1.47027408
+catalogomiaomimpmcpopsetprobeprotein clusterspubchem	domainsclonedbgapdbvarepigenomicsgenegeo datasetsgeo profileshomologenemeshncbi	2	0.50000000	1.55031679
+catalogomiaomimpmcpopsetprobeprotein clusterspubchem	healthsnpsrataxonomytoolkittoolkitallunigeneunists	2	0.50000000	1.55031679
+catalogomiaomimpmcpopsetprobeprotein clusterspubchem	profileshomologenemeshncbi	2	0.50000000	1.32717324
+catalogomiaomimpmcpopsetprobeprotein clusterspubchem	profileshomologenemeshncbi web	2	0.50000000	1.43253375
+catalogomiaomimpmcpopsetprobeprotein clusterspubchem	profileshomologenemeshncbi web sitenlm	2	0.50000000	1.55031679
+catalogomiaomimpmcpopsetprobeprotein clusterspubchem	sitenlm	2	0.50000000	1.32717324
+catalogomiaomimpmcpopsetprobeprotein clusterspubchem	substancepubmed	2	0.50000000	1.50949479
+catalogomiaomimpmcpopsetprobeprotein clusterspubchem	substancepubmed healthsnpsrataxonomytoolkittoolkitallunigeneunists	2	0.50000000	1.55031679
+catalogomiaomimpmcpopsetprobeprotein clusterspubchem	web	2	0.50000000	1.32717324
+catalogomiaomimpmcpopsetprobeprotein clusterspubchem	web sitenlm	2	0.50000000	1.43253375
+catalogomiaomimpmcpopsetprobeprotein clusterspubchem bioassaypubchem	compoundpubchem	2	0.50000000	1.55031679
+catalogomiaomimpmcpopsetprobeprotein clusterspubchem bioassaypubchem	compoundpubchem substancepubmed	2	0.50000000	1.62727783
+catalogomiaomimpmcpopsetprobeprotein clusterspubchem bioassaypubchem	compoundpubchem substancepubmed healthsnpsrataxonomytoolkittoolkitallunigeneunists	2	0.50000000	1.66809983
+catalogomiaomimpmcpopsetprobeprotein clusterspubchem bioassaypubchem	databasespubmedproteinnucleotidegsseststructuregenomeassemblybioprojectbiosamplebiosystemsbooksconserved	2	0.50000000	1.62727783
+catalogomiaomimpmcpopsetprobeprotein clusterspubchem bioassaypubchem	databasespubmedproteinnucleotidegsseststructuregenomeassemblybioprojectbiosamplebiosystemsbooksconserved domainsclonedbgapdbvarepigenomicsgenegeo	2	0.50000000	1.62727783
+catalogomiaomimpmcpopsetprobeprotein clusterspubchem bioassaypubchem	databasespubmedproteinnucleotidegsseststructuregenomeassemblybioprojectbiosamplebiosystemsbooksconserved domainsclonedbgapdbvarepigenomicsgenegeo datasetsgeo	2	0.50000000	1.66809983
+catalogomiaomimpmcpopsetprobeprotein clusterspubchem bioassaypubchem	datasetsgeo	2	0.50000000	1.47885783
+catalogomiaomimpmcpopsetprobeprotein clusterspubchem bioassaypubchem	datasetsgeo profileshomologenemeshncbi	2	0.50000000	1.55031679
+catalogomiaomimpmcpopsetprobeprotein clusterspubchem bioassaypubchem	datasetsgeo profileshomologenemeshncbi web	2	0.50000000	1.66809983
+catalogomiaomimpmcpopsetprobeprotein clusterspubchem bioassaypubchem	domainsclonedbgapdbvarepigenomicsgenegeo	2	0.50000000	1.55031679
+catalogomiaomimpmcpopsetprobeprotein clusterspubchem bioassaypubchem	domainsclonedbgapdbvarepigenomicsgenegeo datasetsgeo	2	0.50000000	1.58805712
+catalogomiaomimpmcpopsetprobeprotein clusterspubchem bioassaypubchem	domainsclonedbgapdbvarepigenomicsgenegeo datasetsgeo profileshomologenemeshncbi	2	0.50000000	1.66809983
+catalogomiaomimpmcpopsetprobeprotein clusterspubchem bioassaypubchem	healthsnpsrataxonomytoolkittoolkitallunigeneunists	2	0.50000000	1.66809983
+catalogomiaomimpmcpopsetprobeprotein clusterspubchem bioassaypubchem	profileshomologenemeshncbi	2	0.50000000	1.44495627
+catalogomiaomimpmcpopsetprobeprotein clusterspubchem bioassaypubchem	profileshomologenemeshncbi web	2	0.50000000	1.55031679
+catalogomiaomimpmcpopsetprobeprotein clusterspubchem bioassaypubchem	profileshomologenemeshncbi web sitenlm	2	0.50000000	1.66809983
+catalogomiaomimpmcpopsetprobeprotein clusterspubchem bioassaypubchem	sitenlm	2	0.50000000	1.44495627
+catalogomiaomimpmcpopsetprobeprotein clusterspubchem bioassaypubchem	substancepubmed	2	0.50000000	1.62727783
+catalogomiaomimpmcpopsetprobeprotein clusterspubchem bioassaypubchem	substancepubmed healthsnpsrataxonomytoolkittoolkitallunigeneunists	2	0.50000000	1.66809983
+catalogomiaomimpmcpopsetprobeprotein clusterspubchem bioassaypubchem	web	2	0.50000000	1.44495627
+catalogomiaomimpmcpopsetprobeprotein clusterspubchem bioassaypubchem	web sitenlm	2	0.50000000	1.55031679
+cdd	conserved	2	0.50000000	3.83455274
+cdd	conserved domain	2	0.50000000	4.44068855
+cdd	conserved domain database	2	0.50000000	6.23244802
+cdd	database	2	0.50000000	2.40380662
+cdd	domain	2	0.50000000	4.28653787
+cdd	domain database	2	0.50000000	5.53930084
+center	national	2	0.50000000	6.92559520
+central	pmc	2	0.50000000	6.23244802
+central	pubmed	2	0.50000000	5.38515016
+central pmc	pubmed	2	0.50000000	6.07829734
+chemicals	resources	2	0.50000000	2.61256143
+chemicals bioassays	resources	2	0.50000000	3.30570861
+clinical	pubmed	2	0.50000000	5.38515016
+clinical	queries	2	0.50000000	6.23244802
+clinical queries	pubmed	2	0.50000000	6.07829734
+clusters	protein	2	0.50000000	7.33106031
+clusterspubchem	compoundpubchem	2	0.50000000	1.32717324
+clusterspubchem	compoundpubchem substancepubmed	2	0.50000000	1.40413428
+clusterspubchem	compoundpubchem substancepubmed healthsnpsrataxonomytoolkittoolkitallunigeneunists	2	0.50000000	1.44495627
+clusterspubchem	databasespubmedproteinnucleotidegsseststructuregenomeassemblybioprojectbiosamplebiosystemsbooksconserved	2	0.50000000	1.40413428
+clusterspubchem	databasespubmedproteinnucleotidegsseststructuregenomeassemblybioprojectbiosamplebiosystemsbooksconserved domainsclonedbgapdbvarepigenomicsgenegeo	2	0.50000000	1.40413428
+clusterspubchem	databasespubmedproteinnucleotidegsseststructuregenomeassemblybioprojectbiosamplebiosystemsbooksconserved domainsclonedbgapdbvarepigenomicsgenegeo datasetsgeo	2	0.50000000	1.44495627
+clusterspubchem	datasetsgeo	2	0.50000000	1.25571427
+clusterspubchem	datasetsgeo profileshomologenemeshncbi	2	0.50000000	1.32717324
+clusterspubchem	datasetsgeo profileshomologenemeshncbi web	2	0.50000000	1.44495627
+clusterspubchem	domainsclonedbgapdbvarepigenomicsgenegeo	2	0.50000000	1.32717324
+clusterspubchem	domainsclonedbgapdbvarepigenomicsgenegeo datasetsgeo	2	0.50000000	1.36491357
+clusterspubchem	domainsclonedbgapdbvarepigenomicsgenegeo datasetsgeo profileshomologenemeshncbi	2	0.50000000	1.44495627
+clusterspubchem	healthsnpsrataxonomytoolkittoolkitallunigeneunists	2	0.50000000	1.44495627
+clusterspubchem	profileshomologenemeshncbi	2	0.50000000	1.22181272
+clusterspubchem	profileshomologenemeshncbi web	2	0.50000000	1.32717324
+clusterspubchem	profileshomologenemeshncbi web sitenlm	2	0.50000000	1.44495627
+clusterspubchem	sitenlm	2	0.50000000	1.22181272
+clusterspubchem	sitenlm catalogomiaomimpmcpopsetprobeprotein	2	0.50000000	1.32717324
+clusterspubchem	substancepubmed	2	0.50000000	1.40413428
+clusterspubchem	substancepubmed healthsnpsrataxonomytoolkittoolkitallunigeneunists	2	0.50000000	1.44495627
+clusterspubchem	web	2	0.50000000	1.22181272
+clusterspubchem	web sitenlm	2	0.50000000	1.32717324
+clusterspubchem	web sitenlm catalogomiaomimpmcpopsetprobeprotein	2	0.50000000	1.44495627
+clusterspubchem bioassaypubchem	compoundpubchem	2	0.50000000	1.43253375
+clusterspubchem bioassaypubchem	compoundpubchem substancepubmed	2	0.50000000	1.50949479
+clusterspubchem bioassaypubchem	compoundpubchem substancepubmed healthsnpsrataxonomytoolkittoolkitallunigeneunists	2	0.50000000	1.55031679
+clusterspubchem bioassaypubchem	databasespubmedproteinnucleotidegsseststructuregenomeassemblybioprojectbiosamplebiosystemsbooksconserved	2	0.50000000	1.50949479
+clusterspubchem bioassaypubchem	databasespubmedproteinnucleotidegsseststructuregenomeassemblybioprojectbiosamplebiosystemsbooksconserved domainsclonedbgapdbvarepigenomicsgenegeo	2	0.50000000	1.50949479
+clusterspubchem bioassaypubchem	databasespubmedproteinnucleotidegsseststructuregenomeassemblybioprojectbiosamplebiosystemsbooksconserved domainsclonedbgapdbvarepigenomicsgenegeo datasetsgeo	2	0.50000000	1.55031679
+clusterspubchem bioassaypubchem	datasetsgeo	2	0.50000000	1.36107479
+clusterspubchem bioassaypubchem	datasetsgeo profileshomologenemeshncbi	2	0.50000000	1.43253375
+clusterspubchem bioassaypubchem	datasetsgeo profileshomologenemeshncbi web	2	0.50000000	1.55031679
+clusterspubchem bioassaypubchem	domainsclonedbgapdbvarepigenomicsgenegeo	2	0.50000000	1.43253375
+clusterspubchem bioassaypubchem	domainsclonedbgapdbvarepigenomicsgenegeo datasetsgeo	2	0.50000000	1.47027408
+clusterspubchem bioassaypubchem	domainsclonedbgapdbvarepigenomicsgenegeo datasetsgeo profileshomologenemeshncbi	2	0.50000000	1.55031679
+clusterspubchem bioassaypubchem	healthsnpsrataxonomytoolkittoolkitallunigeneunists	2	0.50000000	1.55031679
+clusterspubchem bioassaypubchem	profileshomologenemeshncbi	2	0.50000000	1.32717324
+clusterspubchem bioassaypubchem	profileshomologenemeshncbi web	2	0.50000000	1.43253375
+clusterspubchem bioassaypubchem	profileshomologenemeshncbi web sitenlm	2	0.50000000	1.55031679
+clusterspubchem bioassaypubchem	sitenlm	2	0.50000000	1.32717324
+clusterspubchem bioassaypubchem	sitenlm catalogomiaomimpmcpopsetprobeprotein	2	0.50000000	1.43253375
+clusterspubchem bioassaypubchem	substancepubmed	2	0.50000000	1.50949479
+clusterspubchem bioassaypubchem	substancepubmed healthsnpsrataxonomytoolkittoolkitallunigeneunists	2	0.50000000	1.55031679
+clusterspubchem bioassaypubchem	web	2	0.50000000	1.32717324
+clusterspubchem bioassaypubchem	web sitenlm	2	0.50000000	1.43253375
+clusterspubchem bioassaypubchem	web sitenlm catalogomiaomimpmcpopsetprobeprotein	2	0.50000000	1.55031679
+clusterspubchem bioassaypubchem compoundpubchem	databasespubmedproteinnucleotidegsseststructuregenomeassemblybioprojectbiosamplebiosystemsbooksconserved	2	0.50000000	1.62727783
+clusterspubchem bioassaypubchem compoundpubchem	databasespubmedproteinnucleotidegsseststructuregenomeassemblybioprojectbiosamplebiosystemsbooksconserved domainsclonedbgapdbvarepigenomicsgenegeo	2	0.50000000	1.62727783
+clusterspubchem bioassaypubchem compoundpubchem	databasespubmedproteinnucleotidegsseststructuregenomeassemblybioprojectbiosamplebiosystemsbooksconserved domainsclonedbgapdbvarepigenomicsgenegeo datasetsgeo	2	0.50000000	1.66809983
+clusterspubchem bioassaypubchem compoundpubchem	datasetsgeo	2	0.50000000	1.47885783
+clusterspubchem bioassaypubchem compoundpubchem	datasetsgeo profileshomologenemeshncbi	2	0.50000000	1.55031679
+clusterspubchem bioassaypubchem compoundpubchem	datasetsgeo profileshomologenemeshncbi web	2	0.50000000	1.66809983
+clusterspubchem bioassaypubchem compoundpubchem	domainsclonedbgapdbvarepigenomicsgenegeo	2	0.50000000	1.55031679
+clusterspubchem bioassaypubchem compoundpubchem	domainsclonedbgapdbvarepigenomicsgenegeo datasetsgeo	2	0.50000000	1.58805712
+clusterspubchem bioassaypubchem compoundpubchem	domainsclonedbgapdbvarepigenomicsgenegeo datasetsgeo profileshomologenemeshncbi	2	0.50000000	1.66809983
+clusterspubchem bioassaypubchem compoundpubchem	healthsnpsrataxonomytoolkittoolkitallunigeneunists	2	0.50000000	1.66809983
+clusterspubchem bioassaypubchem compoundpubchem	profileshomologenemeshncbi	2	0.50000000	1.44495627
+clusterspubchem bioassaypubchem compoundpubchem	profileshomologenemeshncbi web	2	0.50000000	1.55031679
+clusterspubchem bioassaypubchem compoundpubchem	profileshomologenemeshncbi web sitenlm	2	0.50000000	1.66809983
+clusterspubchem bioassaypubchem compoundpubchem	sitenlm	2	0.50000000	1.44495627
+clusterspubchem bioassaypubchem compoundpubchem	sitenlm catalogomiaomimpmcpopsetprobeprotein	2	0.50000000	1.55031679
+clusterspubchem bioassaypubchem compoundpubchem	substancepubmed	2	0.50000000	1.62727783
+clusterspubchem bioassaypubchem compoundpubchem	substancepubmed healthsnpsrataxonomytoolkittoolkitallunigeneunists	2	0.50000000	1.66809983
+clusterspubchem bioassaypubchem compoundpubchem	web	2	0.50000000	1.44495627
+clusterspubchem bioassaypubchem compoundpubchem	web sitenlm	2	0.50000000	1.55031679
+clusterspubchem bioassaypubchem compoundpubchem	web sitenlm catalogomiaomimpmcpopsetprobeprotein	2	0.50000000	1.66809983
+common	taxonomy	2	0.50000000	5.53930084
+common	tree	2	0.50000000	6.23244802
+common tree	taxonomy	2	0.50000000	6.23244802
+compound	pubchem	2	0.50000000	6.23244802
+compoundpubchem	databasespubmedproteinnucleotidegsseststructuregenomeassemblybioprojectbiosamplebiosystemsbooksconserved domainsclonedbgapdbvarepigenomicsgenegeo	2	0.50000000	1.50949479
+compoundpubchem	databasespubmedproteinnucleotidegsseststructuregenomeassemblybioprojectbiosamplebiosystemsbooksconserved domainsclonedbgapdbvarepigenomicsgenegeo datasetsgeo	2	0.50000000	1.55031679
+compoundpubchem	datasetsgeo	2	0.50000000	1.36107479
+compoundpubchem	datasetsgeo profileshomologenemeshncbi	2	0.50000000	1.43253375
+compoundpubchem	datasetsgeo profileshomologenemeshncbi web	2	0.50000000	1.55031679
+compoundpubchem	domainsclonedbgapdbvarepigenomicsgenegeo	2	0.50000000	1.43253375
+compoundpubchem	domainsclonedbgapdbvarepigenomicsgenegeo datasetsgeo	2	0.50000000	1.47027408
+compoundpubchem	domainsclonedbgapdbvarepigenomicsgenegeo datasetsgeo profileshomologenemeshncbi	2	0.50000000	1.55031679
+compoundpubchem	healthsnpsrataxonomytoolkittoolkitallunigeneunists	2	0.50000000	1.55031679
+compoundpubchem	profileshomologenemeshncbi	2	0.50000000	1.32717324
+compoundpubchem	profileshomologenemeshncbi web	2	0.50000000	1.43253375
+compoundpubchem	profileshomologenemeshncbi web sitenlm	2	0.50000000	1.55031679
+compoundpubchem	sitenlm	2	0.50000000	1.32717324
+compoundpubchem	sitenlm catalogomiaomimpmcpopsetprobeprotein	2	0.50000000	1.43253375
+compoundpubchem	sitenlm catalogomiaomimpmcpopsetprobeprotein clusterspubchem	2	0.50000000	1.55031679
+compoundpubchem	substancepubmed	2	0.50000000	1.50949479
+compoundpubchem	substancepubmed healthsnpsrataxonomytoolkittoolkitallunigeneunists	2	0.50000000	1.55031679
+compoundpubchem	web	2	0.50000000	1.32717324
+compoundpubchem	web sitenlm	2	0.50000000	1.43253375
+compoundpubchem	web sitenlm catalogomiaomimpmcpopsetprobeprotein	2	0.50000000	1.55031679
+compoundpubchem substancepubmed	databasespubmedproteinnucleotidegsseststructuregenomeassemblybioprojectbiosamplebiosystemsbooksconserved domainsclonedbgapdbvarepigenomicsgenegeo	2	0.50000000	1.58645584
+compoundpubchem substancepubmed	databasespubmedproteinnucleotidegsseststructuregenomeassemblybioprojectbiosamplebiosystemsbooksconserved domainsclonedbgapdbvarepigenomicsgenegeo datasetsgeo	2	0.50000000	1.62727783
+compoundpubchem substancepubmed	datasetsgeo	2	0.50000000	1.43803583
+compoundpubchem substancepubmed	datasetsgeo profileshomologenemeshncbi	2	0.50000000	1.50949479
+compoundpubchem substancepubmed	datasetsgeo profileshomologenemeshncbi web	2	0.50000000	1.62727783
+compoundpubchem substancepubmed	domainsclonedbgapdbvarepigenomicsgenegeo	2	0.50000000	1.50949479
+compoundpubchem substancepubmed	domainsclonedbgapdbvarepigenomicsgenegeo datasetsgeo	2	0.50000000	1.54723512
+compoundpubchem substancepubmed	domainsclonedbgapdbvarepigenomicsgenegeo datasetsgeo profileshomologenemeshncbi	2	0.50000000	1.62727783
+compoundpubchem substancepubmed	healthsnpsrataxonomytoolkittoolkitallunigeneunists	2	0.50000000	1.62727783
+compoundpubchem substancepubmed	profileshomologenemeshncbi	2	0.50000000	1.40413428
+compoundpubchem substancepubmed	profileshomologenemeshncbi web	2	0.50000000	1.50949479
+compoundpubchem substancepubmed	profileshomologenemeshncbi web sitenlm	2	0.50000000	1.62727783
+compoundpubchem substancepubmed	sitenlm	2	0.50000000	1.40413428
+compoundpubchem substancepubmed	sitenlm catalogomiaomimpmcpopsetprobeprotein	2	0.50000000	1.50949479
+compoundpubchem substancepubmed	sitenlm catalogomiaomimpmcpopsetprobeprotein clusterspubchem	2	0.50000000	1.62727783
+compoundpubchem substancepubmed	web	2	0.50000000	1.40413428
+compoundpubchem substancepubmed	web sitenlm	2	0.50000000	1.50949479
+compoundpubchem substancepubmed	web sitenlm catalogomiaomimpmcpopsetprobeprotein	2	0.50000000	1.62727783
+compoundpubchem substancepubmed healthsnpsrataxonomytoolkittoolkitallunigeneunists	databasespubmedproteinnucleotidegsseststructuregenomeassemblybioprojectbiosamplebiosystemsbooksconserved domainsclonedbgapdbvarepigenomicsgenegeo	2	0.50000000	1.62727783
+compoundpubchem substancepubmed healthsnpsrataxonomytoolkittoolkitallunigeneunists	databasespubmedproteinnucleotidegsseststructuregenomeassemblybioprojectbiosamplebiosystemsbooksconserved domainsclonedbgapdbvarepigenomicsgenegeo datasetsgeo	2	0.50000000	1.66809983
+compoundpubchem substancepubmed healthsnpsrataxonomytoolkittoolkitallunigeneunists	datasetsgeo	2	0.50000000	1.47885783
+compoundpubchem substancepubmed healthsnpsrataxonomytoolkittoolkitallunigeneunists	datasetsgeo profileshomologenemeshncbi	2	0.50000000	1.55031679
+compoundpubchem substancepubmed healthsnpsrataxonomytoolkittoolkitallunigeneunists	datasetsgeo profileshomologenemeshncbi web	2	0.50000000	1.66809983
+compoundpubchem substancepubmed healthsnpsrataxonomytoolkittoolkitallunigeneunists	domainsclonedbgapdbvarepigenomicsgenegeo	2	0.50000000	1.55031679
+compoundpubchem substancepubmed healthsnpsrataxonomytoolkittoolkitallunigeneunists	domainsclonedbgapdbvarepigenomicsgenegeo datasetsgeo	2	0.50000000	1.58805712
+compoundpubchem substancepubmed healthsnpsrataxonomytoolkittoolkitallunigeneunists	domainsclonedbgapdbvarepigenomicsgenegeo datasetsgeo profileshomologenemeshncbi	2	0.50000000	1.66809983
+compoundpubchem substancepubmed healthsnpsrataxonomytoolkittoolkitallunigeneunists	profileshomologenemeshncbi	2	0.50000000	1.44495627
+compoundpubchem substancepubmed healthsnpsrataxonomytoolkittoolkitallunigeneunists	profileshomologenemeshncbi web	2	0.50000000	1.55031679
+compoundpubchem substancepubmed healthsnpsrataxonomytoolkittoolkitallunigeneunists	profileshomologenemeshncbi web sitenlm	2	0.50000000	1.66809983
+compoundpubchem substancepubmed healthsnpsrataxonomytoolkittoolkitallunigeneunists	sitenlm	2	0.50000000	1.44495627
+compoundpubchem substancepubmed healthsnpsrataxonomytoolkittoolkitallunigeneunists	sitenlm catalogomiaomimpmcpopsetprobeprotein	2	0.50000000	1.55031679
+compoundpubchem substancepubmed healthsnpsrataxonomytoolkittoolkitallunigeneunists	sitenlm catalogomiaomimpmcpopsetprobeprotein clusterspubchem	2	0.50000000	1.66809983
+compoundpubchem substancepubmed healthsnpsrataxonomytoolkittoolkitallunigeneunists	web	2	0.50000000	1.44495627
+compoundpubchem substancepubmed healthsnpsrataxonomytoolkittoolkitallunigeneunists	web sitenlm	2	0.50000000	1.55031679
+compoundpubchem substancepubmed healthsnpsrataxonomytoolkittoolkitallunigeneunists	web sitenlm catalogomiaomimpmcpopsetprobeprotein	2	0.50000000	1.66809983
+conserved	database	2	0.50000000	1.79767082
+conserved	database cdd	2	0.50000000	4.52769992
+conserved	domain	2	0.50000000	3.68040206
+conserved	domain database	2	0.50000000	4.93316503
+conserved	domain database cdd	2	0.50000000	5.62631221
+conserved	domain search	2	0.50000000	4.52769992
+conserved	domain search service	2	0.50000000	4.93316503
+conserved	search	2	0.50000000	2.29410770
+conserved	search service	2	0.50000000	4.24001785
+conserved	service	2	0.50000000	3.83455274
+conserved domain	database	2	0.50000000	2.40380662
+conserved domain	database cdd	2	0.50000000	5.13383573
+conserved domain	search	2	0.50000000	2.90024351
+conserved domain	search service	2	0.50000000	4.84615366
+conserved domain	service	2	0.50000000	4.44068855
+conserved domain search	search	2	0.50000000	3.99885580
+conserved domain search	service	2	0.50000000	5.53930084
+contact	privacy	2	0.50000000	4.36064584
+contact	privacy accessibility	2	0.50000000	6.92559520
+content	discovery	2	0.50000000	3.41903730
+content	information	2	0.50000000	3.41903730
+content	read	2	0.50000000	3.08256506
+content	related	2	0.50000000	3.52439782
+content	related information	2	0.50000000	3.64218085
+content	retrieve	2	0.50000000	3.52439782
+content	spurs	2	0.50000000	3.41903730
+content	spurs discovery	2	0.50000000	3.52439782
+copyright	disclaimer	2	0.50000000	7.33106031
+copyright	permissions	2	0.50000000	7.33106031
+credit	image	2	0.50000000	2.75120793
+credit	images	2	0.50000000	2.75120793
+credit	mold	2	0.50000000	2.75120793
+credit	penicillium	2	0.50000000	2.89430877
+credit	penicillium mold	2	0.50000000	2.97435148
+credit	sem	2	0.50000000	2.97435148
+credit	sem penicillium	2	0.50000000	3.15667304
+credit	sem penicillium mold	2	0.50000000	3.26203355
+credit	spores	2	0.50000000	2.75120793
+credit	spores wellcome	2	0.50000000	2.89430877
+credit	spores wellcome images	2	0.50000000	2.97435148
+credit	wellcome	2	0.50000000	2.82020080
+credit	wellcome images	2	0.50000000	2.89430877
+credit sem	image	2	0.50000000	3.01357219
+credit sem	images	2	0.50000000	3.01357219
+credit sem	mold	2	0.50000000	3.01357219
+credit sem	penicillium	2	0.50000000	3.15667304
+credit sem	penicillium mold	2	0.50000000	3.23671574
+credit sem	spores	2	0.50000000	3.01357219
+credit sem	spores wellcome	2	0.50000000	3.15667304
+credit sem	spores wellcome images	2	0.50000000	3.23671574
+credit sem	wellcome	2	0.50000000	3.08256506
+credit sem	wellcome images	2	0.50000000	3.15667304
+credit sem penicillium	image	2	0.50000000	3.23671574
+credit sem penicillium	images	2	0.50000000	3.23671574
+credit sem penicillium	mold	2	0.50000000	3.23671574
+credit sem penicillium	spores	2	0.50000000	3.23671574
+credit sem penicillium	spores wellcome	2	0.50000000	3.37981659
+credit sem penicillium	spores wellcome images	2	0.50000000	3.45985929
+credit sem penicillium	wellcome	2	0.50000000	3.30570861
+credit sem penicillium	wellcome images	2	0.50000000	3.37981659
+data	enables	2	0.50000000	2.29410770
+data	enables users	2	0.50000000	2.36821567
+data	ncbi	2	0.50000000	1.14897540
+data	ncbi bookshelf	2	0.50000000	2.22511483
+data	ncbi bookshelf enables	2	0.50000000	2.36821567
+data	network	2	0.50000000	1.98872605
+data	node	2	0.50000000	2.36821567
+data	resource	2	0.50000000	2.09995169
+data	resource network	2	0.50000000	2.16057631
+data	resources	2	0.50000000	0.90781334
+data	rich	2	0.50000000	2.16057631
+data	rich resource	2	0.50000000	2.22511483
+data	rich resource network	2	0.50000000	2.29410770
+data	software	2	0.50000000	3.54687067
+data	software resources	2	0.50000000	3.83455274
+data	users	2	0.50000000	2.16057631
+data	vital	2	0.50000000	2.63057994
+data	vital node	2	0.50000000	2.44825838
+data rich	enables	2	0.50000000	2.67709996
+data rich	enables users	2	0.50000000	2.75120793
+data rich	ncbi	2	0.50000000	1.53196765
+data rich	ncbi bookshelf	2	0.50000000	2.60810708
+data rich	ncbi bookshelf enables	2	0.50000000	2.75120793
+data rich	network	2	0.50000000	2.37171831
+data rich	node	2	0.50000000	2.75120793
+data rich	resource	2	0.50000000	2.48294394
+data rich	resource network	2	0.50000000	2.54356856
+data rich	users	2	0.50000000	2.54356856
+data rich	vital	2	0.50000000	3.01357219
+data rich	vital node	2	0.50000000	2.83125063
+data rich resource	easily	2	0.50000000	2.67709996
+data rich resource	enables	2	0.50000000	2.74609283
+data rich resource	enables users	2	0.50000000	2.82020080
+data rich resource	ncbi	2	0.50000000	1.60096052
+data rich resource	ncbi bookshelf	2	0.50000000	2.67709996
+data rich resource	ncbi bookshelf enables	2	0.50000000	2.82020080
+data rich resource	network	2	0.50000000	2.44071118
+data rich resource	node	2	0.50000000	2.82020080
+data rich resource	users	2	0.50000000	2.61256143
+data rich resource	vital	2	0.50000000	3.08256506
+data rich resource	vital node	2	0.50000000	2.90024351
+data software	resources	2	0.50000000	3.30570861
+database	dbgap	2	0.50000000	3.09695380
+database	dbsnp	2	0.50000000	2.24965594
+database	dbvar	2	0.50000000	2.24965594
+database	domain	2	0.50000000	2.24965594
+database	expression	2	0.50000000	1.36235275
+database	expression omnibus	2	0.50000000	2.11612455
+database	expression omnibus geo	2	0.50000000	2.80927173
+database	gene	2	0.50000000	1.48751589
+database	gene expression	2	0.50000000	1.71065944
+database	gene expression omnibus	2	0.50000000	2.24965594
+database	genomic	2	0.50000000	2.24965594
+database	genomic structural	2	0.50000000	2.80927173
+database	genomic structural variation	2	0.50000000	3.50241891
+database	genotypes	2	0.50000000	2.80927173
+database	geo	2	0.50000000	1.99834151
+database	mesh	2	0.50000000	4.19556609
+database	modeling	2	0.50000000	2.80927173
+database	molecular	2	0.50000000	2.80927173
+database	molecular modeling	2	0.50000000	3.50241891
+database	nucleotide	2	0.50000000	2.58612818
+database	nucleotide polymorphisms	2	0.50000000	3.09695380
+database	nucleotide polymorphisms dbsnp	2	0.50000000	3.50241891
+database	omnibus	2	0.50000000	1.89298100
+database	omnibus geo	2	0.50000000	2.40380662
+database	phenotypes	2	0.50000000	3.09695380
+database	phenotypes dbgap	2	0.50000000	3.50241891
+database	polymorphisms	2	0.50000000	2.58612818
+database	polymorphisms dbsnp	2	0.50000000	2.80927173
+database	protein	2	0.50000000	3.50241891
+database	search	2	0.50000000	0.86336158
+database	search termsearch	2	0.50000000	4.19556609
+database	single	2	0.50000000	2.24965594
+database	single nucleotide	2	0.50000000	2.80927173
+database	single nucleotide polymorphisms	2	0.50000000	3.50241891
+database	structural	2	0.50000000	2.58612818
+database	structural variation	2	0.50000000	3.09695380
+database	structural variation dbvar	2	0.50000000	3.50241891
+database	structure	2	0.50000000	2.11612455
+database	structure molecular	2	0.50000000	3.09695380
+database	structure molecular modeling	2	0.50000000	4.19556609
+database	termsearch	2	0.50000000	3.50241891
+database	variation	2	0.50000000	2.24965594
+database	variation dbvar	2	0.50000000	2.80927173
+database cdd	domain	2	0.50000000	4.97968505
+databases	journals	2	0.50000000	6.23244802
+databases	ncbi	2	0.50000000	3.54687067
+databasespubmedproteinnucleotidegsseststructuregenomeassemblybioprojectbiosamplebiosystemsbooksconserved	datasetsgeo	2	0.50000000	1.43803583
+databasespubmedproteinnucleotidegsseststructuregenomeassemblybioprojectbiosamplebiosystemsbooksconserved	datasetsgeo profileshomologenemeshncbi	2	0.50000000	1.50949479
+databasespubmedproteinnucleotidegsseststructuregenomeassemblybioprojectbiosamplebiosystemsbooksconserved	datasetsgeo profileshomologenemeshncbi web	2	0.50000000	1.62727783
+databasespubmedproteinnucleotidegsseststructuregenomeassemblybioprojectbiosamplebiosystemsbooksconserved	domainsclonedbgapdbvarepigenomicsgenegeo	2	0.50000000	1.50949479
+databasespubmedproteinnucleotidegsseststructuregenomeassemblybioprojectbiosamplebiosystemsbooksconserved	domainsclonedbgapdbvarepigenomicsgenegeo datasetsgeo	2	0.50000000	1.54723512
+databasespubmedproteinnucleotidegsseststructuregenomeassemblybioprojectbiosamplebiosystemsbooksconserved	domainsclonedbgapdbvarepigenomicsgenegeo datasetsgeo profileshomologenemeshncbi	2	0.50000000	1.62727783
+databasespubmedproteinnucleotidegsseststructuregenomeassemblybioprojectbiosamplebiosystemsbooksconserved	profileshomologenemeshncbi	2	0.50000000	1.40413428
+databasespubmedproteinnucleotidegsseststructuregenomeassemblybioprojectbiosamplebiosystemsbooksconserved	profileshomologenemeshncbi web	2	0.50000000	1.50949479
+databasespubmedproteinnucleotidegsseststructuregenomeassemblybioprojectbiosamplebiosystemsbooksconserved	profileshomologenemeshncbi web sitenlm	2	0.50000000	1.62727783
+databasespubmedproteinnucleotidegsseststructuregenomeassemblybioprojectbiosamplebiosystemsbooksconserved	sitenlm	2	0.50000000	1.40413428
+databasespubmedproteinnucleotidegsseststructuregenomeassemblybioprojectbiosamplebiosystemsbooksconserved	sitenlm catalogomiaomimpmcpopsetprobeprotein	2	0.50000000	1.50949479
+databasespubmedproteinnucleotidegsseststructuregenomeassemblybioprojectbiosamplebiosystemsbooksconserved	sitenlm catalogomiaomimpmcpopsetprobeprotein clusterspubchem	2	0.50000000	1.62727783
+databasespubmedproteinnucleotidegsseststructuregenomeassemblybioprojectbiosamplebiosystemsbooksconserved	web	2	0.50000000	1.40413428
+databasespubmedproteinnucleotidegsseststructuregenomeassemblybioprojectbiosamplebiosystemsbooksconserved	web sitenlm	2	0.50000000	1.50949479
+databasespubmedproteinnucleotidegsseststructuregenomeassemblybioprojectbiosamplebiosystemsbooksconserved	web sitenlm catalogomiaomimpmcpopsetprobeprotein	2	0.50000000	1.62727783
+databasespubmedproteinnucleotidegsseststructuregenomeassemblybioprojectbiosamplebiosystemsbooksconserved domainsclonedbgapdbvarepigenomicsgenegeo	datasetsgeo	2	0.50000000	1.43803583
+databasespubmedproteinnucleotidegsseststructuregenomeassemblybioprojectbiosamplebiosystemsbooksconserved domainsclonedbgapdbvarepigenomicsgenegeo	datasetsgeo profileshomologenemeshncbi	2	0.50000000	1.50949479
+databasespubmedproteinnucleotidegsseststructuregenomeassemblybioprojectbiosamplebiosystemsbooksconserved domainsclonedbgapdbvarepigenomicsgenegeo	datasetsgeo profileshomologenemeshncbi web	2	0.50000000	1.62727783
+databasespubmedproteinnucleotidegsseststructuregenomeassemblybioprojectbiosamplebiosystemsbooksconserved domainsclonedbgapdbvarepigenomicsgenegeo	profileshomologenemeshncbi	2	0.50000000	1.40413428
+databasespubmedproteinnucleotidegsseststructuregenomeassemblybioprojectbiosamplebiosystemsbooksconserved domainsclonedbgapdbvarepigenomicsgenegeo	profileshomologenemeshncbi web	2	0.50000000	1.50949479
+databasespubmedproteinnucleotidegsseststructuregenomeassemblybioprojectbiosamplebiosystemsbooksconserved domainsclonedbgapdbvarepigenomicsgenegeo	profileshomologenemeshncbi web sitenlm	2	0.50000000	1.62727783
+databasespubmedproteinnucleotidegsseststructuregenomeassemblybioprojectbiosamplebiosystemsbooksconserved domainsclonedbgapdbvarepigenomicsgenegeo	sitenlm	2	0.50000000	1.40413428
+databasespubmedproteinnucleotidegsseststructuregenomeassemblybioprojectbiosamplebiosystemsbooksconserved domainsclonedbgapdbvarepigenomicsgenegeo	sitenlm catalogomiaomimpmcpopsetprobeprotein	2	0.50000000	1.50949479
+databasespubmedproteinnucleotidegsseststructuregenomeassemblybioprojectbiosamplebiosystemsbooksconserved domainsclonedbgapdbvarepigenomicsgenegeo	sitenlm catalogomiaomimpmcpopsetprobeprotein clusterspubchem	2	0.50000000	1.62727783
+databasespubmedproteinnucleotidegsseststructuregenomeassemblybioprojectbiosamplebiosystemsbooksconserved domainsclonedbgapdbvarepigenomicsgenegeo	web	2	0.50000000	1.40413428
+databasespubmedproteinnucleotidegsseststructuregenomeassemblybioprojectbiosamplebiosystemsbooksconserved domainsclonedbgapdbvarepigenomicsgenegeo	web sitenlm	2	0.50000000	1.50949479
+databasespubmedproteinnucleotidegsseststructuregenomeassemblybioprojectbiosamplebiosystemsbooksconserved domainsclonedbgapdbvarepigenomicsgenegeo	web sitenlm catalogomiaomimpmcpopsetprobeprotein	2	0.50000000	1.62727783
+databasespubmedproteinnucleotidegsseststructuregenomeassemblybioprojectbiosamplebiosystemsbooksconserved domainsclonedbgapdbvarepigenomicsgenegeo datasetsgeo	profileshomologenemeshncbi	2	0.50000000	1.44495627
+databasespubmedproteinnucleotidegsseststructuregenomeassemblybioprojectbiosamplebiosystemsbooksconserved domainsclonedbgapdbvarepigenomicsgenegeo datasetsgeo	profileshomologenemeshncbi web	2	0.50000000	1.55031679
+databasespubmedproteinnucleotidegsseststructuregenomeassemblybioprojectbiosamplebiosystemsbooksconserved domainsclonedbgapdbvarepigenomicsgenegeo datasetsgeo	profileshomologenemeshncbi web sitenlm	2	0.50000000	1.66809983
+databasespubmedproteinnucleotidegsseststructuregenomeassemblybioprojectbiosamplebiosystemsbooksconserved domainsclonedbgapdbvarepigenomicsgenegeo datasetsgeo	sitenlm	2	0.50000000	1.44495627
+databasespubmedproteinnucleotidegsseststructuregenomeassemblybioprojectbiosamplebiosystemsbooksconserved domainsclonedbgapdbvarepigenomicsgenegeo datasetsgeo	sitenlm catalogomiaomimpmcpopsetprobeprotein	2	0.50000000	1.55031679
+databasespubmedproteinnucleotidegsseststructuregenomeassemblybioprojectbiosamplebiosystemsbooksconserved domainsclonedbgapdbvarepigenomicsgenegeo datasetsgeo	sitenlm catalogomiaomimpmcpopsetprobeprotein clusterspubchem	2	0.50000000	1.66809983
+databasespubmedproteinnucleotidegsseststructuregenomeassemblybioprojectbiosamplebiosystemsbooksconserved domainsclonedbgapdbvarepigenomicsgenegeo datasetsgeo	substancepubmed	2	0.50000000	1.62727783
+databasespubmedproteinnucleotidegsseststructuregenomeassemblybioprojectbiosamplebiosystemsbooksconserved domainsclonedbgapdbvarepigenomicsgenegeo datasetsgeo	substancepubmed healthsnpsrataxonomytoolkittoolkitallunigeneunists	2	0.50000000	1.66809983
+databasespubmedproteinnucleotidegsseststructuregenomeassemblybioprojectbiosamplebiosystemsbooksconserved domainsclonedbgapdbvarepigenomicsgenegeo datasetsgeo	web	2	0.50000000	1.44495627
+databasespubmedproteinnucleotidegsseststructuregenomeassemblybioprojectbiosamplebiosystemsbooksconserved domainsclonedbgapdbvarepigenomicsgenegeo datasetsgeo	web sitenlm	2	0.50000000	1.55031679
+databasespubmedproteinnucleotidegsseststructuregenomeassemblybioprojectbiosamplebiosystemsbooksconserved domainsclonedbgapdbvarepigenomicsgenegeo datasetsgeo	web sitenlm catalogomiaomimpmcpopsetprobeprotein	2	0.50000000	1.66809983
+datasets	expression	2	0.50000000	2.99376956
+datasets	expression omnibus	2	0.50000000	3.74754137
+datasets	expression omnibus geo	2	0.50000000	4.44068855
+datasets	gene	2	0.50000000	3.11893271
+datasets	gene expression	2	0.50000000	3.34207626
+datasets	gene expression omnibus	2	0.50000000	3.88107276
+datasets	geo	2	0.50000000	3.62975833
+datasets	omnibus	2	0.50000000	3.52439782
+datasets	omnibus geo	2	0.50000000	4.03522344
+datasetsgeo	domainsclonedbgapdbvarepigenomicsgenegeo	2	0.50000000	1.36107479
+datasetsgeo	profileshomologenemeshncbi	2	0.50000000	1.25571427
+datasetsgeo	profileshomologenemeshncbi web	2	0.50000000	1.36107479
+datasetsgeo	profileshomologenemeshncbi web sitenlm	2	0.50000000	1.47885783
+datasetsgeo	sitenlm	2	0.50000000	1.25571427
+datasetsgeo	sitenlm catalogomiaomimpmcpopsetprobeprotein	2	0.50000000	1.36107479
+datasetsgeo	sitenlm catalogomiaomimpmcpopsetprobeprotein clusterspubchem	2	0.50000000	1.47885783
+datasetsgeo	substancepubmed	2	0.50000000	1.43803583
+datasetsgeo	substancepubmed healthsnpsrataxonomytoolkittoolkitallunigeneunists	2	0.50000000	1.47885783
+datasetsgeo	web	2	0.50000000	1.25571427
+datasetsgeo	web sitenlm	2	0.50000000	1.36107479
+datasetsgeo	web sitenlm catalogomiaomimpmcpopsetprobeprotein	2	0.50000000	1.47885783
+datasetsgeo profileshomologenemeshncbi	domainsclonedbgapdbvarepigenomicsgenegeo	2	0.50000000	1.43253375
+datasetsgeo profileshomologenemeshncbi	healthsnpsrataxonomytoolkittoolkitallunigeneunists	2	0.50000000	1.55031679
+datasetsgeo profileshomologenemeshncbi	sitenlm	2	0.50000000	1.32717324
+datasetsgeo profileshomologenemeshncbi	sitenlm catalogomiaomimpmcpopsetprobeprotein	2	0.50000000	1.43253375
+datasetsgeo profileshomologenemeshncbi	sitenlm catalogomiaomimpmcpopsetprobeprotein clusterspubchem	2	0.50000000	1.55031679
+datasetsgeo profileshomologenemeshncbi	substancepubmed	2	0.50000000	1.50949479
+datasetsgeo profileshomologenemeshncbi	substancepubmed healthsnpsrataxonomytoolkittoolkitallunigeneunists	2	0.50000000	1.55031679
+datasetsgeo profileshomologenemeshncbi	web	2	0.50000000	1.32717324
+datasetsgeo profileshomologenemeshncbi	web sitenlm	2	0.50000000	1.43253375
+datasetsgeo profileshomologenemeshncbi	web sitenlm catalogomiaomimpmcpopsetprobeprotein	2	0.50000000	1.55031679
+datasetsgeo profileshomologenemeshncbi web	domainsclonedbgapdbvarepigenomicsgenegeo	2	0.50000000	1.55031679
+datasetsgeo profileshomologenemeshncbi web	healthsnpsrataxonomytoolkittoolkitallunigeneunists	2	0.50000000	1.66809983
+datasetsgeo profileshomologenemeshncbi web	sitenlm	2	0.50000000	1.44495627
+datasetsgeo profileshomologenemeshncbi web	sitenlm catalogomiaomimpmcpopsetprobeprotein	2	0.50000000	1.55031679
+datasetsgeo profileshomologenemeshncbi web	sitenlm catalogomiaomimpmcpopsetprobeprotein clusterspubchem	2	0.50000000	1.66809983
+datasetsgeo profileshomologenemeshncbi web	substancepubmed	2	0.50000000	1.62727783
+datasetsgeo profileshomologenemeshncbi web	substancepubmed healthsnpsrataxonomytoolkittoolkitallunigeneunists	2	0.50000000	1.66809983
+dbgap	genotypes	2	0.50000000	5.53930084
+dbgap	phenotypes	2	0.50000000	5.82698291
+dbsnp	nucleotide	2	0.50000000	4.46885942
+dbsnp	nucleotide polymorphisms	2	0.50000000	4.97968505
+dbsnp	polymorphisms	2	0.50000000	4.46885942
+dbsnp	single	2	0.50000000	4.13238719
+dbsnp	single nucleotide	2	0.50000000	4.69200298
+dbsnp	single nucleotide polymorphisms	2	0.50000000	5.38515016
+dbvar	genomic	2	0.50000000	4.13238719
+dbvar	genomic structural	2	0.50000000	4.69200298
+dbvar	genomic structural variation	2	0.50000000	5.38515016
+dbvar	structural	2	0.50000000	4.46885942
+dbvar	structural variation	2	0.50000000	4.97968505
+dbvar	variation	2	0.50000000	4.13238719
+desk	help	2	0.50000000	5.94476594
+desk	write	2	0.50000000	6.23244802
+directory	ncbi	2	0.50000000	3.14140556
+directory	simple	2	0.50000000	5.82698291
+directory	simple ncbi	2	0.50000000	6.92559520
+discovery	information	2	0.50000000	3.41903730
+discovery	read	2	0.50000000	3.08256506
+discovery	read content	2	0.50000000	3.52439782
+discovery	related	2	0.50000000	3.52439782
+discovery	related information	2	0.50000000	3.64218085
+discovery	retrieve	2	0.50000000	3.52439782
+discovery	spurs	2	0.50000000	3.41903730
+dna	resources	2	0.50000000	2.61256143
+dna	rna	2	0.50000000	5.25161876
+dna	rna resources	2	0.50000000	5.53930084
+dna rna	resources	2	0.50000000	3.30570861
+documents	free	2	0.50000000	3.18792558
+documents	free access	2	0.50000000	3.30570861
+documents	healthcare	2	0.50000000	3.77571224
+documents	life	2	0.50000000	2.90024351
+documents	life science	2	0.50000000	2.98725488
+documents	provides	2	0.50000000	3.30570861
+documents	provides free	2	0.50000000	3.43924001
+documents	provides free access	2	0.50000000	3.59339069
+documents	science	2	0.50000000	2.98725488
+domain	search	2	0.50000000	2.74609283
+domain	search service	2	0.50000000	4.69200298
+domain	service	2	0.50000000	4.28653787
+domain search	search	2	0.50000000	3.59339069
+domain search	service	2	0.50000000	5.13383573
+domain search service	search	2	0.50000000	3.99885580
+domains	resources	2	0.50000000	2.61256143
+domains	structures	2	0.50000000	5.25161876
+domains	structures resources	2	0.50000000	5.53930084
+domains structures	resources	2	0.50000000	3.30570861
+domainsclonedbgapdbvarepigenomicsgenegeo	profileshomologenemeshncbi	2	0.50000000	1.32717324
+domainsclonedbgapdbvarepigenomicsgenegeo	profileshomologenemeshncbi web	2	0.50000000	1.43253375
+domainsclonedbgapdbvarepigenomicsgenegeo	profileshomologenemeshncbi web sitenlm	2	0.50000000	1.55031679
+domainsclonedbgapdbvarepigenomicsgenegeo	sitenlm	2	0.50000000	1.32717324
+domainsclonedbgapdbvarepigenomicsgenegeo	sitenlm catalogomiaomimpmcpopsetprobeprotein	2	0.50000000	1.43253375
+domainsclonedbgapdbvarepigenomicsgenegeo	sitenlm catalogomiaomimpmcpopsetprobeprotein clusterspubchem	2	0.50000000	1.55031679
+domainsclonedbgapdbvarepigenomicsgenegeo	web	2	0.50000000	1.32717324
+domainsclonedbgapdbvarepigenomicsgenegeo	web sitenlm	2	0.50000000	1.43253375
+domainsclonedbgapdbvarepigenomicsgenegeo	web sitenlm catalogomiaomimpmcpopsetprobeprotein	2	0.50000000	1.55031679
+domainsclonedbgapdbvarepigenomicsgenegeo datasetsgeo	profileshomologenemeshncbi	2	0.50000000	1.36491357
+domainsclonedbgapdbvarepigenomicsgenegeo datasetsgeo	profileshomologenemeshncbi web	2	0.50000000	1.47027408
+domainsclonedbgapdbvarepigenomicsgenegeo datasetsgeo	profileshomologenemeshncbi web sitenlm	2	0.50000000	1.58805712
+domainsclonedbgapdbvarepigenomicsgenegeo datasetsgeo	sitenlm	2	0.50000000	1.36491357
+domainsclonedbgapdbvarepigenomicsgenegeo datasetsgeo	sitenlm catalogomiaomimpmcpopsetprobeprotein	2	0.50000000	1.47027408
+domainsclonedbgapdbvarepigenomicsgenegeo datasetsgeo	sitenlm catalogomiaomimpmcpopsetprobeprotein clusterspubchem	2	0.50000000	1.58805712
+domainsclonedbgapdbvarepigenomicsgenegeo datasetsgeo	substancepubmed	2	0.50000000	1.54723512
+domainsclonedbgapdbvarepigenomicsgenegeo datasetsgeo	substancepubmed healthsnpsrataxonomytoolkittoolkitallunigeneunists	2	0.50000000	1.58805712
+domainsclonedbgapdbvarepigenomicsgenegeo datasetsgeo	web	2	0.50000000	1.36491357
+domainsclonedbgapdbvarepigenomicsgenegeo datasetsgeo	web sitenlm	2	0.50000000	1.47027408
+domainsclonedbgapdbvarepigenomicsgenegeo datasetsgeo	web sitenlm catalogomiaomimpmcpopsetprobeprotein	2	0.50000000	1.58805712
+domainsclonedbgapdbvarepigenomicsgenegeo datasetsgeo profileshomologenemeshncbi	healthsnpsrataxonomytoolkittoolkitallunigeneunists	2	0.50000000	1.66809983
+domainsclonedbgapdbvarepigenomicsgenegeo datasetsgeo profileshomologenemeshncbi	sitenlm	2	0.50000000	1.44495627
+domainsclonedbgapdbvarepigenomicsgenegeo datasetsgeo profileshomologenemeshncbi	sitenlm catalogomiaomimpmcpopsetprobeprotein	2	0.50000000	1.55031679
+domainsclonedbgapdbvarepigenomicsgenegeo datasetsgeo profileshomologenemeshncbi	sitenlm catalogomiaomimpmcpopsetprobeprotein clusterspubchem	2	0.50000000	1.66809983
+domainsclonedbgapdbvarepigenomicsgenegeo datasetsgeo profileshomologenemeshncbi	substancepubmed	2	0.50000000	1.62727783
+domainsclonedbgapdbvarepigenomicsgenegeo datasetsgeo profileshomologenemeshncbi	substancepubmed healthsnpsrataxonomytoolkittoolkitallunigeneunists	2	0.50000000	1.66809983
+domainsclonedbgapdbvarepigenomicsgenegeo datasetsgeo profileshomologenemeshncbi	web	2	0.50000000	1.44495627
+domainsclonedbgapdbvarepigenomicsgenegeo datasetsgeo profileshomologenemeshncbi	web sitenlm	2	0.50000000	1.55031679
+domainsclonedbgapdbvarepigenomicsgenegeo datasetsgeo profileshomologenemeshncbi	web sitenlm catalogomiaomimpmcpopsetprobeprotein	2	0.50000000	1.66809983
+easily	enables	2	0.50000000	2.67709996
+easily	enables users	2	0.50000000	2.75120793
+easily	ncbi	2	0.50000000	1.53196765
+easily	ncbi bookshelf	2	0.50000000	2.60810708
+easily	ncbi bookshelf enables	2	0.50000000	2.75120793
+easily	network	2	0.50000000	2.37171831
+easily	resource	2	0.50000000	2.48294394
+easily	resource network	2	0.50000000	2.54356856
+easily	rich resource	2	0.50000000	2.60810708
+easily	rich resource network	2	0.50000000	2.67709996
+easily	users	2	0.50000000	2.54356856
+education	ncbi	2	0.50000000	3.54687067
+education	page	2	0.50000000	6.23244802
+education page	ncbi	2	0.50000000	4.24001785
+enables	ncbi	2	0.50000000	1.60096052
+enables	ncbi bookshelf	2	0.50000000	2.67709996
+enables	network	2	0.50000000	2.44071118
+enables	resource	2	0.50000000	2.55193681
+enables	resource network	2	0.50000000	2.61256143
+enables	rich	2	0.50000000	2.61256143
+enables	rich resource	2	0.50000000	2.67709996
+enables	rich resource network	2	0.50000000	2.74609283
+enables	users	2	0.50000000	2.61256143
+enables users	ncbi	2	0.50000000	1.67506849
+enables users	ncbi bookshelf	2	0.50000000	2.75120793
+enables users	network	2	0.50000000	2.51481915
+enables users	resource	2	0.50000000	2.62604478
+enables users	resource network	2	0.50000000	2.68666941
+enables users	rich	2	0.50000000	2.68666941
+enables users	rich resource	2	0.50000000	2.75120793
+enables users	rich resource network	2	0.50000000	2.82020080
+expression	gene	2	0.50000000	2.48294394
+expression	genes	2	0.50000000	3.80469978
+expression	geo	2	0.50000000	2.99376956
+expression	geo database	2	0.50000000	3.39923467
+expression	geo datasets	2	0.50000000	3.39923467
+expression	geo profiles	2	0.50000000	3.39923467
+expression	omnibus	2	0.50000000	2.88840905
+expression	omnibus geo	2	0.50000000	3.39923467
+expression	omnibus geo database	2	0.50000000	4.09238185
+expression	omnibus geo datasets	2	0.50000000	4.09238185
+expression	omnibus geo profiles	2	0.50000000	4.09238185
+expression	profiles	2	0.50000000	2.99376956
+expression	resources	2	0.50000000	1.16564245
+expression omnibus	gene	2	0.50000000	3.23671574
+expression omnibus	geo	2	0.50000000	3.74754137
+expression omnibus	geo database	2	0.50000000	4.15300647
+expression omnibus	geo datasets	2	0.50000000	4.15300647
+expression omnibus	geo profiles	2	0.50000000	4.15300647
+expression omnibus	profiles	2	0.50000000	3.74754137
+expression omnibus geo	gene	2	0.50000000	3.92986292
+expression omnibus geo	profiles	2	0.50000000	4.44068855
+expression resources	genes	2	0.50000000	5.53930084
+external	link	2	0.50000000	3.62975833
+external	link please	2	0.50000000	4.21754500
+external	link please review	2	0.50000000	4.44068855
+external	please	2	0.50000000	3.88107276
+external	please review	2	0.50000000	4.03522344
+external	policy	2	0.50000000	3.52439782
+external	privacy	2	0.50000000	3.26203355
+external	privacy policy	2	0.50000000	3.62975833
+external	review	2	0.50000000	3.62975833
+external link	please	2	0.50000000	4.28653787
+external link	please review	2	0.50000000	4.44068855
+external link	policy	2	0.50000000	3.92986292
+external link	privacy	2	0.50000000	3.66749866
+external link	privacy policy	2	0.50000000	4.03522344
+external link	review	2	0.50000000	4.03522344
+external link please	policy	2	0.50000000	4.33532803
+external link please	privacy	2	0.50000000	4.07296377
+external link please	privacy policy	2	0.50000000	4.44068855
+external link please	review	2	0.50000000	4.44068855
+facebook	ncbi	2	0.50000000	4.24001785
+feed	rss	2	0.50000000	8.02420749
+free	life	2	0.50000000	3.34207626
+free	life science	2	0.50000000	3.42908764
+free	provides	2	0.50000000	3.74754137
+free	science	2	0.50000000	3.42908764
+free access	life	2	0.50000000	3.45985929
+free access	life science	2	0.50000000	3.54687067
+free access	provides	2	0.50000000	3.86532440
+free access	science	2	0.50000000	3.54687067
+ftp	ncbi	2	0.50000000	3.54687067
+ftp	site	2	0.50000000	6.23244802
+ftp site	ncbi	2	0.50000000	4.24001785
+genbank	sequin	2	0.50000000	6.92559520
+genbank	tbl2asn	2	0.50000000	6.92559520
+gene	geo	2	0.50000000	3.11893271
+gene	geo database	2	0.50000000	3.52439782
+gene	geo datasets	2	0.50000000	3.52439782
+gene	geo profiles	2	0.50000000	3.52439782
+gene	omnibus	2	0.50000000	3.01357219
+gene	omnibus geo	2	0.50000000	3.52439782
+gene	omnibus geo database	2	0.50000000	4.21754500
+gene	omnibus geo datasets	2	0.50000000	4.21754500
+gene	omnibus geo profiles	2	0.50000000	4.21754500
+gene	profiles	2	0.50000000	3.11893271
+gene expression	geo	2	0.50000000	3.34207626
+gene expression	geo database	2	0.50000000	3.74754137
+gene expression	geo datasets	2	0.50000000	3.74754137
+gene expression	geo profiles	2	0.50000000	3.74754137
+gene expression	omnibus	2	0.50000000	3.23671574
+gene expression	omnibus geo	2	0.50000000	3.74754137
+gene expression	omnibus geo database	2	0.50000000	4.44068855
+gene expression	omnibus geo datasets	2	0.50000000	4.44068855
+gene expression	omnibus geo profiles	2	0.50000000	4.44068855
+gene expression	profiles	2	0.50000000	3.34207626
+gene expression omnibus	geo	2	0.50000000	3.88107276
+gene expression omnibus	geo database	2	0.50000000	4.28653787
+gene expression omnibus	geo datasets	2	0.50000000	4.28653787
+gene expression omnibus	geo profiles	2	0.50000000	4.28653787
+gene expression omnibus	profiles	2	0.50000000	3.88107276
+genes	resources	2	0.50000000	2.61256143
+genes expression	resources	2	0.50000000	3.30570861
+genetic	registry	2	0.50000000	5.82698291
+genetic	testing	2	0.50000000	6.23244802
+genetic	testing registry	2	0.50000000	6.92559520
+genetic testing	registry	2	0.50000000	6.92559520
+genetics	medicine	2	0.50000000	4.69200298
+genetics	medicine resources	2	0.50000000	5.53930084
+genetics	resources	2	0.50000000	2.61256143
+genetics medicine	resources	2	0.50000000	3.30570861
+genome	human	2	0.50000000	6.41476957
+genome	mouse	2	0.50000000	6.41476957
+genome	project	2	0.50000000	6.41476957
+genome	protmap	2	0.50000000	6.41476957
+genome	workbench	2	0.50000000	6.41476957
+genomes	maps	2	0.50000000	5.25161876
+genomes	maps resources	2	0.50000000	5.53930084
+genomes	resources	2	0.50000000	2.61256143
+genomes maps	resources	2	0.50000000	3.30570861
+genomic	structural	2	0.50000000	4.46885942
+genomic	structural variation	2	0.50000000	4.97968505
+genomic	structural variation dbvar	2	0.50000000	5.38515016
+genomic	variation	2	0.50000000	4.13238719
+genomic	variation dbvar	2	0.50000000	4.69200298
+genomic structural	variation	2	0.50000000	4.69200298
+genomic structural	variation dbvar	2	0.50000000	5.25161876
+genotypes	phenotypes	2	0.50000000	5.53930084
+genotypes	phenotypes dbgap	2	0.50000000	5.94476594
+geo	omnibus	2	0.50000000	3.52439782
+geo	profiles	2	0.50000000	3.62975833
+geo database	omnibus	2	0.50000000	3.92986292
+geo datasets	omnibus	2	0.50000000	3.92986292
+geo profiles	omnibus	2	0.50000000	3.92986292
+getting	started	2	0.50000000	8.02420749
+gov	usa	2	0.50000000	8.02420749
+guide	quick	2	0.50000000	5.82698291
+guide	quick start	2	0.50000000	6.92559520
+guide	start	2	0.50000000	6.23244802
+handbook	ncbi	2	0.50000000	4.24001785
+health	pubmed	2	0.50000000	6.07829734
+healthcare	life	2	0.50000000	3.92986292
+healthcare	life science	2	0.50000000	4.01687430
+healthcare	science	2	0.50000000	4.01687430
+healthsnpsrataxonomytoolkittoolkitallunigeneunists	profileshomologenemeshncbi	2	0.50000000	1.44495627
+healthsnpsrataxonomytoolkittoolkitallunigeneunists	profileshomologenemeshncbi web	2	0.50000000	1.55031679
+healthsnpsrataxonomytoolkittoolkitallunigeneunists	profileshomologenemeshncbi web sitenlm	2	0.50000000	1.66809983
+healthsnpsrataxonomytoolkittoolkitallunigeneunists	sitenlm	2	0.50000000	1.44495627
+healthsnpsrataxonomytoolkittoolkitallunigeneunists	sitenlm catalogomiaomimpmcpopsetprobeprotein	2	0.50000000	1.55031679
+healthsnpsrataxonomytoolkittoolkitallunigeneunists	sitenlm catalogomiaomimpmcpopsetprobeprotein clusterspubchem	2	0.50000000	1.66809983
+healthsnpsrataxonomytoolkittoolkitallunigeneunists	substancepubmed	2	0.50000000	1.62727783
+healthsnpsrataxonomytoolkittoolkitallunigeneunists	web	2	0.50000000	1.44495627
+healthsnpsrataxonomytoolkittoolkitallunigeneunists	web sitenlm	2	0.50000000	1.55031679
+healthsnpsrataxonomytoolkittoolkitallunigeneunists	web sitenlm catalogomiaomimpmcpopsetprobeprotein	2	0.50000000	1.66809983
+help	manual	2	0.50000000	5.53930084
+help	ncbi	2	0.50000000	2.85372349
+help	write	2	0.50000000	5.53930084
+help desk	write	2	0.50000000	6.92559520
+help manual	ncbi	2	0.50000000	4.24001785
+home	ncbi	2	0.50000000	3.14140556
+home books	ncbi	2	0.50000000	4.24001785
+homology	resources	2	0.50000000	3.30570861
+image	images	2	0.50000000	2.60810708
+image	mold	2	0.50000000	2.60810708
+image	penicillium	2	0.50000000	2.75120793
+image	penicillium mold	2	0.50000000	2.83125063
+image	sem	2	0.50000000	2.83125063
+image	sem penicillium	2	0.50000000	3.01357219
+image	sem penicillium mold	2	0.50000000	3.11893271
+image	spores	2	0.50000000	2.60810708
+image	spores wellcome	2	0.50000000	2.75120793
+image	spores wellcome images	2	0.50000000	2.83125063
+image	wellcome	2	0.50000000	2.67709996
+image	wellcome images	2	0.50000000	2.75120793
+image credit	images	2	0.50000000	2.83125063
+image credit	mold	2	0.50000000	2.83125063
+image credit	penicillium	2	0.50000000	2.97435148
+image credit	penicillium mold	2	0.50000000	3.05439419
+image credit	sem	2	0.50000000	3.05439419
+image credit	sem penicillium	2	0.50000000	3.23671574
+image credit	sem penicillium mold	2	0.50000000	3.34207626
+image credit	spores	2	0.50000000	2.83125063
+image credit	spores wellcome	2	0.50000000	2.97435148
+image credit	spores wellcome images	2	0.50000000	3.05439419
+image credit	wellcome	2	0.50000000	2.90024351
+image credit	wellcome images	2	0.50000000	2.97435148
+image credit sem	images	2	0.50000000	3.11893271
+image credit sem	mold	2	0.50000000	3.11893271
+image credit sem	penicillium	2	0.50000000	3.26203355
+image credit sem	penicillium mold	2	0.50000000	3.34207626
+image credit sem	spores	2	0.50000000	3.11893271
+image credit sem	spores wellcome	2	0.50000000	3.26203355
+image credit sem	spores wellcome images	2	0.50000000	3.34207626
+image credit sem	wellcome	2	0.50000000	3.18792558
+image credit sem	wellcome images	2	0.50000000	3.26203355
+images	mold	2	0.50000000	2.60810708
+images	penicillium	2	0.50000000	2.75120793
+images	penicillium mold	2	0.50000000	2.83125063
+images	sem	2	0.50000000	2.83125063
+images	sem penicillium	2	0.50000000	3.01357219
+images	sem penicillium mold	2	0.50000000	3.11893271
+images	spores	2	0.50000000	2.60810708
+images	spores wellcome	2	0.50000000	2.75120793
+images	wellcome	2	0.50000000	2.67709996
+influenza	virus	2	0.50000000	8.02420749
+information	more	2	0.50000000	5.72162239
+information	ncbi	2	0.50000000	1.93743276
+information	read	2	0.50000000	3.08256506
+information	read content	2	0.50000000	3.52439782
+information	related	2	0.50000000	3.52439782
+information	spurs	2	0.50000000	3.41903730
+information	spurs discovery	2	0.50000000	3.52439782
+inheritance	man	2	0.50000000	4.28653787
+inheritance	man omim	2	0.50000000	4.44068855
+inheritance	mendelian	2	0.50000000	4.62301010
+inheritance	omim	2	0.50000000	4.28653787
+inheritance	online	2	0.50000000	4.44068855
+inheritance	online mendelian	2	0.50000000	4.84615366
+journals	ncbi	2	0.50000000	3.14140556
+journals	ncbi databases	2	0.50000000	6.92559520
+library	medicine	2	0.50000000	5.38515016
+library	national	2	0.50000000	6.23244802
+life	provides	2	0.50000000	3.45985929
+life	provides free	2	0.50000000	3.59339069
+life	provides free access	2	0.50000000	3.74754137
+life	science	2	0.50000000	3.14140556
+life science	provides	2	0.50000000	3.54687067
+life science	provides free	2	0.50000000	3.68040206
+life science	provides free access	2	0.50000000	3.83455274
+link	please	2	0.50000000	3.88107276
+link	please review	2	0.50000000	4.03522344
+link	policy	2	0.50000000	3.52439782
+link	privacy	2	0.50000000	3.26203355
+link	privacy policy	2	0.50000000	3.62975833
+link	review	2	0.50000000	3.62975833
+link please	policy	2	0.50000000	4.11218448
+link please	privacy	2	0.50000000	3.84982022
+link please	privacy policy	2	0.50000000	4.21754500
+link please	review	2	0.50000000	4.21754500
+link please review	policy	2	0.50000000	4.33532803
+link please review	privacy	2	0.50000000	4.07296377
+link please review	privacy policy	2	0.50000000	4.44068855
+litarch	literature	2	0.50000000	4.15300647
+litarch	literature archive	2	0.50000000	4.62301010
+litarch	nlm	2	0.50000000	4.03522344
+litarch	nlm literature	2	0.50000000	4.84615366
+litarch	nlm literature archive	2	0.50000000	5.13383573
+litarch nlm	literature	2	0.50000000	4.55847158
+litarch nlm	literature archive	2	0.50000000	5.02847521
+litarch nlm	nlm	2	0.50000000	4.44068855
+litarch nlm literature	nlm	2	0.50000000	5.13383573
+literature	nlm	2	0.50000000	3.74754137
+literature	nlm litarch	2	0.50000000	4.15300647
+literature	nlm litarch nlm	2	0.50000000	4.84615366
+literature	resources	2	0.50000000	1.91941425
+literature archive	nlm	2	0.50000000	4.21754500
+literature archive	nlm litarch	2	0.50000000	4.62301010
+literature archive	nlm litarch nlm	2	0.50000000	5.31615728
+local	search	2	0.50000000	2.49477840
+local	search tool	2	0.50000000	3.34207626
+local	tool	2	0.50000000	2.88254393
+local alignment	search	2	0.50000000	2.90024351
+local alignment	search tool	2	0.50000000	3.74754137
+local alignment	tool	2	0.50000000	3.28800904
+local alignment search	tool	2	0.50000000	3.69347415
+main	skip	2	0.50000000	8.02420749
+man	mendelian	2	0.50000000	4.46885942
+man	mendelian inheritance	2	0.50000000	4.69200298
+man	omim	2	0.50000000	4.13238719
+man	online	2	0.50000000	4.28653787
+man	online mendelian	2	0.50000000	4.69200298
+man	online mendelian inheritance	2	0.50000000	4.97968505
+man omim	mendelian	2	0.50000000	4.62301010
+man omim	mendelian inheritance	2	0.50000000	4.84615366
+man omim	online	2	0.50000000	4.44068855
+man omim	online mendelian	2	0.50000000	4.84615366
+man omim	online mendelian inheritance	2	0.50000000	5.13383573
+manual	ncbi	2	0.50000000	3.14140556
+manual	ncbi help	2	0.50000000	6.92559520
+map	viewer	2	0.50000000	8.02420749
+maps	resources	2	0.50000000	2.61256143
+medicine	national	2	0.50000000	4.97968505
+medicine	national library	2	0.50000000	6.07829734
+medicine	resources	2	0.50000000	2.05294565
+mendelian	omim	2	0.50000000	4.46885942
+mendelian	online	2	0.50000000	4.62301010
+mendelian inheritance	omim	2	0.50000000	4.69200298
+mendelian inheritance	online	2	0.50000000	4.84615366
+modeling	molecular	2	0.50000000	5.25161876
+modeling	structure	2	0.50000000	4.55847158
+modeling	structure molecular	2	0.50000000	5.53930084
+modeling database	molecular	2	0.50000000	5.53930084
+modeling database	structure	2	0.50000000	4.84615366
+modeling database	structure molecular	2	0.50000000	5.82698291
+mold	penicillium	2	0.50000000	2.75120793
+mold	sem	2	0.50000000	2.83125063
+mold	sem penicillium	2	0.50000000	3.01357219
+mold	spores	2	0.50000000	2.60810708
+mold	spores wellcome	2	0.50000000	2.75120793
+mold	spores wellcome images	2	0.50000000	2.83125063
+mold	wellcome	2	0.50000000	2.67709996
+mold	wellcome images	2	0.50000000	2.75120793
+molecular	structure	2	0.50000000	4.55847158
+molecular modeling	structure	2	0.50000000	5.25161876
+molecular modeling database	structure	2	0.50000000	5.94476594
+ncbi	network	2	0.50000000	1.29557887
+ncbi	news	2	0.50000000	4.24001785
+ncbi	newsletter	2	0.50000000	4.24001785
+ncbi	node	2	0.50000000	1.67506849
+ncbi	page	2	0.50000000	3.14140556
+ncbi	research	2	0.50000000	4.24001785
+ncbi	resource	2	0.50000000	1.40680451
+ncbi	resource network	2	0.50000000	1.46742913
+ncbi	rich	2	0.50000000	1.46742913
+ncbi	rich resource	2	0.50000000	1.53196765
+ncbi	rich resource network	2	0.50000000	1.60096052
+ncbi	simple	2	0.50000000	3.14140556
+ncbi	site	2	0.50000000	3.14140556
+ncbi	twitter	2	0.50000000	4.24001785
+ncbi	users	2	0.50000000	1.46742913
+ncbi	vital node	2	0.50000000	1.75511120
+ncbi	youtube	2	0.50000000	4.24001785
+ncbi bookshelf	network	2	0.50000000	2.37171831
+ncbi bookshelf	node	2	0.50000000	2.75120793
+ncbi bookshelf	resource	2	0.50000000	2.48294394
+ncbi bookshelf	resource network	2	0.50000000	2.54356856
+ncbi bookshelf	rich	2	0.50000000	2.54356856
+ncbi bookshelf	rich resource	2	0.50000000	2.60810708
+ncbi bookshelf	rich resource network	2	0.50000000	2.67709996
+ncbi bookshelf	users	2	0.50000000	2.54356856
+ncbi bookshelf	vital node	2	0.50000000	2.83125063
+ncbi bookshelf enables	network	2	0.50000000	2.51481915
+ncbi bookshelf enables	node	2	0.50000000	2.89430877
+ncbi bookshelf enables	resource	2	0.50000000	2.62604478
+ncbi bookshelf enables	resource network	2	0.50000000	2.68666941
+ncbi bookshelf enables	rich	2	0.50000000	2.68666941
+ncbi bookshelf enables	rich resource	2	0.50000000	2.75120793
+ncbi bookshelf enables	rich resource network	2	0.50000000	2.82020080
+ncbi bookshelf enables	users	2	0.50000000	2.68666941
+ncbi bookshelf enables	vital node	2	0.50000000	2.97435148
+ncbi directory	simple	2	0.50000000	6.92559520
+ncbi education	page	2	0.50000000	6.92559520
+ncbi ftp	site	2	0.50000000	6.92559520
+ncbisign	ncbisign out	2	0.50000000	7.33106031
+ncbisign	out	2	0.50000000	7.33106031
+network	node	2	0.50000000	2.51481915
+network	resource	2	0.50000000	2.24655516
+network	rich	2	0.50000000	2.30717978
+network	rich resource	2	0.50000000	2.37171831
+network	users	2	0.50000000	2.30717978
+network	vital	2	0.50000000	2.77718341
+network	vital node	2	0.50000000	2.59486186
+nlm	nlm litarch	2	0.50000000	4.03522344
+nlm	nlm literature	2	0.50000000	4.44068855
+nlm	nlm literature archive	2	0.50000000	4.72837062
+nlm litarch	nlm literature	2	0.50000000	4.84615366
+nlm litarch	nlm literature archive	2	0.50000000	5.13383573
+node	resource	2	0.50000000	2.62604478
+node	resource network	2	0.50000000	2.68666941
+node	rich	2	0.50000000	2.68666941
+node	rich resource	2	0.50000000	2.75120793
+node	rich resource network	2	0.50000000	2.82020080
+node	vital	2	0.50000000	3.15667304
+nucleotide	polymorphisms	2	0.50000000	4.80533166
+nucleotide	polymorphisms dbsnp	2	0.50000000	5.02847521
+nucleotide	single	2	0.50000000	4.46885942
+nucleotide polymorphisms	single	2	0.50000000	4.97968505
+nucleotide polymorphisms dbsnp	single	2	0.50000000	5.38515016
+omim	online	2	0.50000000	4.28653787
+omim	online mendelian	2	0.50000000	4.69200298
+omim	online mendelian inheritance	2	0.50000000	4.97968505
+omnibus	profiles	2	0.50000000	3.52439782
+omnibus geo	profiles	2	0.50000000	4.03522344
+penicillium	sem	2	0.50000000	2.97435148
+penicillium	spores	2	0.50000000	2.75120793
+penicillium	spores wellcome	2	0.50000000	2.89430877
+penicillium	spores wellcome images	2	0.50000000	2.97435148
+penicillium	wellcome	2	0.50000000	2.82020080
+penicillium	wellcome images	2	0.50000000	2.89430877
+penicillium mold	sem	2	0.50000000	3.05439419
+penicillium mold	spores	2	0.50000000	2.83125063
+penicillium mold	spores wellcome	2	0.50000000	2.97435148
+penicillium mold	spores wellcome images	2	0.50000000	3.05439419
+penicillium mold	wellcome	2	0.50000000	2.90024351
+penicillium mold	wellcome images	2	0.50000000	2.97435148
+pike	rockville	2	0.50000000	6.23244802
+pike bethesda	rockville	2	0.50000000	6.92559520
+please	policy	2	0.50000000	3.77571224
+please	privacy	2	0.50000000	3.51334798
+please	privacy policy	2	0.50000000	3.88107276
+please	review	2	0.50000000	3.88107276
+please review	policy	2	0.50000000	3.92986292
+please review	privacy	2	0.50000000	3.66749866
+please review	privacy policy	2	0.50000000	4.03522344
+pmc	pubmed	2	0.50000000	4.97968505
+pmc	pubmed central	2	0.50000000	6.92559520
+policy	privacy	2	0.50000000	3.15667304
+policy	review	2	0.50000000	3.52439782
+polymorphisms	single	2	0.50000000	4.46885942
+polymorphisms	single nucleotide	2	0.50000000	5.02847521
+polymorphisms dbsnp	single	2	0.50000000	4.69200298
+polymorphisms dbsnp	single nucleotide	2	0.50000000	5.25161876
+primer	science	2	0.50000000	4.93316503
+privacy	review	2	0.50000000	3.26203355
+privacy policy	review	2	0.50000000	3.62975833
+profileshomologenemeshncbi	sitenlm	2	0.50000000	1.22181272
+profileshomologenemeshncbi	sitenlm catalogomiaomimpmcpopsetprobeprotein	2	0.50000000	1.32717324
+profileshomologenemeshncbi	sitenlm catalogomiaomimpmcpopsetprobeprotein clusterspubchem	2	0.50000000	1.44495627
+profileshomologenemeshncbi	substancepubmed	2	0.50000000	1.40413428
+profileshomologenemeshncbi	substancepubmed healthsnpsrataxonomytoolkittoolkitallunigeneunists	2	0.50000000	1.44495627
+profileshomologenemeshncbi	web	2	0.50000000	1.22181272
+profileshomologenemeshncbi	web sitenlm	2	0.50000000	1.32717324
+profileshomologenemeshncbi	web sitenlm catalogomiaomimpmcpopsetprobeprotein	2	0.50000000	1.44495627
+profileshomologenemeshncbi web	sitenlm	2	0.50000000	1.32717324
+profileshomologenemeshncbi web	sitenlm catalogomiaomimpmcpopsetprobeprotein	2	0.50000000	1.43253375
+profileshomologenemeshncbi web	sitenlm catalogomiaomimpmcpopsetprobeprotein clusterspubchem	2	0.50000000	1.55031679
+profileshomologenemeshncbi web	substancepubmed	2	0.50000000	1.50949479
+profileshomologenemeshncbi web	substancepubmed healthsnpsrataxonomytoolkittoolkitallunigeneunists	2	0.50000000	1.55031679
+profileshomologenemeshncbi web sitenlm	substancepubmed	2	0.50000000	1.62727783
+profileshomologenemeshncbi web sitenlm	substancepubmed healthsnpsrataxonomytoolkittoolkitallunigeneunists	2	0.50000000	1.66809983
+proteins	resources	2	0.50000000	3.30570861
+provides free	science	2	0.50000000	3.68040206
+provides free access	science	2	0.50000000	3.83455274
+pubchem	search	2	0.50000000	2.90024351
+pubchem	structure	2	0.50000000	4.15300647
+pubchem	structure search	2	0.50000000	6.23244802
+pubchem	substance	2	0.50000000	6.23244802
+pubchem structure	search	2	0.50000000	4.69200298
+pubmed	queries	2	0.50000000	4.97968505
+pubmed clinical	queries	2	0.50000000	6.92559520
+quick	start	2	0.50000000	6.23244802
+quick	start guide	2	0.50000000	6.92559520
+read	related	2	0.50000000	3.18792558
+read	related information	2	0.50000000	3.30570861
+read	retrieve	2	0.50000000	3.18792558
+read	sequence	2	0.50000000	2.90024351
+read	spurs	2	0.50000000	3.08256506
+read	spurs discovery	2	0.50000000	3.18792558
+read	sra	2	0.50000000	3.59339069
+read archive	sequence	2	0.50000000	4.84615366
+read archive	sra	2	0.50000000	5.53930084
+read archive sra	sequence	2	0.50000000	5.53930084
+read content	related	2	0.50000000	3.62975833
+read content	related information	2	0.50000000	3.74754137
+read content	retrieve	2	0.50000000	3.62975833
+read content	spurs	2	0.50000000	3.52439782
+read content	spurs discovery	2	0.50000000	3.62975833
+reference	refseq	2	0.50000000	5.53930084
+reference	sequence	2	0.50000000	4.15300647
+reference	sequence refseq	2	0.50000000	6.63791312
+reference	sequences	2	0.50000000	6.63791312
+reference sequence	refseq	2	0.50000000	6.92559520
+refseq	sequence	2	0.50000000	4.44068855
+registry	testing	2	0.50000000	6.23244802
+related	retrieve	2	0.50000000	3.62975833
+related	spurs	2	0.50000000	3.52439782
+related	spurs discovery	2	0.50000000	3.62975833
+related information	retrieve	2	0.50000000	3.74754137
+related information	spurs	2	0.50000000	3.64218085
+related information	spurs discovery	2	0.50000000	3.74754137
+resource	rich	2	0.50000000	2.41840542
+resource	users	2	0.50000000	2.41840542
+resource	vital	2	0.50000000	2.88840905
+resource	vital node	2	0.50000000	2.70608749
+resource network	rich	2	0.50000000	2.47903004
+resource network	users	2	0.50000000	2.47903004
+resource network	vital	2	0.50000000	2.94903367
+resource network	vital node	2	0.50000000	2.76671211
+resources	rna	2	0.50000000	2.61256143
+resources	sequence	2	0.50000000	1.51394915
+resources	sequence analysis	2	0.50000000	3.30570861
+resources	software	2	0.50000000	2.61256143
+resources	structures	2	0.50000000	2.61256143
+resources	taxonomy	2	0.50000000	2.20709633
+resources	training	2	0.50000000	2.61256143
+resources	training tutorials	2	0.50000000	3.30570861
+resources	tutorials	2	0.50000000	2.61256143
+resources	variation	2	0.50000000	2.05294565
+retrieve	spurs	2	0.50000000	3.52439782
+retrieve	spurs discovery	2	0.50000000	3.62975833
+rich	users	2	0.50000000	2.47903004
+rich	vital	2	0.50000000	2.94903367
+rich	vital node	2	0.50000000	2.76671211
+rich resource	users	2	0.50000000	2.54356856
+rich resource	vital	2	0.50000000	3.01357219
+rich resource	vital node	2	0.50000000	2.83125063
+rich resource network	users	2	0.50000000	2.61256143
+rich resource network	vital	2	0.50000000	3.08256506
+rich resource network	vital node	2	0.50000000	2.90024351
+search	search service	2	0.50000000	3.30570861
+search	service	2	0.50000000	2.90024351
+search	structure	2	0.50000000	2.61256143
+search	termsearch	2	0.50000000	3.99885580
+search	termsearch database	2	0.50000000	4.69200298
+search	tool	2	0.50000000	1.74756400
+search	tool vast	2	0.50000000	2.90024351
+search	vast	2	0.50000000	2.49477840
+search	vector	2	0.50000000	2.49477840
+search	vector alignment	2	0.50000000	2.90024351
+search tool	vast	2	0.50000000	3.34207626
+search tool	vector	2	0.50000000	3.34207626
+search tool	vector alignment	2	0.50000000	3.74754137
+search tool vast	vector	2	0.50000000	4.72837062
+search tool vast	vector alignment	2	0.50000000	5.13383573
+sem	spores	2	0.50000000	2.83125063
+sem	spores wellcome	2	0.50000000	2.97435148
+sem	spores wellcome images	2	0.50000000	3.05439419
+sem	wellcome	2	0.50000000	2.90024351
+sem	wellcome images	2	0.50000000	2.97435148
+sem penicillium	spores	2	0.50000000	3.01357219
+sem penicillium	spores wellcome	2	0.50000000	3.15667304
+sem penicillium	spores wellcome images	2	0.50000000	3.23671574
+sem penicillium	wellcome	2	0.50000000	3.08256506
+sem penicillium	wellcome images	2	0.50000000	3.15667304
+sem penicillium mold	spores	2	0.50000000	3.11893271
+sem penicillium mold	spores wellcome	2	0.50000000	3.26203355
+sem penicillium mold	spores wellcome images	2	0.50000000	3.34207626
+sem penicillium mold	wellcome	2	0.50000000	3.18792558
+sem penicillium mold	wellcome images	2	0.50000000	3.26203355
+sequence	sra	2	0.50000000	3.74754137
+sequence read	sra	2	0.50000000	5.13383573
+sequence read archive	sra	2	0.50000000	6.23244802
+sitenlm	substancepubmed	2	0.50000000	1.40413428
+sitenlm	substancepubmed healthsnpsrataxonomytoolkittoolkitallunigeneunists	2	0.50000000	1.44495627
+sitenlm	web	2	0.50000000	1.22181272
+sitenlm catalogomiaomimpmcpopsetprobeprotein	substancepubmed	2	0.50000000	1.50949479
+sitenlm catalogomiaomimpmcpopsetprobeprotein	substancepubmed healthsnpsrataxonomytoolkittoolkitallunigeneunists	2	0.50000000	1.55031679
+sitenlm catalogomiaomimpmcpopsetprobeprotein	web	2	0.50000000	1.32717324
+sitenlm catalogomiaomimpmcpopsetprobeprotein clusterspubchem	substancepubmed	2	0.50000000	1.62727783
+sitenlm catalogomiaomimpmcpopsetprobeprotein clusterspubchem	substancepubmed healthsnpsrataxonomytoolkittoolkitallunigeneunists	2	0.50000000	1.66809983
+sitenlm catalogomiaomimpmcpopsetprobeprotein clusterspubchem	web	2	0.50000000	1.44495627
+snp	submission	2	0.50000000	6.23244802
+snp	submission tool	2	0.50000000	6.92559520
+snp	tool	2	0.50000000	3.98115622
+snp submission	tool	2	0.50000000	5.07976851
+spores	wellcome	2	0.50000000	2.67709996
+spores	wellcome images	2	0.50000000	2.75120793
+structural	variation	2	0.50000000	4.46885942
+structural	variation dbvar	2	0.50000000	5.02847521
+submission	tool	2	0.50000000	4.38662133
+substancepubmed	web	2	0.50000000	1.40413428
+substancepubmed	web sitenlm	2	0.50000000	1.50949479
+substancepubmed	web sitenlm catalogomiaomimpmcpopsetprobeprotein	2	0.50000000	1.62727783
+substancepubmed healthsnpsrataxonomytoolkittoolkitallunigeneunists	web	2	0.50000000	1.44495627
+substancepubmed healthsnpsrataxonomytoolkittoolkitallunigeneunists	web sitenlm	2	0.50000000	1.55031679
+substancepubmed healthsnpsrataxonomytoolkittoolkitallunigeneunists	web sitenlm catalogomiaomimpmcpopsetprobeprotein	2	0.50000000	1.66809983
+taxonomy	tree	2	0.50000000	5.13383573
+taxonomy common	tree	2	0.50000000	6.92559520
+tool	vast	2	0.50000000	2.88254393
+tool	vector	2	0.50000000	2.88254393
+tool	vector alignment	2	0.50000000	3.28800904
+tool	vector alignment search	2	0.50000000	3.98115622
+tool vast	vector	2	0.50000000	4.03522344
+tool vast	vector alignment	2	0.50000000	4.44068855
+tool vast	vector alignment search	2	0.50000000	5.13383573
+training	tutorials	2	0.50000000	5.25161876
+training	tutorials resources	2	0.50000000	5.53930084
+vast	vector	2	0.50000000	3.62975833
+vast	vector alignment	2	0.50000000	4.03522344
+vast	vector alignment search	2	0.50000000	4.72837062

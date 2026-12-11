@@ -1,0 +1,1532 @@
+{"term":"abstraction","context":{}}
+{"term":"accelerating","context":{"speculative":0.83124219,"training":0.44959532,"via":0.32695639}}
+{"term":"accident","context":{"multi":1}}
+{"term":"accuracy","context":{}}
+{"term":"achieving","context":{}}
+{"term":"acquisition","context":{"learning":1}}
+{"term":"across","context":{"agents":0.15139473,"benchmark":0.21585258,"benchmarking":0.25976482,"different":0.48712738,"diverse":0.48712738,"evaluating":0.2397653,"language":0.06673919,"llm":0.11927622,"models":0.05734655,"open":0.23617338,"scale":0.25922318,"tasks":0.25898469,"translation":0.34484606}}
+{"term":"across different","context":{}}
+{"term":"across diverse","context":{}}
+{"term":"action","context":{"autonomous":0.2028681,"autonomous driving":0.28632924,"based":0.05837049,"detection":0.07470261,"domain":0.24870638,"driving":0.23833126,"evaluating":0.15441444,"language":0.08777165,"models":0.08124903,"preserving":0.32863125,"recognition":0.19072911,"representation":0.26220786,"skeleton":0.30890736,"skeleton based":0.34072945,"spatial":0.24299356,"via":0.0622145,"vision":0.16166151,"vision language":0.21597585,"vla":0.32810658,"world":0.20752575}}
+{"term":"action models","context":{"language":0.3506741,"via":0.193242,"vision":0.49615961,"vision language":0.60310185,"world":0.4793527}}
+{"term":"action recognition","context":{"based":0.31964655,"skeleton":0.648781,"skeleton based":0.6905862}}
+{"term":"activation","context":{"via":1}}
+{"term":"activations","context":{"bit":0.31188418,"post":0.31840541,"post training":0.37444769,"post training quantization":0.4280537,"quantization":0.33133617,"training":0.1828711,"training quantization":0.4280537,"weights":0.38916544}}
+{"term":"active","context":{"learning":1}}
+{"term":"active learning","context":{}}
+{"term":"adaptation","context":{"aware":0.15125106,"bayesian":0.50806576,"benchmark":0.20400662,"context":0.18430074,"domain":0.28444439,"foundation models":0.35925434,"learning":0.14672169,"models":0.02746454,"multi":0.06753897,"online":0.3893293,"test":0.28270049,"test time":0.36314177,"time":0.18828413,"via":0.0881575}}
+{"term":"adapter","context":{"efficient":0.40433123,"parameter":0.52911705,"parameter efficient":0.61255163,"tuning":0.42583084}}
+{"term":"adapters","context":{}}
+{"term":"adapting","context":{}}
+{"term":"adaptive","context":{"agent":0.09908599,"attention":0.20229326,"compression":0.27053753,"diffusion":0.1113595,"fine":0.15512989,"fine tuning":0.22290031,"guided":0.16069519,"hierarchical":0.27171162,"high":0.26002807,"language":0.06554493,"language models":0.16262737,"large":0.08730162,"large language":0.19765639,"learning":0.05774316,"low":0.18815114,"masked":0.19822489,"models":0.01267133,"multi":0.03789862,"multi agent":0.182595,"neural":0.14614692,"optimization":0.18532084,"reasoning":0.01513247,"resolution":0.36724046,"selection":0.35711167,"time":0.05639394,"token":0.2591942,"training":0.06591258,"tuning":0.14258963,"visual":0.13743972}}
+{"term":"adaptive multi","context":{}}
+{"term":"advancing","context":{}}
+{"term":"advantage","context":{}}
+{"term":"adversarial","context":{"based":0.41305706,"recognition":0.61560795,"training":0.52736108,"via":0.41509157}}
+{"term":"adversarial training","context":{}}
+{"term":"affinity","context":{"binding":0.38546921,"ligand":0.374984,"ligand binding":0.41188984,"prediction":0.28352628,"protein":0.35746222,"protein ligand":0.38546921,"protein ligand binding":0.42941163}}
+{"term":"affinity prediction","context":{"binding":0.40217385,"ligand":0.39156731,"ligand binding":0.42890019,"protein":0.37384278,"protein ligand":0.40217385,"protein ligand binding":0.44662472}}
+{"term":"against","context":{}}
+{"term":"agent","context":{"adaptive":0.07457619,"automated":0.147662,"aware":0.02876284,"based":0.0098803,"coding":0.14369032,"concrete":0.25868804,"controlled":0.15849791,"debate":0.16720494,"evaluating":0.06646739,"evaluation":0.10068232,"evolution":0.10964529,"evolving":0.18159104,"feedback":0.14953866,"framework":0.0882499,"generation":0.03574369,"grounded":0.13105018,"guided":0.05202388,"harness":0.20813465,"harnesses":0.25868804,"hierarchical":0.164078,"human":0.10259616,"interactive":0.19700729,"latent":0.07574979,"llm":0.0777239,"llm guided":0.25868804,"long":0.05869715,"long term":0.12965296,"memory":0.10488834,"modeling":0.10443121,"multi":0.06943297,"multi turn":0.11966352,"multimodal":0.04926053,"native":0.25868804,"orchestration":0.25868804,"quality":0.14922918,"reasoning":0.0634415,"reinforcement":0.09282827,"reinforcement learning":0.13137238,"safe":0.09004448,"scientific":0.1309178,"self":0.0807256,"self evolving":0.25868804,"simulation":0.199957,"skill":0.19493869,"term":0.11474058,"test":0.09541434,"turn":0.07956589}}
+{"term":"agent based","context":{}}
+{"term":"agent debate","context":{"multi":1}}
+{"term":"agent framework","context":{"multi":1}}
+{"term":"agent harness","context":{}}
+{"term":"agent harnesses","context":{}}
+{"term":"agent memory","context":{"llm":0.31494236,"long":0.41856073,"long term":0.61671482,"term":0.58760621}}
+{"term":"agent native","context":{}}
+{"term":"agent orchestration","context":{}}
+{"term":"agent reasoning","context":{"multi":1}}
+{"term":"agent reinforcement","context":{"learning":0.48217397,"multi":0.4060721,"safe":0.77628198}}
+{"term":"agent reinforcement learning","context":{"multi":0.49550795,"safe":0.8686034}}
+{"term":"agentic","context":{"efficient":0.24630047,"framework":0.26503429,"gap":0.56564381,"grounded":0.39951466,"learning":0.1330695,"memory":0.25052298,"multi":0.13785083,"optimization":0.2807239,"reinforcement":0.28876878,"reinforcement learning":0.35075662,"via":0.06951533}}
+{"term":"agentic reinforcement","context":{"learning":1}}
+{"term":"agentic reinforcement learning","context":{}}
+{"term":"agents","context":{"across":0.1060825,"analysis":0.0802646,"augmented":0.11599826,"aware":0.0663754,"bench":0.13077388,"benchmark":0.09653546,"benchmarking":0.12662473,"beyond":0.12751668,"challenges":0.23576751,"coding":0.17518192,"data":0.03563602,"deep":0.09896019,"dialogue":0.11795465,"efficient":0.03131079,"environments":0.19734992,"evaluating":0.07971355,"evaluation":0.10985179,"evolution":0.15637672,"evolving":0.14751965,"horizon":0.18182767,"human":0.05799032,"knowledge":0.06602251,"language model":0.0983415,"layer":0.23576751,"llm":0.05703387,"long":0.04865892,"long horizon":0.23576751,"memory":0.07526361,"multi turn":0.14405759,"open":0.07264126,"over":0.18623761,"process":0.14885966,"production":0.17050917,"real":0.10063843,"real world":0.19608956,"research":0.19608956,"runtime":0.19608956,"science":0.14560444,"scientific":0.13732848,"search":0.14131173,"search tasks":0.17287945,"self":0.03760284,"social":0.1316733,"social science":0.17287945,"tasks":0.12441268,"tool":0.18513866,"turn":0.10761861,"use":0.17795898,"verifiable":0.20446315,"world":0.07877346}}
+{"term":"agents beyond","context":{}}
+{"term":"agents via","context":{}}
+{"term":"agi","context":{}}
+{"term":"agnostic","context":{}}
+{"term":"aligned","context":{"distillation":0.57696888,"generation":0.37984412,"teacher":0.72306663}}
+{"term":"aligning","context":{}}
+{"term":"alignment","context":{"attributed":0.25230855,"attributed graphs":0.29331222,"conditioned":0.34266898,"context":0.11500524,"cross":0.1452654,"framework":0.12227807,"generation":0.10162754,"graphs":0.2423117,"guided":0.17546381,"human":0.14696914,"image":0.10490924,"inference":0.18300746,"inference time":0.39652474,"large":0.08120821,"llms":0.0854901,"models":0.03544614,"multimodal":0.10806492,"reasoning":0.06709865,"representation":0.2742963,"semantic":0.20497985,"text":0.2107851,"text generation":0.39652474,"time":0.08068726,"via":0.06064749}}
+{"term":"all","context":{"need":1}}
+{"term":"allocation","context":{}}
+{"term":"analysis","context":{"agents":0.10989181,"automated":0.27198383,"based":0.10246103,"benchmarking":0.19458922,"beyond":0.29346402,"complexity":0.377651,"deep":0.24022832,"deep learning":0.38983851,"evaluation":0.22780379,"foundation":0.2152289,"foundation models":0.32141073,"framework":0.1159105,"inspired":0.43197483,"learning":0.06000793,"llm":0.10272792,"models":0.10559227,"via":0.01720862}}
+{"term":"analytical","context":{}}
+{"term":"analyzing","context":{}}
+{"term":"anchor","context":{"guided":1}}
+{"term":"anchoring","context":{}}
+{"term":"animation","context":{}}
+{"term":"annotation","context":{}}
+{"term":"anomaly","context":{"detection":1}}
+{"term":"anomaly detection","context":{}}
+{"term":"another","context":{}}
+{"term":"answer","context":{}}
+{"term":"answers","context":{"grading":1}}
+{"term":"appearance","context":{}}
+{"term":"applications","context":{}}
+{"term":"approach","context":{}}
+{"term":"arabic","context":{}}
+{"term":"architectural","context":{}}
+{"term":"architecture","context":{}}
+{"term":"architectures","context":{}}
+{"term":"arena","context":{}}
+{"term":"art","context":{"state":1}}
+{"term":"artificial","context":{}}
+{"term":"asr","context":{}}
+{"term":"assessment","context":{"image":0.32135072,"image quality":0.71844269,"llm":0.29753548,"quality":0.54041323}}
+{"term":"assistants","context":{}}
+{"term":"assisted","context":{}}
+{"term":"asymmetric","context":{}}
+{"term":"atlas","context":{}}
+{"term":"attack","context":{}}
+{"term":"attacking","context":{}}
+{"term":"attacks","context":{}}
+{"term":"attention","context":{"adaptive":0.23306937,"causal":0.33062661,"diffusion":0.27599958,"diffusion language":0.42637594,"diffusion language models":0.47842238,"guided":0.27441962,"language":0.10041803,"language models":0.21227021,"llms":0.18899597,"models":0.06174843,"sparse":0.35243546,"tuning":0.23518691}}
+{"term":"attention guided","context":{}}
+{"term":"attribute","context":{"multi":1}}
+{"term":"attributed","context":{"alignment":0.38471815,"graph":0.36692323,"graphs":0.6119503,"llms":0.29321745,"multimodal":0.32397476,"text":0.38979481}}
+{"term":"attributed graphs","context":{"alignment":0.54214131,"llms":0.43122484,"multimodal":0.46850862,"text":0.5482952}}
+{"term":"attribution","context":{}}
+{"term":"audio","context":{"based":0.37798926,"learning":0.29312762,"llms":0.42216325,"text":0.5491498,"visual":0.53982683}}
+{"term":"audio visual","context":{}}
+{"term":"audit","context":{}}
+{"term":"auditing","context":{"models":0.2565829,"privacy":0.90146078,"via":0.3486168}}
+{"term":"augmentation","context":{"data":0.35948843,"informed":0.58475773,"translation":0.58299016,"via":0.20244202,"video":0.38466371}}
+{"term":"augmented","context":{"agents":0.27252566,"efficient":0.4046245,"generation":0.31385918,"long":0.32439451,"memory":0.34631835,"retrieval":0.63218161,"via":0.19667084}}
+{"term":"augmented generation","context":{"retrieval":1}}
+{"term":"auto","context":{"regressive":1}}
+{"term":"auto regressive","context":{}}
+{"term":"autoencoder","context":{}}
+{"term":"autoencoders","context":{"sparse":1}}
+{"term":"automated","context":{"agent":0.19878753,"analysis":0.29428945,"design":0.46153023,"multi":0.13155558,"multi agent":0.32454073,"towards":0.48744658,"traditional":0.54829677}}
+{"term":"automatic","context":{"based":0.30940758,"recognition":0.45033017,"speech":0.47465708,"speech recognition":0.69005098}}
+{"term":"automatic speech","context":{"based":0.59086501,"recognition":0.80677044}}
+{"term":"automatic speech recognition","context":{"based":1}}
+{"term":"autonomous","context":{"action":0.2337646,"detection":0.17700176,"driving":0.44437051,"framework":0.17406101,"fusion":0.3640101,"language":0.06651416,"models":0.03024665,"multi":0.0489432,"toward":0.4984477,"tree":0.47294131,"via":0.07071375,"vision":0.15165734,"vision language":0.21424366}}
+{"term":"autonomous driving","context":{"action":0.54610097,"detection":0.39145626,"language":0.26927327,"models":0.20924442,"vision":0.41019959,"vision language":0.51379052}}
+{"term":"autoregressive","context":{"diffusion":0.65885237,"generation":0.49938528,"video":0.56260812}}
+{"term":"auxiliary","context":{}}
+{"term":"aware","context":{"adaptation":0.09935115,"agent":0.02568967,"agents":0.06523588,"context":0.13808085,"context learning":0.20062376,"contrastive":0.21334629,"detection":0.03975719,"document":0.22435521,"dynamic":0.1932997,"foundation":0.08678948,"foundation models":0.16301288,"geometry":0.15445485,"hypergraph":0.26335197,"learning":0.04054294,"llm":0.04154664,"llm agent":0.21573484,"llm agents":0.19963641,"long":0.07307718,"long document":0.26335197,"memory":0.06753586,"model":0.02708066,"multimodal":0.04278561,"physics":0.13505027,"pose":0.19287098,"refinement":0.2253084,"self":0.07036891,"shared":0.163843,"stance":0.20154357,"stance detection":0.26335197,"task":0.15145886,"temporal":0.14435096,"token":0.1757232,"topology":0.26335197,"transfer":0.13211649,"transformer":0.19662611,"uncertainty":0.20488068,"via":0.02695136,"video":0.03738039}}
+{"term":"aware token","context":{}}
+{"term":"aware transformer","context":{}}
+{"term":"backbone","context":{}}
+{"term":"bandit","context":{}}
+{"term":"barrier","context":{"multi":0.47189077,"multi agent":0.88165702}}
+{"term":"based","context":{"action":0.03836701,"action recognition":0.15993111,"adversarial":0.12968341,"agent":0.00809158,"analysis":0.06744248,"audio":0.13704041,"automatic":0.14509047,"automatic speech":0.18084781,"automatic speech recognition":0.21660516,"building":0.12989787,"camera":0.18084781,"clouds":0.15993111,"context":0.04251896,"data":0.01331003,"distillation":0.06939343,"efficient":0.04449516,"emotion":0.21660516,"encoding":0.21660516,"energy":0.18023374,"estimation":0.0963689,"evaluating":0.04564793,"evolution":0.09454486,"framework":0.05104036,"fully":0.18198363,"generation":0.02333829,"generative":0.12534244,"graph":0.06516389,"human":0.08194684,"image":0.07067051,"language model":0.0927583,"language models":0.01098497,"large":0.01644802,"large language":0.08446896,"large language model":0.17294353,"learning":0.01251099,"lightweight":0.15236321,"llm":0.01529612,"loop":0.1555576,"memristor":0.18084781,"methods":0.21660516,"model":0.02025504,"modeling":0.07589062,"path":0.21660516,"point":0.11382178,"point clouds":0.21660516,"prediction":0.06697286,"profiling":0.21660516,"reasoning":0.00781696,"recognition":0.09040828,"reconstruction":0.15880961,"reinforcement":0.05682027,"reinforcement learning":0.06746971,"representation":0.11080869,"semantic":0.10232534,"simulated":0.21660516,"skeleton":0.13901441,"speech":0.0583768,"speech recognition":0.15938145,"systems":0.09465593,"text":0.06440718,"time":0.02548914,"translation":0.12675953,"tuning":0.02554244,"using":0.07883615}}
+{"term":"based methods","context":{}}
+{"term":"based representation","context":{}}
+{"term":"bayes","context":{"via":1}}
+{"term":"bayesian","context":{"adaptation":1}}
+{"term":"before","context":{}}
+{"term":"behavior","context":{"models":1}}
+{"term":"behavioral","context":{"language":0.75758729,"models":0.65273386}}
+{"term":"behaviors","context":{"vision":0.42010956,"vision language":0.50478545,"vision language models":0.75412174}}
+{"term":"behind","context":{}}
+{"term":"bench","context":{"agents":0.25957842,"benchmark":0.45357449,"benchmarking":0.44817322,"multi":0.16813798,"swe":0.70552081}}
+{"term":"bench benchmarking","context":{}}
+{"term":"benchmark","context":{"across":0.17196546,"adaptation":0.15502094,"agents":0.10975843,"bench":0.25980771,"bias":0.23395675,"coding":0.1996061,"context":0.09076613,"dataset":0.15687813,"domain":0.16763583,"evaluating":0.16013218,"evaluation":0.17164478,"large":0.05146511,"large scale":0.20340318,"llm":0.06525707,"llms":0.12822321,"mobile":0.24065721,"multi":0.00632654,"multi domain":0.29400057,"new":0.33756166,"rag":0.24744172,"reasoning":0.0397593,"scale":0.16275602,"swe":0.29244882,"swe bench":0.33756166,"tasks":0.17569159,"visual":0.11625426}}
+{"term":"benchmarking","context":{"across":0.29325988,"agents":0.20401301,"analysis":0.22899018,"bench":0.36377902,"cross":0.24465777,"human":0.18939306,"image":0.13667225,"knowledge":0.23779495,"language":0.02760886,"language models":0.13459203,"llm":0.11474983,"llms":0.14163068,"multi":0.03485844,"real":0.2844886,"real world":0.43827589,"reasoning":0.07497349,"search":0.24383668,"search agents":0.35388803}}
+{"term":"benchmarking llm","context":{}}
+{"term":"benchmarking multi","context":{}}
+{"term":"better","context":{"models":0.61730065,"reasoning":0.78672734}}
+{"term":"beyond","context":{"agents":0.22274213,"analysis":0.37441131,"guided":0.27851703,"language":0.16994456,"language models":0.28593215,"probing":0.45235582,"single":0.64603889}}
+{"term":"bias","context":{"benchmark":0.43868879,"correction":0.63260394,"evaluating":0.47135548,"llms":0.36375778,"via":0.22993192}}
+{"term":"bias correction","context":{"via":1}}
+{"term":"billion","context":{"scale":1}}
+{"term":"billion scale","context":{}}
+{"term":"binding","context":{"affinity":0.39805156,"affinity prediction":0.41055096,"curvature":0.37767359,"ligand":0.3872241,"prediction":0.29278104,"protein":0.36913037,"protein ligand":0.39805156}}
+{"term":"binding affinity","context":{"curvature":0.45961445,"ligand":0.470454,"prediction":0.36326378,"protein":0.44991813,"protein ligand":0.48274288}}
+{"term":"binding affinity prediction","context":{"curvature":0.49360374,"ligand":0.50474701,"protein":0.48363574,"protein ligand":0.51738021}}
+{"term":"bioacoustic","context":{"decoding":1}}
+{"term":"biomedical","context":{}}
+{"term":"bit","context":{"activations":0.26535641,"llms":0.12623917,"llms via":0.35514839,"post":0.23559527,"post training":0.283277,"post training quantization":0.32888592,"quantization":0.27566527,"training":0.12028035,"training quantization":0.32888592,"vector":0.30587006,"vector quantization":0.40004437,"via":0.06235843,"weights":0.29579912}}
+{"term":"black","context":{"box":0.95501664,"models":0.2965522}}
+{"term":"black box","context":{"models":1}}
+{"term":"block","context":{}}
+{"term":"body","context":{}}
+{"term":"bounded","context":{}}
+{"term":"bounds","context":{"estimation":1}}
+{"term":"box","context":{"black":0.95501664,"models":0.2965522}}
+{"term":"brain","context":{"language":0.20418007,"models":0.16344084,"mri":0.69695038,"tumor":0.66772581}}
+{"term":"breaking","context":{"via":1}}
+{"term":"bridge","context":{}}
+{"term":"bridging","context":{"gap":0.55382573,"modality":0.63858448,"thinking":0.53430976}}
+{"term":"budget","context":{}}
+{"term":"building","context":{"based":0.24094832,"change":0.56584041,"change detection":0.61938944,"detection":0.2950409,"foundation":0.38868513}}
+{"term":"building change","context":{"detection":1}}
+{"term":"building change detection","context":{}}
+{"term":"built","context":{}}
+{"term":"caching","context":{}}
+{"term":"calibrated","context":{"llm":1}}
+{"term":"calibration","context":{}}
+{"term":"calling","context":{"tool":0.8955211,"via":0.44501907}}
+{"term":"camera","context":{"based":0.80092846,"multi":0.59876006}}
+{"term":"cameras","context":{"monitoring":0.82688546,"using":0.56237037}}
+{"term":"capability","context":{}}
+{"term":"captioning","context":{}}
+{"term":"care","context":{}}
+{"term":"carlo","context":{"monte":0.79380481,"search":0.60817261}}
+{"term":"case","context":{"study":1}}
+{"term":"case study","context":{}}
+{"term":"catastrophic","context":{}}
+{"term":"causal","context":{"attention":0.28106599,"discovery":0.40590324,"editing":0.28196438,"expert":0.33543219,"experts":0.35360709,"grokking":0.49530364,"image":0.17042287,"llm":0.12426367,"memory":0.17615289,"model":0.12050336,"models":0.06406382,"multi":0.07103939,"reasoning":0.09053892,"temporal":0.29407099}}
+{"term":"causal discovery","context":{}}
+{"term":"ceiling","context":{}}
+{"term":"centric","context":{"object":0.82280184,"video":0.56832837}}
+{"term":"certified","context":{}}
+{"term":"chain","context":{"models":0.25420266,"reasoning":0.35473131,"thought":0.89974813}}
+{"term":"challenge","context":{}}
+{"term":"challenges","context":{"agents":1}}
+{"term":"change","context":{"building":0.68498526,"detection":0.41233921,"network":0.60064263}}
+{"term":"change detection","context":{"building":0.74791948,"network":0.66378947}}
+{"term":"characterizing","context":{}}
+{"term":"chatbot","context":{}}
+{"term":"chemistry","context":{}}
+{"term":"chinese","context":{"generation":1}}
+{"term":"choice","context":{}}
+{"term":"claim","context":{"verification":1}}
+{"term":"claim verification","context":{}}
+{"term":"classical","context":{"hybrid":0.66629173,"quantum":0.74569118}}
+{"term":"classical quantum","context":{"hybrid":1}}
+{"term":"classification","context":{"detection":0.36244065,"robust":0.61159144,"supervised":0.59611008,"time":0.37315609}}
+{"term":"classifier","context":{}}
+{"term":"classifiers","context":{}}
+{"term":"clinical","context":{"survival":1}}
+{"term":"clip","context":{}}
+{"term":"closing","context":{"loop":1}}
+{"term":"cloud","context":{"point":1}}
+{"term":"clouds","context":{"based":0.45356036,"point":0.89122556}}
+{"term":"clustering","context":{}}
+{"term":"code","context":{"generation":0.42151932,"synthesis":0.90681942}}
+{"term":"code synthesis","context":{}}
+{"term":"coding","context":{"agent":0.22384951,"agents":0.30031042,"benchmark":0.30095665,"science":0.49786088,"social":0.47397903,"social science":0.54461781}}
+{"term":"coding agents","context":{"science":0.56937003,"social":0.54651507,"social science":0.61411647}}
+{"term":"cognition","context":{}}
+{"term":"cognitive","context":{}}
+{"term":"coherent","context":{}}
+{"term":"collaborative","context":{"human":1}}
+{"term":"collapse","context":{"via":1}}
+{"term":"collection","context":{}}
+{"term":"color","context":{}}
+{"term":"commerce","context":{}}
+{"term":"common","context":{}}
+{"term":"communication","context":{}}
+{"term":"community","context":{}}
+{"term":"comparison","context":{}}
+{"term":"completion","context":{"graph":0.42250861,"knowledge":0.44854451,"knowledge graph":0.78758765}}
+{"term":"complex","context":{}}
+{"term":"complexity","context":{"analysis":0.84354451,"learning":0.53705927}}
+{"term":"composable","context":{}}
+{"term":"composed","context":{"image":0.38545499,"image retrieval":0.78399572,"retrieval":0.48659548}}
+{"term":"composed image","context":{"retrieval":1}}
+{"term":"composed image retrieval","context":{}}
+{"term":"composition","context":{"understanding":1}}
+{"term":"compositional","context":{"concept":0.83147826,"llms":0.43344624,"reasoning":0.3475173}}
+{"term":"compositional reasoning","context":{"llms":1}}
+{"term":"comprehensive","context":{}}
+{"term":"compression","context":{"adaptive":0.49644334,"context":0.43852952,"efficient":0.39977714,"language":0.21889797,"language models":0.39704674,"large":0.34618221,"models":0.21188097,"multi":0.1763973}}
+{"term":"computation","context":{}}
+{"term":"computational","context":{}}
+{"term":"compute","context":{}}
+{"term":"computer","context":{}}
+{"term":"computing","context":{"hyperdimensional":1}}
+{"term":"concept","context":{"compositional":0.61723198,"enhancing":0.64198977,"modeling":0.40998998,"via":0.19693154}}
+{"term":"concrete","context":{"agent":1}}
+{"term":"condition","context":{}}
+{"term":"conditional","context":{"multi":1}}
+{"term":"conditioned","context":{"alignment":0.76788687,"llms":0.64058548}}
+{"term":"conditioning","context":{"context":1}}
+{"term":"conditions","context":{"under":1}}
+{"term":"confidence","context":{}}
+{"term":"conflict","context":{"llms":1}}
+{"term":"conformal","context":{"estimation":1}}
+{"term":"consistency","context":{"modeling":0.75921903,"reasoning":0.4617073,"via":0.45870779}}
+{"term":"consistent","context":{"view":1}}
+{"term":"consolidation","context":{}}
+{"term":"constrained","context":{"efficient":0.73352909,"llms":0.67965805}}
+{"term":"constraint","context":{"safe":1}}
+{"term":"constraints","context":{}}
+{"term":"consumer","context":{"gpus":0.74088912,"ideogram":0.67162736}}
+{"term":"consumer gpus","context":{"ideogram":1}}
+{"term":"content","context":{}}
+{"term":"context","context":{"adaptation":0.15828798,"alignment":0.11497885,"aware":0.18054266,"based":0.06063067,"benchmark":0.10258847,"compression":0.21004768,"conditioning":0.36933432,"detection":0.07309915,"dynamic":0.27773998,"end":0.3183455,"feature":0.24327237,"feature fusion":0.3183455,"fusion":0.2211154,"gated":0.32001953,"guided":0.11815613,"inference":0.17690879,"language":0.01908008,"language models":0.07612655,"learning":0.09718961,"llms":0.10519908,"long":0.15284141,"memory":0.11556064,"model":0.03550197,"multi":0.01748186,"multi turn":0.20697969,"multimodal":0.08094068,"structured":0.19820137,"turn":0.16015316,"visual":0.11920149}}
+{"term":"context aware","context":{"detection":0.66223015,"multimodal":0.7493005}}
+{"term":"context conditioning","context":{}}
+{"term":"context learning","context":{"aware":0.45418819,"structured":0.69463379,"visual":0.55785033}}
+{"term":"contexts","context":{}}
+{"term":"contextualized","context":{}}
+{"term":"continual","context":{"learning":1}}
+{"term":"continual learning","context":{}}
+{"term":"continuous","context":{"time":1}}
+{"term":"continuous time","context":{}}
+{"term":"contract","context":{"multi":1}}
+{"term":"contrastive","context":{"aware":0.61884725,"learning":0.41155,"self":0.66907001}}
+{"term":"control","context":{"diffusion":1}}
+{"term":"controllable","context":{}}
+{"term":"controlled","context":{"agent":0.28634859,"study":0.46667482,"test":0.47924618,"test time":0.58612658,"time":0.35636755}}
+{"term":"controller","context":{}}
+{"term":"conversational","context":{}}
+{"term":"conversations","context":{"speech":1}}
+{"term":"convex","context":{"learning":0.32586974,"online":0.77304518,"optimization":0.54425184}}
+{"term":"coordinate","context":{}}
+{"term":"corpus","context":{"via":1}}
+{"term":"correction","context":{"bias":0.69689206,"framework":0.36822482,"language":0.20834749,"learning":0.24393021,"models":0.15443282,"via":0.26237823,"vision language":0.42795967}}
+{"term":"correlation","context":{}}
+{"term":"cost","context":{}}
+{"term":"cot","context":{"long":1}}
+{"term":"coupled","context":{}}
+{"term":"coverage","context":{}}
+{"term":"creative","context":{}}
+{"term":"creativity","context":{}}
+{"term":"crisis","context":{}}
+{"term":"criterion","context":{}}
+{"term":"critical","context":{}}
+{"term":"cross","context":{"alignment":0.14090248,"benchmarking":0.1893222,"detection":0.09260951,"domain":0.22719296,"format":0.38523606,"framework":0.11922616,"interpretable":0.38523606,"knowledge":0.14531518,"language":0.04542345,"language models":0.10076927,"lingual":0.3357673,"llms":0.10452684,"modal":0.28150919,"modeling":0.16287275,"models":0.01680255,"multi":0.04226614,"perception":0.28184079,"spatial":0.21795393,"structural":0.28905191,"tuning":0.11773082,"understanding":0.23421773,"via":0.00997784,"view":0.17009185}}
+{"term":"cross domain","context":{}}
+{"term":"cross format","context":{}}
+{"term":"cross lingual","context":{"language":1}}
+{"term":"cross modal","context":{"knowledge":0.68928194,"modeling":0.72449321}}
+{"term":"cross view","context":{}}
+{"term":"cultural","context":{"image":1}}
+{"term":"curation","context":{"data":1}}
+{"term":"curvature","context":{"binding":0.3161966,"binding affinity":0.33903856,"binding affinity prediction":0.35418703,"ligand":0.30713161,"ligand binding":0.33903856,"ligand binding affinity":0.37371679,"protein":0.29198315,"protein ligand":0.3161966,"protein ligand binding":0.35418703}}
+{"term":"customized","context":{}}
+{"term":"dark","context":{}}
+{"term":"data","context":{"agents":0.03802477,"augmentation":0.20047489,"based":0.01575942,"curation":0.30261232,"driven":0.20093662,"efficient":0.09174393,"efficient fine":0.22021875,"efficient fine tuning":0.2484635,"fine":0.10494556,"fine tuning":0.15440544,"framework":0.054198,"generation":0.05968142,"graph":0.08846432,"into":0.23458858,"learning":0.03572666,"llms":0.04634164,"low":0.11293759,"model":0.02333318,"networks":0.13151339,"over":0.26924067,"parameter":0.13281399,"parameter efficient":0.1768334,"parameter efficient fine":0.2484635,"post":0.1495293,"post training":0.19449393,"prediction":0.12239564,"recovery":0.26126409,"robust":0.15642014,"selection":0.26492664,"sparse":0.13000113,"speech":0.11719778,"structured":0.18328155,"synthetic":0.25867554,"training":0.08409676,"tuning":0.09579349,"via":0.02615701}}
+{"term":"data curation","context":{}}
+{"term":"data generation","context":{}}
+{"term":"data selection","context":{}}
+{"term":"dataset","context":{"benchmark":0.21863656,"detection":0.21460972,"fine":0.2355421,"large":0.19654312,"large scale":0.36805655,"model":0.14743193,"multi":0.05625821,"multimodal":0.18790424,"open":0.24353723,"open source":0.45537887,"robust":0.33102197,"scale":0.30651149,"source":0.38229768}}
+{"term":"datasets","context":{}}
+{"term":"debate","context":{"agent":0.44470739,"llm":0.31671022,"multi":0.31188216,"multi agent":0.69314875,"reasoning":0.3524263}}
+{"term":"deception","context":{}}
+{"term":"decision","context":{}}
+{"term":"decisions","context":{}}
+{"term":"decoder","context":{"graph":1}}
+{"term":"decoding","context":{"bioacoustic":0.71571976,"llms":0.33293301,"speculative":0.57859088,"via":0.20526429}}
+{"term":"decomposition","context":{}}
+{"term":"decompression","context":{}}
+{"term":"decoupled","context":{"knowledge":1}}
+{"term":"deduplication","context":{"efficient":0.8255214,"via":0.56437082}}
+{"term":"deep","context":{"agents":0.19222492,"analysis":0.34082552,"latent":0.31200465,"learning":0.29695284,"level":0.39047144,"multi":0.13166912,"networks":0.36241353,"process":0.47773684,"study":0.36328902}}
+{"term":"deep learning","context":{"analysis":0.69289584,"study":0.7210377}}
+{"term":"deeper","context":{}}
+{"term":"defect","context":{"detection":1}}
+{"term":"defect detection","context":{}}
+{"term":"delay","context":{}}
+{"term":"denoising","context":{}}
+{"term":"dense","context":{"sparse":0.60608072,"sparsity":0.79540315}}
+{"term":"density","context":{"through":1}}
+{"term":"deployed","context":{"safety":1}}
+{"term":"deployment","context":{"evaluation":0.62168129,"level":0.67467904,"model":0.39789517}}
+{"term":"depth","context":{}}
+{"term":"descent","context":{}}
+{"term":"design","context":{"automated":0.67054659,"framework":0.46284036,"sparse":0.57978106}}
+{"term":"detecting","context":{"language":0.2879241,"texts":0.81047657,"using":0.51012492}}
+{"term":"detection","context":{"action":0.04645042,"anomaly":0.21506297,"autonomous":0.09551387,"autonomous driving":0.12762326,"aware":0.0344859,"building":0.15046988,"building change":0.21506297,"change":0.17371396,"classification":0.14087791,"context":0.04849443,"context aware":0.180138,"cross":0.06332556,"dataset":0.11546311,"defect":0.21506297,"discourse":0.21506297,"domain":0.08529453,"driving":0.09777791,"end":0.18123667,"feature":0.1314327,"feature fusion":0.18123667,"framework":0.0775355,"fusion":0.13652074,"fusion framework":0.18123667,"hallucination":0.19295747,"health":0.16427624,"human":0.06073881,"hybrid":0.11410234,"image":0.02164783,"images":0.18123667,"language models":0.01280703,"learning":0.00069419,"llm":0.01004793,"machine":0.12346844,"mental":0.16427624,"mental health":0.21506297,"modal":0.10865887,"multi":0.00483608,"multi domain":0.18004473,"multimodal":0.01754436,"network":0.09515015,"object":0.13861864,"prediction":0.05449691,"remote":0.11358408,"remote sensing":0.14741038,"robust":0.09287588,"segmentation":0.08627425,"selective":0.21506297,"sensing":0.12010055,"source":0.13704216,"stance":0.19527585,"temporal":0.09526074,"time":0.02074555,"training":0.01946307,"under":0.13270343,"using":0.06749835,"view":0.07030475,"vision":0.00214361,"zero":0.14161512}}
+{"term":"detection under","context":{}}
+{"term":"detection using","context":{}}
+{"term":"detectors","context":{}}
+{"term":"development","context":{}}
+{"term":"device","context":{"efficient":0.30929916,"mobile":0.49375574,"mobile npu":0.59236466,"npu":0.55645611}}
+{"term":"diagnosing","context":{}}
+{"term":"diagnosis","context":{"evidence":0.85256399,"multi":0.35557767,"via":0.38301327}}
+{"term":"diagnostic","context":{}}
+{"term":"dialogue","context":{"agents":0.22933801,"driven":0.52882158,"multi":0.18489743,"multi turn":0.49765255,"speech":0.40544034,"turn":0.42680461,"via":0.19840021}}
+{"term":"diff","context":{}}
+{"term":"different","context":{"across":1}}
+{"term":"difficulty","context":{"human":1}}
+{"term":"diffusion","context":{"adaptive":0.10048015,"attention":0.21615119,"autoregressive":0.31818905,"control":0.38182884,"editing":0.23893497,"free":0.15774597,"guided":0.15369401,"image":0.0825316,"inference":0.19010443,"language":0.07270066,"language models":0.14811847,"latent":0.18668137,"low":0.14485855,"masked":0.21306358,"model":0.06596684,"models":0.08695901,"molecular":0.32824147,"optimization":0.16825142,"sampling":0.30000693,"step":0.22105706,"text":0.11801875,"time":0.07876294,"transformers":0.3012759,"tuning":0.09619479,"via":0.01567909,"video":0.10913443}}
+{"term":"diffusion language","context":{"attention":0.55425839,"inference":0.50609157,"masked":0.59367406,"models":0.29020694}}
+{"term":"diffusion language models","context":{"attention":0.57910253,"inference":0.53425151,"masked":0.61580483}}
+{"term":"diffusion model","context":{}}
+{"term":"diffusion models","context":{"latent":1}}
+{"term":"diffusion transformers","context":{}}
+{"term":"digital","context":{"twin":1}}
+{"term":"digital twin","context":{}}
+{"term":"dinger","context":{"schr":1}}
+{"term":"dino","context":{"vision":1}}
+{"term":"direct","context":{"optimization":0.4293407,"preference":0.59921751,"preference optimization":0.6757255}}
+{"term":"direct preference","context":{"optimization":1}}
+{"term":"direct preference optimization","context":{}}
+{"term":"directions","context":{}}
+{"term":"discourse","context":{"detection":1}}
+{"term":"discovery","context":{"causal":0.6420331,"learning":0.25798124,"model":0.33053408,"scientific":0.64186167}}
+{"term":"discrete","context":{"representations":1}}
+{"term":"disease","context":{}}
+{"term":"dispatch","context":{}}
+{"term":"distillation","context":{"aligned":0.49434234,"based":0.13380836,"guided":0.23209709,"knowledge":0.30209613,"language":0.07811398,"model":0.14614266,"models":0.07375385,"policy":0.38443346,"prediction":0.27707743,"self":0.29066339,"teacher":0.45047951,"training":0.1667355,"via":0.14111002}}
+{"term":"distilled","context":{}}
+{"term":"distributed","context":{}}
+{"term":"distribution","context":{"out":1}}
+{"term":"distributional","context":{}}
+{"term":"diverse","context":{"across":1}}
+{"term":"document","context":{"aware":0.69746673,"long":0.71661717}}
+{"term":"documents","context":{"long":1}}
+{"term":"domain","context":{"action":0.34870076,"adaptation":0.36543478,"benchmark":0.2834218,"cross":0.35029216,"detection":0.19232391,"fine":0.29861921,"fine tuning":0.38772235,"generation":0.19442654,"multi":0.12023881,"open":0.2992464,"training":0.20961031,"tuning":0.28213153}}
+{"term":"domain benchmark","context":{"multi":1}}
+{"term":"domains","context":{}}
+{"term":"don","context":{}}
+{"term":"dose","context":{"image":0.57573153,"quality":0.8176388}}
+{"term":"driven","context":{"data":0.4179447,"dialogue":0.60365017,"generation":0.35383408,"latent":0.45164579,"model":0.29422868,"multi":0.21254579}}
+{"term":"driving","context":{"action":0.3323523,"autonomous":0.53777166,"detection":0.21928279,"language":0.12994789,"models":0.0860574,"vision":0.23298711,"vision language":0.3087283,"vla":0.61511801}}
+{"term":"drug","context":{"interaction":0.58884539,"interaction prediction":0.68526014,"prediction":0.42857864}}
+{"term":"dual","context":{"editing":1}}
+{"term":"duplex","context":{"full":0.79163902,"models":0.24392215,"speech":0.56018715}}
+{"term":"duplex speech","context":{"full":1}}
+{"term":"during","context":{}}
+{"term":"dynamic","context":{"aware":0.5382395,"context":0.59147501,"memory":0.5330633,"multi":0.27622287}}
+{"term":"dynamical","context":{"learning":0.40566852,"systems":0.91402027}}
+{"term":"dynamical systems","context":{"learning":1}}
+{"term":"dynamics","context":{"language":0.38412908,"under":0.86420669,"via":0.32494868}}
+{"term":"dynamics via","context":{}}
+{"term":"early","context":{}}
+{"term":"earth","context":{}}
+{"term":"earthquake","context":{}}
+{"term":"edge","context":{}}
+{"term":"editable","context":{}}
+{"term":"editing","context":{"causal":0.33933965,"diffusion":0.3121342,"dual":0.61600746,"image":0.31541191,"knowledge":0.33107047,"low":0.30189754,"memory":0.23191461,"model":0.2064784,"models":0.05791225,"via":0.0891608}}
+{"term":"editing via","context":{}}
+{"term":"effect","context":{}}
+{"term":"effective","context":{}}
+{"term":"effectiveness","context":{}}
+{"term":"effects","context":{}}
+{"term":"efficient","context":{"adapter":0.21781384,"agentic":0.15163232,"agents":0.03411312,"augmented":0.18763927,"based":0.05379281,"compression":0.16234493,"constrained":0.26004884,"data":0.0936758,"deduplication":0.26104298,"device":0.21781384,"energy":0.26177665,"fine":0.10676403,"fine tuning":0.15726539,"framework":0.05062691,"image":0.11423834,"learning":0.03031429,"llm":0.00363611,"long":0.05619393,"low":0.10782616,"memory":0.0861739,"mobile":0.19160087,"mobile npu":0.26104298,"model":0.04341224,"multimodal":0.05184838,"npu":0.23575556,"parameter":0.18229925,"recognition":0.09428054,"spiking":0.26104298,"state":0.21678696,"time":0.07213257,"token":0.18293483,"training":0.03693197,"transformer":0.22719212,"tuning":0.13902455,"via":0.05210328,"vit":0.30427213}}
+{"term":"efficient fine","context":{"data":0.48971393,"parameter":0.67411965,"tuning":0.55294029}}
+{"term":"efficient fine tuning","context":{"data":0.5998795,"parameter":0.80009036}}
+{"term":"efficient image","context":{}}
+{"term":"efficient long","context":{}}
+{"term":"eliciting","context":{}}
+{"term":"embedded","context":{"latent":0.25371235,"latent transfer":0.43388819,"latent transfer operators":0.48264573,"operators":0.33210863,"spectral":0.36912021,"transfer":0.32180121,"transfer operators":0.40536686}}
+{"term":"embedded latent","context":{"operators":0.54574448,"transfer":0.53136713,"transfer operators":0.64792896}}
+{"term":"embedded latent transfer","context":{"operators":1}}
+{"term":"embedding","context":{"generalized":0.51635339,"learning":0.1881453,"mixing":0.69348041,"model":0.24680498,"text":0.35774963,"via":0.16783309}}
+{"term":"embeddings","context":{"foundation":0.36687546,"foundation model":0.59508041,"model":0.23175242,"series":0.41347216,"time":0.25205749,"time series":0.47231379}}
+{"term":"emerging","context":{}}
+{"term":"emotion","context":{"based":1}}
+{"term":"emotional","context":{}}
+{"term":"empirical","context":{"study":1}}
+{"term":"empirical study","context":{}}
+{"term":"encoder","context":{"transfer":1}}
+{"term":"encoding","context":{"based":1}}
+{"term":"end","context":{"context":0.75887538,"detection":0.65123587}}
+{"term":"ended","context":{"open":1}}
+{"term":"energy","context":{"based":0.63974751,"efficient":0.76858515}}
+{"term":"energy efficient","context":{}}
+{"term":"enforcement","context":{"runtime":1}}
+{"term":"engineering","context":{"environment":0.91062756,"large":0.41322809}}
+{"term":"english","context":{}}
+{"term":"enhanced","context":{"framework":0.24664673,"graph":0.29115471,"long":0.25053978,"long term":0.39926204,"management":0.44935135,"memory":0.26558369,"memory management":0.4661766,"term":0.3774149}}
+{"term":"enhancement","context":{"video":1}}
+{"term":"enhancing","context":{"concept":0.84521891,"image":0.53442025}}
+{"term":"enough","context":{}}
+{"term":"ensemble","context":{}}
+{"term":"entropy","context":{}}
+{"term":"environment","context":{"engineering":1}}
+{"term":"environment engineering","context":{}}
+{"term":"environments","context":{"agents":0.52239534,"robust":0.85270341}}
+{"term":"epistemic","context":{}}
+{"term":"error","context":{}}
+{"term":"errors","context":{}}
+{"term":"estimate","context":{}}
+{"term":"estimation","context":{"based":0.11726218,"bounds":0.3845688,"conformal":0.3845688,"illumination":0.3845688,"learning":0.10805124,"model":0.12589984,"monocular":0.3845688,"more":0.34348078,"multi":0.04014848,"pose":0.33138285,"prediction":0.17803766,"uncertainty":0.32565032}}
+{"term":"eval","context":{}}
+{"term":"evaluating","context":{"across":0.25943683,"action":0.17391971,"agent":0.09327568,"agents":0.12309615,"based":0.07821992,"benchmark":0.21749032,"bias":0.34141996,"language":0.10168421,"llm":0.0918631,"llms":0.21482879,"llms through":0.47933934,"model":0.11020072,"models":0.01847104,"open":0.2274347,"search":0.27663105,"simulation":0.35403619,"tasks":0.29117114,"through":0.25109446}}
+{"term":"evaluating llms","context":{}}
+{"term":"evaluation","context":{"agent":0.13523836,"agents":0.16237019,"analysis":0.24593416,"benchmark":0.22314068,"deployment":0.38881493,"frameworks":0.47578054,"language":0.04038632,"language models":0.13853293,"level":0.28371169,"llm":0.10312707,"llms":0.16378784,"models":0.05764035,"multi":0.05997266,"rankings":0.47578054,"under":0.30897299}}
+{"term":"event","context":{}}
+{"term":"events","context":{}}
+{"term":"everyday","context":{}}
+{"term":"evidence","context":{"diagnosis":0.43005579,"guided":0.1924818,"intelligence":0.38874121,"large":0.16700326,"large scale":0.36332051,"level":0.26527944,"llm":0.16992536,"llm reasoning":0.44376761,"multi":0.04930943,"reasoning":0.1439144,"retrieval":0.2699465,"scale":0.27349548}}
+{"term":"evolution","context":{"agent":0.18931155,"agents":0.29710621,"based":0.19932489,"llm":0.23780689,"llm agents":0.60435316,"skill":0.64371093}}
+{"term":"evolving","context":{"agent":0.47991462,"agents":0.42901444,"self":0.76526372}}
+{"term":"exam","context":{}}
+{"term":"executable","context":{}}
+{"term":"execution","context":{}}
+{"term":"existential","context":{}}
+{"term":"experience","context":{"user":1}}
+{"term":"expert","context":{"causal":0.38931636,"experts":0.4904032,"level":0.38018572,"mixture":0.49530756,"multi":0.16463621,"routing":0.43699157}}
+{"term":"experts","context":{"causal":0.47427513,"expert":0.56671509,"mixture":0.6533971,"models":0.16422345}}
+{"term":"explainability","context":{}}
+{"term":"explainable","context":{}}
+{"term":"explaining","context":{}}
+{"term":"explanation","context":{}}
+{"term":"extensible","context":{}}
+{"term":"external","context":{}}
+{"term":"extraction","context":{}}
+{"term":"face","context":{"recognition":0.75793969,"using":0.65232463}}
+{"term":"face recognition","context":{}}
+{"term":"facial","context":{}}
+{"term":"factor","context":{"multi":1}}
+{"term":"failure","context":{"learning":0.31547748,"modes":0.87328812,"reasoning":0.37127054}}
+{"term":"failure modes","context":{"reasoning":1}}
+{"term":"failures","context":{}}
+{"term":"fair","context":{}}
+{"term":"faithful","context":{}}
+{"term":"fashion","context":{}}
+{"term":"fast","context":{}}
+{"term":"feature","context":{"context":0.31171491,"detection":0.25385673,"fusion":0.52520314,"generalizable":0.67690416,"guided":0.32303715}}
+{"term":"feature fusion","context":{"context":0.75887538,"detection":0.65123587}}
+{"term":"features","context":{"unstable":1}}
+{"term":"federated","context":{"learning":1}}
+{"term":"federated learning","context":{}}
+{"term":"feed","context":{"forward":0.53816911,"gaussian":0.44932498,"gaussian splatting":0.53126284,"splatting":0.47564784}}
+{"term":"feed forward","context":{"gaussian":0.53623226,"gaussian splatting":0.62678858,"splatting":0.56532383}}
+{"term":"feedback","context":{"agent":0.33087737,"models":0.14437506,"multi":0.22037568,"multi agent":0.53756393,"under":0.69907572,"via":0.2083956}}
+{"term":"few","context":{"step":1}}
+{"term":"few step","context":{}}
+{"term":"fidelity","context":{}}
+{"term":"field","context":{}}
+{"term":"filter","context":{}}
+{"term":"financial","context":{"market":1}}
+{"term":"finding","context":{}}
+{"term":"findings","context":{}}
+{"term":"fine","context":{"adaptive":0.12653576,"data":0.11729216,"dataset":0.17727173,"domain":0.18526042,"efficient":0.11686375,"grained":0.35596211,"llms":0.09578945,"low":0.1461319,"low resource":0.30864355,"multi":0.00484681,"optimization":0.13290542,"parameter":0.20830672,"parameter efficient":0.23964338,"preference":0.25301328,"preference optimization":0.30710665,"resource":0.26132499,"study":0.17280368,"supervised":0.17887332,"task":0.19433671,"training":0.06549126,"tuned":0.35596211,"tuning":0.25015356}}
+{"term":"fine grained","context":{}}
+{"term":"fine tuned","context":{}}
+{"term":"fine tuning","context":{"adaptive":0.26172925,"data":0.24842272,"domain":0.34626577,"efficient":0.247806,"llms":0.2174687,"multi":0.04826304,"parameter":0.37944183,"parameter efficient":0.42455221,"reinforcement":0.25097499,"study":0.32833379,"supervised":0.33707128,"training":0.17385325}}
+{"term":"finite","context":{}}
+{"term":"first","context":{}}
+{"term":"five","context":{"production":1}}
+{"term":"flexible","context":{}}
+{"term":"flow","context":{"information":0.60243355,"llms":0.3570091,"matching":0.71387556}}
+{"term":"flow matching","context":{}}
+{"term":"flows","context":{}}
+{"term":"forcing","context":{"next":1}}
+{"term":"forecast","context":{}}
+{"term":"forecasting","context":{"graph":0.38471432,"multi":0.15541448,"series":0.54406987,"time":0.33912392,"time series":0.61878028,"via":0.18421494}}
+{"term":"forgetting","context":{"learning":0.48976117,"through":0.87185664}}
+{"term":"form","context":{"generation":0.67347116,"long":0.7392135}}
+{"term":"formal","context":{}}
+{"term":"format","context":{"cross":1}}
+{"term":"forward","context":{"feed":0.54503747,"gaussian":0.4362769,"gaussian splatting":0.51926049,"splatting":0.4629357,"via":0.16927998}}
+{"term":"foundation","context":{"analysis":0.23022111,"aware":0.12932233,"building":0.34052252,"embeddings":0.3264032,"geospatial":0.40155334,"model":0.19971026,"model embeddings":0.47856207,"models":0.14590402,"multimodal":0.17860212,"scale":0.22007356,"series":0.25692806,"time":0.11332003,"time series":0.30927852,"via":0.03876442}}
+{"term":"foundation model","context":{"embeddings":0.78118752,"scale":0.62429645}}
+{"term":"foundation model embeddings","context":{}}
+{"term":"foundation models","context":{"adaptation":0.45086297,"analysis":0.44082535,"aware":0.3114512,"geospatial":0.63000223,"multimodal":0.32937962}}
+{"term":"fourier","context":{}}
+{"term":"fractional","context":{}}
+{"term":"fragility","context":{}}
+{"term":"framework","context":{"agent":0.10766093,"agentic":0.20104698,"alignment":0.12770843,"analysis":0.11365222,"autonomous":0.14790454,"based":0.0760316,"correction":0.21047663,"cross":0.12837667,"data":0.0681871,"design":0.28868616,"detection":0.12209328,"efficient":0.06238071,"enhanced":0.20538654,"fusion":0.21247707,"generation":0.03606905,"graph":0.1618986,"guided":0.08729285,"lightweight":0.30143271,"medical":0.18307064,"memory":0.07659853,"modal":0.22220689,"multi":0.07837971,"multi agent":0.20073924,"multi modal":0.3673139,"multimodal":0.06262159,"point":0.18304572,"real":0.15807559,"reasoning":0.08218506,"reconstruction":0.25377034,"semantic":0.21952343,"time":0.02897106,"unified":0.23978783}}
+{"term":"frameworks","context":{"evaluation":1}}
+{"term":"free","context":{"diffusion":0.17861924,"generation":0.1594029,"guidance":0.41294025,"lora":0.41294025,"model":0.11177947,"reasoning":0.08464916,"signal":0.44905985,"training":0.24100445,"trajectory":0.38138068,"via":0.17106981,"video":0.19810345,"video generation":0.32907063}}
+{"term":"frequency","context":{"high":0.52693604,"infrared":0.70144418,"network":0.4799109}}
+{"term":"frontier","context":{"llms":1}}
+{"term":"frozen","context":{}}
+{"term":"full","context":{"duplex":0.5964431,"duplex speech":0.67683755,"models":0.18700965,"speech":0.38881093}}
+{"term":"full duplex","context":{"models":0.44615331,"speech":0.89495655}}
+{"term":"full duplex speech","context":{}}
+{"term":"fully","context":{"based":0.60333145,"open":0.79749054}}
+{"term":"fully open","context":{}}
+{"term":"function","context":{}}
+{"term":"functional","context":{}}
+{"term":"functions","context":{}}
+{"term":"fusing","context":{}}
+{"term":"fusion","context":{"autonomous":0.46583107,"context":0.34787617,"detection":0.3237612,"feature":0.6448641,"framework":0.31999786,"multi":0.19726614}}
+{"term":"fusion framework","context":{"detection":0.81704093,"multi":0.57657967}}
+{"term":"future","context":{}}
+{"term":"game","context":{}}
+{"term":"gap","context":{"agentic":0.63945073,"bridging":0.76883208}}
+{"term":"gaps","context":{}}
+{"term":"gated","context":{"context":0.72991179,"long":0.68354136}}
+{"term":"gating","context":{"llm":1}}
+{"term":"gaussian","context":{"feed":0.4561403,"feed forward":0.4925572,"forward":0.43731312,"multi":0.09428609,"splatting":0.5227775,"via":0.15090223,"video":0.23048428}}
+{"term":"gaussian splatting","context":{"feed":0.55889424,"feed forward":0.5966328,"forward":0.53938377,"via":0.20182089}}
+{"term":"general","context":{"learning":0.58012803,"model":0.68083839,"models":0.44711358}}
+{"term":"generalist","context":{}}
+{"term":"generalizable","context":{"feature":1}}
+{"term":"generalization","context":{"learning":0.25651284,"shot":0.51594375,"zero":0.50437273,"zero shot":0.64312624}}
+{"term":"generalized","context":{"embedding":0.47225823,"learning":0.17657291,"shot":0.45054137,"via":0.16214025,"zero":0.43981878,"zero shot":0.56839831}}
+{"term":"generated","context":{"llm":1}}
+{"term":"generation","context":{"agent":0.027784,"aligned":0.1601946,"alignment":0.06762915,"augmented":0.1142686,"autoregressive":0.15637355,"based":0.02215139,"chinese":0.21671419,"code":0.18466433,"data":0.04784204,"domain":0.08651395,"driven":0.13636738,"form":0.18277534,"framework":0.02298192,"free":0.09127601,"geometry":0.15408805,"grounded":0.13311401,"guidance":0.16292238,"hierarchical":0.1443315,"human":0.06349219,"identity":0.12382472,"image":0.07602151,"incremental":0.21671419,"interleaved":0.14787724,"joint":0.15401024,"llm":0.02960523,"long":0.01976962,"long form":0.21671419,"motion":0.21671419,"multi view":0.12818302,"open":0.06438552,"open domain":0.21671419,"question":0.21671419,"retrieval":0.09367531,"retrieval augmented":0.21671419,"review":0.15312925,"scientific":0.08777619,"story":0.21671419,"structural":0.1485451,"synthetic":0.15116374,"teacher":0.16376859,"text":0.11159139,"towards":0.18394273,"training free":0.14161803,"trajectory":0.1696899,"unified":0.1139531,"verification":0.16687698,"via":0.04248584,"video":0.10847828,"view":0.08896394}}
+{"term":"generation via","context":{"video":1}}
+{"term":"generative","context":{"based":0.26386545,"geometry":0.55472405,"reasoning":0.22868012,"test":0.44038758,"test time":0.54238155,"time":0.28677984}}
+{"term":"geometric","context":{"models":1}}
+{"term":"geometry","context":{"aware":0.38645552,"generation":0.44299449,"generative":0.71904143,"language":0.23298152,"models":0.17652961,"via":0.22791302}}
+{"term":"geometry aware","context":{}}
+{"term":"geospatial","context":{"foundation":0.61207056,"foundation models":0.74892567,"models":0.25392907}}
+{"term":"german","context":{"llm":1}}
+{"term":"gesture","context":{"micro":0.83576193,"recognition":0.54909197}}
+{"term":"global","context":{}}
+{"term":"gnns","context":{}}
+{"term":"goal","context":{}}
+{"term":"governing","context":{}}
+{"term":"gpu","context":{}}
+{"term":"gpus","context":{"consumer":0.74088912,"ideogram":0.67162736}}
+{"term":"gradient","context":{"guided":0.67170738,"optimization":0.74081657}}
+{"term":"grading","context":{"answers":1}}
+{"term":"grained","context":{"fine":1}}
+{"term":"graph","context":{"attributed":0.19101419,"based":0.07377641,"completion":0.24132589,"data":0.08458966,"decoder":0.30549037,"enhanced":0.18426828,"forecasting":0.1878099,"framework":0.12304762,"guided":0.08821806,"knowledge":0.1367977,"learning":0.01113991,"localizing":0.30549037,"long":0.07501718,"long term":0.16914168,"management":0.2008426,"memory":0.08453828,"memory management":0.2114911,"multimodal":0.07460849,"networks":0.14188543,"neural":0.16376922,"neural networks":0.21201913,"node":0.30549037,"pretraining":0.30549037,"reasoning":0.05448711,"reconstruction":0.21919398,"reward":0.24156687,"structural":0.22218013,"term":0.1553149,"via":0.04019202}}
+{"term":"graph based","context":{}}
+{"term":"graph completion","context":{"knowledge":1}}
+{"term":"graph neural","context":{"networks":1}}
+{"term":"graph neural networks","context":{}}
+{"term":"graphs","context":{"alignment":0.27203758,"attributed":0.4505676,"llms":0.20466732,"multimodal":0.22731335,"multimodal attributed":0.55385851,"text":0.27577543,"text attributed":0.49660144}}
+{"term":"grokking","context":{"causal":1}}
+{"term":"ground","context":{"truth":1}}
+{"term":"ground truth","context":{}}
+{"term":"grounded","context":{"agent":0.23117321,"agentic":0.4382119,"generation":0.30208432,"memory":0.31895739,"multi":0.14307741,"via":0.17752475,"visually":0.71383075}}
+{"term":"grounding","context":{"reasoning":1}}
+{"term":"group","context":{}}
+{"term":"growth","context":{}}
+{"term":"grpo","context":{}}
+{"term":"gui","context":{}}
+{"term":"guidance","context":{"free":0.58963697,"generation":0.40627283,"video generation":0.69804773}}
+{"term":"guided","context":{"adaptive":0.16270894,"agent":0.06998795,"alignment":0.20208552,"anchor":0.43155709,"attention":0.24116812,"beyond":0.23604209,"context":0.13611424,"diffusion":0.17246956,"distillation":0.19772512,"evidence":0.19396343,"feature":0.29042566,"framework":0.0962621,"gradient":0.37281867,"graph":0.12799825,"inference":0.20988552,"language":0.02372901,"language models":0.09110534,"learning":0.02936262,"llm":0.07993484,"long":0.14696814,"models":0.03175488,"multi":0.02622789,"optimization":0.16112195,"prediction":0.15273862,"reasoning":0.01688714,"retrieval":0.18791708,"semantic":0.21095064,"text":0.17460023,"training":0.10175072}}
+{"term":"guided adaptive","context":{}}
+{"term":"guided diffusion","context":{}}
+{"term":"hallucination","context":{"detection":0.8026849,"llm":0.59640334}}
+{"term":"hallucination detection","context":{"llm":1}}
+{"term":"hallucinations","context":{"mitigating":1}}
+{"term":"hand","context":{"view":1}}
+{"term":"harness","context":{"agent":0.4210417,"llm":0.33895564,"llm agent":0.84132809}}
+{"term":"harnesses","context":{"agent":1}}
+{"term":"health","context":{"detection":0.42064555,"mental":0.90722507}}
+{"term":"heterogeneous","context":{"model":1}}
+{"term":"hidden","context":{"optimization":1}}
+{"term":"hierarchical","context":{"adaptive":0.52095856,"agent":0.4179818,"generation":0.47301252,"llm":0.39245882,"time":0.4196768}}
+{"term":"high","context":{"adaptive":0.291005,"frequency":0.54742425,"image":0.31409251,"learning":0.1752897,"resolution":0.57865335,"scale":0.38913044}}
+{"term":"high resolution","context":{}}
+{"term":"holistic","context":{}}
+{"term":"horizon","context":{"agents":0.59447281,"long":0.80411571}}
+{"term":"human","context":{"agent":0.12473185,"agents":0.0775808,"alignment":0.1529676,"based":0.12165078,"benchmarking":0.15726187,"collaborative":0.40931535,"detection":0.09531467,"difficulty":0.40931535,"generation":0.09930499,"llm":0.13837561,"llms":0.08800832,"loop":0.35319956,"mobility":0.35623327,"probing":0.25736047,"reasoning":0.09605791,"recognition":0.15146178,"simulation":0.27885408,"social":0.29196233,"using":0.14669785}}
+{"term":"human difficulty","context":{}}
+{"term":"human mobility","context":{"llm":1}}
+{"term":"hurts","context":{}}
+{"term":"hybrid","context":{"classical":0.49830404,"classical quantum":0.55581078,"detection":0.19398085,"long":0.25215493,"quantum":0.43985814,"retrieval":0.36576305,"via":0.11957837}}
+{"term":"hybrid classical","context":{"quantum":1}}
+{"term":"hybrid classical quantum","context":{}}
+{"term":"hybrid retrieval","context":{}}
+{"term":"hyperdimensional","context":{"computing":1}}
+{"term":"hyperdimensional computing","context":{}}
+{"term":"hypergraph","context":{"aware":1}}
+{"term":"hypothesis","context":{}}
+{"term":"identification","context":{}}
+{"term":"identity","context":{"generation":0.22201302,"multi":0.12438193,"multi view":0.38443066,"preserving":0.50437539,"slot":0.45705714,"video":0.26174578,"video generation":0.39620606,"view":0.31411235}}
+{"term":"identity preserving","context":{}}
+{"term":"ideogram","context":{"consumer":0.47491226,"consumer gpus":0.52388772,"gpus":0.47491226,"int8":0.52388772}}
+{"term":"illumination","context":{"estimation":1}}
+{"term":"image","context":{"alignment":0.08861501,"assessment":0.19933904,"based":0.08514147,"benchmarking":0.09210007,"causal":0.12921355,"composed":0.23823476,"cultural":0.30651376,"detection":0.02756945,"diffusion":0.06792376,"dose":0.26343451,"editing":0.19870917,"efficient":0.11384223,"enhancing":0.26343451,"generation":0.0964956,"high":0.20841637,"large":0.03031402,"lightweight":0.2291172,"low":0.10562505,"model":0.06242201,"multimodal":0.05496526,"network":0.15379959,"open":0.13103949,"quality":0.19607921,"quality assessment":0.30651376,"retrieval":0.14790197,"robust":0.14790343,"semantic":0.14471912,"step":0.17419809,"structure":0.26343451,"text":0.15767625,"training":0.03220907,"unified":0.17095319,"value":0.22823877,"via":0.01768018,"video":0.05688567}}
+{"term":"image based","context":{}}
+{"term":"image editing","context":{}}
+{"term":"image generation","context":{}}
+{"term":"image models","context":{"text":1}}
+{"term":"image quality","context":{"assessment":1}}
+{"term":"image quality assessment","context":{}}
+{"term":"image retrieval","context":{"composed":1}}
+{"term":"imagery","context":{}}
+{"term":"images","context":{"detection":0.53784906,"transfer":0.84304116}}
+{"term":"imaging","context":{}}
+{"term":"imitation","context":{"learning":1}}
+{"term":"imitation learning","context":{}}
+{"term":"implicit","context":{"neural":1}}
+{"term":"implicit neural","context":{}}
+{"term":"improve","context":{"networks":0.54568842,"neural":0.49056533,"neural networks":0.67938929}}
+{"term":"improved","context":{}}
+{"term":"improves","context":{}}
+{"term":"improving","context":{"language":0.43259307,"models":0.36056701,"vision":0.51885632,"vision language":0.64315067}}
+{"term":"incremental","context":{"generation":1}}
+{"term":"index","context":{}}
+{"term":"individual","context":{}}
+{"term":"indoor","context":{}}
+{"term":"induced","context":{}}
+{"term":"industrial","context":{}}
+{"term":"inference","context":{"alignment":0.20527266,"context":0.19847755,"diffusion":0.20776024,"diffusion language":0.33321837,"diffusion language models":0.37776454,"guided":0.20440766,"language":0.05423331,"language models":0.1499668,"llm":0.11446683,"long":0.1794684,"long context":0.43640017,"low":0.21875426,"models":0.02113628,"time":0.19601096,"time alignment":0.481533}}
+{"term":"inference time","context":{"alignment":1}}
+{"term":"inference time alignment","context":{}}
+{"term":"information","context":{"flow":0.75306973,"llms":0.34752264,"multi":0.22944297,"multimodal":0.462403,"via":0.21366653}}
+{"term":"information flow","context":{"llms":1}}
+{"term":"informed","context":{"augmentation":0.48873302,"networks":0.38537901,"neural":0.37717541,"neural networks":0.49530446,"physics":0.47437881}}
+{"term":"informed neural","context":{"networks":0.67039884,"physics":0.74200094}}
+{"term":"informed neural networks","context":{"physics":1}}
+{"term":"infrared","context":{"frequency":1}}
+{"term":"inheritance","context":{"reasoning":1}}
+{"term":"inheritance reasoning","context":{}}
+{"term":"inject","context":{}}
+{"term":"injection","context":{}}
+{"term":"inspired","context":{"analysis":1}}
+{"term":"instance","context":{"object":0.71683508,"segmentation":0.69724276}}
+{"term":"instruction","context":{"tuning":1}}
+{"term":"instruction tuning","context":{}}
+{"term":"int8","context":{"ideogram":1}}
+{"term":"integration","context":{}}
+{"term":"intelligence","context":{"evidence":0.52117097,"large":0.34553218,"large scale":0.60872747,"scale":0.48830236}}
+{"term":"intensive","context":{}}
+{"term":"intent","context":{}}
+{"term":"interaction","context":{"drug":0.79225729,"multi":0.26101103,"prediction":0.55154476}}
+{"term":"interaction prediction","context":{"drug":1}}
+{"term":"interactions","context":{}}
+{"term":"interactive","context":{"agent":0.67658881,"reasoning":0.73636104}}
+{"term":"interface","context":{"reasoning":1}}
+{"term":"interleaved","context":{"generation":0.37915392,"long":0.4344618,"thinking":0.77117732,"via":0.26976063}}
+{"term":"internalizing","context":{}}
+{"term":"interpolation","context":{}}
+{"term":"interpretability","context":{"training":1}}
+{"term":"interpretable","context":{"cross":1}}
+{"term":"interpretation","context":{"vision":0.64643598,"vision language":0.76296823}}
+{"term":"interpreting","context":{"language":1}}
+{"term":"into","context":{"data":0.62183805,"llms":0.56211226,"training":0.54529556}}
+{"term":"invariance","context":{}}
+{"term":"irregular","context":{}}
+{"term":"isolation","context":{}}
+{"term":"iterative","context":{}}
+{"term":"japanese","context":{}}
+{"term":"joint","context":{"generation":0.51076299,"modeling":0.7383711,"via":0.44037404}}
+{"term":"judge","context":{"llm":1}}
+{"term":"judgment","context":{"models":1}}
+{"term":"judgments","context":{}}
+{"term":"kernel","context":{}}
+{"term":"knowledge","context":{"agents":0.07766955,"benchmarking":0.17362892,"completion":0.29539703,"cross":0.13711593,"cross modal":0.32430721,"decoupled":0.36937918,"distillation":0.20451399,"editing":0.22599563,"graph":0.15772882,"graph completion":0.36937918,"language":0.06325583,"language models":0.09883307,"llm":0.04476139,"modal":0.19967222,"models":0.01828527,"object":0.20218787,"structural":0.27642249,"time":0.07288283,"tracing":0.36937918,"using":0.14912809,"via":0.06348811,"vision":0.07556778,"vision language":0.12217163}}
+{"term":"knowledge distillation","context":{}}
+{"term":"knowledge editing","context":{}}
+{"term":"knowledge graph","context":{"completion":1}}
+{"term":"knowledge graph completion","context":{}}
+{"term":"label","context":{"multi":1}}
+{"term":"language","context":{"across":0.04801055,"action":0.06572424,"action models":0.13336448,"adaptive":0.04602538,"attention":0.06120207,"autonomous":0.04322355,"autonomous driving":0.10572004,"behavioral":0.17028411,"benchmarking":0.01759267,"beyond":0.09988371,"brain":0.11812031,"compression":0.08376407,"context":0.01524324,"correction":0.09107631,"cross":0.03740425,"cross lingual":0.21101951,"detecting":0.14520967,"diffusion":0.05657747,"distillation":0.04614988,"driving":0.0697787,"dynamics":0.14737904,"evaluating":0.06760269,"evaluation":0.02805161,"geometry":0.09726731,"guided":0.01645619,"improving":0.14155134,"inference":0.03861901,"interpreting":0.21101951,"knowledge":0.05520323,"large":0.10329047,"lens":0.17028411,"lingual":0.17028411,"long context":0.16021074,"masked":0.07968215,"masked diffusion":0.14645543,"measuring":0.21101951,"medical":0.06678712,"medical vision":0.14645543,"memory":0.023236,"model":0.05837458,"model agents":0.21101951,"model based":0.14645543,"modeling":0.05857078,"models":0.08428854,"models via":0.17265675,"multimodal large":0.14645543,"occlusion":0.21101951,"open":0.06153973,"perception":0.13072306,"pre":0.10945396,"pre training":0.17028411,"remote":0.08881332,"remote sensing":0.12954872,"reveal":0.21101951,"routing":0.09369792,"scientific":0.05178467,"segmentation":0.0559254,"sensing":0.0966608,"sensitivity":0.15790676,"sparse":0.04494068,"speech":0.03076297,"steering":0.16051731,"supervision":0.08156934,"switching":0.21101951,"tasks":0.07225805,"test":0.05535901,"text":0.01317801,"time":0.00747239,"token":0.13810299,"tokens":0.11832524,"training":0.02980547,"under":0.09321875,"unified":0.08283453,"using":0.07842456,"vision":0.10871368,"visual":0.01118628}}
+{"term":"language action","context":{"models":0.48851878,"via":0.40090739,"vision":0.77499849}}
+{"term":"language action models","context":{"via":0.50037013,"vision":0.8658116}}
+{"term":"language model","context":{"agents":0.27160716,"based":0.28427663,"large":0.45796821,"multi":0.18064214,"reasoning":0.36181015,"training":0.37420424,"using":0.48459682,"vision":0.31189807}}
+{"term":"language model agents","context":{}}
+{"term":"language model based","context":{"large":1}}
+{"term":"language modeling","context":{}}
+{"term":"language models","context":{"adaptive":0.16162986,"attention":0.18311049,"based":0.01771231,"benchmarking":0.12138709,"beyond":0.23785929,"compression":0.21504405,"context":0.08608012,"cross":0.11744614,"detection":0.0218291,"diffusion":0.16314891,"evaluation":0.13619035,"guided":0.08942589,"inference":0.15114712,"knowledge":0.12207761,"large":0.22404832,"masked":0.20926662,"masked diffusion":0.30377547,"medical":0.1910154,"medical vision":0.30377547,"multimodal":0.05849459,"multimodal large":0.30377547,"open":0.13964059,"perception":0.28150836,"steering":0.29169656,"tasks":0.16286665,"time":0.08992164,"training":0.07321292,"using":0.1421863,"vision":0.20618266,"visual":0.11231968}}
+{"term":"language models via","context":{}}
+{"term":"languages","context":{"low":0.42463657,"low resource":0.6610115,"models":0.17906183,"resource":0.59218615}}
+{"term":"large","context":{"adaptive":0.08337304,"alignment":0.088215,"based":0.02548388,"benchmark":0.06320185,"compression":0.18016313,"dataset":0.17318662,"engineering":0.28666021,"evidence":0.15872668,"image":0.03898455,"intelligence":0.24495926,"language":0.14047705,"language model":0.23152548,"language model based":0.35576112,"language models":0.21528664,"model":0.09276011,"model based":0.26795273,"models":0.10836226,"multi":0.00034427,"multimodal":0.1054999,"multimodal models":0.30036019,"open":0.08128561,"open source":0.26795273,"probing":0.17177647,"reasoning":0.03375342,"reasoning models":0.25932859,"representations":0.15816424,"scale":0.23498382,"source":0.20355625,"video":0.06714102,"visual":0.08398405}}
+{"term":"large language","context":{"adaptive":0.34824626,"based":0.24144668,"model":0.3176278,"model based":0.68877686,"models":0.36143143,"multi":0.13785001,"multimodal":0.25395504,"reasoning":0.17606417}}
+{"term":"large language model","context":{"based":0.71111889,"reasoning":0.70307178}}
+{"term":"large language models","context":{"multi":0.54848529,"multimodal":0.83616021}}
+{"term":"large multimodal","context":{"models":1}}
+{"term":"large multimodal models","context":{}}
+{"term":"large reasoning","context":{"models":1}}
+{"term":"large reasoning models","context":{}}
+{"term":"large scale","context":{"benchmark":0.33795334,"dataset":0.43878642,"evidence":0.46719379,"intelligence":0.58386227,"multi":0.13545536,"via":0.16148709,"video":0.29943713}}
+{"term":"latency","context":{"low":0.8666092,"via":0.49898748}}
+{"term":"latent","context":{"agent":0.09753108,"deep":0.22757576,"diffusion":0.20049223,"diffusion models":0.44982148,"driven":0.28832011,"embedded":0.29252506,"learning":0.12770724,"llm":0.08463119,"models":0.05047148,"multi":0.0074647,"multimodal":0.12547691,"operators":0.27625533,"policy":0.21332598,"reasoning":0.05295574,"space":0.34707931,"transfer":0.26437108,"transfer operators":0.36072054,"via":0.09568,"world":0.17715127}}
+{"term":"latent diffusion","context":{}}
+{"term":"latent reasoning","context":{}}
+{"term":"latent space","context":{"via":1}}
+{"term":"latent transfer","context":{"embedded":0.71869703,"operators":0.69532336}}
+{"term":"latent transfer operators","context":{"embedded":1}}
+{"term":"law","context":{}}
+{"term":"layer","context":{"agents":1}}
+{"term":"learn","context":{"learning":1}}
+{"term":"learnable","context":{}}
+{"term":"learned","context":{"representations":1}}
+{"term":"learning","context":{"acquisition":0.1852887,"active":0.1852887,"adaptation":0.0843931,"adaptive":0.03399019,"agent reinforcement":0.13955734,"agentic":0.06471354,"agentic reinforcement":0.1852887,"analysis":0.03772115,"audio":0.10149098,"aware":0.03550204,"based":0.01194794,"complexity":0.15114059,"context":0.0650896,"continual":0.1852887,"contrastive":0.12424027,"convex":0.13116523,"correction":0.08938765,"data":0.02881592,"deep":0.13156969,"detection":0.00070079,"discovery":0.09802389,"dynamical":0.13116523,"dynamical systems":0.1852887,"efficient":0.02394625,"embedding":0.09417194,"estimation":0.0848028,"failure":0.12019965,"federated":0.1852887,"forgetting":0.15114059,"general":0.13266581,"generalization":0.13008661,"generalized":0.09663172,"graph":0.00939664,"guided":0.01707022,"high":0.09219963,"imitation":0.1852887,"latent":0.0775745,"learn":0.1852887,"level":0.06217605,"low":0.04916904,"machine":0.15454053,"model":0.02385133,"multi":0.00417387,"multi agent":0.05835681,"multi agent reinforcement":0.16433388,"multimodal":0.03387228,"neural":0.04287113,"offline":0.1852887,"online":0.11699248,"operator":0.15226172,"operators":0.09983304,"optimization":0.05616757,"parameter":0.04289923,"patch":0.1852887,"patient level":0.1852887,"physics":0.09130191,"policy":0.08581189,"prediction":0.02319505,"preference":0.10931047,"process":0.09838189,"provably":0.1852887,"recovery":0.15032943,"reinforcement":0.12670503,"safe":0.09624126,"self":0.03160743,"shared":0.09646841,"space":0.09053384,"sparse":0.04606632,"spectral":0.12802305,"structured":0.07067794,"study":0.04767396,"supervised":0.03674961,"theory":0.1852887,"through":0.07184267,"transfer":0.09111349,"uncertainty":0.11799322,"using":0.0741729,"video":0.00652803,"visual":0.05191843,"world":0.01578034}}
+{"term":"learning based","context":{}}
+{"term":"legal","context":{"multi":1}}
+{"term":"lens","context":{"language":0.46867353,"through":0.88337145}}
+{"term":"let","context":{}}
+{"term":"level","context":{"deep":0.26533636,"deployment":0.37681646,"evaluation":0.25335806,"evidence":0.23835122,"expert":0.30193659,"learning":0.09535912,"multi":0.03471968,"patient":0.45019634,"prediction":0.20417637,"representations":0.26962905,"step":0.29298294,"test":0.22787589,"test time":0.29883869,"time":0.12100256,"via":0.07976631}}
+{"term":"leveraging","context":{}}
+{"term":"lidar","context":{}}
+{"term":"ligand","context":{"affinity":0.35936154,"affinity prediction":0.37096155,"binding":0.35936154,"binding affinity":0.38468145,"binding affinity prediction":0.40147324,"curvature":0.34044986,"prediction":0.26166572,"protein":0.33252136}}
+{"term":"ligand binding","context":{"affinity":0.47667719,"affinity prediction":0.4906854,"curvature":0.45383937,"prediction":0.35869935,"protein":0.44426489}}
+{"term":"ligand binding affinity","context":{"curvature":0.61805042,"prediction":0.50050886,"protein":0.60622155}}
+{"term":"light","context":{"low":1}}
+{"term":"lightweight","context":{"based":0.48102629,"framework":0.63884971,"image":0.60040382}}
+{"term":"like","context":{}}
+{"term":"limit","context":{}}
+{"term":"limits","context":{"tool":1}}
+{"term":"linear","context":{}}
+{"term":"lingual","context":{"cross":0.85147067,"language":0.52440223}}
+{"term":"linguistics","context":{}}
+{"term":"link","context":{}}
+{"term":"listwise","context":{}}
+{"term":"llama","context":{}}
+{"term":"llm","context":{"across":0.07401049,"agent":0.06254729,"agent memory":0.12984062,"agents":0.05050556,"analysis":0.06644367,"assessment":0.15053561,"aware":0.03743372,"based":0.01503043,"benchmark":0.05082565,"benchmarking":0.06306946,"calibrated":0.20011315,"causal":0.07684432,"debate":0.09582763,"detection":0.01043705,"efficient":0.0029554,"evaluating":0.05267871,"evaluation":0.06178455,"evidence":0.10242871,"evolution":0.11083864,"gating":0.20011315,"generated":0.20011315,"generation":0.03064974,"german":0.20011315,"guided":0.04781558,"hallucination":0.1489216,"hallucination detection":0.20011315,"harness":0.13483917,"hierarchical":0.12397696,"human":0.09159404,"human mobility":0.20011315,"inference":0.07030696,"judge":0.20011315,"knowledge":0.03369389,"latent":0.05289599,"long":0.01458129,"long term":0.09627386,"memory":0.03901003,"mobility":0.16497689,"multi agent":0.04059631,"multi turn":0.08823499,"oriented":0.20011315,"parallel":0.1757959,"policy":0.07119321,"pre":0.11476522,"probing":0.09833095,"production":0.14837741,"quality":0.09752706,"reasoning":0.03773848,"risk":0.20011315,"robust":0.09328787,"self":0.04572464,"serving":0.20011315,"shifts":0.20011315,"structured":0.11844472,"study":0.06410937,"subspace":0.20011315,"summarization":0.16497689,"system":0.16639274,"systematic":0.20011315,"systems":0.08028209,"term":0.08427332,"test":0.06872078,"texts":0.16497689,"tool":0.09877935,"training":0.0195611,"translation":0.10796739,"turn":0.05596695,"world":0.02968945}}
+{"term":"llm agent","context":{"aware":0.50222019,"harness":0.86473978}}
+{"term":"llm agents","context":{"aware":0.46457267,"evolution":0.72751918,"self":0.50486442}}
+{"term":"llm based","context":{}}
+{"term":"llm benchmark","context":{}}
+{"term":"llm generated","context":{}}
+{"term":"llm guided","context":{"agent":1}}
+{"term":"llm inference","context":{}}
+{"term":"llm reasoning","context":{"evidence":0.66887991,"structured":0.74337048}}
+{"term":"llms","context":{"alignment":0.06335457,"attention":0.10687393,"attributed":0.14250866,"attributed graphs":0.17289545,"audio":0.16177863,"benchmark":0.10742447,"benchmarking":0.08373472,"bias":0.16252789,"bit":0.1062731,"compositional":0.18320283,"compositional reasoning":0.24760261,"conditioned":0.2118443,"conflict":0.24760261,"constrained":0.21066294,"context":0.07797829,"cross":0.07986077,"data":0.04136962,"decoding":0.18541343,"evaluating":0.13251582,"evaluation":0.10555287,"fine":0.07651083,"fine tuning":0.12066413,"flow":0.18738962,"frontier":0.24760261,"graphs":0.13510024,"human":0.0626632,"information":0.14592285,"information flow":0.24760261,"into":0.1893053,"long":0.06541908,"medical":0.1233813,"memory":0.05691949,"multimodal":0.06326893,"post":0.11094394,"post training":0.1510843,"quantization":0.14172715,"reasoning":0.05758317,"small":0.15435044,"text":0.06404086,"text attributed":0.2098074,"text attributed graphs":0.24760261,"through":0.12891993,"training":0.0737713,"tuning":0.06834069,"turn":0.09254811,"understanding":0.13402058}}
+{"term":"llms through","context":{"evaluating":1}}
+{"term":"llms via","context":{"bit":0.6908271,"quantization":0.72301999}}
+{"term":"local","context":{"memory":1}}
+{"term":"localization","context":{"vision":1}}
+{"term":"localizing","context":{"graph":1}}
+{"term":"log","context":{}}
+{"term":"long","context":{"agent":0.05192404,"agent memory":0.1896861,"agents":0.04736597,"augmented":0.13440688,"aware":0.07237796,"context":0.11577617,"cot":0.26693337,"document":0.22830974,"documents":0.26693337,"efficient":0.05020718,"enhanced":0.15127976,"form":0.22830974,"gated":0.22701214,"generation":0.02249854,"graph":0.07157117,"guided":0.09663937,"horizon":0.2394145,"hybrid":0.16935648,"inference":0.12117253,"interleaved":0.19283832,"llm":0.01602852,"llms":0.06685298,"management":0.16709273,"memory":0.13052057,"memory management":0.17725207,"rag":0.218096,"range":0.26693337,"reasoning":0.01196808,"recall":0.26693337,"recognition":0.07662418,"term":0.18018349,"understanding":0.12740303,"use":0.21066092,"video":0.06571731,"video understanding":0.26693337}}
+{"term":"long context","context":{"inference":0.88882993,"language":0.45823723}}
+{"term":"long document","context":{"aware":1}}
+{"term":"long form","context":{"generation":1}}
+{"term":"long horizon","context":{"agents":1}}
+{"term":"long range","context":{}}
+{"term":"long term","context":{"agent":0.19082945,"agent memory":0.46502141,"enhanced":0.40111941,"graph":0.26849707,"llm":0.17608301,"management":0.42742965,"memory":0.32127631,"memory management":0.44433317}}
+{"term":"long video","context":{"understanding":1}}
+{"term":"long video understanding","context":{}}
+{"term":"longitudinal","context":{}}
+{"term":"look","context":{}}
+{"term":"lookahead","context":{}}
+{"term":"loop","context":{"based":0.33063949,"closing":0.79682847,"human":0.50570932}}
+{"term":"loops","context":{}}
+{"term":"lora","context":{"free":0.56142658,"training":0.39329253,"training free":0.72809421}}
+{"term":"loss","context":{}}
+{"term":"low","context":{"adaptive":0.14573693,"data":0.1198639,"diffusion":0.12435232,"editing":0.19838447,"efficient":0.11207893,"fine":0.13876821,"image":0.11017301,"inference":0.17182884,"languages":0.27723334,"latency":0.32216748,"learning":0.06469958,"light":0.36710162,"models":0.00546554,"rank":0.36710162,"resource":0.32216748,"resource languages":0.36710162,"resources":0.36710162,"time":0.08678168,"via":0.0291287}}
+{"term":"low latency","context":{}}
+{"term":"low light","context":{}}
+{"term":"low rank","context":{}}
+{"term":"low resource","context":{"fine":0.56182855,"languages":0.82725369}}
+{"term":"low resource languages","context":{}}
+{"term":"lower","context":{}}
+{"term":"lunar","context":{}}
+{"term":"lvlms","context":{}}
+{"term":"machine","context":{"detection":0.30648052,"learning":0.37999425,"unlearning":0.75674184,"using":0.43475953}}
+{"term":"machine learning","context":{"using":1}}
+{"term":"machine unlearning","context":{}}
+{"term":"machines","context":{}}
+{"term":"makes","context":{}}
+{"term":"making","context":{}}
+{"term":"management","context":{"enhanced":0.49982369,"graph":0.35298794,"long":0.30781104,"long term":0.47323817,"memory":0.32454471,"term":0.44893711}}
+{"term":"manifold","context":{}}
+{"term":"manipulation","context":{}}
+{"term":"map","context":{}}
+{"term":"mapping","context":{}}
+{"term":"maritime","context":{}}
+{"term":"market","context":{"financial":1}}
+{"term":"mars","context":{}}
+{"term":"mask","context":{}}
+{"term":"masked","context":{"adaptive":0.22493273,"diffusion":0.26794809,"diffusion language":0.44979968,"diffusion language models":0.50106004,"language":0.12876483,"language models":0.23892767,"models":0.11535912,"self":0.24216164,"self supervised":0.40427543,"supervised":0.29664488,"time":0.1648471}}
+{"term":"masked diffusion","context":{"language":0.50953751,"language models":0.74671287,"models":0.42754112}}
+{"term":"masked diffusion language","context":{"models":1}}
+{"term":"massive","context":{}}
+{"term":"matching","context":{"flow":0.93444608,"via":0.35610464}}
+{"term":"mathematical","context":{}}
+{"term":"mathematics","context":{}}
+{"term":"matter","context":{}}
+{"term":"matters","context":{}}
+{"term":"mean","context":{}}
+{"term":"means","context":{}}
+{"term":"measure","context":{}}
+{"term":"measurement","context":{}}
+{"term":"measures","context":{}}
+{"term":"measuring","context":{"language":1}}
+{"term":"mechanics","context":{}}
+{"term":"mechanism","context":{}}
+{"term":"mechanisms","context":{}}
+{"term":"medical","context":{"framework":0.27248627,"language":0.12998472,"language models":0.26266259,"llms":0.25881181,"models":0.08411526,"multi":0.06847645,"multi agent":0.32877597,"post":0.40566431,"reasoning":0.17085756,"vision":0.23766987,"vision language":0.31682615,"vision language models":0.54990941}}
+{"term":"medical vision","context":{"language":0.50953751,"language models":0.74671287,"models":0.42754112}}
+{"term":"medical vision language","context":{"models":1}}
+{"term":"memory","context":{"agent":0.13870805,"agentic":0.206003,"agents":0.10952467,"augmented":0.21450948,"aware":0.09999586,"causal":0.17901024,"context":0.13086126,"dynamic":0.28345358,"editing":0.19582848,"efficient":0.11509996,"enhanced":0.23973338,"framework":0.08303304,"graph":0.12057403,"grounded":0.23911521,"language":0.03293559,"llm":0.06410573,"llms":0.08695616,"local":0.41262827,"long":0.19512008,"long term":0.28866236,"management":0.26337277,"multi":0.03776694,"need":0.31688628,"reasoning":0.0718832,"term":0.2689417}}
+{"term":"memory augmented","context":{}}
+{"term":"memory management","context":{"enhanced":0.52531127,"graph":0.37655775,"long":0.33079081,"long term":0.49837853,"term":0.47376008}}
+{"term":"memristor","context":{"based":0.59086501,"recognition":0.80677044}}
+{"term":"memristor based","context":{"recognition":1}}
+{"term":"mental","context":{"detection":0.42064555,"health":0.90722507}}
+{"term":"mental health","context":{"detection":1}}
+{"term":"merge","context":{}}
+{"term":"mesh","context":{}}
+{"term":"metadata","context":{"multi":1}}
+{"term":"method","context":{}}
+{"term":"methods","context":{"based":1}}
+{"term":"metric","context":{}}
+{"term":"micro","context":{"gesture":0.82614967,"recognition":0.56345073}}
+{"term":"micro gesture","context":{"recognition":1}}
+{"term":"mind","context":{}}
+{"term":"minimal","context":{}}
+{"term":"minimization","context":{}}
+{"term":"mining","context":{}}
+{"term":"mirage","context":{}}
+{"term":"mitigating","context":{"hallucinations":0.77667309,"vector":0.62990389}}
+{"term":"mixing","context":{"embedding":1}}
+{"term":"mixture","context":{"expert":0.54432859,"experts":0.62137234,"models":0.185062,"routing":0.53231087}}
+{"term":"mllms","context":{}}
+{"term":"mobile","context":{"benchmark":0.32532051,"device":0.49051806,"efficient":0.27029224,"npu":0.51582852,"user":0.56073313}}
+{"term":"mobile npu","context":{"device":0.84770404,"efficient":0.53046948}}
+{"term":"mobility","context":{"human":0.81936656,"llm":0.57326995}}
+{"term":"modal","context":{"cross":0.54161429,"detection":0.30573088,"framework":0.3970457,"knowledge":0.40713482,"modeling":0.440915,"multi":0.30882439}}
+{"term":"modalities","context":{"multimodal":1}}
+{"term":"modality","context":{"bridging":1}}
+{"term":"model","context":{"aware":0.03281169,"based":0.02676491,"causal":0.10020953,"context":0.03289844,"data":0.02604025,"dataset":0.11079721,"deployment":0.20049028,"diffusion":0.05954659,"discovery":0.17377657,"distillation":0.10014858,"driven":0.15786889,"editing":0.14267377,"efficient":0.04744969,"embedding":0.170928,"embeddings":0.16765746,"estimation":0.13672149,"evaluating":0.0849808,"foundation":0.16239148,"free":0.08910934,"general":0.21543207,"heterogeneous":0.29138323,"image":0.06846482,"language":0.06770951,"large":0.07911195,"large language":0.14683415,"learning":0.03300227,"multi":0.02092512,"multi agent":0.09475884,"multimodal":0.01877358,"open":0.05729239,"open source":0.21649443,"reasoning":0.02729044,"reinforcement":0.08173672,"reinforcement learning":0.12344807,"routing":0.16238157,"scale":0.12445915,"small":0.19259737,"source":0.16157286,"sparse":0.098746,"spatial":0.13160545,"style":0.24413366,"task":0.12766374,"text":0.08677845,"text embedding":0.29138323,"tokens":0.17824589,"training":0.077079,"tuning":0.06169531,"unified":0.14269962,"using":0.11313612,"utilizing":0.29138323,"via":0.00630378,"vision":0.0216104,"vision language":0.04114616,"world":0.10366757}}
+{"term":"model agents","context":{"language":1}}
+{"term":"model based","context":{"language":0.39768413,"large":0.5349902,"large language":0.74540782}}
+{"term":"model editing","context":{}}
+{"term":"model embeddings","context":{"foundation":1}}
+{"term":"modeling","context":{"agent":0.12969794,"based":0.11508727,"concept":0.33491944,"consistency":0.34856697,"cross":0.17853436,"cross modal":0.39599572,"joint":0.35572317,"language":0.07796747,"modal":0.25120643,"multi":0.07204403,"neural":0.19681501,"next":0.36742504,"sparse":0.22745139,"time":0.10769031,"via":0.03811586,"video":0.13791506,"visual":0.18612072,"world":0.23341037}}
+{"term":"models","context":{"across":0.03702501,"action":0.05460365,"adaptation":0.01691306,"adaptive":0.00798569,"alignment":0.02540963,"analysis":0.07106336,"attention":0.03377633,"auditing":0.10345925,"autonomous":0.0176407,"autonomous driving":0.073731,"behavior":0.16823678,"behavioral":0.13167695,"better":0.13167695,"black":0.12086537,"black box":0.16823678,"box":0.12086537,"brain":0.08486019,"causal":0.04122199,"chain":0.09574362,"compression":0.07276796,"correction":0.06058832,"cross":0.0124179,"diffusion":0.06073681,"diffusion language":0.12211663,"distillation":0.03910738,"driving":0.04147382,"duplex":0.1021602,"editing":0.03096322,"evaluating":0.01102133,"evaluation":0.03593208,"experts":0.0787847,"feedback":0.05463627,"foundation":0.09179866,"full":0.10395675,"full duplex":0.13167695,"general":0.10946881,"geometric":0.16823678,"geometry":0.06614471,"geospatial":0.10481496,"guided":0.01976479,"improving":0.10588942,"inference":0.01350814,"judgment":0.16823678,"knowledge":0.0143218,"language":0.07564857,"language action":0.1207488,"languages":0.09511713,"large":0.07150972,"large language":0.12928279,"large multimodal":0.16823678,"large reasoning":0.16823678,"latent":0.03282365,"low":0.00444693,"masked":0.06406899,"masked diffusion":0.11029082,"masked diffusion language":0.16823678,"medical":0.03878889,"medical vision":0.11029082,"medical vision language":0.16823678,"mixture":0.09335751,"molecular":0.13253134,"moral":0.16823678,"more":0.12956041,"multimodal":0.02916446,"multimodal large":0.11029082,"multimodal large language":0.16823678,"open":0.04129838,"perception":0.0961711,"pre":0.07708218,"pre training":0.13167695,"probing":0.08222133,"procedural":0.12263615,"recognition":0.02900482,"reducing":0.16823678,"remote":0.0585573,"remote sensing":0.09511713,"robust":0.03617566,"routing":0.07834675,"scientific":0.02532427,"self":0.04825852,"self supervised":0.10989203,"self supervised speech":0.16823678,"sensing":0.06560037,"sensitivity":0.14084812,"series":0.05133187,"simulation":0.0783827,"spatial":0.06507193,"speech":0.06607168,"speech recognition":0.11139717,"state":0.09597151,"steering":0.10263151,"step":0.06029365,"supervised":0.05011539,"supervised speech":0.13167695,"systems":0.04355071,"tasks":0.05536997,"text":0.00830231,"through":0.02622751,"time":0.01019682,"time series":0.08426929,"tokens":0.0850441,"understanding":0.03870789,"using":0.02453658,"vision":0.07033251,"vision language":0.10234905,"vision language action":0.14826068,"visual":0.03721686,"vla":0.1043534,"world":0.07037576,"world action":0.13167695}}
+{"term":"models via","context":{"language":0.51397451,"vision":0.54299567,"vision language":0.6640677}}
+{"term":"modern","context":{}}
+{"term":"modes","context":{"failure":0.90464238,"reasoning":0.42617152}}
+{"term":"modular","context":{}}
+{"term":"module","context":{}}
+{"term":"molecular","context":{"diffusion":0.86575181,"models":0.50047358}}
+{"term":"monitoring","context":{"cameras":0.83649571,"using":0.54797348}}
+{"term":"monocular","context":{"estimation":1}}
+{"term":"monte","context":{"carlo":0.79380481,"search":0.60817261}}
+{"term":"monte carlo","context":{"search":1}}
+{"term":"moral","context":{"models":1}}
+{"term":"more","context":{"estimation":0.91229581,"models":0.40953188}}
+{"term":"mosaic","context":{}}
+{"term":"motion","context":{"generation":1}}
+{"term":"mri","context":{"brain":0.69471054,"tumor":0.71928941}}
+{"term":"multi","context":{"accident":0.16207593,"adaptation":0.03856557,"adaptive":0.0221467,"agent":0.05390927,"agent debate":0.16207593,"agent framework":0.16207593,"agent reasoning":0.16207593,"agent reinforcement":0.11667687,"agent reinforcement learning":0.14127337,"agentic":0.06655163,"attribute":0.16207593,"automated":0.07587289,"autonomous":0.02646831,"barrier":0.12817595,"bench":0.07237165,"benchmark":0.00475407,"benchmarking":0.01848497,"camera":0.12817595,"causal":0.04238485,"compression":0.05617401,"conditional":0.16207593,"context":0.01162284,"contract":0.16207593,"cross":0.02896416,"dataset":0.03033366,"debate":0.09104645,"deep":0.05791419,"detection":0.00484661,"diagnosis":0.10431329,"dialogue":0.08124939,"domain":0.05344136,"domain benchmark":0.16207593,"driven":0.08182115,"dynamic":0.0862355,"estimation":0.03128112,"evaluation":0.03466605,"evidence":0.02867724,"expert":0.08463283,"factor":0.16207593,"feedback":0.07732997,"fine":0.00347236,"fine tuning":0.02401921,"forecasting":0.0635324,"framework":0.04988356,"fusion":0.08336262,"fusion framework":0.12817595,"gaussian":0.05134192,"grounded":0.0629751,"guided":0.01513702,"identity":0.06929286,"information":0.08641271,"interaction":0.10411941,"label":0.16207593,"language model":0.05588109,"large":0.00021066,"large language":0.04572112,"large language models":0.13118244,"large scale":0.06126273,"latent":0.00450141,"learning":0.00414354,"legal":0.16207593,"level":0.02247343,"medical":0.02927987,"memory":0.02217354,"metadata":0.16207593,"modal":0.1099974,"model":0.01501307,"modeling":0.04503944,"network":0.04190191,"neural":0.00086301,"object":0.06048197,"object tracking":0.16207593,"person":0.16207593,"preserving":0.10080664,"procedural":0.13533016,"process":0.08782375,"propagation":0.16207593,"real":0.04743219,"real time":0.12611836,"reasoning":0.02399324,"reinforcement":0.04874631,"reinforcement learning":0.07056434,"retrieval":0.05477439,"routing":0.06444095,"safe":0.03113738,"scalable":0.16207593,"scale":0.04292252,"shot":0.0598228,"structured":0.04996948,"subject":0.16207593,"supervision":0.05434756,"system":0.12677065,"systems":0.07590276,"task":0.07820967,"temporal":0.06106869,"test":0.01355941,"test time":0.05949236,"test time adaptation":0.16207593,"time adaptation":0.11726259,"tracking":0.12063685,"turn":0.11878878,"turn dialogue":0.16207593,"turn reasoning":0.16207593,"understanding":0.05944031,"value":0.1194556,"video":0.01045163,"video generation":0.060376,"view":0.09963309,"vision language":0.00509412,"vision language models":0.0862355,"without":0.10675941}}
+{"term":"multi agent","context":{"adaptive":0.19471546,"automated":0.34156426,"barrier":0.43700921,"debate":0.36925366,"feedback":0.3442232,"framework":0.23313739,"learning":0.10571828,"llm":0.07147533,"medical":0.25653925,"model":0.12406439,"reasoning":0.18082517,"reinforcement":0.24288911,"reinforcement learning":0.2975003,"safe":0.25992892}}
+{"term":"multi agent debate","context":{}}
+{"term":"multi agent framework","context":{}}
+{"term":"multi agent reasoning","context":{}}
+{"term":"multi agent reinforcement","context":{"learning":0.55012191,"safe":0.83508436}}
+{"term":"multi domain","context":{"benchmark":0.77450847,"detection":0.63256353}}
+{"term":"multi domain benchmark","context":{}}
+{"term":"multi factor","context":{}}
+{"term":"multi image","context":{}}
+{"term":"multi label","context":{}}
+{"term":"multi modal","context":{"framework":1}}
+{"term":"multi object","context":{"tracking":1}}
+{"term":"multi object tracking","context":{}}
+{"term":"multi scale","context":{}}
+{"term":"multi task","context":{}}
+{"term":"multi turn","context":{"agent":0.27153174,"agents":0.35970581,"context":0.40217335,"dialogue":0.63911141,"llm":0.24879735,"reasoning":0.32485028,"via":0.24340835}}
+{"term":"multi turn dialogue","context":{}}
+{"term":"multi turn reasoning","context":{}}
+{"term":"multi view","context":{"generation":0.29946472,"identity":0.50091277,"text":0.37021536,"time":0.25513947,"via":0.23821756,"video":0.35123647,"video generation":0.52643809}}
+{"term":"multilingual","context":{"through":1}}
+{"term":"multimodal","context":{"agent":0.05580872,"alignment":0.10481291,"attributed":0.20607746,"attributed graphs":0.2458472,"aware":0.05427175,"context":0.07852294,"context aware":0.29805925,"dataset":0.14783615,"detection":0.02565593,"efficient":0.05932848,"foundation":0.15203943,"foundation models":0.21867782,"framework":0.05815447,"graph":0.0911627,"graphs":0.19638145,"image":0.06311386,"information":0.25411408,"language models":0.05018555,"large":0.09419756,"large language":0.12290574,"large language models":0.29181356,"latent":0.11040918,"learning":0.04906619,"llms":0.08280534,"modalities":0.34595374,"model":0.01965414,"models":0.03945976,"parameter":0.13624885,"parameter efficient":0.18767953,"reasoning":0.0794902,"representation":0.22384226,"representations":0.16952567,"space":0.20525067,"tokens":0.22750984,"tuning":0.07258125,"unified":0.19029632,"via":0.03191648,"visual":0.15182539,"world":0.12700926}}
+{"term":"multimodal attributed","context":{"graphs":1}}
+{"term":"multimodal attributed graphs","context":{}}
+{"term":"multimodal foundation","context":{}}
+{"term":"multimodal graph","context":{}}
+{"term":"multimodal large","context":{"language":0.50953751,"language models":0.74671287,"models":0.42754112}}
+{"term":"multimodal large language","context":{"models":1}}
+{"term":"multimodal learning","context":{}}
+{"term":"multimodal llms","context":{}}
+{"term":"multimodal models","context":{"large":0.61631934,"visual":0.78749633}}
+{"term":"multiple","context":{}}
+{"term":"multivariate","context":{"series":0.60863421,"time":0.4025199,"time series":0.68377053}}
+{"term":"multivariate time","context":{"series":1}}
+{"term":"multivariate time series","context":{}}
+{"term":"muon","context":{"spectral":1}}
+{"term":"native","context":{"agent":1}}
+{"term":"natural","context":{}}
+{"term":"need","context":{"all":0.89467655,"memory":0.44671454}}
+{"term":"net","context":{"network":1}}
+{"term":"network","context":{"change":0.37490025,"change detection":0.41536142,"detection":0.14097073,"frequency":0.38486353,"image":0.17892084,"multi":0.0619453,"net":0.46547713,"neural":0.29003541,"quality":0.30768866,"spatial":0.29600728}}
+{"term":"networks","context":{"data":0.12922269,"deep":0.19561469,"graph":0.14579999,"graph neural":0.36007668,"improve":0.29414192,"informed":0.25265984,"informed neural":0.31847648,"neural":0.25175199,"physics":0.2259729,"physics informed":0.28489035,"physics informed neural":0.36007668,"recurrent":0.29567557,"recurrent neural":0.36007668}}
+{"term":"neural","context":{"adaptive":0.1058845,"graph":0.17002507,"implicit":0.33377465,"improve":0.26715914,"informed":0.24983457,"learning":0.05276605,"modeling":0.15254929,"multi":0.00106997,"network":0.24323916,"networks":0.25435126,"operator":0.29033291,"operators":0.20400948,"physics":0.22287209,"physics informed":0.28239785,"recurrent":0.26870861,"representations":0.18679521,"robustness":0.33377465,"transformer":0.23823338,"understanding":0.18486634}}
+{"term":"neural network","context":{}}
+{"term":"neural networks","context":{"graph":0.30710894,"improve":0.51621263,"informed":0.45773924,"physics":0.42012116,"physics informed":0.50317156}}
+{"term":"neural operator","context":{}}
+{"term":"neural operators","context":{}}
+{"term":"neuro","context":{"symbolic":1}}
+{"term":"neuro symbolic","context":{}}
+{"term":"new","context":{"benchmark":1}}
+{"term":"news","context":{}}
+{"term":"next","context":{"forcing":0.76903959,"modeling":0.46520734,"prediction":0.43836086}}
+{"term":"nlp","context":{}}
+{"term":"nmt","context":{}}
+{"term":"node","context":{"graph":1}}
+{"term":"noise","context":{"parameter":1}}
+{"term":"noisy","context":{}}
+{"term":"non","context":{}}
+{"term":"nonlinear","context":{}}
+{"term":"norm","context":{}}
+{"term":"novel","context":{}}
+{"term":"npu","context":{"device":0.66925361,"efficient":0.40263823,"mobile":0.62448544}}
+{"term":"numerical","context":{}}
+{"term":"object","context":{"centric":0.46610034,"detection":0.22642553,"instance":0.45590432,"knowledge":0.23933452,"multi":0.09857907,"segmentation":0.3007887,"slot":0.40065102,"tracking":0.41129529,"video":0.19098552}}
+{"term":"object centric","context":{"slot":0.85214916,"video":0.52329897}}
+{"term":"object detection","context":{}}
+{"term":"object tracking","context":{"multi":1}}
+{"term":"observable","context":{}}
+{"term":"observation","context":{}}
+{"term":"occlusion","context":{"language":1}}
+{"term":"off","context":{"trade":1}}
+{"term":"offline","context":{"learning":1}}
+{"term":"one","context":{"pruning":0.67009623,"shot":0.56773242,"sparse":0.47817459}}
+{"term":"one shot","context":{}}
+{"term":"online","context":{"adaptation":0.4974755,"convex":0.69122832,"learning":0.25989619,"optimization":0.45516536}}
+{"term":"only","context":{}}
+{"term":"ontology","context":{}}
+{"term":"open","context":{"across":0.23313022,"agents":0.10233354,"dataset":0.21651531,"domain":0.21930381,"ended":0.43374019,"evaluating":0.20748134,"fully":0.37602828,"generation":0.10604126,"image":0.17002698,"language":0.08444375,"language models":0.13537979,"large":0.08201257,"model":0.06777708,"models":0.06314118,"source":0.34932812,"text":0.15202613,"video":0.10984156,"vision":0.11318943,"vision language":0.16899758,"vocabulary":0.43374019}}
+{"term":"open domain","context":{"generation":1}}
+{"term":"open ended","context":{}}
+{"term":"open source","context":{"dataset":0.73598741,"large":0.49147248,"model":0.46559353}}
+{"term":"open vocabulary","context":{}}
+{"term":"operational","context":{}}
+{"term":"operator","context":{"learning":0.54231713,"neural":0.84017387}}
+{"term":"operators","context":{"embedded":0.35252465,"embedded latent":0.41530785,"embedded latent transfer":0.49733737,"latent":0.25433055,"latent transfer":0.44558251,"learning":0.15130689,"neural":0.25121472,"transfer":0.3266051}}
+{"term":"optical","context":{}}
+{"term":"optimal","context":{"transport":1}}
+{"term":"optimal transport","context":{}}
+{"term":"optimization","context":{"adaptive":0.14917376,"agentic":0.18668574,"convex":0.29956409,"diffusion":0.15009765,"direct":0.29956409,"direct preference":0.37357587,"fine":0.13115748,"gradient":0.32687963,"guided":0.12808974,"hidden":0.37357587,"learning":0.076807,"online":0.2801834,"policy":0.27859,"preference":0.29956409,"reinforcement":0.1596022,"reinforcement learning":0.20082507,"via":0.06127768}}
+{"term":"orchestration","context":{"agent":1}}
+{"term":"order","context":{}}
+{"term":"oriented","context":{"llm":1}}
+{"term":"out","context":{"distribution":1}}
+{"term":"over","context":{"agents":0.59384499,"data":0.80457948}}
+{"term":"overcoming","context":{}}
+{"term":"overhead","context":{}}
+{"term":"paired","context":{}}
+{"term":"panorama","context":{}}
+{"term":"panoramic","context":{}}
+{"term":"paradigm","context":{}}
+{"term":"parallel","context":{"llm":0.70596894,"time":0.70824279}}
+{"term":"parameter","context":{"adapter":0.35787581,"data":0.17026535,"efficient":0.22888497,"efficient fine":0.38862549,"efficient fine tuning":0.42483479,"fine":0.23893558,"fine tuning":0.30234233,"learning":0.06818547,"multimodal":0.14949865,"noise":0.46642811,"tuning":0.25685898}}
+{"term":"parameter efficient","context":{"adapter":0.56102303,"data":0.30697582,"fine":0.37222058,"fine tuning":0.45808098,"multimodal":0.27885519,"tuning":0.40604489}}
+{"term":"parameter efficient fine","context":{"data":0.66786118,"tuning":0.74428586}}
+{"term":"parametric","context":{}}
+{"term":"part","context":{}}
+{"term":"pass","context":{}}
+{"term":"passive","context":{}}
+{"term":"patch","context":{"learning":1}}
+{"term":"patches","context":{}}
+{"term":"path","context":{"based":1}}
+{"term":"pathology","context":{"performance":1}}
+{"term":"patient","context":{"level":1}}
+{"term":"patient level","context":{"learning":1}}
+{"term":"pattern","context":{}}
+{"term":"patterns","context":{}}
+{"term":"peer","context":{"review":0.80359539,"scientific":0.59517598}}
+{"term":"peer review","context":{}}
+{"term":"perception","context":{"cross":0.66447461,"language":0.37427073,"language models":0.56944948,"models":0.30679342}}
+{"term":"performance","context":{"pathology":1}}
+{"term":"period","context":{}}
+{"term":"periodic","context":{}}
+{"term":"persistent","context":{}}
+{"term":"person","context":{"multi":1}}
+{"term":"persona","context":{}}
+{"term":"personal","context":{}}
+{"term":"personality","context":{}}
+{"term":"personalized","context":{}}
+{"term":"perspective","context":{}}
+{"term":"perspectives","context":{}}
+{"term":"pet","context":{}}
+{"term":"phase","context":{"projection":0.730782,"transitions":0.68261092}}
+{"term":"phase transitions","context":{}}
+{"term":"phrasing","context":{}}
+{"term":"physical","context":{"reasoning":1}}
+{"term":"physics","context":{"aware":0.18630479,"informed":0.4021936,"informed neural":0.45583773,"informed neural networks":0.50963462,"learning":0.14383689,"networks":0.29222546,"neural":0.28527019,"neural networks":0.38542379}}
+{"term":"physics informed","context":{"networks":0.5320555,"neural":0.52201093,"neural networks":0.66664948}}
+{"term":"physics informed neural","context":{"networks":1}}
+{"term":"physiological","context":{}}
+{"term":"pipeline","context":{}}
+{"term":"pixel","context":{}}
+{"term":"planning","context":{}}
+{"term":"platform","context":{}}
+{"term":"point","context":{"based":0.17036178,"cloud":0.50166896,"clouds":0.47036206,"framework":0.18391875,"segmentation":0.29790125,"semantic":0.30066345,"semantic segmentation":0.44814947,"sparse":0.27618721,"via":0.08931717}}
+{"term":"point cloud","context":{}}
+{"term":"point clouds","context":{"based":1}}
+{"term":"policies","context":{}}
+{"term":"policy","context":{"distillation":0.46324988,"latent":0.31528601,"learning":0.20878773,"llm":0.16834773,"optimization":0.49568741,"reasoning":0.12436981,"reinforcement":0.36711678,"reinforcement learning":0.44046348,"via":0.15525573}}
+{"term":"policy optimization","context":{}}
+{"term":"political","context":{}}
+{"term":"pose","context":{"aware":0.48300097,"estimation":0.7437953,"vision":0.46203745}}
+{"term":"pose estimation","context":{"vision":1}}
+{"term":"position","context":{}}
+{"term":"positional","context":{}}
+{"term":"post","context":{"activations":0.36931094,"bit":0.32117524,"data":0.21616368,"llms":0.17965938,"medical":0.31316868,"quantization":0.34373715,"training":0.28381381,"training quantization":0.45591754,"via":0.08968977,"weights":0.41081196}}
+{"term":"post training","context":{"activations":0.46559473,"bit":0.41399202,"data":0.30141694,"llms":0.26228339,"quantization":0.43817897,"weights":0.51008489}}
+{"term":"post training quantization","context":{"activations":0.57834777,"bit":0.52227573,"weights":0.62669125}}
+{"term":"power","context":{}}
+{"term":"pre","context":{"language":0.37670722,"llm":0.45793002,"models":0.29559308,"training":0.74901035}}
+{"term":"pre training","context":{"language":0.75758729,"models":0.65273386}}
+{"term":"precedes","context":{}}
+{"term":"precision","context":{}}
+{"term":"predict","context":{}}
+{"term":"predicting","context":{}}
+{"term":"prediction","context":{"affinity":0.23406476,"based":0.08415806,"binding":0.23406476,"binding affinity":0.25587628,"data":0.12989771,"detection":0.07239016,"distillation":0.18056483,"drug":0.30488148,"estimation":0.1838602,"guided":0.11683925,"interaction":0.29161934,"learning":0.03052044,"level":0.17517082,"ligand":0.22540871,"ligand binding":0.25587628,"ligand binding affinity":0.28899011,"next":0.28688752,"protein":0.21094362,"protein ligand":0.23406476,"protein ligand binding":0.27034137,"using":0.14103635,"world":0.17812116}}
+{"term":"predictions","context":{}}
+{"term":"predictive","context":{}}
+{"term":"preference","context":{"direct":0.70748729,"fine":0.42251307,"learning":0.25294343,"optimization":0.50691624}}
+{"term":"preference learning","context":{}}
+{"term":"preference optimization","context":{"direct":0.84119709,"fine":0.54072864}}
+{"term":"preserving","context":{"action":0.56569528,"identity":0.77617553,"multi":0.27846077}}
+{"term":"pretraining","context":{"graph":1}}
+{"term":"principles","context":{}}
+{"term":"prior","context":{}}
+{"term":"priors","context":{}}
+{"term":"prism","context":{}}
+{"term":"privacy","context":{"auditing":0.68160705,"unlearning":0.73171841}}
+{"term":"privacy auditing","context":{}}
+{"term":"proactive","context":{}}
+{"term":"probabilistic","context":{"systems":1}}
+{"term":"probabilities","context":{}}
+{"term":"probes","context":{}}
+{"term":"probing","context":{"beyond":0.49925222,"human":0.3708671,"large":0.23717614,"llm":0.21407158,"models":0.17203022,"reasoning":0.17358279,"reasoning models":0.58044953,"visual":0.33834688}}
+{"term":"problem","context":{"reasoning":1}}
+{"term":"problems","context":{}}
+{"term":"procedural","context":{"models":0.64331357,"multi":0.7656028}}
+{"term":"process","context":{"agents":0.31388334,"deep":0.51859795,"learning":0.24103986,"multi":0.21674694,"research":0.72626026}}
+{"term":"production","context":{"agents":0.35379461,"five":0.86830655,"llm":0.34766811}}
+{"term":"production llm","context":{}}
+{"term":"profiling","context":{"based":1}}
+{"term":"progress","context":{}}
+{"term":"progressive","context":{}}
+{"term":"projection","context":{"phase":1}}
+{"term":"prompt","context":{}}
+{"term":"prompting","context":{}}
+{"term":"prompts","context":{}}
+{"term":"propagation","context":{"multi":1}}
+{"term":"protein","context":{"affinity":0.31024958,"affinity prediction":0.32075517,"binding":0.31024958,"binding affinity":0.33318064,"binding affinity prediction":0.3483882,"curvature":0.29312214,"ligand":0.30114922,"ligand binding":0.33318064,"ligand binding affinity":0.36799414,"prediction":0.22177099}}
+{"term":"protein ligand","context":{"affinity":0.38103038,"affinity prediction":0.39299528,"binding":0.38103038,"binding affinity":0.40714676,"binding affinity prediction":0.42446678,"curvature":0.36152379,"prediction":0.28026136}}
+{"term":"protein ligand binding","context":{"affinity":0.53082503,"affinity prediction":0.54578797,"curvature":0.5064307,"prediction":0.40480641}}
+{"term":"provably","context":{"learning":1}}
+{"term":"provenance","context":{}}
+{"term":"provides","context":{}}
+{"term":"proving","context":{}}
+{"term":"pruning","context":{"one":0.86306952,"training":0.50508515}}
+{"term":"pseudo","context":{}}
+{"term":"public","context":{}}
+{"term":"quality","context":{"agent":0.20767321,"assessment":0.47282372,"dose":0.52768451,"image":0.27656153,"llm":0.1686545,"network":0.37304904,"trade":0.45908869}}
+{"term":"quality assessment","context":{"image":1}}
+{"term":"quantization","context":{"activations":0.35810415,"bit":0.35017595,"llms":0.21385929,"llms via":0.47216637,"post":0.32029875,"post training":0.38086857,"training":0.1738149,"vector":0.43880531,"via":0.10023703}}
+{"term":"quantum","context":{"classical":0.49654764,"hybrid":0.39163777,"hybrid classical":0.54775008,"variational":0.54775008}}
+{"term":"query","context":{}}
+{"term":"question","context":{"generation":1}}
+{"term":"question generation","context":{}}
+{"term":"rag","context":{"benchmark":0.52129619,"long":0.53666888,"retrieval":0.66350342}}
+{"term":"random","context":{}}
+{"term":"range","context":{"long":1}}
+{"term":"rank","context":{"low":1}}
+{"term":"ranking","context":{}}
+{"term":"rankings","context":{"evaluation":1}}
+{"term":"rate","context":{}}
+{"term":"ratios","context":{}}
+{"term":"real","context":{"agents":0.2595146,"benchmarking":0.45532709,"framework":0.30364516,"multi":0.14315975,"reasoning":0.29512964,"time":0.43040087,"via":0.12278891,"world":0.57027256}}
+{"term":"real time","context":{"multi":0.66425728,"via":0.74750402}}
+{"term":"real world","context":{"agents":0.58475993,"benchmarking":0.8112064}}
+{"term":"realistic","context":{}}
+{"term":"reason","context":{}}
+{"term":"reasoning","context":{"adaptive":0.01034193,"agent":0.05760725,"alignment":0.05216084,"based":0.00866719,"benchmark":0.03494169,"benchmarking":0.04649696,"better":0.18198624,"causal":0.06317608,"chain":0.14488738,"compositional":0.15407849,"consistency":0.15498399,"debate":0.12032248,"evidence":0.09788532,"failure":0.16423435,"failure modes":0.22163279,"framework":0.061172,"free":0.0566228,"generative":0.12044373,"graph":0.05336094,"grounding":0.22163279,"guided":0.01139828,"human":0.07174483,"inheritance":0.22163279,"interactive":0.19469375,"interface":0.22163279,"language model":0.13089785,"large":0.02415495,"large language":0.06829471,"large language model":0.18958411,"latent":0.03734695,"llm":0.0425828,"llms":0.06040379,"long":0.01228504,"medical":0.08544134,"memory":0.0493579,"model":0.02289908,"modes":0.18198624,"multi":0.02806047,"multi agent":0.11588814,"multi turn":0.12999544,"multimodal":0.06371098,"physical":0.22163279,"policy":0.05934664,"probing":0.08996792,"problem":0.22163279,"real":0.11435919,"reinforcement":0.03996253,"reinforcement learning":0.07496202,"robust":0.0997411,"scientific":0.08413129,"shared":0.15708637,"spatial":0.13937768,"structured":0.11520357,"summarization":0.18198624,"table":0.22163279,"task":0.10693072,"temporal":0.07845628,"thought":0.16435195,"turn":0.0935853,"understanding":0.08116786,"verifiable":0.17218212,"vision language":0.01166186,"why":0.22163279}}
+{"term":"reasoning framework","context":{}}
+{"term":"reasoning models","context":{"large":0.36959807,"probing":0.59915123,"thought":0.71022184}}
+{"term":"recall","context":{"long":1}}
+{"term":"recipe","context":{}}
+{"term":"recognition","context":{"action":0.13835617,"adversarial":0.21330229,"automatic":0.23305366,"automatic speech":0.27251593,"based":0.09977578,"efficient":0.0860652,"face":0.28889426,"gesture":0.27251593,"human":0.11259972,"long":0.07828794,"memristor":0.27251593,"memristor based":0.31197821,"micro":0.28289587,"micro gesture":0.31197821,"models":0.03130749,"robust":0.17137864,"self":0.11235543,"self supervised":0.20953925,"skeleton":0.24943198,"skeleton based":0.24943198,"speech":0.17772509,"supervised":0.14501699}}
+{"term":"reconstruction","context":{"based":0.37476403,"framework":0.40201439,"graph":0.45687693,"transformer":0.69942821}}
+{"term":"recovery","context":{"data":0.81408003,"learning":0.58075271}}
+{"term":"recurrent","context":{"networks":0.51169933,"neural":0.46027778,"refinement":0.72547099}}
+{"term":"recurrent neural","context":{"networks":1}}
+{"term":"recursive","context":{}}
+{"term":"reducing","context":{"models":1}}
+{"term":"reference","context":{}}
+{"term":"refinement","context":{"aware":0.49739827,"recurrent":0.86752231}}
+{"term":"reflection","context":{}}
+{"term":"register","context":{}}
+{"term":"registers","context":{"transformers":1}}
+{"term":"regression","context":{}}
+{"term":"regressive","context":{"auto":1}}
+{"term":"reinforcement","context":{"agent":0.18178959,"agentic":0.35163373,"based":0.13587152,"fine tuning":0.31503989,"learning":0.31726163,"model":0.14791415,"multi":0.12295119,"multi agent":0.33571688,"optimization":0.29224521,"policy":0.37780734,"reasoning":0.08618625,"safe":0.43057723,"training":0.12476298,"tuning":0.19666762,"via":0.00492768}}
+{"term":"reinforcement learning","context":{"agent":0.24009086,"agentic":0.39859236,"based":0.15056251,"model":0.20847771,"multi":0.16609597,"multi agent":0.38373848,"optimization":0.34316996,"policy":0.42301803,"reasoning":0.15087217,"safe":0.47226381}}
+{"term":"rejection","context":{"sampling":1}}
+{"term":"rejection sampling","context":{}}
+{"term":"relative","context":{}}
+{"term":"reliability","context":{}}
+{"term":"reliable","context":{}}
+{"term":"remote","context":{"detection":0.26494225,"language":0.17202612,"models":0.12637616,"segmentation":0.47543613,"sensing":0.67939493,"sparse":0.44342384}}
+{"term":"remote sensing","context":{"detection":0.47202876,"language":0.34447368,"models":0.28180551,"segmentation":0.76099434}}
+{"term":"removal","context":{}}
+{"term":"rendering","context":{}}
+{"term":"repair","context":{}}
+{"term":"report","context":{}}
+{"term":"reports","context":{}}
+{"term":"representation","context":{"action":0.31601295,"alignment":0.35261852,"based":0.20317411,"multimodal":0.29668611,"space":0.46412965,"world":0.31280748,"world action":0.57725971}}
+{"term":"representation alignment","context":{}}
+{"term":"representation space","context":{}}
+{"term":"representational","context":{}}
+{"term":"representations","context":{"discrete":0.47017257,"large":0.14485735,"learned":0.47017257,"level":0.26122222,"multimodal":0.17389221,"neural":0.22550627,"self":0.21676106,"self supervised":0.3417182,"supervised":0.25875668,"tokens":0.35471291,"video":0.17615413}}
+{"term":"reproducibility","context":{}}
+{"term":"reproducible","context":{}}
+{"term":"research","context":{"agents":0.49475436,"process":0.86903287}}
+{"term":"residual","context":{}}
+{"term":"residuals","context":{}}
+{"term":"resistant","context":{}}
+{"term":"resolution","context":{"adaptive":0.57905833,"high":0.81528612}}
+{"term":"resource","context":{"fine":0.44225633,"languages":0.68902417,"low":0.57415593}}
+{"term":"resource languages","context":{"low":1}}
+{"term":"resources","context":{"low":1}}
+{"term":"response","context":{}}
+{"term":"rethinking","context":{"through":1}}
+{"term":"retrieval","context":{"augmented":0.32670951,"augmented generation":0.41267899,"composed":0.33632284,"composed image":0.41267899,"evidence":0.22310569,"generation":0.13296979,"guided":0.15412356,"hybrid":0.30641222,"image":0.1653982,"multi":0.07784006,"rag":0.33632284,"value":0.32849902}}
+{"term":"retrieval augmented","context":{"generation":1}}
+{"term":"retrieval augmented generation","context":{}}
+{"term":"retrieve","context":{}}
+{"term":"reuse","context":{}}
+{"term":"reveal","context":{"language":1}}
+{"term":"reverse","context":{}}
+{"term":"review","context":{"generation":0.34465121,"peer":0.77178136,"scientific":0.53438663}}
+{"term":"revisiting","context":{}}
+{"term":"reward","context":{"graph":0.67735482,"via":0.40849636,"video":0.61181792}}
+{"term":"rewriting","context":{}}
+{"term":"rgb","context":{}}
+{"term":"riemannian","context":{}}
+{"term":"right","context":{}}
+{"term":"risk","context":{"llm":1}}
+{"term":"robotic","context":{}}
+{"term":"robust","context":{"classification":0.46140558,"data":0.24256938,"dataset":0.34567353,"detection":0.1802679,"environments":0.53303579,"image":0.22541352,"llm":0.1743169,"models":0.06496543,"reasoning":0.16517285,"recognition":0.285131,"speech":0.31329098}}
+{"term":"robustness","context":{"neural":1}}
+{"term":"role","context":{}}
+{"term":"route","context":{}}
+{"term":"routing","context":{"expert":0.52666176,"language":0.18281113,"mixture":0.58376477,"model":0.27313886,"models":0.17031837,"multi":0.15108007,"task":0.47115581}}
+{"term":"run","context":{}}
+{"term":"runtime","context":{"agents":0.40292632,"enforcement":0.91523242}}
+{"term":"runtime enforcement","context":{}}
+{"term":"safe","context":{"agent":0.11544003,"agent reinforcement":0.36830087,"agent reinforcement learning":0.40891478,"constraint":0.49451609,"learning":0.15775954,"multi":0.05141428,"multi agent":0.23519623,"multi agent reinforcement":0.40891478,"reinforcement":0.28187832,"reinforcement learning":0.33129316}}
+{"term":"safety","context":{"deployed":1}}
+{"term":"saliency","context":{}}
+{"term":"sam","context":{}}
+{"term":"sample","context":{}}
+{"term":"sampling","context":{"diffusion":0.39610626,"rejection":0.76946702,"through":0.5010193}}
+{"term":"satellite","context":{}}
+{"term":"scaffold","context":{}}
+{"term":"scalable","context":{"multi":1}}
+{"term":"scalar","context":{}}
+{"term":"scale","context":{"across":0.25469506,"benchmark":0.20072421,"billion":0.45892201,"dataset":0.27123709,"evidence":0.26104836,"foundation":0.21071514,"foundation model":0.40511176,"high":0.33347568,"intelligence":0.34764823,"large":0.23598466,"model":0.14655203,"multi":0.07044477,"via":0.03413052,"video":0.13652712}}
+{"term":"scaling","context":{"test":0.58445176,"test time":0.69977189,"time":0.4107742}}
+{"term":"scenario","context":{}}
+{"term":"scenarios","context":{}}
+{"term":"scene","context":{"via":1}}
+{"term":"schr","context":{"dinger":1}}
+{"term":"schr dinger","context":{}}
+{"term":"science","context":{"agents":0.2490074,"coding":0.49666608,"coding agents":0.59352443,"social":0.58227731}}
+{"term":"scientific","context":{"agent":0.20677499,"agents":0.238678,"discovery":0.49251506,"generation":0.17835305,"language":0.08766582,"models":0.04776763,"peer":0.51604122,"reasoning":0.14633666,"review":0.4824338,"vision":0.18133252,"vision language":0.25018425}}
+{"term":"scientific discovery","context":{}}
+{"term":"scientific reasoning","context":{}}
+{"term":"score","context":{}}
+{"term":"screening","context":{}}
+{"term":"search","context":{"agents":0.17516905,"benchmarking":0.1876026,"carlo":0.37196446,"evaluating":0.22205868,"monte":0.37196446,"monte carlo":0.42114897,"search agents":0.32733642,"search tasks":0.34319337,"tasks":0.24869014,"tree":0.37940986}}
+{"term":"search agents","context":{"benchmarking":0.39485682,"search":0.4747099,"search tasks":0.6204977,"tasks":0.48344721}}
+{"term":"search tasks","context":{"agents":0.36391428,"search":0.58279453,"search agents":0.72657892}}
+{"term":"see","context":{}}
+{"term":"seeing","context":{}}
+{"term":"segmentation","context":{"detection":0.122415,"instance":0.38520165,"language":0.06589387,"object":0.26128302,"point":0.267158,"remote":0.28920902,"remote sensing":0.33720534,"semantic":0.30093242,"sensing":0.29845528,"supervision":0.28067383,"vision":0.13108555,"vision language":0.17900609,"wavelet":0.43319796}}
+{"term":"select","context":{}}
+{"term":"selection","context":{"adaptive":0.70129632,"data":0.71286988}}
+{"term":"selective","context":{"detection":1}}
+{"term":"self","context":{"agent":0.09173683,"agents":0.04702249,"aware":0.08953367,"contrastive":0.29348017,"distillation":0.20916757,"evolving":0.32905919,"learning":0.04592578,"llm":0.06456972,"llm agents":0.27603644,"masked":0.18252877,"models":0.06549438,"recognition":0.14126873,"representations":0.21196595,"speech":0.16254995,"supervised":0.26855009,"supervised representations":0.37984574,"supervised speech":0.33022833,"training":0.14511568,"vision":0.06752932,"visual":0.13644052,"world":0.13354907,"world models":0.37984574}}
+{"term":"self distillation","context":{"training":1}}
+{"term":"self evolving","context":{"agent":1}}
+{"term":"self supervised","context":{"masked":0.49612166,"models":0.24281812,"recognition":0.42894561,"representations":0.54404875,"speech":0.46359387}}
+{"term":"self supervised representations","context":{}}
+{"term":"self supervised speech","context":{"models":1}}
+{"term":"semantic","context":{"alignment":0.24953884,"based":0.17767223,"framework":0.2558803,"guided":0.22297706,"image":0.20857359,"point":0.34879495,"segmentation":0.38928052,"supervision":0.36627877,"via":0.14995148,"vlm":0.56358112}}
+{"term":"semantic alignment","context":{}}
+{"term":"semantic segmentation","context":{"point":0.69531841,"supervision":0.71870182}}
+{"term":"semi","context":{}}
+{"term":"sensing","context":{"detection":0.30641298,"language":0.20478354,"models":0.15485271,"remote":0.74310589,"segmentation":0.53664613}}
+{"term":"sensitive","context":{}}
+{"term":"sensitivity","context":{"language":0.70928665,"models":0.70492017}}
+{"term":"sensor","context":{}}
+{"term":"sequence","context":{}}
+{"term":"sequential","context":{}}
+{"term":"series","context":{"embeddings":0.37140916,"forecasting":0.38491485,"foundation":0.25940727,"models":0.08237371,"multivariate":0.42815157,"multivariate time":0.52113908,"systems":0.31828713,"time":0.2891571}}
+{"term":"series forecasting","context":{"time":1}}
+{"term":"series foundation","context":{"time":1}}
+{"term":"serving","context":{"llm":1}}
+{"term":"sets","context":{}}
+{"term":"settings","context":{}}
+{"term":"sgd","context":{}}
+{"term":"shape","context":{}}
+{"term":"shared","context":{"aware":0.41735351,"learning":0.28062291,"reasoning":0.39358439,"task":0.76951813}}
+{"term":"shared task","context":{}}
+{"term":"shift","context":{}}
+{"term":"shifts","context":{"llm":1}}
+{"term":"shot","context":{"generalization":0.47894439,"generalized":0.45132516,"multi":0.11030451,"one":0.51920641,"zero":0.53401825}}
+{"term":"shot generalization","context":{"zero":1}}
+{"term":"side","context":{}}
+{"term":"sign","context":{"via":1}}
+{"term":"signal","context":{"free":0.8122641,"training":0.58328984}}
+{"term":"signals","context":{}}
+{"term":"simulated","context":{"based":1}}
+{"term":"simulation","context":{"agent":0.49225817,"evaluating":0.62107514,"human":0.56466008,"models":0.2304486}}
+{"term":"simulator","context":{}}
+{"term":"simultaneous","context":{}}
+{"term":"single","context":{"beyond":1}}
+{"term":"size","context":{}}
+{"term":"skeleton","context":{"action":0.4358701,"action recognition":0.69682746,"based":0.29841731,"recognition":0.48517611}}
+{"term":"skeleton based","context":{"action":0.47680683,"action recognition":0.73561234,"recognition":0.48117537}}
+{"term":"sketch","context":{}}
+{"term":"skill","context":{"agent":0.46335404,"evolution":0.88617325}}
+{"term":"skill evolution","context":{}}
+{"term":"slot","context":{"identity":0.4941188,"object":0.47702064,"object centric":0.64686763,"video":0.33145164}}
+{"term":"small","context":{"llms":0.4034887,"model":0.40272885,"study":0.66438172,"training":0.48332522}}
+{"term":"small llms","context":{}}
+{"term":"smart","context":{}}
+{"term":"social","context":{"agents":0.21696526,"coding":0.45558612,"coding agents":0.54890982,"human":0.35960075,"science":0.56102824}}
+{"term":"social science","context":{"agents":0.33212771,"coding":0.61034086,"coding agents":0.71914895}}
+{"term":"solving","context":{}}
+{"term":"source","context":{"dataset":0.56062137,"detection":0.37353243,"large":0.33876298,"model":0.31528195,"open":0.57620668}}
+{"term":"space","context":{"latent":0.55584804,"learning":0.23869034,"multimodal":0.37356878,"representation":0.63733852,"via":0.297163}}
+{"term":"sparse","context":{"attention":0.24948102,"autoencoders":0.40782994,"data":0.1452767,"dense":0.3726673,"design":0.32120965,"language":0.05219671,"learning":0.06382521,"model":0.09887741,"modeling":0.19845387,"one":0.3310033,"point":0.24415576,"remote":0.2658926,"sparsity":0.36051749,"supervision":0.26077358,"training":0.11219802,"via":0.0433016}}
+{"term":"sparse attention","context":{}}
+{"term":"sparse autoencoders","context":{}}
+{"term":"sparsity","context":{"dense":0.80494246,"sparse":0.59335288}}
+{"term":"spatial","context":{"action":0.39894137,"cross":0.39350348,"model":0.24876593,"models":0.15896609,"network":0.52752538,"reasoning":0.31398057,"via":0.15600598,"world":0.44456878}}
+{"term":"spatial reasoning","context":{}}
+{"term":"spatially","context":{}}
+{"term":"spatio","context":{"temporal":0.83117585,"video":0.55600963}}
+{"term":"spatio temporal","context":{"video":1}}
+{"term":"spatiotemporal","context":{"through":0.75100745,"visual":0.66029373}}
+{"term":"specific","context":{}}
+{"term":"spectral","context":{"embedded":0.52580827,"learning":0.26038913,"muon":0.72475961,"video":0.36117402}}
+{"term":"spectral learning","context":{}}
+{"term":"speculative","context":{"accelerating":0.58971252,"decoding":0.5546826,"verification":0.54952375,"via":0.20637346}}
+{"term":"speech","context":{"automatic":0.28072309,"based":0.07362589,"conversations":0.37091871,"data":0.12483841,"dialogue":0.23701305,"duplex":0.28941096,"full":0.26661126,"full duplex":0.3258209,"language":0.03405742,"models":0.08150171,"recognition":0.20310567,"robust":0.21519563,"self":0.14774343,"self supervised":0.25880587,"supervised":0.18506932,"text":0.15189007,"translation":0.25760378,"tts":0.37091871}}
+{"term":"speech language","context":{}}
+{"term":"speech models","context":{}}
+{"term":"speech recognition","context":{"automatic":0.85876557,"based":0.42298335,"models":0.28914839}}
+{"term":"speech translation","context":{}}
+{"term":"spiking","context":{"efficient":0.7447256,"time":0.6673708}}
+{"term":"splatting","context":{"feed":0.48033353,"feed forward":0.5165597,"forward":0.46160495,"gaussian":0.52003956,"via":0.13756999}}
+{"term":"spoken","context":{}}
+{"term":"stabilizing","context":{}}
+{"term":"stable","context":{}}
+{"term":"stage","context":{"two":1}}
+{"term":"stance","context":{"aware":0.66700885,"detection":0.74504979}}
+{"term":"stance detection","context":{"aware":1}}
+{"term":"standardized","context":{}}
+{"term":"state","context":{"art":0.85484194,"efficient":0.4016503,"models":0.21024701,"via":0.2524252}}
+{"term":"states","context":{}}
+{"term":"statistics","context":{}}
+{"term":"steering","context":{"language":0.56290175,"language models":0.72272373,"models":0.40101376}}
+{"term":"step","context":{"diffusion":0.25470143,"few":0.58872551,"image":0.24387592,"level":0.33738843,"models":0.09946292,"time":0.20563173,"via":0.12824989,"wise":0.58872551}}
+{"term":"step image","context":{}}
+{"term":"step level","context":{}}
+{"term":"step wise","context":{}}
+{"term":"stereo","context":{}}
+{"term":"still","context":{}}
+{"term":"stochastic","context":{}}
+{"term":"stories","context":{}}
+{"term":"story","context":{"generation":1}}
+{"term":"strategic","context":{}}
+{"term":"strategy","context":{}}
+{"term":"streaming","context":{}}
+{"term":"stronger","context":{}}
+{"term":"structural","context":{"cross":0.53679237,"generation":0.40208947,"graph":0.50418627,"knowledge":0.54403512}}
+{"term":"structure","context":{"image":0.82881084,"via":0.5595289}}
+{"term":"structured","context":{"context":0.2793618,"context learning":0.56546948,"data":0.31111965,"learning":0.14874846,"llm":0.24226764,"llm reasoning":0.60807339,"multi":0.10593531,"reasoning":0.20883143}}
+{"term":"study","context":{"case":0.42894784,"controlled":0.29057658,"deep":0.23151191,"deep learning":0.36677837,"empirical":0.42894784,"fine":0.17936632,"fine tuning":0.23674438,"learning":0.06856996,"llm":0.08961596,"small":0.33027585,"time":0.11938667,"trade":0.32662519,"tuning":0.16874907}}
+{"term":"style","context":{"model":0.68697315,"training":0.7266828}}
+{"term":"stylometric","context":{}}
+{"term":"subject","context":{"multi":1}}
+{"term":"subspace","context":{"llm":1}}
+{"term":"subspaces","context":{}}
+{"term":"summarization","context":{"llm":0.71506663,"reasoning":0.69905631}}
+{"term":"superposition","context":{}}
+{"term":"supervised","context":{"classification":0.40938368,"fine":0.22592619,"fine tuning":0.29574605,"learning":0.06431888,"masked":0.26932782,"models":0.08192558,"recognition":0.21962878,"representations":0.30478585,"self":0.32347721,"speech":0.24526269,"tuning":0.21300671,"via":0.04652498,"weakly":0.50700246}}
+{"term":"supervised fine","context":{"tuning":1}}
+{"term":"supervised fine tuning","context":{}}
+{"term":"supervised representations","context":{"self":1}}
+{"term":"supervised speech","context":{"models":0.4759384,"self":0.87947862}}
+{"term":"supervision","context":{"language":0.11477306,"multi":0.09188943,"segmentation":0.33518069,"semantic":0.33813889,"semantic segmentation":0.4960904,"sparse":0.31591708,"vision":0.19262496,"vision language":0.24985167,"weak":0.5534076}}
+{"term":"support","context":{}}
+{"term":"surface","context":{}}
+{"term":"surveillance","context":{}}
+{"term":"survey","context":{}}
+{"term":"survival","context":{"clinical":1}}
+{"term":"swe","context":{"bench":0.81012469,"benchmark":0.58625761}}
+{"term":"swe bench","context":{"benchmark":1}}
+{"term":"switching","context":{"language":1}}
+{"term":"symbolic","context":{"neuro":1}}
+{"term":"synchronization","context":{}}
+{"term":"synthesis","context":{"code":1}}
+{"term":"synthetic","context":{"data":0.74653712,"generation":0.54421826,"via":0.38276469}}
+{"term":"system","context":{"llm":0.78481137,"multi":0.61973471}}
+{"term":"systematic","context":{"llm":1}}
+{"term":"systems","context":{"based":0.16509372,"dynamical":0.53973982,"llm":0.14249874,"models":0.07429149,"multi":0.13963881,"probabilistic":0.5762216,"series":0.3383463,"time":0.1842147,"time series":0.39453299}}
+{"term":"table","context":{"reasoning":1}}
+{"term":"tabular","context":{}}
+{"term":"tactile","context":{}}
+{"term":"target","context":{}}
+{"term":"task","context":{"aware":0.31093345,"fine":0.32879459,"model":0.21630721,"multi":0.18469808,"reasoning":0.21592276,"routing":0.47459289,"shared":0.62017669,"vision":0.24048315}}
+{"term":"task aware","context":{}}
+{"term":"tasks","context":{"across":0.34367983,"agents":0.2356197,"benchmark":0.29264893,"evaluating":0.35709435,"language":0.13329395,"language models":0.21226904,"models":0.11380632,"search":0.37994994,"search agents":0.50931083,"training":0.18309867,"world":0.31645831}}
+{"term":"taxonomy","context":{}}
+{"term":"teacher","context":{"aligned":0.72081723,"distillation":0.52413899,"generation":0.38711053,"via":0.23631819}}
+{"term":"teaching","context":{}}
+{"term":"techniques","context":{}}
+{"term":"temperature","context":{}}
+{"term":"temporal","context":{"aware":0.29175011,"causal":0.40792854,"detection":0.2219624,"multi":0.14198389,"reasoning":0.15597043,"spatio":0.67020088,"time":0.22617872,"via":0.11956381,"video":0.37430086}}
+{"term":"tensor","context":{}}
+{"term":"term","context":{"agent":0.17099301,"agent memory":0.44861449,"enhanced":0.38391322,"graph":0.24963207,"llm":0.15606212,"long":0.30354625,"management":0.41055254,"memory":0.30307146,"memory management":0.42766749}}
+{"term":"test","context":{"adaptation":0.26648321,"agent":0.12229519,"controlled":0.34000309,"generative":0.32740313,"language":0.07605254,"level":0.24349492,"llm":0.10945356,"multi":0.02238406,"scaling":0.38429596,"time":0.23635526,"time adaptation":0.43175202,"time scaling":0.47299448}}
+{"term":"test time","context":{"adaptation":0.38858498,"controlled":0.47204362,"generative":0.45774034,"level":0.36248902,"multi":0.11148737,"scaling":0.52232421}}
+{"term":"test time adaptation","context":{"multi":1}}
+{"term":"test time scaling","context":{}}
+{"term":"text","context":{"alignment":0.2350689,"attributed":0.2850891,"attributed graphs":0.33081666,"audio":0.31668295,"based":0.10244692,"diffusion":0.12823724,"embedding":0.29824316,"generation":0.18700939,"graphs":0.27394055,"guided":0.16906451,"image":0.20817472,"image models":0.4432397,"language":0.01839958,"llms":0.09637187,"model":0.10445853,"models":0.0129159,"multi view":0.2655657,"open":0.15469074,"speech":0.19155956,"via":0.08717291}}
+{"term":"text attributed","context":{"graphs":0.84225718,"llms":0.53907591}}
+{"term":"text attributed graphs","context":{"llms":1}}
+{"term":"text embedding","context":{"model":1}}
+{"term":"text generation","context":{"alignment":1}}
+{"term":"texts","context":{"detecting":0.90574394,"llm":0.42382534}}
+{"term":"textual","context":{}}
+{"term":"theoretic","context":{}}
+{"term":"theory","context":{"learning":1}}
+{"term":"thermal","context":{}}
+{"term":"think","context":{}}
+{"term":"thinking","context":{"bridging":0.69401506,"interleaved":0.65822515,"via":0.29168948}}
+{"term":"thought","context":{"chain":0.68331702,"reasoning":0.30559421,"reasoning models":0.66309127}}
+{"term":"threat","context":{}}
+{"term":"three","context":{}}
+{"term":"through","context":{"density":0.36805557,"evaluating":0.16987183,"forgetting":0.32660354,"learning":0.08720903,"lens":0.32660354,"llms":0.14139338,"models":0.0297371,"multilingual":0.36805557,"rethinking":0.36805557,"sampling":0.30050595,"spatiotemporal":0.32660354,"visual":0.18895469,"without":0.30041595}}
+{"term":"through spatiotemporal","context":{"visual":1}}
+{"term":"time","context":{"adaptation":0.13676006,"adaptive":0.04191972,"alignment":0.06822287,"based":0.03073899,"classification":0.18490205,"continuous":0.27647108,"controlled":0.194816,"detection":0.02644662,"diffusion":0.06488657,"efficient":0.07195391,"embeddings":0.16641789,"forecasting":0.17634472,"foundation":0.08409522,"framework":0.02345408,"generative":0.16428529,"hierarchical":0.16270689,"inference":0.14775531,"knowledge":0.06733129,"language":0.0079102,"language models":0.06725463,"level":0.0996296,"low":0.08328202,"masked":0.10798733,"modeling":0.08563905,"models":0.01202709,"multi view":0.13876022,"multivariate":0.20812421,"parallel":0.21644591,"real":0.18139514,"scaling":0.20812421,"series":0.21253376,"series forecasting":0.27647108,"series foundation":0.27647108,"spiking":0.233349,"step":0.14702665,"study":0.10481805,"systems":0.12737259,"temporal":0.12374609,"test":0.18212416,"training":0.00776098,"via":0.00650994,"video":0.05181965,"view":0.08892919,"vision":0.00503952,"vision language":0.04809352,"world":0.05941395,"world modeling":0.27647108}}
+{"term":"time adaptation","context":{"multi":0.40911687,"test":0.91248199}}
+{"term":"time alignment","context":{"inference":1}}
+{"term":"time scaling","context":{"test":1}}
+{"term":"time series","context":{"embeddings":0.45841596,"forecasting":0.47300878,"foundation":0.33739847,"models":0.1461146,"multivariate":0.51972585,"systems":0.40101787}}
+{"term":"time series forecasting","context":{}}
+{"term":"time series foundation","context":{}}
+{"term":"token","context":{"adaptive":0.44191603,"aware":0.44568574,"efficient":0.41855057,"language":0.3353199,"visual":0.56431412}}
+{"term":"tokenizers","context":{"visual":1}}
+{"term":"tokens","context":{"language":0.29326455,"model":0.38086914,"models":0.23485199,"multimodal":0.46435451,"representations":0.70580028}}
+{"term":"tool","context":{"agents":0.29739671,"calling":0.52948909,"limits":0.59322559,"llm":0.17918382,"use":0.47332925,"via":0.15209363}}
+{"term":"tool calling","context":{"via":1}}
+{"term":"tool use","context":{}}
+{"term":"topic","context":{}}
+{"term":"topology","context":{"aware":1}}
+{"term":"topology aware","context":{}}
+{"term":"toward","context":{"autonomous":0.90033935,"via":0.43518854}}
+{"term":"towards","context":{"automated":0.83708217,"generation":0.54707718}}
+{"term":"trace","context":{}}
+{"term":"tracing","context":{"knowledge":1}}
+{"term":"tracking","context":{"multi":0.25841439,"multi object":0.80064562,"object":0.54054473}}
+{"term":"trade","context":{"off":0.72257704,"quality":0.51891965,"study":0.45673277}}
+{"term":"trade off","context":{}}
+{"term":"traditional","context":{"automated":1}}
+{"term":"traffic","context":{}}
+{"term":"training","context":{"accelerating":0.220447,"activations":0.15583636,"adaptive":0.05109162,"adversarial":0.20821511,"bit":0.1204709,"data":0.08931979,"detection":0.02587331,"distillation":0.10874091,"domain":0.12357798,"efficient":0.03841677,"fine":0.06223675,"fine tuning":0.11476845,"free":0.18284513,"guided":0.07789512,"image":0.03362057,"interpretability":0.29073771,"into":0.21848919,"language":0.03290175,"language model":0.15355011,"language models":0.05710065,"llm":0.02503414,"llms":0.08776992,"lora":0.21946652,"model":0.07335559,"post":0.20851894,"pre":0.2402362,"pruning":0.25800102,"quantization":0.13704722,"reinforcement":0.06561307,"self":0.13151498,"self distillation":0.29073771,"signal":0.24465253,"small":0.21997545,"sparse":0.10663623,"style":0.24577059,"tasks":0.10956808,"time":0.00809305,"tuning":0.05251627,"using":0.10211077,"via":0.02975447,"video":0.03017018,"without":0.22348061}}
+{"term":"training data","context":{}}
+{"term":"training free","context":{"generation":0.35849679,"lora":0.77626323,"via":0.31145936,"video":0.4145944}}
+{"term":"training quantization","context":{"activations":0.61328481,"bit":0.55382555,"post":0.56316871}}
+{"term":"trajectories","context":{}}
+{"term":"trajectory","context":{"free":0.66196227,"generation":0.51436342,"via":0.30974443,"video":0.44865867}}
+{"term":"trajectory generation","context":{}}
+{"term":"transfer","context":{"aware":0.18109613,"embedded":0.35279836,"embedded latent":0.41764284,"encoder":0.50236552,"images":0.44891146,"latent":0.25138037,"learning":0.14262533,"operators":0.3373281,"via":0.13074797}}
+{"term":"transfer learning","context":{}}
+{"term":"transfer operators","context":{"embedded":0.58633374,"embedded latent":0.67188586,"latent":0.45252861}}
+{"term":"transfer via","context":{}}
+{"term":"transferability","context":{}}
+{"term":"transformer","context":{"aware":0.40646614,"efficient":0.42367063,"neural":0.45693869,"reconstruction":0.66820319}}
+{"term":"transformers","context":{"diffusion":0.42498458,"registers":0.82878296,"vision":0.36401499}}
+{"term":"transitions","context":{"phase":0.94151182,"via":0.33697997}}
+{"term":"translation","context":{"across":0.48697342,"augmentation":0.61405301,"based":0.28347293,"llm":0.24571586,"speech":0.45676515,"via":0.19086171}}
+{"term":"translation via","context":{}}
+{"term":"transparent","context":{}}
+{"term":"transport","context":{"optimal":1}}
+{"term":"tree","context":{"autonomous":0.69921737,"search":0.71490913}}
+{"term":"tree search","context":{}}
+{"term":"trust","context":{}}
+{"term":"trusted","context":{}}
+{"term":"truth","context":{"ground":1}}
+{"term":"try","context":{"virtual":1}}
+{"term":"tts","context":{"speech":1}}
+{"term":"tumor","context":{"brain":0.6791724,"mri":0.73397878}}
+{"term":"tuned","context":{"fine":1}}
+{"term":"tuning","context":{"adapter":0.269234,"adaptive":0.12470834,"attention":0.17853234,"based":0.03624252,"cross":0.12074813,"data":0.11479704,"diffusion":0.09324082,"domain":0.18767495,"efficient":0.16316843,"efficient fine":0.29797838,"fine":0.26822327,"instruction":0.37070718,"llms":0.09174109,"model":0.06624842,"multimodal":0.07444595,"parameter":0.24010819,"parameter efficient":0.28030372,"parameter efficient fine":0.33182633,"reinforcement":0.11669808,"study":0.17431841,"supervised":0.18082648,"supervised fine":0.37070718,"training":0.05925433}}
+{"term":"turn","context":{"agent":0.20386695,"agents":0.30343088,"context":0.35138413,"dialogue":0.61892857,"llm":0.17819586,"llms":0.27393807,"multi":0.3920104,"reasoning":0.26407289,"via":0.17211074}}
+{"term":"turn dialogue","context":{"multi":1}}
+{"term":"turn reasoning","context":{"multi":1}}
+{"term":"twin","context":{"digital":1}}
+{"term":"two","context":{"stage":1}}
+{"term":"two stage","context":{}}
+{"term":"type","context":{}}
+{"term":"ultrasound","context":{}}
+{"term":"uncertainty","context":{"aware":0.53744544,"estimation":0.76564452,"learning":0.35346975}}
+{"term":"uncertainty aware","context":{}}
+{"term":"uncertainty estimation","context":{}}
+{"term":"under","context":{"conditions":0.58747548,"detection":0.24566891,"dynamics":0.50971419,"evaluation":0.32990938,"feedback":0.45313903,"language":0.14330252}}
+{"term":"understand","context":{}}
+{"term":"understanding","context":{"composition":0.57213102,"cross":0.29378695,"llms":0.22002828,"long":0.20467765,"long video":0.57213102,"models":0.06569603,"multi":0.10879913,"neural":0.27292618,"reasoning":0.12703473,"video":0.24887004}}
+{"term":"unified","context":{"framework":0.3626102,"generation":0.2704503,"image":0.31964471,"language":0.16379398,"model":0.24326713,"multimodal":0.30987334,"vector":0.60240317,"visual":0.38507052}}
+{"term":"uniform","context":{}}
+{"term":"unifying","context":{}}
+{"term":"universal","context":{}}
+{"term":"unlearning","context":{"machine":0.64516441,"privacy":0.76404377}}
+{"term":"unseen","context":{}}
+{"term":"unstable","context":{"features":1}}
+{"term":"upcycling","context":{}}
+{"term":"update","context":{}}
+{"term":"upsampling","context":{}}
+{"term":"urban","context":{}}
+{"term":"use","context":{"agents":0.43766855,"long":0.53223751,"tool":0.72468577}}
+{"term":"use agents","context":{}}
+{"term":"useful","context":{}}
+{"term":"user","context":{"experience":0.76789457,"mobile":0.64057625}}
+{"term":"user experience","context":{}}
+{"term":"using","context":{"based":0.11758613,"cameras":0.3812591,"detecting":0.33683562,"detection":0.10642279,"face":0.33603289,"human":0.14739127,"knowledge":0.17039129,"language":0.10267768,"language model":0.23584294,"language models":0.13152611,"learning":0.11584424,"machine":0.27614912,"machine learning":0.42056368,"model":0.12770247,"models":0.03579364,"monitoring":0.36723069,"prediction":0.16740361,"training":0.12110789,"vision":0.08485962}}
+{"term":"utility","context":{}}
+{"term":"utilizing","context":{"model":1}}
+{"term":"validation","context":{}}
+{"term":"validity","context":{}}
+{"term":"value","context":{"image":0.56807221,"multi":0.37782387,"retrieval":0.73112454}}
+{"term":"values","context":{}}
+{"term":"variables","context":{}}
+{"term":"variance","context":{}}
+{"term":"variational","context":{"quantum":1}}
+{"term":"vector","context":{"bit":0.42976286,"mitigating":0.59763669,"quantization":0.48535501,"unified":0.47176772}}
+{"term":"vector quantization","context":{"bit":1}}
+{"term":"vehicle","context":{}}
+{"term":"verifiable","context":{"agents":0.76465503,"reasoning":0.64443983}}
+{"term":"verification","context":{"claim":0.71440182,"generation":0.33767799,"speculative":0.58004884,"via":0.19785592}}
+{"term":"verified","context":{}}
+{"term":"verify","context":{}}
+{"term":"version","context":{}}
+{"term":"via","context":{"accelerating":0.12002953,"action":0.03850365,"action models":0.0607403,"activation":0.17265716,"adaptation":0.04999379,"adversarial":0.12270548,"agentic":0.03333046,"alignment":0.04003585,"analysis":0.01066514,"auditing":0.1294484,"augmentation":0.08977595,"augmented":0.07103065,"autonomous":0.03797949,"aware":0.02326821,"bayes":0.17265716,"bias":0.09151431,"bias correction":0.17265716,"bit":0.04676259,"breaking":0.17265716,"calling":0.13898966,"collapse":0.17265716,"concept":0.09988237,"consistency":0.13075603,"corpus":0.17265716,"correction":0.09479467,"cross":0.00679073,"data":0.02080044,"decoding":0.10182909,"deduplication":0.13898966,"diagnosis":0.11159133,"dialogue":0.08658504,"diffusion":0.01008474,"distillation":0.06890308,"dynamics":0.10304152,"editing":0.04389919,"efficient":0.04057881,"embedding":0.0828228,"feedback":0.07262467,"forecasting":0.07478941,"forward":0.09176389,"foundation":0.02245997,"free":0.09717344,"gaussian":0.08160779,"gaussian splatting":0.10532215,"generalized":0.08748441,"generation":0.04214615,"geometry":0.07864181,"graph":0.03342527,"grounded":0.07760116,"hybrid":0.07000753,"image":0.0138175,"information":0.07991915,"interleaved":0.10437058,"joint":0.13172422,"knowledge":0.0457926,"language action":0.0912541,"language action models":0.11658946,"large scale":0.07253531,"latency":0.13898966,"latent":0.05730187,"latent space":0.17265716,"level":0.05127723,"low":0.02182507,"matching":0.12719976,"model":0.00449173,"modeling":0.02366531,"multi turn":0.0827153,"multi view":0.1011515,"multimodal":0.02172307,"optimization":0.04418057,"point":0.05618674,"policy":0.06291211,"post":0.04933677,"quantization":0.0591735,"real":0.04040386,"real time":0.14095062,"reinforcement":0.00194027,"reward":0.12115588,"scale":0.02065337,"scene":0.17265716,"semantic":0.08131301,"sign":0.17265716,"space":0.11112582,"sparse":0.03081338,"spatial":0.05880811,"speculative":0.10679215,"splatting":0.07478941,"state":0.10610895,"step":0.0715936,"structure":0.13898966,"supervised":0.02620865,"synthetic":0.10546786,"teacher":0.09917598,"temporal":0.05107292,"text":0.05160153,"thinking":0.13222089,"time":0.00508263,"tool":0.08034035,"tool calling":0.17265716,"toward":0.12940055,"training":0.02227759,"training free":0.12205298,"trajectory":0.10136853,"transfer":0.08235029,"transitions":0.12909894,"translation":0.08035881,"turn":0.05179613,"verification":0.09699659,"video":0.03092837,"video generation":0.07165465,"view":0.08076243,"vision language":0.01404591,"vision language action":0.11658946}}
+{"term":"via information","context":{}}
+{"term":"via llm","context":{}}
+{"term":"via multi","context":{"view":1}}
+{"term":"via multi view","context":{}}
+{"term":"via post","context":{}}
+{"term":"video","context":{"augmentation":0.20071613,"autoregressive":0.20563119,"aware":0.03797239,"centric":0.23082237,"diffusion":0.08259384,"enhancement":0.27882095,"free":0.13240609,"gaussian":0.14666245,"generation":0.12661881,"generation via":0.27882095,"identity":0.17039782,"image":0.05231031,"large":0.04800909,"large scale":0.15825558,"learning":0.00757301,"long":0.06740301,"modeling":0.10075344,"multi":0.01221342,"multi view":0.17548495,"object":0.13692881,"object centric":0.23920659,"open":0.07784585,"representations":0.13752958,"reward":0.21351098,"scale":0.09720948,"slot":0.19959224,"spatio":0.22533419,"spatio temporal":0.27882095,"spectral":0.20600023,"temporal":0.18812803,"time":0.04760444,"training":0.0265788,"training free":0.19116666,"trajectory":0.17276566,"understanding":0.15888447,"via":0.03639139,"video generation":0.15997788,"view":0.12970737}}
+{"term":"video diffusion","context":{}}
+{"term":"video generation","context":{"free":0.35881947,"guidance":0.53305803,"identity":0.42080068,"multi":0.11510348,"multi view":0.42910002,"via":0.13754888,"video":0.26099423,"view":0.35441668}}
+{"term":"video generation via","context":{}}
+{"term":"video understanding","context":{"long":1}}
+{"term":"videos","context":{}}
+{"term":"view","context":{"consistent":0.47058181,"cross":0.19071787,"detection":0.11528402,"generation":0.14539711,"hand":0.47058181,"identity":0.28632263,"multi":0.16302083,"time":0.11438883,"via":0.13305689,"via multi":0.47058181,"video":0.18161469,"video generation":0.30417919}}
+{"term":"virtual","context":{"try":1}}
+{"term":"virtual try","context":{}}
+{"term":"visible","context":{}}
+{"term":"vision","context":{"action":0.13510773,"action models":0.21060085,"autonomous":0.10999476,"autonomous driving":0.17974695,"behaviors":0.22521163,"detection":0.00288115,"dino":0.29727145,"driving":0.13963291,"improving":0.1894889,"interpretation":0.25180677,"knowledge":0.07360424,"language":0.12133509,"language action":0.23821685,"language action models":0.27242978,"language model":0.1293997,"language models":0.16258655,"localization":0.29727145,"medical":0.13629401,"model":0.02079405,"models":0.08746337,"models via":0.20358256,"open":0.09206535,"pose":0.21510063,"pose estimation":0.29727145,"scientific":0.11954981,"segmentation":0.12417127,"self":0.06187746,"supervision":0.15279241,"task":0.13657069,"time":0.00531329,"transformers":0.22413927,"using":0.07234014,"visual":0.10083318}}
+{"term":"vision based","context":{}}
+{"term":"vision language","context":{"action":0.21183747,"action models":0.300437,"autonomous":0.18236462,"autonomous driving":0.26422653,"behaviors":0.31758437,"correction":0.24504524,"driving":0.21714826,"improving":0.27565979,"interpretation":0.3487967,"knowledge":0.13965632,"medical":0.2132297,"model":0.04646539,"models":0.149375,"models via":0.29220026,"multi":0.00801804,"open":0.16132247,"reasoning":0.01569498,"scientific":0.19357853,"segmentation":0.19900232,"supervision":0.23259239,"time":0.05950933,"via":0.02226062,"visual":0.14040015}}
+{"term":"vision language action","context":{"models":0.76045941,"via":0.64938547}}
+{"term":"vision language model","context":{}}
+{"term":"vision language models","context":{"behaviors":0.69289373,"medical":0.5404938,"multi":0.19822471,"visual":0.43413327}}
+{"term":"vision models","context":{}}
+{"term":"vision transformers","context":{}}
+{"term":"vista","context":{}}
+{"term":"visual","context":{"adaptive":0.10653493,"audio":0.24612282,"benchmark":0.1158783,"context":0.10512359,"context learning":0.28413787,"language":0.0123483,"language models":0.08760071,"large":0.06816685,"learning":0.06836728,"modeling":0.15434186,"models":0.04577508,"multimodal":0.1380172,"multimodal models":0.31150247,"probing":0.19889838,"self":0.12365244,"spatiotemporal":0.31150247,"through":0.20497711,"through spatiotemporal":0.35646942,"token":0.25655836,"tokenizers":0.35646942,"unified":0.21496871,"vision":0.09972929,"vision language":0.11832127,"vision language models":0.25052175,"world":0.13012602}}
+{"term":"visual token","context":{}}
+{"term":"visually","context":{"grounded":1}}
+{"term":"visually grounded","context":{}}
+{"term":"vit","context":{"efficient":1}}
+{"term":"vla","context":{"action":0.57435685,"driving":0.7721606,"models":0.27181285}}
+{"term":"vlm","context":{"semantic":1}}
+{"term":"vlms","context":{}}
+{"term":"vocabulary","context":{"open":1}}
+{"term":"vqa","context":{}}
+{"term":"waste","context":{}}
+{"term":"wavelet","context":{"segmentation":1}}
+{"term":"weak","context":{"supervision":1}}
+{"term":"weakly","context":{"supervised":1}}
+{"term":"weakly supervised","context":{}}
+{"term":"wearable","context":{}}
+{"term":"web","context":{}}
+{"term":"weight","context":{}}
+{"term":"weighted","context":{}}
+{"term":"weights","context":{"activations":0.4403052,"bit":0.39335092,"post":0.40072911,"post training":0.46413583,"post training quantization":0.52478615}}
+{"term":"whether","context":{}}
+{"term":"why","context":{"reasoning":1}}
+{"term":"wild","context":{}}
+{"term":"wildfire","context":{}}
+{"term":"wise","context":{"step":1}}
+{"term":"without","context":{"multi":0.3373616,"through":0.77636528,"training":0.53239469}}
+{"term":"word","context":{}}
+{"term":"workflows","context":{}}
+{"term":"world","context":{"action":0.26163593,"action models":0.30693451,"agents":0.13616226,"latent":0.21612599,"learning":0.03169389,"llm":0.05795256,"model":0.15047731,"modeling":0.29521724,"models":0.13202159,"multimodal":0.17609894,"prediction":0.27188133,"real":0.38226217,"representation":0.32722264,"self":0.18460044,"spatial":0.34138941,"tasks":0.28883269,"time":0.09449629,"visual":0.19847083}}
+{"term":"world action","context":{"models":0.37861369,"representation":0.92555479}}
+{"term":"world action models","context":{}}
+{"term":"world model","context":{}}
+{"term":"world modeling","context":{"time":1}}
+{"term":"world models","context":{"self":1}}
+{"term":"zero","context":{"detection":0.24612681,"generalization":0.44036435,"generalized":0.41438733,"shot":0.50226617,"shot generalization":0.56702087}}
+{"term":"zero shot","context":{"generalization":0.72364763,"generalized":0.69016962}}
+{"term":"zero shot generalization","context":{}}

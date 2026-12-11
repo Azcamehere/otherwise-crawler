@@ -1,0 +1,17 @@
+{
+  "documents": 795,
+  "fields": [
+    {
+      "field": "creative--film",
+      "documents": 795,
+      "nodes": 232,
+      "edges": 9,
+      "nonempty_vectors": 16
+    }
+  ],
+  "min_df": 2,
+  "window": 8,
+  "record_kind": "title",
+  "method": "connector-side equivalent local-context count; ID deduplication; equal subfield rates; sparse PPMI",
+  "source_revision": "db078a23553981b19ba3ae9c758d26b8f4f93c6a"
+}

@@ -1,0 +1,33 @@
+term	document_frequency	balanced_rate
+act	9	0.90000000
+all	8	0.80000000
+annual	5	0.50000000
+any	6	0.60000000
+based	5	0.50000000
+chief	6	0.60000000
+commission	6	0.60000000
+company	6	0.60000000
+date	7	0.70000000
+exchange	8	0.80000000
+exchange act	7	0.70000000
+exchange commission	5	0.50000000
+exhibit	6	0.60000000
+file	5	0.50000000
+filed	5	0.50000000
+form	7	0.70000000
+htm	7	0.70000000
+inc	5	0.50000000
+information	8	0.80000000
+made	6	0.60000000
+management	5	0.50000000
+officer	6	0.60000000
+other	7	0.70000000
+period	5	0.50000000
+pursuant	6	0.60000000
+report	6	0.60000000
+sec	5	0.50000000
+section	6	0.60000000
+securities	7	0.70000000
+state	5	0.50000000
+under	5	0.50000000
+year	5	0.50000000

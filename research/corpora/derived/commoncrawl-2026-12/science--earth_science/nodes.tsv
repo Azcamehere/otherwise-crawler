@@ -1,0 +1,5248 @@
+term	document_frequency	balanced_rate
+00in	6	0.01574803
+00in max	6	0.01574803
+00in max 12hr	6	0.01574803
+00in max 24hr	6	0.01574803
+01in	6	0.01574803
+05in	6	0.01574803
+0in	6	0.01574803
+1000m	6	0.01574803
+100m2s	6	0.01574803
+100mb	6	0.01574803
+10c	6	0.01574803
+10in	6	0.01574803
+10in max	6	0.01574803
+10in max 10m	6	0.01574803
+10in max 6hr	6	0.01574803
+10in mdxn	6	0.01574803
+10in mdxn 3hr	6	0.01574803
+10m	6	0.01574803
+10m wind	6	0.01574803
+10m wind mnsd	6	0.01574803
+10m wind speed	6	0.01574803
+10mph	6	0.01574803
+1250m	6	0.01574803
+12hr	6	0.01574803
+12hr calibrated	6	0.01574803
+12hr calibrated severe	6	0.01574803
+12hr calibrated thunderstorm	6	0.01574803
+12hr pcpn	6	0.01574803
+12hr snowfall	6	0.01574803
+12hr snowfall inches	6	0.01574803
+12hr total	6	0.01574803
+12hr total pcpn	6	0.01574803
+1500m	6	0.01574803
+1500m mnsd	6	0.01574803
+1500m mnsd 850mb	6	0.01574803
+150m2s	6	0.01574803
+15c	6	0.01574803
+15f	6	0.01574803
+17th	8	0.02099738
+17th street	7	0.01837270
+1in	6	0.01574803
+1in perhr	6	0.01574803
+1km	6	0.01574803
+1km helicity	6	0.01574803
+1km helicity 100m2s	6	0.01574803
+1km helicity 150m2s	6	0.01574803
+1km helicity 200m2s	6	0.01574803
+1km helicity 50m2s	6	0.01574803
+200m2s	6	0.01574803
+20c	6	0.01574803
+20mph	6	0.01574803
+24hr	6	0.01574803
+24hr calibrated	6	0.01574803
+24hr calibrated severe	6	0.01574803
+24hr calibrated thunderstorm	6	0.01574803
+24hr total	6	0.01574803
+24hr total pcpn	6	0.01574803
+25c	6	0.01574803
+25c mnsd	6	0.01574803
+25c mnsd 700mb	6	0.01574803
+25f	6	0.01574803
+25in	6	0.01574803
+2in	6	0.01574803
+2in perhr	6	0.01574803
+300m2s	6	0.01574803
+300mb	6	0.01574803
+300mb wind	6	0.01574803
+300mb wind speed	6	0.01574803
+30kts	6	0.01574803
+30mph	6	0.01574803
+30mph max	6	0.01574803
+30mph max fosberg	6	0.01574803
+31kft	6	0.01574803
+31kft cpr	6	0.01574803
+31kft cpr conditional	6	0.01574803
+35f	6	0.01574803
+37kft	6	0.01574803
+37kft cpr	6	0.01574803
+37kft cpr conditional	6	0.01574803
+3hr	6	0.01574803
+3hr calibrated	6	0.01574803
+3hr calibrated conditional	6	0.01574803
+3hr calibrated severe	6	0.01574803
+3hr calibrated thunderstorm	6	0.01574803
+3hr calibrated tstm	6	0.01574803
+3hr convective	6	0.01574803
+3hr convective pcpn	6	0.01574803
+3hr dry	6	0.01574803
+3hr dry thunderstorm	6	0.01574803
+3hr mean	6	0.01574803
+3hr mean qpf	6	0.01574803
+3hr median	6	0.01574803
+3hr median qpf	6	0.01574803
+3hr new	6	0.01574803
+3hr new snow	6	0.01574803
+3hr pcpn	6	0.01574803
+3hr prob	6	0.01574803
+3hr prob match	6	0.01574803
+3hr qpf	6	0.01574803
+3hr snowfall	6	0.01574803
+3hr snowfall inches	6	0.01574803
+3hr total	6	0.01574803
+3hr total pcpn	6	0.01574803
+3hrs	6	0.01574803
+3in	6	0.01574803
+3in perhr	6	0.01574803
+3km	7	0.01837270
+3km helicity	6	0.01574803
+3km helicity 100m2s	6	0.01574803
+3km helicity 150m2s	6	0.01574803
+3km helicity 200m2s	6	0.01574803
+3km helicity 300m2s	6	0.01574803
+40kts	6	0.01574803
+40kts mdxn	6	0.01574803
+40kts mdxn effective	6	0.01574803
+45f	6	0.01574803
+45f min	6	0.01574803
+500mb	6	0.01574803
+500mb bulk	6	0.01574803
+500mb bulk shear	6	0.01574803
+500mb height	6	0.01574803
+500mb height 5460m	6	0.01574803
+500mb height 5580m	6	0.01574803
+500mb height 5700m	6	0.01574803
+500mb height 5820m	6	0.01574803
+500mb height absolute	6	0.01574803
+500mb height wind	6	0.01574803
+500mb lapse	6	0.01574803
+500mb lapse rate	6	0.01574803
+500mb temp	6	0.01574803
+500mb temp 15c	6	0.01574803
+500mb temp 20c	6	0.01574803
+500mb temp 25c	6	0.01574803
+500mb thickness	6	0.01574803
+500mb thickness 5280m	6	0.01574803
+500mb thickness 5340m	6	0.01574803
+500mb thickness 5400m	6	0.01574803
+500mb wind	6	0.01574803
+500mb wind speed	6	0.01574803
+50f	6	0.01574803
+50in	6	0.01574803
+50kts	6	0.01574803
+50m2s	6	0.01574803
+50mb	6	0.01574803
+51st	5	0.01312336
+51st conference	5	0.01312336
+5280m	6	0.01574803
+52nd	16	0.04199475
+52nd conference	16	0.04199475
+5340m	6	0.01574803
+5400m	6	0.01574803
+5400m max	6	0.01574803
+5400m max 3hr	6	0.01574803
+5460m	6	0.01574803
+5580m	6	0.01574803
+55f	6	0.01574803
+5700m	6	0.01574803
+5820m	6	0.01574803
+5820m mnsd	6	0.01574803
+5820m mnsd 500mb	6	0.01574803
+5in	6	0.01574803
+60f	6	0.01574803
+60f max	6	0.01574803
+650mb	6	0.01574803
+650mb layer	6	0.01574803
+65f	6	0.01574803
+6hr	7	0.01837270
+6hr calibrated	6	0.01574803
+6hr calibrated new	6	0.01574803
+6hr snowfall	6	0.01574803
+6hr snowfall inches	6	0.01574803
+6hr total	6	0.01574803
+6hr total pcpn	6	0.01574803
+6km	6	0.01574803
+6km bulk	6	0.01574803
+6km bulk shear	6	0.01574803
+6shr	6	0.01574803
+700mb	6	0.01574803
+700mb dewpoint	6	0.01574803
+700mb height	6	0.01574803
+700mb height mnsd	6	0.01574803
+700mb omega	6	0.01574803
+700mb temp	6	0.01574803
+700mb temp 10c	6	0.01574803
+700mb temp 15c	6	0.01574803
+70f	6	0.01574803
+70kts	6	0.01574803
+70kts mdxn	6	0.01574803
+70kts mdxn 850mb	6	0.01574803
+750m	6	0.01574803
+850mb	6	0.01574803
+850mb dewpoint	6	0.01574803
+850mb dewpoint mnsd	6	0.01574803
+850mb height	6	0.01574803
+850mb height wind	6	0.01574803
+850mb mnsd	6	0.01574803
+850mb mnsd 300mb	6	0.01574803
+850mb temp	6	0.01574803
+850mb wind	6	0.01574803
+850mb wind speed	6	0.01574803
+about	148	0.80594471
+about advisories	7	0.01837270
+about gml	21	0.05511811
+about gml diversity	21	0.05511811
+about marine	7	0.01837270
+about nas	11	0.04761905
+about noaa	5	0.01312336
+about sciencebase	16	0.06926407
+about site	21	0.05511811
+about site codes	21	0.05511811
+above	22	0.18668121
+above ngvd29	10	0.04329004
+absolute	6	0.01574803
+absolute vorticity	6	0.01574803
+abstract	8	0.02781470
+abundance	5	0.01994069
+access	53	0.19023758
+access monitoring	10	0.02624672
+access monitoring climate	10	0.02624672
+access real	14	0.06060606
+access real time	14	0.06060606
+access tools	10	0.04329004
+accessed	14	0.27246594
+accessibility	106	0.39922282
+accessibility disclaimer	23	0.06036745
+accessibility disclaimer usa	21	0.05511811
+accessibility foia	20	0.08658009
+accessibility foia privacy	20	0.08658009
+accessing	12	0.04683505
+accessing sites	8	0.03463203
+accuracy	19	0.07032076
+accuracy accurate	6	0.02597403
+accuracy actual	6	0.02597403
+accuracy scale	11	0.04761905
+accuracy scale completeness	11	0.04761905
+accurate	9	0.03725671
+acoustics	5	0.01312336
+acoustics noise	5	0.01312336
+acquisition	15	0.05811774
+acronyms	7	0.01837270
+across	8	0.24308325
+act	92	0.32839077
+act foia	29	0.08293282
+act opportunities	5	0.01312336
+action	10	0.03306405
+actions	7	0.01837270
+active	29	0.20675825
+active field	6	0.01574803
+active field sref	6	0.01574803
+active layers	8	0.03463203
+active layers cryogenic	8	0.03463203
+active model	6	0.01574803
+active model run	6	0.01574803
+active topics	5	0.01312336
+activities	11	0.03398439
+activity	5	0.01823636
+actual	14	0.05208440
+add	6	0.01745236
+additional	23	0.07570645
+additional contacts	6	0.02597403
+additional resources	8	0.02099738
+address	14	0.04526707
+administration	83	0.21784777
+administration noaa	5	0.01312336
+administrative	5	0.01653202
+advanced	35	0.13788049
+advanced search	23	0.08763677
+advantages	8	0.03463203
+advisories	7	0.01837270
+advisory	10	0.02624672
+advisory committee	6	0.01574803
+aerial	5	0.01482769
+aerosol	25	0.06732113
+aerosol network	21	0.05511811
+aerosol network ozone	21	0.05511811
+aerosols	23	0.06036745
+affairs	6	0.01574803
+after	19	0.17539853
+after images	10	0.04329004
+agencies	17	0.05825408
+agency	7	0.02689437
+agl	6	0.01574803
+agree	13	0.05286839
+agricultural	11	0.04421038
+agricultural pesticide	5	0.02164502
+agricultural pesticide use	5	0.02164502
+ahps	27	0.07086614
+ahps opc	15	0.03937008
+air	29	0.40839213
+air samples	17	0.04461942
+air samples collected	17	0.04461942
+aircraft	10	0.02624672
+aircraft reconnaissance	7	0.01837270
+akadak	18	0.04724409
+akadak island	18	0.04724409
+akadak island akatka	18	0.04724409
+akalitak	18	0.04724409
+akalitak aksand	18	0.04724409
+akalitak aksand point	18	0.04724409
+akanchorage	18	0.04724409
+akanchorage akkodiak	18	0.04724409
+akanchorage akkodiak island	18	0.04724409
+akapoon	18	0.04724409
+akapoon yukon	18	0.04724409
+akapoon yukon akst	18	0.04724409
+akatka	18	0.04724409
+akatka akunalaska	18	0.04724409
+akclark	18	0.04724409
+akcordova	18	0.04724409
+akcordova akvaldez	17	0.04461942
+akcordova akvaldez akseward	17	0.04461942
+akeek	18	0.04724409
+akeek apokak	18	0.04724409
+akeek apokak akpopokamute	18	0.04724409
+akegegik	18	0.04724409
+akegegik aknaknek	18	0.04724409
+akegegik aknaknek akclark	18	0.04724409
+akelfin	18	0.04724409
+akelfin cove	18	0.04724409
+akelfin cove akyakutat	18	0.04724409
+akgolovin	18	0.04724409
+akgolovin aknome	18	0.04724409
+akgolovin aknome akport	18	0.04724409
+akgoodnews	18	0.04724409
+akgoodnews bayquinhagak	18	0.04724409
+akgoodnews bayquinhagak akkuskokwak	18	0.04724409
+akjuneau	16	0.04199475
+akjuneau akskagway	16	0.04199475
+akjuneau akskagway akelfin	16	0.04199475
+akkawanak	18	0.04724409
+akkawanak akapoon	18	0.04724409
+akkawanak akapoon yukon	18	0.04724409
+akking	18	0.04724409
+akking cove	18	0.04724409
+akking cove akadak	18	0.04724409
+akkodiak	18	0.04724409
+akkodiak island	18	0.04724409
+akkodiak island akalitak	18	0.04724409
+akkotzebue	18	0.04724409
+akkotzebue akpt	18	0.04724409
+akkotzebue akpt barrow	18	0.04724409
+akkuskokwak	18	0.04724409
+akkuskokwak akeek	18	0.04724409
+akkuskokwak akeek apokak	18	0.04724409
+akkwikluak	18	0.04724409
+akkwikluak akkawanak	18	0.04724409
+akkwikluak akkawanak akapoon	18	0.04724409
+aknaknek	18	0.04724409
+aknaknek akclark	18	0.04724409
+aknikiski	18	0.04724409
+aknikiski akanchorage	18	0.04724409
+aknikiski akanchorage akkodiak	18	0.04724409
+aknome	18	0.04724409
+aknome akport	18	0.04724409
+aknome akport clarence	18	0.04724409
+akpopokamute	18	0.04724409
+akpopokamute akscammon	18	0.04724409
+akpopokamute akscammon bay	18	0.04724409
+akport	18	0.04724409
+akport clarence	18	0.04724409
+akport clarence akkotzebue	18	0.04724409
+akprudhoe	18	0.04724409
+akprudhoe bay	18	0.04724409
+akprudhoe bay akst	18	0.04724409
+akpt	18	0.04724409
+akpt barrow	18	0.04724409
+akpt barrow akprudhoe	18	0.04724409
+aksand	18	0.04724409
+aksand point	18	0.04724409
+aksand point akking	18	0.04724409
+akscammon	18	0.04724409
+akscammon bay	18	0.04724409
+akscammon bay akst	18	0.04724409
+akseldovia	18	0.04724409
+akseldovia aknikiski	18	0.04724409
+akseldovia aknikiski akanchorage	18	0.04724409
+akseward	18	0.04724409
+akseward akseldovia	18	0.04724409
+akseward akseldovia aknikiski	18	0.04724409
+aksitka	18	0.04724409
+aksitka akjuneau	16	0.04199475
+aksitka akjuneau akskagway	16	0.04199475
+akskagway	18	0.04724409
+akskagway akelfin	18	0.04724409
+akskagway akelfin cove	18	0.04724409
+akst	18	0.04724409
+akst lawrence	18	0.04724409
+akst lawrence akkwikluak	18	0.04724409
+akst michaels	18	0.04724409
+akst michaels akgolovin	18	0.04724409
+akst paul	18	0.04724409
+akst paul island	18	0.04724409
+akunalaska	18	0.04724409
+akvaldez	17	0.04461942
+akvaldez akseward	17	0.04461942
+akvaldez akseward akseldovia	17	0.04461942
+akyakutat	18	0.04724409
+akyakutat akcordova	18	0.04724409
+akyakutat akcordova akvaldez	17	0.04461942
+alabama	17	0.07188874
+alabama alaska	14	0.06060606
+alabama alaska american	14	0.06060606
+alabamaalaskaarizonaarkansascaliforniacoloradoconnecticutdelawarefloridageorgiaidahoillinoisindianaiowakansaskentuckylouisianamainemarylandmassachusettsmichiganminnesotamississippimissourimontananebraskanevadanew	6	0.01574803
+alabamaalaskaarizonaarkansascaliforniacoloradoconnecticutdelawarefloridageorgiaidahoillinoisindianaiowakansaskentuckylouisianamainemarylandmassachusettsmichiganminnesotamississippimissourimontananebraskanevadanew hampshirenew	6	0.01574803
+alabamaalaskaarizonaarkansascaliforniacoloradoconnecticutdelawarefloridageorgiaidahoillinoisindianaiowakansaskentuckylouisianamainemarylandmassachusettsmichiganminnesotamississippimissourimontananebraskanevadanew hampshirenew jerseynew	6	0.01574803
+alaska	55	0.18696527
+alaska american	14	0.06060606
+alaska american samoa	14	0.06060606
+alaska mauna	21	0.05511811
+alaska mauna loa	21	0.05511811
+alaska region	11	0.04591472
+alaskan	9	0.03725671
+alaskan arctic	8	0.03463203
+alert	26	0.10403245
+alert sign	11	0.04761905
+alert system	11	0.04761905
+algorithm	8	0.02270171
+alix	8	0.03463203
+alix claire	8	0.03463203
+all	108	0.67368852
+all available	15	0.06493506
+all available data	15	0.06493506
+all board	5	0.01312336
+all board cookies	5	0.01312336
+all data	12	0.05194805
+all filters	21	0.05511811
+all maps	10	0.04329004
+all members	6	0.01574803
+all members cpr	6	0.01574803
+all multimedia	10	0.04329004
+all news	10	0.04329004
+all news releases	10	0.04329004
+all noaa	10	0.02624672
+all threatened	5	0.01312336
+all threatened endangered	5	0.01312336
+all times	5	0.01312336
+all web	10	0.04329004
+all web tools	10	0.04329004
+allow	5	0.01312336
+allows	5	0.01312336
+along	13	0.04605106
+alpine	9	0.03896104
+alpine regions	8	0.03463203
+alternate	11	0.03057572
+alternate formats	7	0.01837270
+alternatively	21	0.05511811
+altitude	11	0.04421038
+always	8	0.02099738
+amateur	7	0.01837270
+amateur radio	7	0.01837270
+america	14	0.15375351
+american	50	0.16191158
+american fishery	5	0.01312336
+american fishery advisory	5	0.01312336
+american samoa	36	0.12005318
+american samoa arizona	14	0.06060606
+american samoa south	21	0.05511811
+amounts	5	0.01653202
+amphibians	11	0.04761905
+analyses	9	0.02532638
+analyses forecasts	7	0.01837270
+analysis	34	0.22329027
+analysis tools	18	0.06428742
+anchorage	6	0.01745236
+anderson	9	0.03896104
+anderson douglas	8	0.03463203
+andrew	8	0.03463203
+angeles	21	0.05511811
+angeles waneah	18	0.04724409
+angeles waneah bay	18	0.04724409
+animal	11	0.03568872
+animated	11	0.04761905
+animated map	11	0.04761905
+announcements	17	0.06336708
+annual	35	0.11061117
+annual agricultural	5	0.02164502
+annual agricultural pesticide	5	0.02164502
+annual conference	21	0.05511811
+anomalies	10	0.04158571
+anomaly	13	0.03412073
+anomaly base	8	0.02099738
+anomaly base period	8	0.02099738
+another	9	0.14063015
+another pesticide	5	0.02164502
+answers	10	0.04329004
+answers usgs	10	0.04329004
+answers usgs gov	10	0.04329004
+anthropology	8	0.03463203
+anthropology archaeology	8	0.03463203
+anthropology archaeology ethnography	8	0.03463203
+any	37	0.11586052
+any damages	5	0.01994069
+any information	8	0.02440604
+any other	5	0.01482769
+any time	6	0.01915670
+aoml	8	0.02099738
+aoml library	7	0.01837270
+aoml library branch	7	0.01837270
+apalachicola	7	0.01837270
+api	14	0.05719740
+api documentation	11	0.04761905
+apis	13	0.05627706
+apokak	18	0.04724409
+apokak akpopokamute	18	0.04724409
+apokak akpopokamute akscammon	18	0.04724409
+app	16	0.06926407
+app version	16	0.06926407
+apparent	21	0.05511811
+apparent transmission	21	0.05511811
+apparent transmission barrow	21	0.05511811
+applicable	6	0.01574803
+application	31	0.12226881
+applications	8	0.02611037
+applied	5	0.33858268
+apply	15	0.06323073
+appropriate	31	0.08136483
+appropriate directory	21	0.05511811
+appropriately	12	0.05024372
+approval	6	0.02256536
+apr	6	0.12593880
+april	29	0.19312359
+april july	5	0.01482769
+aquaculture	7	0.02178137
+aquatic	15	0.06493506
+aquatic species	11	0.04761905
+aquatic species database	11	0.04761905
+aquifer	5	0.02164502
+aransas	18	0.04724409
+aransas txpadre	18	0.04724409
+aransas txpadre island	18	0.04724409
+archaeological	8	0.03463203
+archaeological potential	8	0.03463203
+archaeology	8	0.03463203
+archaeology ethnography	8	0.03463203
+archive	64	0.30032610
+archive search	21	0.05511811
+archives	10	0.02624672
+archives hurdat	7	0.01837270
+arctic	15	0.05300474
+area	40	0.47305450
+areas	52	0.17056959
+arizona	20	0.19165786
+arizona arkansas	14	0.06060606
+arizona arkansas british	14	0.06060606
+arizona water	5	0.02164502
+arizona water data	5	0.02164502
+arizona water science	5	0.02164502
+arkansas	20	0.18824920
+arkansas british	14	0.06060606
+arkansas british columbia	14	0.06060606
+arl	6	0.01574803
+arl noaa	5	0.01312336
+arl noaa gov	5	0.01312336
+around	11	0.24925293
+around noaa	5	0.01312336
+around noaa fisheries	5	0.01312336
+artcc	6	0.01574803
+artcc regions	6	0.01574803
+arthur	15	0.03937008
+arthur taylor	15	0.03937008
+article	7	0.13197214
+articles	5	0.34199134
+ask	8	0.03122337
+ask usgs	6	0.02597403
+asked	18	0.17959119
+asked questions	18	0.17959119
+assessing	9	0.03896104
+assessing archaeological	8	0.03463203
+assessing archaeological potential	8	0.03463203
+assessment	14	0.05038007
+assessment nawqa	5	0.02164502
+assessment nawqa project	5	0.02164502
+assessments	8	0.02270171
+assistance	14	0.05378873
+associated	10	0.03647271
+assurance	6	0.01745236
+atlantic	25	0.07072980
+atlantic current	7	0.01837270
+atlantic current season	7	0.01837270
+atlantic highly	5	0.01312336
+atlantic highly migratory	5	0.01312336
+atlas	6	0.01915670
+atmosphere	6	0.34291168
+atmospheric	88	0.34457057
+atmospheric administration	83	0.21784777
+atmospheric administration noaa	5	0.01312336
+atmospheric baseline	21	0.05511811
+atmospheric baseline observatories	21	0.05511811
+atoll	14	0.06060606
+atoll kansas	14	0.06060606
+atoll kansas kentucky	14	0.06060606
+atom	16	0.06926407
+atom csv	16	0.06926407
+attention	5	0.01482769
+audio	21	0.07216143
+audio podcasts	7	0.01837270
+august	13	0.04434673
+author	17	0.05825408
+authorizations	5	0.01312336
+authorized	7	0.03030303
+authors	10	0.03817705
+authorship	11	0.04761905
+automated	18	0.07280908
+automated retrievals	15	0.06493506
+availability	11	0.03909739
+available	66	0.42428787
+available data	16	0.06755974
+available data location	12	0.05194805
+average	20	0.05249344
+average temperaturemaximum	9	0.02362205
+average temperaturemaximum temperatureminimum	9	0.02362205
+averages	8	0.02099738
+averages multiple	8	0.02099738
+averages multiple download	8	0.02099738
+aviation	10	0.02624672
+awareness	14	0.03674541
+back	33	0.21384827
+banner	5	0.01312336
+barrow	40	0.10498688
+barrow akprudhoe	18	0.04724409
+barrow akprudhoe bay	18	0.04724409
+barrow alaska	22	0.05774278
+barrow alaska mauna	21	0.05511811
+barrow snow	21	0.05511811
+barrow snow melt	21	0.05511811
+barrow webcam	21	0.05511811
+barrow webcam global	21	0.05511811
+base	12	0.03490473
+base period	10	0.02624672
+based	22	0.18497688
+based primarily	5	0.02164502
+baseline	22	0.05944711
+baseline observatories	21	0.05511811
+baseline observatories observatory	21	0.05511811
+basin	21	0.06193544
+basins	5	0.01653202
+battery	18	0.04724409
+battery nybergen	18	0.04724409
+battery nybergen pnt	18	0.04724409
+bay	35	0.10208951
+bay akst	18	0.04724409
+bay akst lawrence	18	0.04724409
+bay akst paul	18	0.04724409
+bay mawoods	18	0.04724409
+bay mawoods hole	18	0.04724409
+bay watoke	18	0.04724409
+bay watoke point	18	0.04724409
+bayquinhagak	18	0.04724409
+bayquinhagak akkuskokwak	18	0.04724409
+bayquinhagak akkuskokwak akeek	18	0.04724409
+bchholden	17	0.04461942
+bchholden beach	17	0.04461942
+bchholden beach ncspringmaid	17	0.04461942
+beach	26	0.06824147
+beach ncspringmaid	18	0.04724409
+beach ncspringmaid sccharleston	18	0.04724409
+beach orcharleston	18	0.04724409
+beach orcharleston orport	18	0.04724409
+beachlewisetta	17	0.04461942
+beachlewisetta vagloucester	16	0.04199475
+beachlewisetta vagloucester pnthampton	16	0.04199475
+bear	14	0.04015407
+bear weber	12	0.03149606
+bear weber six	12	0.03149606
+because	16	0.16752451
+before	22	0.29346332
+begin	20	0.06953676
+begin date	12	0.04853939
+begin year	8	0.02099738
+begin year end	8	0.02099738
+beginning	5	0.02164502
+belongs	14	0.05890173
+below	15	0.04789174
+benchmarks	5	0.02164502
+benchmarks pnsp	5	0.02164502
+benchmarks pnsp internal	5	0.02164502
+bering	9	0.03725671
+bering land	8	0.03463203
+bering land bridge	8	0.03463203
+best	17	0.26840963
+between	12	0.14850416
+big	6	0.12764314
+biology	12	0.05194805
+black	9	0.13722148
+blank	9	0.02362205
+blank tracking	7	0.01837270
+blank tracking maps	7	0.01837270
+blog	26	0.07505880
+blogs	8	0.34645669
+blue	10	0.35511470
+board	17	0.06166275
+board cookies	5	0.01312336
+board index	5	0.01312336
+book	6	0.02597403
+both	8	0.02781470
+bottom	13	0.14601584
+boulder	6	0.01915670
+boxes	21	0.05511811
+branch	12	0.03149606
+breadcrumb	10	0.04329004
+breakpoints	7	0.01837270
+bridge	8	0.03463203
+bridge national	8	0.03463203
+bridge national preserve	8	0.03463203
+briefing	10	0.04329004
+briefing series	10	0.04329004
+british	16	0.06926407
+british columbia	16	0.06926407
+british columbia california	14	0.06060606
+broadband	21	0.05511811
+broadband solar	21	0.05511811
+broadband solar calibration	21	0.05511811
+browse	34	0.11139517
+browse archive	11	0.04761905
+browse data	21	0.05511811
+browse data archive	21	0.05511811
+browser	30	0.10771381
+bryozoans	11	0.04761905
+budget	15	0.05982207
+build	24	0.09026144
+build version	16	0.06926407
+building	15	0.05811774
+building partnerships	10	0.04329004
+bulk	8	0.02270171
+bulk shear	6	0.01574803
+bulk shear 30kts	6	0.01574803
+bulk shear 40kts	6	0.01574803
+bulk shear 50kts	6	0.01574803
+bulk shear mdxn	6	0.01574803
+bulletin	6	0.01574803
+bulletins	19	0.07372942
+buoy	10	0.02624672
+buoy center	7	0.01837270
+business	14	0.05549306
+bycatch	5	0.01312336
+c03i	6	0.01574803
+caarena	18	0.04724409
+caarena cove	18	0.04724409
+caarena cove capoint	18	0.04724409
+calculator	29	0.07611549
+calculator visualization	21	0.05511811
+calculator visualization data	21	0.05511811
+calibrated	6	0.01574803
+calibrated conditional	6	0.01574803
+calibrated conditional severe	6	0.01574803
+calibrated new	6	0.01574803
+calibrated new snow	6	0.01574803
+calibrated severe	6	0.01574803
+calibrated severe thunderstorm	6	0.01574803
+calibrated thunderstorm	6	0.01574803
+calibrated tstm	6	0.01574803
+calibration	21	0.05511811
+calibration centre	21	0.05511811
+calibration facilities	21	0.05511811
+calibration facilities wmo	21	0.05511811
+calibration facility	21	0.05511811
+calibration facility broadband	21	0.05511811
+calibration facility world	21	0.05511811
+calibration laboratory	21	0.05511811
+calibration laboratory central	21	0.05511811
+california	31	0.11204281
+california canton	14	0.06060606
+campaigns	21	0.05511811
+canada	8	0.13289248
+canadian	9	0.02703071
+canadian hurricane	7	0.01837270
+canadian hurricane centre	7	0.01837270
+cannot	5	0.01653202
+canorth	16	0.04199475
+canorth spit	16	0.04199475
+canorth spit caarena	16	0.04199475
+canton	14	0.06060606
+cape	35	0.10549818
+cape hatteras	20	0.05249344
+cape hatteras ncbeaufort	18	0.04724409
+cape krusenstern	8	0.03463203
+capoint	18	0.04724409
+capoint reyes	18	0.04724409
+capoint reyes caport	18	0.04724409
+caport	18	0.04724409
+caport chicago	18	0.04724409
+caport chicago casan	17	0.04461942
+capture	6	0.01915670
+carbon	7	0.02178137
+carbontracker	21	0.05511811
+career	35	0.09186352
+career opportunities	29	0.07611549
+career paths	5	0.01312336
+careers	30	0.09578348
+careers more	5	0.01312336
+caribbean	18	0.07110475
+caribbean islands	14	0.06060606
+carolina	21	0.08579609
+carolina north	15	0.06493506
+carolina north dakota	14	0.06060606
+carolina south	14	0.06060606
+carolina south dakota	14	0.06060606
+carolinanorth	7	0.01837270
+carolinanorth dakotaohiooklahomaoregonpennsylvaniarhode	6	0.01574803
+carolinanorth dakotaohiooklahomaoregonpennsylvaniarhode islandsouth	6	0.01574803
+carolinasouth	7	0.01837270
+carolinasouth dakotatennesseetexasutahvermontvirginiawashingtonwest	5	0.01312336
+carolinasouth dakotatennesseetexasutahvermontvirginiawashingtonwest virginiawisconsinwyoming	5	0.01312336
+casan	17	0.04461942
+casan francisco	17	0.04461942
+case	11	0.13906216
+case studies	6	0.01574803
+case studies spc	6	0.01574803
+cases	12	0.04683505
+catalog	27	0.10665712
+catalog app	16	0.06926407
+catalog app version	16	0.06926407
+catch	7	0.02007704
+catch shares	5	0.01312336
+categories	18	0.07280908
+categories data	6	0.02597403
+categories publication	9	0.03896104
+categories publication types	8	0.03463203
+category	41	0.24336731
+category parameter	21	0.05511811
+category parameter name	21	0.05511811
+caution	9	0.03214371
+cbrfc	12	0.03149606
+cbrfc menu	12	0.03149606
+cct	6	0.01574803
+cct 31kft	6	0.01574803
+cct 31kft cpr	6	0.01574803
+cct 37kft	6	0.01574803
+cct 37kft cpr	6	0.01574803
+cedar	9	0.02362205
+cedar key	7	0.01837270
+celebrates	10	0.04329004
+census	5	0.01482769
+center	78	0.56427038
+center miami	5	0.01312336
+center water	9	0.03896104
+center water data	9	0.03896104
+centers	50	0.16020725
+centers max	6	0.01574803
+central	41	0.22291532
+central calibration	21	0.05511811
+central calibration laboratory	21	0.05511811
+central pacific	9	0.02362205
+central pacific hurricane	8	0.02099738
+centre	28	0.07349081
+century	6	0.02086103
+ch4	22	0.05944711
+ch4 n2o	21	0.05511811
+ch4 n2o sf6	21	0.05511811
+challenges	8	0.03463203
+challenges while	8	0.03463203
+challenges while highlighting	8	0.03463203
+change	40	0.44748952
+changes	41	0.27574962
+channel	5	0.12331413
+characterization	13	0.05627706
+charles	6	0.02256536
+charleston	10	0.02624672
+chart	10	0.04329004
+charts	11	0.04761905
+chat	14	0.06060606
+check	23	0.06036745
+cherry	18	0.04724409
+cherry point	18	0.04724409
+cherry point wafriday	17	0.04461942
+chicago	21	0.05511811
+chicago casan	17	0.04461942
+chicago casan francisco	17	0.04461942
+choice	5	0.01823636
+choose	5	0.01823636
+christopher	8	0.03463203
+chrome	5	0.01312336
+citation	36	0.14561816
+citation information	17	0.07018441
+citation map	8	0.03463203
+citation map service	8	0.03463203
+cite	5	0.01482769
+cities	7	0.01837270
+citing	10	0.02624672
+citizen	7	0.12856348
+citizen science	6	0.01745236
+city	33	0.19510061
+city canorth	16	0.04199475
+city canorth spit	16	0.04199475
+city flpensacola	17	0.04461942
+city flpensacola flwaveland	17	0.04461942
+city haywood	10	0.02624672
+city mapping	10	0.02624672
+city mdwachapreaguekiptopeke	17	0.04461942
+city mdwachapreaguekiptopeke vacambridge	17	0.04461942
+city rankings	10	0.02624672
+city time	10	0.02624672
+city time series	10	0.02624672
+claire	10	0.03988138
+clarence	18	0.04724409
+clarence akkotzebue	18	0.04724409
+clarence akkotzebue akpt	18	0.04724409
+clearwater	7	0.01837270
+click	70	0.23656134
+click here	18	0.06769608
+click site	6	0.01574803
+click site name	6	0.01574803
+climate	51	0.16112759
+climate change	12	0.04001773
+climate divisional	8	0.02099738
+climate divisional database	8	0.02099738
+climate ecosystems	5	0.01312336
+climate ecosystems fisheries	5	0.01312336
+climate monitoring	10	0.02624672
+climatology	11	0.03228006
+close	32	0.10103283
+close promo	5	0.01312336
+close promo banner	5	0.01312336
+cloud	9	0.02532638
+cloud physics	6	0.01574803
+cloud physics thunder	6	0.01574803
+cloud top	6	0.01574803
+cloud top cct	6	0.01574803
+clouds	23	0.16885389
+clouds publications	21	0.05511811
+co2	22	0.05944711
+co2 ch4	21	0.05511811
+co2 ch4 n2o	21	0.05511811
+coast	16	0.15900285
+coastal	15	0.04789174
+coasts	12	0.05024372
+code	6	0.02426969
+codes	25	0.06902546
+coelenterates	11	0.04761905
+cold	6	0.01574803
+collected	33	0.21384827
+collection	23	0.08763677
+collection day	5	0.02164502
+collection info	11	0.04761905
+collection month	6	0.02597403
+collection record	7	0.03030303
+collection year	7	0.03030303
+collections	14	0.37072639
+color	7	0.34553635
+colorado	36	0.12857484
+colorado basin	12	0.03149606
+colorado connecticut	14	0.06060606
+colorado connecticut delaware	14	0.06060606
+colorado little	12	0.03149606
+colorado little colorado	12	0.03149606
+colorado mainstem	12	0.03149606
+colorado mainstem gunnison	12	0.03149606
+colorado salt	12	0.03149606
+colorado salt gila	12	0.03149606
+colorado situational	12	0.03149606
+colorado situational awareness	12	0.03149606
+columbia	21	0.08750043
+columbia california	14	0.06060606
+columbia california canton	14	0.06060606
+columbia florida	14	0.06060606
+columbia florida georgia	14	0.06060606
+com	6	0.01574803
+combined	6	0.02086103
+come	10	0.13473316
+commands	6	0.01574803
+comment	9	0.02873504
+comments	29	0.11701946
+commerce	81	0.21259843
+commerce trade	5	0.01312336
+commercial	9	0.02362205
+commercial fishing	6	0.01574803
+committee	7	0.01837270
+common	15	0.17001284
+common name	10	0.04158571
+communicate	6	0.01574803
+communicate questions	5	0.01312336
+communicate questions problems	5	0.01312336
+communications	13	0.04605106
+communities	21	0.08409176
+community	9	0.02703071
+comparison	15	0.03937008
+comparison list	12	0.03149606
+completed	11	0.04080172
+completeness	13	0.05286839
+completeness extent	11	0.04761905
+complex	5	0.12842713
+complexity	6	0.02597403
+components	6	0.01745236
+composite	7	0.01837270
+composite effective	6	0.01574803
+composite effective bulk	6	0.01574803
+composite parameter	6	0.01574803
+computer	11	0.03739305
+cond	6	0.01574803
+cond prob	6	0.01574803
+cond prob rain	6	0.01574803
+cond prob snow	6	0.01574803
+condition	19	0.05839043
+condition graph	12	0.03149606
+condition graph specific	12	0.03149606
+condition map	12	0.03149606
+condition map condition	12	0.03149606
+conditional	6	0.01574803
+conditional prob	6	0.01574803
+conditional prob cct	6	0.01574803
+conditional severe	6	0.01574803
+conditional severe tstm	6	0.01574803
+conditions	39	0.12963152
+conditions list	12	0.03149606
+conditions map	12	0.03149606
+conditions site	14	0.06060606
+conditions site information	14	0.06060606
+conference	23	0.06036745
+congressional	12	0.05194805
+connect	13	0.05286839
+connected	18	0.06940042
+connecticut	19	0.07884242
+connecticut delaware	14	0.06060606
+connecticut delaware dist	14	0.06060606
+conservation	15	0.04959607
+consistent	13	0.05286839
+constitute	5	0.01312336
+constraints	5	0.01312336
+consult	9	0.03214371
+consultations	5	0.01312336
+contact	177	0.91103385
+contact information	29	0.11701946
+contact information arizona	5	0.02164502
+contact information usgs	5	0.02164502
+contact matthew	11	0.04761905
+contact matthew neilson	11	0.04761905
+contact questions	16	0.06926407
+contact usgs	70	0.30303030
+contact wesley	11	0.04761905
+contact wesley daniel	11	0.04761905
+contacts	32	0.13852814
+contains	11	0.25266160
+content	55	0.41075547
+contents	25	0.06732113
+context	5	0.01653202
+contexts	8	0.03463203
+continue	8	0.02270171
+continuous	7	0.02178137
+control	13	0.03752940
+conv	6	0.01574803
+conv outlook	6	0.01574803
+convective	6	0.01574803
+convective cloud	6	0.01574803
+convective cloud top	6	0.01574803
+convective pcpn	6	0.01574803
+cookies	21	0.08238743
+cookies enabled	16	0.06926407
+cookies enabled some	16	0.06926407
+cooperating	12	0.03149606
+cooperating offices	12	0.03149606
+cooperation	10	0.03135972
+cooperative	12	0.04001773
+cooperative research	5	0.01312336
+cooperators	10	0.04329004
+copied	7	0.02178137
+copy	5	0.01312336
+core	12	0.04853939
+core science	10	0.04329004
+core science systems	10	0.04329004
+correa	7	0.01837270
+councils	6	0.01574803
+count	12	0.04853939
+country	6	0.12423447
+county	44	0.16831987
+county haywood	10	0.02624672
+county level	5	0.02164502
+county level use	5	0.02164502
+county mapping	10	0.02624672
+county rankings	10	0.02624672
+county time	10	0.02624672
+county time series	10	0.02624672
+cove	18	0.04724409
+cove akadak	18	0.04724409
+cove akadak island	18	0.04724409
+cove akyakutat	18	0.04724409
+cove akyakutat akcordova	18	0.04724409
+cove capoint	18	0.04724409
+cove capoint reyes	18	0.04724409
+cover	8	0.03122337
+coverage	16	0.06074241
+cpr	6	0.01574803
+cpr cond	6	0.01574803
+cpr cond prob	6	0.01574803
+cpr conditional	6	0.01574803
+cpr conditional prob	6	0.01574803
+cptp	6	0.01574803
+cravenbrooks	6	0.01574803
+cravenbrooks significant	6	0.01574803
+cravenbrooks significant severe	6	0.01574803
+created	14	0.25712695
+creation	9	0.13722148
+credit	6	0.01574803
+creek	9	0.03214371
+creeks	13	0.03412073
+creeks utah	12	0.03149606
+creeks utah lake	12	0.03149606
+criteria	5	0.01312336
+critical	11	0.03228006
+critical habitat	6	0.01574803
+crossing	5	0.12331413
+cruises	5	0.01312336
+crustaceans	11	0.04761905
+cryogenic	8	0.03463203
+cryogenic patterns	8	0.03463203
+cryogenic patterns resulting	8	0.03463203
+csv	29	0.10338480
+csv json	10	0.02624672
+csv json xml	10	0.02624672
+ctbridgeport	18	0.04724409
+ctbridgeport ctport	18	0.04724409
+ctbridgeport ctport jefferson	18	0.04724409
+ctport	18	0.04724409
+ctport jefferson	18	0.04724409
+ctport jefferson nykings	18	0.04724409
+cultural	12	0.04853939
+cultural features	8	0.03463203
+current	40	0.14077786
+current conditions	15	0.06493506
+current conditions site	14	0.06060606
+current season	7	0.01837270
+current season summary	7	0.01837270
+currently	8	0.02611037
+currents	7	0.02007704
+custom	22	0.08501210
+custom range	16	0.06926407
+customer	5	0.01312336
+cwas	6	0.01574803
+cycle	7	0.12856348
+cyclone	9	0.13210849
+cyclone advisories	7	0.01837270
+cyclone centers	7	0.01837270
+cyclone forecast	7	0.01837270
+cyclone forecast verification	7	0.01837270
+cyclone forecasts	7	0.01837270
+cyclone names	7	0.01837270
+cyclone product	7	0.01837270
+cyclone product descriptions	7	0.01837270
+cyclone product examples	7	0.01837270
+cyclone products	7	0.01837270
+cyclone reports	7	0.01837270
+czys	6	0.01574803
+czys algorithm	6	0.01574803
+daily	19	0.05839043
+daily freezing	12	0.03149606
+daily freezing level	12	0.03149606
+daily precipitation	12	0.03149606
+daily precipitation interactive	12	0.03149606
+daily precipitation static	12	0.03149606
+daily temperature	12	0.03149606
+dakota	19	0.08054675
+dakota northern	14	0.06060606
+dakota northern mariana	14	0.06060606
+dakota swan	14	0.06060606
+dakota swan islands	14	0.06060606
+dakotaohiooklahomaoregonpennsylvaniarhode	6	0.01574803
+dakotaohiooklahomaoregonpennsylvaniarhode islandsouth	6	0.01574803
+dakotaohiooklahomaoregonpennsylvaniarhode islandsouth carolinasouth	6	0.01574803
+dakotatennesseetexasutahvermontvirginiawashingtonwest	5	0.01312336
+dakotatennesseetexasutahvermontvirginiawashingtonwest virginiawisconsinwyoming	5	0.01312336
+dam	5	0.01653202
+damages	7	0.02519003
+dambreak	12	0.03149606
+daniel	13	0.05286839
+dark	5	0.23009624
+dashboard	19	0.07884242
+dashboard interactive	14	0.06060606
+dashboard interactive map	14	0.06060606
+data	167	0.87456113
+data access	17	0.06166275
+data access tools	10	0.04329004
+data analysis	10	0.04329004
+data analysis tools	10	0.04329004
+data archive	23	0.06036745
+data archive search	21	0.05511811
+data browse	21	0.05511811
+data browse data	21	0.05511811
+data buoy	8	0.02099738
+data buoy center	7	0.01837270
+data catalog	7	0.02689437
+data category	14	0.06060606
+data come	7	0.01837270
+data consistent	11	0.04761905
+data data	25	0.06732113
+data disclaimer	15	0.05811774
+data download	6	0.01574803
+data epest	5	0.02164502
+data epest high	5	0.02164502
+data file	21	0.05511811
+data file desired	21	0.05511811
+data files	25	0.06732113
+data files available	21	0.05511811
+data finder	21	0.05511811
+data info	10	0.02624672
+data information	15	0.04448308
+data inquiries	9	0.03896104
+data location	12	0.05194805
+data location map	12	0.05194805
+data management	14	0.05549306
+data pesticide	5	0.02164502
+data pesticide use	5	0.02164502
+data release	6	0.02597403
+data releases	10	0.04329004
+data represented	11	0.04761905
+data support	15	0.06493506
+data support team	15	0.06493506
+data table	22	0.05774278
+data table heading	21	0.05511811
+data tips	15	0.06493506
+data tools	10	0.03135972
+data type	11	0.04421038
+data used	10	0.03647271
+data viewer	21	0.05511811
+data viewer solar	21	0.05511811
+data visualization	21	0.05511811
+data visualization pages	21	0.05511811
+data visualizations	13	0.05627706
+database	28	0.09564714
+database characterization	11	0.04761905
+database contact	11	0.04761905
+database contact wesley	11	0.04761905
+database faq	11	0.04761905
+database gainesville	11	0.04761905
+database gainesville florida	11	0.04761905
+database info	13	0.05286839
+database queries	11	0.04761905
+databases	6	0.01745236
+dataset	31	0.08818216
+dataset description	21	0.05511811
+dataset description boxes	21	0.05511811
+dataset list	21	0.05511811
+dataset list last	21	0.05511811
+dataset number	21	0.05511811
+datasets	34	0.09946484
+datasets filtered	21	0.05511811
+date	72	0.25374101
+date precipitation	12	0.03149606
+date precipitation interactive	12	0.03149606
+date precipitation static	12	0.03149606
+date range	18	0.07451341
+date time	6	0.01574803
+dates	27	0.07257047
+dates south	21	0.05511811
+dates south pole	21	0.05511811
+datum	9	0.03043938
+datums	20	0.05419777
+day	67	0.53880765
+day flood	12	0.03149606
+day flood outlook	12	0.03149606
+days	17	0.15651453
+daysheating	9	0.02362205
+daysheating degree	9	0.02362205
+daysheating degree dayspalmer	9	0.02362205
+dayspalmer	9	0.02362205
+dayspalmer drought	9	0.02362205
+dayspalmer drought severity	9	0.02362205
+dcape	6	0.01574803
+dcapelcl	6	0.01574803
+dccolonial	18	0.04724409
+dccolonial beachlewisetta	17	0.04461942
+dccolonial beachlewisetta vagloucester	16	0.04199475
+ddhhmm	6	0.01574803
+december	15	0.15808251
+deepwater	5	0.01312336
+deepwater horizon	5	0.01312336
+defined	5	0.12331413
+degree	11	0.02887139
+degree daysheating	9	0.02362205
+degree daysheating degree	9	0.02362205
+degree dayspalmer	9	0.02362205
+degree dayspalmer drought	9	0.02362205
+degrees	5	0.01482769
+delaware	21	0.08579609
+delaware dist	14	0.06060606
+delete	6	0.01574803
+delete all	5	0.01312336
+delete all board	5	0.01312336
+delewes	18	0.04724409
+delewes deocean	18	0.04724409
+delewes deocean city	18	0.04724409
+dendritic	6	0.01574803
+dendritic growth	6	0.01574803
+dendritic growth zone	6	0.01574803
+deocean	18	0.04724409
+deocean city	18	0.04724409
+deocean city mdwachapreaguekiptopeke	17	0.04461942
+department	122	0.44462624
+depletion	21	0.05511811
+depletion index	21	0.05511811
+depletion index power	21	0.05511811
+deploying	8	0.03463203
+deploying equipment	8	0.03463203
+deposition	6	0.02256536
+dept	33	0.08661417
+depth	23	0.08252378
+depth 100mb	6	0.01574803
+depth 50mb	6	0.01574803
+derecho	6	0.01574803
+derecho param	6	0.01574803
+derecho parameter	6	0.01574803
+derive	6	0.02597403
+derived	6	0.02086103
+described	6	0.02256536
+describing	10	0.04329004
+describing recent	8	0.03463203
+describing recent successful	8	0.03463203
+description	52	0.16375226
+description boxes	21	0.05511811
+descriptions	8	0.02099738
+desired	24	0.06469646
+detailed	6	0.02086103
+details	17	0.05314108
+detected	7	0.02178137
+determined	10	0.03135972
+developer	16	0.06926407
+developer reference	16	0.06926407
+development	38	0.10825919
+development laboratory	18	0.04724409
+dewpoint	6	0.01574803
+dewpoint 15f	6	0.01574803
+dewpoint 25f	6	0.01574803
+dewpoint 35f	6	0.01574803
+dewpoint 45f	6	0.01574803
+dewpoint 45f min	6	0.01574803
+dewpoint 50f	6	0.01574803
+dewpoint 55f	6	0.01574803
+dewpoint 60f	6	0.01574803
+dewpoint 65f	6	0.01574803
+dewpoint 70f	6	0.01574803
+dewpoint mdxn	6	0.01574803
+dewpoint min	6	0.01574803
+dewpoint mnsd	6	0.01574803
+dewpoint mnsd 700mb	6	0.01574803
+diego	5	0.01312336
+different	11	0.14417516
+difficulty	8	0.03463203
+digg	10	0.04329004
+digital	9	0.03043938
+dir	6	0.01574803
+dir rock	6	0.01574803
+dir rock dwell	6	0.01574803
+direct	5	0.12160980
+directors	10	0.04329004
+directory	41	0.12465487
+disclaimer	98	0.27596550
+disclaimer usa	21	0.05511811
+disclaimer usa gov	21	0.05511811
+discontinued	7	0.02859870
+discontinued making	5	0.02164502
+discontinued making estimates	5	0.02164502
+discrete	16	0.04369908
+discrete multiple	14	0.03674541
+discrete multiple download	14	0.03674541
+discuss	11	0.04250605
+discuss some	8	0.03463203
+discussion	15	0.03937008
+discussion archive	12	0.03149606
+dispersion	6	0.01574803
+dispersion model	5	0.01312336
+dispersion model users	5	0.01312336
+display	15	0.15126518
+displayed	5	0.01312336
+displaying	21	0.05511811
+displays	5	0.12160980
+dist	14	0.06060606
+distance	10	0.02795105
+distance calculator	7	0.01837270
+distress	5	0.01312336
+distribution	23	0.08934111
+district	5	0.01994069
+disturbance	6	0.02256536
+diversity	29	0.07952415
+diversity equity	21	0.05511811
+diversity inclusion	5	0.01312336
+division	41	0.10761155
+division employee	21	0.05511811
+division employee spotlight	21	0.05511811
+divisional	10	0.02624672
+divisional database	8	0.02099738
+divisional haywood	10	0.02624672
+divisional mapping	10	0.02624672
+divisional rankings	10	0.02624672
+divisional time	10	0.02624672
+divisional time series	10	0.02624672
+dobson	21	0.05511811
+dobson ozone	21	0.05511811
+dobson ozone calibration	21	0.05511811
+document	6	0.01915670
+documentation	28	0.09394280
+documents	17	0.04802809
+doi	56	0.23731125
+doi inspector	41	0.17748918
+doi inspector general	41	0.17748918
+doi privacy	41	0.17748918
+doi privacy policy	41	0.17748918
+doing	18	0.06599175
+doing business	11	0.04761905
+doing send	5	0.01312336
+dolores	13	0.03582507
+dolphins	5	0.01312336
+dolphins porpoises	5	0.01312336
+domain	5	0.01653202
+douglas	8	0.03463203
+downdraft	6	0.01574803
+downdraft cape	6	0.01574803
+download	54	0.15025395
+download readme	18	0.04724409
+download url	5	0.01312336
+downloadable	5	0.02164502
+downloadable map	5	0.02164502
+downloadable map service	5	0.02164502
+downloaded	26	0.06824147
+downloaded click	21	0.05511811
+downloads	15	0.04107441
+drainage	7	0.03030303
+draw	8	0.03463203
+drive	10	0.04329004
+drive reston	10	0.04329004
+drought	16	0.37427140
+drought index	9	0.02362205
+drought index phdipalmer	9	0.02362205
+drought index pmdipalmer	9	0.02362205
+drought severity	9	0.02362205
+drought severity index	9	0.02362205
+dry	7	0.02007704
+dry thunderstorm	6	0.01574803
+dry thunderstorm potential	6	0.01574803
+duchesne	12	0.03149606
+duchesne lower	12	0.03149606
+duchesne lower green	12	0.03149606
+due	10	0.13984616
+during	22	0.17645522
+dust	5	0.33858268
+dwell	6	0.01574803
+dwell dwell	6	0.01574803
+dwell dwell sec	6	0.01574803
+dwell sec	6	0.01574803
+dwell sec step	6	0.01574803
+each	14	0.04356274
+earlier	8	0.02099738
+earliest	6	0.01745236
+early	5	0.01823636
+earth	39	0.43804752
+earth system	24	0.06299213
+earth system research	24	0.06299213
+earthquake	11	0.04761905
+earthquake questions	10	0.04329004
+earthquakes	14	0.38095238
+earthquakes live	10	0.04329004
+earthquakes live webchat	10	0.04329004
+easily	9	0.03896104
+east	38	0.10655486
+east pacific	6	0.01574803
+east west	21	0.05511811
+east west highway	20	0.05249344
+eastern	10	0.02965538
+eastport	18	0.04724409
+eastport mebar	18	0.04724409
+eastport mebar harbor	18	0.04724409
+ecological	6	0.02426969
+ecosystem	13	0.04775539
+ecosystems	18	0.06769608
+ecosystems fisheries	5	0.01312336
+ecosystems fisheries initiative	5	0.01312336
+edge	5	0.01312336
+edna	11	0.04761905
+education	40	0.10839554
+education outreach	21	0.05511811
+education outreach student	21	0.05511811
+educational	22	0.07478611
+educational materials	5	0.01312336
+educational resources	17	0.06166275
+educators	5	0.01312336
+eeo	5	0.01312336
+effect	5	0.01482769
+effective	15	0.04448308
+effective bulk	6	0.01574803
+effective bulk shear	6	0.01574803
+effects	10	0.14495915
+efforts	5	0.01823636
+either	26	0.17672791
+either download	21	0.05511811
+elevation	9	0.03214371
+email	68	0.23642499
+email address	7	0.02348570
+email alert	11	0.04761905
+email alert sign	11	0.04761905
+email ncei	11	0.02887139
+email ncei info	11	0.02887139
+email questions	9	0.03896104
+email questions about	9	0.03896104
+email updates	12	0.03149606
+emc	6	0.01574803
+emc gefs	6	0.01574803
+emc gefs emc	6	0.01574803
+emc model	6	0.01574803
+emc model forecasts	6	0.01574803
+emc sref	6	0.01574803
+emc sref emc	6	0.01574803
+emergency	21	0.07557010
+emergency management	20	0.07124109
+emergency management offices	7	0.01837270
+employee	28	0.08371681
+employee phone	6	0.02597403
+employee phone book	6	0.02597403
+employee spotlight	22	0.05774278
+employees	14	0.05549306
+employment	21	0.05511811
+employment visiting	21	0.05511811
+employment visiting contact	21	0.05511811
+enable	7	0.02007704
+enabled	33	0.13944848
+enabled some	16	0.06926407
+enabled some features	16	0.06926407
+end	43	0.14013021
+end date	16	0.06415107
+end time	5	0.01312336
+end year	10	0.02624672
+endangered	6	0.01574803
+endangered species	6	0.01574803
+endangered species act	6	0.01574803
+endangered species conservation	5	0.01312336
+enderbury	14	0.06060606
+enderbury islands	14	0.06060606
+enderbury islands colorado	14	0.06060606
+energy	22	0.40365409
+enforcement	8	0.02099738
+england	7	0.01837270
+england mid	5	0.01312336
+england mid atlantic	5	0.01312336
+english	6	0.01574803
+ensemble	7	0.01837270
+ensemble forecast	7	0.01837270
+ensemble forecast sref	6	0.01574803
+ensure	5	0.01994069
+ensuring	5	0.01653202
+enter	28	0.08030814
+enter search	21	0.05511811
+enter search term	21	0.05511811
+entered	5	0.01482769
+entire	6	0.02086103
+environment	10	0.02795105
+environmental	38	0.12530252
+environmental health	10	0.04329004
+environmental information	11	0.02887139
+environmental information climate	10	0.02624672
+environmental information ncei	11	0.02887139
+epest	5	0.02164502
+epest high	5	0.02164502
+epest high estimates	5	0.02164502
+epest high provide	5	0.02164502
+epest low	5	0.02164502
+epest low estimates	5	0.02164502
+equilibrium	7	0.01837270
+equilibrium level	6	0.01574803
+equilibrium level temp	6	0.01574803
+equilibrium lvl	6	0.01574803
+equilibrium lvl temp	6	0.01574803
+equipment	10	0.04329004
+equity	21	0.05511811
+eqv	6	0.01574803
+error	7	0.02007704
+esa	6	0.01574803
+eshear	6	0.01574803
+espa	7	0.01837270
+esrl	23	0.06036745
+esrl global	21	0.05511811
+esrl global monitoring	21	0.05511811
+esrl gml	21	0.05511811
+esrl gml webmaster	21	0.05511811
+est	25	0.09118178
+established	11	0.04761905
+estimate	6	0.01915670
+estimated	10	0.03817705
+estimated annual	5	0.02164502
+estimated annual agricultural	5	0.02164502
+estimates	7	0.03030303
+estimates discontinued	5	0.02164502
+estimates discontinued making	5	0.02164502
+estimates epest	5	0.02164502
+estimates epest low	5	0.02164502
+estimates include	5	0.02164502
+estimates include more	5	0.02164502
+estimates prior	5	0.02164502
+estimates usually	5	0.02164502
+estimates usually reflect	5	0.02164502
+estimation	5	0.02164502
+estimation methods	5	0.02164502
+etc	8	0.02270171
+ethnography	8	0.03463203
+etss	18	0.04724409
+etss ahps	15	0.03937008
+etss ahps opc	15	0.03937008
+etss etss	15	0.03937008
+etss etss orig	15	0.03937008
+etss orig	15	0.03937008
+etss orig etss	15	0.03937008
+etss stn	8	0.02099738
+evaluate	6	0.02426969
+evaluation	5	0.01653202
+event	12	0.14168683
+events	14	0.36561339
+every	9	0.02532638
+example	6	0.01745236
+examples	10	0.02795105
+exceedance	7	0.01837270
+exotic	9	0.03896104
+expected	13	0.03752940
+experience	8	0.02099738
+experience please	7	0.01837270
+experiment	5	0.01823636
+experimental	31	0.08988649
+experimental products	7	0.01837270
+explanation	16	0.06926407
+exploration	5	0.01653202
+explore	21	0.09090909
+explore search	6	0.02597403
+explorer	20	0.39670041
+extensions	13	0.05627706
+extensive	5	0.02164502
+extensive estimates	5	0.02164502
+extent	19	0.07543375
+external	8	0.02099738
+extra	18	0.04724409
+extra tropical	18	0.04724409
+extra tropical storm	18	0.04724409
+extratropical	8	0.02099738
+extratropical water	8	0.02099738
+extratropical water level	8	0.02099738
+extreme	11	0.04421038
+extreme velocity	8	0.03463203
+extreme velocity changes	8	0.03463203
+eye	9	0.13210849
+f087	6	0.01574803
+facebook	61	0.21293929
+facebook instagram	5	0.01312336
+facebook instagram twitter	5	0.01312336
+facilities	22	0.05944711
+facilities wmo	21	0.05511811
+facilities wmo central	21	0.05511811
+facility	25	0.06732113
+facility broadband	21	0.05511811
+facility broadband solar	21	0.05511811
+facility world	21	0.05511811
+facility world dobson	21	0.05511811
+facts	9	0.02362205
+fall	5	0.34028701
+falls	6	0.01915670
+faq	46	0.14629989
+faqs	31	0.11545148
+far	9	0.13551715
+fear	51	0.22077922
+fear act	51	0.22077922
+feature	6	0.01915670
+featured	13	0.05286839
+featured stories	11	0.04761905
+features	36	0.14561816
+february	57	0.15812796
+february march	14	0.03674541
+february march april	13	0.03412073
+federal	15	0.04959607
+federated	21	0.05511811
+federated aerosol	21	0.05511811
+federated aerosol network	21	0.05511811
+feed	12	0.03320040
+feedback	52	0.14670893
+feeds	13	0.35958005
+feet	19	0.07202509
+feet above	13	0.05286839
+feet above ngvd29	10	0.04329004
+field	59	0.40932383
+field campaigns	21	0.05511811
+field groundwater	7	0.03030303
+field groundwater level	7	0.03030303
+field lab	6	0.02597403
+field lab samples	6	0.02597403
+field measurements	9	0.03896104
+field measurements revisions	7	0.03030303
+field sref	6	0.01574803
+field sref prob	6	0.01574803
+fields	10	0.03135972
+file	42	0.12387088
+file archive	21	0.05511811
+file desired	21	0.05511811
+files	46	0.14629989
+files available	21	0.05511811
+files prior	11	0.04761905
+filter	7	0.02348570
+filtered	22	0.05944711
+filters	41	0.14169820
+filters tags	10	0.04329004
+filters tags ethnography	6	0.02597403
+final	12	0.03831339
+financial	15	0.05641340
+financial assistance	11	0.04591472
+financial services	5	0.01312336
+find	36	0.10641852
+find specific	24	0.06810512
+find specific data	21	0.05511811
+finder	21	0.05511811
+fire	13	0.03923373
+fire outlook	6	0.01574803
+firefox	5	0.01312336
+first	21	0.17383054
+fish	15	0.05470907
+fish sharks	5	0.01312336
+fisheries	12	0.03149606
+fisheries initiative	5	0.01312336
+fisheries management	6	0.01574803
+fisheries management info	5	0.01312336
+fisheries rules	5	0.01312336
+fisheries rules regs	5	0.01312336
+fisheries science	5	0.01312336
+fisheries science center	5	0.01312336
+fishermen	7	0.02007704
+fishery	6	0.01574803
+fishery advisory	5	0.01312336
+fishery advisory committee	5	0.01312336
+fishery management	6	0.01574803
+fishery management councils	5	0.01312336
+fishery management info	5	0.01312336
+fishery observers	5	0.01312336
+fishes	11	0.04761905
+fishing	8	0.02270171
+fishing seafood	5	0.01312336
+fishwatch	5	0.01312336
+flapalachicola	18	0.04724409
+flapalachicola flpanama	18	0.04724409
+flapalachicola flpanama city	18	0.04724409
+flask	17	0.04461942
+flask discrete	13	0.03412073
+flask discrete multiple	13	0.03412073
+flask monthly	5	0.01312336
+flask monthly averages	5	0.01312336
+flasks	17	0.04461942
+flasks greenhouse	7	0.01837270
+flasks greenhouse gases	7	0.01837270
+flasks non	11	0.02887139
+flasks non methane	11	0.02887139
+flcedar	18	0.04724409
+flcedar key	18	0.04724409
+flcedar key flapalachicola	18	0.04724409
+flclearwater	18	0.04724409
+flclearwater flcedar	18	0.04724409
+flclearwater flcedar key	18	0.04724409
+flickr	22	0.09182943
+flood	16	0.04540342
+flood outlook	12	0.03149606
+flooding	5	0.01312336
+florida	33	0.13603981
+florida accessed	11	0.04761905
+florida georgia	14	0.06060606
+florida georgia guam	14	0.06060606
+flow	16	0.04710775
+flow forecasts	12	0.03149606
+flowchart	11	0.04761905
+flpanama	18	0.04724409
+flpanama city	18	0.04724409
+flpanama city flpensacola	17	0.04461942
+flpensacola	17	0.04461942
+flpensacola flwaveland	17	0.04461942
+flpensacola flwaveland msgrand	17	0.04461942
+flst	18	0.04724409
+flst petersburg	18	0.04724409
+flst petersburg flclearwater	18	0.04724409
+flwaveland	18	0.04724409
+flwaveland msgrand	18	0.04724409
+flwaveland msgrand isle	18	0.04724409
+foia	115	0.42284487
+foia privacy	20	0.08658009
+foia privacy policies	20	0.08658009
+follow	44	0.15468521
+following	38	0.10655486
+following lists	21	0.05511811
+follows	5	0.01312336
+food	6	0.34291168
+footage	10	0.04329004
+forecast	40	0.10498688
+forecast center	12	0.03149606
+forecast discussion	14	0.03674541
+forecast improvement	7	0.01837270
+forecast improvement program	7	0.01837270
+forecast list	12	0.03149606
+forecast map	12	0.03149606
+forecast models	7	0.01837270
+forecast offices	11	0.02887139
+forecast precipitation	12	0.03149606
+forecast precipitation interactive	12	0.03149606
+forecast precipitation static	12	0.03149606
+forecast products	12	0.03149606
+forecast publication	12	0.03149606
+forecast sref	6	0.01574803
+forecast sref products	6	0.01574803
+forecast temperature	12	0.03149606
+forecast verification	9	0.02362205
+forecaster	6	0.01574803
+forecasts	36	0.09448819
+forecasts emc	6	0.01574803
+forecasts emc sref	6	0.01574803
+forecasts kaf	6	0.01574803
+forest	6	0.02426969
+forgot	5	0.01312336
+form	23	0.07059345
+format	17	0.05654975
+formation	7	0.02348570
+formats	10	0.02965538
+forms	8	0.02099738
+forum	8	0.02270171
+forum hysplitbbs	5	0.01312336
+forum hysplitbbs arl	5	0.01312336
+forum software	5	0.01312336
+forum software phpbb	5	0.01312336
+fosberg	6	0.01574803
+fosberg fire	6	0.01574803
+found	33	0.09343150
+found here	22	0.05944711
+four	9	0.13551715
+frame	11	0.02887139
+frame speed	6	0.01574803
+frame speed img	6	0.01574803
+francisco	24	0.06469646
+free	5	0.01653202
+freedom	33	0.08661417
+freeport	7	0.01837270
+freezing	18	0.04724409
+freezing level	12	0.03149606
+freezing rain	6	0.01574803
+freezing rain all	6	0.01574803
+freezing rain change	6	0.01574803
+freezing rain lasting	6	0.01574803
+freezing rain rate	6	0.01574803
+frequency	30	0.08044449
+frequency site	21	0.05511811
+frequency site year	21	0.05511811
+frequent	8	0.02270171
+frequent questions	7	0.01837270
+frequently	18	0.17959119
+frequently asked	18	0.17959119
+frequently asked questions	18	0.17959119
+freshwater	10	0.04329004
+freshwater marine	7	0.03030303
+freshwater marine freshwater	7	0.03030303
+fri	11	0.02887139
+front	12	0.03490473
+frontogenesis	6	0.01574803
+frozen	8	0.03463203
+frozen contexts	8	0.03463203
+ftp	26	0.06824147
+ftp file	21	0.05511811
+ftp file archive	21	0.05511811
+ftp navigator	21	0.05511811
+ftp server	21	0.05511811
+full	25	0.09288612
+full news	14	0.06060606
+function	6	0.02426969
+funding	8	0.02270171
+funding financial	5	0.01312336
+funding financial services	5	0.01312336
+funding opportunities	5	0.01312336
+funds	5	0.01994069
+further	12	0.03320040
+further information	6	0.01574803
+future	7	0.02519003
+g9ed0eac	16	0.06926407
+gafernandina	18	0.04724409
+gainesville	11	0.04761905
+gainesville florida	11	0.04761905
+gainesville florida accessed	11	0.04761905
+gallery	17	0.06336708
+galveston	8	0.02270171
+gas	24	0.06810512
+gas index	21	0.05511811
+gas index ozone	21	0.05511811
+gas reference	21	0.05511811
+gas reference network	21	0.05511811
+gases	23	0.06207179
+gases halocarbons	21	0.05511811
+gases methane	5	0.01312336
+gases ozone	21	0.05511811
+gases surface	21	0.05511811
+gases surface radiation	21	0.05511811
+gases trends	21	0.05511811
+gefs	7	0.01837270
+gefs emc	6	0.01574803
+gefs emc model	6	0.01574803
+general	54	0.21160991
+general contact	16	0.06926407
+general contact questions	16	0.06926407
+general information	11	0.04761905
+generated	8	0.02099738
+genus	10	0.03988138
+geographic	38	0.15938917
+geographic area	18	0.07280908
+geographic distribution	5	0.02164502
+geographic names	13	0.05627706
+geological	51	0.32756133
+geological survey	51	0.32756133
+geological survey usgs	5	0.02164502
+geology	13	0.05627706
+geophysical	5	0.01482769
+georgia	19	0.08054675
+georgia guam	14	0.06060606
+georgia guam hawaii	14	0.06060606
+get	23	0.09104544
+gfs	5	0.01312336
+ghg	22	0.05944711
+ghg tracker	21	0.05511811
+ghg tracker obspack	21	0.05511811
+gila	12	0.03149606
+gis	14	0.03844974
+gis products	7	0.01837270
+github	20	0.08658009
+give	5	0.01312336
+given	13	0.03582507
+given member	6	0.01574803
+given member precips	6	0.01574803
+glance	12	0.03320040
+glass	17	0.04461942
+glass flasks	17	0.04461942
+glass flasks greenhouse	7	0.01837270
+glass flasks non	11	0.02887139
+global	46	0.45130722
+global haywood	10	0.02624672
+global mapping	10	0.02624672
+global monitoring	22	0.05774278
+global monitoring annual	21	0.05511811
+global monitoring laboratory	22	0.05774278
+global radiation	21	0.05511811
+global radiation aerosols	21	0.05511811
+global rankings	10	0.02624672
+global time	10	0.02624672
+global time series	10	0.02624672
+globe	10	0.02624672
+glossary	32	0.08398950
+gml	21	0.05511811
+gml data	21	0.05511811
+gml data finder	21	0.05511811
+gml diversity	21	0.05511811
+gml diversity equity	21	0.05511811
+gml webmaster	21	0.05511811
+gmt	8	0.02099738
+goes	8	0.02270171
+gofak	18	0.04724409
+gofak ketchikan	18	0.04724409
+gofak ketchikan aksitka	18	0.04724409
+good	7	0.01837270
+google	11	0.04591472
+gov	168	0.56365682
+gov access	10	0.02624672
+gov access monitoring	10	0.02624672
+gov hurricanes	7	0.01837270
+gov noaa	5	0.01312336
+gov nwis	17	0.07359307
+gov nwis inventory	11	0.04761905
+gov website	14	0.05890173
+gov website belongs	14	0.05890173
+gov website share	14	0.05890173
+gov websites	14	0.05890173
+gov websites use	14	0.05890173
+government	31	0.11545148
+government agencies	8	0.02270171
+government organization	14	0.05890173
+government organizations	6	0.01745236
+gpr	8	0.03463203
+gpr including	8	0.03463203
+gpr including extreme	8	0.03463203
+gpr offers	8	0.03463203
+gpr offers many	8	0.03463203
+gradient	5	0.01823636
+grand	13	0.04093806
+grand isle	7	0.01837270
+grant	8	0.02781470
+grants	5	0.01312336
+graph	19	0.05327743
+graph specific	12	0.03149606
+graph specific site	12	0.03149606
+graphical	5	0.01312336
+graphicast	7	0.01837270
+graphs	16	0.06074241
+graphs charts	11	0.04761905
+grass	7	0.02348570
+great	24	0.07492245
+great bear	12	0.03149606
+great bear weber	12	0.03149606
+greater	6	0.02256536
+green	25	0.28770267
+green upper	12	0.03149606
+green upper green	12	0.03149606
+green white	12	0.03149606
+green white yampa	12	0.03149606
+greenhouse	23	0.06377612
+greenhouse gas	21	0.05511811
+greenhouse gas index	21	0.05511811
+greenhouse gas reference	21	0.05511811
+greenhouse gases	22	0.05944711
+greenhouse gases halocarbons	21	0.05511811
+greenhouse gases methane	5	0.01312336
+greenhouse gases trends	21	0.05511811
+grid	16	0.04540342
+grid interactive	12	0.03149606
+grid interactive maps	12	0.03149606
+grid static	12	0.03149606
+grid static maps	12	0.03149606
+gridded	11	0.02887139
+gridded forecasts	7	0.01837270
+ground	15	0.05811774
+ground penetrating	8	0.03463203
+ground penetrating radar	8	0.03463203
+groundwater	15	0.06493506
+groundwater field	7	0.03030303
+groundwater field measurements	7	0.03030303
+groundwater level	7	0.03030303
+groundwater level measurements	7	0.03030303
+groundwater water	14	0.06060606
+groundwater water quality	14	0.06060606
+group	22	0.08160344
+groups	20	0.05931077
+growth	9	0.02703071
+growth zone	6	0.01574803
+growth zone depth	6	0.01574803
+guam	16	0.06755974
+guam hawaii	14	0.06060606
+guam hawaii idaho	14	0.06060606
+guidance	31	0.08136483
+guidance list	12	0.03149606
+guidance map	12	0.03149606
+guide	14	0.04015407
+guidelines	8	0.02270171
+gulf	10	0.02795105
+gunnison	13	0.03582507
+gunnison dolores	12	0.03149606
+habitat	13	0.04093806
+habitat conservation	5	0.01312336
+habitat protection	5	0.01312336
+habitat restoration	5	0.01312336
+habitat restoration grants	5	0.01312336
+habitats	6	0.01915670
+haines	6	0.01574803
+haines index	6	0.01574803
+half	6	0.01574803
+halocarbons	21	0.05511811
+hampshire	18	0.07621775
+hampshire new	14	0.06060606
+hampshire new jersey	14	0.06060606
+hampshirenew	7	0.01837270
+hampshirenew jerseynew	7	0.01837270
+hampshirenew jerseynew mexiconew	7	0.01837270
+harbor	24	0.06640079
+harbor meportland	18	0.04724409
+harbor meportland meportsmouth	18	0.04724409
+harbor waport	17	0.04461942
+harbor waport townsendseattle	17	0.04461942
+hard	5	0.01482769
+hatteras	20	0.05249344
+hatteras ncbeaufort	18	0.04724409
+hatteras ncbeaufort ncwilmington	17	0.04461942
+hawaii	40	0.13396053
+hawaii american	21	0.05511811
+hawaii american samoa	21	0.05511811
+hawaii idaho	14	0.06060606
+hawaii idaho illinois	14	0.06060606
+haywood	10	0.02624672
+hazards	22	0.07989910
+heading	21	0.05511811
+headquarters	12	0.05024372
+health	17	0.06336708
+health stranding	5	0.01312336
+health stranding response	5	0.01312336
+hefs	12	0.03149606
+hefs experimental	12	0.03149606
+heiden	18	0.04724409
+heiden akegegik	18	0.04724409
+heiden akegegik aknaknek	18	0.04724409
+height	14	0.04185840
+height 5460m	6	0.01574803
+height 5580m	6	0.01574803
+height 5700m	6	0.01574803
+height 5820m	6	0.01574803
+height 5820m mnsd	6	0.01574803
+height absolute	6	0.01574803
+height absolute vorticity	6	0.01574803
+height mnsd	6	0.01574803
+height mnsd 700mb	6	0.01574803
+height wind	6	0.01574803
+height wind temp	6	0.01574803
+heights	6	0.01745236
+held	28	0.08201248
+helicity	6	0.01574803
+helicity 100m2s	6	0.01574803
+helicity 150m2s	6	0.01574803
+helicity 200m2s	6	0.01574803
+helicity 300m2s	6	0.01574803
+helicity 50m2s	6	0.01574803
+help	86	0.28537342
+helpful	6	0.01745236
+helpful resources	5	0.01312336
+here	69	0.23052800
+hfo	7	0.01837270
+hfo webmaster	7	0.01837270
+hfo webmaster noaa	7	0.01837270
+hidenews	14	0.06060606
+hidenews bulletins	14	0.06060606
+high	45	0.15560555
+high centers	6	0.01574803
+high centers max	6	0.01574803
+high estimates	5	0.02164502
+high estimates include	5	0.02164502
+high latitude	8	0.03463203
+high provide	5	0.02164502
+high provide lower	5	0.02164502
+high resolution	5	0.01653202
+high water	5	0.01312336
+higher	10	0.02795105
+highest	13	0.03412073
+highlighting	8	0.03463203
+highly	17	0.06507141
+highly migratory	5	0.01312336
+highly migratory species	5	0.01312336
+highly recommend	11	0.04761905
+highly recommend reviewing	11	0.04761905
+highway	21	0.05682244
+historic	5	0.01653202
+historical	30	0.08726182
+historical hurricane	7	0.01837270
+historical hurricane summaries	7	0.01837270
+historical verification	12	0.03149606
+historical verification map	12	0.03149606
+history	28	0.09223847
+hole	48	0.14132324
+hole depth	6	0.02597403
+hole manantucket	18	0.04724409
+hole manantucket maprovidence	18	0.04724409
+home	107	0.45749963
+home current	14	0.06060606
+home current conditions	14	0.06060606
+home publications	5	0.02164502
+home publications national	5	0.02164502
+home spc	6	0.01574803
+home spc sref	6	0.01574803
+honolulu	10	0.02624672
+hook	19	0.04986877
+hook njatlantic	18	0.04724409
+hook njatlantic city	18	0.04724409
+horizon	5	0.01312336
+hot	7	0.01837270
+hour	11	0.24584427
+hourly	5	0.01312336
+hours	10	0.13473316
+house	42	0.18011385
+however	13	0.03923373
+html	15	0.04448308
+http	15	0.04277874
+http tidesonline	6	0.01574803
+http tidesonline nos	6	0.01574803
+http www	11	0.03057572
+https	63	0.21989297
+https means	14	0.05890173
+https nwis	5	0.02164502
+https nwis waterdata	5	0.02164502
+https waterdata	13	0.05627706
+https waterdata usgs	13	0.05627706
+https www	21	0.05682244
+https www ncei	11	0.02887139
+huc	11	0.04761905
+huc10	6	0.02597403
+huc10 name	6	0.02597403
+huc10 number	6	0.02597403
+huc12	8	0.03463203
+huc12 name	6	0.02597403
+huc12 number	6	0.02597403
+huc8	7	0.03030303
+huc8 name	7	0.03030303
+huc8 number	7	0.03030303
+human	15	0.37335106
+hurdat	7	0.01837270
+hurricane	21	0.05852678
+hurricane center	16	0.04199475
+hurricane center miami	5	0.01312336
+hurricane centre	7	0.01837270
+hurricane faqs	7	0.01837270
+hurricane forecast	7	0.01837270
+hurricane forecast improvement	7	0.01837270
+hurricane hazards	7	0.01837270
+hurricane operations	7	0.01837270
+hurricane operations plan	7	0.01837270
+hurricane preparedness	7	0.01837270
+hurricane research	8	0.02099738
+hurricane research division	8	0.02099738
+hurricane safety	7	0.01837270
+hurricane summaries	7	0.01837270
+hurricanes	13	0.03412073
+hydro	15	0.03937008
+hydro data	12	0.03149606
+hydrocarbons	11	0.02887139
+hydroclimatology	12	0.03149606
+hydrologic	15	0.06493506
+hydrologic unit	11	0.04761905
+hydrological	10	0.02795105
+hydrological drought	9	0.02362205
+hydrological drought index	9	0.02362205
+hydrology	15	0.04277874
+hydrology careers	12	0.03149606
+hysplit	6	0.01574803
+hysplit dispersion	5	0.01312336
+hysplit dispersion model	5	0.01312336
+hysplit forum	5	0.01312336
+hysplit forum hysplitbbs	5	0.01312336
+hysplitbbs	5	0.01312336
+hysplitbbs arl	5	0.01312336
+hysplitbbs arl noaa	5	0.01312336
+ice	14	0.36390906
+ice pellets	6	0.01574803
+ice pellets all	6	0.01574803
+icon	6	0.01745236
+icons	22	0.05944711
+idaho	21	0.08750043
+idaho illinois	14	0.06060606
+idaho illinois indiana	14	0.06060606
+ideas	6	0.01574803
+identification	5	0.01482769
+identified	5	0.01653202
+identify	5	0.01653202
+illegal	7	0.02178137
+illegal unregulated	5	0.01312336
+illegal unregulated unreported	5	0.01312336
+illinois	17	0.07188874
+illinois indiana	14	0.06060606
+illinois indiana iowa	14	0.06060606
+image	20	0.38647442
+image click	6	0.01574803
+image click here	6	0.01574803
+imagery	16	0.36915840
+images	19	0.39748441
+img	7	0.01837270
+img sec	6	0.01574803
+img sec dir	6	0.01574803
+impact	15	0.05130041
+impacts	21	0.07386577
+important	8	0.02951904
+imposed	5	0.02164502
+imposed users	5	0.02164502
+improvement	7	0.01837270
+improvement program	7	0.01837270
+inches	8	0.02099738
+include	16	0.06244674
+include estimates	5	0.02164502
+include more	5	0.02164502
+include more extensive	5	0.02164502
+include states	5	0.02164502
+includes	11	0.03739305
+including	22	0.08330777
+including extreme	8	0.03463203
+including extreme velocity	8	0.03463203
+inclusion	27	0.07086614
+inclusion science	21	0.05511811
+inclusion science reviews	21	0.05511811
+incorporated	6	0.02426969
+incorporated into	5	0.02164502
+incorporated into epest	5	0.02164502
+index	78	0.22517640
+index mdxn	6	0.01574803
+index mdxn fosberg	6	0.01574803
+index ozone	21	0.05511811
+index ozone depletion	21	0.05511811
+index pdsipalmer	9	0.02362205
+index pdsipalmer hydrological	9	0.02362205
+index phdipalmer	9	0.02362205
+index phdipalmer modified	9	0.02362205
+index pmdipalmer	9	0.02362205
+index power	21	0.05511811
+indiana	19	0.08054675
+indiana iowa	14	0.06060606
+indiana iowa johnston	14	0.06060606
+indicate	7	0.01837270
+indicates	5	0.01823636
+indicies	12	0.03149606
+inflation	5	0.01312336
+inflation reduction	5	0.01312336
+inflation reduction act	5	0.01312336
+info	56	0.17425095
+info centre	7	0.01837270
+info noaa	12	0.03149606
+info noaa gov	12	0.03149606
+information	161	0.52142346
+information about	31	0.08477349
+information about site	21	0.05511811
+information act	29	0.07611549
+information act foia	25	0.06561680
+information arizona	5	0.02164502
+information arizona water	5	0.02164502
+information climate	10	0.02624672
+information data	5	0.01823636
+information mapper	14	0.06060606
+information mapper surface	14	0.06060606
+information ncei	11	0.02887139
+information only	14	0.05890173
+information quality	50	0.13123360
+information system	18	0.07792208
+information system web	14	0.06060606
+information systems	10	0.04329004
+information usgs	5	0.02164502
+information usgs water	5	0.02164502
+informed	6	0.01745236
+ingredients	6	0.01574803
+initial	7	0.12685914
+initiative	9	0.02703071
+injured	8	0.12948381
+injured marine	5	0.01312336
+injured marine animal	5	0.01312336
+inland	5	0.01482769
+inquiries	18	0.06769608
+inside	7	0.01837270
+inspection	6	0.01574803
+inspector	42	0.18011385
+inspector general	41	0.17748918
+instability	6	0.01574803
+instagram	39	0.15860517
+instagram twitter	5	0.01312336
+instagram twitter youtube	5	0.01312336
+institute	5	0.02164502
+instructions	5	0.01312336
+instrument	5	0.33858268
+intended	22	0.07819477
+intended purpose	12	0.05024372
+interactive	41	0.15192419
+interactive map	14	0.06060606
+interactive maps	23	0.07911511
+interested	7	0.34553635
+interface	22	0.09523810
+interior	73	0.31601732
+interior doi	6	0.02597403
+internal	5	0.02164502
+international	17	0.37348740
+international affairs	5	0.01312336
+international cooperation	5	0.01312336
+international trade	5	0.01312336
+internet	10	0.03135972
+internships	5	0.01312336
+interpreting	12	0.05024372
+interstates	6	0.01574803
+into	29	0.31524469
+into epest	5	0.02164502
+into epest high	5	0.02164502
+intranet	21	0.05511811
+invasive	5	0.01994069
+inventory	17	0.07018441
+invertebrates	17	0.06336708
+investigations	8	0.03463203
+investment	6	0.01745236
+iowa	18	0.07621775
+iowa johnston	14	0.06060606
+iowa johnston atoll	14	0.06060606
+island	46	0.26160366
+island akalitak	18	0.04724409
+island akalitak aksand	18	0.04724409
+island akatka	18	0.04724409
+island akatka akunalaska	18	0.04724409
+island rimontauk	18	0.04724409
+island rimontauk point	18	0.04724409
+island ryukyu	14	0.06060606
+island ryukyu islands	14	0.06060606
+island washington	14	0.06060606
+island washington west	14	0.06060606
+islands	36	0.35236505
+islands colorado	14	0.06060606
+islands colorado connecticut	14	0.06060606
+islands minnesota	14	0.06060606
+islands minnesota mississippi	14	0.06060606
+islands ohio	14	0.06060606
+islands ohio oklahoma	14	0.06060606
+islands region	10	0.04329004
+islands southern	14	0.06060606
+islands southern south	14	0.06060606
+islands tennessee	14	0.06060606
+islands tennessee texas	14	0.06060606
+islands utah	14	0.06060606
+islands utah vermont	14	0.06060606
+islands virginia	14	0.06060606
+islands virginia wake	14	0.06060606
+islandsouth	7	0.01837270
+islandsouth carolinasouth	7	0.01837270
+islandsouth carolinasouth dakotatennesseetexasutahvermontvirginiawashingtonwest	5	0.01312336
+isle	20	0.05249344
+isle lasabine	18	0.04724409
+isle lasabine pass	18	0.04724409
+iso	8	0.02611037
+isotach	6	0.01574803
+isotach mnsd	6	0.01574803
+isotach mnsd 500mb	6	0.01574803
+isotach mnsd 850mb	6	0.01574803
+isotherm	6	0.01574803
+issued	8	0.02099738
+issues	11	0.04761905
+issues contact	11	0.04761905
+issues contact matthew	11	0.04761905
+item	5	0.01312336
+items	10	0.03306405
+january	31	0.20859893
+january february	15	0.03937008
+january february march	14	0.03674541
+januaryfebruarymarchaprilmayjunejulyaugustseptemberoctobernovemberdecember	8	0.02099738
+javascript	20	0.07635409
+javascript must	14	0.06060606
+jefferson	19	0.05157310
+jefferson nykings	18	0.04724409
+jefferson nykings pnt	18	0.04724409
+jeffrey	9	0.03725671
+jersey	19	0.08054675
+jersey new	14	0.06060606
+jersey new mexico	14	0.06060606
+jerseynew	7	0.01837270
+jerseynew mexiconew	7	0.01837270
+jerseynew mexiconew yorknorth	7	0.01837270
+john	7	0.02178137
+johnston	14	0.06060606
+johnston atoll	14	0.06060606
+johnston atoll kansas	14	0.06060606
+joint	9	0.13381282
+joint typhoon	8	0.12948381
+joint typhoon warning	8	0.12948381
+journal	8	0.02951904
+journal article	5	0.01653202
+jpg	5	0.01653202
+json	29	0.10679347
+json atom	16	0.06926407
+json atom csv	16	0.06926407
+json xml	10	0.02624672
+juan	16	0.04369908
+juan san	12	0.03149606
+juan san juan	12	0.03149606
+july	17	0.05484542
+june	28	0.08030814
+juneau	7	0.01837270
+just	7	0.13026781
+kaf	7	0.01837270
+kansas	18	0.07621775
+kansas kentucky	14	0.06060606
+kansas kentucky louisiana	14	0.06060606
+kennedy	5	0.01312336
+kennedy grants	5	0.01312336
+kentucky	17	0.07188874
+kentucky louisiana	14	0.06060606
+kentucky louisiana maine	14	0.06060606
+ketchikan	18	0.04724409
+ketchikan aksitka	18	0.04724409
+ketchikan aksitka akjuneau	16	0.04199475
+key	44	0.14445922
+key flapalachicola	18	0.04724409
+key flapalachicola flpanama	18	0.04724409
+key officials	17	0.07359307
+key reports	5	0.01312336
+keyboard	6	0.01574803
+keyboard commands	6	0.01574803
+keywords	9	0.02703071
+kinematic	6	0.01574803
+king	5	0.01312336
+knhc	6	0.01574803
+knhc ddhhmm	5	0.01312336
+know	17	0.06677574
+known	5	0.01823636
+kodiak	5	0.01312336
+krusenstern	8	0.03463203
+lab	11	0.04080172
+lab samples	6	0.02597403
+label	12	0.04853939
+laboratories	34	0.10628217
+laboratory	47	0.12506391
+laboratory alternatively	21	0.05511811
+laboratory central	21	0.05511811
+laboratory ftp	21	0.05511811
+laboratory ftp navigator	21	0.05511811
+lack	5	0.01823636
+lacks	5	0.01482769
+lake	30	0.42465146
+lakes	9	0.03384804
+land	35	0.46504414
+land bridge	8	0.03463203
+land bridge national	8	0.03463203
+land surface	12	0.05194805
+land surface altitude	9	0.03896104
+land use	5	0.02164502
+landscape	5	0.02164502
+lapse	6	0.01574803
+lapse rate	6	0.01574803
+large	17	0.16503619
+lasabine	18	0.04724409
+lasabine pass	18	0.04724409
+lasabine pass txgalveston	18	0.04724409
+last	76	0.24719637
+last modified	37	0.13631251
+last updated	29	0.07781982
+lasting	6	0.01574803
+lasting 3hrs	6	0.01574803
+lat	8	0.02099738
+lat lon	7	0.01837270
+lat lon distance	7	0.01837270
+later	7	0.02007704
+latest	37	0.11926918
+latest earthquakes	10	0.04329004
+latest earthquakes live	10	0.04329004
+latest model	12	0.03149606
+latest model guidance	12	0.03149606
+latest regional	5	0.01312336
+latest regional news	5	0.01312336
+latitude	26	0.10403245
+law	8	0.02270171
+lawrence	22	0.05774278
+lawrence akkwikluak	18	0.04724409
+lawrence akkwikluak akkawanak	18	0.04724409
+laws	8	0.02099738
+laws policies	5	0.01312336
+layer	20	0.07635409
+layer cape	6	0.01574803
+layer lcl	6	0.01574803
+layer lcl 1000m	6	0.01574803
+layer lcl 1250m	6	0.01574803
+layer lcl 1500m	6	0.01574803
+layer lcl 750m	6	0.01574803
+layer ogc	13	0.05627706
+layer ogc wms	13	0.05627706
+layer shapefile	5	0.02164502
+layer shapefile tags	5	0.02164502
+layers	13	0.05286839
+layers cryogenic	8	0.03463203
+layers cryogenic patterns	8	0.03463203
+lcl	6	0.01574803
+lcl 1000m	6	0.01574803
+lcl 1250m	6	0.01574803
+lcl 1500m	6	0.01574803
+lcl 1500m mnsd	6	0.01574803
+lcl 750m	6	0.01574803
+learn	9	0.03043938
+leaving	5	0.12331413
+legacy	22	0.06285578
+legacy forecast	12	0.03149606
+legacy forecast publication	12	0.03149606
+legacy version	6	0.01574803
+legacy version spc	6	0.01574803
+legal	52	0.22340389
+length	8	0.02440604
+less	5	0.01482769
+level	56	0.50311893
+level guidance	8	0.02099738
+level measurements	7	0.03030303
+level pres	6	0.01574803
+level temp	6	0.01574803
+level temp 15c	6	0.01574803
+level use	5	0.02164502
+level use estimates	5	0.02164502
+levels	5	0.01653202
+liable	6	0.02256536
+library	26	0.08698913
+library branch	7	0.01837270
+life	9	0.35078570
+life viewing	5	0.01312336
+life viewing guidelines	5	0.01312336
+lift	7	0.01837270
+light	5	0.12501846
+like	11	0.14076650
+likely	8	0.13118815
+limitations	15	0.05811774
+limited	13	0.03752940
+line	11	0.02887139
+lines	6	0.12593880
+link	32	0.10955449
+link policies	10	0.04329004
+link policies apply	10	0.04329004
+link terms	5	0.01312336
+link terms link	5	0.01312336
+linkedin	13	0.05116406
+links	45	0.12151890
+lions	5	0.01312336
+liquid	7	0.02007704
+liquid eqv	6	0.01574803
+list	53	0.14422061
+list last	21	0.05511811
+list last updated	21	0.05511811
+listed	7	0.02178137
+listing	9	0.02873504
+listing species	5	0.01312336
+listing species under	5	0.01312336
+lists	22	0.05774278
+literature	6	0.02597403
+little	15	0.04107441
+little colorado	13	0.03582507
+little colorado salt	12	0.03149606
+live	15	0.17001284
+live webchat	10	0.04329004
+loa	21	0.05511811
+loa apparent	21	0.05511811
+loa apparent transmission	21	0.05511811
+loa hawaii	21	0.05511811
+loa hawaii american	21	0.05511811
+loa webcams	21	0.05511811
+loa webcams barrow	21	0.05511811
+loading	15	0.06493506
+loading please	14	0.06060606
+loading please wait	14	0.06060606
+local	45	0.36405677
+local agencies	6	0.02597403
+local aquifer	5	0.02164502
+local forecast	7	0.01837270
+local forecast offices	7	0.01837270
+local links	12	0.03149606
+locality	11	0.04761905
+located	9	0.02873504
+location	25	0.09459045
+location map	12	0.05194805
+locations	18	0.07280908
+lock	14	0.05890173
+log	18	0.07451341
+login	24	0.08514845
+lon	8	0.02099738
+lon distance	7	0.01837270
+lon distance calculator	7	0.01837270
+london	21	0.05511811
+london ctbridgeport	18	0.04724409
+london ctbridgeport ctport	18	0.04724409
+long	10	0.03476838
+long term	5	0.01823636
+longer	9	0.24400359
+longitude	17	0.06507141
+loss	5	0.01653202
+louisiana	21	0.08579609
+louisiana maine	14	0.06060606
+louisiana maine maryland	14	0.06060606
+low	28	0.19390758
+low centers	6	0.01574803
+low estimates	5	0.02164502
+low estimates epest	5	0.02164502
+low estimates usually	5	0.02164502
+lower	27	0.08620513
+lower colorado	13	0.03582507
+lower colorado little	12	0.03149606
+lower colorado situational	12	0.03149606
+lower green	12	0.03149606
+lowest	9	0.02362205
+lowest highest	8	0.02099738
+lvl	7	0.01837270
+lvl temp	6	0.01574803
+lvl temp 20c	6	0.01574803
+mabuzzards	18	0.04724409
+mabuzzards bay	18	0.04724409
+mabuzzards bay mawoods	18	0.04724409
+made	10	0.35341037
+magnuson	5	0.01312336
+magnuson stevens	5	0.01312336
+magnuson stevens act	5	0.01312336
+mail	8	0.02099738
+main	66	0.22265399
+main content	43	0.16228653
+main site	18	0.04724409
+maine	20	0.08317142
+maine maryland	14	0.06060606
+maine maryland massachusetts	14	0.06060606
+mainstem	12	0.03149606
+mainstem gunnison	12	0.03149606
+mainstem gunnison dolores	12	0.03149606
+maintained	13	0.04945973
+maintenance	5	0.01312336
+make	21	0.08068310
+make sure	13	0.05286839
+makes	8	0.02270171
+making	8	0.02951904
+making estimates	5	0.02164502
+mammal	5	0.01312336
+mammal protection	5	0.01312336
+mammal protection act	5	0.01312336
+mammals	18	0.06940042
+management	41	0.13658520
+management councils	5	0.01312336
+management info	5	0.01312336
+management offices	7	0.01837270
+managers	5	0.01653202
+manantucket	18	0.04724409
+manantucket maprovidence	18	0.04724409
+manantucket maprovidence rinewport	18	0.04724409
+manning	8	0.03463203
+manning sturt	8	0.03463203
+manual	14	0.05378873
+many	19	0.28899797
+many advantages	8	0.03463203
+map	104	0.38374749
+map condition	12	0.03149606
+map condition graph	12	0.03149606
+map contact	5	0.01823636
+map overlays	6	0.01574803
+map releases	10	0.04329004
+map service	13	0.05627706
+map service ogc	13	0.05627706
+mapper	14	0.06060606
+mapper surface	14	0.06060606
+mapper surface water	14	0.06060606
+mapping	38	0.14064151
+mapping accuracy	7	0.03030303
+mapping accuracy accurate	6	0.02597403
+mapping methods	5	0.02164502
+maprovidence	18	0.04724409
+maprovidence rinewport	18	0.04724409
+maprovidence rinewport riblock	18	0.04724409
+maps	59	0.51951461
+maps gis	5	0.01312336
+mar	12	0.13998250
+march	34	0.30962039
+march april	14	0.03674541
+mariana	17	0.07188874
+mariana islands	17	0.07188874
+mariana islands ohio	14	0.06060606
+marine	35	0.11572417
+marine animal	5	0.01312336
+marine fishery	5	0.01312336
+marine fishery advisory	5	0.01312336
+marine fishes	11	0.04761905
+marine forecasts	7	0.01837270
+marine freshwater	7	0.03030303
+marine life	5	0.01312336
+marine life viewing	5	0.01312336
+marine mammal	5	0.01312336
+marine mammal protection	5	0.01312336
+marine mammals	5	0.01312336
+marine product	7	0.01837270
+marine product descriptions	7	0.01837270
+marine products	7	0.01837270
+marine safety	7	0.01837270
+mark	5	0.01653202
+maryland	20	0.08317142
+maryland massachusetts	14	0.06060606
+maryland massachusetts michigan	14	0.06060606
+mason	8	0.03463203
+mason owen	8	0.03463203
+massachusetts	19	0.08054675
+massachusetts michigan	14	0.06060606
+massachusetts michigan midway	14	0.06060606
+match	9	0.02362205
+match qpf	6	0.01574803
+material	9	0.02873504
+materials	9	0.02873504
+matthew	12	0.05024372
+matthew neilson	11	0.04761905
+mauna	21	0.05511811
+mauna loa	21	0.05511811
+mauna loa apparent	21	0.05511811
+mauna loa hawaii	21	0.05511811
+mauna loa webcams	21	0.05511811
+mawoods	18	0.04724409
+mawoods hole	18	0.04724409
+mawoods hole manantucket	18	0.04724409
+max	14	0.03844974
+max 10m	6	0.01574803
+max 10m wind	6	0.01574803
+max 12hr	6	0.01574803
+max 12hr total	6	0.01574803
+max 24hr	6	0.01574803
+max 24hr total	6	0.01574803
+max 3hr	6	0.01574803
+max 3hr snowfall	6	0.01574803
+max 3hr total	6	0.01574803
+max 6hr	6	0.01574803
+max 6hr total	6	0.01574803
+max convective	6	0.01574803
+max convective cloud	6	0.01574803
+max fosberg	6	0.01574803
+max fosberg fire	6	0.01574803
+maximum	7	0.02007704
+mdannapolis	18	0.04724409
+mdannapolis mdsolomons	18	0.04724409
+mdbaltimore	18	0.04724409
+mdbaltimore mdannapolis	18	0.04724409
+mdbaltimore mdannapolis mdsolomons	18	0.04724409
+mdl	18	0.04724409
+mdl storm	18	0.04724409
+mdl storm surge	18	0.04724409
+mdsolomons	18	0.04724409
+mdwachapreaguekiptopeke	17	0.04461942
+mdwachapreaguekiptopeke vacambridge	17	0.04461942
+mdwachapreaguekiptopeke vacambridge mdbaltimore	17	0.04461942
+mdwashington	18	0.04724409
+mdwashington dccolonial	18	0.04724409
+mdwashington dccolonial beachlewisetta	17	0.04461942
+mdxn	6	0.01574803
+mdxn 300mb	6	0.01574803
+mdxn 300mb wind	6	0.01574803
+mdxn 3hr	6	0.01574803
+mdxn 3hr convective	6	0.01574803
+mdxn 3hr total	6	0.01574803
+mdxn 500mb	6	0.01574803
+mdxn 500mb wind	6	0.01574803
+mdxn 850mb	6	0.01574803
+mdxn 850mb wind	6	0.01574803
+mdxn cravenbrooks	6	0.01574803
+mdxn cravenbrooks significant	6	0.01574803
+mdxn dendritic	6	0.01574803
+mdxn dendritic growth	6	0.01574803
+mdxn derecho	6	0.01574803
+mdxn derecho parameter	6	0.01574803
+mdxn downdraft	6	0.01574803
+mdxn downdraft cape	6	0.01574803
+mdxn effective	6	0.01574803
+mdxn effective bulk	6	0.01574803
+mdxn fosberg	6	0.01574803
+mdxn fosberg fire	6	0.01574803
+mdxn haines	6	0.01574803
+mdxn haines index	6	0.01574803
+mdxn mixed	6	0.01574803
+mdxn mixed layer	6	0.01574803
+mdxn most	6	0.01574803
+mdxn most unstable	6	0.01574803
+mdxn precipitable	6	0.01574803
+mdxn precipitable water	6	0.01574803
+mdxn significant	6	0.01574803
+mdxn significant tornado	6	0.01574803
+mdxn supercell	6	0.01574803
+mdxn supercell composite	6	0.01574803
+mdxn surface	6	0.01574803
+mdxn surface cape	6	0.01574803
+mean	28	0.18368159
+mean qpf	6	0.01574803
+means	20	0.07635409
+measurement	27	0.07257047
+measurement sites	21	0.05511811
+measurement sites field	21	0.05511811
+measurement sites obspack	21	0.05511811
+measurements	17	0.06336708
+measurements revisions	7	0.03030303
+mebar	18	0.04724409
+mebar harbor	18	0.04724409
+mebar harbor meportland	18	0.04724409
+meboston	18	0.04724409
+meboston mabuzzards	18	0.04724409
+meboston mabuzzards bay	18	0.04724409
+media	38	0.34568406
+media contacts	11	0.04761905
+media inquiries	5	0.01312336
+median	9	0.02362205
+median qpf	6	0.01574803
+meet	12	0.03831339
+melt	23	0.06207179
+melt dates	21	0.05511811
+melt dates south	21	0.05511811
+member	6	0.01574803
+member precips	6	0.01574803
+members	11	0.02887139
+members cpr	6	0.01574803
+members cpr cond	6	0.01574803
+menu	63	0.18921498
+meportland	18	0.04724409
+meportland meportsmouth	18	0.04724409
+meportland meportsmouth meboston	18	0.04724409
+meportsmouth	18	0.04724409
+meportsmouth meboston	18	0.04724409
+meportsmouth meboston mabuzzards	18	0.04724409
+message	13	0.04434673
+metadata	22	0.08330777
+metadata files	12	0.05194805
+metadata files prior	11	0.04761905
+meteorological	25	0.06561680
+meteorological development	18	0.04724409
+meteorological development laboratory	18	0.04724409
+meter	7	0.01837270
+meter dewpoint	6	0.01574803
+methane	16	0.04369908
+methane hydrocarbons	11	0.02887139
+method	14	0.05208440
+methods	31	0.11545148
+mexico	27	0.10154413
+mexico new	14	0.06060606
+mexico new york	14	0.06060606
+mexiconew	7	0.01837270
+mexiconew yorknorth	7	0.01837270
+mexiconew yorknorth carolinanorth	7	0.01837270
+mhhw	5	0.01312336
+miami	10	0.02795105
+michaels	18	0.04724409
+michaels akgolovin	18	0.04724409
+michaels akgolovin aknome	18	0.04724409
+michigan	21	0.08920476
+michigan midway	14	0.06060606
+michigan midway islands	14	0.06060606
+mid	27	0.07597914
+mid atlantic	7	0.02178137
+mid cape	18	0.04724409
+midcontinent	10	0.04329004
+midcontinent region	10	0.04329004
+midway	15	0.06323073
+midway islands	14	0.06060606
+midway islands minnesota	14	0.06060606
+migratory	6	0.01574803
+migratory species	5	0.01312336
+miles	12	0.25528627
+min	10	0.02624672
+minerals	10	0.04329004
+minnesota	21	0.08920476
+minnesota mississippi	14	0.06060606
+minnesota mississippi missouri	14	0.06060606
+minute	6	0.01915670
+minutes	5	0.01312336
+mirror	19	0.04986877
+mirror site	18	0.04724409
+misc	14	0.06060606
+misc caribbean	14	0.06060606
+misc caribbean islands	14	0.06060606
+misc pacific	14	0.06060606
+misc pacific islands	14	0.06060606
+missing	7	0.01837270
+mission	18	0.06599175
+mission areas	11	0.04761905
+mississippi	20	0.08146709
+mississippi missouri	14	0.06060606
+mississippi missouri montana	14	0.06060606
+missouri	17	0.07188874
+missouri montana	14	0.06060606
+missouri montana nebraska	14	0.06060606
+mistaken	8	0.03463203
+mixed	8	0.02440604
+mixed layer	6	0.01574803
+mixed layer cape	6	0.01574803
+mixed layer lcl	6	0.01574803
+mjo	12	0.03149606
+mnsd	6	0.01574803
+mnsd 300mb	6	0.01574803
+mnsd 300mb wind	6	0.01574803
+mnsd 500mb	6	0.01574803
+mnsd 500mb height	6	0.01574803
+mnsd 500mb temp	6	0.01574803
+mnsd 500mb wind	6	0.01574803
+mnsd 700mb	6	0.01574803
+mnsd 700mb dewpoint	6	0.01574803
+mnsd 700mb height	6	0.01574803
+mnsd 700mb temp	6	0.01574803
+mnsd 850mb	6	0.01574803
+mnsd 850mb dewpoint	6	0.01574803
+mnsd 850mb temp	6	0.01574803
+mnsd sea	6	0.01574803
+mnsd sea level	6	0.01574803
+mobile	10	0.02965538
+mobile site	7	0.01837270
+model	43	0.22646033
+model forecasts	6	0.01574803
+model guidance	16	0.04199475
+model guidance list	12	0.03149606
+model guidance map	12	0.03149606
+model run	8	0.02099738
+model runs	6	0.01574803
+model runs click	6	0.01574803
+model snow	12	0.03149606
+model snow grid	12	0.03149606
+model snow points	12	0.03149606
+model users	5	0.01312336
+models	18	0.05747009
+modern	5	0.01482769
+modified	49	0.16951290
+modified drought	9	0.02362205
+modified drought index	9	0.02362205
+moisture	20	0.05590210
+moisture interactive	12	0.03149606
+moisture interactive maps	12	0.03149606
+moisture static	12	0.03149606
+moisture static maps	12	0.03149606
+mollusks	11	0.04761905
+monitoring	45	0.13685789
+monitoring annual	21	0.05511811
+monitoring annual conference	21	0.05511811
+monitoring climate	10	0.02624672
+monitoring laboratory	22	0.05774278
+monitoring laboratory alternatively	21	0.05511811
+monitoring laboratory ftp	21	0.05511811
+montana	21	0.08920476
+montana nebraska	14	0.06060606
+montana nebraska nevada	14	0.06060606
+month	50	0.17043324
+month january	12	0.03149606
+month january february	12	0.03149606
+month januaryfebruarymarchaprilmayjunejulyaugustseptemberoctobernovemberdecember	8	0.02099738
+monthly	25	0.07413846
+monthly averages	7	0.01837270
+monthly averages multiple	7	0.01837270
+monthly precipitation	12	0.03149606
+monthly precipitation interactive	12	0.03149606
+monthly precipitation static	12	0.03149606
+monthly temperature	12	0.03149606
+more	56	0.39974549
+more extensive	5	0.02164502
+more extensive estimates	5	0.02164502
+more information	17	0.05314108
+mortality	5	0.01312336
+mortality events	5	0.01312336
+most	22	0.39001943
+most recent	9	0.02532638
+most recent model	6	0.01574803
+most unstable	6	0.01574803
+most unstable cape	6	0.01574803
+mountain	13	0.05457272
+mountain region	11	0.04761905
+move	8	0.02270171
+movement	5	0.01653202
+mpv	6	0.01574803
+mpv 700mb	6	0.01574803
+mpv 850mb	6	0.01574803
+msgrand	18	0.04724409
+msgrand isle	18	0.04724409
+msgrand isle lasabine	18	0.04724409
+mucape	6	0.01574803
+mulpl	6	0.01574803
+multi	5	0.01823636
+multimedia	17	0.06336708
+multimedia gallery	11	0.04761905
+multiple	26	0.07335447
+multiple download	21	0.05511811
+multiple download readme	18	0.04724409
+must	22	0.08501210
+n2o	21	0.05511811
+n2o sf6	21	0.05511811
+n2o sf6 carbontracker	21	0.05511811
+nad27	10	0.04329004
+name	66	0.20731499
+name type	22	0.05774278
+name type frequency	21	0.05511811
+names	23	0.08422811
+naples	18	0.04724409
+naples flst	18	0.04724409
+naples flst petersburg	18	0.04724409
+narrow	23	0.06036745
+nas	11	0.04761905
+nas database	11	0.04761905
+nas nonindigenous	11	0.04761905
+nas nonindigenous aquatic	11	0.04761905
+nasa	7	0.34724069
+nation	28	0.19902058
+national	146	0.78535638
+national centers	14	0.03674541
+national data	7	0.01837270
+national data buoy	7	0.01837270
+national haywood	10	0.02624672
+national hurricane	15	0.03937008
+national hurricane center	15	0.03937008
+national hurricane operations	7	0.01837270
+national map	11	0.04761905
+national mapping	10	0.02624672
+national marine	5	0.01312336
+national news	10	0.04329004
+national news releases	10	0.04329004
+national ocean	13	0.03412073
+national ocean service	13	0.03412073
+national oceanic	83	0.21784777
+national oceanic atmospheric	23	0.06036745
+national parks	5	0.34199134
+national precip	12	0.03149606
+national precip forecast	12	0.03149606
+national preserve	8	0.03463203
+national preserve cape	8	0.03463203
+national program	5	0.01312336
+national program offices	5	0.01312336
+national rankings	10	0.02624672
+national statistics	5	0.02164502
+national statistics data	5	0.02164502
+national synthesis	5	0.02164502
+national synthesis project	5	0.02164502
+national time	10	0.02624672
+national time series	10	0.02624672
+national water	22	0.09523810
+national water dashboard	17	0.07359307
+national water information	14	0.06060606
+national water quality	5	0.02164502
+national weather	44	0.11548556
+national weather service	44	0.11548556
+nationwide	14	0.06060606
+native	9	0.03384804
+natural	18	0.39656407
+natural hazards	10	0.04329004
+navigation	30	0.10771381
+navigator	21	0.05511811
+nawqa	5	0.02164502
+nawqa home	5	0.02164502
+nawqa project	5	0.02164502
+nawqa whq	5	0.02164502
+nawqa whq usgs	5	0.02164502
+ncbeaufort	18	0.04724409
+ncbeaufort ncwilmington	17	0.04461942
+ncbeaufort ncwilmington ncwrightsville	16	0.04199475
+ncei	13	0.03412073
+ncei info	11	0.02887139
+ncei info noaa	11	0.02887139
+ncei noaa	11	0.02887139
+ncei noaa gov	11	0.02887139
+ncep	15	0.03937008
+ncep algorithm	6	0.01574803
+ncspringmaid	18	0.04724409
+ncspringmaid sccharleston	18	0.04724409
+ncspringmaid sccharleston scft	18	0.04724409
+ncwilmington	17	0.04461942
+ncwilmington ncwrightsville	16	0.04199475
+ncwilmington ncwrightsville bchholden	15	0.03937008
+ncwrightsville	17	0.04461942
+ncwrightsville bchholden	16	0.04199475
+ncwrightsville bchholden beach	16	0.04199475
+ndbc	7	0.01837270
+near	17	0.27352263
+nebraska	18	0.07621775
+nebraska nevada	14	0.06060606
+nebraska nevada new	14	0.06060606
+need	17	0.05314108
+needed	7	0.01837270
+neilson	11	0.04761905
+neither	7	0.02519003
+network	32	0.09591983
+network halocarbons	21	0.05511811
+network ozone	21	0.05511811
+network ozone water	21	0.05511811
+networks	24	0.06810512
+networks greenhouse	21	0.05511811
+networks greenhouse gas	21	0.05511811
+nevada	19	0.07884242
+nevada new	14	0.06060606
+nevada new hampshire	14	0.06060606
+new	56	0.41678881
+new england	5	0.01312336
+new england mid	5	0.01312336
+new hampshire	18	0.07621775
+new hampshire new	14	0.06060606
+new jersey	19	0.08054675
+new jersey new	14	0.06060606
+new mexico	18	0.07621775
+new mexico new	14	0.06060606
+new snow	6	0.01574803
+new usgs	14	0.06060606
+new usgs national	14	0.06060606
+new york	22	0.09182943
+new york north	14	0.06060606
+news	101	0.63656816
+news announcements	5	0.01312336
+news archive	13	0.14431151
+news around	5	0.01312336
+news around noaa	5	0.01312336
+news feed	11	0.02887139
+news media	5	0.01312336
+news releases	11	0.04761905
+news seminars	21	0.05511811
+news seminars education	21	0.05511811
+newsletters	13	0.37662338
+next	26	0.18524957
+ngvd29	10	0.04329004
+nhc	28	0.07349081
+nhc aoml	7	0.01837270
+nhc aoml library	7	0.01837270
+nhc blog	7	0.01837270
+nhc glossary	7	0.01837270
+nhc news	7	0.01837270
+nhc news archive	7	0.01837270
+nhc publications	7	0.01837270
+nhc storm	18	0.04724409
+nhc storm surge	18	0.04724409
+nhcwebmaster	8	0.02099738
+nhcwebmaster noaa	8	0.02099738
+nhcwebmaster noaa gov	8	0.02099738
+night	7	0.34383202
+nino	12	0.03149606
+njatlantic	18	0.04724409
+njatlantic city	18	0.04724409
+njphiladelphia	18	0.04724409
+njphiladelphia pareedy	18	0.04724409
+njphiladelphia pareedy pnt	18	0.04724409
+nmfs	9	0.02362205
+noaa	92	0.35336492
+noaa fisheries	7	0.01837270
+noaa gov	54	0.14173228
+noaa gov access	10	0.02624672
+noaa hurricane	8	0.02099738
+noaa hurricane faqs	7	0.01837270
+noaa hurricane research	7	0.01837270
+noaa national	14	0.03674541
+noaa national centers	11	0.02887139
+noaa nmfs	5	0.01312336
+noaa research	24	0.06299213
+noaa staff	5	0.01312336
+noaa staff directory	5	0.01312336
+noaa storm	6	0.01574803
+noaa storm surge	6	0.01574803
+noaadata	11	0.02887139
+noaancei	11	0.02887139
+noise	7	0.12856348
+non	26	0.07505880
+non federal	5	0.01823636
+non government	6	0.01745236
+non government organizations	6	0.01745236
+non methane	11	0.02887139
+non methane hydrocarbons	11	0.02887139
+none	10	0.03476838
+nonindigenous	11	0.04761905
+nonindigenous aquatic	11	0.04761905
+nonindigenous aquatic species	11	0.04761905
+nor	10	0.03306405
+normal	15	0.03937008
+north	54	0.29282703
+north america	11	0.14417516
+north american	5	0.01653202
+north atlantic	6	0.01574803
+north carolina	20	0.08317142
+north carolina north	15	0.06493506
+north dakota	19	0.08054675
+north dakota northern	14	0.06060606
+north pacific	8	0.02270171
+north spit	5	0.01312336
+northeast	10	0.04329004
+northeast region	10	0.04329004
+northern	21	0.19598687
+northern mariana	16	0.06926407
+northern mariana islands	16	0.06926407
+northwest	18	0.17277386
+northwest pacific	10	0.04329004
+northwest pacific islands	10	0.04329004
+nos	14	0.03674541
+nos noaa	6	0.01574803
+nos noaa gov	6	0.01574803
+note	25	0.07243413
+notes	9	0.03043938
+notice	8	0.02099738
+notices	23	0.09445410
+notification	17	0.06166275
+notification services	10	0.04329004
+notifications	5	0.01312336
+november	12	0.04001773
+now	8	0.02270171
+nowcoast	18	0.04724409
+nrcs	12	0.03149606
+nrcs comparison	12	0.03149606
+nrcs comparison list	12	0.03149606
+number	55	0.18014794
+nwis	21	0.09090909
+nwis inventory	11	0.04761905
+nwis site	9	0.03896104
+nwis site information	9	0.03896104
+nwis waterdata	5	0.02164502
+nwis waterdata usgs	5	0.02164502
+nws	17	0.04461942
+nws all	7	0.01837270
+nws all noaa	7	0.01837270
+nws forecast	11	0.02887139
+nws forecast offices	11	0.02887139
+nws hurricane	7	0.01837270
+nws hurricane safety	7	0.01837270
+nws national	5	0.01312336
+nws noaa	6	0.01574803
+nybergen	18	0.04724409
+nybergen pnt	18	0.04724409
+nybergen pnt nysandy	18	0.04724409
+nykings	18	0.04724409
+nykings pnt	18	0.04724409
+nykings pnt nythe	18	0.04724409
+nynew	18	0.04724409
+nynew london	18	0.04724409
+nynew london ctbridgeport	18	0.04724409
+nysandy	18	0.04724409
+nysandy hook	18	0.04724409
+nysandy hook njatlantic	18	0.04724409
+nythe	18	0.04724409
+nythe battery	18	0.04724409
+nythe battery nybergen	18	0.04724409
+obs	9	0.02532638
+observation	11	0.03568872
+observations	43	0.23157333
+observations overview	21	0.05511811
+observations overview measurement	21	0.05511811
+observatories	31	0.09840815
+observatories observatory	21	0.05511811
+observatories observatory operations	21	0.05511811
+observatory	29	0.40498347
+observatory operations	21	0.05511811
+observatory operations barrow	21	0.05511811
+observed	14	0.14864051
+observers	5	0.01312336
+observing	27	0.07086614
+observing networks	21	0.05511811
+observing networks greenhouse	21	0.05511811
+obspack	21	0.05511811
+obspack mauna	21	0.05511811
+obspack mauna loa	21	0.05511811
+obspack tools	21	0.05511811
+obspack tools data	21	0.05511811
+obtained	10	0.02795105
+occur	9	0.13892582
+ocean	54	0.26896638
+ocean acoustics	5	0.01312336
+ocean acoustics noise	5	0.01312336
+ocean prediction	10	0.02624672
+ocean prediction center	10	0.02624672
+ocean service	17	0.04461942
+ocean testbed	7	0.01837270
+ocean testbed hot	7	0.01837270
+oceanic	83	0.21784777
+oceanic atmospheric	23	0.06036745
+oceanic atmospheric administration	23	0.06036745
+october	13	0.15624183
+off	11	0.02887139
+offers	8	0.03463203
+offers many	8	0.03463203
+offers many advantages	8	0.03463203
+office	24	0.40038177
+offices	47	0.15062890
+official	45	0.46913454
+official forecast	12	0.03149606
+official forecast discussion	12	0.03149606
+official forecast list	12	0.03149606
+official forecast map	12	0.03149606
+official government	15	0.06152640
+official government organization	14	0.05890173
+official secure	14	0.05890173
+official secure websites	14	0.05890173
+official spc	6	0.01574803
+official spc forecasts	6	0.01574803
+official website	15	0.06152640
+official websites	14	0.05890173
+official websites use	14	0.05890173
+officials	17	0.07359307
+offshore	16	0.04710775
+offshore waters	7	0.01837270
+offshore waters forecasts	7	0.01837270
+offshore wind	5	0.01312336
+offshore wind energy	5	0.01312336
+ogc	13	0.05627706
+ogc wfs	13	0.05627706
+ogc wfs layer	13	0.05627706
+ogc wms	13	0.05627706
+ogc wms layer	13	0.05627706
+ogc wms service	9	0.03896104
+ohio	21	0.08579609
+ohio oklahoma	14	0.06060606
+ohio oklahoma oregon	14	0.06060606
+oil	7	0.02348570
+oklahoma	19	0.07884242
+oklahoma oregon	14	0.06060606
+oklahoma oregon pennsylvania	14	0.06060606
+omega	6	0.01574803
+once	8	0.02951904
+one	21	0.06363977
+ongoing	6	0.12934747
+online	19	0.05327743
+online case	6	0.01574803
+online case studies	6	0.01574803
+only	50	0.28062401
+opc	15	0.03937008
+open	21	0.07727443
+open science	10	0.04329004
+operation	11	0.04421038
+operational	31	0.19496427
+operational forecasts	6	0.01574803
+operational forecasts emc	6	0.01574803
+operational hydrology	12	0.03149606
+operational hydrology careers	12	0.03149606
+operations	35	0.09527218
+operations barrow	21	0.05511811
+operations barrow alaska	21	0.05511811
+operations plan	7	0.01837270
+opportunities	59	0.15996864
+opportunities faq	21	0.05511811
+ops	19	0.04986877
+ops nowcoast	15	0.03937008
+options	9	0.03043938
+orcharleston	18	0.04724409
+orcharleston orport	18	0.04724409
+orcharleston orport orford	18	0.04724409
+orcrescent	18	0.04724409
+orcrescent city	18	0.04724409
+orcrescent city canorth	16	0.04199475
+order	9	0.03043938
+oregon	20	0.08317142
+oregon pennsylvania	14	0.06060606
+oregon pennsylvania puerto	14	0.06060606
+orford	18	0.04724409
+orford orcrescent	18	0.04724409
+orford orcrescent city	18	0.04724409
+org	8	0.02270171
+organization	64	0.19354399
+organization staff	21	0.05511811
+organization staff staff	21	0.05511811
+organizational	10	0.04329004
+organizational chart	10	0.04329004
+organizations	18	0.04894843
+orig	15	0.03937008
+orig etss	15	0.03937008
+orig etss ahps	15	0.03937008
+origin	13	0.05457272
+original	6	0.01915670
+originally	21	0.05511811
+originally reset	21	0.05511811
+originally reset all	21	0.05511811
+orport	18	0.04724409
+orport orford	18	0.04724409
+orport orford orcrescent	18	0.04724409
+orsouth	17	0.04461942
+orsouth beach	17	0.04461942
+orsouth beach orcharleston	17	0.04461942
+other	55	0.39541648
+other archives	7	0.01837270
+other archives hurdat	7	0.01837270
+other resources	8	0.02270171
+other restrictions	5	0.02164502
+other tropical	7	0.01837270
+other tropical cyclone	7	0.01837270
+out	13	0.14772017
+outlook	28	0.07349081
+outlooks	7	0.01837270
+output	6	0.02426969
+outreach	40	0.10839554
+outreach documents	7	0.01837270
+outreach education	5	0.01312336
+outreach materials	6	0.01745236
+outreach student	21	0.05511811
+outreach student opportunities	21	0.05511811
+over	42	0.46637352
+over past	6	0.01574803
+over past model	6	0.01574803
+overlays	6	0.01574803
+overview	37	0.09881719
+overview greenhouse	21	0.05511811
+overview greenhouse gases	21	0.05511811
+overview measurement	21	0.05511811
+overview measurement sites	21	0.05511811
+overview observations	21	0.05511811
+overview observations overview	21	0.05511811
+overview sref	6	0.01574803
+overview sref plumes	6	0.01574803
+owen	8	0.03463203
+owner	8	0.02099738
+ozone	21	0.05511811
+ozone calibration	21	0.05511811
+ozone calibration centre	21	0.05511811
+ozone depletion	21	0.05511811
+ozone depletion index	21	0.05511811
+ozone hole	21	0.05511811
+ozone water	21	0.05511811
+ozone water vapor	21	0.05511811
+p12i	6	0.01574803
+pacific	47	0.38294077
+pacific current	7	0.01837270
+pacific current season	7	0.01837270
+pacific hurricane	8	0.02099738
+pacific hurricane center	8	0.02099738
+pacific islands	31	0.12226881
+pacific islands region	10	0.04329004
+pacific islands utah	14	0.06060606
+pacific ocean	6	0.01745236
+padre	7	0.01837270
+padre island	7	0.01837270
+page	98	0.53213803
+page contact	20	0.08658009
+page contact information	20	0.08658009
+page last	30	0.11793980
+page last modified	27	0.10495279
+page loading	14	0.06060606
+page loading please	14	0.06060606
+page spc	6	0.01574803
+page spc sref	6	0.01574803
+pages	30	0.08044449
+pages south	21	0.05511811
+pages south pole	21	0.05511811
+panama	8	0.02099738
+panama city	7	0.01837270
+papers	12	0.03149606
+paperwork	5	0.01312336
+paperwork reduction	5	0.01312336
+paperwork reduction act	5	0.01312336
+param	6	0.01574803
+parameter	40	0.10839554
+parameter average	9	0.02362205
+parameter average temperaturemaximum	9	0.02362205
+parameter name	21	0.05511811
+parameter name type	21	0.05511811
+pareedy	18	0.04724409
+pareedy pnt	18	0.04724409
+pareedy pnt delewes	18	0.04724409
+parent	8	0.02611037
+parent directory	5	0.01823636
+park	20	0.07635409
+park passes	11	0.04761905
+parks	7	0.34894502
+part	14	0.37072639
+partially	8	0.03463203
+partially frozen	8	0.03463203
+partially frozen contexts	8	0.03463203
+particular	8	0.02099738
+partner	5	0.01312336
+partners	35	0.12935883
+partnerships	10	0.04329004
+parts	8	0.24478758
+party	7	0.02007704
+partywithname	12	0.05194805
+partywithname rasic	5	0.02164502
+partywithname rasic jeffrey	5	0.02164502
+partywithname tremayne	5	0.02164502
+partywithname tremayne andrew	5	0.02164502
+pass	20	0.05419777
+pass txgalveston	18	0.04724409
+pass txgalveston txfreeport	18	0.04724409
+passes	12	0.05024372
+password	7	0.02007704
+past	33	0.13263115
+past day	16	0.06926407
+past directors	10	0.04329004
+past model	6	0.01574803
+past model runs	6	0.01574803
+past month	16	0.06926407
+past week	16	0.06926407
+past year	17	0.07359307
+paths	5	0.01312336
+pathway	7	0.03030303
+patterns	10	0.04158571
+patterns resulting	8	0.03463203
+paul	24	0.39015578
+paul island	18	0.04724409
+pcpn	6	0.01574803
+pcpn mdxn	6	0.01574803
+pcpn mdxn 3hr	6	0.01574803
+pdf	12	0.03320040
+pdsipalmer	9	0.02362205
+pdsipalmer hydrological	9	0.02362205
+pdsipalmer hydrological drought	9	0.02362205
+peak	16	0.15388985
+peak flow	12	0.03149606
+peak flow forecasts	12	0.03149606
+pellets	6	0.01574803
+pellets all	6	0.01574803
+pellets all members	6	0.01574803
+penetrating	8	0.03463203
+penetrating radar	8	0.03463203
+penetrating radar gpr	8	0.03463203
+peninsula	8	0.02270171
+pennsylvania	20	0.08487575
+pennsylvania puerto	14	0.06060606
+pennsylvania puerto rico	14	0.06060606
+pensacola	7	0.01837270
+people	33	0.19680494
+per	40	0.33900308
+per hour	6	0.23272091
+per page	25	0.07243413
+per3hr	6	0.01574803
+percent	9	0.13210849
+perhr	6	0.01574803
+period	22	0.06285578
+permits	5	0.01312336
+permits authorizations	5	0.01312336
+permits forms	5	0.01312336
+person	7	0.02348570
+personal	7	0.02348570
+pesticide	5	0.02164502
+pesticide data	5	0.02164502
+pesticide data used	5	0.02164502
+pesticide national	5	0.02164502
+pesticide national synthesis	5	0.02164502
+pesticide use	5	0.02164502
+pesticide use estimates	5	0.02164502
+pesticide use maps	5	0.02164502
+pesticide use water	5	0.02164502
+pesticides	5	0.02164502
+pesticides because	5	0.02164502
+petersburg	19	0.04986877
+petersburg flclearwater	18	0.04724409
+petersburg flclearwater flcedar	18	0.04724409
+phdipalmer	9	0.02362205
+phdipalmer modified	9	0.02362205
+phdipalmer modified drought	9	0.02362205
+phone	25	0.08266012
+phone book	6	0.02597403
+phone number	5	0.01823636
+photo	9	0.13210849
+photo gallery	5	0.01312336
+photographs	6	0.12764314
+photography	9	0.35760303
+phpbb	5	0.01312336
+phpbb forum	5	0.01312336
+phpbb forum software	5	0.01312336
+phpbb limited	5	0.01312336
+physical	6	0.01574803
+physics	7	0.01837270
+physics thunder	6	0.01574803
+physics thunder param	6	0.01574803
+pier	18	0.04724409
+pinterest	10	0.04329004
+pitfalls	8	0.03463203
+place	10	0.03476838
+plains	6	0.02086103
+plan	14	0.03844974
+planetary	12	0.04853939
+planetary science	10	0.04329004
+planning	6	0.01745236
+plans	8	0.02270171
+plant	8	0.03463203
+plants	14	0.06060606
+please	77	0.24129938
+please contact	8	0.02099738
+please see	12	0.03149606
+please select	6	0.02597403
+please send	21	0.05511811
+please send feedback	21	0.05511811
+please use	7	0.02348570
+please visit	5	0.01653202
+please wait	14	0.06060606
+plot	5	0.01312336
+plumes	6	0.01574803
+plumes page	6	0.01574803
+plumes page spc	6	0.01574803
+pmdipalmer	9	0.02362205
+pmsl	6	0.01574803
+pmsl high	6	0.01574803
+pmsl high centers	6	0.01574803
+pmsl low	6	0.01574803
+pmsl low centers	6	0.01574803
+pmsl thickness	6	0.01574803
+pmsl thickness 10m	6	0.01574803
+pnsp	5	0.02164502
+pnsp internal	5	0.02164502
+pnt	18	0.04724409
+pnt delewes	18	0.04724409
+pnt delewes deocean	18	0.04724409
+pnt nysandy	18	0.04724409
+pnt nysandy hook	18	0.04724409
+pnt nythe	18	0.04724409
+pnt nythe battery	18	0.04724409
+pnthampton	18	0.04724409
+pnthampton roadportsmouth	17	0.04461942
+pnthampton roadportsmouth vacbbt	17	0.04461942
+podcasts	11	0.03228006
+point	46	0.14289123
+point akking	18	0.04724409
+point akking cove	18	0.04724409
+point map	11	0.04761905
+point nynew	18	0.04724409
+point nynew london	18	0.04724409
+point waastoria	18	0.04724409
+point waastoria orsouth	17	0.04461942
+point wafriday	17	0.04461942
+point wafriday harbor	17	0.04461942
+points	16	0.04540342
+pole	21	0.05511811
+pole ozone	21	0.05511811
+pole ozone hole	21	0.05511811
+pole webcam	21	0.05511811
+pole webcam mauna	21	0.05511811
+policies	36	0.14732249
+policies apply	10	0.04329004
+policies disclaimer	5	0.01312336
+policy	130	0.75699628
+policy accessibility	21	0.05511811
+policy accessibility disclaimer	21	0.05511811
+population	8	0.02611037
+population assessments	5	0.01312336
+populations	9	0.03384804
+porpoises	5	0.01312336
+port	19	0.04986877
+port aransas	7	0.01837270
+port heiden	18	0.04724409
+port heiden akegegik	18	0.04724409
+pose	8	0.03463203
+pose several	8	0.03463203
+pose several challenges	8	0.03463203
+position	6	0.12423447
+possible	9	0.03043938
+post	10	0.24492393
+potent	21	0.05511811
+potent ghg	21	0.05511811
+potent ghg tracker	21	0.05511811
+potential	34	0.12843849
+potential pathway	7	0.03030303
+power	27	0.18276125
+powered	5	0.01312336
+precip	18	0.04724409
+precip forecast	12	0.03149606
+precipitable	6	0.01574803
+precipitable water	6	0.01574803
+precipitable water mdxn	6	0.01574803
+precipitation	20	0.05590210
+precipitation interactive	12	0.03149606
+precipitation interactive maps	12	0.03149606
+precipitation static	12	0.03149606
+precipitation static maps	12	0.03149606
+precipitation type	6	0.01574803
+precipitation type ncep	6	0.01574803
+precipitation type spc	6	0.01574803
+precips	6	0.01574803
+predict	6	0.02256536
+predicted	9	0.02703071
+predicting	5	0.01823636
+prediction	19	0.16176387
+prediction center	14	0.14523185
+predictions	5	0.01312336
+preliminary	11	0.04080172
+prep	8	0.02270171
+prep week	7	0.01837270
+prepared	8	0.02270171
+preparedness	9	0.02362205
+preparedness guide	7	0.01837270
+pres	7	0.01837270
+prescott	5	0.01312336
+prescott grants	5	0.01312336
+presence	7	0.34724069
+present	23	0.07059345
+presentation	8	0.02440604
+presentations	14	0.03844974
+presented	5	0.01482769
+preserve	11	0.04591472
+preserve cape	8	0.03463203
+preserve cape krusenstern	8	0.03463203
+pressure	7	0.12685914
+previous	15	0.04107441
+previous model	6	0.01574803
+previous model runs	6	0.01574803
+primarily	5	0.02164502
+primary	7	0.02859870
+principal	5	0.01994069
+prior	18	0.07451341
+priority	7	0.01837270
+priority areas	5	0.01312336
+privacy	173	0.90564816
+privacy link	5	0.01312336
+privacy link terms	5	0.01312336
+privacy policies	20	0.08658009
+privacy policy	126	0.74308893
+privacy policy accessibility	21	0.05511811
+privacy statement	9	0.03384804
+private	6	0.01745236
+prob	6	0.01574803
+prob cct	6	0.01574803
+prob cct 31kft	6	0.01574803
+prob cct 37kft	6	0.01574803
+prob match	6	0.01574803
+prob match qpf	6	0.01574803
+prob rain	6	0.01574803
+prob rain given	6	0.01574803
+prob snow	6	0.01574803
+prob snow given	6	0.01574803
+probability	7	0.01837270
+probability cct	6	0.01574803
+probability cct 31kft	6	0.01574803
+probability cct 37kft	6	0.01574803
+probability freezing	6	0.01574803
+probability freezing rain	6	0.01574803
+probability ice	6	0.01574803
+probability ice pellets	6	0.01574803
+probability rain	6	0.01574803
+probability rain all	6	0.01574803
+probability snow	6	0.01574803
+probability snow all	6	0.01574803
+problem	21	0.08579609
+problems	17	0.06336708
+procedures	9	0.02703071
+process	9	0.02703071
+processing	8	0.02781470
+produce	7	0.02178137
+produced	6	0.01915670
+product	38	0.10825919
+product condition	12	0.03149606
+product condition map	12	0.03149606
+product descriptions	7	0.01837270
+product examples	7	0.01837270
+products	79	0.23802706
+products greenhouse	21	0.05511811
+products greenhouse gas	21	0.05511811
+profile	14	0.05890173
+profiles	18	0.06769608
+program	58	0.16927430
+program employment	21	0.05511811
+program employment visiting	21	0.05511811
+program measurement	21	0.05511811
+program measurement sites	21	0.05511811
+program offices	5	0.01312336
+program page	21	0.05511811
+programs	16	0.06074241
+project	27	0.42189045
+projects	19	0.05498176
+promo	5	0.01312336
+promo banner	5	0.01312336
+proposed	7	0.02348570
+protected	11	0.03057572
+protected resources	7	0.01837270
+protected resources regs	5	0.01312336
+protected species	5	0.01312336
+protecting	5	0.01312336
+protecting marine	5	0.01312336
+protecting marine life	5	0.01312336
+protection	12	0.03831339
+protection act	5	0.01312336
+provide	29	0.09145448
+provide lower	5	0.02164502
+provided	20	0.17802320
+provider	7	0.02689437
+provides	12	0.03490473
+providing	5	0.01482769
+provisional	8	0.03463203
+public	45	0.13004056
+public ftp	21	0.05511811
+public ftp file	21	0.05511811
+publication	56	0.41678881
+publication databases	5	0.01312336
+publication index	12	0.03149606
+publication types	12	0.05194805
+publication types citation	12	0.05194805
+publication year	5	0.02164502
+publications	61	0.18907864
+publications national	5	0.02164502
+publications national statistics	5	0.02164502
+publications webcams	21	0.05511811
+publications webcams south	21	0.05511811
+published	26	0.07335447
+published february	10	0.02624672
+published research	5	0.01312336
+publisher	7	0.03030303
+puerto	17	0.07188874
+puerto rico	17	0.07188874
+puerto rico rhode	14	0.06060606
+pulaski	18	0.04724409
+pulaski gafernandina	18	0.04724409
+purpose	18	0.06940042
+purposes	5	0.01653202
+qpf	6	0.01574803
+quality	81	0.58066605
+quality assessment	5	0.02164502
+quality assessment nawqa	5	0.02164502
+quality benchmarks	5	0.02164502
+quality benchmarks pnsp	5	0.02164502
+quality changes	5	0.02164502
+quality control	6	0.01574803
+quality field	6	0.02597403
+quality field lab	6	0.02597403
+quality tracking	5	0.02164502
+quality water	16	0.06926407
+quality water use	14	0.06060606
+queries	11	0.04761905
+query	16	0.06244674
+question	8	0.03122337
+questions	80	0.41731147
+questions about	21	0.08920476
+questions problems	5	0.01312336
+quick	18	0.04894843
+quick links	13	0.03412073
+quickly	5	0.02164502
+radar	21	0.06875277
+radar gpr	8	0.03463203
+radar gpr offers	8	0.03463203
+radar imagery	7	0.01837270
+radiation	25	0.06732113
+radiation aerosols	21	0.05511811
+radiation federated	21	0.05511811
+radiation federated aerosol	21	0.05511811
+radio	9	0.02362205
+rain	8	0.12948381
+rain all	6	0.01574803
+rain all members	6	0.01574803
+rain change	6	0.01574803
+rain given	6	0.01574803
+rain given member	6	0.01574803
+rain lasting	6	0.01574803
+rain lasting 3hrs	6	0.01574803
+rain mdxn	6	0.01574803
+rain mdxn dendritic	6	0.01574803
+rain rate	6	0.01574803
+range	36	0.23876561
+range ensemble	6	0.01574803
+range ensemble forecast	6	0.01574803
+rank	9	0.02362205
+rankings	10	0.02624672
+rankings national	8	0.02099738
+rankings national centers	8	0.02099738
+rankings published	8	0.02099738
+rankings published february	8	0.02099738
+rasic	8	0.03463203
+rasic jeffrey	8	0.03463203
+rate	9	0.02532638
+rate 1in	6	0.01574803
+rate 1in perhr	6	0.01574803
+rate 2in	6	0.01574803
+rate 2in perhr	6	0.01574803
+rate 3in	6	0.01574803
+rate 3in perhr	6	0.01574803
+ratio	7	0.02007704
+ratio snow	6	0.01574803
+ratio snow liquid	6	0.01574803
+raw	6	0.01915670
+readme	21	0.05511811
+ready	23	0.06036745
+ready gov	19	0.04986877
+ready gov hurricanes	7	0.01837270
+ready nation	7	0.01837270
+real	33	0.13263115
+real time	29	0.11701946
+real time data	10	0.04329004
+real time water	14	0.06060606
+reason	6	0.01574803
+receive	8	0.02781470
+received	9	0.03043938
+recent	25	0.19285089
+recent model	6	0.01574803
+recent model run	6	0.01574803
+recent successful	8	0.03463203
+recent successful investigations	8	0.03463203
+recommend	12	0.05024372
+recommend reviewing	11	0.04761905
+recommend reviewing metadata	11	0.04761905
+recommended	7	0.01837270
+reconnaissance	8	0.02099738
+record	36	0.13368783
+record highest	8	0.02099738
+record lowest	8	0.02099738
+record type	7	0.03030303
+record type literature	6	0.02597403
+recorded	5	0.01653202
+records	40	0.11862154
+records per	21	0.05511811
+records per page	21	0.05511811
+records records	21	0.05511811
+records records per	21	0.05511811
+recovery	9	0.02532638
+recreational	20	0.05760644
+recreational fishing	5	0.01312336
+recreational forecasts	12	0.03149606
+red	11	0.03909739
+reddit	10	0.04329004
+reduction	10	0.02624672
+reduction act	10	0.02624672
+reduction act opportunities	5	0.01312336
+reduction plans	5	0.01312336
+ref	7	0.03030303
+ref number	7	0.03030303
+reference	57	0.19732761
+reference database	11	0.04761905
+reference network	21	0.05511811
+reference network halocarbons	21	0.05511811
+references	6	0.23612957
+reflect	13	0.04945973
+refresh	6	0.01574803
+regarding	7	0.02519003
+region	45	0.15390122
+regional	26	0.07676313
+regional activities	5	0.01312336
+regional ecosystems	5	0.01312336
+regional fishery	5	0.01312336
+regional fishery management	5	0.01312336
+regional haywood	10	0.02624672
+regional mapping	10	0.02624672
+regional news	5	0.01312336
+regional news around	5	0.01312336
+regional offices	5	0.01312336
+regional rankings	10	0.02624672
+regional time	10	0.02624672
+regional time series	10	0.02624672
+regions	34	0.23181193
+register	17	0.06336708
+regs	5	0.01312336
+regs actions	5	0.01312336
+regulations	7	0.01837270
+regulations actions	5	0.01312336
+rel	6	0.01574803
+related	26	0.19717990
+related topics	7	0.02178137
+relative	5	0.01823636
+release	23	0.18078422
+release fri	10	0.02624672
+released	8	0.02440604
+releases	12	0.05024372
+reliable	5	0.01312336
+remote	17	0.39223506
+remote sensing	8	0.35327402
+remote settings	8	0.03463203
+report	48	0.18052289
+reported	9	0.03896104
+reporter	11	0.04761905
+reporting	5	0.01482769
+reports	20	0.16438854
+repository	6	0.01574803
+represent	7	0.02859870
+represented	13	0.26984127
+represents	7	0.02859870
+reptiles	11	0.04761905
+request	21	0.07727443
+request footage	10	0.04329004
+required	17	0.05995841
+required field	6	0.02597403
+requirements	6	0.01574803
+res	7	0.01837270
+research	67	0.19800934
+research division	8	0.02099738
+research laboratories	24	0.06299213
+research overview	21	0.05511811
+research overview greenhouse	21	0.05511811
+research program	21	0.05511811
+research program measurement	21	0.05511811
+research program page	21	0.05511811
+research surveys	5	0.01312336
+researchers	6	0.01745236
+reservoirs	13	0.03582507
+reset	21	0.05511811
+reset all	21	0.05511811
+reset all filters	21	0.05511811
+resolution	11	0.14247083
+resource	6	0.02086103
+resources	71	0.47320221
+resources regs	5	0.01312336
+resources regs actions	5	0.01312336
+resources research	5	0.02164502
+resources services	5	0.01312336
+respond	5	0.01823636
+responding	6	0.01574803
+response	22	0.18327255
+responsibility	14	0.05549306
+responsible	7	0.01837270
+reston	10	0.04329004
+restoration	11	0.03057572
+restoration grants	5	0.01312336
+restrictions	8	0.03122337
+restrictions because	5	0.02164502
+result	19	0.18051153
+resulting	15	0.06152640
+results	55	0.19378260
+results sciencebase	16	0.06926407
+results sciencebase sciencebase	16	0.06926407
+retrievals	16	0.06755974
+retrieved	11	0.02887139
+return	10	0.03306405
+review	7	0.02007704
+reviewing	11	0.04761905
+reviewing metadata	11	0.04761905
+reviewing metadata files	11	0.04761905
+reviews	23	0.06036745
+reviews safety	21	0.05511811
+reviews safety program	21	0.05511811
+revision	8	0.03463203
+revisions	16	0.06755974
+revisions geographic	14	0.06060606
+revisions geographic area	14	0.06060606
+revisions loading	9	0.03896104
+reyes	18	0.04724409
+reyes caport	18	0.04724409
+reyes caport chicago	18	0.04724409
+rhode	18	0.07621775
+rhode island	18	0.07621775
+rhode island ryukyu	14	0.06060606
+riblock	18	0.04724409
+riblock island	18	0.04724409
+riblock island rimontauk	18	0.04724409
+rico	17	0.07188874
+rico rhode	14	0.06060606
+rico rhode island	14	0.06060606
+right	10	0.02795105
+rights	5	0.01312336
+rimontauk	18	0.04724409
+rimontauk point	18	0.04724409
+rimontauk point nynew	18	0.04724409
+rinewport	18	0.04724409
+rinewport riblock	18	0.04724409
+rinewport riblock island	18	0.04724409
+risk	7	0.13197214
+river	32	0.10273716
+river forecast	13	0.03412073
+river forecast center	12	0.03149606
+rivers	18	0.05406142
+roadportsmouth	17	0.04461942
+roadportsmouth vacbbt	17	0.04461942
+roadportsmouth vacbbt vaduck	17	0.04461942
+roads	10	0.03135972
+roads rel	6	0.01574803
+rock	11	0.03398439
+rock dwell	6	0.01574803
+rock dwell dwell	6	0.01574803
+rocky	12	0.05194805
+rocky mountain	11	0.04761905
+rocky mountain region	11	0.04761905
+rss	21	0.07216143
+rss feeds	10	0.02624672
+rules	6	0.01745236
+rules regs	5	0.01312336
+rules regulations	5	0.01312336
+run	9	0.02532638
+running	6	0.01574803
+runs	6	0.01574803
+runs click	6	0.01574803
+ryukyu	14	0.06060606
+ryukyu islands	14	0.06060606
+ryukyu islands southern	14	0.06060606
+sabine	8	0.02270171
+sabine pass	7	0.01837270
+safely	14	0.05890173
+safely connected	14	0.05890173
+safety	30	0.08214882
+safety program	21	0.05511811
+safety program employment	21	0.05511811
+salt	15	0.14956085
+salt gila	12	0.03149606
+saltonstall	5	0.01312336
+saltonstall kennedy	5	0.01312336
+saltonstall kennedy grants	5	0.01312336
+same	8	0.13289248
+samoa	36	0.12005318
+samoa arizona	14	0.06060606
+samoa arizona arkansas	14	0.06060606
+samoa south	21	0.05511811
+samoa south pole	21	0.05511811
+sample	5	0.01823636
+samples	27	0.08620513
+samples collected	18	0.04894843
+sampling	6	0.02426969
+san	23	0.06548045
+san francisco	8	0.02270171
+san juan	14	0.03844974
+san juan san	12	0.03149606
+sand	9	0.02873504
+satellite	23	0.28245333
+satellite imagery	8	0.12948381
+satellites	7	0.02178137
+scale	28	0.10416880
+scale completeness	11	0.04761905
+scale completeness extent	11	0.04761905
+sccharleston	18	0.04724409
+sccharleston scft	18	0.04724409
+sccharleston scft pulaski	18	0.04724409
+scft	18	0.04724409
+scft pulaski	18	0.04724409
+scft pulaski gafernandina	18	0.04724409
+schemes	5	0.01994069
+science	74	0.57933667
+science blogs	5	0.01312336
+science center	21	0.08238743
+science center water	9	0.03896104
+science centers	23	0.08763677
+science data	7	0.02178137
+science explorer	11	0.04761905
+science reviews	22	0.05774278
+science reviews safety	21	0.05511811
+science service	6	0.01574803
+science service stewardship	5	0.01312336
+science snippets	11	0.04761905
+science support	11	0.04761905
+science support offices	10	0.04329004
+science systems	10	0.04329004
+science technology	10	0.04329004
+sciencebase	16	0.06926407
+sciencebase catalog	16	0.06926407
+sciencebase catalog app	16	0.06926407
+sciencebase faqs	16	0.06926407
+sciencebase help	16	0.06926407
+sciencebase sciencebase	16	0.06926407
+sciencebase sciencebase catalog	16	0.06926407
+sciences	5	0.34028701
+scientific	11	0.03909739
+screening	11	0.04761905
+screening tool	11	0.04761905
+screening tool seined	11	0.04761905
+sea	36	0.42335617
+sea level	14	0.36220472
+sea level pres	6	0.01574803
+sea lions	5	0.01312336
+sea turtles	6	0.01574803
+seafood	6	0.01574803
+seafood inspection	5	0.01312336
+seafood profiles	5	0.01312336
+seals	5	0.01312336
+seals sea	5	0.01312336
+seals sea lions	5	0.01312336
+search	134	0.77431230
+search gml	21	0.05511811
+search noaa	5	0.01312336
+search noaa fisheries	5	0.01312336
+search results	16	0.06926407
+search results sciencebase	16	0.06926407
+search term	21	0.05511811
+search term search	21	0.05511811
+search usgs	19	0.08225108
+season	8	0.02270171
+season summary	7	0.01837270
+seattle	5	0.01312336
+sec	6	0.01574803
+sec dir	6	0.01574803
+sec dir rock	6	0.01574803
+sec step	6	0.01574803
+second	9	0.02873504
+section	10	0.03135972
+secure	16	0.06415107
+secure gov	14	0.05890173
+secure gov websites	14	0.05890173
+secure websites	14	0.05890173
+security	7	0.02178137
+sediment	6	0.02426969
+see	34	0.10287350
+see http	5	0.01312336
+see http www	5	0.01312336
+see keyboard	6	0.01574803
+see keyboard commands	6	0.01574803
+seed	6	0.02597403
+seed treatment	5	0.02164502
+seed treatment application	5	0.02164502
+seined	11	0.04761905
+select	47	0.14210724
+select another	5	0.02164502
+select another pesticide	5	0.02164502
+select one	5	0.01823636
+select specific	21	0.05511811
+select specific data	21	0.05511811
+select station	8	0.02099738
+selected	9	0.02703071
+seminars	22	0.05774278
+seminars education	21	0.05511811
+seminars education outreach	21	0.05511811
+send	33	0.09172717
+send feedback	21	0.05511811
+sensing	8	0.35327402
+sensitive	15	0.06152640
+sensitive information	15	0.06152640
+sensitive information only	14	0.05890173
+sensor	8	0.13289248
+sent	10	0.03476838
+separated	5	0.01823636
+september	14	0.15545784
+series	37	0.13119951
+server	28	0.07349081
+service	78	0.34218450
+service ogc	13	0.05627706
+service ogc wfs	13	0.05627706
+service stewardship	5	0.01312336
+service tags	9	0.03896104
+service tags anthropology	8	0.03463203
+services	33	0.11558782
+set	9	0.03043938
+settings	9	0.03725671
+settings pose	8	0.03463203
+settings pose several	8	0.03463203
+several	17	0.17014919
+several challenges	8	0.03463203
+severe	18	0.37440774
+severe thunderstorm	6	0.01574803
+severe tstm	6	0.01574803
+severe weather	7	0.01837270
+severe weather info	7	0.01837270
+severity	10	0.02795105
+severity index	9	0.02362205
+severity index pdsipalmer	9	0.02362205
+sevier	12	0.03149606
+sevier sevier	12	0.03149606
+sf6	21	0.05511811
+sf6 carbontracker	21	0.05511811
+shall	9	0.03043938
+shapefile	8	0.03463203
+shapefile tags	5	0.02164502
+share	17	0.06677574
+share sensitive	14	0.05890173
+share sensitive information	14	0.05890173
+share social	10	0.04329004
+share social media	10	0.04329004
+shares	5	0.01312336
+sharks	5	0.01312336
+shear	6	0.01574803
+shear 30kts	6	0.01574803
+shear 40kts	6	0.01574803
+shear 40kts mdxn	6	0.01574803
+shear 50kts	6	0.01574803
+shear mdxn	6	0.01574803
+shear mdxn supercell	6	0.01574803
+ship	6	0.01574803
+short	10	0.02795105
+short range	6	0.01574803
+short range ensemble	6	0.01574803
+show	9	0.24400359
+showing	8	0.02440604
+sighting	11	0.04761905
+sign	16	0.06074241
+significant	9	0.02362205
+significant severe	6	0.01574803
+significant tornado	6	0.01574803
+significant tornado ingredients	6	0.01574803
+significant tornado parameter	6	0.01574803
+silver	22	0.05944711
+silver spring	21	0.05511811
+simple	12	0.05194805
+since	17	0.04802809
+sir	5	0.02164502
+site	154	0.51838975
+site codes	21	0.05511811
+site contents	21	0.05511811
+site forecasts	6	0.01574803
+site forecasts kaf	6	0.01574803
+site index	9	0.02362205
+site information	14	0.06060606
+site information mapper	14	0.06060606
+site inventory	9	0.03896104
+site map	52	0.22169956
+site map contact	5	0.01823636
+site name	6	0.01574803
+site policies	10	0.04329004
+site precipitation	12	0.03149606
+site summary	15	0.06493506
+site vary	11	0.04761905
+site year	21	0.05511811
+sites	40	0.45260252
+sites field	21	0.05511811
+sites field campaigns	21	0.05511811
+sites obspack	21	0.05511811
+sites obspack tools	21	0.05511811
+sitka	5	0.01312336
+situational	12	0.03149606
+situational awareness	12	0.03149606
+six	16	0.26067196
+six creeks	12	0.03149606
+six creeks utah	12	0.03149606
+size	13	0.04775539
+skip	53	0.18853325
+slideshows	10	0.04329004
+small	7	0.13197214
+snippets	11	0.04761905
+snow	44	0.44264921
+snow all	6	0.01574803
+snow all members	6	0.01574803
+snow given	6	0.01574803
+snow given member	6	0.01574803
+snow grid	12	0.03149606
+snow grid interactive	12	0.03149606
+snow grid static	12	0.03149606
+snow groups	12	0.03149606
+snow liquid	6	0.01574803
+snow liquid eqv	6	0.01574803
+snow melt	21	0.05511811
+snow melt dates	21	0.05511811
+snow model	12	0.03149606
+snow points	12	0.03149606
+snowfall	6	0.01574803
+snowfall inches	6	0.01574803
+snowfall rate	6	0.01574803
+snowfall rate 1in	6	0.01574803
+snowfall rate 2in	6	0.01574803
+snowfall rate 3in	6	0.01574803
+snowfall ratio	6	0.01574803
+snowfall ratio snow	6	0.01574803
+social	26	0.20740589
+social media	25	0.20307689
+socioeconomics	5	0.01312336
+software	18	0.06769608
+software phpbb	5	0.01312336
+software phpbb limited	5	0.01312336
+soil	18	0.05747009
+soil moisture	14	0.04015407
+soil moisture interactive	12	0.03149606
+soil moisture static	12	0.03149606
+solar	25	0.17410324
+solar calculator	21	0.05511811
+solar calculator visualization	21	0.05511811
+solar calibration	21	0.05511811
+solar calibration facility	21	0.05511811
+some	31	0.22564225
+some features	16	0.06926407
+sometimes	6	0.02597403
+sometimes include	5	0.02164502
+sometimes include states	5	0.02164502
+sort	25	0.06561680
+sort results	22	0.05774278
+source	19	0.06520776
+sources	12	0.04172206
+south	58	0.51177694
+south carolina	17	0.07018441
+south carolina south	14	0.06060606
+south dakota	18	0.07621775
+south dakota swan	14	0.06060606
+south pole	21	0.05511811
+south pole ozone	21	0.05511811
+south pole webcam	21	0.05511811
+southeast	19	0.06691209
+southeast region	10	0.04329004
+southern	26	0.31589233
+southern south	14	0.06060606
+southern south carolina	14	0.06060606
+southwest	14	0.05549306
+southwest region	10	0.04329004
+space	16	0.37086273
+space center	7	0.01837270
+span	5	0.01653202
+spanish	5	0.01482769
+spatial	20	0.07976276
+spatial query	11	0.04761905
+spc	7	0.01837270
+spc czys	6	0.01574803
+spc czys algorithm	6	0.01574803
+spc forecasts	6	0.01574803
+spc guidance	6	0.01574803
+spc home	6	0.01574803
+spc home spc	6	0.01574803
+spc operational	6	0.01574803
+spc operational forecasts	6	0.01574803
+spc sref	6	0.01574803
+spc sref legacy	6	0.01574803
+spc sref online	6	0.01574803
+spc sref overview	6	0.01574803
+spc sref sref	6	0.01574803
+special	27	0.08790947
+special forecast	12	0.03149606
+special forecast list	12	0.03149606
+special forecast map	12	0.03149606
+special forecast products	12	0.03149606
+special topics	10	0.04329004
+species	31	0.11545148
+species act	6	0.01574803
+species conservation	5	0.01312336
+species database	11	0.04761905
+species database gainesville	11	0.04761905
+species profile	11	0.04761905
+species recovery	5	0.01312336
+species under	5	0.01312336
+species under esa	5	0.01312336
+specific	58	0.17097863
+specific areas	21	0.05511811
+specific data	22	0.05774278
+specific data files	21	0.05511811
+specific site	12	0.03149606
+specific site forecasts	6	0.01574803
+specific site precipitation	12	0.03149606
+specific time	6	0.01574803
+specific time over	6	0.01574803
+specific use	5	0.02164502
+specific use restrictions	5	0.02164502
+specimen	11	0.04761905
+specimen information	7	0.03030303
+speed	11	0.03228006
+speed 10mph	6	0.01574803
+speed 20mph	6	0.01574803
+speed 30mph	6	0.01574803
+speed 30mph max	6	0.01574803
+speed 50kts	6	0.01574803
+speed 70kts	6	0.01574803
+speed 70kts mdxn	6	0.01574803
+speed img	6	0.01574803
+speed img sec	6	0.01574803
+speed mdxn	6	0.01574803
+speed mdxn 300mb	6	0.01574803
+speed mdxn 500mb	6	0.01574803
+speed mnsd	6	0.01574803
+speed mnsd 500mb	6	0.01574803
+spit	18	0.04724409
+spit caarena	18	0.04724409
+spit caarena cove	18	0.04724409
+spotlight	27	0.07086614
+spring	24	0.06299213
+sref	6	0.01574803
+sref emc	6	0.01574803
+sref emc gefs	6	0.01574803
+sref legacy	6	0.01574803
+sref legacy version	6	0.01574803
+sref online	6	0.01574803
+sref online case	6	0.01574803
+sref overview	6	0.01574803
+sref overview sref	6	0.01574803
+sref plumes	6	0.01574803
+sref plumes page	6	0.01574803
+sref prob	6	0.01574803
+sref products	6	0.01574803
+sref sref	6	0.01574803
+sref sref prob	6	0.01574803
+staff	54	0.18093193
+staff directory	5	0.01312336
+staff profiles	11	0.04761905
+staff staff	21	0.05511811
+standard	8	0.02440604
+standards	7	0.01837270
+star	5	0.01312336
+start	16	0.05051641
+start date	5	0.01823636
+start time	6	0.01574803
+started	5	0.01994069
+state	49	0.28822534
+state alabamaalaskaarizonaarkansascaliforniacoloradoconnecticutdelawarefloridageorgiaidahoillinoisindianaiowakansaskentuckylouisianamainemarylandmassachusettsmichiganminnesotamississippimissourimontananebraskanevadanew	6	0.01574803
+state alabamaalaskaarizonaarkansascaliforniacoloradoconnecticutdelawarefloridageorgiaidahoillinoisindianaiowakansaskentuckylouisianamainemarylandmassachusettsmichiganminnesotamississippimissourimontananebraskanevadanew hampshirenew	6	0.01574803
+state based	5	0.02164502
+state news	10	0.04329004
+state news releases	10	0.04329004
+stated	13	0.05286839
+stated limitations	11	0.04761905
+statement	14	0.04867573
+statements	13	0.05627706
+states	65	0.35408074
+states alabama	14	0.06060606
+states alabama alaska	14	0.06060606
+states government	16	0.06415107
+statewide	13	0.03752940
+statewide haywood	10	0.02624672
+statewide mapping	10	0.02624672
+statewide rankings	10	0.02624672
+statewide time	10	0.02624672
+statewide time series	10	0.02624672
+static	12	0.03149606
+static maps	12	0.03149606
+station	26	0.08187613
+stations	27	0.09813546
+stations nationwide	14	0.06060606
+statistics	22	0.09182943
+statistics data	5	0.02164502
+statistics data pesticide	5	0.02164502
+stats	6	0.01745236
+status	28	0.09394280
+status established	5	0.02164502
+stay	9	0.02362205
+stay informed	5	0.01312336
+stennis	7	0.01837270
+stennis space	7	0.01837270
+stennis space center	7	0.01837270
+step	10	0.02795105
+steps	5	0.01482769
+stereograms	10	0.04329004
+stevens	6	0.12423447
+stevens act	5	0.01312336
+stewardship	6	0.01574803
+stn	10	0.02624672
+storage	5	0.01482769
+store	12	0.04853939
+stories	12	0.05024372
+storm	34	0.41469816
+storm prediction	8	0.02099738
+storm prediction center	8	0.02099738
+storm surge	25	0.06561680
+storm surge nhc	15	0.03937008
+storms	13	0.35958005
+story	8	0.23797025
+stranded	5	0.01312336
+stranding	5	0.01312336
+stranding response	5	0.01312336
+street	9	0.02532638
+strikes	11	0.02887139
+strong	5	0.23180057
+structure	9	0.03555237
+student	24	0.06810512
+student opportunities	21	0.05511811
+student opportunities faq	21	0.05511811
+students	8	0.02099738
+studies	9	0.02873504
+studies spc	6	0.01574803
+studies spc operational	6	0.01574803
+study	23	0.19612321
+sturt	8	0.03463203
+subject	22	0.08160344
+submission	7	0.02348570
+submit	13	0.04093806
+subscribe	21	0.40614241
+subsistence	6	0.01574803
+subsistence fishing	5	0.01312336
+successful	9	0.03725671
+successful investigations	8	0.03463203
+suite	8	0.12948381
+summaries	10	0.02795105
+summary	40	0.13907352
+sunrise	10	0.04329004
+sunrise valley	10	0.04329004
+sunrise valley drive	10	0.04329004
+supercell	6	0.01574803
+supercell composite	6	0.01574803
+supercell composite effective	6	0.01574803
+supercell composite parameter	6	0.01574803
+supercell parameter	6	0.01574803
+supply	13	0.03412073
+supply publication	12	0.03149606
+supply publication index	12	0.03149606
+support	54	0.21501858
+support offices	10	0.04329004
+support team	15	0.06493506
+supporting	5	0.01482769
+sure	13	0.05286839
+surface	61	0.19248730
+surface altitude	9	0.03896104
+surface cape	6	0.01574803
+surface radiation	21	0.05511811
+surface radiation federated	21	0.05511811
+surface water	17	0.07188874
+surface water groundwater	14	0.06060606
+surge	26	0.17672791
+surge nhc	15	0.03937008
+surge nhc storm	15	0.03937008
+survey	64	0.36168206
+survey manual	10	0.04329004
+survey usgs	5	0.02164502
+surveyed	5	0.02164502
+surveyed data	5	0.02164502
+surveyed data epest	5	0.02164502
+surveyed pesticide	5	0.02164502
+surveyed pesticide data	5	0.02164502
+surveys	14	0.04867573
+sustainable	7	0.01837270
+sustainable fisheries	6	0.01574803
+sustainable seafood	5	0.01312336
+swan	15	0.06493506
+swan islands	14	0.06060606
+swan islands tennessee	14	0.06060606
+synthesis	5	0.02164502
+synthesis project	5	0.02164502
+system	74	0.25558169
+system changes	15	0.06493506
+system research	24	0.06299213
+system research laboratories	24	0.06299213
+system web	14	0.06060606
+system web interface	14	0.06060606
+systems	17	0.06848008
+tab	5	0.01994069
+table	32	0.09591983
+table heading	21	0.05511811
+tags	16	0.06926407
+tags anthropology	8	0.03463203
+tags anthropology archaeology	8	0.03463203
+tags ethnography	6	0.02597403
+take	34	0.08923885
+take reduction	5	0.01312336
+take reduction plans	5	0.01312336
+taken	7	0.02348570
+tao	7	0.01837270
+taxa	13	0.05286839
+taxa information	11	0.04761905
+taylor	19	0.05498176
+teacher	5	0.01312336
+team	18	0.18129552
+teams	5	0.12160980
+technical	25	0.10481644
+technical announcements	11	0.04761905
+technical issues	11	0.04761905
+technical issues contact	11	0.04761905
+techniques	5	0.12331413
+technology	14	0.05549306
+temp	6	0.01574803
+temp 10c	6	0.01574803
+temp 15c	6	0.01574803
+temp 20c	6	0.01574803
+temp 25c	6	0.01574803
+temp 25c mnsd	6	0.01574803
+temp 60f	6	0.01574803
+temp 60f max	6	0.01574803
+temp isotach	6	0.01574803
+temp isotach mnsd	6	0.01574803
+temperature	23	0.39093977
+temperaturemaximum	9	0.02362205
+temperaturemaximum temperatureminimum	9	0.02362205
+temperaturemaximum temperatureminimum temperatureprecipitationcooling	9	0.02362205
+temperatureminimum	9	0.02362205
+temperatureminimum temperatureprecipitationcooling	9	0.02362205
+temperatureminimum temperatureprecipitationcooling degree	9	0.02362205
+temperatureprecipitationcooling	9	0.02362205
+temperatureprecipitationcooling degree	9	0.02362205
+temperatureprecipitationcooling degree daysheating	9	0.02362205
+temporal	5	0.01653202
+tennessee	19	0.08054675
+tennessee texas	14	0.06060606
+tennessee texas trust	14	0.06060606
+term	27	0.07768347
+term search	21	0.05511811
+terms	33	0.13092682
+terms link	5	0.01312336
+territories	14	0.06060606
+territories pacific	14	0.06060606
+testbed	7	0.01837270
+testbed hot	7	0.01837270
+texas	19	0.08054675
+texas trust	14	0.06060606
+texas trust territories	14	0.06060606
+text	50	0.15509425
+text file	6	0.01745236
+text products	12	0.03149606
+text queries	11	0.04761905
+text version	7	0.01837270
+thank	5	0.01823636
+theme	6	0.02256536
+there	20	0.17120587
+thesaurus	6	0.02256536
+thickness	8	0.02099738
+thickness 10m	6	0.01574803
+thickness 10m wind	6	0.01574803
+thickness 5280m	6	0.01574803
+thickness 5340m	6	0.01574803
+thickness 5400m	6	0.01574803
+thickness 5400m max	6	0.01574803
+third	9	0.02532638
+third party	5	0.01482769
+thomas	12	0.05194805
+threatened	7	0.02178137
+threatened endangered	5	0.01312336
+threatened endangered species	5	0.01312336
+three	8	0.13630114
+through	28	0.19220325
+through f087	6	0.01574803
+throughout	7	0.02689437
+thunder	6	0.01574803
+thunder param	6	0.01574803
+thunderstorm	6	0.01574803
+thunderstorm potential	6	0.01574803
+tidal	6	0.01745236
+tide	11	0.02887139
+tides	6	0.01574803
+tides online	5	0.01312336
+tidesonline	6	0.01574803
+tidesonline nos	6	0.01574803
+tidesonline nos noaa	6	0.01574803
+time	80	0.59338037
+time data	12	0.04853939
+time over	6	0.01574803
+time over past	6	0.01574803
+time series	19	0.06179909
+time water	14	0.06060606
+time water data	14	0.06060606
+times	9	0.13381282
+tips	16	0.06926407
+title	39	0.14837918
+title nwis	9	0.03896104
+title nwis site	9	0.03896104
+toggle	22	0.08501210
+toggle navigation	20	0.07976276
+tool	18	0.07280908
+tool seined	11	0.04761905
+tools	50	0.15679858
+tools data	21	0.05511811
+tools data viewer	21	0.05511811
+top	40	0.23222097
+top cct	6	0.01574803
+topic	15	0.04789174
+topics	28	0.42110645
+topo	11	0.04761905
+topo maps	10	0.04329004
+topographic	14	0.05890173
+topographic topo	10	0.04329004
+topographic topo maps	10	0.04329004
+tornado	6	0.01574803
+tornado ingredients	6	0.01574803
+tornado parameter	6	0.01574803
+tot	6	0.01574803
+tot 12hr	6	0.01574803
+tot 12hr pcpn	6	0.01574803
+tot 3hr	6	0.01574803
+tot 3hr pcpn	6	0.01574803
+total	20	0.06783243
+total pcpn	6	0.01574803
+total pcpn mdxn	6	0.01574803
+tour	9	0.02362205
+townsendseattle	18	0.04724409
+townsendseattle waport	18	0.04724409
+townsendseattle waport angeles	18	0.04724409
+trace	22	0.05774278
+trace gases	22	0.05774278
+trace gases ozone	21	0.05511811
+trace gases surface	21	0.05511811
+track	7	0.01837270
+track maps	7	0.01837270
+tracker	21	0.05511811
+tracker obspack	21	0.05511811
+tracker obspack mauna	21	0.05511811
+tracking	18	0.06428742
+tracking maps	7	0.01837270
+trade	7	0.01837270
+training	7	0.01837270
+transmission	23	0.06036745
+transmission barrow	21	0.05511811
+transmission barrow snow	21	0.05511811
+transport	5	0.01823636
+treatment	6	0.02597403
+treatment application	5	0.02164502
+tremayne	8	0.03463203
+tremayne andrew	8	0.03463203
+trends	22	0.05774278
+tribal	6	0.01745236
+tropical	32	0.30096238
+tropical analysis	7	0.01837270
+tropical analysis tools	7	0.01837270
+tropical cyclone	8	0.12948381
+tropical cyclone advisories	7	0.01837270
+tropical cyclone centers	7	0.01837270
+tropical cyclone forecast	7	0.01837270
+tropical cyclone forecasts	7	0.01837270
+tropical cyclone names	7	0.01837270
+tropical cyclone product	7	0.01837270
+tropical cyclone products	7	0.01837270
+tropical cyclone reports	7	0.01837270
+tropical storm	22	0.27471566
+tropical storm surge	18	0.04724409
+tropical weather	8	0.02099738
+tropical weather outlook	8	0.02099738
+tropical weather outlooks	7	0.01837270
+trust	15	0.06323073
+trust territories	14	0.06060606
+trust territories pacific	14	0.06060606
+tstm	7	0.01837270
+ttaa00	6	0.01574803
+ttaa00 knhc	5	0.01312336
+ttaa00 knhc ddhhmm	5	0.01312336
+turtles	7	0.01837270
+twitter	64	0.22592630
+twitter youtube	5	0.01312336
+twitter youtube mail	5	0.01312336
+two	19	0.27706764
+txfreeport	18	0.04724409
+txfreeport txport	18	0.04724409
+txfreeport txport aransas	18	0.04724409
+txgalveston	18	0.04724409
+txgalveston txfreeport	18	0.04724409
+txgalveston txfreeport txport	18	0.04724409
+txpadre	18	0.04724409
+txpadre island	18	0.04724409
+txport	18	0.04724409
+txport aransas	18	0.04724409
+txport aransas txpadre	18	0.04724409
+txt	6	0.01745236
+type	70	0.22633534
+type frequency	21	0.05511811
+type frequency site	21	0.05511811
+type literature	6	0.02597403
+type ncep	6	0.01574803
+type ncep algorithm	6	0.01574803
+type spc	6	0.01574803
+type spc czys	6	0.01574803
+types	22	0.08501210
+types citation	13	0.05627706
+types citation map	8	0.03463203
+types ogc	9	0.03896104
+types ogc wms	9	0.03896104
+typhoon	9	0.24059493
+typhoon warning	8	0.12948381
+typhoon warning center	8	0.12948381
+unanswered	5	0.01312336
+unanswered topics	5	0.01312336
+unauthorized	9	0.03555237
+unauthorized access	5	0.01823636
+uncertainty	7	0.02689437
+uncertainty pesticide	5	0.02164502
+uncertainty pesticide use	5	0.02164502
+under	35	0.09356785
+under esa	5	0.01312336
+understanding	6	0.01745236
+unit	17	0.06336708
+united	53	0.30895002
+united states	53	0.30895002
+united states alabama	14	0.06060606
+united states government	16	0.06415107
+units	9	0.03043938
+university	12	0.04513072
+unknown	10	0.03817705
+unregulated	5	0.01312336
+unregulated unreported	5	0.01312336
+unregulated unreported fishing	5	0.01312336
+unreported	5	0.01312336
+unreported fishing	5	0.01312336
+unstable	6	0.01574803
+unstable cape	6	0.01574803
+unusual	6	0.01745236
+unusual mortality	5	0.01312336
+unusual mortality events	5	0.01312336
+update	10	0.02965538
+updated	42	0.33402643
+updates	17	0.04632375
+upgrades	5	0.01312336
+upgrades etc	5	0.01312336
+upper	24	0.18852189
+upper colorado	12	0.03149606
+upper colorado mainstem	12	0.03149606
+upper colorado situational	12	0.03149606
+upper estimates	5	0.02164502
+upper green	12	0.03149606
+upper green white	12	0.03149606
+urban	10	0.04329004
+urban thomas	8	0.03463203
+url	23	0.08593244
+url https	16	0.06755974
+url https nwis	5	0.02164502
+url https waterdata	10	0.04329004
+usa	74	0.24024270
+usa gov	54	0.15877561
+usa site	9	0.03896104
+usa site inventory	9	0.03896104
+usage	6	0.01915670
+use	107	0.70174183
+use all	16	0.06926407
+use estimates	5	0.02164502
+use estimates discontinued	5	0.02164502
+use estimates prior	5	0.02164502
+use gov	14	0.05890173
+use https	14	0.05890173
+use maps	5	0.02164502
+use restrictions	5	0.02164502
+use revisions	14	0.06060606
+use revisions geographic	14	0.06060606
+use water	5	0.02164502
+use water quality	5	0.02164502
+used	46	0.16504755
+used appropriately	11	0.04761905
+user	25	0.08777312
+user statistics	11	0.04761905
+users	16	0.05562941
+uses	11	0.13906216
+usgs	74	0.31693766
+usgs arizona	5	0.02164502
+usgs arizona water	5	0.02164502
+usgs celebrates	10	0.04329004
+usgs directory	6	0.02597403
+usgs employee	6	0.02597403
+usgs employee phone	6	0.02597403
+usgs gov	37	0.16017316
+usgs gov nwis	17	0.07359307
+usgs home	19	0.08225108
+usgs library	11	0.04761905
+usgs link	10	0.04329004
+usgs link policies	10	0.04329004
+usgs national	15	0.06493506
+usgs national water	14	0.06060606
+usgs office	7	0.03030303
+usgs offices	6	0.02597403
+usgs sir	5	0.02164502
+usgs store	10	0.04329004
+usgs water	17	0.07359307
+usgs water data	8	0.03463203
+usgs water resources	17	0.07359307
+using	43	0.47751986
+using data	12	0.15873016
+usually	8	0.03122337
+usually reflect	5	0.02164502
+utah	33	0.11729216
+utah lake	12	0.03149606
+utah nrcs	12	0.03149606
+utah nrcs comparison	12	0.03149606
+utah vermont	14	0.06060606
+utah vermont virgin	14	0.06060606
+utc	15	0.14785652
+uvv	6	0.01574803
+uvv 3hr	6	0.01574803
+uvv 3hr mean	6	0.01574803
+uvv 3hr median	6	0.01574803
+uvv 3hr prob	6	0.01574803
+uvv 3hr qpf	6	0.01574803
+vacambridge	18	0.04724409
+vacambridge mdbaltimore	18	0.04724409
+vacambridge mdbaltimore mdannapolis	18	0.04724409
+vacbbt	18	0.04724409
+vacbbt vaduck	18	0.04724409
+vacbbt vaduck pier	18	0.04724409
+vaduck	18	0.04724409
+vaduck pier	18	0.04724409
+vagloucester	17	0.04461942
+vagloucester pnthampton	17	0.04461942
+vagloucester pnthampton roadportsmouth	16	0.04199475
+valdez	7	0.01837270
+valid	5	0.01312336
+valley	14	0.05378873
+valley drive	10	0.04329004
+valley drive reston	10	0.04329004
+value	18	0.04724409
+values	8	0.02781470
+vapor	22	0.05774278
+vapor global	21	0.05511811
+vapor global radiation	21	0.05511811
+vary	12	0.05024372
+vector	10	0.03306405
+vector wind	6	0.01574803
+vector wind 10m	6	0.01574803
+vector wind 300mb	6	0.01574803
+vector wind 500mb	6	0.01574803
+vector wind 700mb	6	0.01574803
+vector wind 850mb	6	0.01574803
+vegetation	5	0.12842713
+velocity	10	0.04158571
+velocity changes	8	0.03463203
+verification	23	0.06207179
+verification map	12	0.03149606
+vermont	16	0.06755974
+vermont virgin	14	0.06060606
+vermont virgin islands	14	0.06060606
+version	39	0.13474452
+version spc	6	0.01574803
+version spc sref	6	0.01574803
+vertebrates	11	0.04761905
+vertical	8	0.02440604
+very	9	0.02873504
+vessel	8	0.02099738
+vessel strikes	5	0.01312336
+via	8	0.02099738
+vicinity	5	0.01823636
+video	11	0.03568872
+video gallery	5	0.01312336
+videos	13	0.05116406
+view	48	0.49064322
+view all	8	0.35497835
+view results	16	0.06926407
+viewer	24	0.06299213
+viewer solar	21	0.05511811
+viewer solar calculator	21	0.05511811
+viewing	11	0.03228006
+viewing guidelines	5	0.01312336
+violation	5	0.01312336
+virgin	27	0.09643113
+virgin islands	15	0.06493506
+virgin islands virginia	14	0.06060606
+virgin virgin	12	0.03149606
+virginia	19	0.08054675
+virginia wake	14	0.06060606
+virginia wake island	14	0.06060606
+virginia wisconsin	14	0.06060606
+virginia wisconsin wyoming	14	0.06060606
+virginiawisconsinwyoming	7	0.01837270
+visit	10	0.03135972
+visiting	22	0.05774278
+visiting contact	21	0.05511811
+visualization	22	0.05944711
+visualization data	21	0.05511811
+visualization data visualization	21	0.05511811
+visualization pages	21	0.05511811
+visualization pages south	21	0.05511811
+visualizations	13	0.05627706
+volcanic	13	0.05116406
+volcanic maps	10	0.04329004
+volume	7	0.01837270
+volume percent	6	0.01574803
+volunteering	5	0.01312336
+vorticity	6	0.01574803
+waastoria	18	0.04724409
+waastoria orsouth	17	0.04461942
+waastoria orsouth beach	17	0.04461942
+wafriday	17	0.04461942
+wafriday harbor	17	0.04461942
+wafriday harbor waport	16	0.04199475
+wait	14	0.06060606
+wake	15	0.06323073
+wake island	14	0.06060606
+wake island washington	14	0.06060606
+waneah	18	0.04724409
+waneah bay	18	0.04724409
+waneah bay watoke	18	0.04724409
+want	7	0.02007704
+waport	18	0.04724409
+waport angeles	18	0.04724409
+waport angeles waneah	18	0.04724409
+waport townsendseattle	17	0.04461942
+waport townsendseattle waport	17	0.04461942
+warning	28	0.21095090
+warning breakpoints	7	0.01837270
+warning center	8	0.12948381
+warning javascript	14	0.06060606
+warning javascript must	14	0.06060606
+warnings	15	0.03937008
+warranted	11	0.04761905
+washington	26	0.31930100
+washington west	14	0.06060606
+washington west virginia	14	0.06060606
+watch	10	0.02965538
+watch warning	7	0.01837270
+watch warning breakpoints	7	0.01837270
+watches	13	0.03412073
+water	100	0.66121280
+water dashboard	17	0.07359307
+water dashboard interactive	14	0.06060606
+water data	19	0.08225108
+water data inquiries	9	0.03896104
+water data support	15	0.06493506
+water groundwater	14	0.06060606
+water groundwater water	14	0.06060606
+water information	14	0.06060606
+water information system	14	0.06060606
+water level	8	0.02099738
+water level guidance	8	0.02099738
+water mdxn	6	0.01574803
+water mdxn precipitable	6	0.01574803
+water quality	24	0.10219177
+water quality assessment	5	0.02164502
+water quality benchmarks	5	0.02164502
+water quality changes	5	0.02164502
+water quality field	6	0.02597403
+water quality tracking	5	0.02164502
+water quality water	15	0.06493506
+water resources	31	0.13419913
+water science	14	0.06060606
+water science center	11	0.04761905
+water supply	12	0.03149606
+water supply publication	12	0.03149606
+water use	18	0.07792208
+water use revisions	14	0.06060606
+water vapor	22	0.05774278
+water vapor global	21	0.05511811
+water year	15	0.04448308
+water year precipitation	12	0.03149606
+waterdata	18	0.07792208
+waterdata usgs	18	0.07792208
+waterdata usgs gov	18	0.07792208
+waters	14	0.04015407
+waters forecasts	7	0.01837270
+watoke	18	0.04724409
+watoke point	18	0.04724409
+watoke point waastoria	18	0.04724409
+waveland	7	0.01837270
+weather	62	0.37970254
+weather info	7	0.01837270
+weather info centre	7	0.01837270
+weather outlook	8	0.02099738
+weather outlooks	7	0.01837270
+weather prediction	10	0.13473316
+weather prediction center	10	0.13473316
+weather ready	7	0.01837270
+weather ready nation	7	0.01837270
+weather research	5	0.01312336
+weather service	44	0.11548556
+web	78	0.25244572
+web chat	13	0.05627706
+web interface	14	0.06060606
+web page	26	0.06824147
+web site	7	0.01837270
+web tools	10	0.04329004
+webcam	21	0.05511811
+webcam global	21	0.05511811
+webcam global monitoring	21	0.05511811
+webcam mauna	21	0.05511811
+webcam mauna loa	21	0.05511811
+webcams	31	0.09840815
+webcams barrow	21	0.05511811
+webcams barrow webcam	21	0.05511811
+webcams south	21	0.05511811
+webcams south pole	21	0.05511811
+webcat	12	0.03149606
+webchat	13	0.05627706
+weber	12	0.03149606
+weber six	12	0.03149606
+weber six creeks	12	0.03149606
+webinars	12	0.03149606
+webmaster	42	0.43569554
+webmaster noaa	11	0.02887139
+webmaster noaa gov	11	0.02887139
+website	36	0.12005318
+website belongs	14	0.05890173
+website owner	5	0.01312336
+website share	14	0.05890173
+website share sensitive	14	0.05890173
+websites	22	0.07989910
+websites use	14	0.05890173
+websites use gov	14	0.05890173
+websites use https	14	0.05890173
+week	23	0.08763677
+weekly	6	0.12593880
+well	30	0.31786936
+well completed	5	0.02164502
+well depth	9	0.03896104
+well site	9	0.03896104
+wesley	11	0.04761905
+wesley daniel	11	0.04761905
+west	58	0.18802195
+west coast	5	0.01312336
+west highway	20	0.05249344
+west virginia	19	0.08054675
+west virginia wisconsin	14	0.06060606
+western	23	0.28586199
+western forecast	12	0.03149606
+western forecast map	12	0.03149606
+wfs	13	0.05627706
+wfs layer	13	0.05627706
+wfs layer ogc	13	0.05627706
+whales	5	0.01312336
+while	29	0.20505391
+while highlighting	8	0.03463203
+white	63	0.34712706
+white house	41	0.17748918
+white yampa	12	0.03149606
+white yampa duchesne	12	0.03149606
+whq	5	0.02164502
+whq usgs	5	0.02164502
+whq usgs gov	5	0.02164502
+why	5	0.12672280
+wide	6	0.02086103
+wildlife	8	0.02951904
+wilmington	6	0.01574803
+wind	29	0.29649703
+wind 10m	6	0.01574803
+wind 300mb	6	0.01574803
+wind 500mb	6	0.01574803
+wind 700mb	6	0.01574803
+wind 850mb	6	0.01574803
+wind 850mb mnsd	6	0.01574803
+wind energy	5	0.01312336
+wind mnsd	6	0.01574803
+wind mnsd sea	6	0.01574803
+wind scale	7	0.01837270
+wind speed	9	0.02532638
+wind speed 10mph	6	0.01574803
+wind speed 20mph	6	0.01574803
+wind speed 30mph	6	0.01574803
+wind speed 50kts	6	0.01574803
+wind speed 70kts	6	0.01574803
+wind speed mdxn	6	0.01574803
+wind speed mnsd	6	0.01574803
+wind temp	6	0.01574803
+wind temp isotach	6	0.01574803
+winds	8	0.23797025
+winter	8	0.02099738
+wisconsin	18	0.07451341
+wisconsin wyoming	14	0.06060606
+wish	6	0.01574803
+within	28	0.10246446
+within stated	11	0.04761905
+within stated limitations	11	0.04761905
+without	8	0.02270171
+wmo	30	0.07874016
+wmo central	21	0.05511811
+wmo central calibration	21	0.05511811
+wmo severe	7	0.01837270
+wmo severe weather	7	0.01837270
+wms	14	0.05890173
+wms layer	13	0.05627706
+wms layer ogc	9	0.03896104
+wms layer shapefile	5	0.02164502
+wms service	9	0.03896104
+wms service tags	9	0.03896104
+wolff	8	0.03463203
+wolff christopher	8	0.03463203
+woods	5	0.01823636
+words	5	0.01312336
+work	27	0.09983979
+working	9	0.02703071
+works	14	0.05719740
+world	33	0.41377782
+world dobson	21	0.05511811
+world dobson ozone	21	0.05511811
+worldwide	7	0.01837270
+worldwide tropical	7	0.01837270
+worldwide tropical cyclone	7	0.01837270
+wrightsville	5	0.01312336
+wspd	7	0.02007704
+www	31	0.08477349
+www ncei	11	0.02887139
+www ncei noaa	11	0.02887139
+wx4nhc	7	0.01837270
+wx4nhc amateur	7	0.01837270
+wx4nhc amateur radio	7	0.01837270
+wyoming	21	0.08920476
+xml	18	0.05065276
+yampa	13	0.03582507
+yampa duchesne	12	0.03149606
+yampa duchesne lower	12	0.03149606
+year	100	0.44594426
+year accuracy	7	0.03030303
+year accuracy actual	6	0.02597403
+year end	8	0.02099738
+year end year	8	0.02099738
+year precipitation	12	0.03149606
+year precipitation interactive	12	0.03149606
+year precipitation static	12	0.03149606
+years	8	0.02781470
+yellow	5	0.01482769
+yes	6	0.01745236
+york	25	0.10140778
+york north	14	0.06060606
+york north carolina	14	0.06060606
+yorknorth	7	0.01837270
+yorknorth carolinanorth	7	0.01837270
+yorknorth carolinanorth dakotaohiooklahomaoregonpennsylvaniarhode	6	0.01574803
+youtube	44	0.16661554
+youtube mail	5	0.01312336
+yukon	21	0.06023111
+yukon akst	18	0.04724409
+yukon akst michaels	18	0.04724409
+zczc	6	0.01574803
+zone	12	0.03660906
+zone depth	6	0.01574803
+zone depth 100mb	6	0.01574803
+zone depth 50mb	6	0.01574803

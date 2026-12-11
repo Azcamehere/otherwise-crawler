@@ -1,0 +1,1136 @@
+{"term": "5x10", "context": {}}
+{"term": "a10", "context": {"exercise": 0.7519624, "same": 0.659206}}
+{"term": "a11", "context": {}}
+{"term": "a12", "context": {}}
+{"term": "a13", "context": {"air": 1.0}}
+{"term": "a14", "context": {}}
+{"term": "a15", "context": {}}
+{"term": "a16", "context": {}}
+{"term": "a17", "context": {"given": 1.0}}
+{"term": "a17 given", "context": {}}
+{"term": "a18", "context": {}}
+{"term": "a19", "context": {}}
+{"term": "a20", "context": {}}
+{"term": "a21", "context": {}}
+{"term": "a22", "context": {}}
+{"term": "a23", "context": {}}
+{"term": "a24", "context": {}}
+{"term": "abbreviated", "context": {}}
+{"term": "able", "context": {}}
+{"term": "about", "context": {"air": 0.06552907, "info": 0.49230947, "information": 0.38625308, "internet": 0.3085436, "learn": 0.36093611, "more": 0.28506101, "more information": 0.49230947, "other": 0.23461345}}
+{"term": "above", "context": {"altitude": 0.40526673, "below": 0.29187845, "given": 0.29766267, "ground": 0.27428236, "height": 0.29937953, "lcl": 0.3295258, "rain": 0.22839009, "snow": 0.34474306, "two": 0.46637625}}
+{"term": "absolute", "context": {"humidity": 0.82201895, "temperature": 0.56946014}}
+{"term": "absolute humidity", "context": {}}
+{"term": "absorbing", "context": {}}
+{"term": "absorption", "context": {"due": 1.0}}
+{"term": "access", "context": {}}
+{"term": "accumulation", "context": {}}
+{"term": "acquire", "context": {"internet": 0.4759551, "map": 0.57432101, "near": 0.41667418, "other": 0.37295959, "use": 0.27120635, "weather": 0.23948486}}
+{"term": "across", "context": {"change": 0.61511745, "horizontally": 0.78843549}}
+{"term": "acts", "context": {}}
+{"term": "actual", "context": {}}
+{"term": "added", "context": {}}
+{"term": "adding", "context": {"water": 1.0}}
+{"term": "additional", "context": {"information": 0.85845391, "use": 0.51289072}}
+{"term": "adiabat", "context": {"dry": 0.58750305, "isohume": 0.80922195}}
+{"term": "adiabatic", "context": {"lapse": 0.6169623, "lapse rate": 0.64786469, "rate": 0.44679846}}
+{"term": "adiabatic lapse", "context": {"rate": 1.0}}
+{"term": "adiabatic lapse rate", "context": {}}
+{"term": "adiabats", "context": {"all": 0.2414454, "diagram": 0.20109464, "dry": 0.26302126, "figure": 0.23239999, "lines": 0.30288284, "moist": 0.41442892, "other": 0.23771212, "plot": 0.27071464, "saturated": 0.35492083, "slope": 0.50874702}}
+{"term": "advanced", "context": {"satellites": 1.0}}
+{"term": "advection", "context": {"eulerian": 0.35981428, "gradient": 0.37442243, "horizontal": 0.36678589, "moisture": 0.41535131, "term": 0.41535131, "terms": 0.39230136, "vertical": 0.31124887}}
+{"term": "advection terms", "context": {}}
+{"term": "after", "context": {"air": 0.12570466, "air parcel": 0.26719181, "all": 0.38955877, "dry": 0.37032713, "equation": 0.41739786, "find": 0.27524355, "parcel": 0.25111879, "rising": 0.47603489, "use": 0.2219162, "weather": 0.18711497}}
+{"term": "after all", "context": {}}
+{"term": "again", "context": {}}
+{"term": "agrees", "context": {"check": 0.59296222, "physics": 0.60337963, "units": 0.53322493}}
+{"term": "air", "context": {"a13": 0.15467781, "about": 0.04139099, "after": 0.05195, "all": 0.01505331, "allow": 0.07169671, "altitude": 0.07907486, "ambient": 0.15467781, "amount": 0.08320178, "another": 0.15467781, "any associated": 0.15467781, "any one": 0.11893979, "associated": 0.05434852, "assume": 0.07169671, "because": 0.06229639, "become": 0.15467781, "below": 0.01985296, "between": 0.0310446, "bottom": 0.03344313, "buoyant": 0.15467781, "called": 0.04746377, "cause": 0.07169671, "change": 0.04139099, "changes": 0.02048559, "clouds": 0.04139099, "colder": 0.15467781, "consider": 0.11893979, "constant": 0.06229639, "containing": 0.15467781, "cooling": 0.0359587, "day": 0.07169671, "density": 0.07169671, "describe": 0.01680124, "different": 0.01172576, "down": 0.11893979, "drops": 0.077129, "dry": 0.02801084, "due": 0.02875271, "during": 0.08768801, "e23": 0.15467781, "each": 0.02655838, "each one": 0.08320178, "earth": 0.04587722, "effect": 0.15467781, "equation": 0.02655838, "evaporation": 0.11893979, "evolution": 0.11893979, "exercise": 0.02243145, "exist": 0.15467781, "falling": 0.06229639, "falls": 0.06678261, "fig": 0.00022069, "figure": 0.00962102, "final": 0.0359587, "fixed": 0.0980344, "force": 0.01172576, "form": 0.0980344, "give": 0.05434852, "given below": 0.08320178, "global": 0.11893979, "height": 0.02377072, "hold": 0.11893979, "humidity": 0.02655838, "indicated": 0.0980344, "initial": 0.04746377, "initial state": 0.07907486, "internet": 0.03860334, "into": 0.02243145, "large": 0.08320178, "layer": 0.01172576, "layers": 0.0980344, "level": 0.0980344, "lifted": 0.06229639, "light": 0.07169671, "line": 0.0310446, "liquid water": 0.02655838, "make": 0.15467781, "mass": 0.0980344, "mixing": 0.01861051, "mixing ratio": 0.04746377, "molecules": 0.0980344, "more": 0.00286533, "move": 0.0980344, "moves": 0.0980344, "near": 0.01172576, "near surface": 0.15467781, "object": 0.07169671, "observed": 0.0980344, "one": 0.02144934, "only": 0.04965811, "opposite": 0.11099193, "out": 0.05434852, "over": 0.01505331, "parcel rising": 0.15467781, "parcel starting": 0.11893979, "parcel temperature": 0.15467781, "parcels": 0.07169671, "path": 0.11893979, "plot": 0.01172576, "portion": 0.11893979, "precipitation": 0.01066265, "ratio": 0.0359587, "regions": 0.07169671, "relative": 0.07169671, "remotely": 0.15467781, "rising": 0.07169671, "satellite": 0.01680124, "saturated": 0.06229639, "small": 0.04139099, "sounding": 0.02243145, "soundings": 0.04746377, "specified": 0.06229639, "speed": 0.04746377, "starting": 0.07169671, "starts": 0.0980344, "station": 0.04139099, "suppose": 0.0980344, "system": 0.15467781, "table": 0.05434852, "through": 0.09008654, "times": 0.06229639, "top": 0.00022069, "totally": 0.15467781, "turbulence": 0.11893979, "typical": 0.11893979, "unsaturated": 0.07169671, "upper": 0.04139099, "value": 0.04139099, "values": 0.04746377, "vapor": 0.00860001, "very": 0.06229639, "warm": 0.08320178, "warmer": 0.11099193, "water vapor": 0.0310446, "wind": 0.02144934, "wind speed": 0.11893979, "winds": 0.0101392, "zero": 0.0980344}}
+{"term": "air parcel", "context": {"after": 0.15212727, "altitude": 0.18949677, "any": 0.10619598, "assume": 0.20813306, "cooling": 0.15889735, "describe": 0.13250441, "diagram": 0.06790992, "different": 0.06042594, "each": 0.11714563, "each one": 0.22398341, "exercise": 0.14026107, "falls": 0.20136297, "figure": 0.09381129, "final": 0.15889735, "find": 0.06501025, "given": 0.08326871, "height": 0.11330512, "initial": 0.14594667, "initial state": 0.18949677, "into": 0.14026107, "kpa": 0.09524633, "lifted": 0.19518237, "line": 0.15212727, "mixing": 0.13499702, "move": 0.24441808, "moves": 0.24441808, "object": 0.20813306, "one": 0.08967233, "out": 0.18423272, "rain": 0.06222432, "relative": 0.17933202, "rising": 0.17933202, "saturated": 0.19518237, "starting": 0.20813306, "starts": 0.24441808, "state": 0.10452456, "temperature": 0.01577455, "thermo": 0.08834459, "thermo diagram": 0.10619598, "unsaturated": 0.20813306}}
+{"term": "air parcel rising", "context": {}}
+{"term": "air parcel starting", "context": {"given": 1.0}}
+{"term": "air parcel temperature", "context": {}}
+{"term": "air parcels", "context": {"below": 0.45454756, "given": 0.41329149, "given below": 0.64890747, "state": 0.44888279}}
+{"term": "air sounding", "context": {"upper": 1.0}}
+{"term": "air soundings", "context": {"surface": 0.58075976, "upper": 0.814075}}
+{"term": "air temperature", "context": {"temperature": 1.0}}
+{"term": "aircraft", "context": {}}
+{"term": "align", "context": {"begin": 0.31961248, "cdot": 0.24591363, "end": 0.29208502, "frac": 0.26352505, "lambda": 0.2795261, "lambda cdot": 0.31082888, "left": 0.25650028, "left frac": 0.27524414, "right": 0.2659974, "right tag": 0.35994232, "tag": 0.27664837, "text": 0.29910979}}
+{"term": "align frac", "context": {"begin": 0.75106583, "frac": 0.66022732}}
+{"term": "all", "context": {"adiabats": 0.21546703, "after": 0.23922948, "air": 0.02236863, "dry": 0.1725922, "dry adiabats": 0.39187904, "gauges": 0.23750772, "into": 0.19536605, "liquid water": 0.20149851, "other": 0.1500062, "part": 0.32167764, "plotted": 0.25460381, "precipitation": 0.14681346, "rain": 0.14226075, "rain gauges": 0.25460381, "same": 0.1483932, "surface": 0.08416481, "terms": 0.28566843, "use": 0.0814525, "water": 0.0732472, "way": 0.39187904, "weather": 0.06008093}}
+{"term": "all terms", "context": {}}
+{"term": "allow", "context": {"air": 0.16159489, "liquid": 0.4073635, "specified": 0.56096114, "water": 0.28588416, "web": 0.64150988}}
+{"term": "allowing", "context": {}}
+{"term": "allows", "context": {}}
+{"term": "along", "context": {"axis": 0.46098854, "horizontal": 0.33318418, "ordinate": 0.46098854, "path": 0.40902354, "surface": 0.15988172, "use": 0.15722765, "variable": 0.40902354, "vertical": 0.28121918}}
+{"term": "already", "context": {"wind": 1.0}}
+{"term": "although", "context": {}}
+{"term": "altitude", "context": {"above": 0.59946433, "air": 0.22394773, "air parcel": 0.38954738, "kpa": 0.46112744, "parcel": 0.37073517, "temperature": 0.29775777}}
+{"term": "altitudes", "context": {"different": 1.0}}
+{"term": "always", "context": {}}
+{"term": "ambient", "context": {"air": 1.0}}
+{"term": "amount", "context": {"air": 0.18076677, "ground": 0.3627181, "precipitable water": 0.72102959, "small": 0.47489915, "water": 0.30057625}}
+{"term": "amounts", "context": {"surface": 1.0}}
+{"term": "analogy", "context": {}}
+{"term": "analyze", "context": {"evaluate": 1.0}}
+{"term": "angle", "context": {}}
+{"term": "another", "context": {"air": 1.0}}
+{"term": "answer", "context": {"find": 1.0}}
+{"term": "any", "context": {"air parcel": 0.1021781, "associated": 0.22130071, "assume": 0.24429678, "changes": 0.17641335, "climate": 0.22636559, "cloud": 0.18446319, "clouds": 0.20412472, "describe": 0.17152951, "height": 0.15305662, "including": 0.35429323, "layer": 0.1370903, "one": 0.13031796, "one layer": 0.30692034, "parcel": 0.09337307, "period": 0.35429323, "reported": 0.24429678, "speed": 0.21217455, "under": 0.27920897, "weather": 0.05831083, "wind speed": 0.30692034}}
+{"term": "any associated", "context": {"air": 1.0}}
+{"term": "any one", "context": {"air": 0.46790195, "layer": 0.88378038}}
+{"term": "any one layer", "context": {}}
+{"term": "apparent", "context": {}}
+{"term": "application", "context": {"sample": 1.0}}
+{"term": "apply", "context": {}}
+{"term": "approach", "context": {}}
+{"term": "approx", "context": {}}
+{"term": "approximation", "context": {}}
+{"term": "area", "context": {}}
+{"term": "areas", "context": {}}
+{"term": "around", "context": {}}
+{"term": "associated", "context": {"air": 0.11406888, "any": 0.35039887, "changes": 0.39821145, "climate": 0.47730387, "describe": 0.39047858, "describe any": 0.52984272, "weather": 0.21121256}}
+{"term": "assume", "context": {"air": 0.1884569, "air parcel": 0.39710383, "any": 0.48442997, "lifted": 0.65421, "parcel": 0.37964382}}
+{"term": "assuming", "context": {}}
+{"term": "atmosphere", "context": {"atmospheric": 0.19301079, "bottom": 0.17437752, "chapter": 0.09090773, "earth": 0.14340689, "emitted": 0.20216054, "fig": 0.08272993, "humidity": 0.13744475, "infer": 0.33549693, "one": 0.11094255, "other": 0.119175, "out": 0.20216054, "portion": 0.28800155, "profile": 0.24050617, "satellites": 0.11493521, "see": 0.15715712, "standard": 0.26021853, "surface": 0.06028894, "temperature": 0.03965682, "temperature profile": 0.33549693, "through": 0.24965592, "top": 0.13022531, "total": 0.21868529, "troposphere": 0.17772069, "use": 0.05786316, "very": 0.21272315, "water": 0.05052465, "wave": 0.28800155}}
+{"term": "atmospheric", "context": {"atmosphere": 0.23831303, "because": 0.36864121, "boundary": 0.40294528, "boundary layer": 0.46158847, "column": 0.52023165, "figure": 0.28220519, "layer": 0.2856589}}
+{"term": "atmospheric boundary", "context": {"layer": 1.0}}
+{"term": "atmospheric boundary layer", "context": {}}
+{"term": "automated", "context": {}}
+{"term": "available", "context": {"energy": 0.79528031, "other": 0.60624188}}
+{"term": "average", "context": {}}
+{"term": "aviation", "context": {"civil": 0.50330993, "codes": 0.41083064, "meteorological": 0.38979114, "organization": 0.39972525, "report": 0.4761853, "weather": 0.19856346}}
+{"term": "aviation organization", "context": {"civil": 1.0}}
+{"term": "axes", "context": {"linear": 0.86360946, "pressure": 0.50416138}}
+{"term": "axis", "context": {"along": 1.0}}
+{"term": "back", "context": {}}
+{"term": "balance", "context": {}}
+{"term": "base", "context": {"cloud": 1.0}}
+{"term": "based", "context": {"force": 0.48619825, "ground": 0.43233996, "measure": 0.49435611, "radar": 0.49864136, "weather": 0.28924427}}
+{"term": "because", "context": {"air": 0.10959447, "atmospheric": 0.39522323, "molecules": 0.48418924, "small": 0.38453973, "white": 0.58383874, "winds": 0.32956025}}
+{"term": "become", "context": {"air": 1.0}}
+{"term": "becomes", "context": {}}
+{"term": "before", "context": {"relative": 1.0}}
+{"term": "begin", "context": {"align": 0.33931341, "align frac": 0.49232384, "cdot": 0.26890599, "frac": 0.32538116, "lambda": 0.34236852, "left": 0.31792339, "left frac": 0.33782262, "text": 0.36315935}}
+{"term": "begin align", "context": {"cdot": 0.37831538, "frac": 0.39983397, "lambda": 0.41938492, "left": 0.39125072, "left frac": 0.41415299, "text": 0.44331336}}
+{"term": "begin align frac", "context": {"frac": 1.0}}
+{"term": "below", "context": {"above": 0.24501713, "air": 0.03190844, "air parcels": 0.31669747, "chapter": 0.13577756, "diagram": 0.13461856, "given": 0.18613642, "initial": 0.22565801, "initial state": 0.27646456, "kpa": 0.16650984, "layer": 0.20181846, "lcl": 0.2128839, "listed": 0.37413697, "note": 0.43157647, "parcel": 0.11521149, "parcels": 0.29820608, "state": 0.17733403, "thermo": 0.1584581, "thermo diagram": 0.17928395, "use": 0.09581444}}
+{"term": "between", "context": {"air": 0.05482114, "different": 0.19499313, "distance": 0.53085554, "force": 0.27841891, "height": 0.26277241, "pressure": 0.20846086, "significant": 0.53085554, "snow": 0.30461157, "surface": 0.16517483, "top": 0.25810229, "weather": 0.13655409}}
+{"term": "bit", "context": {}}
+{"term": "black", "context": {"grey": 0.78298151, "line": 0.51965023, "surface": 0.34191167}}
+{"term": "black line", "context": {}}
+{"term": "blank", "context": {}}
+{"term": "block", "context": {}}
+{"term": "blowing", "context": {"due": 0.44219724, "east": 0.69441448, "wind": 0.39786076, "winds": 0.40491598}}
+{"term": "blown", "context": {}}
+{"term": "both", "context": {"environment": 0.6748518, "fig": 0.33369023, "plot": 0.43803973, "sounding": 0.41551084, "temperature": 0.26210268}}
+{"term": "bottom", "context": {"air": 0.08417169, "atmosphere": 0.33023922, "diagram": 0.29762691, "layer": 0.40285884, "plot": 0.40285884, "pressure": 0.30314974, "same": 0.35024288, "temperature": 0.20238198, "top": 0.46384977}}
+{"term": "boundary", "context": {"atmospheric": 0.56858695, "layer": 0.52018126, "turbulent": 0.63727572}}
+{"term": "boundary layer", "context": {"atmospheric": 0.67084826, "turbulent": 0.74159464}}
+{"term": "break", "context": {}}
+{"term": "brief", "context": {"summary": 1.0}}
+{"term": "brief summary", "context": {}}
+{"term": "brightness", "context": {"emitted": 0.62914148, "measure": 0.53121042, "satellites": 0.46557197, "temperature": 0.32440596}}
+{"term": "brightness temperature", "context": {"emitted": 0.65984625, "measure": 0.56283567, "satellites": 0.49781416}}
+{"term": "broaden", "context": {"comprehension": 0.53175967, "knowledge": 0.56750866, "knowledge comprehension": 0.62862196}}
+{"term": "broaden knowledge", "context": {"comprehension": 1.0}}
+{"term": "broaden knowledge comprehension", "context": {}}
+{"term": "budget", "context": {"chapter": 0.43388208, "eulerian": 0.65053354, "heat": 0.62333976}}
+{"term": "bulb", "context": {"temperature": 0.44715427, "wet": 0.89445685}}
+{"term": "bulb temperature", "context": {"wet": 1.0}}
+{"term": "buoyancy", "context": {}}
+{"term": "buoyant", "context": {"air": 1.0}}
+{"term": "calculate", "context": {"corresponding": 0.41591304, "moisture": 0.4820762, "plot": 0.32228969, "potential": 0.40119886, "potential temperature": 0.43331623, "temperature": 0.17482401, "use": 0.20018624, "using": 0.26718306}}
+{"term": "called", "context": {"air": 0.11522836, "fig": 0.30793486, "out": 0.52610324, "satellites": 0.36676546, "temperature": 0.22925159, "top": 0.39469645, "vertical": 0.46952802, "weather": 0.22759368}}
+{"term": "calm", "context": {"conditions": 0.63872084, "speed": 0.58434046, "winds": 0.50058157}}
+{"term": "calm conditions", "context": {}}
+{"term": "cannot", "context": {"zero": 1.0}}
+{"term": "carry", "context": {}}
+{"term": "cause", "context": {"air": 0.13460201, "greater": 0.5065053, "humid": 0.5194306, "more": 0.35568321, "more humid": 0.57359915}}
+{"term": "cause greater", "context": {}}
+{"term": "caused", "context": {"condensation": 0.77180068, "earth": 0.63586454}}
+{"term": "causes", "context": {"fig": 0.48648438, "surface": 0.44018168, "warm": 0.75470062}}
+{"term": "causing", "context": {"decrease": 0.8224698, "earth": 0.56880878}}
+{"term": "cdot", "context": {"align": 0.20536079, "begin": 0.21152325, "begin align": 0.25856478, "cdot mathrm": 0.25856478, "delta": 0.24520241, "end": 0.21825183, "end align": 0.24123982, "exp": 0.27491899, "frac": 0.19440159, "lambda": 0.20776396, "left": 0.15881868, "left frac": 0.20418812, "mathrm": 0.21548584, "right": 0.16674966, "right cdot": 0.29600323, "right tag": 0.27491899, "tag": 0.20536079, "text": 0.22411817, "times": 0.24520241}}
+{"term": "cdot mathrm", "context": {"cdot": 0.38788322, "left": 0.40114571, "mathrm": 0.48615435, "right": 0.41304329, "times": 0.53073336}}
+{"term": "cell", "context": {}}
+{"term": "center", "context": {}}
+{"term": "centers", "context": {}}
+{"term": "change", "context": {"across": 0.44862524, "air": 0.06746836, "due": 0.30161801, "layer": 0.23978733, "namely": 0.41454892, "pressure": 0.20928782, "radiative": 0.5068791, "temperature": 0.14402635, "terms": 0.39037138}}
+{"term": "changes", "context": {"air": 0.0323237, "any": 0.20999279, "associated": 0.29936898, "climate": 0.30539794, "describe": 0.24012408, "describe any": 0.34489581, "direction": 0.31190971, "precipitation": 0.19745206, "regions": 0.32674225, "there": 0.36829981, "weather": 0.13834085, "wind": 0.1910681, "wind direction": 0.4012859}}
+{"term": "channels", "context": {}}
+{"term": "chapter", "context": {"atmosphere": 0.09075593, "below": 0.11208381, "budget": 0.24354911, "describe": 0.13577151, "diagram": 0.07356428, "diagrams": 0.18558806, "different": 0.06635689, "dry": 0.12290743, "earlier": 0.3187018, "equation": 0.14871697, "given": 0.08835544, "greater": 0.22386966, "heat": 0.20860509, "heat budget": 0.27128573, "law": 0.22386966, "most": 0.24354911, "near": 0.12903752, "radar": 0.13577151, "radiation": 0.16839642, "rain": 0.0680888, "rate": 0.11550487, "satellites": 0.09850839, "satellites radar": 0.24354911, "section": 0.24354911, "see": 0.21581248, "solar": 0.22386966, "thermo": 0.09324373, "thermo diagrams": 0.27128573, "time": 0.20860509, "water": 0.03420539, "weather": 0.02244964}}
+{"term": "chapter describe", "context": {"radiation": 1.0}}
+{"term": "chapters", "context": {"thunderstorm": 1.0}}
+{"term": "characteristic", "context": {}}
+{"term": "characteristics", "context": {}}
+{"term": "check", "context": {"agrees": 0.50287691, "physics": 0.49311054, "reasonable": 0.5404614, "units": 0.46028066}}
+{"term": "check units", "context": {"physics": 1.0}}
+{"term": "civil", "context": {"aviation": 0.52429845, "aviation organization": 0.70028272, "organization": 0.4844742}}
+{"term": "civil aviation", "context": {"organization": 1.0}}
+{"term": "civil aviation organization", "context": {}}
+{"term": "clear", "context": {}}
+{"term": "climate", "context": {"any": 0.35168999, "associated": 0.46834368, "changes": 0.39860501, "describe": 0.3910173, "describe any": 0.52776523, "weather": 0.25816996}}
+{"term": "cloud", "context": {"any": 0.23462458, "base": 0.49928404, "height": 0.24332481, "layers": 0.40378199, "radiation": 0.27303297, "reported": 0.35937606, "satellite": 0.26682107, "surface": 0.15014102, "temperature": 0.12396604, "top": 0.23886589, "water": 0.13775353, "water vapor": 0.29083569}}
+{"term": "cloud base", "context": {}}
+{"term": "cloud top", "context": {"top": 1.0}}
+{"term": "clouds", "context": {"air": 0.08552949, "any": 0.31820435, "describe": 0.35766418, "fig": 0.24955419, "good": 0.5255227, "layer": 0.30397784, "more": 0.32886729, "precipitation": 0.30178105, "see": 0.36527745}}
+{"term": "code", "context": {"metar": 1.0}}
+{"term": "codes", "context": {"aviation": 0.36935524, "international": 0.35628818, "metar": 0.38481029, "meteorological": 0.32605352, "meteorological organization": 0.40372575, "organization": 0.33498473, "weather": 0.15413123, "world meteorological organization": 0.42811202}}
+{"term": "coefficient", "context": {}}
+{"term": "cold", "context": {}}
+{"term": "colder", "context": {"air": 1.0}}
+{"term": "colder air", "context": {}}
+{"term": "collect", "context": {}}
+{"term": "column", "context": {"atmospheric": 1.0}}
+{"term": "combination", "context": {}}
+{"term": "comes", "context": {}}
+{"term": "compare", "context": {"equation": 1.0}}
+{"term": "components", "context": {}}
+{"term": "comprehension", "context": {"broaden": 0.53175967, "broaden knowledge": 0.62862196, "knowledge": 0.56750866}}
+{"term": "computer", "context": {"use": 1.0}}
+{"term": "condensation", "context": {"caused": 0.59652472, "cooling": 0.42936823, "diagram": 0.29633023, "vapor": 0.3742571, "water": 0.23657282, "water vapor": 0.4194693}}
+{"term": "condensation caused", "context": {}}
+{"term": "conditions", "context": {"calm": 0.48920937, "data": 0.31468036, "estimate": 0.42778366, "good": 0.48920937, "under": 0.48920937}}
+{"term": "confirm", "context": {}}
+{"term": "conserved", "context": {}}
+{"term": "consider", "context": {"air": 0.51433428, "fig": 0.85758979}}
+{"term": "consisted", "context": {}}
+{"term": "consists", "context": {}}
+{"term": "constant", "context": {"air": 0.15444051, "humidity": 0.45329436, "rate": 0.4430632, "surface": 0.30936612, "vapor": 0.46060043, "water vapor": 0.51624336}}
+{"term": "consult", "context": {}}
+{"term": "contained", "context": {}}
+{"term": "containing", "context": {"air": 1.0}}
+{"term": "contains", "context": {}}
+{"term": "content", "context": {"main": 0.7338497, "skip": 0.67931188}}
+{"term": "continuous", "context": {}}
+{"term": "contours", "context": {}}
+{"term": "convection", "context": {}}
+{"term": "convective", "context": {"information": 1.0}}
+{"term": "cooling", "context": {"air": 0.06288254, "air parcel": 0.201694, "condensation": 0.37274507, "more": 0.26881539, "parcel": 0.19007797, "temperature": 0.14501641, "vapor": 0.27884389, "vapor condensation": 0.47179985, "water vapor": 0.31809371, "water vapor condensation": 0.53429646}}
+{"term": "coordinate", "context": {}}
+{"term": "corresponding", "context": {"calculate": 0.45724536, "fig": 0.28835231, "potential": 0.47125803, "potential temperature": 0.50656714, "temperature": 0.22238666, "vertical": 0.42382709}}
+{"term": "countries", "context": {}}
+{"term": "cover", "context": {"surface": 1.0}}
+{"term": "create", "context": {"data": 0.2663158, "e21": 0.53151683, "near": 0.29185559, "new": 0.47160152, "pressure": 0.225438, "spreadsheet": 0.41168621, "used": 0.30654158, "weather": 0.15717031}}
+{"term": "criteria", "context": {}}
+{"term": "cross", "context": {"section": 1.0}}
+{"term": "cross section", "context": {}}
+{"term": "cubic", "context": {}}
+{"term": "cumulus", "context": {"height": 1.0}}
+{"term": "current", "context": {"station": 0.82311613, "weather": 0.56787307}}
+{"term": "current weather", "context": {}}
+{"term": "currently", "context": {}}
+{"term": "curvature", "context": {"diagram": 1.0}}
+{"term": "curve", "context": {}}
+{"term": "curved", "context": {"lines": 1.0}}
+{"term": "curves", "context": {}}
+{"term": "dark", "context": {}}
+{"term": "dashed", "context": {"line": 1.0}}
+{"term": "data", "context": {"conditions": 0.24772654, "create": 0.21493749, "different": 0.13094426, "figure": 0.13544668, "form": 0.25507684, "frequency": 0.36000639, "given": 0.1250924, "gives": 0.36000639, "global": 0.31165009, "humidity": 0.15836424, "large": 0.26329379, "methods": 0.28336347, "observations": 0.19272107, "over": 0.17108361, "satellite": 0.1734487, "specified": 0.23500717, "surface": 0.07980988, "surface weather": 0.28336347, "temperature": 0.05880376, "weather": 0.05787973}}
+{"term": "data over", "context": {}}
+{"term": "day", "context": {"air": 0.1366357, "during": 0.48286729, "every": 0.65037317, "fig": 0.28790964, "time": 0.49223232}}
+{"term": "days", "context": {}}
+{"term": "decrease", "context": {"causing": 0.7283586, "increases": 0.68519614}}
+{"term": "decreases", "context": {}}
+{"term": "deep", "context": {}}
+{"term": "deeper", "context": {}}
+{"term": "defined", "context": {}}
+{"term": "definitions", "context": {}}
+{"term": "delta", "context": {"cdot": 0.36912152, "end": 0.42716487, "end align": 0.46177041, "left": 0.38243029, "right": 0.39436939, "tag": 0.40775902}}
+{"term": "denominator", "context": {"energy": 0.37965159, "equation": 0.32299741, "interpreted": 0.41279216, "kinetic": 0.43630577, "kinetic energy": 0.46944635, "numerator": 0.41279216}}
+{"term": "dense", "context": {}}
+{"term": "density", "context": {"air": 0.20060318, "liquid": 0.50569924, "liquid water": 0.59638182, "using": 0.47159799, "water": 0.35489534}}
+{"term": "depend", "context": {}}
+{"term": "depends", "context": {}}
+{"term": "depth", "context": {"ground": 0.26407179, "height": 0.25072822, "measuring": 0.44936663, "oceans": 0.42967798, "over": 0.30736096, "rain": 0.22305325, "rainfall": 0.32704961, "snow": 0.29127417, "times": 0.35243268, "water": 0.14357408}}
+{"term": "descends", "context": {"pressure": 1.0}}
+{"term": "describe", "context": {"air": 0.02972245, "air parcel": 0.17014681, "any": 0.22891939, "associated": 0.32912514, "changes": 0.26921949, "chapter": 0.18103258, "climate": 0.33588462, "clouds": 0.30620245, "evolution": 0.44339116, "parcel": 0.15839581, "radiation": 0.26921949, "radiation chapter": 0.4064082, "water": 0.12727722, "weather": 0.14858551}}
+{"term": "describe any", "context": {"associated": 0.5732274, "changes": 0.49633492, "climate": 0.5819036, "weather": 0.29402414}}
+{"term": "described", "context": {}}
+{"term": "designing", "context": {}}
+{"term": "detected", "context": {}}
+{"term": "determine", "context": {"rainfall": 0.86134843, "temperature": 0.50801465}}
+{"term": "determined", "context": {}}
+{"term": "determines", "context": {}}
+{"term": "devise", "context": {}}
+{"term": "dew", "context": {"find": 0.28355645, "kpa": 0.32896356, "point": 0.49160699, "point temperature": 0.67017448, "temperature": 0.25286864, "use": 0.23795987}}
+{"term": "dew point", "context": {"find": 0.50900424, "kpa": 0.57889616, "temperature": 0.4617687, "use": 0.43882069}}
+{"term": "dew point temperature", "context": {}}
+{"term": "dewpoint", "context": {"pressure": 0.65237505, "temperature": 0.51121984, "use": 0.55951861}}
+{"term": "diagram", "context": {"adiabats": 0.1609588, "air parcel": 0.06569667, "below": 0.11163093, "bottom": 0.15760608, "chapter": 0.07389784, "condensation": 0.19606126, "curvature": 0.31918577, "different": 0.06569667, "each": 0.12056781, "each one": 0.22392364, "emagram": 0.24369232, "equations": 0.15440936, "except": 0.2715547, "exercise": 0.14292989, "final": 0.1609588, "find": 0.07013157, "lcl": 0.1378374, "lifting": 0.31918577, "mixing": 0.1378374, "mixing ratio": 0.17629258, "one": 0.09398989, "parcel": 0.05684365, "plot": 0.12866151, "plotting": 0.31918577, "pressure": 0.07586132, "previous": 0.19606126, "ratio": 0.1609588, "same": 0.10079913, "similar": 0.22392364, "state": 0.10835807, "thermo": 0.09270542, "types": 0.21582993, "use": 0.04075886, "using": 0.08899008, "water": 0.03339939}}
+{"term": "diagrams", "context": {"chapter": 0.27007573, "emagram": 0.51605265, "learn": 0.46520062, "mixing": 0.36270335, "mixing ratio": 0.41841237, "thermo": 0.2973218, "use": 0.22206815}}
+{"term": "diameter", "context": {"small": 1.0}}
+{"term": "difference", "context": {"force": 1.0}}
+{"term": "different", "context": {"air": 0.01576422, "air parcel": 0.05896647, "altitudes": 0.31466652, "between": 0.14845292, "chapter": 0.06723916, "data": 0.13010537, "diagram": 0.06626969, "each": 0.11431619, "earth": 0.12034751, "equation": 0.1424216, "figure": 0.09154545, "form": 0.2104092, "indicates": 0.31466652, "layer": 0.09437509, "locations": 0.21857351, "many": 0.31466652, "methods": 0.23851461, "next": 0.23851461, "numbers": 0.26662001, "observations": 0.14845292, "other": 0.09583444, "parcel": 0.05003623, "plot": 0.12248049, "precipitation": 0.09294583, "pressure": 0.06921977, "rate": 0.10876791, "rising": 0.17500058, "some": 0.15505948, "soundings": 0.170527, "station": 0.11431619, "table": 0.17978292, "temperature": 0.01539354, "thermo": 0.08621079, "thermo diagram": 0.10363101, "types": 0.23851461, "values": 0.170527, "weather": 0.04258084}}
+{"term": "different altitudes", "context": {}}
+{"term": "different form", "context": {}}
+{"term": "different methods", "context": {}}
+{"term": "different types", "context": {}}
+{"term": "different values", "context": {}}
+{"term": "different weather", "context": {}}
+{"term": "dimensionless", "context": {}}
+{"term": "dimensions", "context": {}}
+{"term": "direction", "context": {"changes": 0.3751805, "north": 0.52236393, "only": 0.39087103, "speed": 0.42638362, "vertical": 0.39522092, "wind": 0.30918083}}
+{"term": "directions", "context": {}}
+{"term": "discuss", "context": {}}
+{"term": "discussed", "context": {}}
+{"term": "displaced", "context": {}}
+{"term": "distance", "context": {"between": 1.0}}
+{"term": "distance between", "context": {}}
+{"term": "distribution", "context": {"drops": 0.64256637, "rain": 0.39591287, "size": 0.6560194}}
+{"term": "divided", "context": {}}
+{"term": "doesn", "context": {}}
+{"term": "dominant", "context": {}}
+{"term": "don", "context": {"forget": 1.0}}
+{"term": "dotted", "context": {}}
+{"term": "down", "context": {"air": 0.4510298, "left": 0.89250889}}
+{"term": "downhill", "context": {}}
+{"term": "drop", "context": {"each": 1.0}}
+{"term": "drops", "context": {"air": 0.17343437, "distribution": 0.65223352, "rain": 0.40186922, "size": 0.6188805}}
+{"term": "dry", "context": {"adiabat": 0.33904664, "adiabats": 0.22227725, "after": 0.21536222, "air": 0.03941631, "all": 0.16344192, "chapter": 0.13035654, "isohume": 0.30962897, "lcl": 0.19786522, "lines": 0.21536222, "moist": 0.30962897, "moist adiabats": 0.33904664, "parcel": 0.11235039, "saturated": 0.25933913, "small": 0.22992146, "suppose": 0.30962897, "table": 0.24815505, "why": 0.24815505}}
+{"term": "dry adiabat", "context": {"isohume": 1.0}}
+{"term": "dry adiabats", "context": {"all": 1.0}}
+{"term": "dry air", "context": {"suppose": 1.0}}
+{"term": "due", "context": {"absorption": 0.45291015, "air": 0.0436516, "blowing": 0.3351776, "change": 0.2809211, "e29": 0.45291015, "earth": 0.23347546, "precipitation": 0.23427014, "snow": 0.25840261, "south": 0.39865364, "state": 0.21275649, "water": 0.12737112}}
+{"term": "during", "context": {"air": 0.17259317, "day": 0.49870792, "rainfall": 0.45101109, "snow": 0.40986374, "typical": 0.59169479}}
+{"term": "e10", "context": {}}
+{"term": "e11", "context": {}}
+{"term": "e12", "context": {"saturated": 1.0}}
+{"term": "e13", "context": {}}
+{"term": "e14", "context": {}}
+{"term": "e15", "context": {}}
+{"term": "e16", "context": {}}
+{"term": "e17", "context": {}}
+{"term": "e18", "context": {}}
+{"term": "e19", "context": {}}
+{"term": "e20", "context": {}}
+{"term": "e21", "context": {"create": 1.0}}
+{"term": "e22", "context": {}}
+{"term": "e23", "context": {"air": 1.0}}
+{"term": "e24", "context": {}}
+{"term": "e25", "context": {}}
+{"term": "e26", "context": {}}
+{"term": "e27", "context": {}}
+{"term": "e28", "context": {}}
+{"term": "e29", "context": {"due": 1.0}}
+{"term": "each", "context": {"air": 0.04644399, "air parcel": 0.14869771, "diagram": 0.15819743, "different": 0.14869771, "drop": 0.48130162, "end": 0.25003568, "falling": 0.31974953, "one": 0.22237967, "other": 0.19665402, "parcel": 0.13708163, "rate": 0.21347735, "same": 0.19475576, "thermo": 0.18413598, "total": 0.36415315, "two": 0.40490591, "water": 0.10632033}}
+{"term": "each one", "context": {"air": 0.28388239, "air parcel": 0.55471755, "diagram": 0.57325238, "parcel": 0.53205351}}
+{"term": "earlier", "context": {"chapter": 1.0}}
+{"term": "early", "context": {"internet": 1.0}}
+{"term": "earth", "context": {"air": 0.07398963, "atmosphere": 0.17402948, "caused": 0.3934754, "causing": 0.3934754, "different": 0.14437083, "due": 0.24802393, "emitted": 0.28930422, "fig": 0.17808653, "figure": 0.18345311, "occur": 0.45111277, "one": 0.17860787, "only": 0.24802393, "surface": 0.17477525, "total": 0.3093576}}
+{"term": "easiest", "context": {}}
+{"term": "easily", "context": {}}
+{"term": "east", "context": {"blowing": 1.0}}
+{"term": "easy", "context": {}}
+{"term": "effect", "context": {"air": 1.0}}
+{"term": "effective", "context": {}}
+{"term": "effects", "context": {}}
+{"term": "either", "context": {"surface": 1.0}}
+{"term": "emagram", "context": {"diagram": 0.45249673, "diagrams": 0.66144972, "only": 0.59810616}}
+{"term": "emits", "context": {}}
+{"term": "emitted", "context": {"atmosphere": 0.28229907, "brightness": 0.46849139, "brightness temperature": 0.49601794, "earth": 0.33290095, "microwave": 0.4296949, "radiation": 0.35210191, "temperature": 0.18802327}}
+{"term": "emitting", "context": {}}
+{"term": "end", "context": {"align": 0.28939553, "cdot": 0.25894379, "delta": 0.33666543, "each": 0.24113596, "lambda": 0.29224676, "lambda cdot": 0.32326131, "mathrm": 0.30140835, "right": 0.27884264, "right tag": 0.37192251, "tag": 0.28939553, "text": 0.31165013}}
+{"term": "end align", "context": {"cdot": 0.30044158, "delta": 0.38202565, "lambda": 0.33539956, "lambda cdot": 0.3679554, "right": 0.32132931, "right tag": 0.41903486, "tag": 0.33240664, "text": 0.3557672}}
+{"term": "energy", "context": {"available": 0.46246945, "denominator": 0.37400922, "interpreted": 0.40665726, "kinetic": 0.42982141, "numerator": 0.40665726, "potential": 0.36159701}}
+{"term": "environment", "context": {"both": 0.6181613, "higher": 0.78605127}}
+{"term": "environmental", "context": {}}
+{"term": "eqs", "context": {"give": 1.0}}
+{"term": "equal", "context": {}}
+{"term": "equals", "context": {}}
+{"term": "equation", "context": {"after": 0.29892133, "air": 0.04602291, "chapter": 0.19423965, "compare": 0.51316484, "denominator": 0.35307743, "different": 0.18357644, "temperature": 0.12741247, "terms": 0.38930431, "using": 0.2138627, "value": 0.31685055, "water": 0.14158327, "why": 0.33930461}}
+{"term": "equations", "context": {"diagram": 0.20465606, "find": 0.20093806, "following": 0.53103755, "force": 0.27851436, "point": 0.34164516, "thermo": 0.23085771, "thermo diagram": 0.25374705, "units": 0.3259933, "use": 0.1620071, "values": 0.34164516, "vapor": 0.27299276}}
+{"term": "equilibrium", "context": {}}
+{"term": "equivalent", "context": {"liquid": 0.36028182, "liquid water": 0.42728014, "potential": 0.44151218, "potential temperature": 0.47737404, "temperature": 0.18874483, "units": 0.40896401, "water": 0.24886451}}
+{"term": "equivalent potential", "context": {"temperature": 1.0}}
+{"term": "equivalent potential temperature", "context": {}}
+{"term": "errors", "context": {}}
+{"term": "estimate", "context": {"conditions": 0.53953852, "rate": 0.38742297, "soundings": 0.48700649, "surface": 0.27051567, "used": 0.42852335, "water": 0.25458852}}
+{"term": "estimated", "context": {"satellite": 1.0}}
+{"term": "estimates", "context": {}}
+{"term": "eulerian", "context": {"advection": 0.36047066, "budget": 0.42848254, "heat": 0.35493266, "heat budget": 0.46102889, "location": 0.40539055, "moisture": 0.42848254}}
+{"term": "evaluate", "context": {"analyze": 1.0}}
+{"term": "evaluate analyze", "context": {}}
+{"term": "evaporate", "context": {}}
+{"term": "evaporates", "context": {}}
+{"term": "evaporation", "context": {"air": 0.5482541, "surface": 0.83631181}}
+{"term": "even", "context": {}}
+{"term": "every", "context": {"day": 1.0}}
+{"term": "every day", "context": {}}
+{"term": "evolution", "context": {"air": 0.42872624, "describe": 0.90343445}}
+{"term": "example", "context": {"show": 1.0}}
+{"term": "examples", "context": {}}
+{"term": "except", "context": {"diagram": 0.63854792, "plot": 0.76958206}}
+{"term": "exercise", "context": {"a10": 0.51734704, "air": 0.0452843, "air parcel": 0.20553116, "diagram": 0.21649779, "figure": 0.25445229, "find": 0.21224876, "given": 0.23900374, "parcel": 0.19212137, "previous": 0.40299611, "same": 0.25870131, "state": 0.27015094, "thermo": 0.24644167, "thermo diagram": 0.27260015}}
+{"term": "exercises", "context": {"geosciences": 0.47972812, "geosciences libretexts": 0.549546, "homework": 0.50870516, "libretexts": 0.45725178}}
+{"term": "exercises geosciences", "context": {"homework": 0.73921485, "libretexts": 0.67346967}}
+{"term": "exercises geosciences libretexts", "context": {"homework": 1.0}}
+{"term": "exist", "context": {"air": 1.0}}
+{"term": "existing", "context": {}}
+{"term": "exp", "context": {"cdot": 0.4352694, "frac": 0.45855474, "lambda": 0.52676009, "lambda cdot": 0.56814779}}
+{"term": "exponential", "context": {"function": 1.0}}
+{"term": "exponential function", "context": {}}
+{"term": "exposition", "context": {"very": 1.0}}
+{"term": "extra", "context": {}}
+{"term": "extreme", "context": {}}
+{"term": "factor", "context": {}}
+{"term": "factors", "context": {}}
+{"term": "fall", "context": {"into": 1.0}}
+{"term": "falling", "context": {"air": 0.14681928, "each": 0.43092546, "precipitation": 0.39346263, "temperature": 0.25751132, "top": 0.41812272, "warmer": 0.62991731}}
+{"term": "falls", "context": {"air": 0.19667696, "air parcel": 0.43044725, "into": 0.60110826, "parcel": 0.41088487, "rain": 0.49585866}}
+{"term": "far", "context": {}}
+{"term": "faster", "context": {}}
+{"term": "features", "context": {}}
+{"term": "feel", "context": {}}
+{"term": "few", "context": {}}
+{"term": "fig", "context": {"air": 0.00024165, "atmosphere": 0.06816058, "both": 0.16541805, "called": 0.13888436, "causes": 0.19425632, "clouds": 0.132235, "consider": 0.21714654, "corresponding": 0.15512523, "day": 0.16541805, "earth": 0.12090629, "good": 0.19425632, "ground": 0.07569899, "independent": 0.25627764, "left": 0.08858516, "near": 0.09975326, "other": 0.07805159, "other satellites": 0.21714654, "over": 0.10339673, "plotted": 0.15512523, "profile": 0.17801545, "regions": 0.16541805, "satellites": 0.07455846, "scattering": 0.25627764, "shown": 0.25627764, "shows": 0.22743937, "some": 0.12628696, "surface": 0.05242603, "surface causes": 0.21714654, "thus": 0.21714654, "use": 0.02753722, "vertical": 0.12090629, "vertical profile": 0.25627764, "visible": 0.21714654, "warm": 0.15512523, "weather": 0.0117894, "while": 0.21714654, "wind": 0.07126894}}
+{"term": "figs", "context": {}}
+{"term": "figure", "context": {"adiabats": 0.24915947, "air": 0.01717545, "air parcel": 0.12156045, "atmospheric": 0.30701865, "data": 0.17870334, "different": 0.12156045, "earth": 0.2030665, "exercise": 0.22501062, "find": 0.12750079, "illustration": 0.46109686, "line": 0.24038682, "other": 0.17051632, "parcel": 0.10970226, "plot": 0.20589882, "rate": 0.1876903, "sounding": 0.1876903, "spreadsheet": 0.33349784, "state": 0.17870334, "temperature": 0.06370128, "thermo": 0.15773737, "use": 0.12547778, "using": 0.19008117, "wind": 0.15945785}}
+{"term": "figures", "context": {}}
+{"term": "filled", "context": {}}
+{"term": "final", "context": {"air": 0.07909139, "air parcel": 0.25368342, "diagram": 0.26563177, "find": 0.26100237, "height": 0.33810628, "lifted": 0.46882527, "out": 0.4513439, "parcel": 0.2390732, "thermo": 0.2982562, "thermo diagram": 0.32675637}}
+{"term": "final height", "context": {}}
+{"term": "finally", "context": {}}
+{"term": "find", "context": {"after": 0.19095095, "air parcel": 0.07921412, "answer": 0.39849278, "dew": 0.23007102, "dew point": 0.26831238, "diagram": 0.08833325, "equations": 0.19095095, "exercise": 0.17649214, "figure": 0.11989372, "final": 0.19920021, "give": 0.23007102, "given": 0.1421414, "internet": 0.20363973, "kpa": 0.12164229, "lcl": 0.17007797, "liquid": 0.12901284, "liquid water": 0.18341997, "mixing": 0.17007797, "number": 0.27850669, "parcel": 0.06806342, "point": 0.21851365, "precipitation": 0.12164229, "pressure": 0.09201685, "same": 0.12342693, "surface": 0.05086814, "temperature": 0.05990067, "thermo": 0.11323261, "thermo diagram": 0.13498429, "top": 0.13920716, "use": 0.10779709, "using": 0.14364668, "values": 0.21851365, "water": 0.03853452}}
+{"term": "first", "context": {"term": 1.0}}
+{"term": "first term", "context": {}}
+{"term": "fixed", "context": {"air": 0.31501759, "station": 0.7023794, "wind": 0.63830016}}
+{"term": "flat", "context": {}}
+{"term": "fluid", "context": {}}
+{"term": "flux", "context": {}}
+{"term": "flying", "context": {}}
+{"term": "focus", "context": {}}
+{"term": "fog", "context": {}}
+{"term": "following", "context": {"equations": 1.0}}
+{"term": "force", "context": {"air": 0.01539319, "based": 0.26034484, "between": 0.20697808, "difference": 0.36927968, "equations": 0.20697808, "function": 0.24258671, "gravity": 0.36927968, "mass": 0.29492008, "object": 0.26034484, "only": 0.20396937, "pressure": 0.12960977, "pull": 0.36927968, "same": 0.15417303, "value": 0.22056048, "weather": 0.0761539, "zero": 0.29492008}}
+{"term": "force based", "context": {}}
+{"term": "force mass", "context": {}}
+{"term": "forget", "context": {"don": 1.0}}
+{"term": "form", "context": {"air": 0.33210099, "data": 0.63861634, "different": 0.530182, "water": 0.44809057}}
+{"term": "formation", "context": {}}
+{"term": "found", "context": {}}
+{"term": "four", "context": {}}
+{"term": "frac", "context": {"align": 0.22702251, "align frac": 0.35118511, "begin": 0.26403539, "begin align": 0.28190785, "begin align frac": 0.40359133, "cdot": 0.20054504, "exp": 0.29877888, "lambda": 0.22950163, "lambda cdot": 0.25646846, "left": 0.20966526, "left frac": 0.25646846, "mathrm": 0.23746754, "right": 0.21784688, "tag": 0.22702251}}
+{"term": "fraction", "context": {"number": 1.0}}
+{"term": "frameworks", "context": {}}
+{"term": "free", "context": {}}
+{"term": "freely", "context": {}}
+{"term": "freezing", "context": {}}
+{"term": "frequency", "context": {"data": 1.0}}
+{"term": "full", "context": {}}
+{"term": "function", "context": {"exponential": 0.62981827, "force": 0.35510921, "height": 0.33808223, "only": 0.38782967, "temperature": 0.24221367, "vertical": 0.39223397}}
+{"term": "functions", "context": {}}
+{"term": "gas", "context": {}}
+{"term": "gauge", "context": {"rain": 1.0}}
+{"term": "gauges", "context": {"all": 0.34374519, "ground": 0.33430249, "heated": 0.56716696, "liquid": 0.34374519, "liquid water": 0.41344823, "rain": 0.32771335, "water": 0.22782997}}
+{"term": "general", "context": {}}
+{"term": "generation", "context": {}}
+{"term": "geosciences", "context": {"exercises": 0.46868987, "homework": 0.42878875, "homework exercises": 0.49700017, "libretexts": 0.51494212, "precipitation": 0.29033681}}
+{"term": "geosciences libretexts", "context": {"exercises": 0.54144325, "homework": 0.50120458, "homework exercises": 0.56999304, "precipitation": 0.36158139}}
+{"term": "geostationary", "context": {}}
+{"term": "get", "context": {"liquid": 0.58877447, "liquid water": 0.68092576, "water": 0.43552811}}
+{"term": "gets", "context": {}}
+{"term": "give", "context": {"air": 0.11505543, "eqs": 0.68573943, "find": 0.29014211, "same": 0.33885441, "upper": 0.40165549, "using": 0.32009693, "water": 0.23179676}}
+{"term": "given", "context": {"a17": 0.35297929, "above": 0.21894951, "air parcel": 0.08512115, "air parcel starting": 0.35297929, "air parcels": 0.25231722, "below": 0.16310096, "chapter": 0.0937872, "data": 0.13020081, "exercise": 0.16673234, "find": 0.11924921, "heat": 0.20667248, "initial": 0.17254443, "initial state": 0.21706337, "kpa": 0.15015795, "lcl": 0.16135119, "parcel": 0.0757663, "parcel starting": 0.30264826, "parcels": 0.23611425, "previous": 0.22287546, "previous exercise": 0.25231722, "starting": 0.23611425, "state": 0.13020081, "temperature": 0.03947642, "use": 0.05876974, "using": 0.10973495, "wind": 0.11501817}}
+{"term": "given above", "context": {}}
+{"term": "given below", "context": {"air": 0.18759662, "air parcels": 0.63424949, "parcels": 0.60830879, "state": 0.4387431}}
+{"term": "gives", "context": {"data": 1.0}}
+{"term": "giving", "context": {}}
+{"term": "global", "context": {"air": 0.45883001, "data": 0.88852407}}
+{"term": "goes", "context": {"satellites": 1.0}}
+{"term": "good", "context": {"clouds": 0.6042144, "conditions": 0.67621469, "fig": 0.42149573}}
+{"term": "gradient", "context": {"advection": 0.52329678, "horizontal": 0.55030229, "state": 0.39763839, "use": 0.28747934, "winds": 0.42727886}}
+{"term": "graph", "context": {"linear": 0.56681085, "plot": 0.37512934, "plotted": 0.46554152, "variable": 0.56681085}}
+{"term": "gravity", "context": {"force": 1.0}}
+{"term": "greater", "context": {"cause": 0.51294258, "chapter": 0.32080204, "most": 0.56301686, "pressures": 0.56301686}}
+{"term": "greatest", "context": {}}
+{"term": "green", "context": {"isobars": 0.64564372, "lines": 0.50655511, "solid": 0.57144212}}
+{"term": "grey", "context": {"black": 1.0}}
+{"term": "ground", "context": {"above": 0.22645881, "amount": 0.26391281, "based": 0.27877285, "depth": 0.2439342, "fig": 0.10928881, "gauges": 0.24572558, "height": 0.16996413, "liquid": 0.15618363, "measure": 0.1892309, "measured": 0.35345476, "near": 0.18397071, "other": 0.15263939, "over": 0.1892309, "radar": 0.19199403, "rain": 0.14439959, "rain gauges": 0.26391281, "sensors": 0.22227817, "snow": 0.20741813, "temperature": 0.05805431, "use": 0.07971034, "weather": 0.09002203, "weather radar": 0.35345476}}
+{"term": "ground based", "context": {"measure": 0.64334117, "radar": 0.64827364, "weather": 0.40725106}}
+{"term": "hand", "context": {}}
+{"term": "handbook", "context": {"meteor": 0.92024023, "weather": 0.39135395}}
+{"term": "happen", "context": {}}
+{"term": "happens", "context": {}}
+{"term": "having", "context": {}}
+{"term": "heat", "context": {"budget": 0.49323783, "chapter": 0.29406385, "eulerian": 0.42639693, "given": 0.27446634, "latent": 0.53233725, "temperature": 0.18283832, "top": 0.3102966}}
+{"term": "heat budget", "context": {"chapter": 0.56818958, "eulerian": 0.82289768}}
+{"term": "heated", "context": {"gauges": 0.62642068, "rain": 0.42451095, "rain gauges": 0.65374887}}
+{"term": "height", "context": {"above": 0.2416234, "air": 0.03673205, "air parcel": 0.12708741, "any": 0.17842485, "between": 0.22994316, "cloud": 0.22301076, "cumulus": 0.42098913, "depth": 0.22640158, "final": 0.23753675, "function": 0.27185824, "ground": 0.1661433, "heights": 0.42098913, "kpa": 0.19844766, "lcl": 0.21072921, "lines": 0.22994316, "parcel": 0.11682299, "pressure": 0.13887255, "some": 0.23753675}}
+{"term": "heights", "context": {"height": 1.0}}
+{"term": "help", "context": {"test": 0.70710678, "understand": 0.70710678}}
+{"term": "help understand", "context": {}}
+{"term": "hemisphere", "context": {}}
+{"term": "hence", "context": {}}
+{"term": "here", "context": {}}
+{"term": "high", "context": {}}
+{"term": "higher", "context": {"environment": 1.0}}
+{"term": "highest", "context": {}}
+{"term": "hint", "context": {}}
+{"term": "hold", "context": {"air": 0.56413207, "water": 0.82568457}}
+{"term": "homework", "context": {"exercises": 0.39739961, "exercises geosciences": 0.45194122, "exercises geosciences libretexts": 0.50648283, "geosciences": 0.34285799, "geosciences libretexts": 0.39739961, "libretexts": 0.32529952}}
+{"term": "homework exercises", "context": {"geosciences": 0.55841402, "geosciences libretexts": 0.63505426, "libretexts": 0.53374138}}
+{"term": "homework exercises geosciences", "context": {"libretexts": 1.0}}
+{"term": "horizontal", "context": {"advection": 0.41037268, "along": 0.39840235, "gradient": 0.44053552, "momentum": 0.58481256, "winds": 0.36985477}}
+{"term": "horizontally", "context": {"across": 0.67223587, "vertically": 0.74033704}}
+{"term": "horizontally across", "context": {}}
+{"term": "hotter", "context": {}}
+{"term": "hour", "context": {}}
+{"term": "hourly", "context": {"weather": 1.0}}
+{"term": "hours", "context": {}}
+{"term": "however", "context": {}}
+{"term": "http", "context": {}}
+{"term": "https", "context": {}}
+{"term": "humid", "context": {"cause": 0.71445018, "more": 0.59069374, "water": 0.37502247}}
+{"term": "humidities", "context": {"relative": 1.0}}
+{"term": "humidity", "context": {"absolute": 0.43783418, "air": 0.04855429, "atmosphere": 0.18907462, "constant": 0.33427815, "data": 0.21397375, "near": 0.24182443, "observations": 0.27714332, "pressure": 0.16939723, "relative": 0.31324446, "sounding": 0.22317722, "station": 0.23072211, "surface": 0.16280288, "temperature": 0.09620103, "use": 0.12124641, "why": 0.31974778, "wind": 0.19426459, "winds": 0.23892387}}
+{"term": "hundreds", "context": {}}
+{"term": "hypothetical", "context": {}}
+{"term": "icao", "context": {}}
+{"term": "ice", "context": {}}
+{"term": "illustration", "context": {"figure": 1.0}}
+{"term": "imager", "context": {}}
+{"term": "images", "context": {}}
+{"term": "imaging", "context": {}}
+{"term": "important", "context": {}}
+{"term": "inches", "context": {}}
+{"term": "include", "context": {}}
+{"term": "included", "context": {"near": 1.0}}
+{"term": "including", "context": {"any": 1.0}}
+{"term": "increase", "context": {}}
+{"term": "increased", "context": {}}
+{"term": "increases", "context": {"decrease": 0.67591309, "molecules": 0.6333354, "pressure": 0.37686573}}
+{"term": "increasing", "context": {}}
+{"term": "independent", "context": {"fig": 1.0}}
+{"term": "indicate", "context": {}}
+{"term": "indicated", "context": {"air": 0.33553725, "layer": 0.69736425, "pressure": 0.63332287}}
+{"term": "indicates", "context": {"different": 1.0}}
+{"term": "indices", "context": {"other": 1.0}}
+{"term": "individual", "context": {"into": 0.82719127, "water": 0.56192046}}
+{"term": "infer", "context": {"atmosphere": 1.0}}
+{"term": "inferred", "context": {}}
+{"term": "info", "context": {"about": 1.0}}
+{"term": "information", "context": {"about": 0.42650686, "additional": 0.52552883, "convective": 0.58800474, "more": 0.32261161, "other": 0.30345266}}
+{"term": "information about", "context": {"more": 1.0}}
+{"term": "infrared", "context": {"law": 0.7800386, "radiation": 0.6257314}}
+{"term": "initial", "context": {"air": 0.09183125, "air parcel": 0.20496167, "below": 0.27164312, "given": 0.23704113, "lcl": 0.30968631, "parcel": 0.19210999, "same": 0.2559189, "starting": 0.41239564, "state": 0.30733904, "states": 0.57294456, "use": 0.16876016}}
+{"term": "initial state", "context": {"air": 0.2386652, "air parcel": 0.41514779, "below": 0.51917034, "given": 0.4651915, "parcel": 0.39509927, "use": 0.35867371}}
+{"term": "initially", "context": {}}
+{"term": "inside", "context": {}}
+{"term": "instead", "context": {"water": 1.0}}
+{"term": "instructor", "context": {"location": 0.75871767, "one": 0.50893752, "use": 0.40660803}}
+{"term": "instrument", "context": {}}
+{"term": "instruments", "context": {}}
+{"term": "intensity", "context": {"light": 0.46811125, "precipitation": 0.31960765, "rainfall": 0.4241925, "rainfall rate": 0.61850266, "rate": 0.34093693}}
+{"term": "interest", "context": {}}
+{"term": "international", "context": {"codes": 0.34699433, "meteorological": 0.32857228, "meteorological organization": 0.40421842, "organization": 0.33727052, "wmo": 0.35801827, "world meteorological": 0.42796856, "world meteorological organization": 0.42796856}}
+{"term": "internet", "context": {"about": 0.35771018, "acquire": 0.39608102, "air": 0.07085455, "early": 0.56564264, "find": 0.22265626, "map": 0.43445187, "sounding": 0.28454002, "use": 0.18220546, "weather": 0.19417826}}
+{"term": "interpret", "context": {}}
+{"term": "interpreted", "context": {"denominator": 0.4575948, "energy": 0.4575948, "kinetic": 0.52039798, "kinetic energy": 0.55713548}}
+{"term": "into", "context": {"air": 0.03356492, "air parcel": 0.15234059, "all": 0.19672965, "fall": 0.43693584, "falls": 0.30541536, "individual": 0.38345987, "liquid": 0.19672965, "parcel": 0.1424012, "rain": 0.15429385, "rain falls": 0.43693584, "side": 0.38345987, "small": 0.26742104, "water": 0.11608004}}
+{"term": "isobars", "context": {"green": 0.64564372, "lines": 0.50655511, "solid": 0.57144212}}
+{"term": "isohume", "context": {"adiabat": 0.61238446, "dry": 0.40602126, "dry adiabat": 0.6783303}}
+{"term": "isohumes", "context": {"lines": 1.0}}
+{"term": "isotherms", "context": {}}
+{"term": "items", "context": {}}
+{"term": "justify", "context": {}}
+{"term": "keep", "context": {}}
+{"term": "kelvin", "context": {}}
+{"term": "kinetic", "context": {"denominator": 0.56275022, "energy": 0.56275022, "interpreted": 0.60549516}}
+{"term": "kinetic energy", "context": {"denominator": 0.68260202, "interpreted": 0.73079032}}
+{"term": "knowledge", "context": {"broaden": 0.70710678, "comprehension": 0.70710678}}
+{"term": "knowledge comprehension", "context": {"broaden": 1.0}}
+{"term": "known", "context": {}}
+{"term": "kpa", "context": {"air parcel": 0.11770532, "altitude": 0.2772109, "below": 0.17638319, "dew": 0.2707056, "dew point": 0.3094903, "find": 0.1233706, "given": 0.18152667, "height": 0.21864564, "level": 0.3094903, "lifted": 0.28423716, "more": 0.18305334, "one": 0.15384797, "parcel": 0.10639619, "point": 0.25898403, "pressure": 0.19153538, "relative": 0.26464931, "spreadsheet": 0.31982946, "surface": 0.08895659, "temperature": 0.09811746, "use": 0.08584896, "values": 0.25898403}}
+{"term": "kpa find", "context": {"pressure": 1.0}}
+{"term": "label", "context": {}}
+{"term": "labels", "context": {"why": 1.0}}
+{"term": "lambda", "context": {"align": 0.28197839, "begin": 0.32531943, "begin align": 0.34624757, "cdot": 0.25097401, "end": 0.29755047, "end align": 0.32531943, "exp": 0.40190001, "frac": 0.26873994, "lambda cdot": 0.3523557, "tag": 0.28197839}}
+{"term": "lambda cdot", "context": {"align": 0.34322597, "end": 0.36027156, "end align": 0.39066815, "exp": 0.47449516, "frac": 0.32873483, "lambda": 0.38569731, "tag": 0.34322597}}
+{"term": "land", "context": {"observations": 1.0}}
+{"term": "lapse", "context": {"adiabatic": 0.63710542, "rate": 0.42947461, "temperatures": 0.56021764, "use": 0.30952292}}
+{"term": "lapse rate", "context": {"adiabatic": 0.69948638, "temperatures": 0.61909683, "use": 0.35698448}}
+{"term": "large", "context": {"air": 0.15352885, "data": 0.35906683, "real": 0.65096079, "spectrum": 0.65096079}}
+{"term": "larger", "context": {}}
+{"term": "last", "context": {}}
+{"term": "latent", "context": {"heat": 0.7706493, "rate": 0.63725949}}
+{"term": "latent heat", "context": {}}
+{"term": "later", "context": {"section": 1.0}}
+{"term": "latitude", "context": {}}
+{"term": "latitudes", "context": {"mid": 1.0}}
+{"term": "law", "context": {"chapter": 0.32811344, "infrared": 0.61650062, "radiation": 0.42504938, "radiation chapter": 0.57584858}}
+{"term": "layer", "context": {"air": 0.01584584, "any": 0.13975947, "any one": 0.3035923, "atmospheric": 0.23525271, "atmospheric boundary": 0.35188755, "below": 0.16968939, "bottom": 0.21630564, "boundary": 0.3035923, "change": 0.19879522, "clouds": 0.19879522, "different": 0.09486369, "indicated": 0.27534139, "mixed": 0.35188755, "one": 0.12355144, "other": 0.13192253, "thick": 0.27534139, "top": 0.17140985, "turbulent": 0.27534139, "wind": 0.12355144, "winds": 0.15656252}}
+{"term": "layers", "context": {"air": 0.33049132, "cloud": 0.8073562, "temperature": 0.48882662}}
+{"term": "lcl", "context": {"above": 0.3325606, "below": 0.25593504, "diagram": 0.19983631, "dry": 0.27169825, "find": 0.19576938, "given": 0.22137772, "height": 0.2635052, "initial": 0.30928651, "pressure": 0.20407635, "state": 0.25119006, "thermo": 0.22849688, "thermo diagram": 0.2535343, "value": 0.33794709, "values": 0.34968133}}
+{"term": "learn", "context": {"about": 0.44321044, "diagrams": 0.46840056, "other": 0.34700879, "thermo": 0.33309273, "thermo diagrams": 0.59396932}}
+{"term": "left", "context": {"align": 0.23341654, "begin": 0.2725141, "begin align": 0.29139319, "cdot": 0.17306548, "cdot mathrm": 0.29139319, "delta": 0.27683216, "down": 0.36457236, "fig": 0.12531949, "frac": 0.22147426, "left frac": 0.26452098, "mathrm": 0.24444986, "right": 0.26452098, "right cdot": 0.33219006, "tag": 0.23341654, "top": 0.18067739}}
+{"term": "left frac", "context": {"align": 0.30870245, "begin": 0.35688922, "begin align": 0.38015723, "cdot": 0.27423164, "frac": 0.33389425, "left": 0.32601556, "mathrm": 0.36221112, "right": 0.33666714, "tag": 0.30870245}}
+{"term": "less", "context": {}}
+{"term": "level", "context": {"air": 0.24040347, "kpa": 0.44577089, "pressure": 0.40249395, "sea": 0.76255695}}
+{"term": "levels", "context": {}}
+{"term": "libretexts", "context": {"exercises": 0.36078704, "exercises geosciences": 0.4158757, "geosciences": 0.4158757, "homework": 0.32856224, "homework exercises": 0.3836509, "homework exercises geosciences": 0.47096436, "precipitation": 0.21674618}}
+{"term": "lifted", "context": {"air": 0.14789097, "air parcel": 0.33633311, "assume": 0.5908581, "final": 0.50601643, "kpa": 0.39633468, "parcel": 0.32056388}}
+{"term": "lifting", "context": {"diagram": 1.0}}
+{"term": "light", "context": {"air": 0.12820023, "intensity": 0.4618434, "precipitation": 0.31532821, "precipitation intensity": 0.61022111, "visible": 0.54631831}}
+{"term": "lightning", "context": {}}
+{"term": "like", "context": {"look": 1.0}}
+{"term": "line", "context": {"air": 0.0451894, "air parcel": 0.16073403, "black": 0.35513572, "dashed": 0.43758748, "figure": 0.19600819, "parcel": 0.15106502, "segment": 0.43758748, "straight": 0.43758748, "thick": 0.35513572, "use": 0.13349768, "vertical": 0.25762346}}
+{"term": "line segment", "context": {}}
+{"term": "linear", "context": {"axes": 0.74377676, "graph": 0.6684281}}
+{"term": "lines", "context": {"adiabats": 0.2408899, "curved": 0.39811077, "dry": 0.20267925, "green": 0.32309735, "height": 0.19706402, "isobars": 0.32309735, "isohumes": 0.39811077, "moist": 0.32309735, "moist adiabats": 0.35078258, "same": 0.18111276, "solid": 0.27576916}}
+{"term": "liquid", "context": {"allow": 0.25710541, "density": 0.25710541, "equivalent": 0.24792549, "find": 0.10932511, "gauges": 0.22736713, "get": 0.29457122, "ground": 0.14054513, "into": 0.18702473, "measured": 0.3243095, "more": 0.15919159, "observed": 0.29457122, "precipitation": 0.14054513, "rain": 0.15728645, "rain gauges": 0.24373329, "snow": 0.19289536, "solid": 0.24373329, "vapor": 0.16734928, "water": 0.12095778, "water equivalent": 0.37514743}}
+{"term": "liquid water", "context": {"air": 0.04733666, "all": 0.24169093, "density": 0.37991102, "equivalent": 0.36840891, "find": 0.19474763, "gauges": 0.34265003, "get": 0.42685433, "more": 0.25722853, "rain": 0.22840436, "rain gauges": 0.36315623, "vapor": 0.26744982}}
+{"term": "liquid water equivalent", "context": {}}
+{"term": "list", "context": {}}
+{"term": "listed", "context": {"below": 0.62836804, "table": 0.77791619}}
+{"term": "listed below", "context": {}}
+{"term": "location", "context": {"eulerian": 0.52835805, "instructor": 0.60087322, "near": 0.42574637, "winds": 0.42252712}}
+{"term": "locations", "context": {"different": 0.35583223, "rawinsonde": 0.64813213, "some": 0.51226926, "sounding": 0.43690774}}
+{"term": "log", "context": {"scale": 1.0}}
+{"term": "logarithmic", "context": {}}
+{"term": "look", "context": {"like": 1.0}}
+{"term": "look like", "context": {}}
+{"term": "low", "context": {}}
+{"term": "made", "context": {"most": 0.81569176, "sounding": 0.57848678}}
+{"term": "magnitude", "context": {}}
+{"term": "main", "context": {"content": 0.7338497, "skip": 0.67931188}}
+{"term": "main content", "context": {"skip": 1.0}}
+{"term": "maintain", "context": {}}
+{"term": "make", "context": {"air": 1.0}}
+{"term": "makes", "context": {}}
+{"term": "manually", "context": {}}
+{"term": "many", "context": {"different": 1.0}}
+{"term": "map", "context": {"acquire": 0.64836163, "internet": 0.58936755, "use": 0.35822289, "weather": 0.32241191}}
+{"term": "maps", "context": {"weather": 1.0}}
+{"term": "mass", "context": {"air": 0.27755008, "force": 0.63603285, "value": 0.72001956}}
+{"term": "math", "context": {}}
+{"term": "mathrm", "context": {"cdot": 0.262628, "cdot mathrm": 0.39497067, "end": 0.30962068, "frac": 0.28055269, "left": 0.27340296, "left frac": 0.32869795, "right": 0.28306902, "right cdot": 0.4405996, "times": 0.378685}}
+{"term": "max", "context": {}}
+{"term": "maximum", "context": {}}
+{"term": "mean", "context": {}}
+{"term": "measure", "context": {"based": 0.30944783, "brightness": 0.3271037, "brightness temperature": 0.34986606, "ground": 0.18370226, "ground based": 0.34986606, "microwave": 0.29502195, "passive": 0.30944783, "satellites": 0.2141855, "sensors": 0.28668547, "temperature": 0.12725964, "used": 0.23085845, "weather": 0.12621163, "weather satellites": 0.34986606}}
+{"term": "measured", "context": {"ground": 0.7001985, "liquid": 0.71394822}}
+{"term": "measures", "context": {}}
+{"term": "measuring", "context": {"depth": 0.772585, "using": 0.63491135}}
+{"term": "metal", "context": {}}
+{"term": "metar", "context": {"code": 0.61544106, "codes": 0.42209274, "meteorological": 0.40134465, "report": 0.48654218, "weather": 0.21276562}}
+{"term": "metar code", "context": {}}
+{"term": "meteor", "context": {"handbook": 1.0}}
+{"term": "meteor handbook", "context": {}}
+{"term": "meteorological", "context": {"aviation": 0.34510109, "codes": 0.32108633, "international": 0.33223309, "metar": 0.3603207, "organization": 0.31125419, "report": 0.37894799, "surface": 0.15939679, "weather": 0.13315585, "wmo": 0.33223309, "world": 0.37894799}}
+{"term": "meteorological organization", "context": {"codes": 0.47533042, "international": 0.4886572, "wmo": 0.4886572, "world": 0.54450828}}
+{"term": "method", "context": {}}
+{"term": "methods", "context": {"data": 0.66053854, "different": 0.55957788, "use": 0.50056111}}
+{"term": "microwave", "context": {"emitted": 0.50941065, "measure": 0.42295735, "radar": 0.42680297, "radiation": 0.43490891, "satellites": 0.36501188, "weather": 0.2388884}}
+{"term": "microwaves", "context": {"surface": 0.73797491, "temperature": 0.67482815}}
+{"term": "mid", "context": {"latitudes": 0.74033704, "roughly": 0.67223587}}
+{"term": "mid latitudes", "context": {}}
+{"term": "mile", "context": {}}
+{"term": "miles", "context": {}}
+{"term": "min", "context": {}}
+{"term": "minimum", "context": {}}
+{"term": "minus", "context": {}}
+{"term": "minutes", "context": {}}
+{"term": "mixed", "context": {"layer": 1.0}}
+{"term": "mixed layer", "context": {}}
+{"term": "mixing", "context": {"air": 0.03707517, "air parcel": 0.19520874, "diagram": 0.20603075, "diagrams": 0.37423614, "find": 0.20183775, "parcel": 0.1819758, "ratio": 0.33760062, "rising": 0.36714961, "saturation": 0.46126552, "temperature": 0.13064181, "thermo": 0.23557973, "thermo diagram": 0.26139325, "vapor": 0.28309766, "water": 0.14693278}}
+{"term": "mixing ratio", "context": {"air": 0.10580931, "diagram": 0.29487351, "diagrams": 0.48309826, "saturation": 0.58048563, "temperature": 0.210512, "thermo": 0.32793934, "thermo diagram": 0.35682511, "water": 0.22874186}}
+{"term": "model", "context": {}}
+{"term": "moist", "context": {"adiabats": 0.60384847, "dry": 0.53384518, "lines": 0.59192596}}
+{"term": "moist adiabats", "context": {"dry": 0.67288806, "lines": 0.73974432}}
+{"term": "moisture", "context": {"advection": 0.57643802, "calculate": 0.56158969, "eulerian": 0.59357916}}
+{"term": "molecules", "context": {"air": 0.22975917, "because": 0.64503565, "increases": 0.72879335}}
+{"term": "momentum", "context": {"horizontal": 1.0}}
+{"term": "month", "context": {}}
+{"term": "more", "context": {"about": 0.26754817, "air": 0.00425761, "cause": 0.2815162, "clouds": 0.23648465, "cooling": 0.22841276, "humid": 0.33990534, "information": 0.27421429, "information about": 0.40481858, "kpa": 0.1597616, "liquid": 0.16628571, "liquid water": 0.21444473, "pressure": 0.13353834, "thunderstorm": 0.35171514, "used": 0.20542112, "vapor": 0.18776023, "water": 0.13930136, "water vapor": 0.22111085}}
+{"term": "more humid", "context": {"cause": 0.86886089, "water": 0.49505631}}
+{"term": "more information", "context": {"about": 1.0}}
+{"term": "most", "context": {"chapter": 0.3814962, "greater": 0.61543642, "made": 0.68970912}}
+{"term": "mostly", "context": {}}
+{"term": "motion", "context": {"vector": 1.0}}
+{"term": "motion vector", "context": {}}
+{"term": "move", "context": {"air": 0.36988019, "air parcel": 0.66936982, "parcel": 0.64430791}}
+{"term": "movement", "context": {}}
+{"term": "moves", "context": {"air": 0.36988019, "air parcel": 0.66936982, "parcel": 0.64430791}}
+{"term": "moving", "context": {}}
+{"term": "much", "context": {}}
+{"term": "must", "context": {"water": 1.0}}
+{"term": "name", "context": {}}
+{"term": "namely", "context": {"change": 0.5721506, "opposite": 0.68170206, "precipitation": 0.45598903}}
+{"term": "names", "context": {}}
+{"term": "national", "context": {"service": 0.61864336, "weather": 0.28711334, "weather service": 0.73133188}}
+{"term": "national weather", "context": {"service": 1.0}}
+{"term": "national weather service", "context": {}}
+{"term": "near", "context": {"acquire": 0.28914374, "air": 0.01794664, "chapter": 0.14885483, "create": 0.26644197, "fig": 0.13943685, "ground": 0.17812036, "humidity": 0.20244926, "included": 0.43053635, "location": 0.32114009, "station": 0.20244926, "surface": 0.14558901, "surface air": 0.43053635, "troposphere": 0.2488331, "weather": 0.12078277, "weather station": 0.34384187}}
+{"term": "near surface", "context": {"air": 1.0}}
+{"term": "near surface air", "context": {}}
+{"term": "nearby", "context": {}}
+{"term": "nearly", "context": {}}
+{"term": "needed", "context": {}}
+{"term": "neighboring", "context": {}}
+{"term": "net", "context": {}}
+{"term": "new", "context": {"create": 0.80687184, "pressure": 0.59072653}}
+{"term": "next", "context": {"different": 0.38259422, "page": 0.7927551, "right": 0.47451135}}
+{"term": "noaa", "context": {}}
+{"term": "non", "context": {}}
+{"term": "none", "context": {}}
+{"term": "nonzero", "context": {}}
+{"term": "nor", "context": {}}
+{"term": "north", "context": {"direction": 0.57978318, "south": 0.69910658, "wind": 0.41845126}}
+{"term": "note", "context": {"below": 1.0}}
+{"term": "number", "context": {"find": 0.33835874, "fraction": 0.71946513, "units": 0.48273749, "using": 0.3672163}}
+{"term": "numbers", "context": {"different": 0.56690046, "table": 0.8237863}}
+{"term": "numerator", "context": {"denominator": 0.45761411, "energy": 0.45761411, "potential": 0.44364657, "potential energy": 0.61996482}}
+{"term": "numerical", "context": {}}
+{"term": "object", "context": {"air": 0.18368499, "air parcel": 0.38704878, "force": 0.50808424, "parcel": 0.37003088, "total": 0.64913836}}
+{"term": "objects", "context": {}}
+{"term": "observations", "context": {"data": 0.25096188, "different": 0.19456223, "humidity": 0.26710352, "land": 0.52968245, "over": 0.28366672, "precipitation": 0.23909555, "reported": 0.38347133, "satellite": 0.28674654, "surface": 0.16480982, "times": 0.36690813, "weather": 0.13625233}}
+{"term": "observed", "context": {"air": 0.36204955, "liquid": 0.76475503, "weather": 0.53298205}}
+{"term": "observing", "context": {}}
+{"term": "occur", "context": {"earth": 1.0}}
+{"term": "occurs", "context": {"opposite": 1.0}}
+{"term": "ocean", "context": {"surface": 1.0}}
+{"term": "oceans", "context": {"depth": 0.69703371, "over": 0.71703836}}
+{"term": "often", "context": {}}
+{"term": "one", "context": {"air": 0.03951399, "air parcel": 0.11990729, "any": 0.18110969, "atmosphere": 0.15378503, "diagram": 0.12991466, "each": 0.23426318, "earth": 0.20401577, "instructor": 0.36593635, "kpa": 0.16646813, "layer": 0.16842659, "one layer": 0.40444828, "other": 0.17042629, "parcel": 0.10767047, "sounding": 0.18814862, "surface": 0.08880031, "thermo": 0.15723931, "thermo diagram": 0.18110969, "upper": 0.26158783, "upper air": 0.2854582, "use": 0.08543776, "used": 0.22307589, "vapor": 0.20118027, "water": 0.11377729, "water vapor": 0.2425277}}
+{"term": "one layer", "context": {"any": 0.72565135, "one": 0.68806258}}
+{"term": "ones", "context": {}}
+{"term": "online", "context": {"use": 1.0}}
+{"term": "only", "context": {"air": 0.08343979, "direction": 0.34604509, "earth": 0.25840614, "emagram": 0.40609514, "force": 0.26107201, "function": 0.33911068, "temperature": 0.12723133, "there": 0.40609514, "thus": 0.44122217, "weather": 0.12608384, "winds": 0.25840614}}
+{"term": "open", "context": {}}
+{"term": "opposite", "context": {"air": 0.2296966, "namely": 0.6270885, "occurs": 0.74431142}}
+{"term": "optical", "context": {}}
+{"term": "order", "context": {}}
+{"term": "ordinate", "context": {"along": 1.0}}
+{"term": "organization", "context": {"aviation": 0.30961963, "civil": 0.36024211, "civil aviation": 0.44047685, "codes": 0.2886094, "international": 0.29836158, "meteorological": 0.2723126, "wmo": 0.29836158, "world": 0.33923188, "world meteorological": 0.36024211}}
+{"term": "other", "context": {"about": 0.22483919, "acquire": 0.25655718, "adiabats": 0.21659724, "all": 0.15316126, "atmosphere": 0.13605404, "available": 0.34249744, "different": 0.10815272, "each": 0.17061693, "fig": 0.10815272, "figure": 0.14491931, "ground": 0.14649969, "indices": 0.3967197, "information": 0.26336375, "layer": 0.14811266, "learn": 0.27081951, "one": 0.14036115, "satellites": 0.14491931, "there": 0.31077945, "two": 0.29872083, "use": 0.11148199, "using": 0.13466947, "weather": 0.05794293}}
+{"term": "other satellites", "context": {"fig": 0.74120782, "use": 0.67127563}}
+{"term": "others", "context": {"while": 1.0}}
+{"term": "out", "context": {"air": 0.12810152, "air parcel": 0.31519805, "atmosphere": 0.35854356, "called": 0.51078761, "final": 0.48366973, "rain": 0.31827484, "top": 0.39943389}}
+{"term": "outside", "context": {}}
+{"term": "over", "context": {"air": 0.02583613, "data": 0.21701076, "depth": 0.3082604, "fig": 0.16207303, "ground": 0.20545202, "observations": 0.27631387, "oceans": 0.44330307, "rain": 0.16431344, "rainfall": 0.30449425, "regions": 0.34608547, "surface": 0.13309182, "time": 0.34608547, "troposphere": 0.28474799, "winds": 0.24043374}}
+{"term": "over oceans", "context": {}}
+{"term": "overcast", "context": {}}
+{"term": "own", "context": {}}
+{"term": "page", "context": {"next": 1.0}}
+{"term": "pages", "context": {}}
+{"term": "parallel", "context": {}}
+{"term": "parameter", "context": {}}
+{"term": "parcel", "context": {"after": 0.13917846, "altitude": 0.1755554, "any": 0.09446714, "assume": 0.19369669, "below": 0.09613337, "cooling": 0.14576872, "describe": 0.1200768, "diagram": 0.05719798, "different": 0.04991278, "dry": 0.10707384, "each": 0.10512595, "each one": 0.20912605, "exercise": 0.12762743, "falls": 0.18710643, "figure": 0.08241139, "final": 0.14576872, "find": 0.05437533, "given": 0.07214883, "height": 0.10138745, "initial": 0.13316202, "initial state": 0.1755554, "into": 0.12762743, "kpa": 0.08380832, "lifted": 0.18108999, "line": 0.13917846, "mixing": 0.1225032, "move": 0.22901796, "moves": 0.22901796, "object": 0.19369669, "one": 0.07838236, "rain": 0.05166339, "relative": 0.16566063, "rises": 0.25705402, "rising": 0.16566063, "saturated": 0.18108999, "starting": 0.19369669, "starts": 0.22901796, "state": 0.09284011, "temperature": 0.00644736, "thermo": 0.07708989, "thermo diagram": 0.09446714, "unsaturated": 0.19369669, "unsaturated air": 0.30498199, "use": 0.02481952}}
+{"term": "parcel rising", "context": {"air": 1.0}}
+{"term": "parcel starting", "context": {"air": 0.48424828, "given": 0.87493063}}
+{"term": "parcel temperature", "context": {"air": 1.0}}
+{"term": "parcels", "context": {"air": 0.1718887, "below": 0.44481999, "given": 0.40194333, "given below": 0.64681458, "state": 0.43893269}}
+{"term": "part", "context": {"all": 0.76284474, "water": 0.6465817}}
+{"term": "partial", "context": {}}
+{"term": "partially", "context": {}}
+{"term": "particles", "context": {}}
+{"term": "passive", "context": {"measure": 0.43401812, "satellites": 0.37732928, "sensors": 0.47901459, "weather": 0.25394094, "weather satellites": 0.61262542}}
+{"term": "past", "context": {}}
+{"term": "path", "context": {"air": 0.38944225, "along": 0.92105089}}
+{"term": "per", "context": {"unit": 0.79145906, "units": 0.61122218}}
+{"term": "per unit", "context": {}}
+{"term": "perfectly", "context": {}}
+{"term": "period", "context": {"any": 1.0}}
+{"term": "physical", "context": {}}
+{"term": "physics", "context": {"agrees": 0.49303247, "check": 0.47511035, "check units": 0.59115075, "units": 0.42629793}}
+{"term": "pilot", "context": {}}
+{"term": "place", "context": {}}
+{"term": "placing", "context": {}}
+{"term": "platform", "context": {}}
+{"term": "plot", "context": {"adiabats": 0.26909063, "air": 0.01940768, "both": 0.32824173, "bottom": 0.26492702, "calculate": 0.28813303, "diagram": 0.15977957, "different": 0.15078842, "except": 0.40643524, "figure": 0.19089712, "graph": 0.34728414, "pressure": 0.16341148, "pressures": 0.37183406, "sounding": 0.21210007, "temperature": 0.09714484, "top": 0.20993952, "using": 0.17971556}}
+{"term": "plotted", "context": {"all": 0.35090792, "fig": 0.29015271, "graph": 0.53329271, "same": 0.34409302, "shows": 0.58292245, "temperature": 0.22377518}}
+{"term": "plotting", "context": {"diagram": 1.0}}
+{"term": "plug", "context": {}}
+{"term": "plus", "context": {}}
+{"term": "point", "context": {"dew": 0.43988164, "equations": 0.35803897, "find": 0.24097611, "kpa": 0.28160562, "specific": 0.58691539, "temperature": 0.21351717, "values": 0.38843502}}
+{"term": "point temperature", "context": {"dew": 1.0}}
+{"term": "point values", "context": {}}
+{"term": "pointing", "context": {}}
+{"term": "points", "context": {}}
+{"term": "pole", "context": {}}
+{"term": "poles", "context": {}}
+{"term": "portion", "context": {"air": 0.48114429, "atmosphere": 0.87664142}}
+{"term": "portions", "context": {}}
+{"term": "possible", "context": {}}
+{"term": "potential", "context": {"calculate": 0.3761881, "corresponding": 0.40193642, "energy": 0.40193642, "equivalent": 0.37076203, "numerator": 0.43822664, "potential temperature": 0.41825469, "temperature": 0.17587689}}
+{"term": "potential energy", "context": {"numerator": 1.0}}
+{"term": "potential temperature", "context": {"calculate": 0.47559961, "corresponding": 0.5057394, "equivalent": 0.46924811, "potential": 0.48958939, "temperature": 0.24112468}}
+{"term": "precipitable", "context": {"water": 1.0}}
+{"term": "precipitable water", "context": {"amount": 1.0}}
+{"term": "precipitation", "context": {"air": 0.01739356, "all": 0.16116903, "changes": 0.20413265, "clouds": 0.2382348, "different": 0.11277732, "due": 0.25172061, "falling": 0.27233694, "find": 0.11820541, "geosciences": 0.24814109, "geosciences libretexts": 0.30643909, "intensity": 0.28767132, "libretexts": 0.22937332, "light": 0.28767132, "liquid": 0.16116903, "namely": 0.33063494, "observations": 0.22135714, "rain": 0.11490671, "rate": 0.20730685, "solid": 0.27233694, "temperature": 0.09400956, "water": 0.07324708, "weather": 0.09289555}}
+{"term": "precipitation intensity", "context": {"light": 1.0}}
+{"term": "precipitation rate", "context": {}}
+{"term": "present", "context": {}}
+{"term": "pressure", "context": {"axes": 0.25753185, "between": 0.14761952, "bottom": 0.15061886, "change": 0.16055761, "create": 0.16815158, "descends": 0.30222199, "dewpoint": 0.2313898, "diagram": 0.07117734, "different": 0.0643843, "find": 0.06854537, "force": 0.12346145, "height": 0.11238153, "humidity": 0.11586747, "increases": 0.2313898, "indicated": 0.2313898, "kpa": 0.14068011, "kpa find": 0.30222199, "lcl": 0.13207078, "level": 0.20524774, "more": 0.11238153, "new": 0.25753185, "plot": 0.12346145, "regions": 0.19845471, "some": 0.15376457, "sounding": 0.11070678, "synoptic": 0.30222199, "temperature": 0.06854537, "unit": 0.25753185, "weather": 0.04914332, "wind": 0.09093058, "winds": 0.12147747}}
+{"term": "pressure increases", "context": {}}
+{"term": "pressures", "context": {"greater": 0.73269801, "plot": 0.55584965, "use": 0.39266371}}
+{"term": "previous", "context": {"diagram": 0.33822094, "exercise": 0.45896458, "given": 0.36385254, "state": 0.3993255, "temperatures": 0.55062033, "use": 0.28271159}}
+{"term": "previous exercise", "context": {"given": 0.47588807, "state": 0.51686998, "thermo": 0.48567452, "thermo diagram": 0.52009252}}
+{"term": "principle", "context": {}}
+{"term": "print", "context": {}}
+{"term": "problem", "context": {}}
+{"term": "product", "context": {}}
+{"term": "profile", "context": {"atmosphere": 0.50458096, "fig": 0.45330626, "temperature": 0.36293904, "vertical": 0.63889493}}
+{"term": "program", "context": {}}
+{"term": "project", "context": {}}
+{"term": "proportional", "context": {}}
+{"term": "pull", "context": {"force": 1.0}}
+{"term": "purpose", "context": {}}
+{"term": "quality", "context": {}}
+{"term": "questions", "context": {}}
+{"term": "quickly", "context": {}}
+{"term": "radar", "context": {"based": 0.29385716, "chapter": 0.14784735, "ground": 0.17547312, "ground based": 0.33190918, "microwave": 0.28027581, "rain": 0.14084302, "rainfall": 0.25884603, "remote": 0.36211276, "remote sensors": 0.41374613, "satellites": 0.1739682, "see": 0.21986864, "sensors": 0.2422238, "weather": 0.12134818, "weather radar": 0.36211276}}
+{"term": "radar chapter", "context": {"rain": 0.50132911, "satellites": 0.56564434, "see": 0.65476378}}
+{"term": "radiance", "context": {"satellite": 1.0}}
+{"term": "radiation", "context": {"chapter": 0.19281629, "chapter describe": 0.4406479, "cloud": 0.24601286, "describe": 0.23119012, "emitted": 0.28823078, "infrared": 0.38635583, "law": 0.33206375, "microwave": 0.30030493, "satellite": 0.23119012, "solar": 0.33206375, "surface": 0.12605706, "temperature": 0.10247243, "using": 0.17826029}}
+{"term": "radiation chapter", "context": {"describe": 0.4809455, "law": 0.61995622, "solar": 0.61995622}}
+{"term": "radiation chapter describe", "context": {}}
+{"term": "radiation emitted", "context": {}}
+{"term": "radiative", "context": {"change": 1.0}}
+{"term": "radius", "context": {}}
+{"term": "rain", "context": {"above": 0.14423508, "air parcel": 0.05461223, "all": 0.11575961, "chapter": 0.06205261, "depth": 0.15760194, "distribution": 0.21609604, "drops": 0.21609604, "falls": 0.20358572, "gauge": 0.28458631, "gauges": 0.18424988, "ground": 0.11045066, "heated": 0.21609604, "into": 0.12468088, "liquid": 0.13369444, "liquid water": 0.15494866, "out": 0.16327335, "over": 0.11575961, "parcel": 0.04658046, "precipitation": 0.08517293, "radar": 0.11787312, "radar chapter": 0.21609604, "rate": 0.09940316, "satellites radar": 0.21609604, "satellites radar chapter": 0.24137376, "size": 0.19816121, "size distribution": 0.28458631, "small": 0.14760577, "storm": 0.28458631, "through": 0.23176362, "under": 0.21609604, "used": 0.12232805, "water": 0.06852356}}
+{"term": "rain drops", "context": {}}
+{"term": "rain falls", "context": {"into": 1.0}}
+{"term": "rain gauge", "context": {}}
+{"term": "rain gauges", "context": {"all": 0.36727038, "ground": 0.3578589, "heated": 0.58995365, "liquid": 0.36727038, "liquid water": 0.43674302, "water": 0.2517383}}
+{"term": "rain rate", "context": {}}
+{"term": "rainfall", "context": {"depth": 0.32452252, "determine": 0.47766725, "during": 0.38910027, "intensity": 0.3974448, "over": 0.30125986, "radar": 0.30422798, "rate": 0.27828953, "used": 0.31048431}}
+{"term": "rainfall rate", "context": {"intensity": 1.0}}
+{"term": "range", "context": {}}
+{"term": "rate", "context": {"adiabatic": 0.30794022, "adiabatic lapse": 0.38927539, "chapter": 0.12500695, "constant": 0.25662344, "different": 0.11617118, "each": 0.17528827, "estimate": 0.25662344, "figure": 0.15096765, "intensity": 0.27012152, "lapse": 0.28664183, "latent": 0.33795861, "precipitation": 0.18248173, "rain": 0.11804557, "rainfall": 0.23532505, "size": 0.28664183, "temperatures": 0.25662344, "use": 0.08930366, "water": 0.08137471, "weather": 0.06865187}}
+{"term": "ratio", "context": {"air": 0.0589095, "diagram": 0.19785006, "mixing": 0.27762575, "saturation": 0.40774228, "saturation mixing": 0.50053859, "temperature": 0.135854, "thermo diagram": 0.24337739, "water": 0.14925086, "water mixing": 0.50053859, "why": 0.3361737}}
+{"term": "rawinsonde", "context": {"locations": 0.54930233, "sounding locations": 0.68188521, "soundings": 0.48301089}}
+{"term": "reach", "context": {}}
+{"term": "reaches", "context": {}}
+{"term": "read", "context": {}}
+{"term": "reading", "context": {}}
+{"term": "real", "context": {"large": 1.0}}
+{"term": "reasonable", "context": {"check": 0.74098251, "units": 0.67152432}}
+{"term": "recall", "context": {}}
+{"term": "received", "context": {}}
+{"term": "recent", "context": {}}
+{"term": "reduce", "context": {}}
+{"term": "reduced", "context": {}}
+{"term": "reduces", "context": {}}
+{"term": "region", "context": {}}
+{"term": "regions", "context": {"air": 0.19392239, "changes": 0.56009478, "fig": 0.40862035, "over": 0.54540174, "pressure": 0.42924853}}
+{"term": "related", "context": {}}
+{"term": "relative", "context": {"air": 0.13175231, "air parcel": 0.23920323, "before": 0.58871223, "humidities": 0.58871223, "humidity": 0.31485917, "kpa": 0.28564864, "parcel": 0.22699675}}
+{"term": "relative humidities", "context": {}}
+{"term": "relative humidity", "context": {}}
+{"term": "released", "context": {}}
+{"term": "relevant", "context": {}}
+{"term": "remarks", "context": {}}
+{"term": "remote", "context": {"radar": 0.6806166, "sensors": 0.73263977}}
+{"term": "remote sensors", "context": {"radar": 1.0}}
+{"term": "remotely", "context": {"air": 1.0}}
+{"term": "removing", "context": {}}
+{"term": "replaced", "context": {}}
+{"term": "report", "context": {"aviation": 0.56534882, "metar": 0.58575819, "meteorological": 0.50816618, "weather": 0.28113198}}
+{"term": "reported", "context": {"any": 0.43726609, "cloud": 0.50572381, "observations": 0.5163679, "station": 0.45612332, "weather": 0.27992408}}
+{"term": "resources", "context": {}}
+{"term": "respect", "context": {}}
+{"term": "respectively", "context": {}}
+{"term": "result", "context": {}}
+{"term": "resulting", "context": {}}
+{"term": "results", "context": {}}
+{"term": "reversed", "context": {}}
+{"term": "rewritten", "context": {}}
+{"term": "rhs", "context": {"term": 1.0}}
+{"term": "right", "context": {"align": 0.24409163, "cdot": 0.18323378, "cdot mathrm": 0.30255512, "delta": 0.28787182, "end": 0.25825702, "end align": 0.2835175, "frac": 0.23204906, "left": 0.26674225, "left frac": 0.27545726, "mathrm": 0.25521759, "next": 0.34369458, "side": 0.3763488, "tag": 0.24409163}}
+{"term": "right cdot", "context": {"cdot": 0.53057895, "left": 0.54642594, "mathrm": 0.64800052}}
+{"term": "right right", "context": {}}
+{"term": "right tag", "context": {"align": 0.48928558, "cdot": 0.44750648, "end": 0.51026931, "end align": 0.5476886}}
+{"term": "rise", "context": {}}
+{"term": "rises", "context": {"parcel": 0.53142937, "unsaturated": 0.84710261}}
+{"term": "rising", "context": {"after": 0.45949838, "air": 0.16745969, "air parcel": 0.30403186, "different": 0.30403186, "mixing": 0.43045648, "parcel": 0.28851718, "unsaturated": 0.5544482}}
+{"term": "rotation", "context": {}}
+{"term": "rough", "context": {}}
+{"term": "rougher", "context": {}}
+{"term": "roughly", "context": {"mid": 0.79433096, "troposphere": 0.60748524}}
+{"term": "same", "context": {"a10": 0.37291309, "all": 0.16576674, "bottom": 0.23099422, "diagram": 0.12554164, "each": 0.1848644, "exercise": 0.21271556, "find": 0.12204791, "force": 0.19494482, "give": 0.26569581, "initial": 0.21956599, "lines": 0.22701283, "plotted": 0.27888874, "specified": 0.27888874, "state": 0.16965762, "table": 0.26569581, "temperature": 0.06272515, "thermo": 0.15016281, "thermo diagram": 0.17167147, "top": 0.17584716, "use": 0.08546526, "using": 0.20485824, "why": 0.26569581}}
+{"term": "sample", "context": {"application": 1.0}}
+{"term": "sample application", "context": {}}
+{"term": "satellite", "context": {"air": 0.02719565, "cloud": 0.25616216, "data": 0.20749448, "estimated": 0.46354517, "observations": 0.26342387, "radiance": 0.46354517, "radiation": 0.24633233, "solid": 0.31401018, "surface": 0.16218856, "temperature": 0.10322029, "upper": 0.24633233, "vapor": 0.2270935, "water": 0.116457, "water vapor": 0.26342387}}
+{"term": "satellite observations", "context": {"surface": 1.0}}
+{"term": "satellites", "context": {"advanced": 0.3768304, "atmosphere": 0.12617486, "brightness": 0.27255038, "brightness temperature": 0.29419044, "called": 0.22041037, "chapter": 0.10832253, "fig": 0.09934501, "goes": 0.3768304, "measure": 0.20362503, "microwave": 0.24205043, "other": 0.13935409, "passive": 0.25576504, "radar": 0.17567523, "radar chapter": 0.29419044, "see": 0.21155048, "sensors": 0.20362503, "sounding": 0.15338948, "surface": 0.0747095, "temperature": 0.08255968, "use": 0.07204649, "used": 0.18105053, "weather": 0.08156335}}
+{"term": "satellites radar", "context": {"chapter": 0.5296459, "rain": 0.51565774, "see": 0.67347777}}
+{"term": "satellites radar chapter", "context": {"rain": 0.61743844, "see": 0.78661921}}
+{"term": "saturated", "context": {"adiabats": 0.44279481, "air": 0.12941349, "air parcel": 0.29431169, "dry": 0.38285552, "e12": 0.68941992, "parcel": 0.28051267}}
+{"term": "saturated adiabats", "context": {}}
+{"term": "saturation", "context": {"mixing": 0.54072051, "mixing ratio": 0.60810215, "ratio": 0.58123412}}
+{"term": "saturation mixing", "context": {"ratio": 1.0}}
+{"term": "saturation mixing ratio", "context": {}}
+{"term": "save", "context": {}}
+{"term": "scale", "context": {"log": 1.0}}
+{"term": "scattered", "context": {"signal": 1.0}}
+{"term": "scattering", "context": {"fig": 1.0}}
+{"term": "sea", "context": {"level": 0.86373512, "surface": 0.50394608}}
+{"term": "sea level", "context": {}}
+{"term": "sea surface", "context": {}}
+{"term": "search", "context": {"use": 1.0}}
+{"term": "season", "context": {}}
+{"term": "second", "context": {}}
+{"term": "section", "context": {"chapter": 0.33294952, "cross": 0.66676256, "later": 0.66676256}}
+{"term": "see", "context": {"atmosphere": 0.18750692, "chapter": 0.25792037, "clouds": 0.2802961, "radar": 0.24130564, "radar chapter": 0.37011208, "satellites": 0.2299204, "satellites radar": 0.37011208, "satellites radar chapter": 0.40326049, "very": 0.31344451, "wave": 0.40326049, "weather": 0.10587317}}
+{"term": "see chapter", "context": {}}
+{"term": "segment", "context": {"line": 1.0}}
+{"term": "sensing", "context": {}}
+{"term": "sensor", "context": {}}
+{"term": "sensors", "context": {"ground": 0.25398404, "measure": 0.33743713, "passive": 0.40199024, "radar": 0.30283324, "remote": 0.48732481, "satellites": 0.25210255, "use": 0.17453335, "weather": 0.18631591, "weather satellites": 0.44956366}}
+{"term": "separate", "context": {}}
+{"term": "sequence", "context": {}}
+{"term": "service", "context": {"national": 0.61864336, "national weather": 0.73133188, "weather": 0.28711334}}
+{"term": "set", "context": {}}
+{"term": "several", "context": {}}
+{"term": "shape", "context": {}}
+{"term": "shear", "context": {"turbulence": 0.84901127, "wind": 0.52837474}}
+{"term": "short", "context": {}}
+{"term": "show", "context": {"example": 1.0}}
+{"term": "shown", "context": {"fig": 1.0}}
+{"term": "shows", "context": {"fig": 0.58950186, "plotted": 0.80776702}}
+{"term": "side", "context": {"into": 0.72855676, "right": 0.68498544}}
+{"term": "sign", "context": {}}
+{"term": "signal", "context": {"scattered": 1.0}}
+{"term": "signals", "context": {}}
+{"term": "significant", "context": {"between": 1.0}}
+{"term": "significantly", "context": {}}
+{"term": "similar", "context": {"diagram": 0.46551896, "snow": 0.62246368, "using": 0.49889253, "water": 0.38332403}}
+{"term": "simple", "context": {}}
+{"term": "simplistic", "context": {}}
+{"term": "simultaneously", "context": {}}
+{"term": "site", "context": {"web": 1.0}}
+{"term": "sites", "context": {"web": 1.0}}
+{"term": "situation", "context": {}}
+{"term": "size", "context": {"distribution": 0.61727432, "drops": 0.57369782, "rain": 0.3416119, "rate": 0.4161064}}
+{"term": "size distribution", "context": {"rain": 1.0}}
+{"term": "sketch", "context": {}}
+{"term": "sketched", "context": {}}
+{"term": "skin", "context": {}}
+{"term": "skip", "context": {"content": 0.55103913, "main": 0.55103913, "main content": 0.62666719}}
+{"term": "sky", "context": {}}
+{"term": "slight", "context": {}}
+{"term": "slightly", "context": {}}
+{"term": "slope", "context": {"adiabats": 1.0}}
+{"term": "small", "context": {"air": 0.06448601, "amount": 0.3405455, "because": 0.3405455, "diameter": 0.48447319, "dry": 0.25455955, "into": 0.27843704, "rain": 0.19018818, "usually": 0.48447319, "very": 0.3405455}}
+{"term": "small amount", "context": {}}
+{"term": "small because", "context": {}}
+{"term": "smaller", "context": {}}
+{"term": "smooth", "context": {}}
+{"term": "snow", "context": {"above": 0.26646658, "between": 0.25528039, "depth": 0.25188861, "due": 0.25188861, "during": 0.30816916, "ground": 0.19417915, "liquid": 0.20067689, "similar": 0.33246793, "snowfall": 0.43824546, "some": 0.26255278, "top": 0.20966401, "weight": 0.3853567}}
+{"term": "snow depth", "context": {}}
+{"term": "snowfall", "context": {"snow": 1.0}}
+{"term": "solar", "context": {"chapter": 0.39211659, "radiation": 0.50796125, "radiation chapter": 0.68817596, "surface": 0.33857613}}
+{"term": "solid", "context": {"green": 0.5113258, "isobars": 0.5113258, "lines": 0.38686946, "liquid": 0.31832131, "precipitation": 0.31016417, "satellite": 0.36040757}}
+{"term": "some", "context": {"different": 0.25838094, "fig": 0.25838094, "height": 0.34436709, "locations": 0.52433964, "pressure": 0.27546637, "snow": 0.39744509, "vapor": 0.35721414, "water": 0.20409346, "weather": 0.26430554}}
+{"term": "sometimes", "context": {}}
+{"term": "sound", "context": {}}
+{"term": "sounder", "context": {}}
+{"term": "sounding", "context": {"air": 0.0359421, "both": 0.30142294, "figure": 0.16846163, "humidity": 0.1956005, "internet": 0.24839714, "locations": 0.31985761, "made": 0.37712093, "one": 0.16364783, "plot": 0.20533097, "pressure": 0.14185318, "satellites": 0.16846163, "station": 0.1956005, "temperature": 0.07770142, "upper": 0.21936693, "upper air": 0.27362579, "use": 0.09965209, "using": 0.15763692, "variables": 0.43438425, "wind": 0.16364783}}
+{"term": "sounding locations", "context": {"rawinsonde": 1.0}}
+{"term": "soundings", "context": {"air": 0.09478715, "different": 0.25330801, "estimate": 0.4486461, "rawinsonde": 0.52001641, "surface": 0.21958641, "thermo": 0.29377788, "upper": 0.36514819, "upper air": 0.43277388}}
+{"term": "south", "context": {"due": 0.6204963, "north": 0.78420937}}
+{"term": "specific", "context": {"point": 1.0}}
+{"term": "specified", "context": {"air": 0.15502184, "allow": 0.61934753, "data": 0.43220365, "same": 0.41809027, "temperature": 0.27189807, "using": 0.39604146}}
+{"term": "spectral", "context": {}}
+{"term": "spectrum", "context": {"large": 1.0}}
+{"term": "speed", "context": {"air": 0.09114971, "any": 0.30738791, "calm": 0.50006085, "direction": 0.43142936, "surface": 0.21115981, "wind": 0.35298646, "wind direction": 0.54020769}}
+{"term": "spreadsheet", "context": {"create": 0.60839661, "figure": 0.46284329, "kpa": 0.46542402, "using": 0.44610551}}
+{"term": "standard", "context": {"atmosphere": 0.56217323, "temperature": 0.41631897, "troposphere": 0.71459063}}
+{"term": "standard atmosphere", "context": {"troposphere": 1.0}}
+{"term": "start", "context": {}}
+{"term": "starting", "context": {"air": 0.20496005, "air parcel": 0.43187817, "given": 0.47927713, "initial": 0.60933453, "parcel": 0.41288919}}
+{"term": "starts", "context": {"air": 0.36988019, "air parcel": 0.66936982, "parcel": 0.64430791}}
+{"term": "state", "context": {"air parcel": 0.12317479, "air parcels": 0.31591569, "below": 0.17912866, "diagram": 0.13199413, "due": 0.22751742, "exercise": 0.21725483, "figure": 0.16251706, "given": 0.15009337, "given below": 0.31591569, "gradient": 0.29723717, "initial": 0.2578949, "lcl": 0.21105153, "parcel": 0.11239067, "parcels": 0.29723717, "previous": 0.2819757, "previous exercise": 0.31591569, "same": 0.16593412, "thermo": 0.15607494, "thermo diagram": 0.17711154, "wind": 0.15763959}}
+{"term": "states", "context": {"initial": 1.0}}
+{"term": "statically", "context": {"unstable": 1.0}}
+{"term": "statically unstable", "context": {}}
+{"term": "station", "context": {"air": 0.06736694, "current": 0.38978456, "different": 0.13839402, "fixed": 0.35575946, "humidity": 0.20540177, "near": 0.21528568, "reported": 0.3128929, "sounding": 0.19868489, "surface": 0.11091116, "surface weather": 0.35575946, "type": 0.35575946, "upper": 0.26356807, "upper air": 0.28465742, "weather": 0.16142373, "wind": 0.17294524}}
+{"term": "station near", "context": {}}
+{"term": "stations", "context": {"weather": 1.0}}
+{"term": "stick", "context": {"using": 1.0}}
+{"term": "still", "context": {}}
+{"term": "storm", "context": {"rain": 1.0}}
+{"term": "storms", "context": {}}
+{"term": "straight", "context": {"line": 1.0}}
+{"term": "straight line", "context": {}}
+{"term": "stratosphere", "context": {}}
+{"term": "strength", "context": {}}
+{"term": "strong", "context": {"winds": 1.0}}
+{"term": "strong winds", "context": {}}
+{"term": "successive", "context": {}}
+{"term": "sum", "context": {}}
+{"term": "summary", "context": {"brief": 1.0}}
+{"term": "summer", "context": {}}
+{"term": "suppose", "context": {"air": 0.22305832, "dry": 0.50064707, "dry air": 0.83641945}}
+{"term": "surface", "context": {"air soundings": 0.2003237, "all": 0.06253768, "along": 0.12140514, "amounts": 0.23978299, "atmosphere": 0.05008821, "between": 0.1032763, "black": 0.1772415, "causes": 0.1772415, "cloud": 0.09832294, "constant": 0.13778222, "cover": 0.23978299, "data": 0.06512575, "earth": 0.11965338, "either": 0.23978299, "estimate": 0.13778222, "evaporation": 0.2003237, "fig": 0.05286572, "find": 0.03345755, "humidity": 0.09832294, "kpa": 0.05768985, "meteorological": 0.10870209, "microwaves": 0.2003237, "near": 0.10502806, "observations": 0.1032763, "ocean": 0.23978299, "one": 0.05322264, "over": 0.08561989, "radiation": 0.09161782, "satellite": 0.11063202, "satellite observations": 0.23978299, "satellites": 0.05653975, "sea": 0.2003237, "solar": 0.16086442, "soundings": 0.12140514, "speed": 0.12140514, "station": 0.07524074, "temperature": 0.01708047, "tropics": 0.23978299, "troposphere": 0.10870209, "upper": 0.09161782, "upper air": 0.12900678, "upper air soundings": 0.23978299, "warm": 0.16086442, "water": 0.02610949, "weather": 0.01632645, "wind": 0.05322264, "winds": 0.0801941, "winds over": 0.23978299}}
+{"term": "surface air", "context": {"near": 1.0}}
+{"term": "surface causes", "context": {"fig": 0.55644088, "warm": 0.83088721}}
+{"term": "surface observations", "context": {}}
+{"term": "surface temperature", "context": {}}
+{"term": "surface weather", "context": {"data": 0.62447519, "station": 0.65179265, "weather": 0.43034531}}
+{"term": "surface winds", "context": {}}
+{"term": "symbol", "context": {}}
+{"term": "synoptic", "context": {"pressure": 1.0}}
+{"term": "synthesize", "context": {}}
+{"term": "system", "context": {"air": 1.0}}
+{"term": "systems", "context": {}}
+{"term": "table", "context": {"air": 0.10277283, "different": 0.25287597, "dry": 0.33347543, "listed": 0.54495371, "numbers": 0.54495371, "same": 0.30268041, "used": 0.35877724}}
+{"term": "tag", "context": {"align": 0.28007944, "cdot": 0.24896352, "delta": 0.32838035, "end": 0.29570755, "end align": 0.32357641, "frac": 0.26679336, "lambda": 0.28299286, "lambda cdot": 0.31468387, "left": 0.25968147, "left frac": 0.27865779, "right": 0.26929638, "text": 0.30281944}}
+{"term": "temperature", "context": {"absolute": 0.19321843, "air parcel": 0.01333493, "air temperature": 0.23483956, "altitude": 0.12244422, "atmosphere": 0.03475204, "both": 0.1381983, "bottom": 0.09364749, "brightness": 0.15159731, "bulb": 0.19321843, "calculate": 0.10997618, "called": 0.10997618, "change": 0.10290371, "cloud": 0.08562939, "cooling": 0.09657717, "corresponding": 0.12725051, "data": 0.05061344, "determine": 0.19321843, "dew": 0.14234108, "dew point": 0.16887163, "dewpoint": 0.16887163, "different": 0.01333493, "emitted": 0.11799429, "equation": 0.08562939, "equivalent": 0.10633588, "equivalent potential": 0.23483956, "falling": 0.12725051, "figure": 0.04155704, "find": 0.04155704, "function": 0.14679102, "given": 0.03264493, "ground": 0.04277014, "heat": 0.1138515, "humidity": 0.06128259, "kpa": 0.06711694, "layers": 0.16887163, "measure": 0.09657717, "microwaves": 0.19321843, "mixing": 0.07637316, "mixing ratio": 0.10997618, "only": 0.08818495, "parcel": 0.00559895, "plot": 0.06835506, "plotted": 0.12725051, "point": 0.13432298, "potential": 0.11799429, "potential temperature": 0.1381983, "precipitation": 0.06711694, "pressure": 0.06383815, "profile": 0.15159731, "radiation": 0.07855692, "ratio": 0.09657717, "same": 0.04400826, "satellite": 0.07426605, "satellites": 0.06590384, "sounding": 0.0564763, "specified": 0.12725051, "standard": 0.16887163, "surface": 0.01801625, "top": 0.07930285, "used": 0.07855692, "vertical": 0.09085412, "virtual": 0.23483956, "warmer": 0.15961541, "wet": 0.16887163, "wet bulb": 0.23483956}}
+{"term": "temperature humidity", "context": {}}
+{"term": "temperature profile", "context": {"atmosphere": 1.0}}
+{"term": "temperature sounding", "context": {}}
+{"term": "temperatures", "context": {"lapse": 0.45766386, "lapse rate": 0.48373347, "previous": 0.42092081, "rate": 0.31411168, "thick": 0.48373347, "use": 0.21611842}}
+{"term": "temperatures use", "context": {}}
+{"term": "term", "context": {"advection": 0.45723116, "first": 0.62886392, "rhs": 0.62886392}}
+{"term": "terms", "context": {"advection": 0.55284426, "all": 0.4210076, "change": 0.52446784, "equation": 0.49198507}}
+{"term": "test", "context": {"help": 1.0}}
+{"term": "texas", "context": {"weather": 1.0}}
+{"term": "text", "context": {"align": 0.33956601, "begin": 0.38834125, "begin align": 0.41189342, "cdot": 0.30467423, "end": 0.35709056, "end align": 0.38834125, "tag": 0.33956601, "using": 0.27888303}}
+{"term": "there", "context": {"changes": 0.59316121, "only": 0.61416983, "other": 0.52053357}}
+{"term": "thereby", "context": {}}
+{"term": "thermal", "context": {}}
+{"term": "thermo", "context": {"air parcel": 0.11182099, "below": 0.17192037, "chapter": 0.12255121, "diagram": 0.12129374, "diagrams": 0.26852778, "different": 0.11182099, "each": 0.18361318, "equations": 0.22789073, "exercise": 0.21287124, "figure": 0.15407805, "final": 0.23645987, "find": 0.11762352, "lcl": 0.20620834, "learn": 0.29877931, "mixing": 0.20620834, "mixing ratio": 0.25652225, "one": 0.14883922, "parcel": 0.10023789, "previous exercise": 0.31884169, "same": 0.15774827, "soundings": 0.25652225, "state": 0.16763823, "types": 0.30825206, "use": 0.0791929, "using": 0.14229757, "water": 0.06956393}}
+{"term": "thermo diagram", "context": {"air parcel": 0.14060381, "below": 0.20346978, "different": 0.14060381, "equations": 0.26201666, "exercise": 0.24630577, "final": 0.27098027, "find": 0.14667345, "lcl": 0.23933615, "mixing": 0.23933615, "mixing ratio": 0.29196619, "one": 0.17932612, "parcel": 0.1284875, "previous exercise": 0.35715442, "ratio": 0.27098027, "same": 0.18864529, "state": 0.19899052, "types": 0.34607731, "use": 0.10647374, "using": 0.17248334, "water": 0.09640151}}
+{"term": "thermo diagrams", "context": {"chapter": 0.55617429, "learn": 0.83106567}}
+{"term": "thick", "context": {"layer": 0.48458794, "line": 0.58025512, "temperatures": 0.65458271}}
+{"term": "thin", "context": {}}
+{"term": "three", "context": {}}
+{"term": "through", "context": {"air": 0.31821747, "atmosphere": 0.66356736, "rain": 0.67706425}}
+{"term": "thunderstorm", "context": {"chapters": 0.85398933, "more": 0.52029053}}
+{"term": "thunderstorm chapters", "context": {}}
+{"term": "thunderstorms", "context": {"very": 1.0}}
+{"term": "thus", "context": {"fig": 0.60267457, "only": 0.79798707}}
+{"term": "time", "context": {"chapter": 0.37130955, "day": 0.60997435, "over": 0.47620527, "use": 0.31258962, "wind": 0.40691126}}
+{"term": "times", "context": {"air": 0.13014177, "cdot": 0.36036138, "cdot mathrm": 0.51994602, "depth": 0.43023281, "mathrm": 0.45663511, "observations": 0.43502074}}
+{"term": "tips", "context": {}}
+{"term": "together", "context": {}}
+{"term": "top", "context": {"air": 0.00036567, "atmosphere": 0.16236091, "between": 0.24217924, "bottom": 0.30536924, "called": 0.26938484, "cloud": 0.23474583, "cloud top": 0.44703218, "falling": 0.29396161, "find": 0.13740361, "heat": 0.27489839, "layer": 0.21016906, "left": 0.19326875, "out": 0.28079247, "plot": 0.21016906, "same": 0.17553005, "snow": 0.23474583, "temperature": 0.11282684, "use": 0.10088693}}
+{"term": "tornado", "context": {}}
+{"term": "total", "context": {"atmosphere": 0.38123675, "each": 0.48244996, "earth": 0.44440935, "object": 0.5870283, "water": 0.2824866}}
+{"term": "total water", "context": {}}
+{"term": "totally", "context": {"air": 1.0}}
+{"term": "touching", "context": {}}
+{"term": "toward", "context": {}}
+{"term": "transfer", "context": {}}
+{"term": "trapped", "context": {}}
+{"term": "tropics", "context": {"surface": 1.0}}
+{"term": "troposphere", "context": {"atmosphere": 0.21795944, "near": 0.26498712, "over": 0.27041066, "roughly": 0.43973436, "standard": 0.40566083, "standard atmosphere": 0.49798344, "surface": 0.16046405, "vapor": 0.25989249, "water": 0.14848896, "water vapor": 0.29647473}}
+{"term": "tropospheric", "context": {}}
+{"term": "true", "context": {}}
+{"term": "turbulence", "context": {"air": 0.31948521, "shear": 0.94759126}}
+{"term": "turbulent", "context": {"boundary": 0.52515866, "boundary layer": 0.59335036, "layer": 0.38877525, "why": 0.47010375}}
+{"term": "two", "context": {"above": 0.62538098, "each": 0.59445671, "other": 0.50548972}}
+{"term": "type", "context": {"station": 0.53761661, "weather": 0.35496072, "weather station": 0.76483415}}
+{"term": "types", "context": {"diagram": 0.45813413, "different": 0.50190835, "thermo": 0.50009637, "thermo diagram": 0.5367539}}
+{"term": "typical", "context": {"air": 0.36790229, "during": 0.92986445}}
+{"term": "under", "context": {"any": 0.53105462, "conditions": 0.71760311, "rain": 0.45058491}}
+{"term": "understand", "context": {"help": 1.0}}
+{"term": "uniform", "context": {}}
+{"term": "unit", "context": {"per": 0.86360946, "pressure": 0.50416138}}
+{"term": "units", "context": {"agrees": 0.36805619, "check": 0.37462067, "equations": 0.27003318, "equivalent": 0.28948482, "number": 0.34635232, "per": 0.39864606, "physics": 0.36010738, "reasonable": 0.39864606}}
+{"term": "unless", "context": {}}
+{"term": "unsaturated", "context": {"air": 0.16091322, "air parcel": 0.33906564, "parcel": 0.32415747, "rises": 0.68572298, "rising": 0.53277327}}
+{"term": "unsaturated air", "context": {"parcel": 1.0}}
+{"term": "unsaturated air parcel", "context": {}}
+{"term": "unstable", "context": {"statically": 1.0}}
+{"term": "upon", "context": {}}
+{"term": "upper", "context": {"air": 0.0724737, "air sounding": 0.50787906, "air soundings": 0.44530346, "give": 0.33220714, "one": 0.24863098, "satellite": 0.26646359, "sounding": 0.23971745, "soundings": 0.32015226, "station": 0.28354788, "surface": 0.14529002, "use": 0.14209402, "weather": 0.11691125}}
+{"term": "upper air", "context": {"one": 0.37835392, "sounding": 0.41696875, "soundings": 0.52913497, "station": 0.42704548, "surface": 0.28528986, "use": 0.28083305, "weather": 0.24571572}}
+{"term": "upper air sounding", "context": {}}
+{"term": "upper air soundings", "context": {"surface": 1.0}}
+{"term": "upward", "context": {}}
+{"term": "usa", "context": {"used": 0.83857031, "weather": 0.54479339}}
+{"term": "use", "context": {"acquire": 0.15005014, "additional": 0.21917126, "after": 0.11191404, "all": 0.06688955, "along": 0.13195011, "atmosphere": 0.05313033, "below": 0.07274649, "calculate": 0.13195011, "computer": 0.26278183, "dew": 0.14035148, "dew point": 0.16815016, "dewpoint": 0.19366071, "diagram": 0.03731844, "diagrams": 0.14035148, "equations": 0.11191404, "fig": 0.0306895, "figure": 0.08577115, "find": 0.07836063, "given": 0.0509225, "gradient": 0.16152122, "ground": 0.06153169, "humidity": 0.08092902, "initial": 0.10643956, "initial state": 0.14501411, "instructor": 0.19366071, "internet": 0.12113785, "kpa": 0.06153169, "lapse": 0.17556068, "lapse rate": 0.19366071, "line": 0.11191404, "map": 0.17556068, "methods": 0.19366071, "one": 0.05659451, "online": 0.26278183, "other": 0.08966415, "other satellites": 0.21917126, "parcel": 0.02258376, "pressures": 0.19366071, "previous": 0.15005014, "rate": 0.07589299, "same": 0.06282899, "satellites": 0.06026061, "search": 0.26278183, "sensors": 0.11791065, "sounding": 0.07589299, "temperatures": 0.15005014, "thermo": 0.05541847, "thermo diagram": 0.07123035, "time": 0.16152122, "top": 0.07430007, "upper": 0.09902904, "upper air": 0.14035148, "weather": 0.01581669, "winds": 0.08640349}}
+{"term": "use online", "context": {}}
+{"term": "used", "context": {"create": 0.33000736, "estimate": 0.35677804, "measure": 0.27151125, "more": 0.24951374, "one": 0.21855332, "rain": 0.18259472, "rainfall": 0.33000736, "satellites": 0.22397562, "table": 0.34243332, "temperature": 0.12174263, "usa": 0.45901103, "water": 0.17423301, "weather": 0.12051008}}
+{"term": "useful", "context": {}}
+{"term": "uses", "context": {}}
+{"term": "using", "context": {"calculate": 0.2094954, "density": 0.24467229, "diagram": 0.0969244, "equation": 0.17914881, "figure": 0.15456229, "find": 0.1242157, "give": 0.2194894, "given": 0.11310737, "measuring": 0.31325105, "number": 0.26137323, "other": 0.1288467, "plot": 0.15761757, "radiation": 0.17033347, "same": 0.17914881, "similar": 0.26137323, "sounding": 0.14281152, "specified": 0.23102664, "spreadsheet": 0.26137323, "stick": 0.36512888, "text": 0.2094954, "thermo": 0.11845564, "thermo diagram": 0.13726499, "vapor": 0.15308018, "water": 0.08420849, "water vapor": 0.18566108}}
+{"term": "usually", "context": {"small": 1.0}}
+{"term": "valid", "context": {}}
+{"term": "value", "context": {"air": 0.07939943, "equation": 0.35074664, "force": 0.32229356, "lcl": 0.33550043, "mass": 0.48785753, "values": 0.39084901, "vapor": 0.31629751, "water": 0.18518267, "water vapor": 0.35935247}}
+{"term": "values", "context": {"air": 0.10257328, "different": 0.27411558, "equations": 0.4179616, "find": 0.28130669, "kpa": 0.3287361, "lcl": 0.39109047, "point": 0.45344484, "value": 0.44032104}}
+{"term": "vapor", "context": {"air": 0.01516492, "condensation": 0.32761749, "constant": 0.32761749, "cooling": 0.28117466, "equations": 0.27250932, "liquid": 0.20744716, "liquid water": 0.26459849, "mixing": 0.25058355, "more": 0.2228191, "one": 0.19257043, "satellite": 0.24739314, "some": 0.28117466, "troposphere": 0.28117466, "using": 0.18595535, "value": 0.29075374, "water": 0.17542425}}
+{"term": "vapor condensation", "context": {"cooling": 0.84026222, "water": 0.54218023}}
+{"term": "variable", "context": {"along": 0.66368914, "graph": 0.74800851}}
+{"term": "variables", "context": {"sounding": 1.0}}
+{"term": "variations", "context": {}}
+{"term": "variety", "context": {}}
+{"term": "various", "context": {}}
+{"term": "vary", "context": {}}
+{"term": "vector", "context": {"motion": 1.0}}
+{"term": "vectors", "context": {}}
+{"term": "velocity", "context": {}}
+{"term": "version", "context": {}}
+{"term": "vertical", "context": {"advection": 0.33254576, "along": 0.32111476, "called": 0.32111476, "corresponding": 0.34574188, "direction": 0.34574188, "fig": 0.18333829, "function": 0.33888979, "line": 0.29385342, "profile": 0.38045185, "temperature": 0.12952604, "wind": 0.21858498}}
+{"term": "vertical advection", "context": {}}
+{"term": "vertical profile", "context": {"fig": 1.0}}
+{"term": "vertically", "context": {"horizontally": 1.0}}
+{"term": "very", "context": {"air": 0.1073708, "atmosphere": 0.27587801, "exposition": 0.57199265, "see": 0.34070597, "small": 0.37673742, "thunderstorms": 0.57199265}}
+{"term": "very small", "context": {}}
+{"term": "via", "context": {}}
+{"term": "view", "context": {}}
+{"term": "virtual", "context": {"temperature": 1.0}}
+{"term": "virtual temperature", "context": {}}
+{"term": "visibility", "context": {}}
+{"term": "visible", "context": {"fig": 0.5444518, "light": 0.83879213}}
+{"term": "visible light", "context": {}}
+{"term": "volume", "context": {}}
+{"term": "warm", "context": {"air": 0.18084614, "causes": 0.59822693, "fig": 0.30794094, "surface": 0.31667793, "surface causes": 0.64366659}}
+{"term": "warm air", "context": {}}
+{"term": "warmer", "context": {"air": 0.346612, "falling": 0.83467136, "temperature": 0.42799981}}
+{"term": "water", "context": {"adding": 0.24277988, "all": 0.0570353, "allow": 0.14676481, "amount": 0.160077, "atmosphere": 0.04398884, "chapter": 0.02983043, "cloud": 0.09453653, "condensation": 0.13588796, "density": 0.14676481, "depth": 0.09707553, "describe": 0.08324682, "diagram": 0.02899605, "due": 0.09707553, "each": 0.07034749, "equation": 0.09453653, "equivalent": 0.13929789, "estimate": 0.13588796, "find": 0.02656071, "form": 0.15305036, "gauges": 0.12257577, "get": 0.1772394, "give": 0.12669172, "hold": 0.20142844, "humid": 0.16804315, "individual": 0.20142844, "instead": 0.24277988, "into": 0.08976138, "liquid": 0.09838673, "mixing": 0.08534028, "mixing ratio": 0.11872556, "more": 0.10847341, "more humid": 0.20142844, "must": 0.24277988, "one": 0.07146261, "part": 0.21230529, "precipitable": 0.24277988, "precipitation": 0.05195499, "rain": 0.06557234, "rain gauges": 0.13588796, "rate": 0.06557234, "ratio": 0.10541338, "satellite": 0.08324682, "similar": 0.160077, "some": 0.10541338, "surface": 0.02736149, "thermo": 0.04615845, "thermo diagram": 0.06115124, "total": 0.14107884, "troposphere": 0.10541338, "used": 0.11169892, "using": 0.06712197, "value": 0.11169892, "vapor": 0.11510885, "vapor condensation": 0.20142844, "weight": 0.20142844}}
+{"term": "water equivalent", "context": {"liquid": 1.0}}
+{"term": "water mixing", "context": {"ratio": 1.0}}
+{"term": "water mixing ratio", "context": {}}
+{"term": "water vapor", "context": {"air": 0.05658249, "cloud": 0.31439844, "condensation": 0.37953524, "constant": 0.37953524, "cooling": 0.33153166, "more": 0.27121503, "one": 0.23994982, "satellite": 0.29661489, "troposphere": 0.33153166, "using": 0.23311244, "value": 0.34143265}}
+{"term": "water vapor condensation", "context": {"cooling": 1.0}}
+{"term": "wave", "context": {"atmosphere": 0.64857749, "see": 0.76114863}}
+{"term": "waves", "context": {}}
+{"term": "way", "context": {"all": 1.0}}
+{"term": "ways", "context": {}}
+{"term": "weather", "context": {"acquire": 0.12430226, "after": 0.08852553, "all": 0.04628657, "any": 0.05035882, "associated": 0.11520363, "aviation": 0.12430226, "based": 0.13506366, "between": 0.08852553, "called": 0.10732203, "changes": 0.10036997, "chapter": 0.01937046, "climate": 0.14351009, "codes": 0.10732203, "create": 0.10732203, "current": 0.18914707, "data": 0.04896995, "describe": 0.09615216, "describe any": 0.14823455, "different": 0.0362584, "fig": 0.01232611, "force": 0.06640951, "ground": 0.06519248, "ground based": 0.16521478, "handbook": 0.18914707, "hourly": 0.23005959, "internet": 0.12111098, "map": 0.14823455, "maps": 0.23005959, "measure": 0.09415114, "metar": 0.13506366, "meteorological": 0.09415114, "microwave": 0.12430226, "national": 0.16521478, "near": 0.0903418, "observations": 0.08852553, "observed": 0.16521478, "only": 0.0859018, "other": 0.04371989, "passive": 0.13506366, "precipitation": 0.06519248, "pressure": 0.04498928, "radar": 0.09615216, "rate": 0.05473299, "report": 0.14823455, "reported": 0.13506366, "satellites": 0.06400003, "see": 0.07643768, "sensors": 0.11808343, "service": 0.16521478, "some": 0.13506366, "station": 0.11354086, "stations": 0.23005959, "surface": 0.01692773, "surface weather": 0.16521478, "texas": 0.23005959, "type": 0.16521478, "upper": 0.07643768, "upper air": 0.11520363, "usa": 0.18914707, "use": 0.01483816, "used": 0.07643768, "weather maps": 0.23005959, "wind": 0.03662846}}
+{"term": "weather data", "context": {}}
+{"term": "weather map", "context": {}}
+{"term": "weather maps", "context": {"weather": 1.0}}
+{"term": "weather radar", "context": {"ground": 0.66570077, "radar": 0.74621879}}
+{"term": "weather satellites", "context": {"measure": 0.51636735, "passive": 0.64466124, "sensors": 0.56371681}}
+{"term": "weather service", "context": {"national": 1.0}}
+{"term": "weather station", "context": {"near": 0.52003156, "type": 0.71981858, "wind": 0.45981342}}
+{"term": "weather stations", "context": {}}
+{"term": "web", "context": {"allow": 0.48022719, "site": 0.62023457, "sites": 0.62023457}}
+{"term": "web site", "context": {}}
+{"term": "web sites", "context": {}}
+{"term": "weight", "context": {"snow": 0.83132885, "water": 0.55578084}}
+{"term": "west", "context": {}}
+{"term": "wet", "context": {"bulb": 0.64310699, "bulb temperature": 0.71236125, "temperature": 0.28098904}}
+{"term": "wet bulb", "context": {"temperature": 1.0}}
+{"term": "wet bulb temperature", "context": {}}
+{"term": "while", "context": {"fig": 0.45464647, "others": 0.89067198}}
+{"term": "while others", "context": {}}
+{"term": "white", "context": {"because": 1.0}}
+{"term": "whole", "context": {}}
+{"term": "why", "context": {"dry": 0.30542452, "equation": 0.33911565, "humidity": 0.30290895, "labels": 0.56100967, "ratio": 0.35539637, "same": 0.27721988, "turbulent": 0.42670049}}
+{"term": "wind", "context": {"air": 0.03082316, "already": 0.36684887, "blowing": 0.28545111, "changes": 0.17401185, "direction": 0.23409484, "fig": 0.09353449, "figure": 0.12835773, "fixed": 0.28545111, "given": 0.11736108, "humidity": 0.15269707, "layer": 0.13138229, "north": 0.28545111, "pressure": 0.1044941, "shear": 0.3154926, "sounding": 0.14676659, "speed": 0.26413633, "state": 0.13953242, "station": 0.15269707, "surface": 0.06926928, "time": 0.2476033, "vertical": 0.18918536, "weather": 0.04597861, "weather station": 0.28545111, "winds": 0.15914387}}
+{"term": "wind direction", "context": {"changes": 0.67064093, "speed": 0.74178214}}
+{"term": "wind shear", "context": {}}
+{"term": "wind speed", "context": {"air": 0.45692885, "any": 0.88950325}}
+{"term": "winds", "context": {"air": 0.01533522, "because": 0.28333173, "blowing": 0.30576558, "calm": 0.33738432, "gradient": 0.29754942, "horizontal": 0.32173574, "humidity": 0.19766039, "layer": 0.17522654, "location": 0.31495047, "only": 0.23259799, "over": 0.21187808, "pressure": 0.14692666, "strong": 0.42305565, "surface": 0.10985245, "use": 0.10709176, "wind": 0.16749929}}
+{"term": "winds over", "context": {"surface": 1.0}}
+{"term": "winter", "context": {}}
+{"term": "within", "context": {}}
+{"term": "without", "context": {}}
+{"term": "wmo", "context": {"international": 0.35056265, "meteorological": 0.32172987, "meteorological organization": 0.3958007, "organization": 0.33024697, "world": 0.3958007, "world meteorological": 0.41905625, "world meteorological organization": 0.41905625}}
+{"term": "work", "context": {}}
+{"term": "works", "context": {}}
+{"term": "world", "context": {"meteorological": 0.46350451, "meteorological organization": 0.55706082, "organization": 0.47426217, "wmo": 0.4999222}}
+{"term": "world meteorological", "context": {"international": 0.58667516, "organization": 0.55823338, "wmo": 0.58667516}}
+{"term": "world meteorological organization", "context": {"codes": 0.5673073, "international": 0.5823068, "wmo": 0.5823068}}
+{"term": "write", "context": {}}
+{"term": "written", "context": {}}
+{"term": "www", "context": {}}
+{"term": "year", "context": {}}
+{"term": "zero", "context": {"air": 0.22188139, "cannot": 0.83200623, "force": 0.50846267}}

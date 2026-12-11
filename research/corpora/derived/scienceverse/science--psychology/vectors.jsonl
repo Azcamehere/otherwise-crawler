@@ -1,0 +1,1489 @@
+{"term": "abilities", "context": {"reading": 1.0}}
+{"term": "ability", "context": {"identification": 0.73072746, "olfactory": 0.68266931}}
+{"term": "about", "context": {"bad": 0.51304052, "bad news": 0.51304052, "face": 0.37156696, "influence": 0.3427176, "news": 0.46697055}}
+{"term": "about face", "context": {}}
+{"term": "absence", "context": {"role": 1.0}}
+{"term": "abstract", "context": {"art": 0.307506, "artworks": 0.35951351, "composition": 0.35951351, "concepts": 0.46253654, "future": 0.30045731, "image": 0.35951351, "image composition": 0.38089272, "words": 0.2615268}}
+{"term": "abstract art", "context": {}}
+{"term": "abstract artworks", "context": {"composition": 0.56810096, "image": 0.56810096, "image composition": 0.595418}}
+{"term": "abstract concepts", "context": {"future": 1.0}}
+{"term": "accelerates", "context": {"visual": 1.0}}
+{"term": "access", "context": {"open": 1.0}}
+{"term": "account", "context": {"face": 1.0}}
+{"term": "accounts", "context": {}}
+{"term": "accuracy", "context": {"integrated": 0.35727706, "integrated speed": 0.403016, "measures": 0.35115517, "precision": 0.51632163, "speed": 0.34494738, "tracking": 0.29606265, "utility": 0.33673645}}
+{"term": "accuracy measures", "context": {"integrated": 0.50452802, "integrated speed": 0.56061808, "speed": 0.44876842, "utility": 0.47933887}}
+{"term": "accurate", "context": {}}
+{"term": "acquired", "context": {}}
+{"term": "acquisition", "context": {}}
+{"term": "across", "context": {"analysis": 0.37279252, "development": 0.64414222, "effects": 0.21245292, "temporal": 0.34663818, "temporal recalibration": 0.52991723}}
+{"term": "across development", "context": {}}
+{"term": "action", "context": {"binding": 0.57422347, "control": 0.52969783, "effects": 0.33542441, "temporal": 0.52647704}}
+{"term": "action control", "context": {}}
+{"term": "actions", "context": {"temporal": 1.0}}
+{"term": "activation", "context": {}}
+{"term": "active", "context": {}}
+{"term": "activity", "context": {"order": 1.0}}
+{"term": "adaptation", "context": {"face": 0.68289815, "temporal": 0.63607233, "visual": 0.35925215}}
+{"term": "adaptive", "context": {}}
+{"term": "adolescents", "context": {"disabilities": 0.5571064, "intellectual": 0.5571064, "intellectual disabilities": 0.61584489}}
+{"term": "adult", "context": {}}
+{"term": "adults", "context": {"auditory": 0.16672321, "autism": 0.25858684, "autistic": 0.36192007, "between": 0.1081652, "between school": 0.31411936, "children": 0.26848608, "cognitive": 0.12726513, "cognitive performance": 0.31411936, "function": 0.25737999, "older": 0.30208394, "olfactory": 0.25093026, "perception": 0.06835788, "school": 0.25657341, "task": 0.07417641, "young": 0.28615774, "younger": 0.31411936}}
+{"term": "advantage", "context": {}}
+{"term": "advantages", "context": {}}
+{"term": "aesthetic", "context": {"appreciation": 1.0}}
+{"term": "aesthetic appreciation", "context": {}}
+{"term": "aesthetics", "context": {"symmetry": 1.0}}
+{"term": "affect", "context": {"evidence": 0.52394512, "processing": 0.50010086, "tasks": 0.68947852}}
+{"term": "affected", "context": {"perception": 1.0}}
+{"term": "affective", "context": {"cognitive": 1.0}}
+{"term": "affects", "context": {"color": 0.75596904, "perception": 0.65460737}}
+{"term": "after", "context": {"training": 1.0}}
+{"term": "afterimages", "context": {}}
+{"term": "against", "context": {"effects": 0.30473894, "evidence": 0.43572925, "shield": 0.84692042}}
+{"term": "age", "context": {"categorization": 0.6010735, "children": 0.35917144, "differences": 0.26239148, "integration": 0.37627767, "related": 0.48681122, "stimulus": 0.24957402}}
+{"term": "age children", "context": {}}
+{"term": "age related", "context": {"differences": 0.61122256, "integration": 0.79145877}}
+{"term": "aged", "context": {"children": 1.0}}
+{"term": "alertness", "context": {"phasic": 1.0}}
+{"term": "all", "context": {}}
+{"term": "altered", "context": {}}
+{"term": "alternating", "context": {}}
+{"term": "alternative", "context": {}}
+{"term": "ambient", "context": {}}
+{"term": "ambiguous", "context": {}}
+{"term": "amodal", "context": {"completion": 0.84115761, "illusion": 0.54079005}}
+{"term": "amodal completion", "context": {}}
+{"term": "among", "context": {"eye": 0.52305981, "people": 0.85229598}}
+{"term": "amp", "context": {}}
+{"term": "analyses", "context": {}}
+{"term": "analysis", "context": {"across": 0.22244916, "between": 0.09713345, "effect": 0.09210449, "effects": 0.06436975, "event": 0.23573542, "latent": 0.32542287, "memory": 0.01077222, "meta": 0.26539279, "mixed": 0.25726363, "mixed effects": 0.28241918, "network": 0.32542287, "power": 0.32542287, "quantitative": 0.23709351, "review": 0.24591513, "systematic": 0.23941549, "systematic review": 0.25726363, "time": 0.12882478, "tutorial": 0.23941549, "using": 0.15678441}}
+{"term": "analytic", "context": {}}
+{"term": "analyzing", "context": {}}
+{"term": "angle", "context": {}}
+{"term": "angular", "context": {}}
+{"term": "animacy", "context": {}}
+{"term": "animals", "context": {}}
+{"term": "app", "context": {}}
+{"term": "apparent", "context": {"motion": 1.0}}
+{"term": "apparent motion", "context": {}}
+{"term": "appearance", "context": {"color": 0.58689563, "illusion": 0.60399975, "motion": 0.53920109}}
+{"term": "application", "context": {}}
+{"term": "appreciation", "context": {"aesthetic": 1.0}}
+{"term": "approach", "context": {"bayesian": 0.55712949, "ecological": 0.66243608, "effects": 0.22690429, "model": 0.44642985}}
+{"term": "april", "context": {"meeting": 1.0}}
+{"term": "area", "context": {}}
+{"term": "arithmetic", "context": {}}
+{"term": "arm", "context": {}}
+{"term": "arousal", "context": {"attention": 0.30718841, "concreteness": 0.58048657, "effects": 0.24838527, "valence": 0.58162929, "words": 0.41071004}}
+{"term": "array", "context": {"optic": 1.0}}
+{"term": "art", "context": {"abstract": 0.28295444, "contemporary": 0.43638617, "defined": 0.31386209, "museum": 0.43638617, "perception": 0.14529234, "proprioceptive": 0.36126087, "stereoscopic": 0.43638617, "why": 0.31386209}}
+{"term": "artworks", "context": {"abstract": 0.43432045, "composition": 0.51130133, "image": 0.51130133, "image composition": 0.53712908}}
+{"term": "asia", "context": {"pacific": 0.83197042, "vision": 0.55481998}}
+{"term": "asia pacific", "context": {"vision": 1.0}}
+{"term": "aspects", "context": {}}
+{"term": "assessed", "context": {}}
+{"term": "assessing", "context": {"control": 1.0}}
+{"term": "assessment", "context": {"perception": 1.0}}
+{"term": "assimilation", "context": {}}
+{"term": "associated", "context": {"perception": 1.0}}
+{"term": "association", "context": {"between": 0.26168005, "comparison": 0.54229501, "comparison between": 0.62270651, "lexical": 0.49967617}}
+{"term": "associations", "context": {"between": 0.21130199, "between physical": 0.41617893, "color": 0.29911764, "colour": 0.43556975, "olfactory": 0.41358454, "physical": 0.38692489, "response": 0.22528224, "size": 0.26067373, "stimulus": 0.25196879}}
+{"term": "associations between", "context": {"physical": 1.0}}
+{"term": "associations between physical", "context": {}}
+{"term": "assumed", "context": {}}
+{"term": "asymmetric", "context": {}}
+{"term": "asymmetries", "context": {"during": 1.0}}
+{"term": "asymmetries during", "context": {}}
+{"term": "asynchrony", "context": {"audiovisual": 0.28765575, "rapid": 0.33612169, "rapid temporal": 0.43624462, "rapid temporal recalibration": 0.46068228, "recalibration": 0.3950023, "temporal": 0.26754752, "temporal recalibration": 0.4172893}}
+{"term": "attention", "context": {"arousal": 0.25916844, "audiovisual": 0.14231089, "auditory": 0.19668803, "based": 0.1430645, "between": 0.06357453, "comprehension": 0.21765169, "effects": 0.07016196, "evidence": 0.10214765, "face": 0.1474407, "food": 0.42192525, "memory": 0.08136883, "modulates": 0.16541746, "pupillometry": 0.42192525, "response": 0.07180544, "role": 0.19983436, "selective": 0.33931077, "spatial": 0.2430277, "stimuli": 0.20301352, "study": 0.1588203, "task": 0.01659912, "temporal": 0.12585504, "tracking": 0.1862584, "visual": 0.08180309, "working": 0.11280097, "working memory": 0.13764086}}
+{"term": "attention evidence", "context": {}}
+{"term": "attention modulates", "context": {"effect": 1.0}}
+{"term": "attentional", "context": {"audiovisual": 0.1631885, "audiovisual integration": 0.29211426, "blink": 0.42808436, "capture": 0.38989931, "control": 0.14944064, "effect": 0.07192427, "integration": 0.2250926, "load": 0.2175258, "long": 0.19274789, "memory": 0.07702817, "modulates": 0.18507877, "processing": 0.1107945, "refreshing": 0.30101543, "search": 0.22433953, "stimuli": 0.22069583, "study": 0.17463878, "visual": 0.05920366, "window": 0.29716791, "working": 0.10097704, "working memory": 0.1245094}}
+{"term": "attentional blink", "context": {}}
+{"term": "attentional capture", "context": {}}
+{"term": "attentional control", "context": {}}
+{"term": "attentional load", "context": {"audiovisual": 0.42778146, "audiovisual integration": 0.5932228, "integration": 0.50721863, "modulates": 0.4558717}}
+{"term": "attentional refreshing", "context": {"memory": 1.0}}
+{"term": "attentional window", "context": {"capture": 1.0}}
+{"term": "attractiveness", "context": {"evaluation": 0.76357495, "face": 0.64571921}}
+{"term": "audiovisual", "context": {"asynchrony": 0.20949923, "attention": 0.09872813, "attentional": 0.1195024, "attentional load": 0.24412076, "binding": 0.1151285, "binding window": 0.28700342, "effect": 0.06584267, "exogenous": 0.26191867, "integration": 0.22411854, "load": 0.17569474, "modulates": 0.17701863, "modulation": 0.28536808, "rapid": 0.17120138, "rapid temporal": 0.24412076, "rapid temporal recalibration": 0.26191867, "recalibration": 0.21408404, "temporal": 0.14634367, "temporal binding": 0.28700342, "temporal binding window": 0.32988608, "temporal recalibration": 0.23031562, "window": 0.2026347}}
+{"term": "audiovisual asynchrony", "context": {"rapid": 0.35296786, "rapid temporal": 0.4541664, "rapid temporal recalibration": 0.47886659, "recalibration": 0.41248102, "temporal": 0.28365701, "temporal recalibration": 0.43500744}}
+{"term": "audiovisual integration", "context": {"attentional": 0.3296929, "attentional load": 0.52175948, "exogenous": 0.5491903, "load": 0.41629869, "modulates": 0.37967755}}
+{"term": "auditory", "context": {"adults": 0.2090885, "attention": 0.19075126, "children": 0.22581809, "distraction": 0.44943441, "during": 0.22917006, "effect": 0.08483242, "effects": 0.10611733, "features": 0.25029434, "influence": 0.22349697, "irrelevant": 0.26534016, "language": 0.11022634, "learning": 0.14319301, "perception": 0.11937816, "representation": 0.27334097, "selective": 0.3093664, "simultaneous": 0.29065013, "spatial": 0.19409175, "stimuli": 0.26768376, "visual": 0.04241668}}
+{"term": "auditory attention", "context": {"selective": 1.0}}
+{"term": "auditory distraction", "context": {}}
+{"term": "auditory spatial", "context": {}}
+{"term": "augmented", "context": {}}
+{"term": "autism", "context": {"adults": 0.38756011, "disorder": 0.60138504, "language": 0.30955246, "spectrum": 0.62634692}}
+{"term": "autism spectrum", "context": {"disorder": 0.86738286, "language": 0.49764141}}
+{"term": "autistic", "context": {"adults": 1.0}}
+{"term": "autistic adults", "context": {}}
+{"term": "autobiographical", "context": {"memory": 1.0}}
+{"term": "autobiographical memory", "context": {}}
+{"term": "automatic", "context": {"fast": 0.26575057, "seldom": 0.28183433, "seldom slow": 0.28922946, "selection": 0.24760246, "selection usually": 0.30628455, "selection usually fast": 0.31629498, "slow": 0.2718239, "usually": 0.28922946, "usually fast": 0.29732992, "visual": 0.06723558, "visual selection": 0.29732992, "visual selection usually": 0.31629498, "volitional": 0.268733}}
+{"term": "automatic seldom", "context": {"fast": 0.29143474, "selection": 0.27254201, "selection usually": 0.33363181, "selection usually fast": 0.34405296, "slow": 0.29775725, "usually": 0.31587696, "usually fast": 0.32430977, "visual": 0.08477476, "visual selection": 0.32430977, "visual selection usually": 0.34405296, "volitional": 0.29453953}}
+{"term": "automatic seldom slow", "context": {"fast": 0.30581857, "selection": 0.28655091, "selection usually": 0.34885307, "selection usually fast": 0.35948103, "usually": 0.33074586, "usually fast": 0.33934603, "visual": 0.09505732, "visual selection": 0.33934603, "visual selection usually": 0.35948103, "volitional": 0.30898498}}
+{"term": "automaticity", "context": {}}
+{"term": "ava", "context": {"meeting": 0.47073174, "spring": 0.59985643, "spring meeting": 0.6469806}}
+{"term": "ava spring", "context": {"meeting": 1.0}}
+{"term": "ava spring meeting", "context": {}}
+{"term": "availability", "context": {}}
+{"term": "awareness", "context": {"learning": 0.59098401, "role": 0.69411032, "visual": 0.41103377}}
+{"term": "back", "context": {"putting": 1.0}}
+{"term": "background", "context": {"effects": 1.0}}
+{"term": "backgrounds", "context": {"moving": 1.0}}
+{"term": "bad", "context": {"about": 0.55439982, "news": 0.56307129, "news about": 0.61285525}}
+{"term": "bad news", "context": {"about": 0.55439982, "news": 0.56307129, "news about": 0.61285525}}
+{"term": "balance", "context": {}}
+{"term": "bank", "context": {}}
+{"term": "based", "context": {"attention": 0.11940887, "between": 0.09084162, "comprehension": 0.2913349, "differences": 0.12418512, "effect": 0.07984435, "effects": 0.04657058, "feature": 0.25061776, "information": 0.13826878, "memory": 0.06404047, "model": 0.21964222, "monitoring": 0.27014599, "processing": 0.11039846, "production": 0.3383471, "prospective": 0.28766082, "prospective memory": 0.38993924, "spatial": 0.17018434, "speaking": 0.28675495, "speed": 0.20000242, "time": 0.15776926, "web": 0.35191761}}
+{"term": "based attention", "context": {}}
+{"term": "based prospective", "context": {"memory": 1.0}}
+{"term": "based prospective memory", "context": {}}
+{"term": "basic", "context": {}}
+{"term": "battery", "context": {}}
+{"term": "bayesian", "context": {"approach": 0.49625325, "modeling": 0.61389442, "variable": 0.61389442}}
+{"term": "beat", "context": {}}
+{"term": "beauty", "context": {}}
+{"term": "become", "context": {"defined": 0.55350899, "popular": 0.62229864, "why": 0.55350899}}
+{"term": "behavior", "context": {}}
+{"term": "behaviour", "context": {}}
+{"term": "beholder", "context": {}}
+{"term": "beliefs", "context": {}}
+{"term": "benefit", "context": {}}
+{"term": "between", "context": {"adults": 0.08664936, "analysis": 0.08649186, "association": 0.16289228, "associations": 0.11847969, "attention": 0.03938369, "based": 0.06742383, "children": 0.11879092, "color": 0.08339538, "comparison": 0.211575, "correspondences": 0.18598971, "crossmodal": 0.15708328, "crossmodal correspondences": 0.24017484, "differences": 0.04018874, "function": 0.1564295, "gap": 0.18138804, "interactions": 0.24017484, "left": 0.10770503, "left right": 0.11879092, "memory": 0.02068814, "nature": 0.24017484, "novel": 0.18038118, "overlap": 0.24017484, "perception": 0.0274066, "perceptual": 0.11590796, "physical": 0.13724283, "physical stimulus": 0.15126273, "physical stimulus size": 0.16359011, "relation": 0.24017484, "relationship": 0.24017484, "relationships": 0.24017484, "representational": 0.24017484, "response": 0.04567926, "responses": 0.14599739, "right": 0.10289816, "school": 0.15578336, "size": 0.04586406, "stimulus": 0.03824315, "stimulus size": 0.14119052, "valence": 0.15494058, "visual": 0.01184667, "visual working": 0.11665468, "visual working memory": 0.15179995, "word": 0.06695697, "working": 0.03860371, "working memory": 0.05399173}}
+{"term": "between physical", "context": {"associations": 0.41195491, "left": 0.39293394, "left right": 0.41250435, "right": 0.38444815, "size": 0.28376337, "stimulus": 0.27030984, "stimulus size": 0.45204733}}
+{"term": "between physical stimulus", "context": {"left": 0.52537467, "left right": 0.548385, "right": 0.51539733, "size": 0.39701503}}
+{"term": "between school", "context": {"adults": 0.66346382, "children": 0.74820836}}
+{"term": "between visual", "context": {}}
+{"term": "beyond", "context": {}}
+{"term": "bias", "context": {"eye": 0.80550093, "perception": 0.59259451}}
+{"term": "biases", "context": {}}
+{"term": "bilateral", "context": {}}
+{"term": "bilingual", "context": {}}
+{"term": "bimanual", "context": {}}
+{"term": "binding", "context": {"action": 0.30441664, "audiovisual": 0.14575004, "control": 0.13300481, "effects": 0.06177015, "evidence": 0.14611706, "feature": 0.24472454, "features": 0.24274161, "grouping": 0.28370356, "modulations": 0.39132726, "perceptual": 0.21923691, "replication": 0.24530976, "response": 0.15559259, "responses": 0.2578085, "retrieval": 0.27955309, "stimulus": 0.15932988, "stimulus response": 0.31209696, "temporal": 0.18356883, "window": 0.23022994, "working": 0.03378716, "working memory": 0.05560332}}
+{"term": "binding effects", "context": {}}
+{"term": "binding window", "context": {"audiovisual": 0.72537115, "temporal": 0.68835797}}
+{"term": "bindings", "context": {"features": 0.43452237, "item": 0.615411, "memory": 0.16887285, "retrieval": 0.45501393, "stimulus": 0.28249241, "working": 0.22581303, "working memory": 0.25711944}}
+{"term": "binocular", "context": {"vision": 1.0}}
+{"term": "binocular vision", "context": {}}
+{"term": "biological", "context": {"motion": 1.0}}
+{"term": "biological motion", "context": {}}
+{"term": "bistable", "context": {"perception": 1.0}}
+{"term": "blend", "context": {"new": 1.0}}
+{"term": "blind", "context": {"early": 0.49271234, "individuals": 0.50798737, "representation": 0.47145259, "spatial": 0.37187192, "vision": 0.37232661}}
+{"term": "blind individuals", "context": {"early": 1.0}}
+{"term": "blindness", "context": {"curvature": 0.71439332, "inattentional": 0.64687501, "task": 0.26682374}}
+{"term": "blink", "context": {"attentional": 1.0}}
+{"term": "blinking", "context": {}}
+{"term": "blue", "context": {}}
+{"term": "blues", "context": {}}
+{"term": "body", "context": {"influence": 0.44172976, "parts": 0.75547297, "perceived": 0.48387542}}
+{"term": "body parts", "context": {}}
+{"term": "both", "context": {}}
+{"term": "bounce", "context": {"stream": 1.0}}
+{"term": "bound", "context": {}}
+{"term": "boundary", "context": {"extension": 1.0}}
+{"term": "boundary extension", "context": {}}
+{"term": "brain", "context": {"language": 1.0}}
+{"term": "bridging", "context": {"theories": 1.0}}
+{"term": "brightness", "context": {"color": 0.78362129, "perception": 0.62123882}}
+{"term": "caloric", "context": {}}
+{"term": "capacity", "context": {"limits": 0.69221517, "memory": 0.35581193, "working": 0.42083641, "working memory": 0.46597504}}
+{"term": "capacity limits", "context": {"memory": 0.47903536, "working": 0.5895656, "working memory": 0.65033647}}
+{"term": "capture", "context": {"attentional": 0.49248331, "attentional window": 0.71081954, "window": 0.50219098}}
+{"term": "case", "context": {"study": 1.0}}
+{"term": "case study", "context": {}}
+{"term": "cast", "context": {"shadows": 1.0}}
+{"term": "cast shadows", "context": {}}
+{"term": "categorization", "context": {"age": 1.0}}
+{"term": "category", "context": {}}
+{"term": "causal", "context": {}}
+{"term": "central", "context": {}}
+{"term": "challenges", "context": {"cognition": 1.0}}
+{"term": "change", "context": {"mechanisms": 0.72966956, "training": 0.68379992}}
+{"term": "changes", "context": {}}
+{"term": "character", "context": {}}
+{"term": "chemical", "context": {}}
+{"term": "children", "context": {"adults": 0.30492307, "age": 0.30067696, "aged": 0.45660501, "auditory": 0.20449992, "between": 0.16841236, "between school": 0.40231713, "function": 0.34196474, "reading": 0.29898279, "school": 0.4120128}}
+{"term": "chinese", "context": {}}
+{"term": "choice", "context": {}}
+{"term": "choices", "context": {}}
+{"term": "chromatic", "context": {"color": 1.0}}
+{"term": "classification", "context": {}}
+{"term": "clothing", "context": {}}
+{"term": "code", "context": {"orthographic": 1.0}}
+{"term": "codes", "context": {}}
+{"term": "coding", "context": {}}
+{"term": "cognition", "context": {"challenges": 0.34897255, "differences": 0.1262101, "embodied": 0.21188608, "individual": 0.16100234, "journal": 0.34897255, "music": 0.2647869, "qualitative": 0.20961708, "qualitative individual": 0.24261205, "reliable": 0.24855853, "reliable qualitative": 0.28042931, "reliable qualitative individual": 0.30572658, "research": 0.22076267, "there": 0.22756577, "there reliable": 0.26248062, "there reliable qualitative": 0.30572658}}
+{"term": "cognition research", "context": {}}
+{"term": "cognitive", "context": {"adults": 0.1179474, "affective": 0.29339646, "control": 0.16266536, "differences": 0.091114, "evaluation": 0.15796701, "eye": 0.10860747, "flexibility": 0.29339646, "icon": 0.24909549, "individual": 0.0749262, "individual differences": 0.14748096, "insights": 0.19053278, "learning": 0.11138482, "load": 0.16652497, "mechanisms": 0.18679569, "movement": 0.24909549, "multitasking": 0.22318108, "neuroscience": 0.29339646, "older": 0.17632789, "older adults": 0.21054962, "open": 0.24909549, "performance": 0.16275217, "processing": 0.10083216, "response": 0.04246736, "structure": 0.22318108, "task": 0.02881567, "tasks": 0.16654071, "test": 0.24909549, "training": 0.16429847, "working": 0.00163326, "working memory": 0.01943589}}
+{"term": "cognitive control", "context": {}}
+{"term": "cognitive load", "context": {}}
+{"term": "cognitive neuroscience", "context": {}}
+{"term": "cognitive performance", "context": {"adults": 0.60441369, "older adults": 0.79667063}}
+{"term": "cognitive processing", "context": {}}
+{"term": "cognitive tasks", "context": {}}
+{"term": "color", "context": {"affects": 0.24722468, "appearance": 0.23667585, "associations": 0.17565556, "between": 0.08734169, "brightness": 0.25860602, "chromatic": 0.30023977, "contrast": 0.2132163, "cortical": 0.30023977, "effects": 0.05292827, "flicker": 0.23667585, "gradient": 0.30023977, "learning": 0.09536561, "lighting": 0.30023977, "lightness": 0.20712031, "memory": 0.00680295, "motion": 0.09131792, "perception": 0.11750762, "preferences": 0.30023977, "salient": 0.30023977, "simultaneous": 0.1909944, "vision": 0.14710709, "visual": 0.00750652}}
+{"term": "color appearance", "context": {}}
+{"term": "color perception", "context": {}}
+{"term": "color preferences", "context": {}}
+{"term": "color vision", "context": {}}
+{"term": "colors", "context": {"environmental": 0.69191669, "memory": 0.20616157, "seeing": 0.69191669}}
+{"term": "colour", "context": {"associations": 0.39255082, "correspondences": 0.46969075, "effects": 0.17412236, "new": 0.44434468, "perception": 0.21479957, "terms": 0.59278563}}
+{"term": "colour perception", "context": {}}
+{"term": "colour terms", "context": {}}
+{"term": "commentaries", "context": {"reply": 1.0}}
+{"term": "commentary", "context": {"translation": 1.0}}
+{"term": "common", "context": {"effects": 1.0}}
+{"term": "comparing", "context": {}}
+{"term": "comparison", "context": {"association": 0.84732872, "between": 0.53106877}}
+{"term": "comparison between", "context": {"association": 1.0}}
+{"term": "compatibility", "context": {"responses": 0.82955042, "stimulus": 0.55843182}}
+{"term": "completion", "context": {"amodal": 0.57269688, "dynamic": 0.46956388, "illusion": 0.30312384, "volume": 0.59970324}}
+{"term": "complex", "context": {"evidence": 0.36870759, "memory": 0.17476546, "performance": 0.46963753, "real": 0.51505947, "tasks": 0.5646811, "visual": 0.16970956}}
+{"term": "complexity", "context": {}}
+{"term": "components", "context": {}}
+{"term": "composition", "context": {"abstract": 0.43432045, "abstract artworks": 0.53712908, "artworks": 0.51130133, "image": 0.51130133}}
+{"term": "compositional", "context": {"language": 0.3868178, "language processing": 0.82807553, "processing": 0.40578678}}
+{"term": "compound", "context": {"masked": 0.7321122, "priming": 0.68118407}}
+{"term": "comprehension", "context": {"attention": 0.22313317, "based": 0.35784086, "language": 0.26928448, "monitoring": 0.41281488, "production": 0.49658495, "reading": 0.38073495, "speaking": 0.43321534}}
+{"term": "comprehension based", "context": {"monitoring": 0.69421707, "speaking": 0.7197657}}
+{"term": "computational", "context": {}}
+{"term": "computer", "context": {}}
+{"term": "concentric", "context": {}}
+{"term": "concepts", "context": {"abstract": 1.0}}
+{"term": "conceptual", "context": {}}
+{"term": "concreteness", "context": {"arousal": 0.50921459, "valence": 0.53538387, "valence arousal": 0.67384317}}
+{"term": "conditions", "context": {}}
+{"term": "confidence", "context": {"metacognitive": 1.0}}
+{"term": "conflict", "context": {"task": 0.43734531, "types": 0.89929365}}
+{"term": "congruency", "context": {"effects": 1.0}}
+{"term": "congruency effects", "context": {}}
+{"term": "conscious", "context": {"unconscious": 1.0}}
+{"term": "consensus", "context": {"embodied": 0.60405466, "language": 0.35088729, "paper": 0.71553901}}
+{"term": "consensus paper", "context": {"embodied": 0.61544229, "embodied language": 0.70658933, "language": 0.34923103}}
+{"term": "consequences", "context": {}}
+{"term": "consistent", "context": {}}
+{"term": "consistently", "context": {}}
+{"term": "consonants", "context": {"vowels": 1.0}}
+{"term": "constancy", "context": {}}
+{"term": "constant", "context": {}}
+{"term": "constraints", "context": {}}
+{"term": "contact", "context": {"faces": 1.0}}
+{"term": "contemporary", "context": {"art": 1.0}}
+{"term": "contemporary art", "context": {}}
+{"term": "content", "context": {"memory": 1.0}}
+{"term": "context", "context": {"differences": 0.24617974, "individual": 0.26000595, "individual differences": 0.36314133, "influences": 0.51431566, "memory": 0.11430033, "scent": 0.57506373, "stimulus": 0.23847422, "temporal": 0.27343629}}
+{"term": "context influences", "context": {}}
+{"term": "contexts", "context": {}}
+{"term": "contextual", "context": {}}
+{"term": "contingency", "context": {"learning": 0.77450542, "response": 0.63256727}}
+{"term": "contingency learning", "context": {"response": 1.0}}
+{"term": "continuous", "context": {"processing": 1.0}}
+{"term": "contour", "context": {}}
+{"term": "contrast", "context": {"color": 0.41686211, "lightness": 0.60566497, "simultaneous": 0.67778753}}
+{"term": "contribute", "context": {}}
+{"term": "contributions", "context": {}}
+{"term": "control", "context": {"action": 0.28632938, "assessing": 0.40470968, "attentional": 0.14126413, "binding": 0.13561809, "cognitive": 0.20325423, "effects": 0.03629676, "inhibitory": 0.3654757, "language": 0.0914853, "mechanisms": 0.23912881, "memory": 0.08742152, "performance": 0.15634936, "proactive": 0.40470968, "processes": 0.24590132, "reality": 0.20415267, "switching": 0.18328919, "task": 0.04172903, "time": 0.18536799, "virtual": 0.15753385, "virtual reality": 0.25950779, "working": 0.0725253, "working memory": 0.0947701}}
+{"term": "control processes", "context": {}}
+{"term": "coordinates", "context": {"perceptual": 1.0}}
+{"term": "coordination", "context": {"task": 1.0}}
+{"term": "corpus", "context": {}}
+{"term": "correlations", "context": {}}
+{"term": "correspondence", "context": {"effect": 1.0}}
+{"term": "correspondence effect", "context": {}}
+{"term": "correspondences", "context": {"between": 0.388469, "colour": 0.61035372, "crossmodal": 0.69033338}}
+{"term": "correspondences between", "context": {}}
+{"term": "cortex", "context": {}}
+{"term": "cortical", "context": {"color": 1.0}}
+{"term": "cost", "context": {"switching": 1.0}}
+{"term": "costs", "context": {"language": 0.27518586, "repetition": 0.59828477, "switch": 0.49590452, "switching": 0.37769129, "task": 0.17471704, "task switching": 0.38370566}}
+{"term": "counting", "context": {}}
+{"term": "covered", "context": {}}
+{"term": "covid", "context": {"masks": 0.67744447, "pandemic": 0.73557392}}
+{"term": "create", "context": {}}
+{"term": "cross", "context": {"modal": 0.75905321, "music": 0.65102859}}
+{"term": "cross modal", "context": {"music": 1.0}}
+{"term": "crossmodal", "context": {"between": 0.31805903, "correspondences": 0.66922042, "haptic": 0.63880264, "visual": 0.20715617}}
+{"term": "crossmodal correspondences", "context": {"between": 1.0}}
+{"term": "crowding", "context": {"visual": 1.0}}
+{"term": "cube", "context": {}}
+{"term": "cue", "context": {}}
+{"term": "cueing", "context": {}}
+{"term": "cues", "context": {"experience": 0.59687738, "metacognitive": 0.69922035, "perception": 0.30229073, "visual": 0.25189007}}
+{"term": "cultural", "context": {}}
+{"term": "current", "context": {"directions": 0.36389728, "future": 0.35038058, "future research": 0.43472131, "future research directions": 0.48714563, "research": 0.35991127, "research directions": 0.43472131}}
+{"term": "curvature", "context": {"blindness": 1.0}}
+{"term": "curve", "context": {}}
+{"term": "data", "context": {}}
+{"term": "database", "context": {"english": 1.0}}
+{"term": "deaf", "context": {"hearing": 1.0}}
+{"term": "decay", "context": {"time": 1.0}}
+{"term": "decision", "context": {"evidence": 0.4099217, "making": 0.75664641, "using": 0.50936275}}
+{"term": "decision making", "context": {"using": 1.0}}
+{"term": "decisions", "context": {}}
+{"term": "defined", "context": {"art": 0.34791855, "become": 0.42277325, "popular": 0.42277325, "proprioceptive": 0.42277325, "proprioceptive art": 0.4535083, "why": 0.37023133}}
+{"term": "deformation", "context": {}}
+{"term": "degree", "context": {}}
+{"term": "demand", "context": {}}
+{"term": "depend", "context": {}}
+{"term": "dependence", "context": {"perception": 0.54648389, "serial": 0.83746961}}
+{"term": "dependency", "context": {}}
+{"term": "dependent", "context": {}}
+{"term": "depends", "context": {"detection": 0.63055028, "perceived": 0.56343216, "stimulus": 0.42741679, "task": 0.31978966}}
+{"term": "depth", "context": {"disparity": 0.88154129, "motion": 0.47210693}}
+{"term": "design", "context": {"visual": 1.0}}
+{"term": "despite", "context": {}}
+{"term": "detection", "context": {"depends": 0.60644387, "effects": 0.20769281, "response": 0.29843817, "stimulus": 0.3256937, "target": 0.53773657, "task": 0.21607182, "visual": 0.24103975}}
+{"term": "detectors", "context": {}}
+{"term": "determinant", "context": {}}
+{"term": "determinants", "context": {}}
+{"term": "determine", "context": {}}
+{"term": "determined", "context": {}}
+{"term": "determines", "context": {}}
+{"term": "development", "context": {"across": 0.90543696, "task": 0.42448076}}
+{"term": "developmental", "context": {}}
+{"term": "diagrams", "context": {}}
+{"term": "diamond", "context": {}}
+{"term": "difference", "context": {}}
+{"term": "differences", "context": {"age": 0.2065589, "age related": 0.3040343, "based": 0.12288097, "between": 0.05357855, "cognition": 0.14898659, "cognitive": 0.10499545, "context": 0.1995703, "effects": 0.04087281, "exploring": 0.2331698, "exploring individual": 0.35318797, "individual": 0.265725, "language": 0.11902513, "magnitude": 0.23898634, "perception": 0.03966854, "processing": 0.08023565, "qualitative": 0.22630607, "qualitative individual": 0.25749567, "quantitative": 0.25198364, "related": 0.19803587, "role": 0.13866598, "semantic": 0.21089684, "studying": 0.27227508, "temporal": 0.10482445, "versus": 0.27227508}}
+{"term": "different", "context": {"processing": 0.27970376, "psychological": 0.58846298, "stimulus": 0.28436304, "temporal": 0.27925318, "three": 0.39644178, "types": 0.50937841}}
+{"term": "differentially", "context": {"influence": 1.0}}
+{"term": "differentially influence", "context": {}}
+{"term": "difficulty", "context": {"modulates": 0.84283607, "task": 0.53817038}}
+{"term": "difficulty modulates", "context": {"task": 1.0}}
+{"term": "digit", "context": {}}
+{"term": "dilation", "context": {"pupil": 1.0}}
+{"term": "dimensional", "context": {"objects": 0.54922249, "surfaces": 0.58826456, "three": 0.59354819}}
+{"term": "dimensional objects", "context": {"three": 1.0}}
+{"term": "direct", "context": {}}
+{"term": "direction", "context": {"gaze": 0.58610851, "motion": 0.4261347, "perceived": 0.45586237, "vection": 0.5167935}}
+{"term": "directional", "context": {}}
+{"term": "directions", "context": {"current": 0.45647954, "future": 0.47225367, "future research": 0.57805225, "research": 0.48420915}}
+{"term": "disabilities", "context": {"adolescents": 0.68564679, "intellectual": 0.7279344}}
+{"term": "discovery", "context": {"translation": 1.0}}
+{"term": "discrete", "context": {}}
+{"term": "discrimination", "context": {"motion": 0.56749549, "tactile": 0.82337651}}
+{"term": "disorder", "context": {"autism": 0.543544, "autism spectrum": 0.61876899, "spectrum": 0.56717269}}
+{"term": "disparity", "context": {"depth": 1.0}}
+{"term": "display", "context": {"effect": 0.40250099, "motion": 0.49649711, "vection": 0.71559351, "visual": 0.28179692}}
+{"term": "displays", "context": {"perception": 1.0}}
+{"term": "dissociating", "context": {}}
+{"term": "distance", "context": {"effect": 0.39564846, "perception": 0.45267349, "size": 0.49720279, "virtual": 0.57104694, "visual": 0.25542864}}
+{"term": "distance perception", "context": {}}
+{"term": "distinct", "context": {}}
+{"term": "distraction", "context": {"auditory": 1.0}}
+{"term": "distractor", "context": {"information": 1.0}}
+{"term": "distractors", "context": {}}
+{"term": "distributed", "context": {}}
+{"term": "distribution", "context": {}}
+{"term": "dominance", "context": {"effects": 0.42952223, "language": 0.54865506, "modulates": 0.71727838}}
+{"term": "don", "context": {}}
+{"term": "dot", "context": {"motion": 0.50684886, "random": 0.86203494}}
+{"term": "dots", "context": {}}
+{"term": "down", "context": {"top": 1.0}}
+{"term": "drawing", "context": {}}
+{"term": "drawn", "context": {"scenes": 1.0}}
+{"term": "drawn scenes", "context": {}}
+{"term": "driven", "context": {}}
+{"term": "dual", "context": {"task": 0.43989554, "tasking": 0.89804895}}
+{"term": "dual task", "context": {"task": 1.0}}
+{"term": "dual tasking", "context": {}}
+{"term": "due", "context": {"effect": 1.0}}
+{"term": "duration", "context": {"perceived": 0.78491242, "temporal": 0.61960672}}
+{"term": "during", "context": {"asymmetries": 0.41231754, "auditory": 0.20060235, "eye": 0.24405609, "eye movements": 0.41231754, "language": 0.11914892, "motion": 0.13895518, "movements": 0.34408494, "object": 0.21137933, "perception": 0.09005313, "processing": 0.15996494, "reactivation": 0.41231754, "self": 0.26876484, "similar": 0.26050497, "stimulus": 0.12789319, "visual": 0.05869408}}
+{"term": "during self", "context": {"object": 0.82423217, "perception": 0.566252}}
+{"term": "dutch", "context": {}}
+{"term": "dynamic", "context": {"completion": 0.47375422, "illusion": 0.37147924, "static": 0.67070529, "stimuli": 0.43326034}}
+{"term": "dynamics", "context": {"gaze": 0.76520771, "pupil": 0.64378348}}
+{"term": "early", "context": {"blind": 0.41265787, "blind individuals": 0.54332912, "individuals": 0.41182267, "processing": 0.23219121, "visual": 0.12565725, "visual processing": 0.54332912}}
+{"term": "early blind", "context": {"individuals": 1.0}}
+{"term": "early blind individuals", "context": {}}
+{"term": "echolocation", "context": {}}
+{"term": "ecological", "context": {"approach": 1.0}}
+{"term": "ecological approach", "context": {}}
+{"term": "edge", "context": {"shape": 1.0}}
+{"term": "editorial", "context": {}}
+{"term": "effect", "context": {"analysis": 0.09479057, "attention modulates": 0.26815713, "attentional": 0.05435893, "audiovisual": 0.06795412, "auditory": 0.06263016, "based": 0.0684937, "correspondence": 0.26815713, "display": 0.17964148, "distance": 0.16140824, "due": 0.26815713, "evaluation": 0.15449048, "evidence": 0.08181088, "face": 0.07162705, "grouping": 0.17725178, "influence": 0.07655415, "inhibition": 0.10985625, "inversion": 0.20965147, "level": 0.13245869, "load": 0.11235326, "long": 0.08379563, "magnitude": 0.17248273, "memory": 0.02252947, "model": 0.11890268, "modulates": 0.11038752, "motion": 0.06348722, "number": 0.17034229, "object": 0.12897638, "patterns": 0.15318475, "perception": 0.05485879, "perceptual": 0.13102993, "replication": 0.17291415, "response": 0.0601665, "right": 0.10949449, "semantic": 0.1416318, "shape": 0.1837623, "short": 0.14330448, "short term": 0.15214928, "simon": 0.26815713, "size": 0.08466624, "stimulus": 0.03160026, "term": 0.08481924, "time": 0.09062325, "truth": 0.2238993, "vection": 0.13538365, "verbal": 0.17964148, "visual": 0.01305166, "visual working": 0.12222731, "visual working memory": 0.16284777, "working": 0.03393585, "working memory": 0.05172113}}
+{"term": "effects", "context": {"across": 0.10245933, "action": 0.1138428, "against": 0.13141215, "analysis": 0.0520244, "approach": 0.12051216, "arousal": 0.11782981, "attention": 0.03945061, "auditory": 0.06152461, "background": 0.18817082, "based": 0.03137321, "binding": 0.03954596, "color": 0.04586982, "colour": 0.09832762, "common": 0.18817082, "congruency": 0.18817082, "control": 0.02278983, "detection": 0.08454403, "differences": 0.02782703, "dominance": 0.13389906, "evidence": 0.03118444, "experience": 0.10640654, "feature": 0.1146451, "feature based": 0.18817082, "features": 0.09304459, "gap": 0.13219622, "global": 0.18817082, "individual": 0.01428423, "information": 0.03980168, "inhibition": 0.06634253, "irrelevant": 0.10176784, "knowledge": 0.1127527, "language": 0.014323, "language dominance": 0.18817082, "mixed": 0.13308372, "modality": 0.16255678, "modulates": 0.04904545, "multitasking": 0.13308372, "older": 0.07763845, "older adults": 0.10448692, "orthographic": 0.15341473, "patterns": 0.09788191, "performance": 0.05256261, "predictability": 0.18817082, "priming": 0.13898965, "prior": 0.1020574, "prior knowledge": 0.18817082, "pupil": 0.09106241, "pupil size": 0.18817082, "qualitative": 0.05584203, "replication": 0.09468875, "response": 0.01163674, "responses": 0.10269058, "search": 0.06973083, "semantic": 0.09129618, "sequential": 0.18817082, "similarity": 0.15464277, "single": 0.14616507, "size": 0.06607624, "stimuli": 0.09854611, "stimulus": 0.0235742, "stroop": 0.14222577, "switching": 0.04914644, "task": 0.04970155, "task switching": 0.07271357, "training": 0.08688768, "transposed": 0.18817082, "tutorial": 0.11865863, "type": 0.18817082, "visual search": 0.13472788, "within": 0.11930012, "word": 0.05128049, "word meaning": 0.18817082, "words": 0.05254457}}
+{"term": "effects within", "context": {}}
+{"term": "efficiency", "context": {}}
+{"term": "effort", "context": {}}
+{"term": "element", "context": {}}
+{"term": "embodied", "context": {"cognition": 0.33295911, "consensus": 0.48674809, "consensus paper": 0.53683004, "language": 0.29307514, "paper": 0.46887307, "processing": 0.24143953}}
+{"term": "embodied language", "context": {"consensus paper": 0.73026477, "paper": 0.68316423}}
+{"term": "embodiment", "context": {"towards": 1.0}}
+{"term": "emotion", "context": {"facial": 0.68573886, "perceptual": 0.72784766}}
+{"term": "emotional", "context": {"face": 0.63880099, "facial": 0.76937201}}
+{"term": "empirical", "context": {}}
+{"term": "encoding", "context": {"memory": 0.34206808, "time": 0.68104433, "working": 0.43231989, "working memory": 0.48194144}}
+{"term": "endogenous", "context": {}}
+{"term": "energy", "context": {}}
+{"term": "english", "context": {"database": 0.81030719, "words": 0.58600534}}
+{"term": "enhance", "context": {}}
+{"term": "enhanced", "context": {}}
+{"term": "enhancement", "context": {}}
+{"term": "enhances", "context": {}}
+{"term": "entertainment", "context": {}}
+{"term": "environment", "context": {}}
+{"term": "environmental", "context": {"colors": 1.0}}
+{"term": "environments", "context": {}}
+{"term": "episode", "context": {}}
+{"term": "episodes", "context": {}}
+{"term": "episodic", "context": {"features": 0.30964258, "memory": 0.15743005, "model": 0.30648639, "promote": 0.51743399, "retrieval": 0.28950551, "specificity": 0.45488254, "switching": 0.2672282, "task": 0.1072648, "task switching": 0.30964258, "working": 0.14206468, "working memory": 0.16720137}}
+{"term": "episodic memory", "context": {"memory": 0.47903536, "working": 0.5895656, "working memory": 0.65033647}}
+{"term": "erasing", "context": {"homunculus": 1.0}}
+{"term": "error", "context": {"word": 1.0}}
+{"term": "estimates", "context": {}}
+{"term": "estimating", "context": {}}
+{"term": "estimation", "context": {}}
+{"term": "evaluating", "context": {}}
+{"term": "evaluation", "context": {"attractiveness": 0.474238, "cognitive": 0.21104937, "effect": 0.20660584, "face": 0.30522121, "symmetry": 0.43961546, "tasks": 0.32788427, "visual": 0.09694209, "visual symmetry": 0.53342563}}
+{"term": "even", "context": {}}
+{"term": "event", "context": {"analysis": 0.38287207, "evidence": 0.29318398, "file": 0.65977219, "memory": 0.14373151, "related": 0.44224128, "time": 0.3404654}}
+{"term": "event file", "context": {}}
+{"term": "event related", "context": {"evidence": 1.0}}
+{"term": "events", "context": {}}
+{"term": "everyday", "context": {}}
+{"term": "evidence", "context": {"affect": 0.23856676, "against": 0.23960647, "attention": 0.07324107, "binding": 0.11928852, "complex": 0.18663868, "decision": 0.2287102, "effect": 0.08192685, "effects": 0.03976603, "event": 0.18604196, "event related": 0.30881319, "features": 0.16158347, "high": 0.22678219, "individuals": 0.20590403, "influence": 0.14393914, "measures": 0.15577112, "number": 0.21085969, "objective": 0.26449263, "objective measures": 0.30881319, "paradigm": 0.30881319, "perception": 0.03996071, "processing": 0.12790747, "related": 0.17077742, "response": 0.08369901, "retrieval": 0.14731544, "selection": 0.12100061, "sequences": 0.26605861, "stimulus": 0.07509227, "task": 0.04411543, "visual": 0.04191222}}
+{"term": "evidence against", "context": {}}
+{"term": "evoked", "context": {}}
+{"term": "evolution", "context": {}}
+{"term": "examination", "context": {"information": 1.0}}
+{"term": "examining", "context": {}}
+{"term": "executive", "context": {"functions": 0.86280702, "memory": 0.23586204, "working": 0.29848922, "working memory": 0.3329224}}
+{"term": "executive functions", "context": {}}
+{"term": "exogenous", "context": {"audiovisual": 0.48639093, "audiovisual integration": 0.66171672, "integration": 0.57057414}}
+{"term": "expectancy", "context": {}}
+{"term": "experience", "context": {"cues": 0.73143561, "effects": 0.29169751, "virtual": 0.51436463, "visual": 0.33962264}}
+{"term": "experiences", "context": {}}
+{"term": "experimental", "context": {}}
+{"term": "experiments", "context": {"psychophysics": 1.0}}
+{"term": "expertise", "context": {}}
+{"term": "explain", "context": {}}
+{"term": "explicit", "context": {"implicit": 0.87732456, "response": 0.4798975}}
+{"term": "exploration", "context": {}}
+{"term": "exploring", "context": {"differences": 0.3859239, "individual": 0.40447527, "individual differences": 0.54285761, "memory": 0.20897414, "processes": 0.59084509}}
+{"term": "exploring individual", "context": {"differences": 1.0}}
+{"term": "exploring individual differences", "context": {}}
+{"term": "exposure", "context": {"language": 1.0}}
+{"term": "expression", "context": {"facial": 0.80860683, "temporal": 0.58834938}}
+{"term": "expressions", "context": {"facial": 1.0}}
+{"term": "extension", "context": {"boundary": 1.0}}
+{"term": "external", "context": {"memory": 1.0}}
+{"term": "eye", "context": {"among": 0.31787556, "bias": 0.31964262, "cognitive": 0.11359814, "during": 0.21551023, "insights": 0.25838887, "mental": 0.26356996, "movements": 0.30572747, "movements during": 0.36597928, "online": 0.36597928, "study": 0.19585363, "task": 0.05881988, "tracking": 0.25124693, "tracking study": 0.36597928, "visual": 0.03107025}}
+{"term": "eye movements", "context": {"during": 1.0}}
+{"term": "eye movements during", "context": {}}
+{"term": "eye tracking", "context": {"study": 1.0}}
+{"term": "eye tracking study", "context": {}}
+{"term": "eyes", "context": {}}
+{"term": "face", "context": {"about": 0.24217788, "account": 0.32296676, "adaptation": 0.25713515, "attention": 0.09907268, "attractiveness": 0.28143164, "effect": 0.06722061, "emotional": 0.26806032, "evaluation": 0.21419002, "faces": 0.25713515, "illusion": 0.13365491, "impact": 0.20151956, "inversion": 0.2923568, "masks": 0.27219454, "own": 0.32296676, "perception": 0.06788391, "processing": 0.09479068, "recognition": 0.15700777, "self": 0.23363658, "similarity": 0.27992723}}
+{"term": "face adaptation", "context": {}}
+{"term": "face illusion", "context": {}}
+{"term": "face inversion", "context": {}}
+{"term": "face masks", "context": {}}
+{"term": "face processing", "context": {}}
+{"term": "faces", "context": {"contact": 0.65384769, "face": 0.38074455, "matching": 0.65384769}}
+{"term": "facial", "context": {"emotion": 0.38744235, "emotional": 0.40101243, "expression": 0.40885435, "expressions": 0.43903287, "identification": 0.31924338, "perception": 0.15237449, "response": 0.13923873, "temporal": 0.18804132, "virtual": 0.23884551, "virtual reality": 0.30370588}}
+{"term": "facial expression", "context": {"temporal": 1.0}}
+{"term": "facial expressions", "context": {}}
+{"term": "facial identification", "context": {"reality": 0.56981771, "virtual": 0.50134318, "virtual reality": 0.65112425}}
+{"term": "factor", "context": {}}
+{"term": "factors", "context": {}}
+{"term": "failure", "context": {}}
+{"term": "failures", "context": {}}
+{"term": "fair", "context": {}}
+{"term": "fake", "context": {"news": 1.0}}
+{"term": "fake news", "context": {}}
+{"term": "fall", "context": {}}
+{"term": "familiar", "context": {}}
+{"term": "familiarity", "context": {}}
+{"term": "fast", "context": {"automatic": 0.25595343, "automatic seldom": 0.26962801, "automatic seldom slow": 0.27742983, "reply": 0.3524348, "seldom": 0.2625055, "seldom slow": 0.26962801, "selection": 0.22953562, "selection usually": 0.28605434, "slow": 0.28605434, "usually": 0.26962801, "visual": 0.05581813, "visual selection": 0.27742983, "visual selection usually": 0.29569573, "volitional": 0.24988716}}
+{"term": "faster", "context": {"response": 1.0}}
+{"term": "fatigue", "context": {}}
+{"term": "feature", "context": {"based": 0.5539446, "binding": 0.51405323, "effects": 0.37615134, "memory": 0.23402414, "working": 0.317372, "working memory": 0.36319767}}
+{"term": "feature based", "context": {"effects": 1.0}}
+{"term": "features", "context": {"auditory": 0.32795248, "binding": 0.35120849, "bindings": 0.43810473, "effects": 0.21027539, "episodic": 0.38882271, "evidence": 0.28636503, "irrelevant": 0.44587943, "processing": 0.26712388, "task": 0.17203665}}
+{"term": "feedback", "context": {"impact": 0.87838193, "task": 0.4779594}}
+{"term": "feel", "context": {"haptic": 0.64644948, "see": 0.73246792, "visual": 0.2135271}}
+{"term": "feeling", "context": {}}
+{"term": "field", "context": {"motion": 0.78654966, "visual": 0.61752704}}
+{"term": "figure", "context": {"ground": 1.0}}
+{"term": "figure ground", "context": {}}
+{"term": "file", "context": {"event": 1.0}}
+{"term": "findings", "context": {}}
+{"term": "finger", "context": {}}
+{"term": "first", "context": {}}
+{"term": "flanker", "context": {}}
+{"term": "flash", "context": {}}
+{"term": "flashed", "context": {}}
+{"term": "flashes", "context": {}}
+{"term": "flexibility", "context": {"cognitive": 1.0}}
+{"term": "flicker", "context": {"color": 0.58689563, "illusion": 0.60399975, "motion": 0.53920109}}
+{"term": "flow", "context": {"motion": 0.34203479, "optic": 0.71723681, "perception": 0.26801748, "vection": 0.51751885, "visual": 0.17007184}}
+{"term": "fluctuations", "context": {}}
+{"term": "fluid", "context": {"intelligence": 0.80725038, "memory": 0.2753684, "working": 0.34848549, "working memory": 0.38868616}}
+{"term": "fluid intelligence", "context": {"memory": 0.47903536, "working": 0.5895656, "working memory": 0.65033647}}
+{"term": "food", "context": {"attention": 1.0}}
+{"term": "foreign", "context": {"languages": 1.0}}
+{"term": "forget", "context": {}}
+{"term": "form", "context": {"statistical": 1.0}}
+{"term": "forward", "context": {}}
+{"term": "four", "context": {}}
+{"term": "framework", "context": {}}
+{"term": "free", "context": {}}
+{"term": "frequencies", "context": {}}
+{"term": "frequency", "context": {"spatial": 1.0}}
+{"term": "function", "context": {"adults": 0.54996271, "between": 0.41725285, "children": 0.64338551, "visual": 0.33090204}}
+{"term": "functional", "context": {"level": 1.0}}
+{"term": "functions", "context": {"executive": 1.0}}
+{"term": "further", "context": {}}
+{"term": "future", "context": {"abstract": 0.32025538, "abstract concepts": 0.48992506, "current": 0.36696547, "directions": 0.39429203, "language": 0.18317201, "research": 0.38011353, "research directions": 0.4350193}}
+{"term": "future research", "context": {"current": 0.68621391, "directions": 0.7273998}}
+{"term": "future research directions", "context": {"current": 1.0}}
+{"term": "gambling", "context": {}}
+{"term": "game", "context": {}}
+{"term": "gaming", "context": {}}
+{"term": "gap", "context": {"between": 0.55258967, "effects": 0.44370497, "illusion": 0.70552856}}
+{"term": "gap between", "context": {}}
+{"term": "gaze", "context": {"direction": 0.51505249, "dynamics": 0.60212923, "perceived": 0.41684298, "pupil": 0.4454248}}
+{"term": "gender", "context": {}}
+{"term": "general", "context": {}}
+{"term": "generated", "context": {}}
+{"term": "genesis", "context": {}}
+{"term": "geometric", "context": {"shapes": 1.0}}
+{"term": "geometric shapes", "context": {}}
+{"term": "geometrical", "context": {}}
+{"term": "german", "context": {}}
+{"term": "get", "context": {}}
+{"term": "gibson", "context": {"james": 1.0}}
+{"term": "give", "context": {}}
+{"term": "given", "context": {}}
+{"term": "glare", "context": {}}
+{"term": "glass", "context": {}}
+{"term": "global", "context": {"effects": 1.0}}
+{"term": "gloss", "context": {}}
+{"term": "goal", "context": {}}
+{"term": "goals", "context": {}}
+{"term": "good", "context": {}}
+{"term": "goodness", "context": {}}
+{"term": "gradient", "context": {"color": 1.0}}
+{"term": "grasp", "context": {}}
+{"term": "grasping", "context": {}}
+{"term": "gray", "context": {}}
+{"term": "ground", "context": {"figure": 0.91656713, "perception": 0.39988086}}
+{"term": "grounded", "context": {}}
+{"term": "grounding", "context": {}}
+{"term": "group", "context": {"isle": 0.38416789, "meeting": 0.3503363, "meeting isle": 0.41664385, "scotland": 0.36756715, "scottish": 0.38416789, "scottish vision": 0.41664385, "vision": 0.31591885}}
+{"term": "group meeting", "context": {"isle": 0.45728033, "scotland": 0.43897968, "scottish": 0.45728033, "scottish vision": 0.49308183, "vision": 0.38204259}}
+{"term": "group meeting isle", "context": {"scotland": 0.49400975, "scottish": 0.51360475, "scottish vision": 0.55193838, "vision": 0.43304567}}
+{"term": "grouping", "context": {"binding": 0.49434319, "effect": 0.37885399, "perceptual": 0.6610979, "response": 0.41838265}}
+{"term": "guidance", "context": {"search": 0.49745021, "target": 0.54920283, "visual": 0.21220134, "visual search": 0.63709507}}
+{"term": "hand", "context": {"illusion": 0.51301231, "rubber": 0.85838125}}
+{"term": "hand illusion", "context": {}}
+{"term": "haptic", "context": {"crossmodal": 0.64835665, "feel": 0.72292101, "visual": 0.23878622}}
+{"term": "harmony", "context": {}}
+{"term": "head", "context": {}}
+{"term": "hear", "context": {}}
+{"term": "hearing", "context": {"deaf": 1.0}}
+{"term": "hering", "context": {}}
+{"term": "hierarchical", "context": {}}
+{"term": "high", "context": {"evidence": 0.55208694, "stimuli": 0.7362736, "visual": 0.39128148}}
+{"term": "higher", "context": {}}
+{"term": "history", "context": {}}
+{"term": "holistic", "context": {}}
+{"term": "homographs", "context": {}}
+{"term": "homunculus", "context": {"erasing": 0.94705843, "memory": 0.32106126}}
+{"term": "human", "context": {"more": 0.5894554, "perceived": 0.48483855, "state": 0.6461222}}
+{"term": "humans", "context": {}}
+{"term": "hypothesis", "context": {}}
+{"term": "icon", "context": {"cognitive": 0.6494847, "performance": 0.76037466}}
+{"term": "iconicity", "context": {"language": 0.33830181, "real": 0.50646577, "real world": 0.59618197, "world": 0.52307873}}
+{"term": "identification", "context": {"ability": 0.57523652, "facial": 0.40020446, "reality": 0.40559019, "virtual": 0.35112318, "virtual reality": 0.47026423}}
+{"term": "identification ability", "context": {"olfactory": 1.0}}
+{"term": "identity", "context": {}}
+{"term": "illumination", "context": {}}
+{"term": "illusion", "context": {"amodal": 0.21574533, "appearance": 0.23156988, "completion": 0.17761734, "dynamic": 0.21574533, "face": 0.1226912, "flicker": 0.23156988, "gap": 0.23059627, "hand": 0.25387332, "magic": 0.25387332, "more": 0.20230459, "motion": 0.11567876, "perceived": 0.14662443, "peripheral": 0.19344188, "region": 0.29200131, "rotating": 0.23156988, "rotating snakes": 0.29200131, "snakes": 0.25387332, "space": 0.21501352, "speed": 0.14876228, "spinner": 0.29200131, "vision": 0.1241117, "visual": 0.01082362}}
+{"term": "illusions", "context": {"motion": 0.62083954, "size": 0.61937218, "visual": 0.48055839}}
+{"term": "illusory", "context": {"patterns": 0.48811917, "rotation": 0.64696141, "truth": 0.58581619}}
+{"term": "illusory truth", "context": {}}
+{"term": "illustrations", "context": {}}
+{"term": "image", "context": {"abstract": 0.43432045, "abstract artworks": 0.53712908, "artworks": 0.51130133, "composition": 0.51130133}}
+{"term": "image composition", "context": {"abstract": 0.50902957, "abstract artworks": 0.62275952, "artworks": 0.59418809}}
+{"term": "imagery", "context": {}}
+{"term": "images", "context": {"natural": 1.0}}
+{"term": "immersive", "context": {"reality": 0.56981771, "virtual": 0.50134318, "virtual reality": 0.65112425}}
+{"term": "immersive virtual", "context": {"reality": 1.0}}
+{"term": "immersive virtual reality", "context": {}}
+{"term": "impact", "context": {"face": 0.34427174, "feedback": 0.58840693, "language": 0.26293094, "learning": 0.2968754, "prior": 0.44204869, "speed": 0.4032106, "visual": 0.14142398}}
+{"term": "impairs", "context": {}}
+{"term": "implementation", "context": {}}
+{"term": "implications", "context": {}}
+{"term": "implicit", "context": {"explicit": 0.5728322, "learning": 0.34757407, "sequence": 0.42006236, "sequence learning": 0.61204832}}
+{"term": "implicit sequence", "context": {"learning": 1.0}}
+{"term": "implicit sequence learning", "context": {}}
+{"term": "importance", "context": {}}
+{"term": "important", "context": {}}
+{"term": "impossible", "context": {}}
+{"term": "improve", "context": {}}
+{"term": "improves", "context": {}}
+{"term": "inattentional", "context": {"blindness": 0.90468799, "task": 0.42607469}}
+{"term": "inattentional blindness", "context": {"task": 1.0}}
+{"term": "incentives", "context": {}}
+{"term": "incidental", "context": {}}
+{"term": "incomplete", "context": {}}
+{"term": "increased", "context": {}}
+{"term": "increases", "context": {}}
+{"term": "increasing", "context": {}}
+{"term": "individual", "context": {"cognition": 0.17800975, "cognitive": 0.08086817, "context": 0.19741739, "differences": 0.24888054, "effects": 0.01965092, "exploring": 0.228887, "language": 0.12197803, "modulate": 0.29517234, "qualitative": 0.23503516, "quantitative": 0.24650822, "reliable": 0.23027594, "reliable qualitative": 0.26551338, "role": 0.14037383, "studying": 0.26551338, "tendencies": 0.34129715, "there": 0.20706562, "there reliable": 0.24566868, "there reliable qualitative": 0.29348291, "versus": 0.26551338}}
+{"term": "individual differences", "context": {"cognitive": 0.20523425, "context": 0.35550671, "exploring": 0.39608197, "language": 0.25823915, "qualitative": 0.36794663, "role": 0.28195774, "studying": 0.4433061, "versus": 0.4433061}}
+{"term": "individuals", "context": {"blind": 0.46748306, "early": 0.45250827, "early blind": 0.61106385, "evidence": 0.28911737, "spatial": 0.34598839}}
+{"term": "induce", "context": {}}
+{"term": "induced", "context": {"motion": 0.43656062, "processing": 0.41582395, "vection": 0.71404663, "visual": 0.35586889}}
+{"term": "induces", "context": {}}
+{"term": "induction", "context": {}}
+{"term": "inference", "context": {}}
+{"term": "influence", "context": {"about": 0.29850045, "auditory": 0.20693307, "body": 0.34419844, "differentially": 0.43358799, "effect": 0.09600754, "evidence": 0.18026039, "information": 0.16283372, "instructions": 0.33327201, "irrelevant": 0.26313742, "language": 0.11951946, "memory": 0.02747248, "multiple": 0.33205565, "perceived": 0.22195757, "perception": 0.09271511, "representation": 0.27054526, "task": 0.0696291, "term": 0.20763311, "visual": 0.0242674, "working memory": 0.09034518}}
+{"term": "influences", "context": {"context": 0.83197774, "language": 0.55480902}}
+{"term": "information", "context": {"based": 0.14020175, "distractor": 0.37995004, "effects": 0.0599078, "examination": 0.37995004, "influence": 0.15347251, "insights": 0.25848209, "irrelevant": 0.24742522, "memory": 0.06633641, "motion": 0.10742584, "multiple": 0.31750452, "perception": 0.0892751, "prior": 0.24786106, "processing": 0.12837118, "provide": 0.37995004, "role": 0.16012049, "tracking": 0.2123706, "visual": 0.06648272, "visual working memory": 0.25921603, "words": 0.17581117, "working": 0.06601895, "working memory": 0.10875344}}
+{"term": "inhibition", "context": {"effect": 0.19342401, "effects": 0.14874307, "response": 0.30391121, "return": 0.6673672, "switching": 0.35566802, "task": 0.23431501, "task switching": 0.40850663, "working": 0.14858404, "working memory": 0.1798986}}
+{"term": "inhibitory", "context": {"control": 0.88973365, "memory": 0.45648005}}
+{"term": "inhibitory control", "context": {}}
+{"term": "input", "context": {}}
+{"term": "insights", "context": {"cognitive": 0.35061094, "eye": 0.4545881, "information": 0.40279733, "into": 0.51808472, "tracking": 0.48965719}}
+{"term": "instructed", "context": {}}
+{"term": "instructions", "context": {"influence": 0.61973369, "learning": 0.59229255, "stimulus": 0.51489775}}
+{"term": "integrated", "context": {"accuracy": 0.35116113, "accuracy measures": 0.40437722, "measures": 0.3234658, "speed": 0.31473015, "speed accuracy": 0.42748776, "speed accuracy measures": 0.46006024, "utility": 0.33923225}}
+{"term": "integrated speed", "context": {"accuracy": 0.49431898, "accuracy measures": 0.56072794, "measures": 0.45975767, "utility": 0.4794328}}
+{"term": "integrated speed accuracy", "context": {"measures": 0.69408743, "utility": 0.71989071}}
+{"term": "integration", "context": {"age": 0.32603799, "age related": 0.43332832, "attentional": 0.21598861, "attentional load": 0.37928049, "audiovisual": 0.29367051, "exogenous": 0.40260172, "load": 0.28961944, "related": 0.31665676, "tracking": 0.2774301, "visual": 0.07727955}}
+{"term": "intellectual", "context": {"adolescents": 0.68564679, "disabilities": 0.7279344}}
+{"term": "intellectual disabilities", "context": {"adolescents": 1.0}}
+{"term": "intelligence", "context": {"fluid": 0.80725038, "memory": 0.2753684, "working": 0.34848549, "working memory": 0.38868616}}
+{"term": "intensity", "context": {}}
+{"term": "inter", "context": {"trial": 1.0}}
+{"term": "inter trial", "context": {}}
+{"term": "interaction", "context": {}}
+{"term": "interactions", "context": {"between": 1.0}}
+{"term": "interactions between", "context": {}}
+{"term": "interactive", "context": {}}
+{"term": "interference", "context": {"processing": 0.7809841, "task": 0.62455091}}
+{"term": "interpretation", "context": {}}
+{"term": "into", "context": {"insights": 0.38622611, "memory": 0.08267154, "recognition": 0.28451038, "visual": 0.12363606, "visual word": 0.4665635, "visual word recognition": 0.52733639, "word": 0.25242645, "word recognition": 0.38622611, "working": 0.12709028, "working memory": 0.15151225}}
+{"term": "into visual", "context": {}}
+{"term": "intrinsic", "context": {}}
+{"term": "introduction", "context": {"issue": 0.54499266, "special": 0.54499266, "special issue": 0.63715461}}
+{"term": "invariant", "context": {}}
+{"term": "inversion", "context": {"effect": 0.55832807, "face": 0.82962026}}
+{"term": "inversion effect", "context": {}}
+{"term": "inverting", "context": {}}
+{"term": "investigating", "context": {"role": 1.0}}
+{"term": "investigation", "context": {"temporal": 1.0}}
+{"term": "involved", "context": {"recognition": 0.5402409, "word": 0.49628728, "word recognition": 0.67958716}}
+{"term": "iris", "context": {"pupil": 1.0}}
+{"term": "irrelevant", "context": {"auditory": 0.33141718, "effects": 0.21924011, "features": 0.42503977, "influence": 0.35497387, "information": 0.35413714, "relevant": 0.59889558, "task": 0.22658802}}
+{"term": "isle", "context": {"group": 0.31807174, "group meeting": 0.34343719, "meeting": 0.2631724, "scotland": 0.27743869, "scottish": 0.29118327, "scottish vision": 0.31807174, "scottish vision group": 0.3602592, "vision": 0.23467649, "vision group": 0.34343719, "vision group meeting": 0.38194653}}
+{"term": "issue", "context": {"introduction": 0.6699529, "special": 0.7424036}}
+{"term": "italian", "context": {"words": 1.0}}
+{"term": "item", "context": {"bindings": 0.90326139, "memory": 0.42909074}}
+{"term": "items", "context": {}}
+{"term": "james", "context": {"gibson": 1.0}}
+{"term": "japanese", "context": {}}
+{"term": "joint", "context": {}}
+{"term": "journal", "context": {"cognition": 1.0}}
+{"term": "judgements", "context": {}}
+{"term": "judgment", "context": {}}
+{"term": "judgments", "context": {}}
+{"term": "keeping", "context": {}}
+{"term": "key", "context": {}}
+{"term": "know", "context": {}}
+{"term": "knowledge", "context": {"effects": 0.27776257, "learning": 0.41021061, "prior": 0.63546743, "sequence": 0.59224687}}
+{"term": "lab", "context": {}}
+{"term": "language", "context": {"auditory": 0.06650926, "autism": 0.15629044, "autism spectrum": 0.19831259, "brain": 0.23448398, "compositional": 0.17715368, "comprehension": 0.15370764, "consensus": 0.15049662, "consensus paper": 0.1621412, "control": 0.05978038, "costs": 0.15409696, "differences": 0.08433447, "dominance": 0.17800223, "during": 0.0821313, "effects": 0.01490624, "embodied": 0.15599478, "exposure": 0.23448398, "future": 0.12067194, "iconicity": 0.1621412, "impact": 0.1340316, "individual": 0.09227617, "individual differences": 0.15151654, "influence": 0.07788917, "influences": 0.19700246, "linguistic": 0.19831259, "meta": 0.13719525, "multimodal": 0.23448398, "paper": 0.1409823, "pitch": 0.23448398, "processing": 0.07725679, "real": 0.13415453, "real world": 0.17715368, "situated": 0.23448398, "situating": 0.1621412, "spectrum": 0.16948989, "switch": 0.17715368, "switch costs": 0.23448398, "switching": 0.11095734, "words": 0.11449384, "world": 0.14211678}}
+{"term": "language comprehension", "context": {}}
+{"term": "language dominance", "context": {"effects": 1.0}}
+{"term": "language processing", "context": {"compositional": 1.0}}
+{"term": "language switching", "context": {}}
+{"term": "languages", "context": {"foreign": 1.0}}
+{"term": "latencies", "context": {}}
+{"term": "latent", "context": {"analysis": 1.0}}
+{"term": "later", "context": {}}
+{"term": "law", "context": {}}
+{"term": "learners", "context": {}}
+{"term": "learning", "context": {"auditory": 0.11233397, "awareness": 0.24426668, "cognitive": 0.11824163, "color": 0.11182987, "contingency": 0.29270271, "impact": 0.19675794, "implicit": 0.25392623, "implicit sequence": 0.32736082, "instructions": 0.26987399, "knowledge": 0.22531331, "new": 0.22084342, "performance": 0.11636099, "replication": 0.20087115, "response": 0.10801273, "role": 0.13310586, "sequence": 0.26163999, "statistical": 0.29985113, "stimulus": 0.07936176, "structure": 0.252823, "study": 0.12718676, "task": 0.06601096, "through": 0.28033269, "word": 0.14213586, "working": 0.01763677, "working memory": 0.03653532}}
+{"term": "left", "context": {"between": 0.16408112, "between physical": 0.33908836, "between physical stimulus": 0.38560224, "physical": 0.31409937, "physical stimulus": 0.36682233, "physical stimulus size": 0.38560224, "right": 0.35147802, "size": 0.20625479, "stimulus": 0.19464486, "stimulus size": 0.35147802}}
+{"term": "left right", "context": {"between": 0.18370072, "between physical": 0.36134899, "between physical stimulus": 0.40856481, "physical": 0.33598289, "physical stimulus": 0.38950148, "physical stimulus size": 0.40856481, "size": 0.22651083, "stimulus": 0.21472569, "stimulus size": 0.37392561}}
+{"term": "less", "context": {"more": 1.0}}
+{"term": "letter", "context": {"lexical": 0.73995839, "reading": 0.67265264}}
+{"term": "letters", "context": {"reading": 1.0}}
+{"term": "level", "context": {"effect": 0.19252251, "functional": 0.58860419, "mental": 0.45103768, "motion": 0.25349736, "object": 0.34712303, "study": 0.31019651, "tracking": 0.34335325, "visual": 0.11906539}}
+{"term": "levels", "context": {"processing": 1.0}}
+{"term": "lexical", "context": {"association": 0.57160483, "letter": 0.64070873, "processing": 0.3323417, "word": 0.39026816}}
+{"term": "lexical processing", "context": {}}
+{"term": "life", "context": {}}
+{"term": "light", "context": {}}
+{"term": "lighting", "context": {"color": 1.0}}
+{"term": "lightness", "context": {"color": 0.32680482, "contrast": 0.48879438, "perception": 0.23748608, "simultaneous": 0.45373156, "simultaneous contrast": 0.62610439}}
+{"term": "lightness perception", "context": {}}
+{"term": "limited", "context": {"within": 1.0}}
+{"term": "limits", "context": {"capacity": 0.72233562, "memory": 0.32264665, "working": 0.40831727, "working memory": 0.45542003}}
+{"term": "line", "context": {}}
+{"term": "linear", "context": {}}
+{"term": "linguistic", "context": {"language": 0.69179196, "processing": 0.72209687}}
+{"term": "link", "context": {}}
+{"term": "linked", "context": {}}
+{"term": "links", "context": {}}
+{"term": "liquid", "context": {"motion": 0.76387455, "perception": 0.64536475}}
+{"term": "listening", "context": {}}
+{"term": "load", "context": {"attentional": 0.30238141, "audiovisual": 0.33351549, "audiovisual integration": 0.51273449, "cognitive": 0.30598845, "effect": 0.20664959, "integration": 0.41956804, "memory": 0.10613594, "modulates": 0.36394503, "visual": 0.10756401, "working": 0.16563296, "working memory": 0.19834516}}
+{"term": "local", "context": {}}
+{"term": "localization", "context": {"stimulus": 0.553763, "tactile": 0.83267433}}
+{"term": "location", "context": {}}
+{"term": "long", "context": {"attentional": 0.25485683, "effect": 0.14659954, "memory": 0.13425108, "short": 0.43518414, "short term": 0.46756998, "term": 0.46164445, "term memory": 0.46172489, "working": 0.15870765, "working memory": 0.1898228}}
+{"term": "long term", "context": {"memory": 0.28779697, "short term": 0.65590522, "term": 0.50725152, "working": 0.3186609, "working memory": 0.35792789}}
+{"term": "long term memory", "context": {"memory": 0.47903536, "working": 0.5895656, "working memory": 0.65033647}}
+{"term": "longer", "context": {}}
+{"term": "longitudinal", "context": {"study": 1.0}}
+{"term": "longitudinal study", "context": {}}
+{"term": "look", "context": {"make": 1.0}}
+{"term": "looking", "context": {}}
+{"term": "loudness", "context": {"representation": 1.0}}
+{"term": "low", "context": {}}
+{"term": "lower", "context": {}}
+{"term": "luminance", "context": {}}
+{"term": "magic", "context": {"illusion": 0.51046833, "tricks": 0.85989656}}
+{"term": "magic tricks", "context": {}}
+{"term": "magical", "context": {}}
+{"term": "magnitude", "context": {"differences": 0.38754227, "effect": 0.32262663, "number": 0.6975092, "object": 0.50912078}}
+{"term": "make", "context": {"look": 1.0}}
+{"term": "making", "context": {"decision": 0.80993855, "using": 0.58651475}}
+{"term": "many", "context": {}}
+{"term": "mapping", "context": {}}
+{"term": "march", "context": {"meeting": 0.49936335, "spring": 0.58844732, "spring meeting": 0.63589779}}
+{"term": "mask", "context": {}}
+{"term": "masked", "context": {"compound": 0.72231719, "priming": 0.69156191}}
+{"term": "masks", "context": {"covid": 0.63434693, "face": 0.44182344, "pandemic": 0.63434693}}
+{"term": "matched", "context": {}}
+{"term": "matching", "context": {"faces": 1.0}}
+{"term": "material", "context": {"perceived": 0.46055661, "perceived shape": 0.71809728, "shape": 0.52175081}}
+{"term": "mathematical", "context": {}}
+{"term": "matter", "context": {}}
+{"term": "mean", "context": {}}
+{"term": "meaning", "context": {"word": 1.0}}
+{"term": "meanings", "context": {}}
+{"term": "measure", "context": {}}
+{"term": "measures", "context": {"accuracy": 0.32875542, "evidence": 0.18641337, "integrated": 0.30810655, "integrated speed": 0.35092785, "integrated speed accuracy": 0.40396685, "objective": 0.40396685, "speed": 0.26553753, "speed accuracy": 0.37294103, "task": 0.14023853, "utility": 0.28887619}}
+{"term": "measuring", "context": {}}
+{"term": "mechanism", "context": {}}
+{"term": "mechanisms", "context": {"change": 0.48749351, "cognitive": 0.25445203, "control": 0.26069126, "memory": 0.10197675, "state": 0.45360872, "training": 0.33668302, "underlying": 0.54784005}}
+{"term": "mechanistic", "context": {"understanding": 1.0}}
+{"term": "meeting", "context": {"april": 0.36925095, "ava": 0.29923122, "ava spring": 0.36925095, "group": 0.24522894, "isle": 0.22249636, "march": 0.31524867, "scotland": 0.21087615, "scottish": 0.22249636, "scottish vision": 0.24522894, "scottish vision group": 0.28089589, "spring": 0.30673808, "vision": 0.1747233, "vision group": 0.2666739}}
+{"term": "meeting isle", "context": {"group": 0.38879515, "scotland": 0.34299876, "scottish": 0.3584899, "scottish vision": 0.38879515, "scottish vision group": 0.43634347, "vision": 0.29480266, "vision group": 0.41738385}}
+{"term": "memories", "context": {}}
+{"term": "memory", "context": {"analysis": 0.01025285, "attention": 0.05387957, "attentional": 0.05383936, "attentional refreshing": 0.19452755, "autobiographical": 0.19452755, "based": 0.0508061, "based prospective": 0.19452755, "between": 0.02211334, "bindings": 0.08872425, "capacity": 0.12965455, "capacity limits": 0.12965455, "color": 0.00694306, "colors": 0.12965455, "complex": 0.08169866, "content": 0.19452755, "context": 0.0742912, "control": 0.06464062, "effect": 0.0208356, "encoding": 0.11338561, "episodic": 0.10301377, "episodic memory": 0.12965455, "event": 0.08422915, "executive": 0.11266694, "exploring": 0.10123006, "external": 0.19452755, "feature": 0.08399773, "fluid": 0.11266694, "fluid intelligence": 0.12965455, "homunculus": 0.15359725, "influence": 0.02025892, "information": 0.05190199, "inhibitory": 0.13864604, "intelligence": 0.11266694, "into": 0.05567896, "item": 0.15359725, "limits": 0.11266694, "load": 0.05336647, "long": 0.07096782, "long term": 0.12055196, "long term memory": 0.12965455, "mechanisms": 0.06916618, "memory capacity": 0.10571186, "model": 0.08142994, "performance": 0.05037077, "processes": 0.12096156, "prospective": 0.11338561, "quality": 0.07173664, "reaction": 0.15359725, "reaction times": 0.19452755, "refreshing": 0.12965455, "related": 0.07013225, "representations": 0.09209945, "response": 0.01679748, "response selection": 0.11266694, "role": 0.02546034, "selection": 0.0240102, "semantic": 0.10438641, "sequences": 0.15211474, "serial": 0.05586066, "short": 0.08099818, "short term": 0.11411314, "similar": 0.08212297, "spatial": 0.02311509, "specificity": 0.15359725, "speed": 0.04677107, "strategies": 0.19452755, "study": 0.06123903, "switching": 0.03080633, "task switching": 0.08250271, "term": 0.0927756, "term memory": 0.10908706, "time": 0.04982107, "times": 0.15359725, "training": 0.07525207, "using": 0.05895501, "validating": 0.19452755, "verbal": 0.11266694, "visual working": 0.15003009, "word": 0.00937678, "working": 0.11349393, "working memory": 0.01538704, "working memory capacity": 0.19452755}}
+{"term": "memory capacity", "context": {"memory": 0.45031277, "working": 0.89287088}}
+{"term": "memory content", "context": {}}
+{"term": "memory representations", "context": {"quality": 0.64484173, "visual": 0.24971228, "visual working": 0.62374632, "working": 0.36436719}}
+{"term": "memory training", "context": {"working": 1.0}}
+{"term": "mental", "context": {"eye": 0.43269558, "level": 0.53337547, "representations": 0.5650773, "using": 0.45713542}}
+{"term": "mental representations", "context": {}}
+{"term": "mere", "context": {}}
+{"term": "meta", "context": {"analysis": 0.4199677, "language": 0.25811095, "review": 0.47268017, "systematic": 0.50220198, "systematic review": 0.53044557}}
+{"term": "meta analysis", "context": {"review": 0.54777693, "systematic": 0.57729451, "systematic review": 0.60553404}}
+{"term": "metacognitive", "context": {"confidence": 0.77712533, "cues": 0.62934587}}
+{"term": "metaverse", "context": {"virtual": 1.0}}
+{"term": "method", "context": {}}
+{"term": "methods", "context": {}}
+{"term": "milo", "context": {}}
+{"term": "mind", "context": {"wandering": 1.0}}
+{"term": "mind wandering", "context": {}}
+{"term": "mindset", "context": {}}
+{"term": "mini", "context": {}}
+{"term": "mixed", "context": {"analysis": 0.54064894, "effects": 0.34604823, "tutorial": 0.76677855}}
+{"term": "mixed effects", "context": {"analysis": 0.58649622, "tutorial": 0.80995196}}
+{"term": "modal", "context": {"cross": 0.75905321, "music": 0.65102859}}
+{"term": "modality", "context": {"effects": 0.74480626, "task": 0.66728078}}
+{"term": "model", "context": {"approach": 0.51119394, "based": 0.31901235, "effect": 0.20131534, "episodic": 0.36715472, "memory": 0.14907829, "switching": 0.35733103, "task": 0.20953643, "task switching": 0.40814125, "word": 0.31809877}}
+{"term": "model approach", "context": {}}
+{"term": "modeling", "context": {"bayesian": 1.0}}
+{"term": "modelling", "context": {}}
+{"term": "models", "context": {}}
+{"term": "modulate", "context": {"individual": 0.77470515, "perception": 0.63232265}}
+{"term": "modulated", "context": {}}
+{"term": "modulates", "context": {"attention": 0.13240729, "attentional": 0.15637649, "attentional load": 0.30016025, "audiovisual": 0.20424281, "audiovisual integration": 0.28423199, "difficulty": 0.34963795, "dominance": 0.31831575, "effect": 0.12340689, "effects": 0.06981958, "load": 0.22121081, "oral": 0.39911565, "reward": 0.34784585, "task": 0.07467507, "task difficulty": 0.39911565, "visual": 0.08744149}}
+{"term": "modulation", "context": {"audiovisual": 0.72138923, "temporal": 0.69252984}}
+{"term": "modulations", "context": {"binding": 1.0}}
+{"term": "monetary", "context": {}}
+{"term": "monitoring", "context": {"based": 0.3262141, "comprehension": 0.40584681, "comprehension based": 0.54497235, "self": 0.44598794, "speaking": 0.48267238}}
+{"term": "monocular", "context": {"translation": 1.0}}
+{"term": "more", "context": {"human": 0.55723579, "illusion": 0.35933123, "less": 0.66800198, "perception": 0.25719107, "task": 0.21907864}}
+{"term": "morphological", "context": {}}
+{"term": "most", "context": {}}
+{"term": "motion", "context": {"apparent": 0.26168375, "appearance": 0.20249057, "biological": 0.26168375, "color": 0.08503878, "depth": 0.22433701, "direction": 0.21231405, "discrimination": 0.22433701, "display": 0.18699027, "dot": 0.22433701, "during": 0.09889648, "effect": 0.05357337, "field": 0.20249057, "flicker": 0.20249057, "flow": 0.16083113, "illusion": 0.11330847, "illusions": 0.18627345, "induced": 0.16419018, "information": 0.07669172, "level": 0.14717532, "liquid": 0.22433701, "object": 0.11867302, "objects": 0.16038889, "perceived": 0.11928568, "perception": 0.06967008, "random": 0.22433701, "random dot": 0.26168375, "reversals": 0.26168375, "size": 0.0666874, "stimuli": 0.12660764, "tracking": 0.11648436, "vection": 0.17148998, "visual": 0.03563718}}
+{"term": "motion direction", "context": {"vection": 1.0}}
+{"term": "motion during", "context": {}}
+{"term": "motion stimuli", "context": {}}
+{"term": "motor", "context": {}}
+{"term": "movement", "context": {"cognitive": 0.70084993, "processing": 0.71330875}}
+{"term": "movements", "context": {"during": 0.55443978, "eye": 0.55788533, "tactile": 0.61754392}}
+{"term": "movements during", "context": {"eye": 1.0}}
+{"term": "moving", "context": {"backgrounds": 0.73831335, "object": 0.4717428, "speed": 0.48202918}}
+{"term": "moving backgrounds", "context": {}}
+{"term": "multi", "context": {}}
+{"term": "multimodal", "context": {"language": 1.0}}
+{"term": "multiple", "context": {"influence": 0.62833959, "information": 0.6374516, "perception": 0.44592019}}
+{"term": "multitasking", "context": {"cognitive": 0.67645068, "effects": 0.51414545, "task": 0.52732242}}
+{"term": "museum", "context": {"art": 1.0}}
+{"term": "music", "context": {"cognition": 0.36167447, "cross": 0.50578752, "cross modal": 0.59795446, "modal": 0.50578752}}
+{"term": "musical", "context": {}}
+{"term": "names", "context": {}}
+{"term": "naming", "context": {}}
+{"term": "narrative", "context": {"review": 1.0}}
+{"term": "native", "context": {}}
+{"term": "natural", "context": {"images": 0.70710678, "perceiving": 0.70710678}}
+{"term": "natural images", "context": {}}
+{"term": "nature", "context": {"between": 1.0}}
+{"term": "navigation", "context": {}}
+{"term": "need", "context": {}}
+{"term": "negation", "context": {}}
+{"term": "negative", "context": {"positive": 1.0}}
+{"term": "network", "context": {"analysis": 1.0}}
+{"term": "network analysis", "context": {}}
+{"term": "neural", "context": {}}
+{"term": "neuroscience", "context": {"cognitive": 1.0}}
+{"term": "new", "context": {"blend": 0.64905936, "colour": 0.47793463, "learning": 0.31087463, "study": 0.36254353, "word": 0.34959919}}
+{"term": "news", "context": {"about": 0.39193406, "bad": 0.43733626, "bad news": 0.43733626, "fake": 0.52210985, "news about": 0.43733626}}
+{"term": "news about", "context": {"bad": 0.59295951, "bad news": 0.59295951, "news": 0.54479174}}
+{"term": "noise", "context": {}}
+{"term": "non", "context": {}}
+{"term": "nonwords", "context": {}}
+{"term": "norms", "context": {"word": 0.67437648, "words": 0.73838768}}
+{"term": "novel", "context": {"between": 0.38692995, "simulation": 0.86312252, "task": 0.32450691}}
+{"term": "novelty", "context": {}}
+{"term": "now", "context": {}}
+{"term": "number", "context": {"effect": 0.28055641, "evidence": 0.34679761, "magnitude": 0.61417631, "through": 0.65100459}}
+{"term": "numerical", "context": {}}
+{"term": "object", "context": {"during": 0.23205147, "during self": 0.42553925, "effect": 0.16787595, "level": 0.310857, "magnitude": 0.35427827, "motion": 0.18304913, "moving": 0.39037088, "perception": 0.18697072, "peripheral": 0.33423577, "self": 0.3255537, "tracking": 0.25918018, "visual": 0.09493879}}
+{"term": "object tracking", "context": {}}
+{"term": "objective", "context": {"evidence": 0.61675996, "measures": 0.78715129}}
+{"term": "objective measures", "context": {"evidence": 1.0}}
+{"term": "objects", "context": {"dimensional": 0.52994494, "motion": 0.29829921, "three": 0.48569273, "three dimensional": 0.60895515, "visual": 0.15314089}}
+{"term": "occurs", "context": {}}
+{"term": "ocular", "context": {}}
+{"term": "off", "context": {}}
+{"term": "older", "context": {"adults": 0.43388039, "cognitive": 0.27326527, "effects": 0.1533637, "olfactory": 0.41072334, "young": 0.50148126, "younger": 0.54164228}}
+{"term": "older adults", "context": {"cognitive": 0.32225356, "cognitive performance": 0.58730194, "effects": 0.20383911, "olfactory": 0.45800676, "young": 0.54763903}}
+{"term": "olfactory", "context": {"ability": 0.45505508, "adults": 0.28748241, "associations": 0.33165385, "identification ability": 0.50981875, "older": 0.3276161, "older adults": 0.36992008, "training": 0.31015501}}
+{"term": "one", "context": {"shot": 1.0}}
+{"term": "one shot", "context": {}}
+{"term": "ongoing", "context": {}}
+{"term": "online", "context": {"eye": 1.0}}
+{"term": "onsets", "context": {}}
+{"term": "open", "context": {"access": 0.8915722, "cognitive": 0.45287858}}
+{"term": "open access", "context": {}}
+{"term": "opposite", "context": {}}
+{"term": "optic", "context": {"array": 0.75535314, "flow": 0.65531796}}
+{"term": "optic array", "context": {}}
+{"term": "optic flow", "context": {}}
+{"term": "optical", "context": {}}
+{"term": "oral", "context": {"modulates": 1.0}}
+{"term": "order", "context": {"activity": 0.8538535, "temporal": 0.52051341}}
+{"term": "organization", "context": {}}
+{"term": "orientation", "context": {"shape": 0.76403692, "spatial": 0.64517252}}
+{"term": "orienting", "context": {}}
+{"term": "orthographic", "context": {"code": 0.92887416, "effects": 0.37039546}}
+{"term": "orthography", "context": {}}
+{"term": "oscillating", "context": {}}
+{"term": "other", "context": {"race": 1.0}}
+{"term": "other race", "context": {}}
+{"term": "others", "context": {}}
+{"term": "outcomes", "context": {}}
+{"term": "outside", "context": {}}
+{"term": "over", "context": {"perceptual": 0.80236235, "size": 0.59683722}}
+{"term": "overlap", "context": {"between": 1.0}}
+{"term": "overlap between", "context": {}}
+{"term": "own", "context": {"face": 1.0}}
+{"term": "own face", "context": {}}
+{"term": "pacific", "context": {"asia": 0.83197042, "vision": 0.55481998}}
+{"term": "pairs", "context": {}}
+{"term": "pandemic", "context": {"covid": 0.73557392, "masks": 0.67744447}}
+{"term": "paper", "context": {"consensus": 0.59004353, "embodied": 0.47981962, "embodied language": 0.59004353, "language": 0.27105425}}
+{"term": "paradigm", "context": {"evidence": 1.0}}
+{"term": "paradigms", "context": {}}
+{"term": "parallel", "context": {}}
+{"term": "parameters", "context": {}}
+{"term": "parity", "context": {}}
+{"term": "part", "context": {}}
+{"term": "partially", "context": {}}
+{"term": "participants", "context": {"sighted": 1.0}}
+{"term": "parts", "context": {"body": 1.0}}
+{"term": "passive", "context": {}}
+{"term": "patches", "context": {}}
+{"term": "patterns", "context": {"effect": 0.2748335, "effects": 0.22362257, "illusory": 0.6338807, "perception": 0.27610155, "processing": 0.3335185, "similar": 0.53403005}}
+{"term": "people", "context": {"among": 1.0}}
+{"term": "perceived", "context": {"body": 0.31904995, "depends": 0.29808667, "direction": 0.28563568, "duration": 0.35961206, "gaze": 0.2972198, "human": 0.31787148, "illusion": 0.18061838, "influence": 0.18782044, "material": 0.32024928, "motion": 0.15001518, "rapid": 0.22089012, "rotating": 0.29277492, "shape": 0.28563568}}
+{"term": "perceived duration", "context": {}}
+{"term": "perceived shape", "context": {"material": 1.0}}
+{"term": "perceiving", "context": {"natural": 1.0}}
+{"term": "perceiving natural", "context": {}}
+{"term": "perception", "context": {"adults": 0.05204108, "affected": 0.22107237, "affects": 0.19425357, "art": 0.11154947, "assessment": 0.22107237, "associated": 0.22107237, "auditory": 0.07246836, "between": 0.02604564, "bias": 0.18468153, "bistable": 0.22107237, "brightness": 0.18603356, "color": 0.10662679, "colour": 0.12700342, "cues": 0.14148566, "dependence": 0.18329376, "differences": 0.02827741, "displays": 0.22107237, "distance": 0.15184596, "during": 0.0624517, "during self": 0.18468153, "effect": 0.04510744, "evidence": 0.03281104, "face": 0.05947622, "facial": 0.10748164, "flow": 0.12280111, "ground": 0.1729663, "influence": 0.06078772, "information": 0.06210255, "lightness": 0.13657546, "liquid": 0.18468153, "modulate": 0.18336345, "more": 0.13820213, "motion": 0.06788685, "multiple": 0.15450371, "object": 0.11811288, "patterns": 0.12653675, "peripheral": 0.12700342, "processing": 0.02389658, "role": 0.06541226, "self": 0.1215188, "size": 0.09683817, "space": 0.15033202, "stimuli": 0.08945358, "tactile": 0.13279926, "taste": 0.16339426, "three": 0.10838717, "time": 0.07325346, "using": 0.08097003, "vision": 0.08211928, "visual": 0.04724109, "visual cues": 0.22107237, "weight": 0.22107237}}
+{"term": "perception using", "context": {}}
+{"term": "perceptual", "context": {"between": 0.17340241, "binding": 0.231345, "coordinates": 0.51392553, "effect": 0.16960336, "emotion": 0.45663881, "grouping": 0.40035795, "over": 0.45876718, "response": 0.18944269, "visual": 0.09146036}}
+{"term": "perceptual grouping", "context": {}}
+{"term": "performance", "context": {"cognitive": 0.28622375, "complex": 0.41789702, "control": 0.22005461, "effects": 0.11782517, "icon": 0.51286545, "learning": 0.19277108, "memory": 0.09587951, "response": 0.14947934, "search": 0.31970359, "task": 0.18288769, "tasks": 0.40094895, "visual": 0.12621773, "working": 0.11955529, "working memory": 0.15086384}}
+{"term": "peripheral", "context": {"illusion": 0.47214916, "object": 0.53995456, "perception": 0.32478507, "vision": 0.57959465, "visual": 0.21002127}}
+{"term": "peripheral vision", "context": {}}
+{"term": "peripheral visual", "context": {}}
+{"term": "periphery", "context": {}}
+{"term": "perspective", "context": {"size": 0.46394594, "taking": 0.88586351}}
+{"term": "perspective taking", "context": {}}
+{"term": "perspectives", "context": {}}
+{"term": "phasic", "context": {"alertness": 1.0}}
+{"term": "phasic alertness", "context": {}}
+{"term": "phenomena", "context": {}}
+{"term": "phenomenal", "context": {}}
+{"term": "phenomenon", "context": {}}
+{"term": "phi", "context": {}}
+{"term": "phonological", "context": {"readers": 1.0}}
+{"term": "physical", "context": {"associations": 0.33973068, "associations between": 0.53029476, "between": 0.2149104, "left": 0.3228585, "left right": 0.34021805, "right": 0.31533135, "size": 0.22602089, "stimulus": 0.2140872, "stimulus size": 0.37529388}}
+{"term": "physical stimulus", "context": {"between": 0.31403731, "left": 0.49989921, "left right": 0.52291469, "right": 0.48991964, "size": 0.37151087}}
+{"term": "physical stimulus size", "context": {"between": 0.34697638, "left": 0.53685844, "left right": 0.56037173, "right": 0.52666301}}
+{"term": "pictorial", "context": {}}
+{"term": "picture", "context": {}}
+{"term": "pictures", "context": {}}
+{"term": "pitch", "context": {"language": 1.0}}
+{"term": "plasticity", "context": {}}
+{"term": "pleasantness", "context": {}}
+{"term": "poggendorff", "context": {"virtual": 1.0}}
+{"term": "popular", "context": {"become": 0.62229864, "defined": 0.55350899, "why": 0.55350899}}
+{"term": "position", "context": {}}
+{"term": "positive", "context": {"negative": 1.0}}
+{"term": "potential", "context": {}}
+{"term": "potentials", "context": {}}
+{"term": "power", "context": {"analysis": 1.0}}
+{"term": "power analysis", "context": {}}
+{"term": "practice", "context": {}}
+{"term": "precision", "context": {"accuracy": 1.0}}
+{"term": "predictability", "context": {"effects": 1.0}}
+{"term": "predicting", "context": {}}
+{"term": "prediction", "context": {}}
+{"term": "preference", "context": {}}
+{"term": "preferences", "context": {"color": 1.0}}
+{"term": "preliminary", "context": {}}
+{"term": "preparatory", "context": {}}
+{"term": "prepare", "context": {}}
+{"term": "preregistered", "context": {"replication": 1.0}}
+{"term": "presence", "context": {}}
+{"term": "presentation", "context": {"rapid": 0.32125123, "rapid serial": 0.44510331, "rapid serial visual": 0.53789603, "serial": 0.3681644, "serial visual": 0.495923, "visual": 0.16692486}}
+{"term": "presented", "context": {"visual": 1.0}}
+{"term": "pressure", "context": {}}
+{"term": "primary", "context": {}}
+{"term": "prime", "context": {}}
+{"term": "priming", "context": {"compound": 0.66618363, "effects": 0.29373989, "masked": 0.68550438}}
+{"term": "priming effects", "context": {}}
+{"term": "prior", "context": {"effects": 0.20025751, "impact": 0.42485989, "information": 0.32312507, "knowledge": 0.50616352, "task": 0.16705656, "visual": 0.11645483, "visual information": 0.6142557}}
+{"term": "prior knowledge", "context": {"effects": 1.0}}
+{"term": "prioritized", "context": {"visual": 1.0}}
+{"term": "proactive", "context": {"control": 1.0}}
+{"term": "problem", "context": {"solving": 1.0}}
+{"term": "problem solving", "context": {}}
+{"term": "problems", "context": {}}
+{"term": "process", "context": {}}
+{"term": "processes", "context": {"control": 0.40225053, "exploring": 0.63319745, "memory": 0.26760607, "recognition": 0.47779308, "working": 0.24323853, "working memory": 0.27962704}}
+{"term": "processing", "context": {"affect": 0.21640211, "attentional": 0.07969087, "based": 0.09012897, "cognitive": 0.09586737, "compositional": 0.21640211, "continuous": 0.28316021, "differences": 0.06619935, "different": 0.18536136, "during": 0.12839947, "early": 0.17267619, "embodied": 0.149644, "evidence": 0.12155579, "face": 0.09612474, "features": 0.14324168, "induced": 0.17637801, "information": 0.10335693, "interference": 0.23951495, "language": 0.08996146, "levels": 0.28316021, "lexical": 0.19892086, "linguistic": 0.24104054, "movement": 0.24104054, "patterns": 0.1769134, "perception": 0.02765851, "relevant": 0.24104054, "response": 0.04458641, "shapes": 0.20928308, "speed": 0.12809636, "stimulus": 0.08369142, "task": 0.00696848, "tasks": 0.13689088, "types": 0.20611197, "unconscious": 0.24104054, "word": 0.09262926, "words": 0.14144552}}
+{"term": "processing speed", "context": {}}
+{"term": "produce", "context": {}}
+{"term": "production", "context": {"based": 0.64179089, "comprehension": 0.76687968}}
+{"term": "promote", "context": {"episodic": 1.0}}
+{"term": "properties", "context": {}}
+{"term": "property", "context": {}}
+{"term": "proprioceptive", "context": {"art": 0.55649413, "defined": 0.58750076, "why": 0.58750076}}
+{"term": "proprioceptive art", "context": {"defined": 0.70710678, "why": 0.70710678}}
+{"term": "prospective", "context": {"based": 0.45165369, "memory": 0.22439926, "reward": 0.73895214, "time": 0.44677024}}
+{"term": "prospective memory", "context": {"based": 1.0}}
+{"term": "prototypes", "context": {}}
+{"term": "provide", "context": {"information": 1.0}}
+{"term": "proximity", "context": {}}
+{"term": "psychological", "context": {"different": 1.0}}
+{"term": "psychology", "context": {}}
+{"term": "psychophysical", "context": {}}
+{"term": "psychophysics", "context": {"experiments": 1.0}}
+{"term": "public", "context": {}}
+{"term": "pupil", "context": {"dilation": 0.49881673, "dynamics": 0.44141895, "effects": 0.15038457, "gaze": 0.38812817, "iris": 0.49881673, "response": 0.16959785, "size": 0.26495519, "working": 0.12079888, "working memory": 0.14386453}}
+{"term": "pupil dilation", "context": {}}
+{"term": "pupil size", "context": {"effects": 1.0}}
+{"term": "pupillary", "context": {}}
+{"term": "pupillometry", "context": {"attention": 1.0}}
+{"term": "putting", "context": {"back": 1.0}}
+{"term": "qualitative", "context": {"cognition": 0.30704784, "differences": 0.28081642, "effects": 0.10177831, "individual": 0.31138709, "individual differences": 0.37807905, "quantitative": 0.39779826, "reliable": 0.37629287, "there": 0.34554261, "there reliable": 0.39668599}}
+{"term": "qualitative individual", "context": {"cognition": 0.38329781, "differences": 0.34462027, "reliable": 0.49794941, "there": 0.4647834, "there reliable": 0.51994464}}
+{"term": "qualitative individual differences", "context": {}}
+{"term": "quality", "context": {"memory": 0.11993606, "memory representations": 0.47214454, "visual": 0.12603304, "visual working": 0.39989578, "visual working memory": 0.46270285, "working": 0.16995218, "working memory": 0.19745166, "working memory representations": 0.55220384}}
+{"term": "quantitative", "context": {"analysis": 0.50167886, "differences": 0.44914394, "individual": 0.4691223, "qualitative": 0.57141256}}
+{"term": "quest", "context": {}}
+{"term": "race", "context": {"other": 1.0}}
+{"term": "radial", "context": {}}
+{"term": "random", "context": {"dot": 0.86203494, "motion": 0.50684886}}
+{"term": "random dot", "context": {"motion": 1.0}}
+{"term": "randomness", "context": {}}
+{"term": "rapid", "context": {"asynchrony": 0.27984942, "audiovisual": 0.19571574, "audiovisual asynchrony": 0.29075177, "perceived": 0.23055626, "presentation": 0.26899863, "recalibration": 0.28509072, "serial": 0.24419178, "serial visual": 0.35117001, "serial visual presentation": 0.41747447, "temporal": 0.17897396, "temporal recalibration": 0.30364651, "visual": 0.05595049, "visual presentation": 0.32779812}}
+{"term": "rapid serial", "context": {"presentation": 0.62945119, "visual": 0.26964078, "visual presentation": 0.72875583}}
+{"term": "rapid serial visual", "context": {"presentation": 1.0}}
+{"term": "rapid temporal", "context": {"asynchrony": 0.52125898, "audiovisual": 0.40051501, "audiovisual asynchrony": 0.53690543, "recalibration": 0.52878102}}
+{"term": "rapid temporal recalibration", "context": {"asynchrony": 0.61232626, "audiovisual": 0.47801161, "audiovisual asynchrony": 0.62973125}}
+{"term": "rate", "context": {}}
+{"term": "ratings", "context": {}}
+{"term": "reaching", "context": {}}
+{"term": "reaction", "context": {"memory": 0.34921342, "times": 0.93704322}}
+{"term": "reaction times", "context": {"memory": 1.0}}
+{"term": "reactivation", "context": {"during": 1.0}}
+{"term": "readers", "context": {"phonological": 1.0}}
+{"term": "reading", "context": {"abilities": 0.49042042, "children": 0.2900202, "comprehension": 0.31639282, "letter": 0.43585255, "letters": 0.49042042, "word": 0.25220742, "words": 0.28492711}}
+{"term": "reading abilities", "context": {}}
+{"term": "real", "context": {"complex": 0.36008124, "iconicity": 0.41077387, "language": 0.22702254, "situating": 0.41077387, "situating language": 0.43617869, "virtual": 0.29877712, "world": 0.44923525}}
+{"term": "real world", "context": {"iconicity": 0.53511738, "language": 0.33176559, "situating": 0.53511738, "situating language": 0.56323209}}
+{"term": "reality", "context": {"control": 0.21050989, "facial identification": 0.40002365, "identification": 0.3579585, "immersive": 0.40002365, "immersive virtual": 0.49049149, "study": 0.24753678, "using": 0.26236009, "virtual": 0.36989766}}
+{"term": "reality study", "context": {"virtual": 1.0}}
+{"term": "really", "context": {}}
+{"term": "reasoning", "context": {}}
+{"term": "recalibration", "context": {"asynchrony": 0.43697832, "audiovisual": 0.3251885, "audiovisual asynchrony": 0.45146445, "rapid": 0.37880481, "rapid temporal": 0.48956758, "temporal": 0.34104654}}
+{"term": "recall", "context": {"serial": 1.0}}
+{"term": "recognition", "context": {"face": 0.20123836, "into": 0.24922599, "involved": 0.34544227, "processes": 0.28089977, "size": 0.15586947, "spoken": 0.34544227, "spoken word": 0.42981927, "test": 0.37658331, "visual": 0.07618503, "visual word": 0.37658331, "word": 0.28521938}}
+{"term": "red", "context": {}}
+{"term": "reduce", "context": {}}
+{"term": "reduced", "context": {}}
+{"term": "reduces", "context": {}}
+{"term": "refreshing", "context": {"attentional": 0.65685192, "memory": 0.40477728, "working": 0.42342527, "working memory": 0.47477569}}
+{"term": "region", "context": {"illusion": 1.0}}
+{"term": "regional", "context": {}}
+{"term": "regions", "context": {}}
+{"term": "registered", "context": {}}
+{"term": "regularities", "context": {}}
+{"term": "related", "context": {"age": 0.58615484, "differences": 0.30290152, "event": 0.49440286, "evidence": 0.30087179, "integration": 0.44002848, "memory": 0.13379167, "visual": 0.13486988}}
+{"term": "relation", "context": {"between": 1.0}}
+{"term": "relation between", "context": {}}
+{"term": "relationship", "context": {"between": 1.0}}
+{"term": "relationship between", "context": {}}
+{"term": "relationships", "context": {"between": 1.0}}
+{"term": "relationships between", "context": {}}
+{"term": "relevant", "context": {"irrelevant": 0.81327578, "processing": 0.58187843}}
+{"term": "reliability", "context": {}}
+{"term": "reliable", "context": {"cognition": 0.41393487, "individual": 0.34684888, "qualitative": 0.42780904, "qualitative individual": 0.52488554, "there": 0.49982834}}
+{"term": "reliable qualitative", "context": {"cognition": 0.56478189, "individual": 0.48365108, "there": 0.66865764}}
+{"term": "reliable qualitative individual", "context": {"cognition": 0.65013687, "there": 0.75981712}}
+{"term": "remembering", "context": {}}
+{"term": "repetition", "context": {"costs": 1.0}}
+{"term": "repetition costs", "context": {}}
+{"term": "replicability", "context": {}}
+{"term": "replication", "context": {"binding": 0.34101356, "effect": 0.29485251, "effects": 0.20560409, "learning": 0.32234743, "preregistered": 0.70787889, "study": 0.38665012}}
+{"term": "replication study", "context": {}}
+{"term": "reply", "context": {"commentaries": 0.64813276, "fast": 0.39980978, "theeuwes": 0.64813276}}
+{"term": "representation", "context": {"auditory": 0.29541566, "blind": 0.45168285, "influence": 0.31579879, "loudness": 0.60116143, "spatial": 0.32031981, "vision": 0.36022517, "visual": 0.12337465}}
+{"term": "representational", "context": {"between": 1.0}}
+{"term": "representations", "context": {"memory": 0.17890706, "mental": 0.59062516, "visual": 0.13948133, "visual working": 0.45767728, "visual working memory": 0.53065163, "working": 0.19051016, "working memory": 0.26897097}}
+{"term": "representing", "context": {}}
+{"term": "research", "context": {"cognition": 0.29887221, "current": 0.4019464, "directions": 0.43108526, "future": 0.40532263, "state": 0.43744991, "web": 0.45566559}}
+{"term": "research directions", "context": {"current": 0.72302527, "future": 0.69082158}}
+{"term": "resit", "context": {}}
+{"term": "resolution", "context": {}}
+{"term": "response", "context": {"associations": 0.18017919, "attention": 0.06344946, "between": 0.0651563, "binding": 0.156542, "cognitive": 0.05235901, "contingency": 0.277652, "contingency learning": 0.34985535, "detection": 0.1909125, "effect": 0.07425303, "effects": 0.01828731, "evidence": 0.1031489, "explicit": 0.26586896, "facial": 0.14741429, "faster": 0.34985535, "grouping": 0.24157493, "inhibition": 0.21302008, "learning": 0.12544887, "memory": 0.02241551, "perceptual": 0.18062314, "performance": 0.10479451, "processing": 0.05781852, "pupil": 0.16138931, "retrieval": 0.20544865, "role": 0.15619294, "selection": 0.15425779, "sequence": 0.18695521, "stimulus": 0.18034332, "structure": 0.26328513, "task": 0.09041415, "time": 0.17315339, "working": 0.04475329, "working memory": 0.06670257}}
+{"term": "response binding", "context": {"stimulus": 1.0}}
+{"term": "response inhibition", "context": {}}
+{"term": "response selection", "context": {"memory": 0.4009022, "task": 0.51152024, "working": 0.50735161, "working memory": 0.56587879}}
+{"term": "response time", "context": {"task": 1.0}}
+{"term": "responses", "context": {"between": 0.33037485, "binding": 0.4114942, "compatibility": 0.74607026, "effects": 0.25601987, "task": 0.315211}}
+{"term": "retinal", "context": {}}
+{"term": "retrieval", "context": {"binding": 0.36223455, "bindings": 0.41086136, "episodic": 0.32557615, "evidence": 0.23381702, "response": 0.2645982, "selective": 0.43337107, "stimulus": 0.26289107, "stimulus response": 0.46084101}}
+{"term": "return", "context": {"inhibition": 1.0}}
+{"term": "reveal", "context": {}}
+{"term": "revealed", "context": {}}
+{"term": "reversal", "context": {}}
+{"term": "reversals", "context": {"motion": 1.0}}
+{"term": "reverse", "context": {}}
+{"term": "reversed", "context": {}}
+{"term": "review", "context": {"analysis": 0.33186886, "meta": 0.4031084, "meta analysis": 0.46721907, "narrative": 0.55920173, "systematic": 0.44313253}}
+{"term": "revisited", "context": {}}
+{"term": "reward", "context": {"modulates": 0.61042761, "prospective": 0.79207205}}
+{"term": "reward modulates", "context": {}}
+{"term": "right", "context": {"between": 0.15821609, "between physical": 0.33485096, "between physical stimulus": 0.38179743, "effect": 0.14566572, "left": 0.35474688, "physical": 0.30962956, "physical stimulus": 0.36284285, "physical stimulus size": 0.38179743, "size": 0.20078199, "stimulus": 0.18906408, "stimulus size": 0.34735584}}
+{"term": "rivalry", "context": {}}
+{"term": "robot", "context": {}}
+{"term": "robust", "context": {}}
+{"term": "role", "context": {"absence": 0.46315051, "attention": 0.18860564, "awareness": 0.35589572, "differences": 0.15846549, "individual": 0.17127438, "individual differences": 0.26682116, "information": 0.17856546, "investigating": 0.46315051, "learning": 0.16512124, "memory": 0.03628964, "perception": 0.10486501, "response": 0.16683046, "spatial": 0.21882947, "stimulus": 0.15550132, "stimulus response": 0.31966826, "visual": 0.09776578}}
+{"term": "rotating", "context": {"illusion": 0.37774443, "perceived": 0.38769862, "snakes": 0.56264656, "snakes illusion": 0.6248422}}
+{"term": "rotating snakes", "context": {"illusion": 1.0}}
+{"term": "rotating snakes illusion", "context": {}}
+{"term": "rotation", "context": {"illusory": 1.0}}
+{"term": "rotations", "context": {}}
+{"term": "route", "context": {}}
+{"term": "rubber", "context": {"hand": 1.0}}
+{"term": "rubber hand", "context": {}}
+{"term": "running", "context": {}}
+{"term": "saccades", "context": {}}
+{"term": "saccadic", "context": {}}
+{"term": "salient", "context": {"color": 1.0}}
+{"term": "same", "context": {}}
+{"term": "sample", "context": {}}
+{"term": "saturation", "context": {}}
+{"term": "scale", "context": {}}
+{"term": "scaling", "context": {}}
+{"term": "scanning", "context": {}}
+{"term": "scene", "context": {}}
+{"term": "scenes", "context": {"drawn": 1.0}}
+{"term": "scent", "context": {"context": 1.0}}
+{"term": "scenting", "context": {}}
+{"term": "school", "context": {"adults": 0.52898304, "between": 0.40093444, "children": 0.74794954}}
+{"term": "school children", "context": {}}
+{"term": "scientific", "context": {}}
+{"term": "scientists", "context": {}}
+{"term": "scintillating", "context": {}}
+{"term": "scotland", "context": {"group": 0.2855391, "group meeting": 0.30933858, "group meeting isle": 0.32512206, "isle": 0.26031063, "meeting": 0.23402905, "meeting isle": 0.2855391, "scottish": 0.26031063, "scottish vision": 0.2855391, "scottish vision group": 0.32512206, "vision": 0.20729238, "vision group": 0.30933858, "vision group meeting": 0.3454705}}
+{"term": "scottish", "context": {"group": 0.31807174, "group meeting": 0.34343719, "group meeting isle": 0.3602592, "isle": 0.29118327, "meeting": 0.2631724, "meeting isle": 0.31807174, "scotland": 0.27743869, "vision": 0.23467649, "vision group": 0.34343719, "vision group meeting": 0.38194653}}
+{"term": "scottish vision", "context": {"group": 0.38497063, "group meeting": 0.41327811, "group meeting isle": 0.43205123, "isle": 0.35496349, "meeting": 0.32370376, "meeting isle": 0.38497063, "scotland": 0.33962474}}
+{"term": "scottish vision group", "context": {"isle": 0.50439884, "meeting": 0.46518083, "meeting isle": 0.54204537, "scotland": 0.48515505}}
+{"term": "search", "context": {"attentional": 0.29322882, "effects": 0.15356397, "guidance": 0.50989744, "performance": 0.31408764, "target": 0.4926036, "task": 0.20584909, "visual": 0.22745448, "window": 0.44161163}}
+{"term": "search performance", "context": {}}
+{"term": "searching", "context": {}}
+{"term": "second", "context": {}}
+{"term": "see", "context": {"feel": 1.0}}
+{"term": "seeing", "context": {"colors": 1.0}}
+{"term": "seeing colors", "context": {}}
+{"term": "segmentation", "context": {}}
+{"term": "seldom", "context": {"automatic": 0.2881101, "fast": 0.27862254, "selection": 0.26007031, "selection usually": 0.32005911, "selection usually fast": 0.33029245, "slow": 0.28483111, "usually": 0.30262425, "usually fast": 0.31090508, "visual": 0.0756871, "visual selection": 0.31090508, "visual selection usually": 0.33029245, "volitional": 0.28167138}}
+{"term": "seldom slow", "context": {"automatic": 0.30079583, "fast": 0.29114379, "selection": 0.27226992, "selection usually": 0.33329873, "selection usually fast": 0.34370948, "usually": 0.31556161, "usually fast": 0.323986, "visual": 0.08469012, "visual selection": 0.323986, "visual selection usually": 0.34370948, "volitional": 0.29424548}}
+{"term": "selection", "context": {"automatic": 0.28882405, "automatic seldom": 0.30538577, "automatic seldom slow": 0.31483481, "evidence": 0.18761007, "fast": 0.27799804, "memory": 0.0403111, "response": 0.19407583, "seldom": 0.29675947, "seldom slow": 0.30538577, "slow": 0.28508248, "task": 0.09250417, "usually": 0.30538577, "usually fast": 0.31483481, "visual": 0.08663144, "volitional": 0.28147699, "working": 0.09053728, "working memory": 0.11815225}}
+{"term": "selection usually", "context": {"automatic": 0.34569773, "automatic seldom": 0.36172274, "automatic seldom slow": 0.37086558, "fast": 0.33522255, "seldom": 0.35337599, "seldom slow": 0.36172274, "slow": 0.34207741, "visual": 0.11116234, "volitional": 0.33858876}}
+{"term": "selection usually fast", "context": {"automatic": 0.36683748, "automatic seldom": 0.38330425, "automatic seldom slow": 0.39269912, "seldom": 0.37472741, "seldom slow": 0.38330425, "slow": 0.36311735, "visual": 0.12583675, "volitional": 0.35953254}}
+{"term": "selective", "context": {"attention": 0.39735251, "auditory": 0.37356138, "auditory attention": 0.70971362, "retrieval": 0.44594782}}
+{"term": "self", "context": {"during": 0.4044836, "face": 0.44422233, "monitoring": 0.56534079, "object": 0.44630249, "perception": 0.26370993, "task": 0.22521208}}
+{"term": "self face", "context": {}}
+{"term": "self monitoring", "context": {}}
+{"term": "semantic", "context": {"differences": 0.44450728, "effect": 0.34433264, "effects": 0.28263706, "memory": 0.27441411, "size": 0.44505644, "word": 0.57496632}}
+{"term": "semantic memory", "context": {}}
+{"term": "sensation", "context": {}}
+{"term": "sense", "context": {"watched": 1.0}}
+{"term": "sensitive", "context": {}}
+{"term": "sensitivity", "context": {}}
+{"term": "sensory", "context": {}}
+{"term": "sentence", "context": {"words": 1.0}}
+{"term": "sentences", "context": {"words": 1.0}}
+{"term": "separate", "context": {}}
+{"term": "sequence", "context": {"implicit": 0.45635651, "knowledge": 0.48374114, "learning": 0.38907597, "response": 0.23937348, "serial": 0.39356086, "target": 0.44063967}}
+{"term": "sequence knowledge", "context": {}}
+{"term": "sequence learning", "context": {"implicit": 1.0}}
+{"term": "sequences", "context": {"evidence": 0.85024876, "memory": 0.52638108}}
+{"term": "sequential", "context": {"effects": 1.0}}
+{"term": "serial", "context": {"dependence": 0.44796634, "memory": 0.07920618, "presentation": 0.36495967, "rapid": 0.28908721, "recall": 0.50384619, "sequence": 0.32660433, "task": 0.11913305, "visual": 0.11274196, "visual presentation": 0.43456963}}
+{"term": "serial dependence", "context": {}}
+{"term": "serial recall", "context": {}}
+{"term": "serial visual", "context": {"presentation": 0.76357064, "rapid": 0.64572431}}
+{"term": "serial visual presentation", "context": {"rapid": 1.0}}
+{"term": "set", "context": {"task": 1.0}}
+{"term": "sets", "context": {}}
+{"term": "seven", "context": {}}
+{"term": "shadow", "context": {}}
+{"term": "shadows", "context": {"cast": 1.0}}
+{"term": "shape", "context": {"edge": 0.55137332, "effect": 0.24591718, "material": 0.45750014, "orientation": 0.48768682, "perceived": 0.36019312, "size": 0.24213285}}
+{"term": "shapes", "context": {"geometric": 0.71667858, "processing": 0.34283184, "taste": 0.60732046}}
+{"term": "shared", "context": {}}
+{"term": "shield", "context": {"against": 1.0}}
+{"term": "shield against", "context": {}}
+{"term": "shifts", "context": {}}
+{"term": "short", "context": {"effect": 0.28963148, "long": 0.50274507, "memory": 0.17701346, "term": 0.5547058, "term memory": 0.55532652, "visual": 0.12625832}}
+{"term": "short term", "context": {"effect": 0.33383556, "long": 0.58640555, "long term": 0.65183384, "memory": 0.27073437, "visual": 0.21563371}}
+{"term": "short term memory", "context": {}}
+{"term": "shot", "context": {"one": 1.0}}
+{"term": "show", "context": {}}
+{"term": "sighted", "context": {"participants": 1.0}}
+{"term": "signals", "context": {}}
+{"term": "similar", "context": {"during": 0.43612242, "memory": 0.17626197, "patterns": 0.59082717, "tasks": 0.51396581, "visual": 0.17780314, "working": 0.24047088, "working memory": 0.27577372}}
+{"term": "similarity", "context": {"effects": 0.55095268, "face": 0.83453649}}
+{"term": "simon", "context": {"effect": 1.0}}
+{"term": "simon effect", "context": {}}
+{"term": "simple", "context": {}}
+{"term": "simulation", "context": {"novel": 1.0}}
+{"term": "simultaneous", "context": {"auditory": 0.34308639, "color": 0.33700033, "contrast": 0.61168978, "lightness": 0.50739115, "spatial": 0.37028683}}
+{"term": "simultaneous contrast", "context": {"lightness": 1.0}}
+{"term": "single", "context": {"effects": 0.56138909, "stimulus": 0.66455272, "task": 0.49316526}}
+{"term": "situated", "context": {"language": 1.0}}
+{"term": "situating", "context": {"language": 0.33830181, "real": 0.50646577, "real world": 0.59618197, "world": 0.52307873}}
+{"term": "situating language", "context": {"real": 0.54040512, "real world": 0.63055779, "world": 0.5570989}}
+{"term": "situations", "context": {}}
+{"term": "six", "context": {}}
+{"term": "size", "context": {"associations": 0.19499159, "between": 0.06118583, "between physical": 0.21443978, "between physical stimulus": 0.25517201, "distance": 0.23412627, "effect": 0.09772611, "effects": 0.09711913, "illusions": 0.25419151, "left": 0.18061745, "left right": 0.1954068, "motion": 0.0912182, "over": 0.30430854, "perception": 0.13593929, "perspective": 0.28906537, "physical": 0.1925569, "physical stimulus": 0.23872643, "pupil": 0.23581302, "recognition": 0.14957065, "right": 0.17420475, "semantic": 0.21129929, "shape": 0.20884382, "small": 0.35734131, "stimulus": 0.11541652, "visual": 0.03364656, "working": 0.02090129, "working memory": 0.04142997}}
+{"term": "size illusions", "context": {}}
+{"term": "size perception", "context": {}}
+{"term": "skills", "context": {}}
+{"term": "skin", "context": {}}
+{"term": "slant", "context": {}}
+{"term": "slow", "context": {"automatic": 0.2720143, "automatic seldom": 0.28622224, "fast": 0.29721169, "seldom": 0.27882193, "selection": 0.24456608, "selection usually": 0.30328928, "selection usually fast": 0.31330672, "usually": 0.28622224, "usually fast": 0.29432837, "visual": 0.06407286, "visual selection": 0.29432837, "visual selection usually": 0.31330672, "volitional": 0.26571142}}
+{"term": "small", "context": {"size": 1.0}}
+{"term": "snakes", "context": {"illusion": 0.59277673, "rotating": 0.80536684}}
+{"term": "snakes illusion", "context": {"rotating": 1.0}}
+{"term": "social", "context": {}}
+{"term": "solving", "context": {"problem": 1.0}}
+{"term": "sound", "context": {}}
+{"term": "sounds", "context": {}}
+{"term": "sources", "context": {}}
+{"term": "space", "context": {"illusion": 0.60238668, "perception": 0.44127877, "time": 0.59287215, "visual": 0.30150613}}
+{"term": "spanish", "context": {}}
+{"term": "spatial", "context": {"attention": 0.20043747, "auditory": 0.16505958, "based": 0.16816595, "blind": 0.28034566, "frequency": 0.40180459, "individuals": 0.28343208, "memory": 0.02879072, "orientation": 0.35447213, "representation": 0.25205114, "role": 0.1912249, "simultaneous": 0.26677121, "speed": 0.21412042, "temporal": 0.20860049, "virtual": 0.17800191, "visual": 0.06074277, "visuo": 0.40180459}}
+{"term": "spatial attention", "context": {"visual": 1.0}}
+{"term": "spatial frequency", "context": {}}
+{"term": "spatial representation", "context": {}}
+{"term": "speakers", "context": {}}
+{"term": "speaking", "context": {"based": 0.37480616, "comprehension": 0.46100136, "comprehension based": 0.61159216, "monitoring": 0.52244916}}
+{"term": "special", "context": {"introduction": 0.6699529, "issue": 0.7424036}}
+{"term": "special issue", "context": {"introduction": 1.0}}
+{"term": "specific", "context": {"training": 0.87109832, "visual": 0.49110865}}
+{"term": "specificity", "context": {"episodic": 0.88865584, "memory": 0.45857475}}
+{"term": "spectral", "context": {}}
+{"term": "spectrum", "context": {"autism": 0.66067057, "disorder": 0.66191655, "language": 0.35409162}}
+{"term": "speech", "context": {}}
+{"term": "speed", "context": {"accuracy": 0.35009673, "accuracy measures": 0.37141341, "based": 0.22289912, "illusion": 0.22433942, "impact": 0.32672999, "integrated": 0.32499169, "measures": 0.28786394, "memory": 0.06570357, "moving": 0.39813818, "processing": 0.17486726, "spatial": 0.24149755, "utility": 0.30414444}}
+{"term": "speed accuracy", "context": {"integrated": 0.60339218, "measures": 0.55264163, "utility": 0.57489573}}
+{"term": "speed accuracy measures", "context": {"integrated": 0.7227881, "utility": 0.69106972}}
+{"term": "spinner", "context": {"illusion": 1.0}}
+{"term": "spoken", "context": {"recognition": 0.5402409, "word": 0.49628728, "word recognition": 0.67958716}}
+{"term": "spoken word", "context": {"recognition": 1.0}}
+{"term": "spoken word recognition", "context": {}}
+{"term": "spring", "context": {"ava": 0.62062303, "march": 0.60463228, "meeting": 0.49924629}}
+{"term": "spring meeting", "context": {"ava": 0.71560261, "march": 0.69850763}}
+{"term": "square", "context": {}}
+{"term": "stability", "context": {}}
+{"term": "stable", "context": {}}
+{"term": "standard", "context": {}}
+{"term": "standardized", "context": {}}
+{"term": "state", "context": {"human": 0.64808624, "mechanisms": 0.54012252, "research": 0.53689096}}
+{"term": "states", "context": {}}
+{"term": "static", "context": {"dynamic": 1.0}}
+{"term": "statistical", "context": {"form": 0.85441153, "learning": 0.5195969}}
+{"term": "statistical learning", "context": {}}
+{"term": "stereoscopic", "context": {"art": 1.0}}
+{"term": "stimulation", "context": {"vestibular": 1.0}}
+{"term": "stimuli", "context": {"attention": 0.25394585, "attentional": 0.29140338, "auditory": 0.34526193, "dynamic": 0.5102781, "effects": 0.21923181, "high": 0.52763128, "motion": 0.26212131, "perception": 0.19006441, "visual": 0.1992903}}
+{"term": "stimulus", "context": {"age": 0.18596219, "associations": 0.17828085, "between": 0.04825822, "between physical": 0.19321917, "binding": 0.14181412, "bindings": 0.17521612, "compatibility": 0.28006758, "context": 0.18298527, "depends": 0.2326391, "detection": 0.18431879, "different": 0.21619159, "during": 0.11776891, "effect": 0.03450089, "effects": 0.03277447, "evidence": 0.08186905, "instructions": 0.24105593, "learning": 0.08154238, "left": 0.16122706, "left right": 0.17521612, "localization": 0.28006758, "physical": 0.17252043, "processing": 0.09601204, "response": 0.15954394, "response binding": 0.32838789, "retrieval": 0.18058118, "right": 0.15516137, "role": 0.12879541, "single": 0.24055138, "size": 0.10917101, "tactile": 0.23825139, "task": 0.03980221}}
+{"term": "stimulus response", "context": {"binding": 0.53536189, "retrieval": 0.61007531, "role": 0.51027173, "task": 0.28428599}}
+{"term": "stimulus response binding", "context": {}}
+{"term": "stimulus size", "context": {"between": 0.25537302, "between physical": 0.4631526, "left": 0.41729676, "left right": 0.43734795, "physical": 0.4334841, "right": 0.40860251}}
+{"term": "strategies", "context": {"memory": 1.0}}
+{"term": "strategy", "context": {}}
+{"term": "stream", "context": {"bounce": 1.0}}
+{"term": "stroop", "context": {"effects": 0.65070659, "task": 0.75932927}}
+{"term": "stroop task", "context": {"task": 1.0}}
+{"term": "structural", "context": {}}
+{"term": "structure", "context": {"cognitive": 0.5721981, "learning": 0.61060621, "response": 0.54749374}}
+{"term": "students", "context": {}}
+{"term": "studies", "context": {}}
+{"term": "study", "context": {"attention": 0.11949518, "attentional": 0.13869773, "case": 0.3633637, "eye": 0.19657584, "eye tracking": 0.3633637, "learning": 0.12577882, "level": 0.22426892, "longitudinal": 0.3633637, "memory": 0.06958356, "new": 0.25469766, "reality": 0.20169159, "replication": 0.23827425, "tracking": 0.21658269, "using": 0.1774835, "validation": 0.3633637, "virtual": 0.16252401, "virtual reality": 0.24819913}}
+{"term": "studying", "context": {"differences": 0.50625427, "individual": 0.52709474, "individual differences": 0.68255238}}
+{"term": "subject", "context": {}}
+{"term": "subjective", "context": {"visual": 1.0}}
+{"term": "subtle", "context": {}}
+{"term": "success", "context": {}}
+{"term": "sufficient", "context": {}}
+{"term": "suppression", "context": {}}
+{"term": "surface", "context": {}}
+{"term": "surfaces", "context": {"dimensional": 0.56362196, "three": 0.51968118, "three dimensional": 0.64207613}}
+{"term": "surrounding", "context": {}}
+{"term": "susceptibility", "context": {}}
+{"term": "sustained", "context": {}}
+{"term": "switch", "context": {"costs": 0.77413545, "language": 0.4938569, "task": 0.39600463}}
+{"term": "switch costs", "context": {"language": 1.0}}
+{"term": "switches", "context": {}}
+{"term": "switching", "context": {"control": 0.23363516, "cost": 0.56938341, "costs": 0.4125712, "effects": 0.09977466, "episodic": 0.3014422, "inhibition": 0.32205368, "language": 0.21644622, "memory": 0.05310729, "model": 0.33647638, "task": 0.28909426}}
+{"term": "symmetry", "context": {"aesthetics": 0.79506933, "evaluation": 0.55546684, "visual": 0.24355976}}
+{"term": "synchronization", "context": {}}
+{"term": "synonyms", "context": {}}
+{"term": "syntactic", "context": {}}
+{"term": "system", "context": {}}
+{"term": "systematic", "context": {"analysis": 0.37903023, "meta": 0.50242732, "meta analysis": 0.57763647, "review": 0.51984515}}
+{"term": "systematic review", "context": {"analysis": 0.4512573, "meta": 0.58797639, "meta analysis": 0.67130515}}
+{"term": "tactile", "context": {"discrimination": 0.55922246, "localization": 0.55922246, "movements": 0.468633, "perception": 0.23415528, "stimulus": 0.31637778}}
+{"term": "tactile perception", "context": {}}
+{"term": "taking", "context": {"perspective": 1.0}}
+{"term": "tapping", "context": {}}
+{"term": "target", "context": {"detection": 0.40508835, "guidance": 0.47306431, "search": 0.41395371, "sequence": 0.40527079, "visual": 0.16825021, "visual search": 0.49820013}}
+{"term": "target detection", "context": {}}
+{"term": "targets", "context": {}}
+{"term": "task", "context": {"adults": 0.05656502, "attention": 0.00978865, "blindness": 0.14405203, "cognitive": 0.02371002, "conflict": 0.16576382, "control": 0.02747875, "coordination": 0.20092746, "costs": 0.09859492, "depends": 0.1313053, "detection": 0.09224548, "development": 0.15274108, "difficulty": 0.16447587, "difficulty modulates": 0.20092746, "dual": 0.18323288, "dual task": 0.20092746, "effects": 0.05212612, "episodic": 0.0625081, "evidence": 0.03628287, "eye": 0.04627174, "features": 0.07983791, "feedback": 0.16447587, "inattentional": 0.16447587, "inattentional blindness": 0.20092746, "influence": 0.04572783, "inhibition": 0.10960766, "interference": 0.16576382, "irrelevant": 0.11030951, "learning": 0.05116522, "measures": 0.09638033, "modality": 0.15274108, "model": 0.1019297, "modulates": 0.05501519, "more": 0.11791887, "multitasking": 0.14315306, "novel": 0.14400818, "performance": 0.08556749, "prior": 0.08929039, "processing": 0.00603073, "response": 0.06033973, "response selection": 0.12802429, "response time": 0.20092746, "responses": 0.13260009, "search": 0.09803247, "selection": 0.04906863, "self": 0.10395207, "serial": 0.07482568, "set": 0.20092746, "single": 0.13466589, "stimulus": 0.03002575, "stimulus response": 0.11127727, "stroop": 0.1740639, "stroop task": 0.20092746, "switch": 0.14315306, "switching": 0.1493471, "task conflict": 0.20092746, "task switching": 0.12802429, "tasks": 0.07694997, "time": 0.07334315, "transition": 0.20092746, "using": 0.07840684, "within": 0.12869707}}
+{"term": "task conflict", "context": {"task": 1.0}}
+{"term": "task difficulty", "context": {"modulates": 1.0}}
+{"term": "task difficulty modulates", "context": {}}
+{"term": "task irrelevant", "context": {}}
+{"term": "task performance", "context": {}}
+{"term": "task set", "context": {}}
+{"term": "task switching", "context": {"costs": 0.49452593, "effects": 0.17416969, "episodic": 0.4121083, "inhibition": 0.43642687, "memory": 0.16780748, "model": 0.45344358, "task": 0.29239097, "working memory": 0.21341147}}
+{"term": "tasking", "context": {"dual": 1.0}}
+{"term": "tasks", "context": {"affect": 0.48421348, "cognitive": 0.25698299, "complex": 0.44087434, "evaluation": 0.37869267, "performance": 0.35179865, "processing": 0.22217069, "similar": 0.39993787, "task": 0.14430761, "visual": 0.08844003}}
+{"term": "taste", "context": {"perception": 0.30935066, "shapes": 0.60644602, "texture": 0.73247894}}
+{"term": "taste perception", "context": {}}
+{"term": "technologies", "context": {}}
+{"term": "templates", "context": {}}
+{"term": "temporal", "context": {"across": 0.182255, "action": 0.19480701, "actions": 0.27855221, "adaptation": 0.21849513, "asynchrony": 0.17217648, "attention": 0.07715018, "audiovisual": 0.12931159, "audiovisual asynchrony": 0.18060333, "binding": 0.12812581, "binding window": 0.24066041, "context": 0.16453046, "differences": 0.07780529, "different": 0.16648658, "duration": 0.22902075, "expression": 0.21849513, "facial": 0.13811108, "facial expression": 0.27855221, "investigation": 0.27855221, "modulation": 0.2420682, "order": 0.25025154, "rapid": 0.13833589, "recalibration": 0.19839297, "spatial": 0.15504525, "variability": 0.27855221, "window": 0.16611087}}
+{"term": "temporal binding", "context": {"audiovisual": 0.63005589, "window": 0.77654979}}
+{"term": "temporal binding window", "context": {"audiovisual": 1.0}}
+{"term": "temporal context", "context": {}}
+{"term": "temporal order", "context": {}}
+{"term": "temporal recalibration", "context": {"across": 0.49027576, "asynchrony": 0.47254096, "audiovisual": 0.35810982, "audiovisual asynchrony": 0.48736937, "rapid": 0.41299295}}
+{"term": "tendencies", "context": {"individual": 1.0}}
+{"term": "term", "context": {"effect": 0.1655623, "influence": 0.32316705, "long": 0.51506668, "long term": 0.44845983, "memory": 0.19581498, "short": 0.5357273, "visual": 0.06040761, "working": 0.17256753, "working memory": 0.20728338}}
+{"term": "term memory", "context": {"long": 0.5917928, "memory": 0.26449407, "short": 0.61611255, "working": 0.29584006, "working memory": 0.33572035}}
+{"term": "terms", "context": {"colour": 1.0}}
+{"term": "test", "context": {"cognitive": 0.62224371, "recognition": 0.78282359}}
+{"term": "testing", "context": {}}
+{"term": "tests", "context": {}}
+{"term": "texture", "context": {"taste": 1.0}}
+{"term": "thedress", "context": {}}
+{"term": "theeuwes", "context": {"reply": 1.0}}
+{"term": "theoretical", "context": {}}
+{"term": "theories", "context": {"bridging": 1.0}}
+{"term": "theory", "context": {}}
+{"term": "there", "context": {"cognition": 0.30490693, "individual": 0.2509324, "qualitative": 0.31606949, "qualitative individual": 0.3941731, "reliable": 0.40214056, "reliable qualitative": 0.44484304, "reliable qualitative individual": 0.47873791}}
+{"term": "there reliable", "context": {"cognition": 0.47928895, "individual": 0.40573116, "qualitative": 0.49450155, "qualitative individual": 0.60094305}}
+{"term": "there reliable qualitative", "context": {"cognition": 0.75510212, "individual": 0.65560719}}
+{"term": "thin", "context": {}}
+{"term": "things", "context": {}}
+{"term": "thoughts", "context": {}}
+{"term": "three", "context": {"different": 0.35739489, "dimensional": 0.47243378, "dimensional objects": 0.52253837, "objects": 0.40064906, "perception": 0.17065495, "surfaces": 0.43172454}}
+{"term": "three dimensional", "context": {"objects": 0.68558268, "surfaces": 0.72799477}}
+{"term": "three dimensional objects", "context": {}}
+{"term": "through", "context": {"learning": 0.5551521, "number": 0.83174885}}
+{"term": "tilt", "context": {}}
+{"term": "time", "context": {"analysis": 0.1908081, "based": 0.19477891, "control": 0.21329471, "decay": 0.48212917, "effect": 0.13042255, "encoding": 0.35130063, "event": 0.31048566, "memory": 0.07753026, "perception": 0.12821512, "prospective": 0.35130063, "response": 0.20192247, "space": 0.35351729, "task": 0.12815815, "using": 0.23235126, "visual": 0.05600696, "working": 0.09989937, "working memory": 0.12549548}}
+{"term": "time based", "context": {}}
+{"term": "time task", "context": {}}
+{"term": "times", "context": {"memory": 0.34921342, "reaction": 0.93704322}}
+{"term": "timing", "context": {}}
+{"term": "too", "context": {}}
+{"term": "tool", "context": {}}
+{"term": "top", "context": {"down": 1.0}}
+{"term": "top down", "context": {}}
+{"term": "touch", "context": {}}
+{"term": "toward", "context": {}}
+{"term": "towards", "context": {"embodiment": 0.7396241, "understanding": 0.6730202}}
+{"term": "tracking", "context": {"accuracy": 0.34796273, "attention": 0.20063541, "eye": 0.36103274, "information": 0.27030377, "insights": 0.39993896, "integration": 0.3287456, "level": 0.35540265, "motion": 0.20767565, "object": 0.29957396, "study": 0.31007808, "visual": 0.10908973}}
+{"term": "tracking study", "context": {"eye": 1.0}}
+{"term": "traditional", "context": {}}
+{"term": "training", "context": {"after": 0.51242069, "change": 0.45263116, "cognitive": 0.22174068, "effects": 0.14946943, "mechanisms": 0.3335754, "memory": 0.10992554, "olfactory": 0.33861906, "specific": 0.43426492, "working": 0.11865091, "working memory": 0.1426777}}
+{"term": "transfer", "context": {}}
+{"term": "transient", "context": {}}
+{"term": "transition", "context": {"task": 1.0}}
+{"term": "translation", "context": {"commentary": 0.57735027, "discovery": 0.57735027, "monocular": 0.57735027}}
+{"term": "transposed", "context": {"effects": 1.0}}
+{"term": "trial", "context": {"inter": 1.0}}
+{"term": "tricks", "context": {"magic": 1.0}}
+{"term": "truth", "context": {"effect": 0.46693747, "illusory": 0.88429034}}
+{"term": "tuning", "context": {}}
+{"term": "tutorial", "context": {"analysis": 0.39676285, "effects": 0.24330602, "mixed": 0.60466072, "mixed effects": 0.64634886}}
+{"term": "two", "context": {}}
+{"term": "type", "context": {"effects": 1.0}}
+{"term": "types", "context": {"conflict": 0.70561482, "different": 0.60477493, "processing": 0.3692628}}
+{"term": "typical", "context": {}}
+{"term": "uncertainty", "context": {}}
+{"term": "unconscious", "context": {"conscious": 0.88831063, "processing": 0.45924309}}
+{"term": "unconscious processing", "context": {}}
+{"term": "under", "context": {}}
+{"term": "underlying", "context": {"mechanisms": 1.0}}
+{"term": "underlying mechanisms", "context": {}}
+{"term": "understanding", "context": {"mechanistic": 0.73855537, "towards": 0.67419283}}
+{"term": "unique", "context": {}}
+{"term": "university", "context": {}}
+{"term": "upcoming", "context": {}}
+{"term": "updating", "context": {}}
+{"term": "upon", "context": {"visual": 1.0}}
+{"term": "use", "context": {}}
+{"term": "using", "context": {"analysis": 0.21880234, "decision": 0.38482331, "decision making": 0.49329046, "making": 0.41395586, "memory": 0.08644313, "mental": 0.36065199, "perception": 0.13353253, "reality": 0.27585276, "study": 0.22902847, "task": 0.1290899, "time": 0.21892567, "working": 0.13030742, "working memory": 0.15442455}}
+{"term": "usually", "context": {"automatic": 0.31099491, "automatic seldom": 0.32626135, "automatic seldom slow": 0.33497138, "fast": 0.30101559, "seldom": 0.31830971, "seldom slow": 0.32626135, "selection": 0.28150177, "slow": 0.30754596, "visual": 0.08756171, "visual selection": 0.33497138, "volitional": 0.30422246}}
+{"term": "usually fast", "context": {"automatic": 0.32608791, "automatic seldom": 0.34165915, "automatic seldom slow": 0.35054308, "seldom": 0.33354875, "seldom slow": 0.34165915, "selection": 0.29600594, "slow": 0.3225701, "visual": 0.09819383, "visual selection": 0.35054308, "volitional": 0.31918025}}
+{"term": "utility", "context": {"accuracy": 0.29586256, "accuracy measures": 0.34343348, "integrated": 0.30324645, "integrated speed": 0.34343348, "integrated speed accuracy": 0.39320964, "measures": 0.27110516, "speed": 0.26329619, "speed accuracy": 0.36409245, "speed accuracy measures": 0.39320964}}
+{"term": "valence", "context": {"arousal": 0.58375138, "between": 0.29753381, "concreteness": 0.61254539, "words": 0.44214942}}
+{"term": "valence arousal", "context": {"concreteness": 1.0}}
+{"term": "validating", "context": {"memory": 1.0}}
+{"term": "validation", "context": {"study": 1.0}}
+{"term": "value", "context": {}}
+{"term": "variability", "context": {"temporal": 1.0}}
+{"term": "variable", "context": {"bayesian": 1.0}}
+{"term": "variance", "context": {}}
+{"term": "varying", "context": {}}
+{"term": "vection", "context": {"direction": 0.39211007, "display": 0.41041933, "effect": 0.17397545, "flow": 0.3705827, "induced": 0.40896705, "motion": 0.26115471, "motion direction": 0.52416681}}
+{"term": "verbal", "context": {"effect": 0.56679502, "memory": 0.38438018, "working": 0.48644258, "working memory": 0.54255774}}
+{"term": "versus", "context": {"differences": 0.50625427, "individual": 0.52709474, "individual differences": 0.68255238}}
+{"term": "vestibular", "context": {"stimulation": 1.0}}
+{"term": "vestibular stimulation", "context": {}}
+{"term": "video", "context": {}}
+{"term": "view", "context": {}}
+{"term": "viewing", "context": {}}
+{"term": "virtual", "context": {"control": 0.12946129, "distance": 0.23945384, "experience": 0.24558371, "facial": 0.21060609, "facial identification": 0.28050037, "identification": 0.24697519, "immersive": 0.28050037, "metaverse": 0.35260163, "poggendorff": 0.35260163, "real": 0.2220457, "reality": 0.29480183, "reality study": 0.35260163, "spatial": 0.15883508, "study": 0.15897105, "visual": 0.04373659, "world": 0.20314596}}
+{"term": "virtual reality", "context": {"control": 0.28730797, "facial": 0.36077654, "facial identification": 0.49078743, "identification": 0.4456224, "immersive": 0.49078743, "study": 0.32706345}}
+{"term": "virtual reality study", "context": {}}
+{"term": "visibility", "context": {}}
+{"term": "vision", "context": {"asia": 0.29538292, "asia pacific": 0.33873865, "binocular": 0.33873865, "blind": 0.23870911, "color": 0.15903343, "group": 0.21702372, "group meeting": 0.23806976, "group meeting isle": 0.25202719, "illusion": 0.14112869, "isle": 0.19471403, "meeting": 0.17147306, "meeting isle": 0.21702372, "pacific": 0.29538292, "perception": 0.09783622, "peripheral": 0.27002144, "representation": 0.24105902, "scotland": 0.18330998, "scottish": 0.19471403}}
+{"term": "vision group", "context": {"isle": 0.45047761, "meeting": 0.41373648, "meeting isle": 0.4857465, "scotland": 0.4324492, "scottish": 0.45047761}}
+{"term": "vision group meeting", "context": {"isle": 0.58427367, "scotland": 0.56324822, "scottish": 0.58427367}}
+{"term": "visual", "context": {"accelerates": 0.19707596, "adaptation": 0.13256251, "attention": 0.05386691, "attentional": 0.04115146, "auditory": 0.02880047, "automatic": 0.04645527, "automatic seldom": 0.05626513, "automatic seldom slow": 0.061862, "awareness": 0.14704139, "between": 0.0125926, "color": 0.00761865, "complex": 0.07889544, "crossmodal": 0.10875251, "crowding": 0.19707596, "cues": 0.13186755, "design": 0.19707596, "detection": 0.11490805, "display": 0.11566904, "distance": 0.09583564, "during": 0.04552805, "early": 0.09030682, "effect": 0.01200347, "evaluation": 0.06666728, "evidence": 0.03849167, "experience": 0.14508835, "eye": 0.027293, "fast": 0.04004279, "feel": 0.12351037, "field": 0.17326596, "flow": 0.08715873, "function": 0.13186755, "guidance": 0.11566904, "haptic": 0.12351037, "high": 0.14761035, "illusion": 0.01155473, "illusions": 0.15714349, "impact": 0.081125, "induced": 0.14587178, "influence": 0.01779622, "information": 0.05172817, "integration": 0.05597984, "into": 0.08280691, "level": 0.07534002, "load": 0.05378477, "memory representations": 0.10875251, "modulates": 0.07193485, "motion": 0.03884024, "object": 0.0670821, "objects": 0.08974122, "perception": 0.05283956, "perceptual": 0.06498457, "performance": 0.0659416, "peripheral": 0.09185905, "presentation": 0.11605327, "presented": 0.19707596, "prior": 0.0695046, "prioritized": 0.19707596, "quality": 0.07496559, "rapid": 0.04645527, "rapid serial": 0.13256251, "recognition": 0.05824998, "related": 0.07030561, "representation": 0.07751041, "representations": 0.07140555, "role": 0.06821105, "search": 0.1209568, "seldom": 0.05115559, "seldom slow": 0.05626513, "selection": 0.05131366, "selection usually": 0.06804905, "selection usually fast": 0.07496559, "serial": 0.0790713, "short": 0.05745334, "short term": 0.09038476, "similar": 0.08238189, "size": 0.02680905, "slow": 0.04423906, "space": 0.1148878, "spatial": 0.048498, "spatial attention": 0.19707596, "specific": 0.16667532, "stimuli": 0.10491133, "subjective": 0.19707596, "symmetry": 0.13256251, "target": 0.10647244, "tasks": 0.05266025, "term": 0.02846203, "time": 0.0357907, "tracking": 0.06668751, "upon": 0.19707596, "usually": 0.05626513, "usually fast": 0.061862, "virtual": 0.03913383, "within": 0.11335582, "word": 0.01295135, "word recognition": 0.10256546, "working": 0.01605259, "working memory": 0.03240953, "working memory representations": 0.1563725}}
+{"term": "visual attention", "context": {}}
+{"term": "visual awareness", "context": {}}
+{"term": "visual crowding", "context": {}}
+{"term": "visual cues", "context": {"perception": 1.0}}
+{"term": "visual experience", "context": {}}
+{"term": "visual field", "context": {}}
+{"term": "visual illusions", "context": {}}
+{"term": "visual information", "context": {"prior": 1.0}}
+{"term": "visual perception", "context": {}}
+{"term": "visual presentation", "context": {"rapid": 0.50082205, "rapid serial": 0.6592696, "serial": 0.56083942}}
+{"term": "visual processing", "context": {"early": 1.0}}
+{"term": "visual search", "context": {"effects": 0.31883867, "guidance": 0.70175654, "target": 0.63708686}}
+{"term": "visual selection", "context": {"automatic": 0.30822483, "automatic seldom": 0.32294308, "automatic seldom slow": 0.33134035, "fast": 0.29860386, "seldom": 0.31527697, "seldom slow": 0.32294308, "slow": 0.30489973, "usually": 0.32294308, "usually fast": 0.33134035, "volitional": 0.30169557}}
+{"term": "visual selection usually", "context": {"automatic": 0.34803728, "automatic seldom": 0.36366014, "automatic seldom slow": 0.37257352, "fast": 0.33782498, "seldom": 0.35552285, "seldom slow": 0.36366014, "slow": 0.34450781, "volitional": 0.34110671}}
+{"term": "visual symmetry", "context": {"evaluation": 1.0}}
+{"term": "visual word", "context": {"into": 0.73541244, "recognition": 0.67761977}}
+{"term": "visual word recognition", "context": {"into": 1.0}}
+{"term": "visual working", "context": {"between": 0.25549845, "effect": 0.2316202, "memory": 0.30741966, "memory representations": 0.55972452, "quality": 0.49010747, "representations": 0.48277211}}
+{"term": "visual working memory", "context": {"between": 0.3302732, "effect": 0.30655301, "information": 0.41282193, "quality": 0.5633292, "representations": 0.55604239}}
+{"term": "visually", "context": {}}
+{"term": "visuo", "context": {"spatial": 1.0}}
+{"term": "visuo spatial", "context": {}}
+{"term": "visuomotor", "context": {}}
+{"term": "visuospatial", "context": {}}
+{"term": "voice", "context": {}}
+{"term": "volitional", "context": {"automatic": 0.25385864, "automatic seldom": 0.26727078, "automatic seldom slow": 0.27492287, "fast": 0.24509144, "seldom": 0.26028497, "seldom slow": 0.26727078, "selection": 0.22794782, "selection usually": 0.28338187, "selection usually fast": 0.29283822, "slow": 0.25082861, "usually": 0.26727078, "usually fast": 0.27492287, "visual selection": 0.27492287, "visual selection usually": 0.29283822}}
+{"term": "volume", "context": {"completion": 1.0}}
+{"term": "volume completion", "context": {}}
+{"term": "voluntary", "context": {}}
+{"term": "vowels", "context": {"consonants": 1.0}}
+{"term": "walking", "context": {}}
+{"term": "wandering", "context": {"mind": 1.0}}
+{"term": "watched", "context": {"sense": 1.0}}
+{"term": "way", "context": {}}
+{"term": "ways", "context": {}}
+{"term": "wearing", "context": {}}
+{"term": "web", "context": {"based": 0.65911297, "research": 0.75204394}}
+{"term": "web based", "context": {}}
+{"term": "weight", "context": {"perception": 1.0}}
+{"term": "weight perception", "context": {}}
+{"term": "well", "context": {}}
+{"term": "while", "context": {}}
+{"term": "why", "context": {"art": 0.34791855, "become": 0.42277325, "defined": 0.37023133, "popular": 0.42277325, "proprioceptive": 0.42277325, "proprioceptive art": 0.4535083}}
+{"term": "window", "context": {"attentional": 0.33265728, "audiovisual": 0.30975752, "binding": 0.2779995, "capture": 0.44506658, "search": 0.37821153, "temporal": 0.28737076, "temporal binding": 0.54073608}}
+{"term": "within", "context": {"effects": 0.29518343, "limited": 0.87368337, "task": 0.30362271, "visual": 0.23949396}}
+{"term": "without", "context": {}}
+{"term": "word", "context": {"between": 0.08519279, "effects": 0.07188534, "error": 0.36764732, "into": 0.20236908, "involved": 0.29042583, "learning": 0.14725334, "lexical": 0.27020465, "meaning": 0.36764732, "memory": 0.01116164, "model": 0.20682636, "new": 0.25729485, "norms": 0.31892598, "processing": 0.10714758, "reading": 0.23334159, "recognition": 0.26103161, "semantic": 0.26034792, "spoken": 0.29042583, "visual": 0.01550254}}
+{"term": "word learning", "context": {}}
+{"term": "word meaning", "context": {"effects": 1.0}}
+{"term": "word recognition", "context": {"into": 0.47369882, "involved": 0.60841322, "spoken": 0.60841322, "visual": 0.18781938}}
+{"term": "words", "context": {"abstract": 0.23506885, "arousal": 0.25954752, "effects": 0.06999711, "english": 0.35106183, "information": 0.15560256, "italian": 0.37814573, "language": 0.14655484, "norms": 0.3318455, "processing": 0.1554846, "reading": 0.25051404, "sentence": 0.37814573, "sentences": 0.37814573, "valence": 0.27839984}}
+{"term": "working", "context": {"attention": 0.09484243, "attentional": 0.08961832, "between": 0.0523945, "binding": 0.03234543, "bindings": 0.15064518, "capacity": 0.19471721, "capacity limits": 0.2026171, "cognitive": 0.00191607, "control": 0.06809269, "effect": 0.03985083, "encoding": 0.18195935, "episodic": 0.11803682, "episodic memory": 0.2026171, "executive": 0.18104681, "feature": 0.14464361, "fluid": 0.18104681, "fluid intelligence": 0.2026171, "information": 0.06558801, "inhibition": 0.09909808, "intelligence": 0.18104681, "into": 0.1086854, "learning": 0.01949082, "limits": 0.18104681, "load": 0.10574907, "long": 0.10652838, "long term": 0.16948865, "long term memory": 0.2026171, "memory": 0.14411076, "memory capacity": 0.26614718, "memory representations": 0.2026171, "memory training": 0.28499065, "performance": 0.0797527, "processes": 0.13960711, "pupil": 0.10937966, "quality": 0.12907489, "refreshing": 0.17221548, "representations": 0.12452928, "response": 0.04258378, "response selection": 0.18104681, "selection": 0.06847347, "similar": 0.14226311, "size": 0.02126431, "term": 0.10381754, "term memory": 0.1549309, "time": 0.08151328, "training": 0.10313704, "using": 0.11284521, "verbal": 0.18104681, "visual": 0.02049663}}
+{"term": "working memory", "context": {"attention": 0.11196602, "attentional": 0.10691171, "between": 0.07089783, "binding": 0.05150044, "bindings": 0.16595494, "capacity": 0.20859444, "capacity limits": 0.21623755, "cognitive": 0.02206017, "control": 0.08608576, "effect": 0.05876188, "encoding": 0.19625126, "episodic": 0.13440649, "episodic memory": 0.21623755, "executive": 0.19536838, "feature": 0.16014845, "fluid": 0.19536838, "fluid intelligence": 0.21623755, "influence": 0.08184574, "information": 0.10453166, "inhibition": 0.11608334, "intelligence": 0.19536838, "into": 0.12535903, "learning": 0.03906367, "limits": 0.19536838, "load": 0.12251815, "long": 0.12327213, "long term": 0.18418591, "long term memory": 0.21623755, "memory": 0.01890288, "performance": 0.09736677, "processes": 0.15527566, "pupil": 0.12603073, "quality": 0.14508578, "refreshing": 0.18682411, "representations": 0.17010136, "response": 0.061406, "response selection": 0.19536838, "selection": 0.08645416, "similar": 0.15784532, "size": 0.04077951, "task switching": 0.12889839, "term": 0.1206494, "term memory": 0.17010136, "time": 0.09907013, "training": 0.11999102, "using": 0.12938363, "verbal": 0.19536838, "visual": 0.04003678}}
+{"term": "working memory capacity", "context": {"memory": 1.0}}
+{"term": "working memory representations", "context": {"quality": 0.9028979, "visual": 0.42985507}}
+{"term": "working memory training", "context": {}}
+{"term": "world", "context": {"iconicity": 0.44806136, "language": 0.25399592, "real": 0.4744512, "situating": 0.44806136, "situating language": 0.47489218, "virtual": 0.28868942}}
+{"term": "written", "context": {}}
+{"term": "year", "context": {}}
+{"term": "years", "context": {}}
+{"term": "young", "context": {"adults": 0.48173995, "older": 0.58778635, "older adults": 0.64994909}}
+{"term": "younger", "context": {"adults": 0.64001542, "older": 0.76836206}}

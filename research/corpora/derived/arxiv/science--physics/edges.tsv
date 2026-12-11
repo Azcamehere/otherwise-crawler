@@ -1,0 +1,2319 @@
+left	right	document_frequency	balanced_rate	context_ppmi
+abelian	non	3	0.00224242	4.30572372
+abelian	symmetries	3	0.00204255	5.44311337
+absorption	black	2	0.00172414	1.83115299
+absorption	black hole	2	0.00172414	3.01638407
+absorption	cross	2	0.00172414	5.51394599
+absorption	hole	2	0.00172414	2.68863890
+absorption cross	schwarzschild	2	0.00172414	6.55609494
+absorption cross	schwarzschild black	2	0.00172414	7.36702516
+action	effective	3	0.00272727	5.29472949
+adaptive	quantum	3	0.00200000	2.91201380
+ads	black	5	0.00445141	0.80904410
+ads	black hole	2	0.00177116	1.07268876
+ads	black holes	2	0.00177116	1.13842887
+ads	cft	2	0.00181818	4.29781011
+ads	cfts	2	0.00181818	4.70327521
+ads	charged	3	0.00263323	3.28117140
+ads	dual	2	0.00181818	3.65012530
+ads	gravity	4	0.00358934	1.76302615
+ads	hole	2	0.00177116	0.74494360
+ads	holes	2	0.00177116	0.82697272
+ads	holographic	3	0.00272727	3.80175017
+ads	holography	2	0.00181818	4.34327248
+ads	kerr	2	0.00177116	2.77893082
+ads	loop	2	0.00181818	2.46522147
+ads	mathrm	4	0.00363636	4.83680661
+ads	self	2	0.00181818	1.94399302
+ads	solutions	2	0.00181818	2.64031209
+ads	spacetimes	2	0.00181818	3.64422853
+ads	spin	4	0.00363636	3.32866229
+ads	string	2	0.00177116	2.62868995
+ads	times	4	0.00363636	4.48013166
+ads black	charged	3	0.00263323	5.70019422
+ads black	holes	2	0.00177116	3.24599554
+ads black holes	charged	2	0.00177116	6.21458491
+ads cft	gravity	2	0.00181818	4.38668164
+advantage	quantum	2	0.00133333	2.91201380
+affine	metric	2	0.00177116	8.04662811
+algebra	quantum	2	0.00133333	1.91368859
+algebra	space	3	0.00228498	5.39789182
+algorithm	generation	2	0.00137589	6.63297476
+algorithm	quantum	3	0.00200000	2.38850301
+algorithms	quantum	5	0.00333333	2.91201380
+all	gluon	2	0.00161831	7.08864638
+amplification	quantum	2	0.00133333	2.91201380
+amplitudes	shell	2	0.00181818	6.72937092
+analysis	data	2	0.00152874	5.67184994
+analysis	linear	2	0.00133333	5.38724717
+analysis	matrix	2	0.00936232	5.48916741
+analysis	qcd	2	0.00141844	2.93890563
+analysis	quantum	3	0.00224242	0.84847235
+analysis	strong	2	0.00177116	2.74229943
+anisotropic	black	2	0.00172414	1.14855774
+anisotropic	black holes	2	0.00172414	2.39952893
+anisotropic	holes	2	0.00172414	2.08807278
+anisotropic	magnetic	2	0.00133333	3.68247910
+anisotropic	matter	4	0.00314258	2.63237831
+anisotropic	quantum	2	0.00133333	0.58607908
+anisotropic	two	2	0.00133333	3.00371479
+anisotropic	under	2	0.00133333	4.48216754
+anisotropic matter	black	2	0.00172414	2.11883506
+anisotropic matter	black holes	2	0.00172414	3.36980625
+anisotropic matter	holes	2	0.00172414	3.05835010
+annealing	landau zener	2	0.00133333	6.65898936
+annealing	quantum	3	0.00200000	2.06471594
+annealing	zener	2	0.00133333	6.37130729
+annihilation	dark	3	0.00212766	2.90557480
+annihilation	dark matter	3	0.00212766	3.44380035
+annihilation	matter	3	0.00212766	2.63461466
+annihilation	neutrino	2	0.00141844	3.48648648
+annihilation	semi	2	0.00141844	5.00477377
+anomalous	gauge	2	0.00137589	6.87307812
+anomaly	axial	2	0.00141844	6.19831755
+anomaly	chiral	2	0.00141844	4.11862135
+anomaly	effect	2	0.00141844	4.41414957
+anomaly	evaporation	2	0.00181818	5.08531263
+anomaly	form	2	0.00161831	3.66546041
+anomaly	qcd	2	0.00141844	3.45590059
+anomaly	trace	2	0.00141844	6.94394267
+ansatz	quantum	3	0.00200000	2.40118817
+ansatz	variational	2	0.00133333	5.84278209
+anti	sitter	3	0.00258621	4.68642177
+anti	sitter spacetime	2	0.00172414	5.81224566
+anti	spacetime	3	0.00258621	4.93579303
+any	dimension	2	0.00181818	8.70020969
+application	quantum	2	0.00152874	0.94461349
+application	theory	2	0.00940487	4.61101501
+applications	quantum	2	0.00133333	2.91201380
+approach	black	2	0.00172414	0.63989903
+approach	black hole	2	0.00172414	1.82513010
+approach	geometric	2	0.00172414	4.51310852
+approach	open	2	0.00137589	3.74288156
+approach	open quantum	2	0.00137589	4.68205658
+approach	perturbative	2	0.00152874	4.42844410
+approach	phase	2	0.00141844	1.77740500
+approach	phase transitions	2	0.00141844	4.28752669
+approach	quantum	7	0.00490462	1.37991636
+approach	quantum systems	2	0.00133333	4.78947683
+approach	systems	2	0.00133333	2.88714074
+approach	theory	2	0.00141844	1.98891044
+approach	transitions	2	0.00141844	3.49013970
+approximate	quantum	3	0.00219540	2.91201380
+approximation	classical	2	0.00133333	6.36675838
+approximation	quantum	2	0.00133333	2.21886662
+arbitrary	input	2	0.00133333	5.11854432
+arbitrary	robust	2	0.00133333	4.91429741
+arbitrary	robust self	2	0.00133333	5.67816011
+arbitrary	robust self testing	2	0.00133333	5.96584218
+arbitrary	self	2	0.00133333	3.30187017
+arbitrary	self testing	2	0.00133333	5.67816011
+arbitrary	testing	2	0.00133333	5.27269500
+arbitrary input	robust	2	0.00133333	5.06844809
+arbitrary input	robust self	2	0.00133333	5.83231079
+arbitrary input	robust self testing	2	0.00133333	6.11999286
+arbitrary input	self	2	0.00133333	3.45602085
+arbitrary input	self testing	2	0.00133333	5.83231079
+arbitrary input	testing	2	0.00133333	5.42684568
+architecture	quantum	2	0.00133333	2.91201380
+around	black	3	0.00258621	2.11883506
+around	black hole	2	0.00172414	2.89860103
+around	hole	2	0.00172414	2.57085587
+around	rotating	2	0.00172414	4.25214714
+aspects	form	2	0.00181818	4.15188720
+aspects	form symmetries	2	0.00181818	6.21530304
+aspects	quantum	2	0.00181818	1.52571944
+aspects	symmetries	2	0.00181818	4.79773371
+assisted	codes	2	0.00133333	5.34680297
+assisted	entanglement	2	0.00133333	4.45198804
+assisted	qubits	2	0.00133333	6.52545797
+asymmetric	baryons	2	0.00141844	5.98321615
+asymmetric	cavity	2	0.00133333	6.89950688
+asymmetric	magnetic	2	0.00141844	4.65257866
+asymmetric	nonreciprocal	2	0.00133333	6.49404178
+asymmetry	baryon	2	0.00141844	8.25534204
+asymptotic	freedom	2	0.00152874	8.16519621
+asymptotic	quantum	2	0.00157576	2.23389947
+asymptotically	black	2	0.00177116	1.08522027
+asymptotically	black holes	2	0.00177116	2.33619146
+asymptotically	flat	4	0.00349530	5.09836457
+asymptotically	gravity	3	0.00263323	2.65103072
+asymptotically	holes	2	0.00177116	2.02473531
+asymptotically	sitter	2	0.00177116	3.53502394
+asymptotically	solutions	2	0.00172414	3.78496485
+asymptotically flat	black	2	0.00177116	1.61868570
+asymptotically flat	black holes	2	0.00177116	2.86965689
+asymptotically flat	gravity	2	0.00172414	2.76101253
+asymptotically flat	holes	2	0.00177116	2.55820074
+asymptotically flat	solutions	2	0.00172414	4.31843028
+atoms	entanglement	2	0.00133333	4.85745315
+atoms	giant	2	0.00133333	7.62407026
+aware	circuit	2	0.00133333	5.58981547
+aware	quantum	4	0.00266667	2.21886662
+aware	quantum circuit	2	0.00133333	6.93092308
+axial	matter	2	0.00157129	3.45766533
+axion	chiral	2	0.00161831	3.22251125
+axion	chiral magnetic	2	0.00141844	4.30656927
+axion	chiral magnetic effect	2	0.00141844	4.12424771
+axion	dark	4	0.00283688	2.03257701
+axion	dark matter	3	0.00212766	2.28312049
+axion	decay	2	0.00141844	3.44402097
+axion	effect	2	0.00141844	3.38621408
+axion	gravitational	2	0.00157129	1.44711250
+axion	high	2	0.00141844	2.80052446
+axion	high quality	2	0.00141844	5.91600718
+axion	magnetic	2	0.00141844	2.97593177
+axion	magnetic effect	2	0.00141844	3.97009703
+axion	mass	3	0.00212766	2.23843264
+axion	matter	3	0.00212766	1.47393480
+axion	probing	2	0.00141844	3.20079875
+axion	qcd	2	0.00141844	2.42796510
+axion	quality	2	0.00141844	5.22286000
+axion	via	2	0.00141844	1.43074452
+axion dark	chiral magnetic	2	0.00141844	5.46724913
+axion dark	chiral magnetic effect	2	0.00141844	5.28492757
+axion dark	effect	2	0.00141844	4.54689394
+axion dark	magnetic	2	0.00141844	4.13661163
+axion dark	magnetic effect	2	0.00141844	5.13077689
+axion dark	matter	3	0.00212766	2.63461466
+axion dark matter	chiral magnetic	2	0.00141844	5.72961339
+axion dark matter	chiral magnetic effect	2	0.00141844	5.54729184
+axion dark matter	effect	2	0.00141844	4.80925820
+axion dark matter	magnetic	2	0.00141844	4.39897590
+axion dark matter	magnetic effect	2	0.00141844	5.39314116
+band	quantum	2	0.00133333	2.91201380
+bar	decays	2	0.00141844	4.61775588
+bar	ell	2	0.00141844	6.46358257
+bar	molecular	2	0.00141844	7.56219486
+bar	production	2	0.00141844	3.99268856
+bar ell	ell	2	0.00141844	7.84987693
+baryon	decays	2	0.00141844	5.31090306
+baryons	light	2	0.00141844	3.92175679
+baryons	magnetic	2	0.00141844	4.39897590
+baryons	medium	2	0.00141844	7.33905130
+baryons	strange	2	0.00141844	6.08628834
+based	dark	2	0.00141844	2.17543470
+based	learning	2	0.00137589	4.11295472
+based	network	4	0.00286207	4.32598398
+based	quantum	6	0.00400000	1.75227351
+based	space	4	0.00310002	4.44291830
+based quantum	quantum	2	0.00133333	2.91201380
+baseline	long	3	0.00212766	5.25032114
+baseline	neutrino	2	0.00141844	3.85421126
+baseline	neutrino oscillation	2	0.00141844	6.05811746
+baseline	oscillation	2	0.00141844	5.34750996
+baseline neutrino	long	2	0.00141844	5.65578625
+baseline neutrino	oscillation	2	0.00141844	6.15844018
+baseline neutrino oscillation	long	2	0.00141844	6.34893343
+battery	quantum	2	0.00133333	2.91201380
+baxter	supergravity	2	0.00181818	6.90845022
+baxter	yang	2	0.00181818	5.94442809
+bell	quantum	2	0.00133333	2.21886662
+bell	state	2	0.00133333	4.52608377
+bell state	quantum	2	0.00133333	2.91201380
+benchmarking	quantum	2	0.00133333	2.91201380
+beyond	black	3	0.00239080	0.53696935
+beyond	black hole	2	0.00152874	1.27501148
+beyond	correlations	2	0.00936232	4.80975156
+beyond	entanglement	2	0.00133333	2.28617444
+beyond	gravity	3	0.00239080	1.70620364
+beyond	quantum	4	0.00266667	0.34073509
+beyond	scalar	2	0.00172414	2.06310751
+beyond	standard	2	0.00141844	4.49317576
+beyond	strings	2	0.00137589	3.56588304
+beyond	two	2	0.00936232	4.01423454
+beyond	universal	2	0.00133333	4.96731749
+binaries	compact	2	0.00172414	7.48731132
+binaries	higher	2	0.00172414	4.58999697
+binary	black	6	0.00517241	1.27153720
+binary	black hole	4	0.00344828	2.05130317
+binary	black holes	2	0.00172414	1.42389610
+binary	body	2	0.00172414	3.11019747
+binary	eccentric	2	0.00172414	3.91703761
+binary	effective	2	0.00172414	2.25020705
+binary	effective one	2	0.00172414	5.01564990
+binary	effective one body	2	0.00172414	5.70879708
+binary	gravitational	2	0.00172414	1.33273339
+binary	hole	4	0.00344828	1.72355801
+binary	holes	2	0.00172414	1.11243995
+binary	mass	2	0.00172414	1.82092713
+binary	neutron	2	0.00172414	1.62296330
+binary	one	2	0.00172414	3.61329405
+binary	one body	2	0.00172414	5.01564990
+binary	simulations	2	0.00172414	4.76436699
+binary	waveforms	2	0.00172414	5.00210567
+binary black	eccentric	2	0.00172414	5.45748265
+binary black	gravitational	2	0.00172414	2.87317843
+binary black	hole	3	0.00258621	2.97632098
+binary black	holes	2	0.00172414	2.65288500
+binary black hole	eccentric	2	0.00172414	6.96156005
+black	black hole	2	0.00172414	0.00000000
+black	black holes	2	0.00172414	0.00000000
+black	bounce	2	0.00172414	3.21744735
+black	btz	2	0.00172414	2.11883506
+black	charged	6	0.00521944	1.78637487
+black	charged ads	3	0.00263323	2.36506042
+black	cloud	3	0.00258621	1.51463537
+black	collapse	2	0.00152874	1.36373729
+black	constraints	2	0.00172414	0.93022794
+black	corrected	2	0.00172414	2.11883506
+black	corrections	6	0.00540752	1.05144323
+black	curvature	3	0.00258621	2.11883506
+black	dark	5	0.00415750	0.00000000
+black	dark matter	5	0.00415750	0.25445098
+black	dark matter halo	2	0.00172414	1.42568788
+black	dimensional	4	0.00354232	1.04440095
+black	direct	2	0.00172414	1.87649167
+black	dynamical	2	0.00172414	1.35212548
+black	dyonic	3	0.00263323	1.37822135
+black	dyonic kalb	2	0.00172414	2.11883506
+black	dyonic kalb ramond	2	0.00172414	3.21744735
+black	eccentric	2	0.00172414	1.42568788
+black	effective	3	0.00268025	0.20004052
+black	einstein	3	0.00258621	1.60800944
+black	emission	2	0.00172414	2.56828373
+black	entropy	5	0.00440439	1.56220748
+black	evaporation	4	0.00334692	1.96902007
+black	extended	2	0.00172414	1.42568788
+black	extremal	2	0.00177116	1.82453775
+black	field	6	0.00526646	0.33611550
+black	flat	2	0.00177116	1.04184299
+black	form	2	0.00177116	0.02921685
+black	formation	2	0.00172414	2.11883506
+black	generic	2	0.00172414	1.82435795
+black	geometric	2	0.00172414	1.55478468
+black	gravitational	8	0.00694357	0.23447306
+black	gravitational wave	3	0.00258621	1.40966253
+black	gravitational waves	2	0.00172414	0.48857525
+black	gravity	9	0.00780564	0.36092919
+black	halo	2	0.00172414	1.02022278
+black	hawking	7	0.00603448	1.55096647
+black	hawking radiation	4	0.00344828	1.96468438
+black	hawking temperatures	2	0.00172414	2.52430017
+black	higher	3	0.00263323	0.17075559
+black	hole	49	0.04231633	1.73950688
+black	hole entropy	3	0.00263323	3.21744735
+black	hole formation	2	0.00172414	3.21744735
+black	hole ringdown	2	0.00172414	3.21744735
+black	hole thermodynamics	2	0.00181818	3.21744735
+black	holes	46	0.03977267	1.75954309
+black	holes through	2	0.00177116	3.21744735
+black	holographic	2	0.00181818	1.21731002
+black	horizon	2	0.00172414	2.11883506
+black	immersed	2	0.00172414	3.21744735
+black	induced	2	0.00177116	1.19325271
+black	instability	2	0.00172414	3.21744735
+black	interacting	2	0.00172414	0.99991038
+black	kalb	4	0.00344828	1.55921928
+black	kalb ramond	4	0.00344828	2.11883506
+black	kerr	4	0.00349530	1.27973973
+black	lensing	2	0.00172414	2.11883506
+black	loop	3	0.00258621	0.63860171
+black	loop quantum	3	0.00258621	1.64411445
+black	loop quantum gravity	2	0.00172414	3.21744735
+black	lorentz	3	0.00258621	1.74692326
+black	lorentz violating	3	0.00258621	2.37014949
+black	mass	5	0.00415750	0.20976313
+black	massive	3	0.00263323	2.38040599
+black	matter	6	0.00501956	0.00000000
+black	matter halo	2	0.00172414	1.27153720
+black	modes	4	0.00344828	1.34145815
+black	near	3	0.00263323	0.71651276
+black	non	2	0.00177116	0.00000000
+black	nordstr	3	0.00268025	2.01698949
+black	one	2	0.00177116	1.14885178
+black	orbits	2	0.00172414	3.21744735
+black	particle	2	0.00172414	1.85356540
+black	phase	3	0.00243336	0.00000000
+black	photon	3	0.00268025	0.51526060
+black	primordial	5	0.00385180	1.71055206
+black	properties	2	0.00172414	3.21744735
+black	quantization	2	0.00181818	2.11883506
+black	quantum	8	0.00703762	0.00000000
+black	quantum corrections	2	0.00181818	3.21744735
+black	quantum gravity	2	0.00172414	2.52430017
+black	quasi	3	0.00258621	2.00803483
+black	quasinormal	2	0.00172414	1.83115299
+black	quasinormal modes	3	0.00258621	2.37014949
+black	quintessence	2	0.00172414	1.83115299
+black	radiation	6	0.00517241	1.51269926
+black	ramond	4	0.00344828	1.71336996
+black	regular	7	0.00608150	1.86723431
+black	reissner	3	0.00268025	1.83554860
+black	reissner nordstr	3	0.00268025	2.12470018
+black	relativistic	2	0.00172414	1.95143916
+black	ringdown	4	0.00344828	1.96468438
+black	rotating	5	0.00431034	1.13664310
+black	scalar	6	0.00521944	0.64227826
+black	scalar field	3	0.00263323	1.17148821
+black	schwarzschild	2	0.00172414	1.71336996
+black	self	3	0.00258621	0.11737326
+black	self interacting	2	0.00172414	1.53352059
+black	shadow	2	0.00172414	1.83115299
+black	shell	2	0.00177116	1.22040621
+black	signals	2	0.00172414	1.46155896
+black	sitter	6	0.00526646	1.24800965
+black	sitter spacetime	2	0.00172414	1.66266785
+black	solutions	3	0.00258621	0.81369233
+black	spacetime	3	0.00258621	0.78621522
+black	spectrum	2	0.00172414	2.52430017
+black	static	2	0.00177116	2.53766340
+black	string	3	0.00258621	0.82827256
+black	string cloud	2	0.00172414	2.52430017
+black	strings	2	0.00177116	1.28992802
+black	supermassive	3	0.00258621	2.11883506
+black	surfaces	2	0.00172414	2.52430017
+black	temperatures	2	0.00172414	2.11883506
+black	theory	4	0.00349530	0.00000000
+black	thermodynamic	3	0.00258621	2.37014949
+black	thermodynamics	4	0.00354232	1.63918518
+black	through	2	0.00177116	0.98366148
+black	time	2	0.00152874	0.80566768
+black	two	2	0.00177116	0.00000000
+black	universal	2	0.00157129	2.60304023
+black	vacuum	2	0.00152874	1.20681652
+black	via	2	0.00172414	0.00000000
+black	violating	3	0.00258621	1.77876691
+black	wave	3	0.00258621	0.37934252
+black	waves	2	0.00172414	0.17056364
+black hole	black holes	2	0.00172414	0.11777745
+black hole	btz	2	0.00172414	3.30406614
+black hole	cloud	2	0.00172414	2.29440134
+black hole	collapse	2	0.00152874	2.54896837
+black hole	corrections	3	0.00268025	1.53479344
+black hole	dark	2	0.00172414	0.02127078
+black hole	dark matter	2	0.00172414	0.55949633
+black hole	dark matter halo	2	0.00172414	2.61091896
+black hole	dimensional	2	0.00177116	1.53648485
+black hole	direct	2	0.00172414	3.06172275
+black hole	dyonic	2	0.00177116	2.16687626
+black hole	eccentric	2	0.00172414	2.61091896
+black hole	entropy	4	0.00349530	2.51625566
+black hole	evaporation	3	0.00248485	2.85642307
+black hole	extended	2	0.00172414	2.61091896
+black hole	field	4	0.00349530	1.11140718
+black hole	formation	2	0.00172414	3.30406614
+black hole	geometric	2	0.00172414	2.74001575
+black hole	gravitational	5	0.00435737	0.95375548
+black hole	gravitational wave	3	0.00258621	2.59489360
+black hole	gravity	3	0.00258621	0.44150566
+black hole	halo	2	0.00172414	2.20545385
+black hole	holes	2	0.00172414	0.00000000
+black hole	horizon	2	0.00172414	3.30406614
+black hole	kalb	3	0.00258621	2.45676828
+black hole	kalb ramond	3	0.00258621	3.01638407
+black hole	kerr	4	0.00349530	2.46497080
+black hole	loop	2	0.00172414	1.41836768
+black hole	loop quantum	2	0.00172414	2.42388041
+black hole	mass	4	0.00329543	1.16261698
+black hole	massive	2	0.00172414	3.14215345
+black hole	matter	2	0.00172414	0.00000000
+black hole	matter halo	2	0.00172414	2.45676828
+black hole	near	2	0.00172414	1.47826022
+black hole	non	2	0.00172414	0.60264038
+black hole	particle	2	0.00172414	3.03879648
+black hole	photon	3	0.00268025	1.70049168
+black hole	primordial	3	0.00243336	2.43651532
+black hole	quantum	5	0.00440439	0.00000000
+black hole	quasi	3	0.00258621	3.19326590
+black hole	radiation	2	0.00172414	1.59931805
+black hole	ramond	3	0.00258621	2.61091896
+black hole	regular	2	0.00177116	1.81884786
+black hole	ringdown	2	0.00172414	2.45676828
+black hole	rotating	3	0.00258621	1.81104855
+black hole	scalar	4	0.00349530	1.42653861
+black hole	scalar field	2	0.00177116	1.96014312
+black hole	shadow	3	0.00258621	3.42184917
+black hole	signals	2	0.00172414	2.64679003
+black hole	spectra	2	0.00172414	3.70953125
+black hole	supermassive	3	0.00258621	3.30406614
+black hole	theory	2	0.00172414	0.41098738
+black hole	thermodynamics	2	0.00181818	2.15747144
+black hole	wave	4	0.00344828	1.85225567
+black holes	charged	3	0.00263323	2.35316755
+black holes	charged ads	2	0.00177116	3.21945545
+black holes	constraints	2	0.00172414	2.18119912
+black holes	corrected	2	0.00172414	3.36980625
+black holes	corrections	3	0.00272727	1.61792529
+black holes	curvature	2	0.00172414	2.96434114
+black holes	dark	3	0.00243336	0.43155583
+black holes	dark matter	3	0.00243336	0.96978138
+black holes	dynamical	2	0.00172414	2.60309667
+black holes	einstein	3	0.00258621	2.85898063
+black holes	extremal	2	0.00177116	3.07550894
+black holes	flat	2	0.00177116	2.29281418
+black holes	generic	2	0.00172414	3.07532914
+black holes	gravitational	4	0.00344828	0.78550203
+black holes	gravitational waves	2	0.00172414	1.73954644
+black holes	gravity	5	0.00435737	1.02892141
+black holes	hawking	6	0.00517241	2.64778698
+black holes	hawking radiation	3	0.00258621	2.92797350
+black holes	hawking temperatures	2	0.00172414	3.77527136
+black holes	higher	2	0.00177116	1.02515062
+black holes	hole	2	0.00172414	0.00000000
+black holes	holographic	2	0.00181818	2.46828121
+black holes	lensing	2	0.00172414	3.36980625
+black holes	lorentz	2	0.00172414	2.59242934
+black holes	lorentz violating	2	0.00172414	3.21565557
+black holes	mass	2	0.00172414	0.58054859
+black holes	matter	5	0.00415750	0.69623648
+black holes	modes	3	0.00258621	2.30474726
+black holes	nordstr	2	0.00177116	2.85368494
+black holes	phase	2	0.00157129	0.17239106
+black holes	primordial	2	0.00141844	1.96254080
+black holes	quantization	2	0.00181818	3.36980625
+black holes	quantum	3	0.00263323	0.00000000
+black holes	quasinormal modes	2	0.00172414	3.21565557
+black holes	radiation	4	0.00344828	2.35820534
+black holes	regular	4	0.00344828	2.55082770
+black holes	reissner	2	0.00177116	2.67224405
+black holes	reissner nordstr	2	0.00177116	2.96139563
+black holes	ringdown	2	0.00172414	2.52250839
+black holes	rotating	2	0.00172414	1.47132356
+black holes	scalar	2	0.00172414	0.78558732
+black holes	self	2	0.00172414	0.96287934
+black holes	sitter	5	0.00440439	2.32022435
+black holes	spacetime	2	0.00172414	1.63172130
+black holes	temperatures	2	0.00172414	3.36980625
+black holes	thermodynamic	2	0.00172414	3.21565557
+black holes	thermodynamics	2	0.00172414	2.17010173
+black holes	through	2	0.00177116	2.23463267
+black holes	two	2	0.00172414	1.04474852
+black holes	violating	2	0.00172414	2.62427299
+black holes	waves	2	0.00172414	1.42153483
+black string	charged	2	0.00172414	6.21458491
+bmn	matrix	2	0.00181818	6.12357340
+body	effective	2	0.00172414	2.69612989
+body	effective one	2	0.00172414	5.46157273
+body	many	6	0.00408511	5.62736499
+body	network	2	0.00936232	4.91384006
+body	neutrino	2	0.00141844	2.56451935
+body	one	2	0.00172414	4.05921688
+body	oscillations	2	0.00141844	4.07903542
+bonnet	gauss	2	0.00172414	8.75331952
+bootstrap	quantum	2	0.00181818	2.91201380
+born	oppenheimer	2	0.00141844	8.94848922
+boson	fusion	3	0.00212766	6.06816780
+boson	higgs	3	0.00212766	5.04651655
+boson	model	2	0.00137589	3.30673642
+boson	vector	2	0.00141844	5.33922439
+boson	via	2	0.00137589	2.65105821
+boson fusion	vector	2	0.00141844	7.12093353
+bosonic	fermionic	2	0.00157576	8.84331054
+bound	meson	2	0.00141844	4.14621180
+bound	quantum	4	0.00314705	1.94597628
+bound	state	2	0.00137589	3.42582733
+bound	states	3	0.00232753	4.15181678
+boundary	conditions	2	0.00181818	7.35452782
+boundary	correlators	2	0.00177116	6.27603328
+boundary	entropy	2	0.00157576	4.67142263
+boundary	value	2	0.00181818	7.35452782
+bounded	quantum	2	0.00133333	2.91201380
+breaking	symmetry	3	0.00232753	5.25521818
+btz	hole	2	0.00172414	2.97632098
+btz black	hole	2	0.00172414	4.07493327
+calabi	yau	2	0.00181818	8.70020969
+calculations	force	2	0.00172414	6.26841287
+calculations	numerical	2	0.00172414	5.42111501
+calculations	self	2	0.00172414	3.86148596
+calculations	self force	2	0.00172414	6.67387798
+carlo	monte	2	0.00141844	8.94848922
+case	quantum	2	0.00157576	2.91201380
+cavity	nonreciprocal	2	0.00133333	7.21860515
+cft	correlators	2	0.00181818	6.54930523
+cft	gravity	2	0.00181818	3.28806935
+cfts	holographic	2	0.00181818	6.00692518
+channel	coupled	3	0.00212766	5.16614512
+channel	dynamics	3	0.00212766	5.11718452
+channel	hadronic	2	0.00141844	4.71375279
+channel dynamics	coupled	3	0.00212766	6.14697437
+channels	optimal	2	0.00133333	6.52545797
+channels	quantum	2	0.00133333	1.81340151
+channels	unitary	2	0.00133333	6.81314004
+chaos	quantum	2	0.00157576	2.91201380
+charged	holes	3	0.00263323	2.04171140
+charged	string	3	0.00258621	3.82541012
+charged ads	holes	2	0.00177116	2.90799930
+charged ads black	holes	2	0.00177116	4.15696239
+charges	conserved	2	0.00141844	8.25534204
+charges	production	2	0.00141844	4.68583574
+charging	quantum	2	0.00133333	2.91201380
+charm	doubly	2	0.00141844	5.34175696
+charm	hidden	3	0.00212766	4.95376180
+charm	pentaquarks	2	0.00141844	5.65265235
+charm	photoproduction	2	0.00141844	7.15672975
+charm	strange	3	0.00212766	6.30943189
+charm pentaquarks	hidden	2	0.00141844	6.34005616
+cherenkov	matter	2	0.00141844	4.10095173
+chern	simons	3	0.00268025	8.31213633
+chiral	effect	2	0.00141844	3.59337480
+chiral	field	2	0.00161831	2.06186094
+chiral	lattice	2	0.00157576	5.06775586
+chiral	magnetic	3	0.00232753	3.67834290
+chiral	magnetic effect	2	0.00141844	4.17725775
+chiral	matter	3	0.00212766	1.68109552
+chiral	model	3	0.00212766	2.69904855
+chiral	quantum	2	0.00157576	0.19187116
+chiral	quark	3	0.00212766	2.78586734
+chiral	revisiting	2	0.00141844	6.12316790
+chiral	symmetry	2	0.00181818	2.67817639
+chiral	transfer	2	0.00133333	5.43002072
+chiral magnetic	effect	2	0.00141844	4.80925820
+chiral magnetic	matter	2	0.00141844	2.49151382
+chiral magnetic effect	dark	2	0.00141844	2.58015240
+chiral magnetic effect	dark matter	2	0.00141844	3.11837795
+chiral magnetic effect	matter	2	0.00141844	2.30919226
+chiral quark	model	2	0.00141844	5.11890476
+circuit	learning	2	0.00133333	4.30563630
+circuit	quantum	9	0.00619540	2.41388439
+circuit	simulation	2	0.00133333	5.27136174
+circuit simulation	quantum	2	0.00133333	2.91201380
+circuits	quantum	5	0.00333333	2.21886662
+circuits	superconducting	3	0.00200000	5.03380309
+circuits	via	2	0.00133333	2.85378864
+classical	limit	3	0.00200000	5.06550106
+classical	quantum	7	0.00470922	2.22339493
+classical	using	2	0.00133333	3.83345032
+classifier	quantum	2	0.00133333	2.91201380
+clock	quantum	2	0.00133333	2.14815109
+clock	time	2	0.00152874	5.83472224
+closed	string	2	0.00181818	5.95867962
+cloud	dark	2	0.00157129	2.17080379
+cloud	dark matter	2	0.00157129	2.70902934
+cloud	hole	2	0.00172414	1.96665617
+cloud	matter	2	0.00157129	1.89984365
+cloud	quintessence	2	0.00172414	5.25874807
+cloud	string	2	0.00172414	3.85040253
+code	error	2	0.00133333	5.35746974
+code	network	2	0.00133333	4.43417949
+code	quantum	2	0.00133333	1.52571944
+code	surface	2	0.00133333	6.15887925
+codes	correction	2	0.00133333	4.57361309
+codes	entanglement	2	0.00133333	2.98565098
+codes	entanglement assisted	2	0.00133333	6.44541526
+codes	error	3	0.00200000	4.58427985
+codes	error correction	2	0.00133333	5.34680297
+codes	optimal	2	0.00133333	5.05912090
+codes	quantum	5	0.00333333	1.26335517
+codes	quantum error	2	0.00133333	5.52912453
+codes	quantum error correction	2	0.00133333	6.44541526
+codes	via	2	0.00133333	1.89827720
+coherence	quantum	2	0.00133333	2.21886662
+coherence	two	2	0.00133333	4.63650232
+coherent	states	2	0.00133333	5.41951078
+collapse	field	2	0.00172414	3.02193298
+collapse	hole	2	0.00152874	2.22122321
+collapse	scalar	2	0.00172414	3.33706441
+collapse	scalar field	2	0.00172414	4.55045287
+collider	hadron	2	0.00940487	4.81054392
+collider	large	2	0.00940487	4.71820682
+collider	large hadron	2	0.00940487	5.95820655
+colliders	electron	2	0.00141844	7.07668704
+colliders	heavy	2	0.00141844	2.13512508
+colliders	lepton	2	0.00141844	4.55095840
+colliders	muon	3	0.00212766	6.22938918
+colliders	neutrinos	2	0.00141844	5.11550009
+colliders	production	2	0.00141844	3.50718074
+collisions	dependent	2	0.00161831	2.65397689
+collisions	energy	2	0.00141844	0.35948376
+collisions	forward	2	0.00141844	4.27475023
+collisions	framework	2	0.00940487	3.07815186
+collisions	heavy	7	0.02892384	2.34829682
+collisions	heavy ion	6	0.02821462	4.27475023
+collisions	ion	6	0.02821462	3.58160305
+collisions	lhc	2	0.00141844	2.48299076
+collisions	multiplicity	2	0.00940487	3.50890122
+collisions	nucleus	2	0.00141844	3.58160305
+collisions	production	4	0.01082331	2.73738875
+collisions	proton	2	0.00141844	3.58160305
+collisions	quark	2	0.00940487	2.42365494
+collisions	quark production	2	0.00940487	3.58160305
+collisions	within	2	0.00940487	3.08033111
+collisions within	framework	2	0.00940487	5.86022047
+color	dipole	2	0.00141844	6.14127951
+color	flavor	2	0.00141844	4.81952367
+color	gluon	2	0.00161831	5.79955642
+color	quark	2	0.00141844	3.78480820
+communication	quantum	2	0.00133333	2.91201380
+compact	quantum	2	0.00133333	2.08210768
+compatible	quantum	2	0.00133333	2.91201380
+complex	phase	2	0.00181818	4.55012302
+complexity	quantum	2	0.00152874	2.91201380
+composite	operators	2	0.00181818	8.07605538
+computers	dynamics	2	0.00133333	5.18172304
+computers	quantum	3	0.00200000	2.40118817
+computing	quantum	6	0.00400000	2.91201380
+conformal	field	2	0.00177116	4.07557292
+conformal	non	2	0.00172414	4.24659007
+connection	gravitational	2	0.00157129	4.37725582
+consistent	self	3	0.00263323	5.24778032
+constant	coordinates	2	0.00172414	6.19823866
+constant	cosmological	4	0.00344828	6.55723464
+constraining	gravitational	2	0.00172414	3.72944732
+constraining	using	2	0.00157129	5.04326989
+constraint	quantum	2	0.00152874	2.91201380
+constraints	dark	4	0.00298973	2.63514787
+constraints	dark matter	3	0.00212766	2.83321341
+constraints	gravity	2	0.00172414	2.09946222
+constraints	heavy	2	0.00141844	1.52453815
+constraints	holes	2	0.00172414	1.86974298
+constraints	matter	3	0.00212766	2.02402772
+constraints	ray	2	0.00141844	4.38665856
+construction	vacuum	2	0.00177116	6.86297485
+continuous	experimental	2	0.00133333	5.68349346
+continuous	high	2	0.00133333	4.12825840
+continuous	quantum	3	0.00200000	1.61273081
+continuous	variable	4	0.00266667	5.74747191
+continuous variable	experimental	2	0.00133333	6.69509437
+continuous variable	quantum	2	0.00133333	2.21886662
+contributions	non	2	0.00141844	4.26013429
+contributions	scalar	2	0.00141844	4.37734112
+control	non	2	0.00133333	2.93837845
+control	quantum	4	0.00266667	1.59025796
+control	qubit	3	0.00200000	4.66008668
+control	superconducting	2	0.00133333	4.22287288
+control	superconducting qubit	2	0.00133333	6.30231442
+control	time	2	0.00133333	4.44692299
+controlled	enhanced	2	0.00133333	7.59265406
+controlled	quantum	2	0.00133333	2.21886662
+coordinates	flavor	2	0.00141844	4.58880075
+coordinates	hidden	2	0.00141844	4.68841789
+coordinates	hidden flavor	2	0.00141844	6.60370377
+coordinates	structure	2	0.00141844	4.69167278
+copy	double	2	0.00181818	8.06359534
+corrected	holes	2	0.00172414	3.05835010
+correction	error	4	0.00266667	5.56510911
+correction	quantum	4	0.00266667	1.73335880
+correction	quantum error	3	0.00200000	6.62773682
+corrections	effective	4	0.00338947	2.66160789
+corrections	entropy	2	0.00177116	2.87804462
+corrections	gravity	2	0.00161831	1.01426915
+corrections	higher	2	0.00960474	3.69160584
+corrections	hole	2	0.00177116	0.79277254
+corrections	holes	3	0.00272727	1.30646915
+corrections	quantum	3	0.00252740	0.00000000
+corrections	reissner	2	0.00177116	3.64807685
+corrections	reissner nordstr	2	0.00177116	3.93722843
+corrections	symmetry	2	0.00940487	3.64265069
+correlated	matter	2	0.00137589	3.42338928
+correlated	quantum	2	0.00133333	2.20303515
+correlation	functions	2	0.00161831	6.67066265
+correlation	quantum	2	0.00157576	1.83797820
+correlation	spin	2	0.00141844	4.76008813
+correlations	hamiltonian	2	0.00157576	5.51206205
+correlations	quantum	3	0.00200000	0.43228081
+correlations	time	2	0.00157576	3.74368200
+correlations	two	2	0.00936232	4.39346233
+correlators	loop	2	0.00161831	4.60026246
+cosmic	dark	2	0.00157129	2.74320554
+cosmic	gravitational	2	0.00157129	2.74854949
+cosmic	gravity	2	0.00172414	2.85080629
+cosmic	probing	2	0.00157129	4.60457446
+cosmic	via	2	0.00157129	2.83452022
+cosmological	loop	2	0.00181818	4.03149882
+cosmological	signals	2	0.00161831	5.14346705
+cosmological	spacetimes	2	0.00172414	5.15739605
+cosmological	static	2	0.00172414	6.25600834
+coupled	dynamics	4	0.00283688	3.98964611
+coupled	heavy	2	0.00141844	1.20541241
+coupled	matter	3	0.00223796	1.75544213
+coupled	non	2	0.00133333	2.08989122
+coupled	plasma	2	0.00161831	4.91201262
+coupled	quantum	4	0.00266667	0.74177073
+coupled	quantum systems	2	0.00133333	4.76068001
+coupled	qubits	2	0.00133333	4.76068001
+coupled	strongly	2	0.00161831	5.25569503
+coupled	systems	2	0.00133333	2.85834392
+coupled	transport	2	0.00137589	4.40566999
+coupled channel	dynamics	3	0.00212766	6.09801378
+coupling	gravity	2	0.00172414	2.88363637
+coupling	higgs	2	0.00141844	4.72454560
+coupling	lhc	2	0.00141844	5.45851478
+coupling	non	2	0.00177116	3.47714366
+coupling	through	2	0.00141844	4.79441122
+couplings	dissipative	2	0.00133333	7.91175233
+creation	pair	2	0.00181818	7.20722591
+critical	quantum	2	0.00157576	2.91201380
+cross	eic	2	0.00141844	5.80162807
+cross	reduced	2	0.00141844	5.80162807
+cross	schwarzschild	2	0.00172414	5.39616296
+cross	schwarzschild black	2	0.00172414	6.20709317
+cross	sections	4	0.00298973	6.01510479
+cross sections	eic	2	0.00141844	7.15672975
+cross sections	reduced	2	0.00141844	7.15672975
+curvature	holes	2	0.00172414	2.65288500
+curvature	universe	2	0.00172414	6.55609494
+curve	quantum	2	0.00157576	2.91201380
+dark	detectors	2	0.00141844	2.59020274
+dark	effect	2	0.00141844	1.84211877
+dark	energy	4	0.00329543	1.29962360
+dark	field	3	0.00228051	0.65362057
+dark	gravitational	3	0.00228051	0.27551952
+dark	gravitational waves	3	0.00228051	1.92271112
+dark	halo	2	0.00172414	2.17468729
+dark	heavy	4	0.00283688	0.12349709
+dark	high	3	0.00212766	1.66189426
+dark	high scale	2	0.00141844	3.27329958
+dark	hole	2	0.00172414	0.00000000
+dark	holes	3	0.00243336	0.12009968
+dark	interacting	2	0.00172414	2.15437490
+dark	interferometers	2	0.00141844	3.27329958
+dark	leptogenesis	2	0.00141844	2.76247396
+dark	light	2	0.00141844	0.95461736
+dark	magnetic effect	2	0.00141844	2.42600172
+dark	matter	31	0.02290291	2.30608089
+dark	matter halo	2	0.00172414	2.42600172
+dark	matter via	3	0.00212766	3.86108625
+dark	matter wave	2	0.00141844	4.37191187
+dark	model	3	0.00212766	0.94779252
+dark	neutrino	4	0.00283688	1.47485849
+dark	neutrino detectors	2	0.00141844	3.27329958
+dark	new	2	0.00141844	2.15033965
+dark	non	2	0.00172414	0.57187383
+dark	phenomenology	2	0.00141844	3.67876469
+dark	probing	5	0.00354610	2.57299417
+dark	problem	2	0.00157129	2.96020216
+dark	quantum	3	0.00223796	0.00000000
+dark	radiative	2	0.00141844	2.58015240
+dark	ray	4	0.00283688	2.98561751
+dark	rotating	3	0.00258621	1.78028200
+dark	rotating black	3	0.00258621	2.63731081
+dark	rotating black hole	2	0.00172414	2.58015240
+dark	scalar	4	0.00314258	1.28939684
+dark	scalar field	2	0.00157129	1.80963812
+dark	scale	3	0.00212766	2.51480602
+dark	sector	3	0.00228051	4.37191187
+dark	seesaw	2	0.00141844	2.35700885
+dark	self	2	0.00172414	0.86637267
+dark	semi	2	0.00141844	2.29999859
+dark	semi annihilation	2	0.00141844	3.27329958
+dark	signatures	2	0.00141844	2.01711361
+dark	via	6	0.00440817	1.02055097
+dark	wave	3	0.00212766	1.33863734
+dark	waves	3	0.00228051	1.60469950
+dark matter	detectors	3	0.00212766	3.53389339
+dark matter	effect	2	0.00141844	2.38034432
+dark matter	field	2	0.00157129	0.81934378
+dark matter	gravitational waves	2	0.00141844	1.98609562
+dark matter	halo	2	0.00172414	2.71291284
+dark matter	heavy	4	0.00283688	0.66172264
+dark matter	high	3	0.00212766	2.20011981
+dark matter	high scale	2	0.00141844	3.81152513
+dark matter	hole	2	0.00172414	0.23175117
+dark matter	holes	3	0.00243336	0.65832523
+dark matter	interferometers	2	0.00141844	3.81152513
+dark matter	leptogenesis	2	0.00141844	3.30069951
+dark matter	magnetic effect	2	0.00141844	2.96422727
+dark matter	matter	2	0.00141844	0.06259993
+dark matter	model	2	0.00141844	1.08055296
+dark matter	neutrino	3	0.00212766	1.72540197
+dark matter	neutrino detectors	2	0.00141844	3.81152513
+dark matter	probing	3	0.00212766	2.60039410
+dark matter	quantum	2	0.00157129	0.00000000
+dark matter	ray	4	0.00283688	3.52384306
+dark matter	rotating	3	0.00258621	2.31850755
+dark matter	rotating black	3	0.00258621	3.17553636
+dark matter	rotating black hole	2	0.00172414	3.11837795
+dark matter	scalar	4	0.00314258	1.82762239
+dark matter	scalar field	2	0.00157129	2.34786367
+dark matter	scale	3	0.00212766	3.05303157
+dark matter	seesaw	2	0.00141844	2.89523440
+dark matter	self	2	0.00172414	1.40459822
+dark matter	semi	2	0.00141844	2.83822414
+dark matter	semi annihilation	2	0.00141844	3.81152513
+dark matter	signatures	2	0.00141844	2.55533916
+dark matter	via	4	0.00283688	1.11802194
+dark matter	wave	2	0.00141844	1.47139778
+dark matter	waves	2	0.00141844	1.66808401
+dark matter halo	hole	2	0.00172414	2.28317380
+dark matter halo	rotating	2	0.00172414	3.96446507
+dark matter halo	rotating black	2	0.00172414	4.82149389
+dark matter halo	rotating black hole	2	0.00172414	5.16980058
+dark matter via	probing	2	0.00141844	6.23328079
+data	desi	2	0.00172414	8.11850791
+decay	gravitational	2	0.00157129	2.00760833
+decay	mass	4	0.01082331	4.42560819
+decay	strings	2	0.00141844	4.32690652
+decay	vacuum	2	0.00157129	4.49332736
+decays	effective	3	0.00212766	2.75575562
+decays	enhanced	2	0.00141844	5.34136227
+decays	final	2	0.00141844	3.70146515
+decays	final state	2	0.00141844	4.39461233
+decays	heavy	2	0.00141844	1.06248828
+decays	higgs	2	0.00141844	3.47832159
+decays	leptonic	2	0.00141844	6.00405024
+decays	mechanism	2	0.00141844	3.85138628
+decays	radiative	2	0.00141844	4.21229077
+decays	rescattering	2	0.00141844	4.29930215
+decays	rescattering mechanism	2	0.00141844	4.61775588
+decays	semi	2	0.00141844	3.93213696
+decays	semileptonic	2	0.00141844	6.00405024
+decays	state	2	0.00141844	2.27479197
+decays	via	5	0.00354610	2.43507831
+decoherence	quantum	3	0.00243336	2.91201380
+decoupling	dynamical	2	0.00133333	6.88799765
+defects	topological	2	0.00181818	7.69558743
+deformations	dimensional	2	0.00181818	4.78780857
+deformations	flat	2	0.00177116	5.45219541
+deformations	ricci	2	0.00172414	7.62779978
+degree	quantum	2	0.00133333	2.91201380
+dense	matter	2	0.00141844	4.10095173
+dependent	multiplicity	2	0.00141844	4.53837109
+dependent	quantum	2	0.00133333	1.09753966
+dependent	spin	2	0.00137589	4.15624447
+dependent	time	3	0.00243783	5.25077668
+derivative	gravity	2	0.00172414	3.27005085
+derivative	higher	4	0.00354232	4.88656799
+derivative gravity	higher	2	0.00172414	5.28314415
+detection	direct	2	0.00141844	6.05652868
+detection	matter	2	0.00137589	2.71465737
+detection	physics	2	0.00137589	5.95520822
+detection	quantum	2	0.00133333	1.49430324
+detectors	matter	3	0.00212766	2.72470771
+detectors	neutrino	2	0.00141844	3.57657952
+detectors	photon	2	0.00133333	3.76636504
+device	semi	2	0.00133333	6.87657594
+dewitt	wheeler	2	0.00172414	8.75331952
+differential	equations	2	0.00137589	5.24955371
+differential	integrals	2	0.00161831	6.09879065
+differential	via	2	0.00161831	3.41583767
+diffractive	production	2	0.00141844	5.37898292
+dilaton	gravity	2	0.00181818	4.38668164
+dimensional	field	2	0.00177116	1.88916329
+dimensional	five	2	0.00181818	5.86021848
+dimensional	higher	3	0.00243336	2.73458805
+dimensional	hole	2	0.00177116	1.20873968
+dimensional	loop	2	0.00157129	2.78307675
+dimensional	model	2	0.00152874	2.10551756
+dimensional	quantum	4	0.00305747	0.59177378
+dimensional	regular	2	0.00177116	3.27638792
+dimensional	regular black	2	0.00177116	3.80088935
+dimensional	scalar	2	0.00157129	2.08455628
+dimensional	solutions	2	0.00177116	3.07790581
+dimensional	two	4	0.00315152	3.03970463
+dimensions	extra	2	0.00177116	7.65698793
+dimensions	four	2	0.00177116	6.54083133
+dimensions	two	2	0.00161831	4.16997360
+dinger	schr	2	0.00133333	9.01036462
+dipole	heavy	2	0.00141844	2.62063290
+dipole	moments	2	0.00141844	7.56219486
+dipole	transverse	2	0.00141844	7.56219486
+dirac	equation	3	0.00219540	5.28176517
+dirac	quantum	2	0.00133333	1.93875624
+direct	hole	2	0.00172414	2.73397758
+dissipative	driven	2	0.00133333	5.51385706
+dissipative	systems	2	0.00133333	4.62312188
+distance	long	2	0.00137589	5.67137098
+distance	via	2	0.00133333	3.75424791
+distributed	quantum	2	0.00133333	2.91201380
+distribution	entanglement	2	0.00133333	3.24801524
+distribution	key	3	0.00200000	5.50380672
+distribution	noise	2	0.00133333	4.51055495
+distribution	quantum	4	0.00266667	1.30257589
+distribution	quantum key	3	0.00200000	6.19695390
+distribution	variable	2	0.00133333	4.45648773
+distribution	variable quantum	2	0.00133333	5.60916724
+distribution	variable quantum key	2	0.00133333	6.70777953
+distributions	parton	2	0.00141844	8.94848922
+domain	walls	3	0.00248038	8.38963503
+double	doubly	2	0.00161831	6.38044794
+doubly	hadronic	2	0.00141844	4.28507436
+doubly	hadronic molecules	2	0.00141844	7.13351643
+doubly	molecules	2	0.00141844	6.44036925
+doubly	strange	2	0.00141844	5.88075346
+driven	entanglement	2	0.00133333	3.15270506
+driven	floquet	2	0.00133333	5.51385706
+driven	gates	2	0.00133333	5.91932217
+driven	parametrically	2	0.00133333	6.61246935
+driven	quantum	5	0.00333333	1.43040926
+driven	qubit	3	0.00200000	4.27709443
+driven	superconducting	2	0.00133333	3.83988063
+driven	systems	2	0.00133333	3.32383890
+dual	higher	2	0.00181818	3.53684705
+dual	higher spin	2	0.00181818	6.26076542
+dual	self	4	0.00363636	4.19463041
+dual	unitary	2	0.00133333	5.85530031
+dynamical	holes	2	0.00172414	2.29164052
+dynamical	quantum	2	0.00133333	0.78964683
+dynamical	scattering	2	0.00157129	4.15679853
+dynamical	tidal	2	0.00172414	5.50170329
+dynamical black	holes	2	0.00172414	4.15696239
+dynamics	entanglement	2	0.00133333	2.63824949
+dynamics	gravity	2	0.00172414	1.73137590
+dynamics	heavy	2	0.00141844	1.15645182
+dynamics	light	2	0.00137589	2.65026006
+dynamics	quantum	7	0.00510449	1.34210205
+dynamics	quantum computers	2	0.00133333	5.40486659
+dynamics	systems	3	0.00200000	3.21484843
+dynamics	thermal	2	0.00181818	5.05392645
+dyonic	hole	2	0.00177116	1.83913110
+dyonic	kalb	2	0.00172414	4.13923464
+dyonic	kalb ramond	2	0.00172414	4.69885043
+dyonic	kalb ramond black	2	0.00172414	5.79746272
+dyonic	quasi	2	0.00177116	4.90263972
+dyonic	ramond	2	0.00172414	4.29338532
+dyonic	ramond black	2	0.00172414	4.98653250
+dyonic kalb	ramond	2	0.00172414	5.45748265
+dyonic kalb	ramond black	2	0.00172414	6.15062983
+eccentric	hole	2	0.00172414	2.28317380
+effect	estimation	2	0.00133333	4.01299440
+effect	induced	2	0.00137589	4.14196511
+effect	magnetic	3	0.00232753	3.97387112
+effect	matter	2	0.00141844	1.57115863
+effective	excited	2	0.00141844	5.29472949
+effective	factorizing	2	0.00141844	2.99214440
+effective	factorizing quarkonium	2	0.00141844	3.09750492
+effective	field	7	0.00531726	2.42299764
+effective	field theory	7	0.00531726	4.31050095
+effective	gluon	2	0.00141844	3.43488666
+effective	gravitational	2	0.00177116	0.94557325
+effective	gravity	2	0.00181818	0.98120144
+effective	long	2	0.00157129	2.79751242
+effective	model	3	0.00248038	2.02399923
+effective	one	2	0.00172414	3.19922646
+effective	one body	2	0.00172414	4.60158231
+effective	photon	2	0.00181818	2.20446938
+effective	qcd	2	0.00141844	1.80668741
+effective	quarkonium	2	0.00141844	2.58667929
+effective	strings	2	0.00161831	3.27695840
+effective	theory	7	0.00531726	2.42926924
+effective	using	2	0.00141844	2.13014965
+effective field	factorizing	2	0.00141844	4.59838320
+effective field	factorizing quarkonium	2	0.00141844	4.70374372
+effective field	quarkonium	2	0.00141844	4.19291810
+effective field	theory	7	0.00531726	4.03550805
+effective field	using	2	0.00141844	3.73638846
+effective field theory	factorizing	2	0.00141844	5.25960976
+effective field theory	factorizing quarkonium	2	0.00141844	5.36497028
+effective field theory	quarkonium	2	0.00141844	4.85414466
+effective field theory	using	2	0.00141844	4.39761501
+effects	higgs	2	0.00141844	3.10879376
+effects	induced	2	0.00152874	3.46313414
+effects	interference	2	0.00141844	3.86808074
+effects	kerr	2	0.00172414	2.99012337
+effects	kerr spacetime	2	0.00172414	5.63452240
+effects	mass	2	0.00157129	1.65382147
+effects	memory	2	0.00955772	5.63452240
+effects	neutrino	2	0.00141844	2.04432184
+effects	neutrino oscillations	2	0.00141844	4.94137522
+effects	non	2	0.00157129	1.74165337
+effects	oscillations	2	0.00141844	3.55883791
+effects	production	2	0.00141844	2.06501610
+effects	relativistic	2	0.00152874	4.24822804
+effects	spacetime	2	0.00172414	2.79782516
+effects	without	2	0.00955772	4.95165005
+efficient	estimation	3	0.00200000	5.61588659
+efficient	quantum	2	0.00133333	1.51777238
+efficient	via	3	0.00204255	3.49550365
+eic	sections	2	0.00141844	6.21911625
+eigensolver	quantum	2	0.00133333	1.81340151
+eigensolver	variational	2	0.00133333	5.66046053
+eigensolver	variational quantum	2	0.00133333	7.21860515
+eigenvalue	quantum	2	0.00936232	2.91201380
+einstein	gravity	2	0.00172414	2.37177862
+einstein	holes	3	0.00258621	2.54752448
+einstein	maxwell	2	0.00172414	5.63980421
+einstein	stability	2	0.00172414	5.63075437
+elastic	scattering	2	0.00141844	6.11495138
+electrodynamics	nonlinear	2	0.00157576	7.70695792
+electroweak	first	2	0.00141844	2.96037313
+electroweak	first order	2	0.00141844	3.46612218
+electroweak	order	2	0.00141844	2.70419950
+electroweak	phase	2	0.00141844	2.60421287
+electroweak	phase transition	2	0.00141844	3.23482816
+electroweak	precision	2	0.00141844	5.50122568
+electroweak	transition	2	0.00141844	2.83930452
+elements	matrix	3	0.00212766	5.62482035
+elements	operator	2	0.00137589	6.90825405
+ell	ell bar	2	0.00141844	7.84987693
+emission	photon	2	0.00157576	4.87079493
+emt	near	2	0.00141844	3.63167673
+emt	near threshold	2	0.00141844	5.36497028
+emt	near threshold quarkonium	2	0.00141844	6.05811746
+emt	quarkonium	2	0.00141844	4.04321444
+emt	quarkonium scattering	2	0.00141844	5.36497028
+emt	scattering	2	0.00141844	3.91772681
+emt	threshold	2	0.00141844	5.14182673
+emt	threshold quarkonium	2	0.00141844	5.65265235
+emt	threshold quarkonium scattering	2	0.00141844	6.05811746
+enabled	quantum	2	0.00133333	2.91201380
+energies	quantum	2	0.00157576	2.91201380
+energy	functions	2	0.00141844	3.80278507
+energy	high	2	0.00141844	1.91774003
+energy	inflation	2	0.00172414	3.63338417
+energy	matter	2	0.00940487	2.07735565
+energy	multiplicity	2	0.00940487	4.26737374
+energy	neutron	3	0.01810052	3.29860269
+energy	states	2	0.00157129	1.60658303
+energy	symmetry	2	0.01739130	3.84636457
+energy	systems	2	0.00133333	1.74459230
+energy	tensor	2	0.00157129	3.18071244
+energy	two	2	0.00157129	1.51672175
+energy	via	2	0.00152874	0.62284362
+enhancement	high	2	0.00137589	5.15544405
+enhancement	via	2	0.00133333	3.75424791
+entangled	photons	2	0.00152874	8.87360568
+entanglement	exact	2	0.00133333	4.78673763
+entanglement	field	2	0.00181818	1.60574751
+entanglement	floquet	2	0.00133333	4.45198804
+entanglement	generation	4	0.00290909	4.85092872
+entanglement	giant	2	0.00133333	4.85745315
+entanglement	giant atoms	2	0.00133333	5.55060033
+entanglement	gravity	2	0.00181818	1.23707228
+entanglement	mediated	2	0.00157576	5.55060033
+entanglement	non	2	0.00133333	1.49351719
+entanglement	pure	2	0.00157576	4.78334518
+entanglement	quantum	8	0.00581818	0.92555525
+entanglement	qubits	2	0.00133333	4.16430597
+entanglement	states	4	0.00319407	2.83335987
+entanglement	systems	2	0.00133333	2.26196988
+entanglement	through	2	0.00157576	3.19991599
+entanglement	tripartite	2	0.00141844	5.55060033
+entanglement	via	3	0.00204255	1.42998078
+entropy	gravity	2	0.00177116	1.82047492
+entropy	hole	4	0.00349530	2.18851050
+entropy	multi	2	0.00181818	5.41826800
+entropy	production	2	0.00157129	2.69303776
+entropy	pseudo	2	0.00181818	6.16020535
+entropy	stabilizer	2	0.00133333	6.16020535
+equation	massless	2	0.00152874	5.75633949
+equation	method	2	0.00936232	4.80918399
+equation	potential	3	0.00200000	5.75633949
+equation	solution	3	0.01002899	5.75633949
+equation	solutions	4	0.00286207	3.45393696
+equation	spacetime	2	0.00172414	2.91964225
+equation	spacetimes	2	0.00172414	3.95103579
+equation	state	4	0.00310002	2.80893374
+equations	integral	2	0.00960474	6.30731300
+equations	master	2	0.00133333	6.45922720
+equations	maxwell	2	0.00172414	5.36061491
+equations	quantum	2	0.00133333	0.36087638
+equations	spacetime	2	0.00172414	3.62252997
+equivalence	gravity	2	0.00172414	4.38668164
+error	estimation	2	0.00152874	4.47482133
+error	quantum	4	0.00266667	1.33856046
+error	surface	2	0.00133333	5.27857310
+error	surface code	2	0.00133333	6.74376410
+error correction	quantum	4	0.00266667	2.50654869
+estimation	multiparameter	2	0.00133333	5.50605062
+estimation	multiparameter quantum	2	0.00133333	6.60466291
+estimation	parameter	4	0.00325287	6.16996860
+estimation	precision	2	0.00133333	5.04143412
+estimation	quantum	4	0.00266667	1.19945926
+evaluation	performance	2	0.00133333	7.17778316
+evaluation	quantum	3	0.00200000	2.40118817
+evaporation	hole	3	0.00248485	2.52867791
+evaporation	time	2	0.00152874	4.42979998
+evolution	non	2	0.00161831	4.95328148
+exact	star	2	0.00152874	5.46621371
+exceptional	points	3	0.00200000	7.58324827
+exceptional	signatures	2	0.00133333	5.67740022
+exceptional points	signatures	2	0.00133333	6.59369096
+exotic	spin	2	0.00141844	2.89996940
+exotic	states	2	0.00940487	4.27184815
+exotic	states via	2	0.00940487	5.77262113
+exotic	via	2	0.00940487	3.31556392
+experimental	model	2	0.00141844	3.55865709
+experimental	quantum	2	0.00133333	1.28989073
+experimental	variable	2	0.00133333	5.13694975
+expressibility	quantum	2	0.00133333	2.91201380
+extended	hole	2	0.00172414	2.28317380
+extended	kerr	2	0.00172414	4.31716102
+extended	kerr black	2	0.00172414	6.26841287
+extended	kerr black hole	2	0.00172414	6.96156005
+extremal	holes	2	0.00177116	2.76405279
+extremal	near	2	0.00181818	4.46219408
+extremal black	holes	2	0.00177116	4.15696239
+extreme	inspirals	4	0.00344828	4.31656798
+extreme	mass	4	0.00344828	2.99364739
+extreme	mass ratio	4	0.00344828	5.27207943
+extreme	mass ratio inspirals	4	0.00344828	5.78290505
+extreme	ratio	4	0.00344828	4.68429276
+extreme	ratio inspirals	4	0.00344828	4.93560719
+extreme	teukolsky	2	0.00172414	3.99114558
+extreme mass	inspirals	4	0.00344828	4.93560719
+extreme mass	ratio	4	0.00344828	5.30333197
+extreme mass	ratio inspirals	4	0.00344828	5.55464640
+extreme mass	teukolsky	2	0.00172414	4.61018479
+extreme mass ratio	inspirals	4	0.00344828	5.78290505
+extreme mass ratio	teukolsky	2	0.00172414	5.45748265
+factor	form	2	0.00141844	4.43956927
+factor	perturbative	2	0.00141844	6.02766630
+factor	pion	2	0.00141844	5.97807475
+factorization	qcd	2	0.00141844	4.76729996
+factorization	tmd	2	0.00141844	8.25534204
+factorizing	field	2	0.00141844	2.45277178
+factorizing	field theory	2	0.00141844	4.34027508
+factorizing	quarkonium	2	0.00141844	3.93785392
+factorizing	theory	2	0.00141844	2.45904337
+factorizing	using	2	0.00141844	3.48132428
+factorizing	using effective	2	0.00141844	4.85414466
+factorizing	using effective field	2	0.00141844	5.25960976
+factorizing quarkonium	field	2	0.00141844	2.55813229
+factorizing quarkonium	field theory	2	0.00141844	4.44563560
+factorizing quarkonium	theory	2	0.00141844	2.56440389
+factorizing quarkonium	using	2	0.00141844	3.58668480
+factorizing quarkonium	using effective	2	0.00141844	4.95950517
+factorizing quarkonium	using effective field	2	0.00141844	5.36497028
+factors	form	9	0.01476915	5.04869607
+factors	gravity	2	0.00177116	1.77629002
+factors	greybody	2	0.00172414	6.11602044
+factors	like	2	0.00141844	4.00922907
+factors	multiple	2	0.00157576	5.07005189
+factors	qcd	2	0.00141844	2.62797837
+factors	space	2	0.00141844	3.02507418
+family	quantum	2	0.00133333	2.91201380
+fermion	flavor	2	0.00141844	4.60320909
+fermion	gravitational	2	0.00161831	2.87185129
+fermion	hidden	2	0.00141844	4.70282623
+fermion	masses	2	0.00141844	5.92496493
+fermion	structure	2	0.00141844	4.70608112
+fermion masses	flavor	2	0.00141844	5.14182673
+fermion masses	hidden	2	0.00141844	5.24144387
+fermion masses	structure	2	0.00141844	5.24469876
+feynman	integrals	3	0.00232753	6.61832521
+feynman	reduction	2	0.00161831	6.82677219
+feynman integrals	reduction	2	0.00161831	7.71805154
+fidelity	quantum	2	0.00133333	2.91201380
+field	hole	4	0.00349530	0.78366202
+field	interacting	3	0.00258621	2.94328500
+field	interacting scalar	2	0.00172414	4.06220969
+field	magnetic	3	0.00204255	2.17992458
+field	matter	2	0.00157129	0.01015809
+field	mean	2	0.00161831	4.75535687
+field	model	3	0.00232753	1.42102282
+field	modes	3	0.00268025	2.62740368
+field	pair	2	0.00181818	3.26237309
+field	quantum	6	0.00501225	0.00000000
+field	quarkonium	2	0.00141844	2.04730667
+field	scalar	9	0.00774684	2.57508316
+field	self	4	0.00344828	1.94296485
+field	self interacting	3	0.00258621	3.47689521
+field	self interacting scalar	2	0.00172414	4.75535687
+field	strong	2	0.00161831	0.98045683
+field	symmetry	3	0.00263323	1.68073915
+field	theories	3	0.00252740	3.34948500
+field	theory	11	0.00895362	2.41099687
+field	two	2	0.00157576	1.24169583
+field	using	3	0.00212766	1.99624213
+field	using effective	2	0.00141844	2.96359740
+field	vacuum	2	0.00181818	2.91812203
+field theories	quantum	3	0.00252740	2.91201380
+field theory	quantum	2	0.00181818	0.85466428
+field theory	quarkonium	2	0.00141844	3.93480997
+field theory	using	2	0.00141844	3.47828033
+field theory	using effective	2	0.00141844	4.85110070
+fields	gravitational	2	0.00141844	1.58052132
+fields	magnetic	4	0.00299420	3.95879801
+fields	non	2	0.00161831	2.28837236
+fields	quantum	4	0.00338947	0.98639557
+fields	scalar	3	0.00263323	2.89240710
+fields	space	2	0.00161831	3.19263384
+fields	spin	3	0.00228498	3.61936657
+fields	strong	3	0.00232753	2.74027969
+fields	strong magnetic	2	0.00161831	6.15175471
+fields	theory	2	0.00177116	2.18697111
+fields	under	2	0.00157576	4.11654642
+final	interactions	2	0.00141844	4.58539059
+final	mechanism	2	0.00141844	4.49324016
+final	rescattering	2	0.00141844	4.94115603
+final	rescattering mechanism	2	0.00141844	5.25960976
+final	state	4	0.00283688	3.60979303
+final	state interactions	2	0.00141844	6.64590412
+final	state rescattering	2	0.00141844	5.95275694
+final	state rescattering mechanism	2	0.00141844	6.64590412
+final state	interactions	2	0.00141844	5.27853777
+final state	mechanism	2	0.00141844	5.18638734
+final state	rescattering	2	0.00141844	5.63430321
+final state	rescattering mechanism	2	0.00141844	5.95275694
+final state rescattering	mechanism	2	0.00141844	6.79582526
+finite	gravity	2	0.00177116	3.53232908
+finite	temperature	3	0.00239080	7.87205950
+first	gravitational	4	0.00314258	1.13053578
+first	gravitational waves	3	0.00228051	2.45708253
+first	order	6	0.01254745	2.78786367
+first	order phase	3	0.01011409	4.24882647
+first	order phase transition	2	0.00940487	4.90628328
+first	phase	4	0.01082331	2.54006191
+first	phase transition	3	0.01011409	3.10290458
+first	strong	2	0.00940487	2.89122822
+first	transition	3	0.01011409	2.70738094
+first	waves	2	0.00141844	1.66422987
+first order	gravitational	3	0.00228051	1.31563999
+first order	gravitational waves	3	0.00228051	2.96283158
+first order	phase	4	0.01082331	3.04581097
+first order	phase transition	3	0.01011409	3.60865364
+first order	strong	2	0.00940487	3.39697728
+first order	transition	3	0.01011409	3.21313000
+first order	waves	3	0.00228051	2.64481997
+first order phase	transition	2	0.00940487	4.78521467
+flat	gravitational	2	0.00157129	2.08191302
+flat	gravity	2	0.00172414	2.18416982
+flat	holes	2	0.00177116	1.98135803
+flat	solutions	2	0.00172414	3.74158757
+flavor	hidden	3	0.00212766	4.03747107
+flavor	lepton	5	0.00354610	4.63100110
+flavor	light	2	0.00141844	2.82314451
+flavor	masses	2	0.00141844	4.85414466
+flavor	phenomenology	2	0.00141844	5.54729184
+flavor	probing	2	0.00141844	3.52523059
+flavor	quark	3	0.00212766	2.90313846
+flavor	structure	3	0.00212766	4.04072596
+flavour	symmetries	2	0.00141844	6.18402807
+floquet	systems	2	0.00133333	4.62312188
+flow	quantum	2	0.00181818	2.91201380
+flrw	spacetimes	2	0.00172414	6.94801582
+fluid	string	2	0.00172414	5.95867962
+force	numerical	2	0.00172414	5.70879708
+force	self	2	0.00172414	4.14916803
+force calculations	numerical	2	0.00172414	6.11426219
+force calculations	self	2	0.00172414	4.55463314
+form	gravitational	3	0.00232753	1.46219858
+form	higher	2	0.00181818	2.12111601
+form	like	2	0.00141844	3.43139018
+form	non	2	0.00161831	1.67479921
+form	perturbative	2	0.00141844	3.71597093
+form	pion	3	0.00212766	4.07184449
+form	qcd	3	0.00212766	2.45560459
+form	quantum	2	0.00181818	0.00000000
+form	quantum aspects	2	0.00181818	4.43956927
+form	space	2	0.00141844	2.44723529
+form	symmetries	4	0.00363636	3.71514711
+form factor	perturbative	2	0.00141844	6.43313141
+form factor	pion	2	0.00141844	6.38353986
+form factors	like	2	0.00141844	5.74308555
+form factors	qcd	2	0.00141844	4.36183485
+form factors	space	2	0.00141844	4.75893066
+form symmetries	quantum	2	0.00181818	1.81340151
+form symmetries	quantum aspects	2	0.00181818	6.50298512
+formation	hole	2	0.00172414	2.97632098
+foundations	quantum	3	0.00219540	2.91201380
+four	holography	2	0.00181818	6.55710555
+four	vacuum	2	0.00181818	5.77302063
+framework	mass	2	0.00157129	1.87951954
+framework	quantum	2	0.00133333	0.00000000
+framework	within	2	0.00940487	4.66580136
+free	gravity	2	0.00177116	2.96464387
+free	matter	2	0.00157129	2.55917552
+free	quantum	4	0.00266667	1.89917065
+free	space	2	0.00133333	4.15155263
+free space	quantum	2	0.00133333	2.91201380
+frequency	gravitational	2	0.00157129	2.89628820
+frequency	high	2	0.00157129	4.35203888
+frequency	radio	2	0.00157129	5.57342341
+frequency	time	3	0.00219540	5.31532751
+frequency gravitational	high	2	0.00157129	5.13985932
+frequency gravitational	radio	2	0.00157129	6.36124385
+front	light	4	0.00283688	5.53119471
+fully	tetraquark	2	0.00141844	8.94848922
+functional	qcd	2	0.00141844	5.46044714
+functions	one	2	0.00181818	5.67565833
+fusion	higgs	2	0.00141844	4.91868318
+fusion	vector	2	0.00141844	5.61685613
+fusion	vector boson	2	0.00141844	7.44441182
+gate	quantum	2	0.00133333	2.91201380
+gates	qubit	2	0.00133333	5.57637742
+gauge	gravity	2	0.00177116	2.53334770
+gauge	invariant	2	0.00177116	6.28481736
+gauge	non	2	0.00152874	2.95275391
+gauge	symmetries	2	0.00141844	4.10861697
+gauge	theory	4	0.00343649	3.57111125
+gaussian	non	2	0.00137589	4.27571903
+gaussian	quantum	2	0.00133333	2.20303515
+general	relativity	5	0.00431034	7.24924212
+generation	next	2	0.00157129	7.53053445
+generic	holes	2	0.00172414	2.76387299
+generic	waveforms	2	0.00177116	6.68044616
+geometric	hole	2	0.00172414	2.41227059
+geometric	quantum	3	0.00219540	1.49098926
+geometries	matter	2	0.00172414	4.10095173
+geometry	gravitational	2	0.00172414	3.33772894
+geometry	quantum	4	0.00315152	2.47564307
+gev	interactions	2	0.00141844	6.19482851
+gev	sub	2	0.00141844	8.25534204
+global	monopole	2	0.00177116	8.72641207
+gluon	higgs	2	0.00141844	4.56291774
+gluon	scattering	2	0.00141844	4.25510855
+gluon	through	2	0.00161831	4.76460875
+gordon	klein	2	0.00152874	8.09000694
+graph	neural	2	0.00133333	5.45939126
+graph	quantum	2	0.00133333	2.21886662
+gravitating	quantum	2	0.00181818	1.83079325
+gravitating	self	4	0.00354232	4.83350458
+gravitational	gravity	3	0.00258621	0.41608305
+gravitational	high	3	0.00228051	1.73661415
+gravitational	high frequency	2	0.00157129	3.68410864
+gravitational	hole	5	0.00435737	0.62601032
+gravitational	holes	3	0.00258621	0.18636381
+gravitational	independent	2	0.00157129	2.95451322
+gravitational	inference	2	0.00172414	3.27864353
+gravitational	kerr	2	0.00157129	1.64002581
+gravitational	light	2	0.00157129	1.06230003
+gravitational	model	3	0.00228051	1.02251241
+gravitational	model independent	2	0.00157129	4.37725582
+gravitational	models	2	0.00157129	0.82050607
+gravitational	one	2	0.00161831	2.21840849
+gravitational	order	3	0.00228051	0.55371730
+gravitational	phase	4	0.00298973	0.72451475
+gravitational	phase transitions	3	0.00228051	2.96385236
+gravitational	pion	2	0.00141844	2.50545365
+gravitational	qcd	2	0.00141844	0.88921375
+gravitational	quantum	4	0.00310002	0.00000000
+gravitational	radio	2	0.00157129	2.58549635
+gravitational	robust	2	0.00172414	2.48414386
+gravitational	screening	2	0.00172414	4.37725582
+gravitational	search	2	0.00172414	3.74244422
+gravitational	searching	2	0.00172414	4.37725582
+gravitational	signal	2	0.00157129	3.27864353
+gravitational	sources	2	0.00157129	3.27864353
+gravitational	stellar	2	0.00172414	3.72944732
+gravitational	strong	2	0.00141844	0.47053039
+gravitational	transitions	4	0.00314258	2.48711023
+gravitational	using	2	0.00172414	1.40784568
+gravitational	via	2	0.00172414	0.08716286
+gravitational	wave	17	0.01404378	3.23113801
+gravitational	wave signal	2	0.00157129	4.37725582
+gravitational	waveform	2	0.00172414	4.37725582
+gravitational	waves	15	0.01216679	3.28435496
+gravitational form	pion	2	0.00141844	6.38353986
+gravitational form	qcd	2	0.00141844	4.76729996
+gravitational wave	high	2	0.00141844	3.42458686
+gravitational wave	hole	3	0.00258621	2.26714844
+gravitational wave	inference	2	0.00172414	5.44145729
+gravitational wave	robust	2	0.00172414	4.64695762
+gravitational wave	signal	2	0.00157129	5.44145729
+gravitational wave	sources	2	0.00157129	5.44145729
+gravitational waves	gravity	2	0.00172414	1.65780954
+gravitational waves	holes	2	0.00172414	1.42809029
+gravitational waves	model	2	0.00141844	2.19486296
+gravitational waves	order	3	0.00228051	2.20090890
+gravitational waves	phase	3	0.00212766	2.03154633
+gravitational waves	phase transitions	2	0.00141844	4.13620291
+gravitational waves	quantum	2	0.00172414	0.18314170
+gravitational waves	transitions	3	0.00228051	3.81365697
+gravity	higher	3	0.00263323	1.33998988
+gravity	higher derivative	2	0.00172414	4.38668164
+gravity	hole	3	0.00258621	0.11376049
+gravity	holes	5	0.00435737	0.71746526
+gravity	induced	2	0.00181818	2.38868937
+gravity	loop	2	0.00172414	1.40237089
+gravity	loop quantum	2	0.00172414	2.40788362
+gravity	mass	2	0.00157129	0.40598071
+gravity	metric	2	0.00172414	3.67999023
+gravity	neutrino	2	0.00141844	0.79648108
+gravity	neutrino oscillation	2	0.00141844	3.00038728
+gravity	neutron	2	0.00172414	0.30084785
+gravity	newtonian	2	0.00177116	3.29695830
+gravity	non	2	0.00177116	0.61355105
+gravity	oscillation	2	0.00141844	2.28977978
+gravity	periodic	2	0.00172414	4.38668164
+gravity	phase	3	0.00263323	0.60696876
+gravity	phase space	2	0.00177116	4.38668164
+gravity	photon	2	0.00181818	1.29642152
+gravity	physics	2	0.00152874	2.85457854
+gravity	quadratic	2	0.00172414	4.38668164
+gravity	quantum	12	0.01018466	0.32153180
+gravity	regular black	2	0.00172414	2.30044505
+gravity	signatures	2	0.00177116	2.25396053
+gravity	solutions	5	0.00435737	2.50460226
+gravity	space	2	0.00177116	1.51781252
+gravity	stars	3	0.00258621	2.07831618
+gravity	subregions	2	0.00181818	4.38668164
+gravity	surfaces	2	0.00172414	3.69353446
+gravity	teleparallel	4	0.00329543	4.38668164
+gravity	thermodynamics	2	0.00152874	1.96807866
+gravity	waves	2	0.00172414	1.33979793
+ground	quantum	2	0.00133333	0.76939335
+ground	state	3	0.01002899	5.09440788
+ground state	quantum	2	0.00133333	2.91201380
+group	renormalization	3	0.00272727	7.44744672
+hadron	large	2	0.00940487	4.66915648
+hadron	qcd	2	0.00141844	2.42111413
+hadron	state	2	0.00940487	4.07156831
+hadron collider	large	2	0.00940487	5.81681911
+hadronic	heavy	2	0.00940487	3.05015558
+hadronic	molecules	2	0.00141844	5.40689997
+hadronic	quarks	2	0.00141844	4.06790233
+hadronic	via	2	0.00940487	3.50645487
+halo	hole	2	0.00172414	1.87770869
+halo	matter	2	0.00172414	1.90372715
+halo	rotating	2	0.00172414	3.55899996
+halo	rotating black	2	0.00172414	4.41602878
+halo	rotating black hole	2	0.00172414	4.76433547
+hamiltonian	quantum	2	0.00133333	2.13185524
+handed	neutrinos	2	0.00141844	6.29415509
+handed	right	2	0.00141844	6.47363290
+handed neutrinos	right	2	0.00141844	7.16678008
+harmonic	oscillator	2	0.00133333	9.01036462
+hawking	holes	5	0.00431034	2.15400928
+hawking	page	2	0.00177116	5.83407567
+hawking	radiation	5	0.00431034	3.94700602
+hawking	regular	2	0.00172414	3.22333765
+hawking	regular black	2	0.00172414	3.74783909
+hawking	sitter	2	0.00172414	2.74800717
+hawking	sitter black	2	0.00172414	4.43423708
+hawking	sitter black holes	2	0.00172414	5.14092849
+hawking	temperatures	2	0.00172414	4.73546338
+hawking radiation	holes	3	0.00258621	2.61651735
+hawking radiation	regular	2	0.00172414	4.19667135
+hawking radiation	regular black	2	0.00172414	4.72117278
+heavy	ion	6	0.02821462	3.31378008
+heavy	ion collisions	6	0.02821462	4.00692726
+heavy	light	2	0.00940487	2.48130313
+heavy	local	2	0.00161831	2.67328285
+heavy	matter	4	0.00283688	0.00000000
+heavy	model	2	0.00141844	0.17734280
+heavy	muon	2	0.00141844	2.75416429
+heavy	neutrinos	2	0.00141844	2.04574031
+heavy	new	2	0.00141844	1.78535504
+heavy	production	2	0.00940487	2.32909134
+heavy	quark	6	0.01224175	2.41945648
+heavy	quark production	2	0.00940487	3.31378008
+heavy	quarks	2	0.00940487	3.86645281
+heavy	ray	2	0.00141844	1.92748572
+heavy	theory	2	0.00940487	1.71173689
+heavy	via	2	0.00940487	1.41333498
+heavy	within	2	0.00940487	2.81250814
+heisenberg	limit	2	0.00133333	5.35773205
+heisenberg	quantum	3	0.00200000	2.06471594
+heisenberg	under	2	0.00133333	5.55533928
+hermitian	non	6	0.00424242	4.67998814
+hermitian	systems	2	0.00133333	4.29098805
+hidden	local	2	0.00141844	4.87458636
+hidden	masses	2	0.00141844	4.95376180
+hidden	pentaquarks	3	0.00212766	5.24144387
+hidden	structure	4	0.00279433	4.41291153
+hidden	symmetries	2	0.00157129	3.67793372
+hidden charm	pentaquarks	2	0.00141844	7.44441182
+hidden flavor	structure	2	0.00141844	5.65016387
+hierarchical	quantum	2	0.00133333	2.91201380
+higgs	interference	2	0.00141844	4.65631891
+higgs	interference effects	2	0.00141844	5.72961339
+higgs	lhc	2	0.00141844	4.63100110
+higgs	production	4	0.00283688	3.54640145
+higgs	through	2	0.00141844	3.96689755
+high	matter	3	0.00212766	1.39093412
+high	order	2	0.00152874	1.60951046
+high	precision	3	0.00223796	4.78765836
+high	quality	2	0.00141844	5.13985932
+high	quality axion	2	0.00141844	5.83300650
+high	radio	2	0.00157129	4.04124703
+high	scale	2	0.00141844	3.57043553
+high	via	3	0.00219540	1.78455167
+high	wave	2	0.00141844	2.39426686
+high frequency	radio	2	0.00157129	6.36124385
+high frequency gravitational	radio	2	0.00157129	7.05439103
+high scale	matter	2	0.00141844	3.00233944
+higher	holes	2	0.00177116	0.71369447
+higher	loop	2	0.00157129	2.20600241
+higher	model	2	0.00177116	1.67563684
+higher	order	2	0.00936232	2.87190010
+higher	quantum	3	0.00239080	0.00000000
+higher	self dual	2	0.00181818	4.58999697
+higher	spin	4	0.00363636	3.21538404
+higher	theory	2	0.00181818	1.34456292
+higher	via	2	0.00157576	0.90306016
+higher dimensional	loop	2	0.00157129	5.02836928
+higher dimensional	quantum	2	0.00172414	2.26420530
+higher spin	self dual	2	0.00181818	7.31391533
+hilbert	quantum	2	0.00133333	2.21886662
+hilbert	space	2	0.00133333	5.16439577
+hilbert space	quantum	2	0.00133333	2.91201380
+hole	holes	2	0.00172414	0.00000000
+hole	horizon	2	0.00172414	2.97632098
+hole	kalb	3	0.00258621	2.12902312
+hole	kalb ramond	3	0.00258621	2.68863890
+hole	kalb ramond black	2	0.00172414	3.38178608
+hole	kerr	4	0.00349530	2.13722564
+hole	kerr black	2	0.00172414	3.38178608
+hole	loop	2	0.00172414	1.09062251
+hole	loop quantum	2	0.00172414	2.09613525
+hole	mass	4	0.00329543	0.83487182
+hole	massive	2	0.00172414	2.81440829
+hole	matter	2	0.00172414	0.00000000
+hole	matter halo	2	0.00172414	2.12902312
+hole	near	2	0.00172414	1.15051506
+hole	non	2	0.00172414	0.27489522
+hole	particle	2	0.00172414	2.71105132
+hole	photon	3	0.00268025	1.37274651
+hole	primordial	3	0.00243336	2.10877016
+hole	primordial black	3	0.00243336	3.27354029
+hole	quantum	4	0.00354232	0.00000000
+hole	quasi	2	0.00172414	2.46005563
+hole	radiation	2	0.00172414	1.27157288
+hole	ramond	3	0.00258621	2.28317380
+hole	ramond black	2	0.00172414	2.57085587
+hole	regular	2	0.00177116	1.49110270
+hole	regular black	2	0.00177116	2.01560413
+hole	ringdown	2	0.00172414	2.12902312
+hole	rotating	3	0.00258621	1.48330339
+hole	rotating black	2	0.00172414	1.93486710
+hole	scalar	3	0.00263323	0.81558566
+hole	scalar field	2	0.00177116	1.63239796
+hole	shadow	3	0.00258621	3.09410401
+hole	signals	2	0.00172414	2.31904487
+hole	spectra	2	0.00172414	3.38178608
+hole	supermassive	3	0.00258621	2.97632098
+hole	supermassive black	3	0.00258621	4.07493327
+hole	theory	2	0.00172414	0.08324221
+hole	thermodynamics	2	0.00181818	1.82972628
+hole	wave	4	0.00344828	1.52451050
+holes	holographic	2	0.00181818	2.15682506
+holes	lensing	2	0.00172414	3.05835010
+holes	lorentz	2	0.00172414	2.28097319
+holes	lorentz violating	2	0.00172414	2.90419942
+holes	mass	2	0.00172414	0.26909244
+holes	matter	5	0.00415750	0.38478033
+holes	modes	2	0.00172414	1.58782601
+holes	nordstr	2	0.00177116	2.54222879
+holes	phase	2	0.00157129	0.00000000
+holes	primordial	2	0.00141844	1.65108465
+holes	primordial black	2	0.00141844	2.81585478
+holes	quantization	2	0.00181818	3.05835010
+holes	quantum	3	0.00263323	0.00000000
+holes	radiation	4	0.00344828	2.04674919
+holes	regular	4	0.00344828	2.23937155
+holes	regular black	4	0.00344828	2.76387299
+holes	reissner	2	0.00177116	2.36078790
+holes	reissner nordstr	2	0.00177116	2.64993949
+holes	ringdown	2	0.00172414	2.21105224
+holes	rotating	2	0.00172414	1.15986741
+holes	scalar	2	0.00172414	0.47413117
+holes	self	2	0.00172414	0.65142320
+holes	sitter	5	0.00440439	2.00876820
+holes	sitter black	4	0.00354232	3.47717844
+holes	thermodynamic	2	0.00172414	2.90419942
+holes	thermodynamics	2	0.00172414	1.85864558
+holes	through	2	0.00177116	1.92317652
+holes	two	2	0.00172414	0.73329237
+holes	violating	2	0.00172414	2.31281685
+holes	waves	2	0.00172414	1.11007868
+holographic	thermodynamics	2	0.00161831	4.33841125
+holographic	transport	2	0.00181818	5.23750672
+holography	topological	2	0.00157576	6.49933667
+hybrid	qubit	2	0.00133333	4.88323024
+hybrid	superconducting	2	0.00133333	4.85148154
+hybrid	superconducting qubit	2	0.00133333	6.93092308
+hybrid	via	2	0.00133333	3.07693219
+imaginary	modes	2	0.00172414	5.07652101
+imaginary	purely	2	0.00172414	6.95251021
+imaginary	real	2	0.00177116	6.56716285
+impact	spin	2	0.00133333	5.93930241
+improving	resolution	2	0.00157129	8.84615050
+independent	model	3	0.00223796	4.04982869
+independent	order	2	0.00137589	3.09456913
+independent	quantum	2	0.00133333	1.32505708
+induced	matter	3	0.00208511	2.23994234
+induced	non	2	0.00152874	2.78189321
+induced	quantum	4	0.00329990	1.51007533
+inelastic	scattering	2	0.00141844	6.11495138
+inference	wave	2	0.00172414	4.41113729
+inflation	observational	2	0.00172414	7.35348093
+inflation	stochastic	2	0.00177116	6.53543092
+inflation	unified	2	0.00177116	7.35348093
+information	non	2	0.00152874	3.43938733
+information	quantum	4	0.00270922	1.97033936
+information	scrambling	2	0.00133333	7.35971154
+information	systems	2	0.00137589	4.10249729
+informed	quantum	2	0.00133333	2.91201380
+input	robust	2	0.00133333	4.91429741
+input	robust self	2	0.00133333	5.67816011
+input	robust self testing	2	0.00133333	5.96584218
+input	self	2	0.00133333	3.30187017
+input	self testing	2	0.00133333	5.67816011
+input	testing	2	0.00133333	5.27269500
+inspirals	mass	4	0.00344828	2.99364739
+inspirals	mass ratio	4	0.00344828	5.27207943
+inspirals	ratio	4	0.00344828	4.68429276
+inspirals	teukolsky	2	0.00172414	3.99114558
+inspired	stability	2	0.00177116	6.96587344
+inspired	wormholes	2	0.00172414	6.17482594
+integral	path	2	0.00157576	6.88387545
+integrals	iterated	2	0.00161831	7.14617954
+integrals	reduction	2	0.00161831	6.04756725
+integrals	via	2	0.00141844	2.66091687
+integrated	superconducting	2	0.00133333	6.23777590
+interacting	matter	2	0.00152874	1.76312859
+interacting	quark	2	0.00157129	2.89535560
+interacting	scalar	2	0.00172414	2.85295133
+interacting	scalar field	2	0.00172414	4.06633979
+interacting	self	4	0.00325287	3.66505495
+interacting scalar	self	2	0.00172414	4.55463314
+interacting scalar field	self	2	0.00172414	5.24778032
+interaction	matter	2	0.00141844	3.19673358
+interaction	qcd	3	0.00208511	4.94149139
+interactions	long	2	0.00137589	4.25796069
+interactions	long range	2	0.00137589	6.88797569
+interactions	quantum	2	0.00133333	0.78962486
+interactions	range	2	0.00137589	5.63964077
+interactions	state	2	0.00141844	3.15871742
+interference	photon	2	0.00133333	3.78163251
+interference	production	2	0.00141844	3.61254126
+interference	quantum	2	0.00137589	1.11511293
+interference	two	2	0.00133333	3.50133243
+interference effects	production	2	0.00141844	4.68583574
+interferometers	matter	2	0.00141844	3.00233944
+interferometry	optical	2	0.00133333	6.58999649
+interferometry	quantum	3	0.00200000	2.40118817
+invariant	mass	2	0.00141844	4.05511166
+inverse	seesaw	2	0.00141844	6.93358620
+iterative	quantum	3	0.00200000	2.91201380
+juno	neutrino	2	0.00141844	4.25967637
+juno	neutrino oscillations	2	0.00141844	7.15672975
+juno	oscillations	2	0.00141844	5.77419244
+kalb	ramond	4	0.00344828	4.89786686
+kalb	ramond black	3	0.00258621	5.30333197
+kalb	ramond black hole	2	0.00172414	6.40194426
+kaluza	klein	2	0.00181818	8.09000694
+kerr	revisited	2	0.00172414	6.10892049
+kerr	scalar	2	0.00177116	2.45299672
+kerr	spacetime	2	0.00172414	3.27222325
+kerr	spacetimes	2	0.00177116	4.33052425
+key	quantum	3	0.00200000	1.70804099
+key	variable	2	0.00133333	5.14963491
+key	variable quantum	2	0.00133333	6.30231442
+key distribution	quantum	3	0.00200000	2.06471594
+key distribution	variable	2	0.00133333	5.50630985
+key distribution	variable quantum	2	0.00133333	6.65898936
+landau	quantum	2	0.00133333	1.81340151
+landau	quantum annealing	2	0.00133333	6.81314004
+landau	zener	2	0.00133333	6.52545797
+landau zener	quantum	2	0.00133333	1.81340151
+landau zener	quantum annealing	2	0.00133333	6.81314004
+large	models	2	0.00157576	2.26290932
+large	qcd	2	0.00137589	2.29831783
+large	quantum	2	0.00133333	0.00000000
+lattice	synthetic	2	0.00133333	7.78789850
+lattice	two	2	0.00161831	4.30088418
+learning	lhc	2	0.00141844	4.54813163
+learning	machine	7	0.00492199	5.72151715
+learning	predicting	2	0.00137589	4.96135874
+learning	quantum	6	0.00400000	1.34015256
+learning	reinforcement	3	0.00200000	5.64674391
+learning	using	2	0.00141844	3.17531125
+learning	using machine	2	0.00141844	6.33989110
+left	right	2	0.00137589	7.16678008
+leptogenesis	matter	2	0.00141844	2.49151382
+leptogenesis	scale	2	0.00141844	5.07648034
+leptogenesis	seesaw	2	0.00141844	5.32414828
+lepton	non	2	0.00141844	2.42755283
+lepton	non universality	2	0.00141844	6.42276057
+lepton	number	2	0.00141844	6.42276057
+lepton	probing	2	0.00141844	3.70755215
+lepton	proton	2	0.00141844	5.72961339
+lepton	quark	2	0.00141844	2.67999491
+lepton	signals	2	0.00141844	4.47170248
+lepton	universality	2	0.00141844	5.23436298
+lepton	violating	2	0.00141844	4.38344533
+lhc	machine	2	0.00141844	5.29420121
+lhc	through	2	0.00141844	4.70086673
+light	nuclei	2	0.01739130	5.53119471
+light	qcd	2	0.00141844	2.04315263
+light	quantum	3	0.00219540	0.00000000
+light	quark	2	0.00141844	1.78842904
+light	systems	2	0.00137589	2.27398045
+like	model	2	0.00161831	3.14393878
+like	quantum	2	0.00157576	0.91040110
+like	space	2	0.00141844	3.75075158
+like	vector	2	0.00141844	5.01414215
+like	via	2	0.00137589	2.32597597
+limit	near	2	0.00936232	5.37804263
+limit	quantum	3	0.00200000	0.91760930
+linear	non	3	0.00243783	4.51700574
+linearized	quantum	2	0.00172414	2.91201380
+lived	long	2	0.00141844	6.34893343
+local	quantum	2	0.00152874	1.52142753
+local	thermal	2	0.00157576	6.29583125
+long	neutrino	3	0.00212766	3.16419797
+long	neutrino oscillation	2	0.00141844	4.96263907
+long	oscillation	2	0.00141844	4.25203157
+long	range	3	0.00204255	5.49570083
+long	via	2	0.00137589	1.83321156
+long baseline	neutrino	2	0.00141844	4.25967637
+long baseline	neutrino oscillation	2	0.00141844	6.46358257
+long baseline	oscillation	2	0.00141844	5.75297507
+long baseline neutrino	oscillation	2	0.00141844	6.85158736
+loop	one	2	0.00181818	3.72661556
+loop	quantum	5	0.00396209	0.75974840
+loop	quantum gravity	2	0.00172414	5.07586159
+loop	sitter	2	0.00157129	2.59010929
+loop	sitter spacetime	2	0.00157129	4.12139828
+loop	spacetime	2	0.00157129	2.83948054
+loop	spectral	2	0.00181818	5.76900877
+loop	two	3	0.00232753	2.64541946
+loop quantum	sitter	2	0.00157129	3.59562202
+loop quantum	sitter spacetime	2	0.00157129	5.12691102
+loop quantum	spacetime	2	0.00157129	3.84499328
+lorentz	near	2	0.00177116	3.97981956
+lorentz	violating	4	0.00344828	5.72633195
+low	quantum	3	0.00200000	2.40118817
+low	single	2	0.00133333	5.69328146
+machine	predicting	2	0.00137589	5.70742832
+machine	using	2	0.00141844	3.92138084
+machine learning	predicting	2	0.00137589	7.60041607
+machines	quantum	2	0.00133333	2.91201380
+macroscopic	quantum	2	0.00157129	2.91201380
+magic	state	2	0.00133333	5.21923095
+magnetic	matter	2	0.00141844	1.16087633
+magnetic	strong	2	0.00161831	2.23351377
+magnetic	structure	2	0.00181818	3.65151517
+magnetic	transport	2	0.00161831	4.42939403
+magnetic	under	3	0.00224242	4.32602690
+magnetic effect	matter	2	0.00141844	2.15504158
+magnetic fields	strong	2	0.00161831	4.36185120
+magnetic fields	under	2	0.00157576	6.10154296
+magnetized	matter	2	0.00141844	4.10095173
+majorana	neutrinos	2	0.00157129	6.98730227
+many	neutrino	2	0.00141844	3.77314343
+many	oscillations	2	0.00141844	5.28765950
+many body	neutrino	2	0.00141844	4.66514147
+many body	oscillations	2	0.00141844	6.17965754
+markovian	non	2	0.00152874	4.26013429
+markovian	quantum	2	0.00152874	2.21886662
+mass	model	2	0.00141844	1.03586511
+mass	networks	2	0.00157129	3.97991493
+mass	neutrino	6	0.01224175	3.43054389
+mass	neutron	2	0.00157129	0.68678480
+mass	neutron star	2	0.00157129	2.90779055
+mass	non	2	0.00157129	0.97258054
+mass	ordering	2	0.00141844	3.76683728
+mass	primordial	2	0.00157129	2.46191054
+mass	primordial black	2	0.00157129	3.62668067
+mass	primordial black hole	2	0.00157129	4.86544957
+mass	radiative	2	0.00141844	3.07369010
+mass	radiative neutrino	2	0.00141844	4.17230239
+mass	ratio	4	0.00344828	3.36137217
+mass	ratio inspirals	4	0.00344828	3.61268660
+mass	star	2	0.00157129	2.11261655
+mass	stellar	2	0.00157129	4.12481008
+mass	teukolsky	2	0.00172414	2.66822499
+mass	using	2	0.00157129	1.80320844
+mass ordering	neutrino	2	0.00141844	5.35828865
+mass ratio	teukolsky	2	0.00172414	4.94665703
+mass ratio inspirals	teukolsky	2	0.00172414	5.45748265
+masses	structure	2	0.00141844	4.95701669
+mathbb	phase transition	2	0.00141844	4.08212602
+mathbb	scalar	2	0.00141844	3.97187601
+mathbb	transition	2	0.00141844	3.68660238
+mathcal	mechanism	2	0.00157129	6.79582526
+mathematica	package	2	0.00141844	8.94848922
+mathrm	times	3	0.00272727	6.24347392
+mathrm ads	times	3	0.00272727	7.09077178
+matrix	mechanics	2	0.00181818	4.52082447
+matrix	model	2	0.00181818	2.54226846
+matrix	phase	2	0.00133333	1.66333180
+matrix	quantum	5	0.00381818	1.07731485
+matrix	quantum mechanics	2	0.00181818	6.12357340
+matrix quantum	mechanics	2	0.00181818	7.09746077
+matter	model	3	0.00212766	0.67683238
+matter	models	2	0.00940487	2.33353364
+matter	mutual	2	0.00172414	4.10095173
+matter	neutrino	4	0.00283688	1.20389835
+matter	neutrino detectors	2	0.00141844	3.00233944
+matter	phase	3	0.00208511	0.08784794
+matter	photon	2	0.00157129	0.86475080
+matter	probing	3	0.00212766	1.79120841
+matter	qcd	4	0.00283688	1.30605683
+matter	quantum	4	0.00310002	0.00000000
+matter	quark	2	0.00141844	0.35818607
+matter	ray	4	0.00283688	2.71465737
+matter	rotating	3	0.00258621	1.50932186
+matter	rotating black	3	0.00258621	2.36635068
+matter	rotating black hole	2	0.00172414	2.30919226
+matter	scalar	4	0.00314258	1.01843671
+matter	scalar field	2	0.00157129	1.53867799
+matter	scale	4	0.00298973	2.58400589
+matter	seesaw	2	0.00141844	2.08604871
+matter	self	3	0.00239080	0.92231532
+matter	self interacting	2	0.00152874	2.29673880
+matter	semi	2	0.00141844	2.02903846
+matter	semi annihilation	2	0.00141844	3.00233944
+matter	signatures	2	0.00141844	1.74615347
+matter	spectrum	2	0.00172414	3.40780455
+matter	supported	2	0.00172414	2.71465737
+matter	traversable	2	0.00172414	2.39620364
+matter	traversable wormholes	2	0.00172414	3.00233944
+matter	traversable wormholes supported	2	0.00172414	4.10095173
+matter	via	4	0.00283688	0.30883625
+matter	wave	2	0.00141844	0.66221209
+matter	wormholes	2	0.00172414	2.22914955
+matter	wormholes supported	2	0.00172414	3.40780455
+matter halo	rotating	2	0.00172414	3.81031439
+matter halo	rotating black	2	0.00172414	4.66734321
+matter halo	rotating black hole	2	0.00172414	5.01564990
+matter via	probing	2	0.00141844	5.31699006
+maxwell	spacetime	2	0.00172414	4.81800999
+measurement	quantum	4	0.00266667	2.21886662
+measurement	state	2	0.00133333	3.83293659
+measurement	via	2	0.00133333	3.07693219
+mechanics	quantum	7	0.00539394	2.39670386
+mechanism	rescattering	3	0.00212766	5.49654227
+mechanism	state	2	0.00141844	3.06656699
+mechanism	state rescattering	2	0.00141844	6.10267808
+meson	non	2	0.00940487	3.80561884
+meson	states	2	0.00940487	4.27184815
+meson	via	2	0.00940487	3.31556392
+metastable	strings	2	0.00141844	6.79889273
+method	quantum	2	0.00960474	1.99042235
+method	residue	2	0.00172414	5.42105102
+method	rvb	2	0.00172414	5.01558591
+method	rvb residue	2	0.00172414	6.11419820
+methods	signals	2	0.00177116	6.99743112
+mills	theory	2	0.00181818	3.37533411
+mills	yang	6	0.00545455	6.34989320
+mills theory	yang	2	0.00181818	6.63757527
+minimal	model	2	0.00141844	3.88846708
+minimal	string	2	0.00181818	4.97652146
+minimal	theory	2	0.00161831	3.66301618
+mirror	symmetry	2	0.00157576	5.25521818
+missing	two	2	0.00157129	5.32964950
+model	neutrino	2	0.00141844	1.52870420
+model	neutrino mass	2	0.00141844	4.02029247
+model	off shell	2	0.00161831	5.11890476
+model	phase	2	0.00141844	0.72053857
+model	phase transitions	2	0.00141844	3.23066025
+model	qcd	2	0.00141844	1.63086268
+model	quantum	2	0.00172414	0.00000000
+model	quark	3	0.00212766	1.78160420
+model	radiative neutrino	2	0.00141844	4.42575758
+model	radiative neutrino mass	2	0.00141844	5.11890476
+model	scalar	2	0.00141844	1.24090384
+model	scalars	2	0.00141844	5.11890476
+model	shell	2	0.00161831	3.03161186
+model	soliton	2	0.00161831	5.11890476
+model	standard	5	0.00354610	4.78243252
+model	transitions	2	0.00141844	2.43327327
+model	two	2	0.00161831	1.63189044
+model	via	3	0.00208511	1.01890450
+model	within	2	0.00141844	2.03281526
+models	neutron	2	0.00955772	2.91618911
+models	neutron star	2	0.00955772	5.13719486
+models	operators	2	0.00157576	4.52214560
+models	quantum	2	0.00133333	0.00000000
+models	star	2	0.00955772	4.34202086
+models	symmetry	2	0.00960474	3.50882929
+models	systems	2	0.00133333	2.00077030
+modes	purely	2	0.00172414	5.49103595
+modes	purely imaginary	2	0.00172414	6.18418313
+modes	quasinormal	4	0.00344828	5.49103595
+modes	ringdown	2	0.00172414	4.23827299
+modes	sitter	2	0.00172414	3.09811464
+momentum	quantum	2	0.00141844	2.91201380
+multi	quantum	3	0.00200000	2.26538663
+multiparameter	quantum	2	0.00133333	1.81340151
+multiparameter	quantum estimation	2	0.00133333	7.91175233
+multipartite	quantum	2	0.00133333	2.91201380
+multiple	operator	2	0.00157576	6.79696285
+multiple	quantum	2	0.00133333	1.69899116
+muon	tau	2	0.00141844	7.69572625
+naked	singularities	2	0.00172414	8.75331952
+near	quantum	2	0.00152874	0.00000000
+near	quarkonium	2	0.00141844	3.12085111
+near	quarkonium scattering	2	0.00141844	4.44260695
+near	scalar	2	0.00161831	2.08272578
+near	scattering	2	0.00141844	2.99536347
+near	threshold	2	0.00141844	4.21946340
+near	threshold quarkonium	2	0.00141844	4.73028902
+near	threshold quarkonium scattering	2	0.00141844	5.13575413
+near threshold	quarkonium	2	0.00141844	4.85414466
+near threshold	quarkonium scattering	2	0.00141844	6.17590050
+near threshold	scattering	2	0.00141844	4.72865702
+near threshold quarkonium	scattering	2	0.00141844	5.42180420
+network	neural	6	0.01211409	5.16933499
+network	quantum	7	0.00470922	0.98396321
+network	tensor	3	0.00200000	4.20921452
+networks	neural	3	0.00223796	5.62067033
+neural	quantum	5	0.00337589	0.98316351
+neural	quantum states	2	0.00137589	6.15253844
+neural	states	2	0.00137589	2.59310079
+neural	using	2	0.00141844	2.98795860
+neural network	quantum	3	0.00204255	2.91201380
+neutral	systems	2	0.00137589	5.72173417
+neutrino	ordering	2	0.00141844	4.25967637
+neutrino	oscillation	4	0.00303675	4.02261735
+neutrino	oscillations	6	0.00421277	4.37116611
+neutrino	quantum	3	0.00212766	0.00000000
+neutrino	radiative	2	0.00141844	3.56652919
+neutrino mass	ordering	2	0.00141844	6.75126464
+neutrino mass	radiative	2	0.00141844	6.05811746
+neutrinos	right	2	0.00141844	5.20559313
+neutrinos	right handed	2	0.00141844	6.98730227
+neutrinos	via	2	0.00141844	2.50203960
+neutron	order	2	0.01739130	2.87551902
+neutron	star	5	0.01199108	3.94691947
+neutron	stars	5	0.01997751	4.40353520
+neutron	symmetry energy	2	0.01739130	4.66748573
+neutron	tidal	2	0.00172414	3.28119137
+neutron	using	2	0.00141844	1.50290589
+neutron stars	tidal	2	0.00172414	7.36702516
+new	photon	2	0.00141844	3.38837736
+new	physics	4	0.00283688	5.81307755
+new	quantum	2	0.00137589	0.65998237
+new	solutions	2	0.00157576	3.82770585
+new	string	2	0.00161831	3.86893280
+new	window	2	0.00141844	6.72691700
+newtonian	post	2	0.00177116	6.72572187
+newtonian	tests	2	0.00172414	7.63668872
+nnlo	production	2	0.00141844	5.37898292
+noise	photon	2	0.00133333	3.41272500
+noise	quantum	3	0.00200000	1.12025433
+noise	single	2	0.00133333	4.41234762
+noise	single photon	2	0.00133333	6.11999286
+noise	spin	2	0.00133333	3.74207783
+noise	state	2	0.00133333	3.02200637
+noise	under	3	0.00200000	5.01634278
+noisy	quantum	2	0.00133333	2.91201380
+non	perturbative	2	0.00157129	3.23340956
+non	problem	2	0.00177116	3.66131021
+non	quantum	6	0.00419540	0.00123781
+non	renormalization	2	0.00181818	3.70051851
+non	scalar	2	0.00157129	1.17761927
+non	singular	2	0.00172414	4.95328148
+non	strong	2	0.00161831	1.17838143
+non	symmetric	2	0.00137589	3.17177867
+non	symmetries	2	0.00133333	2.12694492
+non	systems	2	0.00133333	1.66465102
+non	universality	2	0.00141844	3.76488388
+non	vector	2	0.00161831	3.25755118
+non	via	4	0.00286207	1.17000611
+non abelian	symmetries	2	0.00133333	6.18402807
+non hermitian	systems	2	0.00133333	5.72173417
+nonlinear	quantum	5	0.00333333	2.52489783
+nonlocality	without	2	0.00936232	6.35782502
+nonreciprocal	photon	2	0.00133333	4.51133729
+nordstr	reissner	3	0.00268025	5.72977972
+notes	symmetries	2	0.00181818	6.18402807
+nucleus	production	2	0.00141844	4.68583574
+nucleus collisions	production	2	0.00141844	5.37898292
+null	symmetry	2	0.00177116	5.25521818
+numerical	relativity	2	0.00172414	5.30333197
+numerical	self	2	0.00172414	3.30187017
+numerical	self force	2	0.00172414	6.11426219
+numerical	self force calculations	2	0.00172414	6.80740937
+odd	parity	4	0.00329990	8.10415589
+off	shell	5	0.00429856	6.72937092
+one	point	2	0.00181818	6.65781649
+open	quantum	7	0.00475177	1.71854372
+open	quantum system	2	0.00141844	6.54605879
+open	quantum systems	4	0.00266667	5.85291161
+open	system	3	0.00212766	5.21889233
+open	systems	5	0.00333333	4.17371907
+open quantum	system	2	0.00141844	5.75260224
+open quantum	systems	5	0.00333333	5.11289410
+operator	quantum	2	0.00133333	1.74458058
+optical	phase	2	0.00133333	3.04604563
+optical	quantum	3	0.00200000	1.81340151
+optical	via	2	0.00133333	2.95914916
+optimal	unitary	2	0.00133333	6.52545797
+optimal	unitary channels	2	0.00133333	7.62407026
+optimization	quantum	3	0.00200000	2.91201380
+order	phase	4	0.01082331	2.28388828
+order	phase transition	3	0.01011409	2.84673096
+order	quantum	3	0.00204255	0.00000000
+order	strong	2	0.00940487	2.63505460
+order	strong first	2	0.00940487	3.26381529
+order	transition	3	0.01011409	2.45120732
+order	via	3	0.00200000	0.50843669
+order	waves	3	0.00228051	1.88289729
+order phase	transition	2	0.00940487	4.05505603
+pair	photon	2	0.00161831	4.00051166
+pair	probing	2	0.00141844	4.49201748
+pair	production	2	0.00141844	3.63771961
+parameter	rotating	2	0.00177116	4.71362608
+particle	quantum	2	0.00157129	1.45530086
+parts	summation	2	0.00172414	8.75331952
+pauli	quantum	3	0.00200000	2.40118817
+pauli	strings	2	0.00133333	5.88260200
+pentaquarks	quark	2	0.00141844	3.70164616
+performance	quantum	3	0.00200000	2.40118817
+performance evaluation	quantum	2	0.00133333	2.91201380
+perturbative	qcd	2	0.00141844	3.63823651
+phase	primordial	2	0.00141844	2.04424528
+phase	qcd	2	0.00161831	1.19390634
+phase	quantum	4	0.00266667	0.00000000
+phase	scale	2	0.00141844	2.28755206
+phase	space	4	0.00334692	2.31765904
+phase	strong	3	0.01011409	2.60776980
+phase	strong first	2	0.00940487	3.16382866
+phase	strong first order	2	0.00940487	3.45151073
+phase	structure	2	0.00161831	2.07677025
+phase	theory	2	0.00161831	0.49508767
+phase	transition	4	0.01097616	2.43301673
+phase	transitions	4	0.00298973	2.61011665
+phase	waves	3	0.00212766	1.71353472
+phase transition	strong	2	0.00940487	3.16568325
+phase transition	strong first	2	0.00940487	3.79444395
+phase transition	strong first order	2	0.00940487	4.08212602
+phase transitions	primordial	2	0.00141844	4.55436697
+phase transitions	waves	2	0.00141844	3.81819130
+phases	quantum	2	0.00133333	1.68954768
+phases	two	2	0.00161831	4.30088418
+phases	yang	2	0.00157576	5.58216323
+phenomena	transport	2	0.00161831	7.23764405
+photon	quantum	4	0.00319407	0.38521213
+photon	scattering	2	0.00137589	2.74595253
+photon	single	5	0.00333333	4.12544788
+photon	space	2	0.00152874	2.59388684
+photon	spheres	2	0.00172414	5.60994958
+photon	state	2	0.00133333	1.81881590
+photon	superconducting	2	0.00133333	2.83736085
+photon	two	2	0.00137589	1.96065065
+photon	vacuum	2	0.00157576	3.62961389
+photonic	qubit	2	0.00133333	6.26952460
+physics	quantum	2	0.00133333	1.24315176
+pion	qcd	2	0.00141844	3.58864496
+plasma	strongly	3	0.00232753	7.05384775
+plasma	strongly coupled	2	0.00161831	7.58170207
+poincar	theory	2	0.00177116	4.76162847
+points	signatures	2	0.00133333	5.67740022
+post	quantum	3	0.00263323	2.39762311
+power	quantum	2	0.00137589	2.91201380
+precision	via	2	0.00137589	2.93141396
+predicting	quantum	2	0.00133333	1.50206525
+preparation	quantum	2	0.00133333	2.21886662
+preparation	state	2	0.00133333	4.52608377
+primordial	transitions	2	0.00141844	3.75697999
+probing	via	5	0.00354610	2.66430886
+problem	quantum	4	0.00310449	2.18125839
+processing	quantum	2	0.00133333	2.91201380
+production	quark	3	0.01011409	3.60058946
+pulsar	timing	2	0.00172414	8.75331952
+pure	spinor	2	0.00181818	8.07605538
+qcd	quark	2	0.00141844	1.71768148
+qcd	rule	2	0.00141844	4.36183485
+qcd	rules	2	0.00141844	3.95636974
+qcd	semi	2	0.00141844	3.38853386
+qcd	structure	5	0.00374597	3.82639218
+qcd	sum	4	0.00283688	4.44884623
+qcd	sum rule	2	0.00141844	5.46044714
+qcd	sum rules	2	0.00141844	4.76729996
+qcd sum	quark	2	0.00141844	4.10711126
+qcd sum	rule	2	0.00141844	6.75126464
+qcd sum	rules	2	0.00141844	6.34579953
+qcd sum rules	quark	2	0.00141844	5.20572355
+qed	relativistic	2	0.00133333	7.48731132
+quantum	quantum computers	2	0.00133333	2.21886662
+quantum	quantum computing	2	0.00133333	2.91201380
+quantum	qubit	6	0.00400000	1.26978606
+quantum	random	3	0.00200000	2.91201380
+quantum	realization	2	0.00133333	2.91201380
+quantum	reference	3	0.00219540	2.91201380
+quantum	reinforcement	3	0.00200000	2.21886662
+quantum	reinforcement learning	3	0.00200000	2.91201380
+quantum	relevant	2	0.00181818	2.91201380
+quantum	representation	2	0.00133333	2.20303515
+quantum	reservoir	2	0.00133333	2.91201380
+quantum	response	3	0.00200000	2.91201380
+quantum	rotation	3	0.00219540	2.91201380
+quantum	routing	2	0.00133333	2.91201380
+quantum	satellite	2	0.00133333	2.91201380
+quantum	scalable	3	0.00200000	2.91201380
+quantum	self	3	0.00243783	0.00000000
+quantum	sensing	7	0.00466667	2.91201380
+quantum	signatures	2	0.00177116	0.77929269
+quantum	simulation	7	0.00466667	2.46002867
+quantum	simulations	2	0.00133333	1.71053861
+quantum	single	3	0.00200000	0.91668648
+quantum	sitter	2	0.00157129	0.00000000
+quantum	sitter spacetime	2	0.00157129	1.26440331
+quantum	small	2	0.00133333	2.91201380
+quantum	space	6	0.00424242	0.91664492
+quantum	spaces	3	0.00200000	2.33098392
+quantum	spacetime	3	0.00223796	0.33615211
+quantum	spectroscopy	2	0.00133333	2.91201380
+quantum	spin	5	0.00337589	0.76992748
+quantum	state	10	0.00690909	0.76603612
+quantum	state preparation	2	0.00133333	2.91201380
+quantum	states	7	0.00499420	0.64175458
+quantum	states via	2	0.00137589	0.85334914
+quantum	stochastic	3	0.00224242	2.32988669
+quantum	superposition	2	0.00152874	2.91201380
+quantum	surface	2	0.00133333	1.44682279
+quantum	symmetric	2	0.00157576	1.26614888
+quantum	symmetries	5	0.00430303	1.25731467
+quantum	symmetry	4	0.00290909	0.00000000
+quantum	system	4	0.00275177	1.84207020
+quantum	systems	8	0.00533333	1.00967771
+quantum	teleportation	2	0.00133333	2.91201380
+quantum	tensor	3	0.00204255	1.32180788
+quantum	tensor network	2	0.00133333	2.91201380
+quantum	theories	3	0.00252740	1.50614192
+quantum	theory	5	0.00406061	0.00000000
+quantum	thermodynamics	2	0.00157576	0.52370597
+quantum	through	3	0.00219540	0.89295861
+quantum	time	2	0.00133333	0.36347519
+quantum	topology	2	0.00157576	2.91201380
+quantum	toward	2	0.00152874	2.91201380
+quantum	towards	2	0.00133333	2.91201380
+quantum	transfer	2	0.00133333	2.21886662
+quantum	transformation	2	0.00133333	2.91201380
+quantum	transitions	4	0.00286207	0.92836961
+quantum	two	4	0.00290909	0.01145723
+quantum	two qubit	2	0.00133333	2.91201380
+quantum	under	3	0.00200000	1.11521653
+quantum	universe	2	0.00172414	2.21886662
+quantum	using	6	0.00400000	0.78417084
+quantum	variable	3	0.00200000	1.06618711
+quantum	variational	9	0.00600000	2.16479940
+quantum	vector	2	0.00152874	1.15934164
+quantum	via	9	0.00600000	0.00000000
+quantum	wave	2	0.00940487	1.36494454
+quantum	waveguide	2	0.00133333	2.91201380
+quantum	waves	2	0.00172414	0.00000000
+quantum	zener	2	0.00133333	1.52571944
+quantum annealing	zener	2	0.00133333	6.52545797
+quantum aspects	symmetries	2	0.00181818	5.08541578
+quantum circuit	simulation	2	0.00133333	6.61246935
+quantum eigensolver	variational	2	0.00133333	6.75907282
+quantum field	theories	3	0.00252740	6.42301478
+quantum field	theory	2	0.00181818	3.89030543
+quantum key	variable	2	0.00133333	5.84278209
+quantum key distribution	variable	2	0.00133333	6.75907282
+quark	rules	2	0.00141844	3.70164616
+quark	stars	2	0.00172414	2.49189299
+quark	sum	2	0.00141844	3.50097546
+quark	sum rules	2	0.00141844	4.51257637
+quark	transport	2	0.00141844	3.49487838
+quark	within	2	0.00141844	2.11963406
+quarkonium	scattering	2	0.00141844	3.40690118
+quarkonium	theory	2	0.00141844	2.05357827
+quarkonium	threshold	2	0.00141844	4.63100110
+quarkonium	using	2	0.00141844	3.07585917
+quarkonium	using effective	2	0.00141844	4.44867955
+quarkonium	using effective field	2	0.00141844	4.85414466
+quarkonium scattering	threshold	2	0.00141844	5.95275694
+quasinormal	sitter	2	0.00172414	4.28095666
+quasinormal modes	sitter	2	0.00172414	4.41448805
+qubit	single	3	0.00200000	4.27419728
+qubit	superconducting	4	0.00266667	4.19008306
+qubit	two	4	0.00266667	3.28195666
+qubit	variational	2	0.00133333	4.01823280
+qubits	superconducting	2	0.00133333	4.85148154
+quintessence	string	2	0.00172414	4.57238526
+quintessence	string cloud	2	0.00172414	6.67387798
+radiation	regular	2	0.00172414	3.33922112
+radiation	regular black	2	0.00172414	3.86372255
+radiation	sitter	2	0.00172414	2.86389064
+radiation	sitter black	2	0.00172414	4.55012055
+radiation	sitter black holes	2	0.00172414	5.25681196
+radiative	via	2	0.00141844	2.67146709
+range	states	2	0.00137589	4.17117586
+rate	string	2	0.00157129	5.95867962
+ratio	teukolsky	2	0.00172414	4.35887036
+ratio inspirals	teukolsky	2	0.00172414	4.61018479
+real	scalar	2	0.00161831	3.90174200
+real	time	2	0.00181818	5.40953384
+reduced	sections	2	0.00141844	6.21911625
+reduced cross	sections	2	0.00141844	7.31772854
+region	state	2	0.00161831	5.21923095
+relativistic	solutions	2	0.00152874	4.55780503
+relativity	self	2	0.00172414	3.74370292
+renormalization	theory	2	0.00181818	3.50886550
+representation	simulations	2	0.00137589	7.13132698
+rescattering	state	2	0.00141844	3.51448285
+rescattering mechanism	state	2	0.00141844	3.83293659
+residue	rvb	2	0.00172414	6.96156005
+residue method	rvb	2	0.00172414	7.65470723
+right	seesaw	2	0.00141844	5.15187706
+right	signatures	2	0.00137589	4.78152261
+robust	self	2	0.00133333	3.09762325
+robust	self testing	2	0.00133333	5.47391319
+robust	testing	2	0.00133333	5.06844809
+robust self	testing	2	0.00133333	5.83231079
+rolling	using	2	0.00137589	5.78390938
+rotating	traversable	2	0.00172414	4.05147644
+rotating	traversable wormholes	2	0.00172414	4.65761225
+rotating	wormholes	2	0.00172414	3.88442236
+rotating traversable	wormholes	2	0.00172414	6.88151734
+rule	sum	2	0.00141844	6.14512884
+rules	sum	3	0.00212766	6.14512884
+scalar	scattering	2	0.00157129	2.33928918
+scalar	self	4	0.00344828	2.25809628
+scalar	self interacting	2	0.00172414	3.38656153
+scalar	states	3	0.00263323	2.16016317
+scalar	symmetry	2	0.00172414	1.57238696
+scalar	tensor	2	0.00172414	3.31080897
+scalar	theory	2	0.00177116	1.10570470
+scalar	thermal	2	0.00177116	4.00019860
+scalar field	self	3	0.00258621	3.18380267
+scalar field	self interacting	2	0.00172414	4.59994999
+scalar field	symmetry	2	0.00172414	2.78577542
+scale	seesaw	3	0.00212766	5.07648034
+scattering	spin	2	0.00137589	3.07530537
+scattering	ssh	2	0.00133333	5.42180420
+scattering	superconducting	2	0.00133333	3.34236266
+scattering	threshold	2	0.00141844	4.50551347
+scattering	threshold quarkonium	2	0.00141844	5.01633909
+scattering	wigner	2	0.00137589	5.35168731
+schwarzschild	spacetime	3	0.00258621	4.81800999
+search	via	2	0.00152874	3.70812879
+self	testing	2	0.00133333	3.45602085
+semi	via	2	0.00141844	2.39131328
+semimetals	weyl	2	0.00161831	8.81666382
+separable	spacetimes	2	0.00172414	6.94801582
+shell	stability	2	0.00172414	5.62170880
+shell	thermodynamics	2	0.00181818	4.48416394
+signal	wave	2	0.00157129	4.41113729
+signatures	spacetime	2	0.00177116	3.78390117
+single	superconducting	3	0.00200000	4.24244858
+single	vacuum	2	0.00133333	4.46218243
+single	via	2	0.00137589	2.09385032
+single photon	superconducting	2	0.00133333	5.54462872
+sitter	space	2	0.00181818	2.82458428
+sitter	spacetime	5	0.00415750	3.71073951
+solar	system	2	0.00172414	7.21585765
+solutions	spherically	2	0.00172414	4.83643726
+solutions	spherically symmetric	2	0.00172414	5.94409939
+solutions	symmetric	2	0.00172414	4.38822549
+solutions	theory	2	0.00177116	1.97931579
+sources	wave	2	0.00157129	4.41113729
+space	theory	2	0.00181818	1.91896172
+space	using	2	0.00133333	2.63108770
+spaces	theory	2	0.00157576	3.94218756
+spherically	symmetric	4	0.00349530	6.79647490
+spin	strong	2	0.00141844	2.03257697
+spin	symmetry	2	0.00137589	2.21557217
+spin	universality	2	0.00181818	4.99918434
+spin	via	2	0.00137589	1.42358054
+spin	wigner	2	0.00157576	5.31167623
+ssh	superconducting	2	0.00133333	5.54462872
+stars	tidal	2	0.00172414	4.65319459
+state	study	2	0.00137589	5.21923095
+state	two	2	0.00133333	1.53851583
+state	variational	2	0.00133333	2.96793915
+state	variational quantum	2	0.00133333	4.52608377
+state	variational quantum eigensolver	2	0.00133333	5.21923095
+state	via	3	0.00200000	1.07755799
+states	via	4	0.01073821	2.95849862
+stress	tensor	3	0.00268025	6.99364019
+string	strings	2	0.00141844	3.80908313
+string	theory	3	0.00272727	2.42556350
+string	topological	2	0.00157129	4.80811655
+string	trajectories	2	0.00177116	5.95867962
+string	via	2	0.00177116	1.69549411
+strings	tensionless	2	0.00181818	6.79889273
+strong	transition	2	0.00940487	2.77015962
+strong first	transition	2	0.00940487	3.39892031
+strong first order	transition	2	0.00940487	3.68660238
+structures	systems	2	0.00141844	5.72173417
+superconducting	tantalum	2	0.00133333	6.23777590
+superconducting	via	2	0.00133333	1.69063783
+supergravity	yang	2	0.00181818	5.53896298
+supergravity	yang baxter	2	0.00181818	7.60159740
+superstring	theory	2	0.00181818	4.76162847
+supported	traversable	2	0.00172414	5.66227706
+supported	traversable wormholes	2	0.00172414	6.26841287
+supported	wormholes	2	0.00172414	5.49522298
+surface	time	2	0.00177116	5.28058756
+symmetry	theories	3	0.00272727	3.92545665
+systems	using	2	0.00152874	2.63203786
+theory	transitions	2	0.00141844	2.07599698
+theory	using	2	0.00141844	1.59704863
+theory	using effective	2	0.00141844	2.96986900
+theory	using effective field	2	0.00141844	3.37533411
+theory	yang	2	0.00181818	2.69899404
+theory	yang mills	2	0.00181818	4.76162847
+through	transitions	2	0.00157576	3.91217338
+transitions	waves	3	0.00228051	3.49564536
+traversable	wormholes	3	0.00258621	5.58223436
+traversable	wormholes supported	2	0.00172414	6.35542425

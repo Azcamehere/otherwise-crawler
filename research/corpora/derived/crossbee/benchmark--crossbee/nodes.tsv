@@ -1,0 +1,2509 @@
+term	document_frequency	balanced_rate
+31p	5	0.00250000
+31p nmr	2	0.00100000
+31p nuclear	2	0.00100000
+31p nuclear magnetic	2	0.00100000
+3t3	2	0.00100000
+abdominal	6	0.00300000
+abdominal migraine	2	0.00100000
+abdominal pain	3	0.00150000
+abnormal	4	0.00200000
+abnormalities	3	0.00150000
+absence	3	0.00150000
+absorption	17	0.00850000
+abuse	3	0.00150000
+accidents	2	0.00100000
+accidents during	2	0.00100000
+accompagn	3	0.00150000
+accompaniments	2	0.00100000
+accompanying	2	0.00100000
+according	2	0.00100000
+accumulation	2	0.00100000
+acetate	2	0.00100000
+acetic	2	0.00100000
+acetic acid	2	0.00100000
+acetyl	2	0.00100000
+acetylcholine	2	0.00100000
+acid	38	0.01900000
+acidosis	2	0.00100000
+acids	9	0.00450000
+acinar	2	0.00100000
+acinar cells	2	0.00100000
+actin	16	0.00800000
+actin filaments	2	0.00100000
+actin monomer	2	0.00100000
+action	19	0.00950000
+actions	4	0.00200000
+activated	12	0.00600000
+activated protein	2	0.00100000
+activating	2	0.00100000
+activation	28	0.01400000
+active	13	0.00650000
+active substances	2	0.00100000
+activities	7	0.00350000
+activity	61	0.03050000
+activity associated	2	0.00100000
+acupuncture	4	0.00200000
+acute	19	0.00950000
+acute migraine	5	0.00250000
+acute migraine attacks	2	0.00100000
+acyl	2	0.00100000
+adaptation	2	0.00100000
+addition	2	0.00100000
+adenine	3	0.00150000
+adenosine	16	0.00800000
+adenosine kinase	2	0.00100000
+adenosine triphosphatase	4	0.00200000
+adenosine triphosphate	2	0.00100000
+adenylate	16	0.00800000
+adenylate cyclase	15	0.00750000
+adenylate cyclase activity	2	0.00100000
+adenylyl	2	0.00100000
+adenylyl cyclase	2	0.00100000
+adhesion	4	0.00200000
+administration	10	0.00500000
+adolescents	2	0.00100000
+adp	6	0.00300000
+adrenal	5	0.00250000
+adrenal cortex	2	0.00100000
+adrenergic	5	0.00250000
+adrenoceptor	3	0.00150000
+adrenoceptor blocking	2	0.00100000
+adrenoceptor blocking drugs	2	0.00100000
+adrenoceptors	2	0.00100000
+adsorption	2	0.00100000
+adult	4	0.00200000
+adults	7	0.00350000
+advances	2	0.00100000
+adverse	2	0.00100000
+adverse effects	2	0.00100000
+aetiology	2	0.00100000
+affect	4	0.00200000
+affected	2	0.00100000
+affecting	5	0.00250000
+affinities	2	0.00100000
+affinity	6	0.00300000
+affinity binding	2	0.00100000
+after	28	0.01400000
+after administration	2	0.00100000
+after carotid	2	0.00100000
+after carotid endarterectomy	2	0.00100000
+after treatment	2	0.00100000
+against	6	0.00300000
+age	7	0.00350000
+agent	6	0.00300000
+agents	8	0.00400000
+aggregation	3	0.00150000
+aging	2	0.00100000
+agonist	2	0.00100000
+alcohol	5	0.00250000
+aldehyde	3	0.00150000
+aldehyde dehydrogenase	2	0.00100000
+alexia	2	0.00100000
+alkaline	6	0.00300000
+alkaline earth	2	0.00100000
+alkaline phosphatase	3	0.00150000
+alkaloids	2	0.00100000
+allergic	5	0.00250000
+allergy	5	0.00250000
+allied	3	0.00150000
+allosteric	3	0.00150000
+alpha	15	0.00750000
+alpha lactalbumin	3	0.00150000
+alter	2	0.00100000
+alteration	2	0.00100000
+alterations	4	0.00200000
+alternative	4	0.00200000
+alternative pathway	2	0.00100000
+aluminum	5	0.00250000
+amiloride	2	0.00100000
+amines	2	0.00100000
+amino	7	0.00350000
+amino acid	2	0.00100000
+amino acids	5	0.00250000
+aminoglycoside	2	0.00100000
+ammonium	2	0.00100000
+amnesia	7	0.00350000
+amniotic	2	0.00100000
+amniotic fluid	2	0.00100000
+amp	4	0.00200000
+anaerobic	2	0.00100000
+anaesthesia	2	0.00100000
+analogs	3	0.00150000
+analogues	2	0.00100000
+analyses	2	0.00100000
+analysis	24	0.01200000
+analyzed	2	0.00100000
+anamnesis	3	0.00150000
+anamnesis symptoms	2	0.00100000
+anamnesis symptoms examinations	2	0.00100000
+aneurysm	2	0.00100000
+angina	5	0.00250000
+angiographic	2	0.00100000
+angiotensin	2	0.00100000
+animal	2	0.00100000
+annual	2	0.00100000
+anomaly	2	0.00100000
+anorexia	2	0.00100000
+antacid	10	0.00500000
+antacids	8	0.00400000
+antagonism	3	0.00150000
+antagonist	5	0.00250000
+antagonists	3	0.00150000
+anterior	2	0.00100000
+anti	7	0.00350000
+anti inflammatory	2	0.00100000
+anti migraine	2	0.00100000
+anti migraine drugs	2	0.00100000
+antibiotics	3	0.00150000
+antibodies	3	0.00150000
+antibody	2	0.00100000
+antidepressant	2	0.00100000
+antimicrobial	3	0.00150000
+antimicrobial agents	2	0.00100000
+antimigraine	3	0.00150000
+antiserotonin	2	0.00100000
+aorta	2	0.00100000
+aortic	4	0.00200000
+aortic smooth	2	0.00100000
+aortic smooth muscle	2	0.00100000
+apatite	2	0.00100000
+appears	2	0.00100000
+applications	5	0.00250000
+approach	5	0.00250000
+apropos	5	0.00250000
+aqueous	2	0.00100000
+area	2	0.00100000
+arginyl	2	0.00100000
+arginyl trna	2	0.00100000
+arginyl trna synthetase	2	0.00100000
+arrangement	2	0.00100000
+arrest	4	0.00200000
+arrhythmias	2	0.00100000
+arterial	14	0.00700000
+arterial pressure	2	0.00100000
+arteries	6	0.00300000
+arteriovenous	3	0.00150000
+arteritis	2	0.00100000
+artery	15	0.00750000
+artery migraine	6	0.00300000
+arthritis	4	0.00200000
+aspartate	7	0.00350000
+aspect	2	0.00100000
+aspects	14	0.00700000
+aspirin	9	0.00450000
+assay	4	0.00200000
+assembly	4	0.00200000
+assessment	3	0.00150000
+associated	34	0.01700000
+associated endometrial	2	0.00100000
+associated endometrial patterns	2	0.00100000
+association	9	0.00450000
+asthma	3	0.00150000
+atherosclerosis	2	0.00100000
+atomic	3	0.00150000
+atomic absorption	3	0.00150000
+atp	21	0.01050000
+atp analogs	2	0.00100000
+atp dependent	2	0.00100000
+atp mgcl2	2	0.00100000
+atpase	40	0.02000000
+atpase activities	2	0.00100000
+atpase activity	5	0.00250000
+atpase evidence	2	0.00100000
+atpases	2	0.00100000
+atrial	4	0.00200000
+atrial fibrillation	2	0.00100000
+atrial natriuretic	2	0.00100000
+atrial natriuretic peptide	2	0.00100000
+atrium	2	0.00100000
+attack	8	0.00400000
+attacks	32	0.01600000
+atypical	2	0.00100000
+auditory	3	0.00150000
+aura	3	0.00150000
+author	36	0.01800000
+autogenic	2	0.00100000
+autogenic training	2	0.00100000
+autolytic	2	0.00100000
+automatic	2	0.00100000
+autonomic	2	0.00100000
+availability	2	0.00100000
+avamigran	2	0.00100000
+avoidance	2	0.00100000
+axial	2	0.00100000
+axial tomography	2	0.00100000
+axon	2	0.00100000
+axoplasm	2	0.00100000
+bacillus	4	0.00200000
+bacillus subtilis	3	0.00150000
+bacteria	2	0.00100000
+bacteriophage	2	0.00100000
+bacterium	2	0.00100000
+balance	3	0.00150000
+base	4	0.00200000
+base pair	2	0.00100000
+based	2	0.00100000
+basilar	10	0.00500000
+basilar artery	6	0.00300000
+basilar artery migraine	6	0.00300000
+basilar impression	2	0.00100000
+basilar migraine	2	0.00100000
+basis	3	0.00150000
+beef	4	0.00200000
+beef cattle	2	0.00100000
+before	5	0.00250000
+behavior	9	0.00450000
+behavioral	4	0.00200000
+beneficial	2	0.00100000
+benign	8	0.00400000
+benign paroxysmal	2	0.00100000
+benign paroxysmal vertigo	2	0.00100000
+beta	33	0.01650000
+beta adrenergic	5	0.00250000
+beta adrenoceptor	2	0.00100000
+beta adrenoceptor blocking	2	0.00100000
+beta blockade	2	0.00100000
+beta blockaders	2	0.00100000
+beta blockers	5	0.00250000
+beta cells	2	0.00100000
+beta hydroxylase	3	0.00150000
+beta hydroxylase activity	3	0.00150000
+beta phenethylamine	2	0.00100000
+between	28	0.01400000
+between magnesium	2	0.00100000
+between migraine	6	0.00300000
+between migraine attacks	2	0.00100000
+bicarbonate	3	0.00150000
+bilateral	2	0.00100000
+biliary	2	0.00100000
+binding	50	0.02500000
+binding properties	3	0.00150000
+binding protein	3	0.00150000
+binding sites	7	0.00350000
+bioavailability	3	0.00150000
+biochemical	13	0.00650000
+biochemical changes	2	0.00100000
+biochemistry	2	0.00100000
+bioelectric	2	0.00100000
+biofeedback	26	0.01300000
+biofeedback therapy	4	0.00200000
+biofeedback training	2	0.00100000
+biphasic	2	0.00100000
+bisphosphate	4	0.00200000
+bivalent	4	0.00200000
+bivalent metal	2	0.00100000
+blind	12	0.00600000
+blind study	5	0.00250000
+block	3	0.00150000
+blockade	6	0.00300000
+blockaders	3	0.00150000
+blockers	9	0.00450000
+blocking	5	0.00250000
+blocking drugs	4	0.00200000
+blood	35	0.01750000
+blood cell	2	0.00100000
+blood cell magnesium	2	0.00100000
+blood flow	10	0.00500000
+blood flow during	2	0.00100000
+blood magnesium	2	0.00100000
+blood plasma	2	0.00100000
+blood platelet	2	0.00100000
+blood pressure	3	0.00150000
+bodies	2	0.00100000
+body	6	0.00300000
+bone	8	0.00400000
+bone metabolism	2	0.00100000
+bones	2	0.00100000
+both	4	0.00200000
+bound	7	0.00350000
+bovine	11	0.00550000
+bovine adrenal	2	0.00100000
+bovine adrenal cortex	2	0.00100000
+bovine parathyroid	2	0.00100000
+bowel	2	0.00100000
+brain	25	0.01250000
+brain diseases	2	0.00100000
+breast	2	0.00100000
+british	2	0.00100000
+bromocriptine	2	0.00100000
+buffered	2	0.00100000
+buffering	2	0.00100000
+buffers	2	0.00100000
+bullfrog	2	0.00100000
+ca2	47	0.02350000
+ca2 activated	2	0.00100000
+ca2 atpase	4	0.00200000
+ca2 induced	3	0.00150000
+ca2 ions	2	0.00100000
+ca2 mg2	11	0.00550000
+ca2 mg2 dependent	3	0.00150000
+ca2 pump	2	0.00100000
+ca2 stimulated	2	0.00100000
+ca2 stimulated atpase	2	0.00100000
+cadmium	5	0.00250000
+caffeine	6	0.00300000
+calcitonin	2	0.00100000
+calcium	110	0.05500000
+calcium activated	2	0.00100000
+calcium antagonist	3	0.00150000
+calcium binding	3	0.00150000
+calcium channel	3	0.00150000
+calcium channel blockers	3	0.00150000
+calcium dependent	3	0.00150000
+calcium homeostasis	2	0.00100000
+calcium ion	2	0.00100000
+calcium magnesium	11	0.00550000
+calcium metabolism	2	0.00100000
+calcium oxalate	3	0.00150000
+calcium phosphate	4	0.00200000
+calcium release	2	0.00100000
+calcium transport	5	0.00250000
+calculi	5	0.00250000
+calculus	2	0.00100000
+calf	2	0.00100000
+called	2	0.00100000
+called vascular	2	0.00100000
+calmodulin	12	0.00600000
+calves	2	0.00100000
+camp	3	0.00150000
+canine	3	0.00150000
+capable	2	0.00100000
+capacity	2	0.00100000
+capreomycin	2	0.00100000
+carbon	2	0.00100000
+carbonate	2	0.00100000
+carboxykinase	2	0.00100000
+carboxylase	5	0.00250000
+cardiac	14	0.00700000
+cardiac arrest	3	0.00150000
+cardiomyopathy	3	0.00150000
+cardioplegic	4	0.00200000
+cardiovascular	5	0.00250000
+cardiovascular disease	2	0.00100000
+carotid	6	0.00300000
+carotid endarterectomy	2	0.00100000
+case	39	0.01950000
+case control	2	0.00100000
+case control study	2	0.00100000
+case report	8	0.00400000
+case study	3	0.00150000
+cases	19	0.00950000
+cat	2	0.00100000
+cat muscle	2	0.00100000
+catalysis	2	0.00100000
+catalytic	3	0.00150000
+catechol	2	0.00100000
+catecholamine	2	0.00100000
+catecholamines	3	0.00150000
+cation	9	0.00450000
+cations	27	0.01350000
+cattle	4	0.00200000
+cause	10	0.00500000
+caused	9	0.00450000
+causes	4	0.00200000
+causing	2	0.00100000
+cell	26	0.01300000
+cell arteritis	2	0.00100000
+cell death	2	0.00100000
+cell free	4	0.00200000
+cell magnesium	2	0.00100000
+cells	35	0.01750000
+cells cultured	2	0.00100000
+cellular	2	0.00100000
+central	9	0.00450000
+cepacia	2	0.00100000
+cephalalgia	5	0.00250000
+cephalalgia author	2	0.00100000
+cerebellar	7	0.00350000
+cerebellar migraine	2	0.00100000
+cerebral	52	0.02600000
+cerebral blood	11	0.00550000
+cerebral blood flow	10	0.00500000
+cerebral circulation	3	0.00150000
+cerebral circulatory	2	0.00100000
+cerebral cortex	6	0.00300000
+cerebral infarction	6	0.00300000
+cerebral ischemia	6	0.00300000
+cerebro	2	0.00100000
+cerebrospinal	5	0.00250000
+cerebrospinal fluid	5	0.00250000
+cerebrovascular	12	0.00600000
+cerebrovascular disease	3	0.00150000
+cerevisiae	4	0.00200000
+certain	3	0.00150000
+cervical	7	0.00350000
+cervical migraine	6	0.00300000
+chain	3	0.00150000
+chains	2	0.00100000
+change	7	0.00350000
+changes	38	0.01900000
+channel	7	0.00350000
+channel blockers	3	0.00150000
+channels	3	0.00150000
+characterisation	2	0.00100000
+characteristics	7	0.00350000
+characterization	49	0.02450000
+chemical	10	0.00500000
+chemical composition	2	0.00100000
+chemical modification	2	0.00100000
+chemiluminescence	2	0.00100000
+chemistry	4	0.00200000
+chenodeoxycholic	4	0.00200000
+chenodeoxycholic acid	4	0.00200000
+chick	3	0.00150000
+chicken	2	0.00100000
+chicks	2	0.00100000
+child	3	0.00150000
+childhood	16	0.00800000
+childhood cirrhosis	2	0.00100000
+childhood migraine	3	0.00150000
+children	30	0.01500000
+children clinical	2	0.00100000
+chlamydomonas	2	0.00100000
+chloride	9	0.00450000
+chlorpromazine	2	0.00100000
+chlortetracycline	2	0.00100000
+chocolate	2	0.00100000
+cholesterol	2	0.00100000
+choline	5	0.00250000
+chromatin	7	0.00350000
+chromatography	3	0.00150000
+chronic	41	0.02050000
+chronic headache	3	0.00150000
+chronic obstructive	2	0.00100000
+chronic pain	4	0.00200000
+chronic paroxysmal	11	0.00550000
+chronic paroxysmal hemicrania	10	0.00500000
+chronic recurring	2	0.00100000
+cimetidine	3	0.00150000
+circulation	6	0.00300000
+circulatory	5	0.00250000
+circulatory disorders	2	0.00100000
+cirrhosis	4	0.00200000
+cis	2	0.00100000
+citrate	2	0.00100000
+classic	8	0.00400000
+classic migraine	7	0.00350000
+classical	3	0.00150000
+classification	5	0.00250000
+clinic	4	0.00200000
+clinical	73	0.03650000
+clinical applications	3	0.00150000
+clinical aspects	2	0.00100000
+clinical biofeedback	2	0.00100000
+clinical case	2	0.00100000
+clinical characteristics	2	0.00100000
+clinical evaluation	3	0.00150000
+clinical features	2	0.00100000
+clinical findings	2	0.00100000
+clinical manifestations	2	0.00100000
+clinical observations	2	0.00100000
+clinical study	4	0.00200000
+clinical trial	8	0.00400000
+clinical use	2	0.00100000
+clinico	2	0.00100000
+clinico pathological	2	0.00100000
+clonidine	4	0.00200000
+clostridium	3	0.00150000
+cluster	17	0.00850000
+cluster headache	14	0.00700000
+cluster headache clinical	2	0.00100000
+coa	3	0.00150000
+coa reductase	2	0.00100000
+coated	2	0.00100000
+cocaine	2	0.00100000
+cochlear	2	0.00100000
+coenzyme	2	0.00100000
+cognitive	3	0.00150000
+cold	3	0.00150000
+coli	26	0.01300000
+coli ribosomes	2	0.00100000
+collagen	2	0.00100000
+collected	2	0.00100000
+collection	2	0.00100000
+college	3	0.00150000
+college students	2	0.00100000
+colon	4	0.00200000
+colorimetric	2	0.00100000
+colorimetric determination	2	0.00100000
+column	2	0.00100000
+combination	4	0.00200000
+combined	6	0.00300000
+common	11	0.00550000
+common migraine	8	0.00400000
+comparative	9	0.00450000
+comparative study	4	0.00200000
+comparison	17	0.00850000
+comparison between	2	0.00100000
+complement	6	0.00300000
+complement activation	2	0.00100000
+complex	13	0.00650000
+complexes	11	0.00550000
+complicated	10	0.00500000
+complicated migraine	8	0.00400000
+complication	2	0.00100000
+complications	9	0.00450000
+component	4	0.00200000
+components	3	0.00150000
+composition	15	0.00750000
+compound	2	0.00100000
+compounds	3	0.00150000
+computer	3	0.00150000
+computer tomography	2	0.00100000
+computerized	3	0.00150000
+computerized tomography	2	0.00100000
+concentrate	2	0.00100000
+concentration	17	0.00850000
+concentrations	15	0.00750000
+concept	3	0.00150000
+conditioned	2	0.00100000
+conditions	11	0.00550000
+conductance	4	0.00200000
+conformation	4	0.00200000
+conformational	5	0.00250000
+confusional	2	0.00100000
+confusional migraine	2	0.00100000
+considerations	10	0.00500000
+constituents	3	0.00150000
+containing	8	0.00400000
+containing magnesium	2	0.00100000
+content	11	0.00550000
+contents	2	0.00100000
+continuous	7	0.00350000
+continuous medication	2	0.00100000
+contraception	3	0.00150000
+contraceptive	2	0.00100000
+contraceptive pills	2	0.00100000
+contraceptives	14	0.00700000
+contraceptives author	2	0.00100000
+contractile	2	0.00100000
+contraction	8	0.00400000
+contraction headache	2	0.00100000
+contribution	4	0.00200000
+control	13	0.00650000
+control study	2	0.00100000
+controlled	10	0.00500000
+controlled clinical	2	0.00100000
+controlled clinical trial	2	0.00100000
+controlled trial	2	0.00100000
+conventional	2	0.00100000
+convertase	2	0.00100000
+convulsive	3	0.00150000
+cooperative	2	0.00100000
+copper	13	0.00650000
+copper iron	2	0.00100000
+copper zinc	4	0.00200000
+cord	6	0.00300000
+cord serum	2	0.00100000
+coronary	9	0.00450000
+coronary heart	2	0.00100000
+coronary heart disease	2	0.00100000
+correlation	5	0.00250000
+correlation between	2	0.00100000
+correlations	2	0.00100000
+cortex	13	0.00650000
+cortex tissue	2	0.00100000
+cortical	6	0.00300000
+coupled	3	0.00150000
+coupling	4	0.00200000
+course	9	0.00450000
+cows	2	0.00100000
+cranial	5	0.00250000
+cranial vessels	2	0.00100000
+craniofacial	2	0.00100000
+crassa	2	0.00100000
+crisis	6	0.00300000
+critical	3	0.00150000
+cross	5	0.00250000
+cross linking	2	0.00100000
+crosslinking	2	0.00100000
+crystal	2	0.00100000
+crystallization	4	0.00200000
+culture	7	0.00350000
+cultured	5	0.00250000
+current	10	0.00500000
+current status	2	0.00100000
+currents	4	0.00200000
+cyclase	17	0.00850000
+cyclase activity	2	0.00100000
+cyclic	8	0.00400000
+cyclic amp	3	0.00150000
+cyclic nucleotide	2	0.00100000
+cyclosporin	2	0.00100000
+cystine	2	0.00100000
+cytoplasm	2	0.00100000
+cytoplasmic	4	0.00200000
+cytosolic	2	0.00100000
+dairy	2	0.00100000
+damage	5	0.00250000
+data	9	0.00450000
+data collected	2	0.00100000
+day	2	0.00100000
+death	3	0.00150000
+decrease	2	0.00100000
+decreased	2	0.00100000
+deficiencies	2	0.00100000
+deficiency	14	0.00700000
+deficient	6	0.00300000
+degradation	2	0.00100000
+dehydrogenase	7	0.00350000
+dehydrogenase phosphate	2	0.00100000
+dehydrogenase phosphate phosphatase	2	0.00100000
+delayed	2	0.00100000
+delta	2	0.00100000
+demonstration	3	0.00150000
+dental	5	0.00250000
+dependence	10	0.00500000
+dependent	34	0.01700000
+dependent adenosine	2	0.00100000
+dependent adenosine triphosphatase	2	0.00100000
+dependent atpase	3	0.00150000
+dependent endonuclease	2	0.00100000
+dependent phosphorylation	2	0.00100000
+dependent protein	2	0.00100000
+dependent protein kinase	2	0.00100000
+dephosphorylation	2	0.00100000
+depletion	6	0.00300000
+depolarization	2	0.00100000
+depression	7	0.00350000
+derivatives	2	0.00100000
+description	2	0.00100000
+deseril	2	0.00100000
+deseril retard	2	0.00100000
+detection	2	0.00100000
+determination	13	0.00650000
+determined	2	0.00100000
+determining	3	0.00150000
+developing	3	0.00150000
+development	10	0.00500000
+deviations	2	0.00100000
+devices	2	0.00100000
+diabetes	3	0.00150000
+diabetes mellitus	2	0.00100000
+diabetic	6	0.00300000
+diagnosis	19	0.00950000
+diagnostic	7	0.00350000
+dictyostelium	2	0.00100000
+dictyostelium discoideum	2	0.00100000
+dien	2	0.00100000
+diet	7	0.00350000
+dietary	13	0.00650000
+dietary magnesium	2	0.00100000
+diets	2	0.00100000
+difference	2	0.00100000
+differences	4	0.00200000
+different	10	0.00500000
+differential	8	0.00400000
+differential diagnosis	6	0.00300000
+digestion	4	0.00200000
+digestive	2	0.00100000
+digestive migraine	2	0.00100000
+digital	2	0.00100000
+dihydropyridine	3	0.00150000
+dihydropyridine calcium	3	0.00150000
+dihydroxyvitamin	2	0.00100000
+dilated	2	0.00100000
+dilated cardiomyopathy	2	0.00100000
+diphosphate	4	0.00200000
+dipyridamole	4	0.00200000
+direct	4	0.00200000
+directed	2	0.00100000
+disassembly	2	0.00100000
+disc	2	0.00100000
+discharge	2	0.00100000
+discoideum	2	0.00100000
+discussion	5	0.00250000
+disease	36	0.01800000
+diseases	16	0.00800000
+disk	2	0.00100000
+disorder	9	0.00450000
+disorders	29	0.01450000
+disorders associated	2	0.00100000
+disposition	2	0.00100000
+dissociation	5	0.00250000
+dissolution	2	0.00100000
+distribution	9	0.00450000
+disturbances	5	0.00250000
+disturbed	2	0.00100000
+diuretics	5	0.00250000
+divalent	18	0.00900000
+divalent cation	3	0.00150000
+divalent cations	13	0.00650000
+dna	19	0.00950000
+dna dependent	2	0.00100000
+dna dependent atpase	2	0.00100000
+dna polymerase	2	0.00100000
+dna polymerase activity	2	0.00100000
+dna topoisomerase	2	0.00100000
+dnase	2	0.00100000
+dog	2	0.00100000
+dogs	2	0.00100000
+domestic	2	0.00100000
+domestic fowl	2	0.00100000
+domestic fowl gallus	2	0.00100000
+domesticus	2	0.00100000
+domperidone	2	0.00100000
+dopamine	5	0.00250000
+dopamine beta	3	0.00150000
+dopamine beta hydroxylase	3	0.00150000
+doppler	2	0.00100000
+dose	11	0.00550000
+dose antacid	2	0.00100000
+dose dependent	2	0.00100000
+doses	7	0.00350000
+double	13	0.00650000
+double blind	12	0.00600000
+double blind study	5	0.00250000
+drug	16	0.00800000
+drug induced	2	0.00100000
+drugs	23	0.01150000
+dual	2	0.00100000
+duck	2	0.00100000
+due	5	0.00250000
+duodenal	4	0.00200000
+duodenal ulcer	3	0.00150000
+duplex	2	0.00100000
+during	61	0.03050000
+during acute	2	0.00100000
+during cardiac	2	0.00100000
+during chronic	2	0.00100000
+during migraine	4	0.00200000
+during migraine attacks	2	0.00100000
+during pregnancy	3	0.00150000
+during treatment	2	0.00100000
+dynamics	5	0.00250000
+dysfunction	3	0.00150000
+dysrhythmic	2	0.00100000
+dysrhythmic migraine	2	0.00100000
+eagle	3	0.00150000
+ear	3	0.00150000
+early	6	0.00300000
+earth	3	0.00150000
+eclampsia	5	0.00250000
+edta	2	0.00100000
+eeg	15	0.00750000
+eeg findings	3	0.00150000
+eeg spectral	2	0.00100000
+eeg spectral analysis	2	0.00100000
+effect	101	0.05050000
+effectiveness	4	0.00200000
+effects	93	0.04650000
+effervescent	2	0.00100000
+efficacy	10	0.00500000
+efflux	3	0.00150000
+egg	2	0.00100000
+eggs	2	0.00100000
+elderly	2	0.00100000
+elective	2	0.00100000
+electric	2	0.00100000
+electric organ	2	0.00100000
+electrical	2	0.00100000
+electrodes	2	0.00100000
+electroencephalogram	3	0.00150000
+electroencephalographic	8	0.00400000
+electroencephalographic aspects	2	0.00100000
+electrolyte	7	0.00350000
+electrolytes	10	0.00500000
+electromyographic	3	0.00150000
+electron	9	0.00450000
+electron microscopic	4	0.00200000
+electron microscopic study	2	0.00100000
+electron microscopic visualization	2	0.00100000
+electron microscopy	2	0.00100000
+electron probe	2	0.00100000
+element	3	0.00150000
+elemental	2	0.00100000
+elements	6	0.00300000
+elongation	2	0.00100000
+endarterectomy	2	0.00100000
+endogenous	11	0.00550000
+endogenous amino	2	0.00100000
+endogenous amino acids	2	0.00100000
+endogenous opioids	3	0.00150000
+endometrial	2	0.00100000
+endometrial patterns	2	0.00100000
+endonuclease	3	0.00150000
+endorphin	2	0.00100000
+endorphins	2	0.00100000
+endosperm	2	0.00100000
+energy	7	0.00350000
+energy metabolism	2	0.00100000
+enkephalin	3	0.00150000
+ent	2	0.00100000
+entity	2	0.00100000
+entry	2	0.00100000
+enzymatic	2	0.00100000
+enzyme	17	0.00850000
+enzyme activities	2	0.00100000
+enzymes	4	0.00200000
+epilepsy	9	0.00450000
+epileptic	4	0.00200000
+epithelial	2	0.00100000
+epithelium	2	0.00100000
+equivalents	3	0.00150000
+ergot	6	0.00300000
+ergot alkaloids	2	0.00100000
+ergotamine	21	0.01050000
+ergotamine tartrate	5	0.00250000
+ergotism	9	0.00450000
+erythrocyte	18	0.00900000
+erythrocyte magnesium	2	0.00100000
+erythrocytes	5	0.00250000
+escherichia	26	0.01300000
+escherichia coli	26	0.01300000
+escherichia coli ribosomes	2	0.00100000
+essential	9	0.00450000
+essential headache	2	0.00100000
+essential hypertension	4	0.00200000
+ester	5	0.00250000
+estrogen	3	0.00150000
+estrogens	3	0.00150000
+ethanol	4	0.00200000
+ethylene	3	0.00150000
+ethylene glycol	2	0.00100000
+etidronate	2	0.00100000
+etiology	4	0.00200000
+evaluation	21	0.01050000
+evaluative	2	0.00100000
+evidence	19	0.00950000
+evoked	8	0.00400000
+evoked potential	2	0.00100000
+evolution	2	0.00100000
+examination	2	0.00100000
+examinations	2	0.00100000
+exchange	5	0.00250000
+exchange reaction	2	0.00100000
+excitatory	4	0.00200000
+excitatory amino	3	0.00150000
+excitatory amino acid	2	0.00100000
+excretion	10	0.00500000
+exercise	4	0.00200000
+experience	4	0.00200000
+experiences	6	0.00300000
+experimental	10	0.00500000
+experimental studies	2	0.00100000
+experimental study	2	0.00100000
+exposure	5	0.00250000
+expression	4	0.00200000
+external	3	0.00150000
+extinction	2	0.00100000
+extracellular	8	0.00400000
+extracranial	3	0.00150000
+extraction	4	0.00200000
+extracts	2	0.00100000
+eye	6	0.00300000
+face	2	0.00100000
+faces	2	0.00100000
+facial	6	0.00300000
+facial pain	5	0.00250000
+facilitation	2	0.00100000
+factor	14	0.00700000
+factor binding	2	0.00100000
+factors	21	0.01050000
+factors affecting	5	0.00250000
+failure	4	0.00200000
+familial	9	0.00450000
+family	5	0.00250000
+fat	2	0.00100000
+fatty	3	0.00150000
+fatty acids	3	0.00150000
+features	6	0.00300000
+fed	4	0.00200000
+feedback	3	0.00150000
+feeding	3	0.00150000
+female	3	0.00150000
+fermentation	2	0.00100000
+fetal	3	0.00150000
+fiber	2	0.00100000
+fibers	7	0.00350000
+fibres	2	0.00100000
+fibrillation	4	0.00200000
+fibronectin	2	0.00100000
+fibrosis	8	0.00400000
+field	2	0.00100000
+filament	3	0.00150000
+filaments	4	0.00200000
+filtered	2	0.00100000
+filtration	2	0.00100000
+findings	13	0.00650000
+first	4	0.00200000
+fits	2	0.00100000
+five	2	0.00100000
+five year	2	0.00100000
+flow	16	0.00800000
+flow during	2	0.00100000
+flow study	2	0.00100000
+fluid	15	0.00750000
+fluids	2	0.00100000
+flunarizine	5	0.00250000
+fluorescence	7	0.00350000
+fluoride	2	0.00100000
+fluorine	3	0.00150000
+fluxes	4	0.00200000
+focal	4	0.00200000
+follow	10	0.00500000
+following	18	0.00900000
+food	7	0.00350000
+food allergy	2	0.00100000
+food intake	2	0.00100000
+form	9	0.00450000
+formation	19	0.00950000
+forms	8	0.00400000
+found	2	0.00100000
+four	2	0.00100000
+fowl	2	0.00100000
+fowl gallus	2	0.00100000
+fraction	2	0.00100000
+fractions	2	0.00100000
+fragment	2	0.00100000
+free	21	0.01050000
+free calcium	3	0.00150000
+free fatty	3	0.00150000
+free fatty acids	3	0.00150000
+free radicals	2	0.00100000
+freeze	2	0.00100000
+frequency	3	0.00150000
+frog	8	0.00400000
+frontal	3	0.00150000
+fructose	4	0.00200000
+function	14	0.00700000
+functional	10	0.00500000
+functions	3	0.00150000
+further	3	0.00150000
+gaba	3	0.00150000
+gairdneri	2	0.00100000
+gallus	2	0.00100000
+gallus domesticus	2	0.00100000
+gamma	5	0.00250000
+ganglion	3	0.00150000
+gas	2	0.00100000
+gastric	6	0.00300000
+gastrin	2	0.00100000
+gastroenterology	2	0.00100000
+gastrointestinal	2	0.00100000
+gating	2	0.00100000
+gel	5	0.00250000
+gel filtered	2	0.00100000
+general	10	0.00500000
+general pathology	2	0.00100000
+general practice	2	0.00100000
+generalized	3	0.00150000
+generation	2	0.00100000
+genesis	2	0.00100000
+genetic	8	0.00400000
+gentamicin	2	0.00100000
+ghosts	2	0.00100000
+giant	6	0.00300000
+giant axon	2	0.00100000
+giant cell	2	0.00100000
+giant cell arteritis	2	0.00100000
+gland	2	0.00100000
+global	7	0.00350000
+global amnesia	6	0.00300000
+glucose	6	0.00300000
+glutamate	2	0.00100000
+glutamine	3	0.00150000
+glutamine synthetase	3	0.00150000
+glycerinated	2	0.00100000
+glycol	3	0.00150000
+glycolysis	2	0.00100000
+gradients	2	0.00100000
+group	6	0.00300000
+groups	2	0.00100000
+growing	3	0.00150000
+growth	10	0.00500000
+growth hormone	2	0.00100000
+guanine	8	0.00400000
+guanine nucleotide	5	0.00250000
+guanine nucleotide binding	2	0.00100000
+guanine nucleotides	2	0.00100000
+guinea	10	0.00500000
+guinea pig	10	0.00500000
+guinea pig ventricular	2	0.00100000
+haemophilus	2	0.00100000
+hair	2	0.00100000
+hallucinations	2	0.00100000
+hamsters	4	0.00200000
+hand	2	0.00100000
+handling	3	0.00150000
+head	9	0.00450000
+headache	161	0.08050000
+headache after	2	0.00100000
+headache after carotid	2	0.00100000
+headache attacks	4	0.00200000
+headache author	3	0.00150000
+headache clinic	2	0.00100000
+headache clinical	3	0.00150000
+headache patients	2	0.00100000
+headache prophylaxis	2	0.00100000
+headache syndrome	2	0.00100000
+headaches	56	0.02800000
+headaches author	2	0.00100000
+health	2	0.00100000
+healthy	8	0.00400000
+healthy volunteers	2	0.00100000
+heart	14	0.00700000
+heart disease	4	0.00200000
+heat	3	0.00150000
+heavy	2	0.00100000
+heavy metal	2	0.00100000
+hemianopia	3	0.00150000
+hemianopsia	2	0.00100000
+hemicrania	24	0.01200000
+hemiparesis	2	0.00100000
+hemiplegia	4	0.00200000
+hemiplegic	6	0.00300000
+hemiplegic migraine	5	0.00250000
+hemodynamic	4	0.00200000
+hemodynamics	3	0.00150000
+hen	2	0.00100000
+heparin	3	0.00150000
+hepatic	4	0.00200000
+hepatitis	2	0.00100000
+hepatocytes	2	0.00100000
+heredity	2	0.00100000
+hexokinase	3	0.00150000
+high	21	0.01050000
+high affinity	4	0.00200000
+high affinity binding	2	0.00100000
+high concentrate	2	0.00100000
+high dose	2	0.00100000
+high intensity	2	0.00100000
+higher	2	0.00100000
+highly	2	0.00100000
+hippocampal	7	0.00350000
+hippocampal slices	2	0.00100000
+hippocampus	3	0.00150000
+histamine	7	0.00350000
+histamine release	2	0.00100000
+histochemical	2	0.00100000
+history	3	0.00150000
+home	2	0.00100000
+homeostasis	7	0.00350000
+homonymous	3	0.00150000
+horizontal	3	0.00150000
+horizontal cells	3	0.00150000
+hormonal	5	0.00250000
+hormone	12	0.00600000
+hormones	4	0.00200000
+horton	4	0.00200000
+hospital	5	0.00250000
+human	61	0.03050000
+human complement	2	0.00100000
+human erythrocyte	8	0.00400000
+human neutrophils	2	0.00100000
+human plasma	2	0.00100000
+human platelet	3	0.00150000
+human platelet membranes	3	0.00150000
+human platelets	3	0.00150000
+human red	2	0.00100000
+human red cell	2	0.00100000
+humans	4	0.00200000
+humoral	2	0.00100000
+hybrid	2	0.00100000
+hydrodynamic	2	0.00100000
+hydrolysis	4	0.00200000
+hydroxide	5	0.00250000
+hydroxy	2	0.00100000
+hydroxyindoles	2	0.00100000
+hydroxylase	6	0.00300000
+hydroxylase activity	4	0.00200000
+hydroxytryptamine	3	0.00150000
+hydroxyvitamin	3	0.00150000
+hypercalcemia	2	0.00100000
+hypercalciuria	2	0.00100000
+hypertension	12	0.00600000
+hypertensive	3	0.00150000
+hyperventilation	3	0.00150000
+hypoalbuminaemia	2	0.00100000
+hypocalcemia	6	0.00300000
+hypomagnesaemia	9	0.00450000
+hypomagnesemia	11	0.00550000
+hypophosphatemic	2	0.00100000
+hypothesis	6	0.00300000
+hypoxia	3	0.00150000
+identification	5	0.00250000
+idiopathic	8	0.00400000
+idiopathic dilated	2	0.00100000
+idiopathic dilated cardiomyopathy	2	0.00100000
+idiopathic headache	2	0.00100000
+iii	4	0.00200000
+illness	3	0.00150000
+image	3	0.00150000
+imidocarb	2	0.00100000
+immobilized	2	0.00100000
+immune	2	0.00100000
+immunochemical	2	0.00100000
+immunoglobulins	2	0.00100000
+impaired	5	0.00250000
+implications	3	0.00150000
+importance	6	0.00300000
+impression	2	0.00100000
+improved	2	0.00100000
+inactivation	6	0.00300000
+incidence	10	0.00500000
+incidence found	2	0.00100000
+increase	2	0.00100000
+increased	5	0.00250000
+increases	4	0.00200000
+independent	6	0.00300000
+indian	3	0.00150000
+indian childhood	2	0.00100000
+indian childhood cirrhosis	2	0.00100000
+indications	3	0.00150000
+indices	3	0.00150000
+individual	3	0.00150000
+indomethacin	3	0.00150000
+induced	62	0.03100000
+induced cardiac	2	0.00100000
+induced changes	2	0.00100000
+induced migraine	2	0.00100000
+induces	4	0.00200000
+induction	5	0.00250000
+induction test	2	0.00100000
+infancy	2	0.00100000
+infant	2	0.00100000
+infantile	2	0.00100000
+infants	6	0.00300000
+infarct	2	0.00100000
+infarction	13	0.00650000
+infected	3	0.00150000
+infection	3	0.00150000
+inflammatory	2	0.00100000
+influence	24	0.01200000
+influenced	2	0.00100000
+influencing	2	0.00100000
+infrared	2	0.00100000
+infusion	4	0.00200000
+infusions	2	0.00100000
+inhalation	3	0.00150000
+inhibition	19	0.00950000
+inhibitor	2	0.00100000
+inhibitors	2	0.00100000
+inhibitory	2	0.00100000
+initial	4	0.00200000
+initiation	2	0.00100000
+injection	3	0.00150000
+injury	5	0.00250000
+inner	2	0.00100000
+inorganic	4	0.00200000
+inorganic phosphate	2	0.00100000
+insects	2	0.00100000
+inside	2	0.00100000
+inside out	2	0.00100000
+instability	2	0.00100000
+insulin	14	0.00700000
+insulin receptors	2	0.00100000
+insulin stimulated	2	0.00100000
+insult	2	0.00100000
+intact	3	0.00150000
+intake	10	0.00500000
+intensity	2	0.00100000
+interaction	13	0.00650000
+interaction between	2	0.00100000
+interactions	9	0.00450000
+intermittent	3	0.00150000
+interna	2	0.00100000
+internal	4	0.00200000
+interrelationship	2	0.00100000
+interval	2	0.00100000
+intestinal	5	0.00250000
+intestinal epithelium	2	0.00100000
+into	6	0.00300000
+intolerance	2	0.00100000
+intracellular	11	0.00550000
+intracranial	4	0.00200000
+intrauterine	2	0.00100000
+intravenous	4	0.00200000
+introduction	2	0.00100000
+investigation	9	0.00450000
+involvement	5	0.00250000
+inward	2	0.00100000
+ion	25	0.01250000
+ion binding	4	0.00200000
+ion exchange	2	0.00100000
+ion selective	2	0.00100000
+ionic	7	0.00350000
+ionic strength	3	0.00150000
+ions	18	0.00900000
+iron	7	0.00350000
+irreversible	2	0.00100000
+ischemia	17	0.00850000
+ischemic	9	0.00450000
+ischemic insult	2	0.00100000
+isocitrate	2	0.00100000
+isocitrate lyase	2	0.00100000
+isolated	21	0.01050000
+isolated mitochondria	2	0.00100000
+isolated perfused	2	0.00100000
+isolation	8	0.00400000
+isoproterenol	4	0.00200000
+isoproterenol induced	3	0.00150000
+issues	2	0.00100000
+jensen	2	0.00100000
+jensen one	2	0.00100000
+jensen one sided	2	0.00100000
+junctions	3	0.00150000
+juvenile	4	0.00200000
+kainic	2	0.00100000
+kidney	8	0.00400000
+killer	2	0.00100000
+killer cell	2	0.00100000
+kinase	23	0.01150000
+kinase activity	6	0.00300000
+kinase effect	2	0.00100000
+kinase effects	2	0.00100000
+kinetic	11	0.00550000
+kinetic analysis	2	0.00100000
+kinetic studies	3	0.00150000
+kinetics	7	0.00350000
+labeled	3	0.00150000
+labor	5	0.00250000
+laboratory	3	0.00150000
+lactalbumin	3	0.00150000
+lactate	3	0.00150000
+lactobacillus	2	0.00100000
+lambs	4	0.00200000
+large	2	0.00100000
+laser	2	0.00100000
+last	2	0.00100000
+lateral	3	0.00150000
+lead	4	0.00200000
+leaf	2	0.00100000
+learning	2	0.00100000
+left	2	0.00100000
+lens	2	0.00100000
+lesion	3	0.00150000
+lesions	3	0.00150000
+letter	10	0.00500000
+leucocyte	2	0.00100000
+level	4	0.00200000
+levels	20	0.01000000
+light	7	0.00350000
+like	6	0.00300000
+limiting	3	0.00150000
+link	2	0.00100000
+linkage	2	0.00100000
+linked	5	0.00250000
+linked hypophosphatemic	2	0.00100000
+linking	2	0.00100000
+lipase	2	0.00100000
+lipid	8	0.00400000
+lipid composition	2	0.00100000
+lipids	2	0.00100000
+lipopolysaccharide	2	0.00100000
+liquid	2	0.00100000
+liquid chromatography	2	0.00100000
+literature	7	0.00350000
+lithium	5	0.00250000
+liver	27	0.01350000
+liver cirrhosis	2	0.00100000
+liver plasma	5	0.00250000
+liver plasma membrane	2	0.00100000
+liver plasma membranes	3	0.00150000
+ller	2	0.00100000
+ller jensen	2	0.00100000
+ller jensen one	2	0.00100000
+local	3	0.00150000
+localization	4	0.00200000
+london	2	0.00100000
+long	15	0.00750000
+long term	14	0.00700000
+long term results	2	0.00100000
+longitudinal	2	0.00100000
+loss	6	0.00300000
+low	15	0.00750000
+low affinity	2	0.00100000
+low dose	3	0.00150000
+lung	2	0.00100000
+lungs	2	0.00100000
+lupus	2	0.00100000
+luteus	2	0.00100000
+lyase	2	0.00100000
+lymphocyte	6	0.00300000
+lymphocytes	6	0.00300000
+lymphoid	2	0.00100000
+lysate	2	0.00100000
+lysergic	2	0.00100000
+lysergic acid	2	0.00100000
+magnesium	193	0.09650000
+magnesium chloride	3	0.00150000
+magnesium concentration	4	0.00200000
+magnesium concentrations	2	0.00100000
+magnesium content	3	0.00150000
+magnesium deficiency	8	0.00400000
+magnesium deficient	2	0.00100000
+magnesium dependent	2	0.00100000
+magnesium depletion	2	0.00100000
+magnesium determination	2	0.00100000
+magnesium homeostasis	2	0.00100000
+magnesium hydroxide	3	0.00150000
+magnesium ion	4	0.00200000
+magnesium ions	3	0.00150000
+magnesium levels	7	0.00350000
+magnesium oxide	4	0.00200000
+magnesium protoporphyrin	2	0.00100000
+magnesium sulfate	5	0.00250000
+magnesium sulphate	2	0.00100000
+magnesium transport	2	0.00100000
+magnesium zinc	2	0.00100000
+magnetic	8	0.00400000
+magnetic resonance	7	0.00350000
+main	2	0.00100000
+maintained	2	0.00100000
+male	3	0.00150000
+malignant	3	0.00150000
+mammalian	3	0.00150000
+mammary	2	0.00100000
+man	6	0.00300000
+management	13	0.00650000
+manganese	8	0.00400000
+manifestation	2	0.00100000
+manifestations	7	0.00350000
+many	3	0.00150000
+many faces	2	0.00100000
+marital	2	0.00100000
+marrow	2	0.00100000
+marrow transplantation	2	0.00100000
+massage	2	0.00100000
+materials	2	0.00100000
+maternal	6	0.00300000
+measured	3	0.00150000
+measurement	8	0.00400000
+measurements	6	0.00300000
+measuring	3	0.00150000
+mechanism	12	0.00600000
+mechanisms	5	0.00250000
+mediated	3	0.00150000
+mediators	2	0.00100000
+medical	13	0.00650000
+medical headaches	5	0.00250000
+medication	4	0.00200000
+medicine	3	0.00150000
+medium	6	0.00300000
+meeting	2	0.00100000
+mellitus	3	0.00150000
+membrane	39	0.01950000
+membrane associated	2	0.00100000
+membrane bound	4	0.00200000
+membrane calcium	2	0.00100000
+membrane potential	2	0.00100000
+membrane vesicles	3	0.00150000
+membranes	19	0.00950000
+men	4	0.00200000
+meningitis	3	0.00150000
+menstrual	4	0.00200000
+menstrual migraine	4	0.00200000
+messenger	2	0.00100000
+metabolic	10	0.00500000
+metabolic effects	2	0.00100000
+metabolism	35	0.01750000
+metabolism during	2	0.00100000
+metabolizing	2	0.00100000
+metal	12	0.00600000
+metal ion	4	0.00200000
+metal ions	4	0.00200000
+metals	8	0.00400000
+metastatic	3	0.00150000
+method	18	0.00900000
+methodology	2	0.00100000
+methods	5	0.00250000
+methyl	8	0.00400000
+methyltransferase	2	0.00100000
+methysergide	17	0.00850000
+methysergide therapy	3	0.00150000
+metoclopramide	3	0.00150000
+mg2	40	0.02000000
+mg2 ca2	2	0.00100000
+mg2 dependence	2	0.00100000
+mg2 dependent	7	0.00350000
+mg2 dependent endonuclease	2	0.00100000
+mg2 free	2	0.00100000
+mg2 ions	2	0.00100000
+mgcl2	2	0.00100000
+mice	2	0.00100000
+micrococcus	2	0.00100000
+micrococcus luteus	2	0.00100000
+microfossils	2	0.00100000
+microscopic	4	0.00200000
+microscopic study	2	0.00100000
+microscopic visualization	2	0.00100000
+microscopy	2	0.00100000
+microsomal	3	0.00150000
+microtubule	2	0.00100000
+microtubules	3	0.00150000
+midline	2	0.00100000
+migraine	546	0.27300000
+migraine accompagn	3	0.00150000
+migraine associated	2	0.00100000
+migraine attack	4	0.00200000
+migraine attacks	20	0.01000000
+migraine author	5	0.00250000
+migraine clinic	2	0.00100000
+migraine clinical	2	0.00100000
+migraine common	2	0.00100000
+migraine common migraine	2	0.00100000
+migraine crisis	4	0.00200000
+migraine current	2	0.00100000
+migraine drugs	2	0.00100000
+migraine during	2	0.00100000
+migraine equivalents	2	0.00100000
+migraine headache	22	0.01100000
+migraine headaches	6	0.00300000
+migraine patients	10	0.00500000
+migraine prophylaxis	4	0.00200000
+migraine review	2	0.00100000
+migraine states	2	0.00100000
+migraine states evaluation	2	0.00100000
+migraine study	2	0.00100000
+migraine subjects	3	0.00150000
+migraine symptoms	2	0.00100000
+migraine syndrome	6	0.00300000
+migraine therapy	7	0.00350000
+migraine treatment	4	0.00200000
+migraine type	5	0.00250000
+migraines	2	0.00100000
+migraineurs	7	0.00350000
+migrainous	17	0.00850000
+migrainous neuralgia	2	0.00100000
+migrainous patients	4	0.00200000
+migrainous subjects	2	0.00100000
+migration	2	0.00100000
+mild	2	0.00100000
+mild head	2	0.00100000
+milk	4	0.00200000
+mineral	17	0.00850000
+mineral composition	3	0.00150000
+mineral metabolism	3	0.00150000
+mineralization	3	0.00150000
+minerals	9	0.00450000
+mitochondria	8	0.00400000
+mitochondrial	7	0.00350000
+mitochondrial function	2	0.00100000
+mitochondrial membrane	2	0.00100000
+mitral	2	0.00100000
+mitral valve	2	0.00100000
+mixed	6	0.00300000
+mmpi	2	0.00100000
+mn2	6	0.00300000
+model	10	0.00500000
+modelling	2	0.00100000
+modern	2	0.00100000
+modes	3	0.00150000
+modification	4	0.00200000
+modulated	5	0.00250000
+modulated light	2	0.00100000
+modulates	2	0.00100000
+modulation	6	0.00300000
+molecular	3	0.00150000
+molecules	3	0.00150000
+monitoring	3	0.00150000
+monoamine	4	0.00200000
+monoamine oxidase	3	0.00150000
+monomer	2	0.00100000
+monophosphate	2	0.00100000
+monovalent	2	0.00100000
+more	5	0.00250000
+morphologic	2	0.00100000
+morphology	2	0.00100000
+most	2	0.00100000
+mother	2	0.00100000
+motility	3	0.00150000
+mouse	7	0.00350000
+movements	2	0.00100000
+mucosal	2	0.00100000
+multiple	9	0.00450000
+multiple sclerosis	4	0.00200000
+murine	2	0.00100000
+muscle	42	0.02100000
+muscle contraction	5	0.00250000
+muscle contraction headache	2	0.00100000
+muscle fibers	3	0.00150000
+muscle pyruvate	3	0.00150000
+muscle pyruvate kinase	3	0.00150000
+muscles	3	0.00150000
+muscular	4	0.00200000
+mutants	2	0.00100000
+mylanta	2	0.00100000
+myocardial	16	0.00800000
+myocardial infarction	6	0.00300000
+myocardial ischemia	3	0.00150000
+myocardium	4	0.00200000
+myometrial	2	0.00100000
+myosin	9	0.00450000
+myosin subfragment	5	0.00250000
+native	2	0.00100000
+natriuretic	2	0.00100000
+natriuretic peptide	2	0.00100000
+natural	4	0.00200000
+natural killer	2	0.00100000
+nature	3	0.00150000
+neck	4	0.00200000
+necrosis	3	0.00150000
+neocortical	2	0.00100000
+neonatal	4	0.00200000
+nephropathy	2	0.00100000
+nerve	7	0.00350000
+nervous	5	0.00250000
+nervous system	4	0.00200000
+neuralgia	4	0.00200000
+neuralgias	2	0.00100000
+neurofilament	2	0.00100000
+neurogenic	2	0.00100000
+neurologic	6	0.00300000
+neurological	13	0.00650000
+neurological disorders	3	0.00150000
+neurological symptoms	2	0.00100000
+neurology	2	0.00100000
+neuromuscular	5	0.00250000
+neuromuscular junctions	2	0.00100000
+neuron	2	0.00100000
+neuronal	2	0.00100000
+neurones	2	0.00100000
+neurons	12	0.00600000
+neuropathy	4	0.00200000
+neurophysiological	2	0.00100000
+neurospora	2	0.00100000
+neurospora crassa	2	0.00100000
+neurotransmitter	3	0.00150000
+neurotransmitter release	2	0.00100000
+neurovascular	2	0.00100000
+neutrophils	4	0.00200000
+new	43	0.02150000
+new anti	2	0.00100000
+new approach	2	0.00100000
+new clinical	2	0.00100000
+new drug	2	0.00100000
+new method	4	0.00200000
+new serotonin	2	0.00100000
+new serotonin antagonist	2	0.00100000
+newborn	2	0.00100000
+newborn infants	2	0.00100000
+newt	2	0.00100000
+nh4	2	0.00100000
+nickel	2	0.00100000
+nitrogenase	2	0.00100000
+nitrophenyl	3	0.00150000
+nmda	2	0.00100000
+nmr	7	0.00350000
+nmr studies	3	0.00150000
+nmr study	2	0.00100000
+non	13	0.00650000
+norepinephrine	2	0.00100000
+normal	21	0.01050000
+normal coronary	2	0.00100000
+normal man	2	0.00100000
+normal pregnancy	2	0.00100000
+normal subjects	2	0.00100000
+normals	2	0.00100000
+novel	3	0.00150000
+nuclear	10	0.00500000
+nuclear magnetic	8	0.00400000
+nuclear magnetic resonance	7	0.00350000
+nuclease	2	0.00100000
+nuclei	2	0.00100000
+nucleotide	14	0.00700000
+nucleotide binding	5	0.00250000
+nucleotides	7	0.00350000
+nucleus	2	0.00100000
+nutrient	4	0.00200000
+nutrition	6	0.00300000
+nutritional	4	0.00200000
+obesity	2	0.00100000
+observation	2	0.00100000
+observations	10	0.00500000
+observed	5	0.00250000
+observed during	2	0.00100000
+obstruction	2	0.00100000
+obstructive	3	0.00150000
+obtained	3	0.00150000
+occipital	2	0.00100000
+occurrence	5	0.00250000
+occurring	2	0.00100000
+ocular	5	0.00250000
+oculistic	3	0.00150000
+oculomotor	2	0.00100000
+oesophagitis	2	0.00100000
+old	6	0.00300000
+oligemia	3	0.00150000
+one	12	0.00600000
+one sided	2	0.00100000
+one year	2	0.00100000
+onset	2	0.00100000
+open	3	0.00150000
+ophthalmic	9	0.00450000
+ophthalmic migraine	6	0.00300000
+ophthalmoplegia	5	0.00250000
+ophthalmoplegia interna	2	0.00100000
+ophthalmoplegic	10	0.00500000
+ophthalmoplegic migraine	10	0.00500000
+opiate	2	0.00100000
+opioid	3	0.00150000
+opioids	4	0.00200000
+optic	4	0.00200000
+oral	20	0.01000000
+oral contraception	3	0.00150000
+oral contraceptives	12	0.00600000
+oral contraceptives author	2	0.00100000
+order	2	0.00100000
+organ	2	0.00100000
+organic	5	0.00250000
+organization	2	0.00100000
+origin	11	0.00550000
+orthopedics	2	0.00100000
+other	17	0.00850000
+ouabain	2	0.00100000
+out	5	0.00250000
+outer	5	0.00250000
+over	3	0.00150000
+overuse	2	0.00100000
+overview	2	0.00100000
+oxalate	4	0.00200000
+oxetorone	4	0.00200000
+oxidase	3	0.00150000
+oxide	5	0.00250000
+oxygen	4	0.00200000
+p21	2	0.00100000
+pain	31	0.01550000
+pain author	2	0.00100000
+painful	2	0.00100000
+pains	3	0.00150000
+pair	3	0.00150000
+pancreatic	6	0.00300000
+pancreatic beta	2	0.00100000
+pancreatic beta cells	2	0.00100000
+paracetamol	3	0.00150000
+paralysis	3	0.00150000
+parameters	3	0.00150000
+parathyroid	8	0.00400000
+parathyroid cells	2	0.00100000
+parathyroid hormone	4	0.00200000
+parent	2	0.00100000
+parenteral	5	0.00250000
+parkinsonism	2	0.00100000
+paroxysmal	18	0.00900000
+paroxysmal hemicrania	10	0.00500000
+paroxysmal vertigo	2	0.00100000
+part	4	0.00200000
+partial	6	0.00300000
+partial characterization	2	0.00100000
+participation	3	0.00150000
+particles	3	0.00150000
+passive	2	0.00100000
+pathogenesis	19	0.00950000
+pathogenic	3	0.00150000
+pathological	5	0.00250000
+pathology	5	0.00250000
+pathophysiology	7	0.00350000
+pathway	4	0.00200000
+patient	9	0.00450000
+patients	80	0.04000000
+patients during	2	0.00100000
+patients treated	2	0.00100000
+pattern	4	0.00200000
+patterns	7	0.00350000
+pediatric	7	0.00350000
+pediatric migraine	2	0.00100000
+peptic	2	0.00100000
+peptic ulcer	2	0.00100000
+peptide	5	0.00250000
+per	2	0.00100000
+performance	3	0.00150000
+perfused	4	0.00200000
+perfused rat	2	0.00100000
+perfusion	6	0.00300000
+perinatal	2	0.00100000
+period	2	0.00100000
+periodic	5	0.00250000
+periodontal	2	0.00100000
+periods	2	0.00100000
+periparturient	2	0.00100000
+periparturient dairy	2	0.00100000
+peripheral	10	0.00500000
+peripheral arterial	3	0.00150000
+permanent	3	0.00150000
+permeability	2	0.00100000
+permeabilized	2	0.00100000
+personal	7	0.00350000
+personal cases	2	0.00100000
+personal experience	2	0.00100000
+personality	3	0.00150000
+perspective	3	0.00150000
+perturbation	2	0.00100000
+phagocytosis	3	0.00150000
+pharmacokinetic	2	0.00100000
+pharmacokinetics	2	0.00100000
+pharmacologic	2	0.00100000
+pharmacological	9	0.00450000
+pharmacologically	2	0.00100000
+pharmacology	2	0.00100000
+phase	10	0.00500000
+phencyclidine	3	0.00150000
+phenethylamine	2	0.00100000
+phenomena	4	0.00200000
+phenomenon	3	0.00150000
+phenotypic	2	0.00100000
+phenylalanine	3	0.00150000
+phenylalanyl	2	0.00100000
+phenylalanyl trna	2	0.00100000
+phorbol	3	0.00150000
+phorbol ester	3	0.00150000
+phosphatase	12	0.00600000
+phosphatase activity	4	0.00200000
+phosphatases	3	0.00150000
+phosphate	19	0.00950000
+phosphate phosphatase	2	0.00100000
+phosphodiesterase	4	0.00200000
+phosphoenolpyruvate	4	0.00200000
+phosphoenolpyruvate carboxykinase	2	0.00100000
+phospholipase	3	0.00150000
+phospholipid	3	0.00150000
+phosphoprotein	3	0.00150000
+phosphoprotein phosphatase	2	0.00100000
+phosphorus	4	0.00200000
+phosphorylation	10	0.00500000
+photoreceptor	3	0.00150000
+physical	3	0.00150000
+physiological	4	0.00200000
+physiopathology	4	0.00200000
+pig	14	0.00700000
+pig ventricular	2	0.00100000
+pig ventricular muscle	2	0.00100000
+pigment	2	0.00100000
+pills	2	0.00100000
+pilot	6	0.00300000
+pilot study	2	0.00100000
+pitfalls	2	0.00100000
+pituitary	2	0.00100000
+pizotifen	4	0.00200000
+placebo	5	0.00250000
+placebo controlled	2	0.00100000
+plasma	48	0.02400000
+plasma dopamine	2	0.00100000
+plasma dopamine beta	2	0.00100000
+plasma levels	2	0.00100000
+plasma membrane	9	0.00450000
+plasma membranes	5	0.00250000
+plasma serotonin	2	0.00100000
+platelet	24	0.01200000
+platelet activation	2	0.00100000
+platelet aggregation	2	0.00100000
+platelet antagonists	2	0.00100000
+platelet behavior	2	0.00100000
+platelet function	2	0.00100000
+platelet membranes	3	0.00150000
+platelets	9	0.00450000
+plethysmographic	3	0.00150000
+pneumoniae	2	0.00100000
+point	2	0.00100000
+pointes	2	0.00100000
+pointes ventricular	2	0.00100000
+pointes ventricular tachycardia	2	0.00100000
+poisoning	2	0.00100000
+poly	3	0.00150000
+polymerase	7	0.00350000
+polymerase activity	2	0.00100000
+polymeric	2	0.00100000
+polymorphonuclear	2	0.00100000
+polypeptide	2	0.00100000
+polyphosphates	2	0.00100000
+polyphosphoinositide	2	0.00100000
+population	5	0.00250000
+porphyrins	2	0.00100000
+portal	2	0.00100000
+positive	3	0.00150000
+possibilities	4	0.00200000
+possible	14	0.00700000
+post	3	0.00150000
+posterior	2	0.00100000
+posterior cerebral	2	0.00100000
+postoperative	2	0.00100000
+potassium	24	0.01200000
+potassium conductance	2	0.00100000
+potassium magnesium	2	0.00100000
+potential	11	0.00550000
+potentials	5	0.00250000
+potentials evoked	2	0.00100000
+potentiation	5	0.00250000
+practical	2	0.00100000
+practice	12	0.00600000
+pre	3	0.00150000
+pre eclampsia	2	0.00100000
+prebiotic	2	0.00100000
+precipitating	3	0.00150000
+precipitation	5	0.00250000
+prediction	2	0.00100000
+preeclampsia	2	0.00100000
+pregnancies	2	0.00100000
+pregnancy	12	0.00600000
+pregnant	3	0.00150000
+preliminary	4	0.00200000
+preliminary report	2	0.00100000
+premature	2	0.00100000
+preparation	7	0.00350000
+preparations	8	0.00400000
+presence	9	0.00450000
+present	3	0.00150000
+preservation	5	0.00250000
+pressure	10	0.00500000
+preterm	5	0.00250000
+preterm infants	2	0.00100000
+preterm labor	2	0.00100000
+preventing	3	0.00150000
+prevention	20	0.01000000
+preventive	3	0.00150000
+preventive treatment	2	0.00100000
+primary	10	0.00500000
+probe	3	0.00150000
+problem	4	0.00200000
+problems	3	0.00150000
+procaine	2	0.00100000
+process	4	0.00200000
+processing	2	0.00100000
+production	6	0.00300000
+profile	2	0.00100000
+profiles	2	0.00100000
+prognosis	2	0.00100000
+prolactin	4	0.00200000
+prolapse	2	0.00100000
+prolonged	4	0.00200000
+promotion	2	0.00100000
+properties	33	0.01650000
+prophylactic	10	0.00500000
+prophylactic treatment	8	0.00400000
+prophylaxis	15	0.00750000
+propranolol	21	0.01050000
+propranolol therapy	2	0.00100000
+prospective	3	0.00150000
+prostaglandin	4	0.00200000
+prostaglandins	5	0.00250000
+prostatic	2	0.00100000
+protease	3	0.00150000
+protection	4	0.00200000
+protein	33	0.01650000
+protein kinase	8	0.00400000
+protein kinase activity	4	0.00200000
+protein phosphatase	2	0.00100000
+protein phosphorylation	2	0.00100000
+protein synthesis	5	0.00250000
+proteins	7	0.00350000
+proterozoic	2	0.00100000
+proton	4	0.00200000
+protoporphyrin	2	0.00100000
+proximal	2	0.00100000
+pseudomonas	3	0.00150000
+pseudomonas cepacia	2	0.00100000
+psychiatric	7	0.00350000
+psychodynamic	2	0.00100000
+psychodynamics	2	0.00100000
+psychogenic	2	0.00100000
+psychogenic headache	2	0.00100000
+psychological	3	0.00150000
+psychophysiological	4	0.00200000
+psychophysiological investigation	2	0.00100000
+psychosomatic	11	0.00550000
+psychosomatic disorders	3	0.00150000
+psychotherapy	3	0.00150000
+pth	2	0.00100000
+pulmonary	2	0.00100000
+pump	4	0.00200000
+purification	21	0.01050000
+purified	5	0.00250000
+putrescine	2	0.00100000
+pyrithioxine	2	0.00100000
+pyrophosphate	2	0.00100000
+pyruvate	13	0.00650000
+pyruvate dehydrogenase	2	0.00100000
+pyruvate dehydrogenase phosphate	2	0.00100000
+pyruvate kinase	9	0.00450000
+pyruvate kinase effect	2	0.00100000
+question	2	0.00100000
+rabbit	9	0.00450000
+rabbit reticulocyte	2	0.00100000
+rabbits	4	0.00200000
+radiation	2	0.00100000
+radicals	2	0.00100000
+radiology	2	0.00100000
+rainbow	2	0.00100000
+rainbow trout	2	0.00100000
+rainbow trout salmo	2	0.00100000
+randomized	2	0.00100000
+ranitidine	3	0.00150000
+rapid	3	0.00150000
+ras	2	0.00100000
+rat	66	0.03300000
+rat brain	3	0.00150000
+rat cerebellar	2	0.00100000
+rat cerebral	2	0.00100000
+rat heart	2	0.00100000
+rat hepatocytes	2	0.00100000
+rat liver	14	0.00700000
+rat liver plasma	4	0.00200000
+rat myometrial	2	0.00100000
+rat striatum	2	0.00100000
+rate	7	0.00350000
+rate limiting	2	0.00100000
+rations	2	0.00100000
+rats	25	0.01250000
+rats fed	2	0.00100000
+ray	3	0.00150000
+rcbf	2	0.00100000
+reaction	12	0.00600000
+reactions	3	0.00150000
+reactivation	2	0.00100000
+reactivity	6	0.00300000
+reca	2	0.00100000
+recent	3	0.00150000
+receptor	15	0.00750000
+receptors	11	0.00550000
+recognize	2	0.00100000
+recorded	2	0.00100000
+recording	2	0.00100000
+records	2	0.00100000
+recovery	4	0.00200000
+rectal	4	0.00200000
+recurrent	12	0.00600000
+recurring	2	0.00100000
+red	8	0.00400000
+red blood	3	0.00150000
+red blood cell	2	0.00100000
+red cell	2	0.00100000
+reductase	3	0.00150000
+reduction	3	0.00150000
+reference	9	0.00450000
+reflex	7	0.00350000
+reflex vasomotor	2	0.00100000
+reflux	2	0.00100000
+reflux oesophagitis	2	0.00100000
+refractory	4	0.00200000
+regard	2	0.00100000
+regarding	2	0.00100000
+regimens	2	0.00100000
+region	3	0.00150000
+regional	4	0.00200000
+regional cerebral	4	0.00200000
+regional cerebral blood	4	0.00200000
+regulated	2	0.00100000
+regulation	31	0.01550000
+regulatory	9	0.00450000
+regulatory properties	6	0.00300000
+related	14	0.00700000
+related conditions	2	0.00100000
+related headaches	2	0.00100000
+relation	11	0.00550000
+relations	2	0.00100000
+relationship	18	0.00900000
+relationship between	7	0.00350000
+relationship between magnesium	2	0.00100000
+relationships	4	0.00200000
+relative	7	0.00350000
+relative incidence	5	0.00250000
+relative incidence found	2	0.00100000
+relaxation	10	0.00500000
+relaxation training	3	0.00150000
+release	33	0.01650000
+releasing	3	0.00150000
+relevance	2	0.00100000
+relief	3	0.00150000
+remedy	2	0.00100000
+renal	22	0.01100000
+renal magnesium	2	0.00100000
+renal stone	3	0.00150000
+renal stones	2	0.00100000
+reperfusion	2	0.00100000
+report	20	0.01000000
+reported	2	0.00100000
+reports	3	0.00150000
+required	2	0.00100000
+requirement	4	0.00200000
+requirements	4	0.00200000
+research	8	0.00400000
+resection	2	0.00100000
+resistance	5	0.00250000
+resistant	3	0.00150000
+resolution	3	0.00150000
+resonance	8	0.00400000
+resonance study	2	0.00100000
+respiratory	2	0.00100000
+response	19	0.00950000
+response training	2	0.00100000
+responses	5	0.00250000
+responsive	3	0.00150000
+responsiveness	2	0.00100000
+rest	2	0.00100000
+results	15	0.00750000
+results obtained	3	0.00150000
+resuscitation	2	0.00100000
+retard	2	0.00100000
+reticulocyte	2	0.00100000
+reticulum	16	0.00800000
+retina	3	0.00150000
+retinal	7	0.00350000
+retroperitoneal	6	0.00300000
+retroperitoneal fibrosis	6	0.00300000
+retrospective	2	0.00100000
+reversal	4	0.00200000
+reverse	3	0.00150000
+review	27	0.01350000
+rheumatoid	3	0.00150000
+rheumatoid arthritis	3	0.00150000
+rhythmic	2	0.00100000
+ribonucleic	2	0.00100000
+ribose	3	0.00150000
+ribose polymerase	2	0.00100000
+ribosomal	3	0.00150000
+ribosome	2	0.00100000
+ribosomes	3	0.00150000
+ribulose	2	0.00100000
+risk	4	0.00200000
+ritodrine	2	0.00100000
+rna	12	0.00600000
+rna polymerase	2	0.00100000
+rna synthesis	2	0.00100000
+rod	2	0.00100000
+rod outer	2	0.00100000
+role	30	0.01500000
+root	2	0.00100000
+ryegrass	2	0.00100000
+saccharomyces	4	0.00200000
+saccharomyces cerevisiae	4	0.00200000
+saccharomycopsis	2	0.00100000
+salicylic	2	0.00100000
+salicylic acid	2	0.00100000
+saliva	2	0.00100000
+salmo	2	0.00100000
+salmo gairdneri	2	0.00100000
+salt	7	0.00350000
+salts	2	0.00100000
+sarcoplasmic	16	0.00800000
+sarcoplasmic reticulum	16	0.00800000
+saturation	2	0.00100000
+scans	2	0.00100000
+schizophrenic	2	0.00100000
+sclerosis	4	0.00200000
+second	2	0.00100000
+secondary	3	0.00150000
+secretion	5	0.00250000
+section	2	0.00100000
+segregation	2	0.00100000
+segregation analysis	2	0.00100000
+seizures	6	0.00300000
+selected	4	0.00200000
+selection	2	0.00100000
+selective	5	0.00250000
+selenium	2	0.00100000
+self	10	0.00500000
+self regulation	2	0.00100000
+sensitivity	9	0.00450000
+separation	2	0.00100000
+sequential	2	0.00100000
+serial	2	0.00100000
+serotonin	21	0.01050000
+serotonin antagonist	2	0.00100000
+serum	38	0.01900000
+serum magnesium	8	0.00400000
+serum minerals	2	0.00100000
+several	6	0.00300000
+severe	10	0.00500000
+severe migraine	3	0.00150000
+severe migraine common	2	0.00100000
+shape	3	0.00150000
+shape change	2	0.00100000
+sheep	6	0.00300000
+shift	2	0.00100000
+shifts	2	0.00100000
+shock	5	0.00250000
+shock syndrome	3	0.00150000
+shock syndrome toxin	2	0.00100000
+short	2	0.00100000
+side	5	0.00250000
+side effects	2	0.00100000
+side varying	2	0.00100000
+side varying hemicrania	2	0.00100000
+side varying ophthalmoplegia	2	0.00100000
+sided	2	0.00100000
+signal	2	0.00100000
+significance	10	0.00500000
+silica	2	0.00100000
+similar	4	0.00200000
+similar headaches	2	0.00100000
+simple	2	0.00100000
+sine	2	0.00100000
+sine wave	2	0.00100000
+sine wave modulated	2	0.00100000
+single	12	0.00600000
+single dose	3	0.00150000
+site	5	0.00250000
+sites	12	0.00600000
+situ	3	0.00150000
+size	2	0.00100000
+skeletal	12	0.00600000
+skeletal muscle	8	0.00400000
+skin	4	0.00200000
+skinned	5	0.00250000
+sleep	2	0.00100000
+slices	6	0.00300000
+small	5	0.00250000
+small doses	2	0.00100000
+smoking	2	0.00100000
+smooth	8	0.00400000
+smooth muscle	8	0.00400000
+social	2	0.00100000
+sodium	17	0.00850000
+sodium bicarbonate	2	0.00100000
+sodium potassium	4	0.00200000
+solid	2	0.00100000
+solubility	2	0.00100000
+solubilization	2	0.00100000
+solubilized	2	0.00100000
+soluble	2	0.00100000
+solution	11	0.00550000
+solutions	4	0.00200000
+some	22	0.01100000
+source	3	0.00150000
+spa	2	0.00100000
+space	2	0.00100000
+spasm	4	0.00200000
+spasmophilia	2	0.00100000
+special	8	0.00400000
+special reference	7	0.00350000
+species	3	0.00150000
+specific	10	0.00500000
+specificity	5	0.00250000
+spectral	5	0.00250000
+spectral analysis	3	0.00150000
+spectrophotometry	2	0.00100000
+spectroscopy	5	0.00250000
+spectrum	3	0.00150000
+spermatozoa	2	0.00100000
+spermine	2	0.00100000
+spike	2	0.00100000
+spin	2	0.00100000
+spinal	7	0.00350000
+spinal cord	3	0.00150000
+spontaneous	4	0.00200000
+spreading	3	0.00150000
+spreading depression	2	0.00100000
+squid	3	0.00150000
+squid giant	3	0.00150000
+squid giant axon	2	0.00100000
+stability	5	0.00250000
+stable	3	0.00150000
+stage	4	0.00200000
+staghorn	2	0.00100000
+staining	2	0.00100000
+standard	2	0.00100000
+state	7	0.00350000
+states	6	0.00300000
+states evaluation	2	0.00100000
+status	7	0.00350000
+steers	2	0.00100000
+steps	3	0.00150000
+stimulate	4	0.00200000
+stimulated	9	0.00450000
+stimulated atpase	3	0.00150000
+stimulation	17	0.00850000
+stimuli	2	0.00100000
+stimulus	2	0.00100000
+stone	8	0.00400000
+stone disease	2	0.00100000
+stone formation	2	0.00100000
+stones	7	0.00350000
+stopped	3	0.00150000
+stopped flow	3	0.00150000
+strain	2	0.00100000
+stranded	2	0.00100000
+strength	3	0.00150000
+streptococcus	2	0.00100000
+streptococcus pneumoniae	2	0.00100000
+stress	7	0.00350000
+striatum	2	0.00100000
+stroke	4	0.00200000
+structural	2	0.00100000
+structure	11	0.00550000
+structures	3	0.00150000
+struvite	3	0.00150000
+students	3	0.00150000
+studied	4	0.00200000
+studies	53	0.02650000
+study	90	0.04500000
+styloid	2	0.00100000
+subcellular	4	0.00200000
+subcellular distribution	2	0.00100000
+subfragment	5	0.00250000
+subjective	3	0.00150000
+subjects	15	0.00750000
+subsequent	3	0.00150000
+substances	5	0.00250000
+substituted	3	0.00150000
+substrate	5	0.00250000
+substrate specificity	2	0.00100000
+subtilis	3	0.00150000
+subunit	4	0.00200000
+subunit composition	2	0.00100000
+subunits	2	0.00100000
+successive	2	0.00100000
+suffering	2	0.00100000
+sulfate	6	0.00300000
+sulphate	2	0.00100000
+summary	3	0.00150000
+supplementation	5	0.00250000
+supply	2	0.00100000
+suppositories	3	0.00150000
+suppression	3	0.00150000
+surface	5	0.00250000
+surgery	5	0.00250000
+surgical	3	0.00150000
+surgical treatment	2	0.00100000
+survey	6	0.00300000
+sympathetic	3	0.00150000
+sympathetic neurons	2	0.00100000
+symptom	3	0.00150000
+symptomatic	4	0.00200000
+symptomatic treatment	2	0.00100000
+symptomatology	2	0.00100000
+symptoms	15	0.00750000
+symptoms examinations	2	0.00100000
+synaptic	5	0.00250000
+synaptic transmission	2	0.00100000
+synaptosomal	3	0.00150000
+synaptosomes	3	0.00150000
+syncopal	2	0.00100000
+syndrome	31	0.01550000
+syndrome toxin	2	0.00100000
+syndromes	5	0.00250000
+synthase	2	0.00100000
+synthesis	13	0.00650000
+synthetase	15	0.00750000
+synthetic	6	0.00300000
+synthetic medium	2	0.00100000
+system	17	0.00850000
+systemic	4	0.00200000
+systemic availability	2	0.00100000
+systems	4	0.00200000
+tachycardia	2	0.00100000
+tartrate	6	0.00300000
+taurine	3	0.00150000
+technique	2	0.00100000
+temperature	14	0.00700000
+temperature biofeedback	3	0.00150000
+temperature self	2	0.00100000
+temperature self regulation	2	0.00100000
+temporal	7	0.00350000
+temporal artery	3	0.00150000
+tension	12	0.00600000
+tension development	2	0.00100000
+tension headache	4	0.00200000
+tension headaches	3	0.00150000
+terbutaline	2	0.00100000
+term	17	0.00850000
+term results	2	0.00100000
+ternary	2	0.00100000
+ternary complexes	2	0.00100000
+test	5	0.00250000
+testing	2	0.00100000
+testosterone	3	0.00150000
+tests	5	0.00250000
+tetrahymena	2	0.00100000
+theophylline	2	0.00100000
+theoretical	2	0.00100000
+theory	2	0.00100000
+therapeutic	18	0.00900000
+therapeutic studies	2	0.00100000
+therapeutic use	3	0.00150000
+therapy	64	0.03200000
+there	2	0.00100000
+thermal	2	0.00100000
+thiol	2	0.00100000
+thomas	2	0.00100000
+thomas hospital	2	0.00100000
+three	6	0.00300000
+through	10	0.00500000
+thyroid	3	0.00150000
+time	7	0.00350000
+tissue	16	0.00800000
+tissues	3	0.00150000
+tolerance	6	0.00300000
+tolfenamic	2	0.00100000
+tolfenamic acid	2	0.00100000
+tomography	7	0.00350000
+topoisomerase	4	0.00200000
+torpedo	3	0.00150000
+torpedo electric	2	0.00100000
+torpedo electric organ	2	0.00100000
+total	3	0.00150000
+toxic	4	0.00200000
+toxic shock	3	0.00150000
+toxic shock syndrome	3	0.00150000
+toxicity	4	0.00200000
+toxin	2	0.00100000
+trace	9	0.00450000
+trace element	3	0.00150000
+trace elements	5	0.00250000
+tract	3	0.00150000
+traditional	2	0.00100000
+training	13	0.00650000
+transcriptase	2	0.00100000
+transcutaneous	2	0.00100000
+transfer	5	0.00250000
+transfer ribonucleic	2	0.00100000
+transfer rna	2	0.00100000
+transformation	4	0.00200000
+transient	22	0.01100000
+transient cerebral	3	0.00150000
+transient cerebral ischemia	3	0.00150000
+transient global	6	0.00300000
+transient global amnesia	6	0.00300000
+transit	2	0.00100000
+transit time	2	0.00100000
+transition	2	0.00100000
+transl	36	0.01800000
+translocation	3	0.00150000
+transmembrane	2	0.00100000
+transmission	3	0.00150000
+transmitter	2	0.00100000
+transmitter release	2	0.00100000
+transmural	2	0.00100000
+transplantation	4	0.00200000
+transport	16	0.00800000
+transporting	2	0.00100000
+trauma	2	0.00100000
+traumatic	2	0.00100000
+treated	8	0.00400000
+treatment	148	0.07400000
+trial	16	0.00800000
+trigger	2	0.00100000
+triggered	2	0.00100000
+triphosphatase	5	0.00250000
+triphosphatase activity	2	0.00100000
+triphosphate	5	0.00250000
+triton	2	0.00100000
+trna	11	0.00550000
+trna synthetase	5	0.00250000
+tropomyosin	3	0.00150000
+troponin	2	0.00100000
+trout	2	0.00100000
+trout salmo	2	0.00100000
+trout salmo gairdneri	2	0.00100000
+trypanosoma	2	0.00100000
+trypsin	3	0.00150000
+tryptophan	2	0.00100000
+tubular	2	0.00100000
+tubulin	5	0.00250000
+tumor	9	0.00450000
+tumor cell	2	0.00100000
+tumor growth	2	0.00100000
+tumors	2	0.00100000
+tumours	2	0.00100000
+twitch	3	0.00150000
+two	14	0.00700000
+type	21	0.01050000
+types	7	0.00350000
+tyrosine	3	0.00150000
+ulcer	6	0.00300000
+ulceration	2	0.00100000
+umbilical	2	0.00100000
+umbilical cord	2	0.00100000
+umbilical cord serum	2	0.00100000
+under	4	0.00200000
+unilateral	2	0.00100000
+united	2	0.00100000
+united states	2	0.00100000
+unusual	5	0.00250000
+upon	5	0.00250000
+upper	2	0.00100000
+uptake	3	0.00150000
+uric	2	0.00100000
+uric acid	2	0.00100000
+urinary	14	0.00700000
+urinary calculi	2	0.00100000
+urinary magnesium	2	0.00100000
+urine	13	0.00650000
+urolithiasis	5	0.00250000
+use	37	0.01850000
+used	4	0.00200000
+uses	3	0.00150000
+using	10	0.00500000
+utilization	3	0.00150000
+value	4	0.00200000
+valve	3	0.00150000
+vanadate	2	0.00100000
+variant	6	0.00300000
+variant angina	3	0.00150000
+variants	4	0.00200000
+variations	3	0.00150000
+varieties	2	0.00100000
+variety	2	0.00100000
+various	11	0.00550000
+varying	2	0.00100000
+varying hemicrania	2	0.00100000
+varying ophthalmoplegia	2	0.00100000
+varying ophthalmoplegia interna	2	0.00100000
+vascular	34	0.01700000
+vascular headache	11	0.00550000
+vascular headaches	4	0.00200000
+vascular origin	2	0.00100000
+vascular reactivity	2	0.00100000
+vasomotor	14	0.00700000
+vasomotor headache	2	0.00100000
+vasomotor phenomena	2	0.00100000
+vasospasm	5	0.00250000
+vasospastic	5	0.00250000
+vegetarian	2	0.00100000
+ventricular	11	0.00550000
+ventricular fibrillation	2	0.00100000
+ventricular muscle	3	0.00150000
+ventricular tachycardia	2	0.00100000
+verapamil	3	0.00150000
+versus	6	0.00300000
+vertebral	6	0.00300000
+vertigo	3	0.00150000
+vesicles	8	0.00400000
+vessels	4	0.00200000
+vestibular	3	0.00150000
+victims	2	0.00100000
+viii	2	0.00100000
+virus	7	0.00350000
+visual	7	0.00350000
+visual evoked	2	0.00100000
+visual potentials	2	0.00100000
+visual potentials evoked	2	0.00100000
+visualization	2	0.00100000
+vitamin	21	0.01050000
+vitro	28	0.01400000
+vivo	6	0.00300000
+voltage	3	0.00150000
+volunteers	3	0.00150000
+vomiting	2	0.00100000
+water	9	0.00450000
+waters	3	0.00150000
+wave	2	0.00100000
+wave modulated	2	0.00100000
+wave modulated light	2	0.00100000
+way	2	0.00100000
+weather	4	0.00200000
+weekly	2	0.00100000
+weight	3	0.00150000
+winter	2	0.00100000
+withdrawal	2	0.00100000
+within	3	0.00150000
+without	14	0.00700000
+woman	2	0.00100000
+women	9	0.00450000
+work	3	0.00150000
+xiv	2	0.00100000
+year	11	0.00550000
+year follow	3	0.00150000
+year old	5	0.00250000
+years	2	0.00100000
+yeast	9	0.00450000
+yeast pyruvate	3	0.00150000
+yeast pyruvate kinase	3	0.00150000
+young	5	0.00250000
+young adults	2	0.00100000
+zinc	24	0.01200000
+zinc copper	4	0.00200000
+zinc copper iron	2	0.00100000
+zinc magnesium	3	0.00150000
+zinc metabolism	2	0.00100000

@@ -1,0 +1,4521 @@
+left	right	document_frequency	balanced_rate	context_ppmi
+20th	century	2	0.00100000	7.94346721
+21st	century	3	0.00150000	7.94346721
+about	choice	2	0.00100000	4.17839862
+about	know	2	0.00100000	5.15025920
+about	learning	3	0.00150000	5.79688637
+about	portfolio	2	0.00100000	4.05164691
+about	portfolio choice	2	0.00100000	5.99755706
+about	structure	3	0.00150000	2.90651461
+about	tell	3	0.00150000	7.09616935
+about	term	2	0.00100000	2.70791217
+about	term structure	2	0.00100000	3.93916893
+abroad	international	2	0.00100000	4.90958317
+access	evidence	2	0.00100000	3.01460451
+access	finance	2	0.00100000	5.44021142
+account	adjustment	2	0.00100000	3.08710606
+account	balances	2	0.00100000	4.55344313
+account	capital	6	0.00300000	1.52492103
+account	current	20	0.01000000	4.42827999
+account	debt	2	0.00100000	1.53301824
+account	deficit	2	0.00100000	4.55344313
+account	deficits	3	0.00150000	4.55344313
+account	development	2	0.00100000	2.97790677
+account	evidence	2	0.00100000	0.00000000
+account	exchange	2	0.00100000	0.23817971
+account	exchange rate	2	0.00100000	1.43992782
+account	experience	2	0.00100000	2.97790677
+account	financial	3	0.00150000	0.41561345
+account	financial development	2	0.00100000	3.86029595
+account	global	2	0.00100000	1.82341402
+account	global current	2	0.00100000	5.65205542
+account	growth	2	0.00100000	1.78085441
+account	imbalances	2	0.00100000	3.86029595
+account	institutions	2	0.00100000	3.16714877
+account	interest	2	0.00100000	0.58315122
+account	interest rates	2	0.00100000	1.41794891
+account	liberalization	3	0.00150000	4.26576106
+account	model	2	0.00100000	1.37538930
+account	openness	2	0.00100000	4.55344313
+account	rate	2	0.00100000	0.52215670
+account	rates	2	0.00100000	0.34875051
+account	real	2	0.00100000	1.17471860
+account	surpluses	2	0.00100000	4.55344313
+account	sustainability	2	0.00100000	4.26576106
+account	theory	2	0.00100000	1.37538930
+account	world	4	0.00200000	3.37478813
+account balances	current	2	0.00100000	5.92118408
+account deficit	current	2	0.00100000	5.92118408
+account deficits	current	3	0.00150000	5.92118408
+account imbalances	current	2	0.00100000	5.92118408
+account liberalization	capital	3	0.00150000	3.71097231
+account liberalization	financial	2	0.00100000	2.88934680
+account openness	capital	2	0.00100000	4.22179793
+account surpluses	current	2	0.00100000	5.92118408
+accounting	fair	2	0.00100000	7.25032003
+accounting	fair value	2	0.00100000	8.34893232
+accounting	value	2	0.00100000	5.45856056
+accounts	current	2	0.00100000	5.92118408
+accumulation	capital	2	0.00100000	3.52865075
+accumulation	reserve	2	0.00100000	5.59739701
+acquisitions	ceo	2	0.00100000	6.80848728
+acquisitions	corporate	2	0.00100000	2.37767048
+acquisitions	firms	2	0.00100000	3.97527393
+acquisitions	market	2	0.00100000	2.18106648
+acquisitions	markets	2	0.00100000	2.38364065
+acquisitions	mergers	4	0.00200000	6.40302217
+across	evidence	3	0.00150000	3.19692607
+across	within	2	0.00100000	7.43264159
+act	under	2	0.00100000	5.77124394
+activities	evidence	2	0.00100000	3.70775169
+activity	debt	2	0.00100000	2.55591871
+activity	economic	8	0.00400000	4.02700961
+activity	inflation	3	0.00150000	2.62027658
+activity	monetary	3	0.00150000	1.61658919
+activity	monetary policy	2	0.00100000	2.06978570
+activity	money	2	0.00100000	2.39136932
+activity	policy	3	0.00150000	1.44741870
+activity	real	4	0.00200000	2.89076625
+activity	real economic	3	0.00150000	6.16413026
+activity	trading	2	0.00100000	2.81422617
+adjustable	mortgages	2	0.00100000	6.67495588
+adjustable	pricing	2	0.00100000	3.38375940
+adjustable	rate	2	0.00100000	2.93135153
+adjustable	rate mortgages	2	0.00100000	7.36810307
+adjustable rate	mortgages	2	0.00100000	7.36810307
+adjustable rate	pricing	2	0.00100000	4.07690658
+adjustable rate mortgages	pricing	2	0.00100000	4.77005376
+adjusted	prices	2	0.00100000	3.83077351
+adjusted	risk	3	0.00150000	3.34200760
+adjustment	current	2	0.00100000	3.35623472
+adjustment	current account	2	0.00100000	4.31764589
+adjustment	exchange	5	0.00250000	2.38501027
+adjustment	exchange rate	4	0.00200000	3.36361483
+adjustment	international	2	0.00100000	2.34463381
+adjustment	macroeconomic	2	0.00100000	4.63130345
+adjustment	rate	4	0.00200000	2.44584372
+adjustment	under	3	0.00150000	3.61175969
+adjustments	countries	2	0.00100000	4.76541338
+adjustments	fiscal	2	0.00100000	4.32358063
+adjustments	oecd	2	0.00100000	6.11534010
+adjustments	oecd countries	2	0.00100000	6.67495588
+advance	cash	2	0.00100000	5.86402567
+advance	models	2	0.00100000	4.46393799
+advance models	cash	2	0.00100000	6.55717285
+affect	capital	2	0.00100000	2.14235639
+affect	contracts	2	0.00100000	5.57634360
+affect	cost	2	0.00100000	4.66005286
+affect	credit	2	0.00100000	2.79339209
+affect	credit ratings	2	0.00100000	7.36810307
+affect	financial	2	0.00100000	1.72619599
+affect	financial contracts	2	0.00100000	7.36810307
+affect	ratings	2	0.00100000	6.11534010
+affect financial	contracts	2	0.00100000	7.65578514
+affine	analysis	3	0.00150000	3.57966112
+affine	models	2	0.00100000	2.80570991
+affine	specification	2	0.00100000	4.29280897
+affine	structure	2	0.00100000	2.50104950
+affine	structure models	2	0.00100000	5.59209195
+affine	term	2	0.00100000	2.70791217
+affine	term structure	2	0.00100000	3.93916893
+affine	term structure models	2	0.00100000	6.40302217
+affine	transform	2	0.00100000	6.40302217
+affine	transform analysis	2	0.00100000	7.09616935
+affine term	models	2	0.00100000	3.77079080
+affine term	specification	2	0.00100000	5.25788986
+affine term	structure	2	0.00100000	3.46613040
+affine term	structure models	2	0.00100000	6.55717285
+affine term structure	models	2	0.00100000	4.46393799
+affine term structure	specification	2	0.00100000	5.95103705
+after	before	3	0.00150000	5.52227637
+after	crash	2	0.00100000	4.71134616
+after	crisis	4	0.00200000	3.64090475
+after	financial	2	0.00100000	1.55434574
+after	global	2	0.00100000	3.36761141
+after	great	2	0.00100000	3.99757969
+after	stock	2	0.00100000	1.84676716
+after	volatility	2	0.00100000	2.67446423
+against	leaning	2	0.00100000	8.06125025
+against	wind	2	0.00100000	7.65578514
+agency	information	2	0.00100000	4.54226983
+agency	investment	2	0.00100000	4.28848931
+agency	problems	2	0.00100000	8.34893232
+aggregate	consumption	2	0.00100000	4.14922724
+aggregate	credit	2	0.00100000	2.57024854
+aggregate	evidence	2	0.00100000	1.40516660
+aggregate	market	3	0.00150000	2.22985665
+aggregate	monetary	3	0.00150000	2.08659282
+aggregate	monetary policy	2	0.00100000	2.53978933
+aggregate	policy	2	0.00100000	1.51195722
+aggregate	risk	2	0.00100000	1.55024813
+aggregate	supply	2	0.00100000	4.89366772
+aggregates	monetary	2	0.00100000	3.29056562
+aggregates	some	2	0.00100000	6.26949078
+aid	foreign	2	0.00100000	5.77124394
+all	size	2	0.00100000	9.44754461
+allocation	asset	10	0.00500000	3.03326631
+allocation	capital	4	0.00200000	2.11158473
+allocation	credit	2	0.00100000	2.06947325
+allocation	dynamic	2	0.00100000	3.57613129
+allocation	dynamic asset	2	0.00100000	6.64418423
+allocation	firms	3	0.00150000	3.52328881
+allocation	regimes	2	0.00100000	3.25979396
+allocation	returns	2	0.00100000	1.63354893
+allocation	risk	2	0.00100000	1.04947285
+allocation	social	2	0.00100000	4.93943613
+allocation	time	2	0.00100000	2.54154086
+alternative	monetary	2	0.00100000	3.98371280
+america	asia	2	0.00100000	5.72789349
+america	corporate	2	0.00100000	2.30867761
+america	latin	7	0.00350000	6.28750928
+america	price	2	0.00100000	3.10190825
+america	why	2	0.00100000	4.03144420
+american	latin	3	0.00150000	6.53882371
+american	perspective	2	0.00100000	5.27315734
+american perspective	latin	2	0.00100000	7.04964933
+analysis	asset	5	0.00250000	1.22150618
+analysis	based	3	0.00150000	2.41949094
+analysis	corporate	2	0.00100000	0.40160729
+analysis	credit	2	0.00100000	0.95086029
+analysis	cross	2	0.00100000	1.45654452
+analysis	debt	2	0.00100000	1.40653410
+analysis	demand	2	0.00100000	2.55515681
+analysis	empirical	9	0.00450000	3.01326565
+analysis	equilibrium	2	0.00100000	2.39007705
+analysis	exchange	3	0.00150000	0.51716067
+analysis	exchange rate	3	0.00150000	1.71890878
+analysis	expectations	3	0.00150000	2.30669545
+analysis	factor	3	0.00150000	3.04066462
+analysis	firms	2	0.00100000	1.99921075
+analysis	japanese	3	0.00150000	3.32834669
+analysis	long	2	0.00100000	1.41469741
+analysis	macroeconomic	2	0.00100000	3.27427947
+analysis	market	4	0.00200000	0.89815048
+analysis	mergers	2	0.00100000	3.73381180
+analysis	monetary	3	0.00150000	0.46720457
+analysis	monetary policy	2	0.00100000	0.92040108
+analysis	money	2	0.00100000	1.24198471
+analysis	mortgage	2	0.00100000	2.60780054
+analysis	performance	2	0.00100000	1.88798511
+analysis	policy	2	0.00100000	0.00000000
+analysis	post	2	0.00100000	4.42695898
+analysis	price	2	0.00100000	1.19483793
+analysis	pricing	2	0.00100000	0.84808042
+analysis	rate	4	0.00200000	1.08881974
+analysis	real	3	0.00150000	1.45369956
+analysis	risk	3	0.00150000	0.33632500
+analysis	stock	2	0.00100000	0.17608562
+analysis	structure	2	0.00100000	0.93045142
+analysis	term	2	0.00100000	1.13731409
+analysis	theoretical	2	0.00100000	4.83242409
+analysis	transform	2	0.00100000	4.83242409
+analysis	valuation	3	0.00150000	3.25688773
+analysts	market	2	0.00100000	4.12697663
+anatomy	financial	2	0.00100000	3.80563754
+announcement	earnings	2	0.00100000	7.50163446
+announcements	interest	3	0.00150000	2.76920249
+announcements	interest rates	3	0.00150000	3.60400019
+announcements	money	4	0.00200000	3.84220221
+announcements	rates	3	0.00150000	2.53480179
+announcements	response	2	0.00100000	5.35320004
+anomalies	market	2	0.00100000	4.12697663
+application	approach	2	0.00100000	6.80848728
+appreciation	reserve	2	0.00100000	6.29054419
+approach	bank	2	0.00100000	2.44538865
+approach	based	3	0.00150000	3.70240695
+approach	econometric	2	0.00100000	6.80848728
+approach	factor	3	0.00150000	4.32358063
+approach	monetary	2	0.00100000	1.34465547
+approach	monetary policy	2	0.00100000	2.20331709
+approach	policy	2	0.00100000	1.17548498
+approach	portfolio	2	0.00100000	3.76396484
+approach	returns	2	0.00100000	1.79785198
+approach	risk	4	0.00200000	1.90692308
+approach	simple	2	0.00100000	4.72904574
+arbitrage	empirical	2	0.00100000	2.79210426
+arbitrage	empirical foundations	2	0.00100000	5.01672781
+arbitrage	evidence	2	0.00100000	1.06869437
+arbitrage	foundations	2	0.00100000	4.86257713
+arbitrage	limits	3	0.00150000	5.70987499
+arbitrage	models	2	0.00100000	2.51802784
+arbitrage	pricing	3	0.00150000	2.53646154
+arbitrage	pricing theory	2	0.00100000	5.42219292
+arbitrage	structure	2	0.00100000	2.21336743
+arbitrage	theory	4	0.00200000	3.22496834
+arbitrage	time	2	0.00100000	2.70584391
+arbitrage	volatility	2	0.00100000	2.28669870
+arbitrage pricing	empirical	2	0.00100000	4.04486723
+arbitrage pricing	empirical foundations	2	0.00100000	6.26949078
+arbitrage pricing	foundations	2	0.00100000	6.11534010
+arbitrage pricing	theory	2	0.00100000	3.78458413
+arbitrage pricing theory	empirical	2	0.00100000	4.33254930
+arbitrage pricing theory	empirical foundations	2	0.00100000	6.55717285
+arbitrage pricing theory	foundations	2	0.00100000	6.40302217
+area	currency	2	0.00100000	3.70936071
+area	euro	3	0.00150000	7.09616935
+area	optimal	2	0.00100000	3.91811552
+area	optimal currency	2	0.00100000	7.94346721
+arithmetic	unpleasant	2	0.00100000	9.44754461
+around	world	4	0.00200000	6.47713014
+asia	east	5	0.00250000	6.57964570
+asia	latin	2	0.00100000	5.34490124
+asia	latin america	2	0.00100000	7.74279651
+asian	caused	2	0.00100000	4.44695965
+asian	crisis	6	0.00300000	3.49430127
+asian	crisis part	2	0.00100000	5.03474631
+asian	currencies	2	0.00100000	5.03474631
+asian	currency	3	0.00150000	2.81554283
+asian	east	4	0.00200000	5.25788986
+asian	economic	2	0.00100000	2.60994359
+asian	financial	5	0.00250000	1.91856789
+asian	financial crisis	3	0.00150000	4.85242476
+asian	financial crisis part	2	0.00100000	5.25788986
+asian	part	2	0.00100000	4.69827408
+asian currencies	east	2	0.00100000	7.36810307
+asian currency	caused	2	0.00100000	5.23541701
+asian currency	crisis	3	0.00150000	3.58961145
+asian currency	crisis part	2	0.00100000	5.82320367
+asian currency	financial	2	0.00100000	1.79073452
+asian currency	financial crisis	2	0.00100000	5.23541701
+asian currency	financial crisis part	2	0.00100000	6.04634723
+asian currency	part	2	0.00100000	5.48673144
+asset	aversion	2	0.00100000	1.42382840
+asset	based	6	0.00300000	1.81425563
+asset	capital	3	0.00150000	0.00000000
+asset	capm	3	0.00150000	2.76085171
+asset	conditional	2	0.00100000	1.87581352
+asset	constraints	3	0.00150000	1.68821491
+asset	consumption	3	0.00150000	1.63692162
+asset	consumption based	2	0.00100000	3.12857649
+asset	continuous	2	0.00100000	2.52244069
+asset	continuous time	2	0.00100000	2.84089442
+asset	corporate	2	0.00100000	0.00000000
+asset	costs	2	0.00100000	1.45460006
+asset	credit	2	0.00100000	0.00000000
+asset	cross	3	0.00150000	0.56362714
+asset	debt	2	0.00100000	0.10815161
+asset	deflation	2	0.00100000	2.97442581
+asset	demand	3	0.00150000	1.66223942
+asset	demand functions	2	0.00100000	4.22718878
+asset	dynamic	3	0.00150000	1.56460095
+asset	dynamics	2	0.00100000	1.45460006
+asset	efficiency	4	0.00200000	1.85228303
+asset	emerging	2	0.00100000	0.03753404
+asset	empirical	5	0.00250000	1.12709649
+asset	equilibrium	6	0.00300000	2.19030685
+asset	equity	3	0.00150000	0.00000000
+asset	estimating	2	0.00100000	2.35538660
+asset	estimation	2	0.00100000	2.61775087
+asset	factor	2	0.00100000	1.33681702
+asset	federal	3	0.00150000	1.54161144
+asset	financial	9	0.00450000	0.08935911
+asset	financial constraints	2	0.00100000	2.84089442
+asset	float	2	0.00100000	4.22718878
+asset	framework	2	0.00100000	2.61775087
+asset	functions	2	0.00100000	2.84089442
+asset	funds	2	0.00100000	0.79320158
+asset	guarantees	2	0.00100000	2.84089442
+asset	heterogeneous	2	0.00100000	2.84089442
+asset	household	2	0.00100000	2.61775087
+asset	impact	2	0.00100000	1.78484175
+asset	implications	5	0.00250000	1.34799032
+asset	importance	2	0.00100000	4.22718878
+asset	inflation	3	0.00150000	0.17250948
+asset	information	3	0.00150000	0.82599140
+asset	international	2	0.00100000	0.00000000
+asset	intertemporal	2	0.00100000	4.22718878
+asset	investment	3	0.00150000	0.57221088
+asset	labor	2	0.00100000	1.48634876
+asset	large	2	0.00100000	2.02996420
+asset	liquidity	4	0.00200000	0.89498427
+asset	market	9	0.00450000	0.41069820
+asset	market efficiency	2	0.00100000	3.53404160
+asset	markets	7	0.00350000	0.36195794
+asset	mean	3	0.00150000	1.71488316
+asset	mean variance	2	0.00100000	2.61775087
+asset	measuring	2	0.00100000	1.66223942
+asset	mispricing	2	0.00100000	3.12857649
+asset	model	5	0.00250000	0.86681339
+asset	models	9	0.00450000	1.44080674
+asset	monetary	2	0.00100000	0.00000000
+asset	perspective	4	0.00200000	1.66223942
+asset	policy	2	0.00100000	0.00000000
+asset	predictable	2	0.00100000	3.12857649
+asset	preferences	2	0.00100000	3.53404160
+asset	price	9	0.00450000	1.40053284
+asset	price guarantees	2	0.00100000	4.22718878
+asset	prices	25	0.01250000	2.05243706
+asset	pricing	33	0.01650000	2.35305832
+asset	pricing implications	2	0.00100000	4.22718878
+asset	pricing model	5	0.00250000	3.27167734
+asset	pricing models	8	0.00400000	3.59858012
+asset	production	2	0.00100000	2.28127863
+asset	production based	2	0.00100000	3.12857649
+asset	purchases	2	0.00100000	3.53404160
+asset	rates	2	0.00100000	0.00000000
+asset	regimes	2	0.00100000	0.84279852
+asset	returns	10	0.00500000	0.82599140
+asset	risk	12	0.00600000	0.42423687
+asset	sales	4	0.00200000	3.31089805
+asset	specification	2	0.00100000	1.42382840
+asset	stock	2	0.00100000	0.00000000
+asset	stock returns	2	0.00100000	1.09169457
+asset	stops	3	0.00150000	1.35550916
+asset	structure	3	0.00150000	0.03753404
+asset	sudden	2	0.00100000	1.02851566
+asset	sudden stops	3	0.00150000	1.58813145
+asset	testing	2	0.00100000	2.43542931
+asset	theory	3	0.00150000	0.35598777
+asset	time	5	0.00250000	1.04083615
+asset	time varying	2	0.00100000	2.97442581
+asset	trade	2	0.00100000	0.74594869
+asset	trading	3	0.00150000	0.77192418
+asset	trading volume	2	0.00100000	2.84089442
+asset	variance	2	0.00100000	1.97589698
+asset	varying	2	0.00100000	2.21228576
+asset	volatility	3	0.00150000	0.11086531
+asset	volume	2	0.00100000	2.08712262
+asset	yield	2	0.00100000	2.14774724
+asset allocation	dynamic	2	0.00100000	4.77005376
+asset allocation	regimes	2	0.00100000	4.45371643
+asset allocation	returns	2	0.00100000	2.82747140
+asset allocation	risk	2	0.00100000	2.24339531
+asset allocation	time	2	0.00100000	3.73546333
+asset demand	functions	2	0.00100000	8.06125025
+asset price	guarantees	2	0.00100000	6.67495588
+asset price	market	2	0.00100000	2.74068227
+asset price	stops	2	0.00100000	4.78410551
+asset price	sudden stops	2	0.00100000	5.01672781
+asset price guarantees	stops	2	0.00100000	5.47725269
+asset price guarantees	sudden stops	2	0.00100000	5.70987499
+asset prices	costs	2	0.00100000	3.96690568
+asset prices	equilibrium	3	0.00150000	4.00946530
+asset prices	financial	2	0.00100000	1.09758733
+asset prices	framework	2	0.00100000	5.13005649
+asset prices	information	2	0.00100000	2.93283192
+asset prices	labor	2	0.00100000	3.99865438
+asset prices	models	2	0.00100000	2.44903496
+asset prices	rates	2	0.00100000	1.43618950
+asset prices	risk	4	0.00200000	1.83793021
+asset prices	theory	2	0.00100000	2.46282829
+asset prices	trading	3	0.00150000	3.28422980
+asset prices	trading volume	2	0.00100000	5.35320004
+asset prices	volume	2	0.00100000	4.59942824
+asset pricing	based	4	0.00200000	3.08818702
+asset pricing	capital	3	0.00150000	1.08630372
+asset pricing	capm	2	0.00100000	4.03478311
+asset pricing	conditional	2	0.00100000	3.55521003
+asset pricing	consumption	3	0.00150000	3.31631812
+asset pricing	consumption based	2	0.00100000	4.80797299
+asset pricing	continuous	2	0.00100000	4.20183719
+asset pricing	continuous time	2	0.00100000	4.52029092
+asset pricing	cross	2	0.00100000	1.83755853
+asset pricing	empirical	4	0.00200000	2.58334944
+asset pricing	equity	2	0.00100000	1.07427952
+asset pricing	estimating	2	0.00100000	4.03478311
+asset pricing	evidence	2	0.00100000	0.16679237
+asset pricing	financial	2	0.00100000	0.26467821
+asset pricing	implications	3	0.00150000	2.51656120
+asset pricing	liquidity	2	0.00100000	1.88123359
+asset pricing	model	5	0.00250000	2.54620990
+asset pricing	models	7	0.00350000	2.86888881
+asset pricing	perspective	2	0.00100000	2.64848874
+asset pricing	production	2	0.00100000	3.96067513
+asset pricing	production based	2	0.00100000	4.80797299
+asset pricing	returns	3	0.00150000	1.30141510
+asset pricing	risk	5	0.00250000	1.22816464
+asset pricing	specification	2	0.00100000	3.10322490
+asset pricing	time	2	0.00100000	1.80394192
+asset pricing model	based	2	0.00100000	5.24285199
+asset pricing model	capital	2	0.00100000	3.52865075
+assets	economies	2	0.00100000	5.01672781
+assets	precautionary	2	0.00100000	5.66335497
+assets	risk	2	0.00100000	2.46653887
+assets	risky	2	0.00100000	7.36810307
+asymmetric	information	2	0.00100000	5.64088212
+asymmetry	volatility	2	0.00100000	4.92575603
+attention	investor	2	0.00100000	6.04634723
+averse	risk	2	0.00100000	3.85283323
+aversion	equity	2	0.00100000	1.81187847
+aversion	equity premium	2	0.00100000	4.20183719
+aversion	equity premium puzzle	2	0.00100000	4.85242476
+aversion	loss	3	0.00150000	4.90958317
+aversion	myopic	2	0.00100000	4.44695965
+aversion	myopic loss	2	0.00100000	4.69827408
+aversion	premium	2	0.00100000	3.29428014
+aversion	premium puzzle	2	0.00100000	4.50411806
+aversion	puzzle	2	0.00100000	3.44551111
+aversion	returns	2	0.00100000	1.63354893
+aversion	risk	7	0.00350000	2.30223581
+aversion	stock	3	0.00150000	1.70016368
+backed	mortgage	5	0.00250000	5.57426243
+backed	risk	2	0.00100000	1.98103105
+backed	securities	4	0.00200000	5.74316097
+backed	valuation	2	0.00100000	4.90159378
+backed securities	mortgage	4	0.00200000	6.52977387
+bad	good	4	0.00200000	8.06125025
+balance	constraints	2	0.00100000	3.66989228
+balance	crises	3	0.00150000	2.70899725
+balance	effects	3	0.00150000	2.66308754
+balance	financial	2	0.00100000	0.97242419
+balance	manufacturing	2	0.00100000	5.22803690
+balance	manufacturing sector	2	0.00100000	5.51571897
+balance	relevance	2	0.00100000	4.41710669
+balance	sector	2	0.00100000	4.53488972
+balance	sheet	7	0.00350000	5.30214487
+balance	sheet effects	3	0.00150000	5.14799419
+balance	stops	2	0.00100000	3.33718653
+balance	sudden	2	0.00100000	3.41565815
+balance	sudden stops	2	0.00100000	3.56980883
+balance sheet	effects	3	0.00150000	3.24500909
+balance sheet	financial	2	0.00100000	1.55434574
+balance sheet	manufacturing	2	0.00100000	5.80995845
+balance sheet	manufacturing sector	2	0.00100000	6.09764052
+balance sheet	relevance	2	0.00100000	4.99902823
+balance sheet	sector	2	0.00100000	5.11681127
+balance sheet	stops	2	0.00100000	3.91910808
+balance sheet	sudden	2	0.00100000	3.99757969
+balance sheet	sudden stops	2	0.00100000	4.15173037
+balance sheet effects	financial	2	0.00100000	2.19619962
+balance sheet effects	relevance	2	0.00100000	5.64088212
+balance sheet effects	stops	2	0.00100000	4.56096196
+balance sheet effects	sudden	2	0.00100000	4.63943358
+balance sheet effects	sudden stops	2	0.00100000	4.79358426
+balances	current	2	0.00100000	4.82257179
+balances	current account	2	0.00100000	5.78398296
+bank	banking	2	0.00100000	1.65045878
+bank	bond	2	0.00100000	1.46010505
+bank	business	2	0.00100000	1.02400297
+bank	central	14	0.00700000	3.87335571
+bank	choice	2	0.00100000	2.16667525
+bank	competition	4	0.00200000	3.52630136
+bank	corporate	3	0.00150000	0.36594711
+bank	country	2	0.00100000	2.22224510
+bank	credit	4	0.00200000	1.20288218
+bank	credit crunch	2	0.00100000	5.08444598
+bank	crises	2	0.00100000	0.77364686
+bank	crisis	4	0.00200000	1.52909792
+bank	crunch	2	0.00100000	4.39129880
+bank	currency	2	0.00100000	0.85033948
+bank	decline	2	0.00100000	3.98583369
+bank	digital	2	0.00100000	3.69815162
+bank	during	3	0.00150000	2.39886864
+bank	economics	2	0.00100000	3.69815162
+bank	effects	3	0.00150000	1.13320226
+bank	emerging	2	0.00100000	0.89479124
+bank	european	4	0.00200000	2.83315418
+bank	european central	4	0.00200000	4.16815525
+bank	evidence	4	0.00200000	0.03780025
+bank	financial	4	0.00200000	0.13568609
+bank	fluctuations	2	0.00100000	3.69815162
+bank	future	2	0.00100000	3.98583369
+bank	great	2	0.00100000	1.88577286
+bank	information	2	0.00100000	1.27778349
+bank	investment	2	0.00100000	1.02400297
+bank	japan	2	0.00100000	2.22224510
+bank	lending	6	0.00300000	3.16263338
+bank	lessons	2	0.00100000	2.14000700
+bank	liquidity	5	0.00250000	1.97538502
+bank	loan	2	0.00100000	2.78186089
+bank	monetary	4	0.00200000	0.31376136
+bank	monetary policy	4	0.00200000	1.17242298
+bank	money	2	0.00100000	0.80085942
+bank	output	2	0.00100000	1.88577286
+bank	policy	4	0.00200000	0.14459087
+bank	regulation	2	0.00100000	2.64209895
+bank	resolution	2	0.00100000	3.98583369
+bank	restructuring	2	0.00100000	3.69815162
+bank	risk	4	0.00200000	0.18288178
+bank	role	3	0.00150000	1.90639215
+bank	shocks	2	0.00100000	1.48713372
+bank	small	2	0.00100000	2.14000700
+bank	small business	2	0.00100000	3.83168301
+bank	structure	4	0.00200000	1.18247331
+bank	supervision	4	0.00200000	4.67898087
+bank	system	2	0.00100000	2.94437982
+bank	trading	2	0.00100000	1.22371627
+bank	trading risk	2	0.00100000	5.08444598
+bank	why	2	0.00100000	1.68324860
+bank digital	central	2	0.00100000	5.59739701
+bank digital	currency	2	0.00100000	4.52029092
+bank supervision	economics	2	0.00100000	8.06125025
+bank trading	risk	2	0.00100000	3.85283323
+bankers	central	2	0.00100000	6.29054419
+banking	capital	4	0.00200000	1.48095791
+banking	century	2	0.00100000	4.50948001
+banking	comparison	2	0.00100000	3.66218215
+banking	control	2	0.00100000	3.12318564
+banking	corporate	4	0.00200000	1.58274060
+banking	crises	4	0.00200000	2.39590546
+banking	crisis	2	0.00100000	1.76506216
+banking	decline	2	0.00100000	4.91494511
+banking	evidence	2	0.00100000	0.27376449
+banking	financial	4	0.00200000	1.06479751
+banking	firms	2	0.00100000	2.48719688
+banking	implications	2	0.00100000	2.21806821
+banking	international	2	0.00100000	1.47559597
+banking	japanese	3	0.00150000	3.81633283
+banking	liquidity	2	0.00100000	1.98820571
+banking	market	3	0.00150000	1.09845454
+banking	monetary	2	0.00100000	0.54972560
+banking	performance	2	0.00100000	2.37597124
+banking	policy	2	0.00100000	0.38055511
+banking	regulation	2	0.00100000	3.57121037
+banking	risk	2	0.00100000	0.41884602
+banking	shifts	2	0.00100000	5.32041022
+banking	structure	2	0.00100000	1.41843755
+banking	theory	2	0.00100000	1.73689128
+banking	valuation	2	0.00100000	3.33940875
+banks	capital	3	0.00150000	1.25996721
+banks	crisis	3	0.00150000	2.23721864
+banks	default	2	0.00100000	3.24703543
+banks	deposit	3	0.00150000	4.40627234
+banks	diversification	2	0.00100000	3.63790174
+banks	evidence	4	0.00200000	1.03360305
+banks	funding	3	0.00150000	5.56942315
+banks	geographic	2	0.00100000	4.98163649
+banks	geographic diversification	2	0.00100000	6.08024878
+banks	global	3	0.00150000	2.65707249
+banks	japanese	3	0.00150000	3.88302420
+banks	large	3	0.00150000	4.28848931
+banks	lending	3	0.00150000	3.46528900
+banks	liquidity	3	0.00150000	2.46036219
+banks	markets	3	0.00150000	1.36772007
+banks	mergers	2	0.00100000	4.28848931
+banks	rates	2	0.00100000	0.77694387
+banks	relationships	2	0.00100000	4.98163649
+banks	risk	6	0.00300000	1.58414969
+banks	role	2	0.00100000	2.49672984
+banks	small	2	0.00100000	3.13580980
+barriers	trade	2	0.00100000	5.96630452
+based	capm	2	0.00100000	4.06419699
+based	consumption	3	0.00150000	3.34573200
+based	equity	2	0.00100000	1.10369341
+based	exchange	2	0.00100000	0.52212346
+based	exchange rate	2	0.00100000	1.72387157
+based	explanation	2	0.00100000	5.24285199
+based	firm	2	0.00100000	2.14050998
+based	long	2	0.00100000	1.82512530
+based	model	4	0.00200000	2.35248023
+based	models	2	0.00100000	1.64553973
+based	money	2	0.00100000	1.65241261
+based	policy	2	0.00100000	0.30299688
+based	premium	2	0.00100000	2.58609508
+based	pricing	5	0.00250000	2.17479905
+based	pricing model	2	0.00100000	4.06419699
+based	production	2	0.00100000	3.99008902
+based	rate	2	0.00100000	0.80610045
+based	return	2	0.00100000	2.24711971
+based	risk	2	0.00100000	0.34128779
+based	theory	3	0.00150000	2.06479816
+based	value	2	0.00100000	3.04562741
+based asset	consumption	2	0.00100000	4.66005286
+based asset	model	2	0.00100000	3.37911902
+based asset	pricing	4	0.00200000	3.67144147
+based asset	pricing model	2	0.00100000	5.78398296
+based asset	production	2	0.00100000	5.70987499
+based asset pricing	consumption	2	0.00100000	5.35320004
+based asset pricing	model	2	0.00100000	4.07226620
+based asset pricing	production	2	0.00100000	6.40302217
+based explanation	long	2	0.00100000	5.33667074
+basis	construction	2	0.00100000	6.67495588
+basis	optimal	2	0.00100000	4.03589856
+basis	optimal construction	2	0.00100000	6.96263796
+basis	portfolios	2	0.00100000	6.35650215
+basis portfolios	construction	2	0.00100000	6.96263796
+basis portfolios	optimal	2	0.00100000	4.32358063
+basis portfolios	optimal construction	2	0.00100000	7.25032003
+basket	flexibility	2	0.00100000	6.35650215
+basket	weights	2	0.00100000	8.06125025
+basket weights	flexibility	2	0.00100000	7.04964933
+bear	markets	2	0.00100000	4.32955079
+before	credibility	2	0.00100000	5.98180870
+before	crisis	3	0.00150000	3.52507293
+before	fall	2	0.00100000	6.26949078
+before	financial	2	0.00100000	1.72619599
+before	global	2	0.00100000	3.53946167
+before	growth	2	0.00100000	3.49690205
+behavior	constraints	2	0.00100000	2.58113229
+behavior	corporate	2	0.00100000	0.40160729
+behavior	cost	2	0.00100000	2.81752107
+behavior	crash	2	0.00100000	3.04066462
+behavior	daily	2	0.00100000	3.57966112
+behavior	demand	2	0.00100000	2.55515681
+behavior	evidence	4	0.00200000	0.47892554
+behavior	federal	3	0.00150000	2.83999393
+behavior	financial	5	0.00250000	0.79995493
+behavior	firms	2	0.00100000	1.99921075
+behavior	funds	2	0.00100000	2.09158407
+behavior	inflation	2	0.00100000	1.06542686
+behavior	interest	4	0.00200000	1.14981425
+behavior	interest rates	3	0.00150000	1.69692987
+behavior	investment	2	0.00100000	1.46512826
+behavior	investor	5	0.00250000	3.04066462
+behavior	investors	2	0.00100000	2.34751744
+behavior	long	2	0.00100000	1.41469741
+behavior	long term	2	0.00100000	2.88651394
+behavior	market	5	0.00250000	1.12129403
+behavior	market crash	2	0.00100000	3.91613336
+behavior	markets	3	0.00150000	0.81304257
+behavior	october	2	0.00100000	3.32834669
+behavior	price	2	0.00100000	1.19483793
+behavior	rate	3	0.00150000	0.80113766
+behavior	rates	3	0.00150000	0.62773147
+behavior	risk	3	0.00150000	0.33632500
+behavior	saving	2	0.00100000	3.51066825
+behavior	since	2	0.00100000	5.52557127
+behavior	stock	5	0.00250000	1.09237635
+behavior	stock market	3	0.00150000	2.49704917
+behavior	stock market crash	2	0.00100000	4.13927691
+behavior	term	4	0.00200000	1.83046127
+behavior	term interest	2	0.00100000	3.38550511
+behavior	term interest rates	2	0.00100000	3.82082318
+behavior	time	2	0.00100000	1.42292791
+behavior	united	2	0.00100000	2.19336676
+behavior	united states	2	0.00100000	2.81752107
+behavioral	corporate	3	0.00150000	3.02429764
+behavioral	corporate finance	3	0.00150000	6.64418423
+behavioral	finance	3	0.00150000	4.83407562
+behavioral	survey	2	0.00100000	4.90958317
+behavioral corporate	finance	3	0.00150000	5.62253298
+behavioral corporate	survey	2	0.00100000	5.69804053
+behavioral corporate finance	survey	2	0.00100000	6.61433126
+beliefs	heterogeneous	2	0.00100000	6.26949078
+beliefs	investor	3	0.00150000	4.66005286
+beliefs	macroeconomic	2	0.00100000	5.40449334
+beliefs	returns	2	0.00100000	2.64514984
+beliefs	risk	3	0.00150000	2.46653887
+benefit	pension	2	0.00100000	9.44754461
+benefits	control	2	0.00100000	5.86402567
+benefits	private	2	0.00100000	5.40449334
+better	equity	2	0.00100000	4.61523885
+between	capital	2	0.00100000	1.04374410
+between	choice	2	0.00100000	3.35172004
+between	country	2	0.00100000	3.40728990
+between	cross	2	0.00100000	2.20046402
+between	determinants	2	0.00100000	4.12942461
+between	governance	2	0.00100000	3.22496834
+between	interest	3	0.00150000	1.60605168
+between	interest rates	2	0.00100000	2.03538427
+between	lines	2	0.00100000	5.57634360
+between	markets	3	0.00150000	1.55696207
+between	monetary	2	0.00100000	0.80565897
+between	prices	2	0.00100000	1.56901041
+between	rates	2	0.00100000	0.96618587
+between	real	3	0.00150000	2.19761907
+between	relation	3	0.00150000	4.47773131
+between	relationship	2	0.00100000	6.26949078
+between	returns	3	0.00150000	1.66432059
+between	risk	3	0.00150000	1.08024451
+between	stock	2	0.00100000	0.92000512
+between	term	2	0.00100000	1.88123359
+between	volatility	2	0.00100000	1.74770220
+bias	explain	2	0.00100000	6.45181233
+bias	goods	2	0.00100000	6.22866878
+bias	home	3	0.00150000	6.99080883
+bias	puzzle	3	0.00150000	5.04489869
+big	business	2	0.00100000	5.38710160
+bill	expectations	2	0.00100000	4.31912628
+bill	paper	2	0.00100000	6.84485492
+bill	spread	2	0.00100000	6.84485492
+bill	treasury	3	0.00150000	6.33402930
+bill spread	paper	2	0.00100000	8.34893232
+bond	corporate	6	0.00300000	1.79785198
+bond	currency	2	0.00100000	1.58909717
+bond	equity	2	0.00100000	0.99089792
+bond	evidence	5	0.00250000	0.99970149
+bond	exchange	2	0.00100000	0.40932797
+bond	fluctuations	2	0.00100000	4.43690931
+bond	foreign	2	0.00100000	2.14690300
+bond	government	2	0.00100000	4.31912628
+bond	liquidity	2	0.00100000	1.79785198
+bond	market	6	0.00300000	1.60124799
+bond	markets	7	0.00350000	1.95797283
+bond	premia	2	0.00100000	3.87729352
+bond	prices	3	0.00150000	1.52818842
+bond	rates	2	0.00100000	0.51989877
+bond	rates evidence	2	0.00100000	5.13005649
+bond	returns	3	0.00150000	1.21803349
+bond	risk	5	0.00250000	1.14478303
+bond	risk premia	2	0.00100000	5.13005649
+bond	stock	5	0.00250000	1.39000875
+bond	time	2	0.00100000	1.72056031
+bond	treasury	2	0.00100000	3.80830065
+bond	volatility	2	0.00100000	1.30141510
+bond	yield	2	0.00100000	3.74376213
+bond	yields	3	0.00150000	4.97590581
+bond market	evidence	2	0.00100000	3.70775169
+bond risk	premia	2	0.00100000	7.50163446
+bonds	convertible	2	0.00100000	8.34893232
+bonds	inflation	2	0.00100000	3.88878790
+bonds	role	2	0.00100000	4.76541338
+book	order	2	0.00100000	7.74279651
+booms	economy	2	0.00100000	5.96630452
+bop	crises	3	0.00150000	5.13674548
+border	cross	3	0.00150000	5.37851785
+borrowing	constraints	2	0.00100000	5.40449334
+borrowing	costs	2	0.00100000	5.57634360
+borrowing	policy	2	0.00100000	2.71593003
+bound	interest	2	0.00100000	2.29919886
+bound	interest rates	2	0.00100000	3.13399656
+bound	lower	4	0.00200000	5.92118408
+bound	rates	2	0.00100000	2.06479816
+bound	zero	3	0.00150000	5.75866515
+bound	zero lower	3	0.00150000	6.26949078
+bounds	conditioning	2	0.00100000	6.73949441
+bounds	conditioning information	2	0.00100000	7.83810669
+bounds	information	2	0.00100000	4.03144420
+bounds	pricing	2	0.00100000	3.16061585
+bounds	stochastic	2	0.00100000	5.96630452
+bretton	system	2	0.00100000	5.60273035
+bretton	under	2	0.00100000	4.06649584
+bretton	woods	5	0.00250000	6.95433915
+bretton	woods system	2	0.00100000	7.74279651
+bretton woods	system	2	0.00100000	6.61433126
+bretton woods	under	2	0.00100000	5.07809675
+bubbles	prices	2	0.00100000	4.74706424
+business	consumption	2	0.00100000	2.39136932
+business	corporate	4	0.00200000	0.95628480
+business	corporate governance	2	0.00100000	3.77766368
+business	credit	3	0.00150000	1.21785573
+business	cycle	11	0.00550000	4.45279236
+business	cycles	14	0.00700000	4.13433863
+business	dividends	2	0.00100000	3.88302420
+business	evidence	4	0.00200000	0.34045586
+business	family	2	0.00100000	3.59534213
+business	firm	2	0.00100000	1.59161241
+business	foreign	2	0.00100000	1.71080092
+business	governance	2	0.00100000	2.34257916
+business	groups	9	0.00450000	4.69395442
+business	implications	2	0.00100000	1.59161241
+business	international	2	0.00100000	0.84914016
+business	lending	5	0.00250000	3.28296744
+business	market	3	0.00150000	0.47199873
+business	monetary	3	0.00150000	0.32873490
+business	monetary policy	2	0.00100000	0.78193141
+business	money	3	0.00150000	1.50898014
+business	over	3	0.00150000	3.30766005
+business	ownership	2	0.00100000	2.27358629
+business	policy	3	0.00150000	0.15956441
+business	pyramidal	2	0.00100000	4.28848931
+business	real	3	0.00150000	1.31522989
+business	returns	2	0.00100000	0.37646630
+business	risk	2	0.00100000	0.00000000
+business	small	7	0.00350000	3.69542559
+business	stability	2	0.00100000	2.78441191
+business	structure	2	0.00100000	0.79198175
+business	theory	3	0.00150000	1.51590059
+business	welfare	2	0.00100000	2.98920632
+business cycle	cycles	2	0.00100000	4.30296134
+business cycle	monetary	2	0.00100000	2.03780265
+business cycle	money	3	0.00150000	3.62351300
+business cycle	over	3	0.00150000	5.42219292
+business cycle	policy	2	0.00100000	1.86863217
+business cycle	real	2	0.00100000	3.02429764
+business cycles	international	2	0.00100000	4.21643599
+business cycles	real	2	0.00100000	4.27706061
+business groups	corporate	3	0.00150000	3.22496834
+business groups	family	2	0.00100000	6.15170774
+business groups	ownership	2	0.00100000	4.82995190
+business groups	pyramidal	2	0.00100000	6.84485492
+business lending	small	3	0.00150000	6.50310563
+buyout	evidence	2	0.00100000	3.01460451
+buyout	funds	2	0.00100000	5.32041022
+buyouts	equity	2	0.00100000	3.11116145
+buyouts	leveraged	3	0.00150000	6.84485492
+buyouts	private	2	0.00100000	4.59356312
+buyouts	private equity	2	0.00100000	5.59209195
+calls	costs	2	0.00100000	6.67495588
+canada	control	2	0.00100000	4.94773494
+canada	evidence	2	0.00100000	2.09831378
+canada	rate	2	0.00100000	2.70820798
+canada	some	2	0.00100000	5.35320004
+canada	some evidence	2	0.00100000	7.14495951
+capital	capital flow	2	0.00100000	4.22179793
+capital	capm	2	0.00100000	2.34999576
+capital	constraints	2	0.00100000	1.27735895
+capital	contracting	2	0.00100000	2.02457336
+capital	control	2	0.00100000	1.33142618
+capital	controls	11	0.00550000	3.62396093
+capital	corporate	6	0.00300000	0.19644624
+capital	corporate finance	2	0.00100000	2.71772054
+capital	cost	9	0.00450000	3.01782513
+capital	countries	2	0.00100000	0.92596107
+capital	credit	2	0.00100000	0.00000000
+capital	crisis	3	0.00150000	0.37876780
+capital	dark	2	0.00100000	2.20689491
+capital	dark side	2	0.00100000	2.43003846
+capital	debt	5	0.00250000	1.01905149
+capital	developing	2	0.00100000	2.02457336
+capital	developing countries	2	0.00100000	2.83550357
+capital	development	2	0.00100000	1.54764928
+capital	disclosure	2	0.00100000	4.22179793
+capital	domestic	3	0.00150000	2.37597124
+capital	dynamics	3	0.00150000	1.85467432
+capital	economic	2	0.00100000	0.18755730
+capital	economies	2	0.00100000	1.17727550
+capital	economy	2	0.00100000	0.74055784
+capital	effects	3	0.00150000	0.27055421
+capital	emerging	6	0.00300000	1.13075548
+capital	emerging economies	2	0.00100000	2.96903496
+capital	emerging markets	4	0.00200000	2.27588778
+capital	empirical	2	0.00100000	0.20541491
+capital	equity	6	0.00300000	0.48810446
+capital	evaluation	2	0.00100000	2.20689491
+capital	evidence	11	0.00550000	0.18675311
+capital	exchange	3	0.00150000	0.00000000
+capital	exchange rate	2	0.00100000	0.00967034
+capital	external	4	0.00200000	2.24079646
+capital	financial	6	0.00300000	0.00000000
+capital	financial development	2	0.00100000	2.43003846
+capital	firm	2	0.00100000	0.42630874
+capital	firms	7	0.00350000	1.94820038
+capital	flow	5	0.00250000	2.57313931
+capital	flows	7	0.00350000	2.27588778
+capital	funds	2	0.00100000	0.78781073
+capital	globalization	3	0.00150000	2.75546086
+capital	human	2	0.00100000	4.22179793
+capital	implications	2	0.00100000	0.42630874
+capital	inflows	6	0.00300000	3.93411586
+capital	information	2	0.00100000	0.41513544
+capital	institutions	3	0.00150000	2.14235639
+capital	integration	2	0.00100000	1.33142618
+capital	interest	2	0.00100000	0.00000000
+capital	internal	7	0.00350000	2.67120052
+capital	international	6	0.00300000	0.78244879
+capital	investment	3	0.00150000	0.56682003
+capital	investments	2	0.00100000	3.52865075
+capital	israel	2	0.00100000	3.12318564
+capital	labor	2	0.00100000	1.48095791
+capital	liberalization	4	0.00200000	3.12318564
+capital	market	3	0.00150000	0.00000000
+capital	markets	17	0.00850000	1.24387028
+capital	mobility	3	0.00150000	4.22179793
+capital	model	4	0.00200000	0.63827899
+capital	more	2	0.00100000	3.12318564
+capital	movements	2	0.00100000	3.52865075
+capital	net	2	0.00100000	3.52865075
+capital	openness	2	0.00100000	3.12318564
+capital	performance	3	0.00150000	0.98967688
+capital	policies	2	0.00100000	1.00292211
+capital	policy	4	0.00200000	0.00000000
+capital	political	2	0.00100000	2.51704984
+capital	price	2	0.00100000	0.00000000
+capital	pricing	3	0.00150000	0.00000000
+capital	pricing model	2	0.00100000	2.34999576
+capital	private	3	0.00150000	1.27735895
+capital	private equity	2	0.00100000	1.87042268
+capital	public	3	0.00150000	1.55921011
+capital	rate	3	0.00150000	0.00000000
+capital	rates	2	0.00100000	0.00000000
+capital	real	3	0.00150000	0.14992623
+capital	recent	2	0.00100000	2.43003846
+capital	regulation	2	0.00100000	1.77945090
+capital	requirements	3	0.00150000	4.22179793
+capital	returns	3	0.00150000	0.00000000
+capital	risk	6	0.00300000	0.00000000
+capital	role	3	0.00150000	1.04374410
+capital	securities	2	0.00100000	1.69606929
+capital	side	2	0.00100000	2.20689491
+capital	social	2	0.00100000	2.51704984
+capital	stock	3	0.00150000	0.00000000
+capital	structure	14	0.00700000	1.57258823
+capital	under	2	0.00100000	0.54549726
+capital	venture	12	0.00600000	3.33940875
+capital	versus	3	0.00150000	2.37597124
+capital	volatility	3	0.00150000	0.10547446
+capital	welfare	2	0.00100000	1.82390266
+capital	why	2	0.00100000	0.82060055
+capital	world	3	0.00150000	1.65684858
+capital account	financial	2	0.00100000	2.55287457
+capital account	liberalization	3	0.00150000	6.80848728
+capital account	openness	2	0.00100000	7.09616935
+capital account liberalization	financial	2	0.00100000	3.80563754
+capital allocation	firms	3	0.00150000	5.92118408
+capital asset	model	2	0.00100000	4.07226620
+capital asset	pricing	2	0.00100000	3.67144147
+capital asset	pricing model	2	0.00100000	6.47713014
+capital asset pricing	model	2	0.00100000	5.17087849
+capital flows	emerging	3	0.00150000	4.41059200
+capital flows	emerging markets	2	0.00100000	5.55572431
+capital flows	markets	2	0.00100000	3.07678783
+capital funds	evidence	2	0.00100000	3.01460451
+capital funds	venture	2	0.00100000	6.08024878
+capital inflows	recent	2	0.00100000	7.65578514
+capital markets	dark	2	0.00100000	5.56083941
+capital markets	dark side	2	0.00100000	5.78398296
+capital markets	internal	7	0.00350000	6.02514502
+capital markets	side	2	0.00100000	5.56083941
+capital structure	corporate	3	0.00150000	3.47628277
+capital structure	international	2	0.00100000	3.65682020
+capital structure	real	2	0.00100000	3.71744482
+capitalists	venture	2	0.00100000	6.77339596
+capm	explain	2	0.00100000	6.18944807
+capm	pricing	2	0.00100000	2.89825158
+card	credit	4	0.00200000	4.17968645
+card	evidence	2	0.00100000	2.32145733
+card	market	2	0.00100000	2.74068227
+carry	trade	3	0.00150000	5.96630452
+case	corporate	2	0.00100000	1.83867398
+case	economy	2	0.00100000	3.48139787
+case	growth	2	0.00100000	3.09143695
+case	inflation	2	0.00100000	2.50249354
+case	interest	2	0.00100000	1.89373375
+case	interest rates	2	0.00100000	2.72853145
+case	monetary	2	0.00100000	1.49880615
+case	new	2	0.00100000	3.70454142
+case	rates	3	0.00150000	2.06479816
+case	stock	3	0.00150000	2.01861741
+case	study	2	0.00100000	5.86402567
+cash	corporate	5	0.00250000	2.34949960
+cash	debt	2	0.00100000	2.43813567
+cash	equity	2	0.00100000	1.72486709
+cash	evidence	2	0.00100000	0.81737994
+cash	financial	2	0.00100000	0.91526578
+cash	flow	6	0.00300000	5.09083578
+cash	holdings	2	0.00100000	5.86402567
+cash	investment	3	0.00150000	2.90219495
+cash	models	2	0.00100000	2.26671341
+cash	risk	2	0.00100000	0.96246147
+cash	savings	2	0.00100000	4.47773131
+cash	windfalls	2	0.00100000	6.55717285
+cash flow	equity	2	0.00100000	3.36247588
+cash flow	evidence	2	0.00100000	2.45498873
+cash flow	investment	3	0.00150000	4.53980374
+catering	dividends	2	0.00100000	7.94346721
+causality	evidence	2	0.00100000	2.32145733
+causality	income	2	0.00100000	5.42219292
+causality	money	2	0.00100000	3.77766368
+causality	money income	2	0.00100000	7.36810307
+caused	crisis	2	0.00100000	3.00182479
+caused	crisis part	2	0.00100000	5.64088212
+caused	currency	2	0.00100000	3.01621353
+caused	financial	2	0.00100000	1.60841296
+caused	financial crisis	2	0.00100000	5.05309545
+caused	financial crisis part	2	0.00100000	5.86402567
+caused	part	2	0.00100000	5.30440988
+causes	consequences	2	0.00100000	8.06125025
+center	financial	2	0.00100000	3.80563754
+central	digital	2	0.00100000	4.90424982
+central	european	4	0.00200000	4.03925239
+central	future	2	0.00100000	5.19193190
+central	inflation	2	0.00100000	1.83039977
+central	lessons	2	0.00100000	3.34610521
+central	markets	2	0.00100000	1.17255037
+central	measuring	2	0.00100000	3.72559483
+central	monetary	3	0.00150000	1.23217749
+central	monetary policy	3	0.00150000	2.09083911
+central	policy	3	0.00150000	1.06300700
+central	role	2	0.00100000	2.70702525
+central	system	2	0.00100000	4.15047802
+central bank	currency	2	0.00100000	2.77109107
+central bank	digital	2	0.00100000	5.61890321
+central bank	european	4	0.00200000	4.75390577
+central bank	future	2	0.00100000	5.90658528
+central bank	lessons	2	0.00100000	4.06075859
+central bank	monetary	3	0.00150000	1.94683087
+central bank	monetary policy	3	0.00150000	2.80549249
+central bank	policy	3	0.00150000	1.77766039
+central bank	role	2	0.00100000	3.42167863
+central bank digital	currency	2	0.00100000	5.21343810
+century	twentieth	2	0.00100000	7.94346721
+ceo	overconfidence	2	0.00100000	8.75439743
+change	income	2	0.00100000	5.89219655
+change	market	3	0.00150000	3.61615101
+changes	effects	4	0.00200000	2.92178208
+changes	evidence	2	0.00100000	0.84555081
+changes	linear	2	0.00100000	4.79358426
+changes	linear effects	2	0.00100000	4.97590581
+changes	market	2	0.00100000	1.26477575
+changes	non	3	0.00150000	4.54846180
+changes	non linear	2	0.00100000	4.97590581
+changes	non linear effects	2	0.00100000	5.19904936
+changes	output	2	0.00100000	3.38667061
+changes	policy	2	0.00100000	0.95234143
+changes	price	2	0.00100000	2.25461039
+changes	prices	2	0.00100000	1.88486336
+changes	rates	2	0.00100000	1.28203882
+changes	reaction	2	0.00100000	4.57044071
+changes	tax	4	0.00200000	4.18744845
+changing	corporate	2	0.00100000	3.22496834
+changing	markets	2	0.00100000	3.23093851
+changing	relationships	2	0.00100000	7.25032003
+characteristics	evidence	2	0.00100000	1.51052712
+characteristics	firm	2	0.00100000	3.45483084
+characteristics	returns	4	0.00200000	2.93283192
+characteristics	risk	2	0.00100000	1.65560865
+characteristics	stock	4	0.00200000	2.59398156
+characteristics	stock returns	4	0.00200000	4.80797299
+china	evidence	5	0.00250000	2.42681785
+china	financial	2	0.00100000	1.60841296
+china	impact	4	0.00200000	5.50112017
+china	international	3	0.00150000	3.11782370
+china	ownership	2	0.00100000	4.13680472
+china	versus	2	0.00100000	4.99902823
+choice	control	2	0.00100000	3.63940212
+choice	corporate	2	0.00100000	1.40580990
+choice	debt	2	0.00100000	2.41073670
+choice	exchange	3	0.00150000	1.52136328
+choice	exchange rate	2	0.00100000	2.31764628
+choice	income	2	0.00100000	3.89071655
+choice	labor	2	0.00100000	3.78893385
+choice	optimal	3	0.00150000	2.90988729
+choice	portfolio	9	0.00450000	4.98932883
+choice	rate	2	0.00100000	1.39987516
+choice	theory	2	0.00100000	2.25310776
+cities	price	3	0.00150000	5.11681127
+closed	end	3	0.00150000	6.55717285
+closed	end fund	2	0.00100000	7.25032003
+closed	fund	2	0.00100000	4.64763034
+closed	investor	2	0.00100000	4.54226983
+closed end	fund	2	0.00100000	5.45856056
+closed end	investor	2	0.00100000	5.35320004
+collapse	financial	2	0.00100000	3.11249036
+collapse	sudden	2	0.00100000	5.55572431
+collateralized	debt	2	0.00100000	4.22989514
+collateralized	debt obligations	2	0.00100000	8.34893232
+collateralized	obligations	2	0.00100000	7.25032003
+collateralized debt	obligations	2	0.00100000	8.34893232
+commercial	evidence	2	0.00100000	3.70775169
+commitments	loan	2	0.00100000	5.75866515
+commitments	monetary	2	0.00100000	2.59741844
+commitments	monetary policy	2	0.00100000	3.45608006
+commitments	policy	2	0.00100000	2.42824795
+commodity	exporters	2	0.00100000	7.57574243
+commodity	futures	2	0.00100000	5.62983228
+commodity	monetary	2	0.00100000	2.11191063
+commodity	policy	2	0.00100000	1.94274014
+commodity	prices	3	0.00150000	3.28072717
+commodity	pricing	2	0.00100000	2.89825158
+common	factor	2	0.00100000	5.64088212
+common	factors	3	0.00150000	6.29766165
+comovements	prices	3	0.00150000	3.89976638
+comovements	stock	2	0.00100000	2.84529599
+comovements	stock prices	2	0.00100000	6.17987862
+comparing	investment	2	0.00100000	5.38710160
+comparison	evaluation	2	0.00100000	5.08126633
+comparison	experience	2	0.00100000	4.42202070
+comparison	forecasts	2	0.00100000	5.70987499
+comparison	inflation	2	0.00100000	2.63602494
+comparison	international	5	0.00250000	3.47449865
+comparison	performance	2	0.00100000	3.45858319
+comparison	structure	2	0.00100000	2.50104950
+comparison	targeting	2	0.00100000	4.79358426
+compensation	executive	2	0.00100000	7.36810307
+compensation	stock	2	0.00100000	3.40491177
+competition	credit	4	0.00200000	3.31468901
+competition	credit market	2	0.00100000	7.19625281
+competition	evidence	2	0.00100000	1.45645990
+competition	market	3	0.00150000	2.28114994
+competition	markets	2	0.00100000	2.07825900
+competition	tax	2	0.00100000	4.10521035
+competitive	devaluations	2	0.00100000	8.34893232
+competitive	markets	2	0.00100000	3.23093851
+competitive	monetary	2	0.00100000	2.88510051
+composition	equity	2	0.00100000	3.00580094
+composition	evidence	2	0.00100000	2.09831378
+composition	flows	2	0.00100000	4.63943358
+composition	international	2	0.00100000	3.30014526
+composition	international equity	2	0.00100000	7.14495951
+conditional	market	2	0.00100000	1.77560137
+conditional	mean	2	0.00100000	4.17839862
+conditional	models	2	0.00100000	2.80570991
+conditional	pricing	3	0.00150000	2.82414361
+conditional	returns	3	0.00150000	2.49099916
+conditional	risk	3	0.00150000	1.90692308
+conditional	stock	2	0.00100000	1.74668370
+conditional mean	stock	2	0.00100000	4.09805895
+conditioning	information	4	0.00200000	5.23541701
+conditions	credit	2	0.00100000	4.87283363
+conduct	financial	2	0.00100000	3.11249036
+conduct	monetary	2	0.00100000	3.29056562
+consequences	monetary	2	0.00100000	2.59741844
+consequences	origins	2	0.00100000	8.06125025
+consequences	policy	2	0.00100000	2.42824795
+consistent	time	2	0.00100000	5.34490124
+constraints	corporate	3	0.00150000	1.78460676
+constraints	corporate investment	3	0.00150000	5.65580777
+constraints	evidence	2	0.00100000	0.76331272
+constraints	financial	5	0.00250000	1.77748929
+constraints	financing	2	0.00100000	4.55719548
+constraints	investment	4	0.00200000	3.13580980
+constraints	liquidity	3	0.00150000	2.88321905
+constraints	measures	2	0.00100000	6.50310563
+constraints	models	3	0.00150000	2.61811129
+construction	optimal	2	0.00100000	4.03589856
+construction	portfolios	2	0.00100000	6.35650215
+consume	marginal	2	0.00100000	6.04634723
+consume	marginal propensity	2	0.00100000	6.26949078
+consume	precautionary	2	0.00100000	5.25788986
+consume	precautionary saving	2	0.00100000	6.26949078
+consume	propensity	2	0.00100000	6.04634723
+consume	saving	2	0.00100000	5.64088212
+consumer	credit	4	0.00200000	3.36875623
+consumer	data	2	0.00100000	4.47773131
+consumer	effects	2	0.00100000	2.89361120
+consumer	evidence	2	0.00100000	1.51052712
+consumer	information	2	0.00100000	3.44365754
+consumer	market	2	0.00100000	1.92975205
+consumer	prices	2	0.00100000	2.54983966
+consumer	rates	2	0.00100000	1.94701512
+consumer credit	effects	2	0.00100000	4.39768860
+consumer credit	market	2	0.00100000	3.43382945
+consumption	prices	2	0.00100000	1.75133197
+consumption	pricing	3	0.00150000	2.17978659
+consumption	risk	6	0.00300000	1.95571324
+consumption	risk sharing	2	0.00100000	6.45181233
+consumption	sharing	2	0.00100000	5.06551797
+consumption	smoothing	3	0.00150000	6.45181233
+consumption	theory	2	0.00100000	2.17514621
+consumption	time	3	0.00150000	2.75463408
+consumption based	pricing	2	0.00100000	3.67144147
+consumption based asset	pricing	2	0.00100000	4.77005376
+contagion	measuring	2	0.00100000	5.78398296
+contagion	modeling	2	0.00100000	6.96263796
+contagion	sovereign	2	0.00100000	5.74624263
+content	information	2	0.00100000	5.64088212
+continuous	models	2	0.00100000	3.45233707
+continuous	pricing	2	0.00100000	3.06530567
+continuous	time	3	0.00150000	4.04561826
+continuous time	models	2	0.00100000	3.77079080
+continuous time	pricing	2	0.00100000	3.38375940
+contracting	corporate	3	0.00150000	2.53182116
+contracting	corporate finance	2	0.00100000	5.74624263
+contracting	finance	2	0.00100000	3.93613402
+contracting	financial	3	0.00150000	2.01387807
+contracting	optimal	2	0.00100000	3.22496834
+contracting	theory	2	0.00100000	2.97365391
+contracting	venture	2	0.00100000	4.57617138
+contraction	great	2	0.00100000	6.24887149
+contracts	evidence	2	0.00100000	1.91599223
+contracts	financial	4	0.00200000	2.70702525
+contracts	venture	2	0.00100000	4.98163649
+control	corporate	5	0.00250000	2.34949960
+control	evidence	2	0.00100000	0.81737994
+control	interest	3	0.00150000	1.89373375
+control	interest rate	2	0.00100000	3.40017243
+control	monetary	2	0.00100000	1.09334104
+control	money	2	0.00100000	2.27358629
+control	rate	2	0.00100000	1.42727413
+control	some	2	0.00100000	4.07226620
+control	some evidence	2	0.00100000	5.86402567
+control	stock	2	0.00100000	1.20768720
+control	under	2	0.00100000	2.88087218
+controls	emerging	2	0.00100000	2.95530477
+controls	emerging markets	2	0.00100000	4.50590218
+controls	markets	3	0.00150000	2.43243081
+controls	versus	2	0.00100000	4.89366772
+conventional	rates	2	0.00100000	4.14423970
+convergence	price	2	0.00100000	5.11681127
+coordination	monetary	2	0.00100000	3.98371280
+core	inflation	2	0.00100000	4.29425301
+core	measuring	2	0.00100000	6.18944807
+core inflation	measuring	2	0.00100000	6.88259525
+corporate	country	2	0.00100000	1.46137975
+corporate	covid	2	0.00100000	2.93728627
+corporate	credit	4	0.00200000	0.44201683
+corporate	credit risk	2	0.00100000	2.93728627
+corporate	cross	4	0.00200000	0.94770105
+corporate	cross country	2	0.00100000	2.61883254
+corporate	cross sectional	2	0.00100000	3.22496834
+corporate	culture	3	0.00150000	4.32358063
+corporate	debt	7	0.00350000	1.45730642
+corporate	debt maturity	2	0.00100000	3.40728990
+corporate	decisions	2	0.00100000	2.61883254
+corporate	decline	2	0.00100000	3.22496834
+corporate	default	3	0.00150000	1.89583239
+corporate	default risk	2	0.00100000	2.93728627
+corporate	determinants	2	0.00100000	2.18351446
+corporate	development	2	0.00100000	1.64943198
+corporate	diversification	2	0.00100000	1.88123359
+corporate	earnings	3	0.00150000	2.78313559
+corporate	economic	5	0.00250000	1.20563072
+corporate	effects	2	0.00100000	0.00000000
+corporate	equity	4	0.00200000	0.18442205
+corporate	evidence	6	0.00300000	0.00000000
+corporate	finance	11	0.00550000	2.71414272
+corporate	financial	6	0.00300000	0.00000000
+corporate	financial constraints	2	0.00100000	2.93728627
+corporate	financing	4	0.00200000	3.07081766
+corporate	firm	4	0.00200000	1.22123862
+corporate	firms	2	0.00100000	0.79722010
+corporate	foreign	2	0.00100000	0.64727996
+corporate	framework	2	0.00100000	2.71414272
+corporate	governance	19	0.00950000	3.53034999
+corporate	government	2	0.00100000	2.81950323
+corporate	groups	3	0.00150000	2.53182116
+corporate	growth	3	0.00150000	0.85784472
+corporate	held	2	0.00100000	2.93728627
+corporate	history	4	0.00200000	3.40728990
+corporate	implications	2	0.00100000	0.52809144
+corporate	information	2	0.00100000	0.51691814
+corporate	interest	3	0.00150000	0.00000000
+corporate	interest rates	2	0.00100000	0.08947412
+corporate	investment	9	0.00450000	1.76721501
+corporate	investors	2	0.00100000	1.14552680
+corporate	japan	2	0.00100000	1.46137975
+corporate	japanese	2	0.00100000	1.72089094
+corporate	liquidity	5	0.00250000	1.21451967
+corporate	loan	2	0.00100000	2.02099553
+corporate	managerial	3	0.00150000	3.22496834
+corporate	market	5	0.00250000	0.00000000
+corporate	markets	3	0.00150000	0.00000000
+corporate	matter	2	0.00100000	2.71414272
+corporate	maturity	2	0.00100000	2.30867761
+corporate	ownership	5	0.00250000	2.12635605
+corporate	payouts	2	0.00100000	4.32358063
+corporate	performance	3	0.00150000	1.09145958
+corporate	perspective	4	0.00200000	1.75863127
+corporate	policies	4	0.00200000	1.79785198
+corporate	policy	3	0.00150000	0.00000000
+corporate	portfolio	2	0.00100000	1.27905819
+corporate	premia	2	0.00100000	2.37767048
+corporate	rates	3	0.00150000	0.00000000
+corporate	real	3	0.00150000	0.25170892
+corporate	relation	2	0.00100000	2.12635605
+corporate	restructuring	4	0.00200000	3.63043345
+corporate	returns	2	0.00100000	0.00000000
+corporate	risk	9	0.00450000	0.23294664
+corporate	risk premia	2	0.00100000	3.63043345
+corporate	role	3	0.00150000	1.14552680
+corporate	savings	2	0.00100000	2.24413909
+corporate	sectional	2	0.00100000	2.53182116
+corporate	shocks	2	0.00100000	0.72626837
+corporate	stock	2	0.00100000	0.00000000
+corporate	structure	6	0.00300000	0.82707307
+corporate	survey	4	0.00200000	2.18351446
+corporate	tax	4	0.00200000	1.92568535
+corporate	taxes	3	0.00150000	2.85724356
+corporate	theory	3	0.00150000	0.45237962
+corporate	time	2	0.00100000	0.22093726
+corporate	tradeoff	2	0.00100000	2.07228883
+corporate	volatility	2	0.00100000	0.00000000
+corporate	wealth	2	0.00100000	4.32358063
+corporate	why	2	0.00100000	0.92238325
+corporate	widely	2	0.00100000	3.22496834
+corporate	widely held	2	0.00100000	3.22496834
+corporate bond	evidence	2	0.00100000	2.45498873
+corporate bond	market	2	0.00100000	2.87421366
+corporate bond	risk	3	0.00150000	3.00553537
+corporate credit	risk	2	0.00100000	3.85283323
+corporate debt	maturity	2	0.00100000	7.43264159
+corporate finance	survey	2	0.00100000	5.11025387
+corporate financial	policies	2	0.00100000	6.22866878
+corporate governance	cross	2	0.00100000	3.76907994
+corporate governance	development	2	0.00100000	5.16395805
+corporate governance	economic	2	0.00100000	3.80386606
+corporate governance	matter	2	0.00100000	6.22866878
+corporate investment	financial	2	0.00100000	2.55287457
+corporate investment	financial constraints	2	0.00100000	6.80848728
+corporate ownership	held	2	0.00100000	6.55717285
+corporate ownership	history	3	0.00150000	6.73949441
+corporate ownership	widely	2	0.00100000	6.84485492
+corporate ownership	widely held	2	0.00100000	6.84485492
+corporation	public	2	0.00100000	6.37949167
+correlation	returns	2	0.00100000	3.74376213
+correlation	serial	2	0.00100000	8.06125025
+correlations	international	2	0.00100000	4.90958317
+cost	debt	3	0.00150000	3.02592234
+cost	equity	2	0.00100000	1.90718865
+cost	equity capital	2	0.00100000	6.73949441
+cost	evidence	3	0.00150000	1.40516660
+cost	financial	2	0.00100000	1.09758733
+cost	opportunity	2	0.00100000	6.73949441
+cost	risk	3	0.00150000	1.55024813
+costs	crises	2	0.00100000	2.36415676
+costs	currency	2	0.00100000	2.44084938
+costs	currency crises	2	0.00100000	5.57634360
+costs	financial	2	0.00100000	1.03304881
+costs	funding	2	0.00100000	5.75866515
+costs	markets	2	0.00100000	1.55696207
+costs	mispricing	2	0.00100000	5.57634360
+costs	output	2	0.00100000	3.47628277
+costs	prices	3	0.00150000	2.37994063
+costs	trading	3	0.00150000	3.21969128
+costs	transactions	2	0.00100000	4.80315371
+counter	markets	2	0.00100000	3.63640361
+counter	over	2	0.00100000	6.26949078
+counter markets	over	2	0.00100000	6.96263796
+counterparty	risk	3	0.00150000	3.85283323
+countries	crises	2	0.00100000	1.84090862
+countries	crisis	3	0.00150000	2.30867761
+countries	current	2	0.00100000	2.62534722
+countries	developing	8	0.00400000	5.34077752
+countries	economic	2	0.00100000	2.11746710
+countries	empirical	3	0.00150000	2.54078983
+countries	evidence	4	0.00200000	1.10506201
+countries	exchange	2	0.00100000	0.73783203
+countries	financial	4	0.00200000	1.20294785
+countries	fiscal	2	0.00100000	2.41403812
+countries	fiscal adjustments	2	0.00100000	5.05309545
+countries	growth	2	0.00100000	2.28050673
+countries	income	2	0.00100000	3.51265041
+countries	industrial	2	0.00100000	5.45856056
+countries	oecd	4	0.00200000	4.89894477
+countries	panel	2	0.00100000	4.13680472
+countries	shocks	2	0.00100000	2.55439548
+countries	volatility	2	0.00100000	1.62991916
+country	cross	8	0.00400000	3.90261133
+country	development	2	0.00100000	3.91119508
+country	evidence	4	0.00200000	1.53869799
+country	exchange	2	0.00100000	1.17146802
+country	financial	3	0.00150000	1.34890176
+country	financial development	2	0.00100000	4.79358426
+country	funds	2	0.00100000	3.15135652
+country	global	2	0.00100000	2.75670233
+country	rates	2	0.00100000	1.28203882
+country	risk	2	0.00100000	0.99063235
+country evidence	cross	3	0.00150000	5.37851785
+covid	crisis	4	0.00200000	4.50590218
+covid	evidence	2	0.00100000	2.32145733
+crash	investor	3	0.00150000	3.96690568
+crash	investor behavior	2	0.00100000	5.01672781
+crash	market	5	0.00250000	2.55836071
+crash	october	2	0.00100000	4.76541338
+crash	stock	3	0.00150000	2.01861741
+crash	stock market	3	0.00150000	3.93411586
+crash	volatility	2	0.00100000	2.44084938
+creative	destruction	3	0.00150000	9.04207950
+credibility	monetary	2	0.00100000	2.59741844
+credibility	monetary policy	2	0.00100000	3.45608006
+credibility	policy	2	0.00100000	2.42824795
+credit	crisis	6	0.00300000	1.72295068
+credit	crunch	2	0.00100000	4.17968645
+credit	data	2	0.00100000	2.10024491
+credit	default	5	0.00250000	2.95591102
+credit	default swaps	2	0.00100000	4.87283363
+credit	economic	2	0.00100000	0.83859299
+credit	effects	3	0.00150000	0.92158991
+credit	empirical	3	0.00150000	1.26191572
+credit	evidence	14	0.00700000	1.07895087
+credit	finance	3	0.00150000	1.96411273
+credit	financial	3	0.00150000	0.00000000
+credit	firm	4	0.00200000	1.77049162
+credit	firm level	2	0.00100000	4.17968645
+credit	fluctuations	2	0.00100000	3.48653927
+credit	growth	3	0.00150000	1.40709773
+credit	interest	3	0.00150000	0.20939453
+credit	interest rates	2	0.00100000	0.63872712
+credit	lending	3	0.00150000	2.25787385
+credit	level	2	0.00100000	2.67560905
+credit	lines	2	0.00100000	4.17968645
+credit	liquidity	3	0.00150000	1.25294705
+credit	macroeconomic	3	0.00150000	3.02700694
+credit	market	9	0.00450000	1.05634305
+credit	markets	4	0.00200000	0.44798700
+credit	monetary	7	0.00350000	0.66176479
+credit	monetary policy	5	0.00250000	1.18395417
+credit	money	5	0.00250000	1.50553780
+credit	mortgage	2	0.00100000	1.95506290
+credit	policy	5	0.00250000	0.15612207
+credit	price	2	0.00100000	0.54210029
+credit	prices	2	0.00100000	0.17235326
+credit	rates	3	0.00150000	0.00000000
+credit	ratings	5	0.00250000	4.53636139
+credit	real	2	0.00100000	0.39549681
+credit	relationships	2	0.00100000	3.77422134
+credit	risk	9	0.00450000	0.78219965
+credit	shocks	2	0.00100000	1.27552137
+credit	sovereign	3	0.00150000	2.67560905
+credit	spreads	2	0.00100000	2.27014394
+credit	stock	2	0.00100000	0.00000000
+credit	swap	2	0.00100000	4.17968645
+credit	swaps	2	0.00100000	3.77422134
+credit	systemic	2	0.00100000	3.36875623
+credit	trade	6	0.00300000	2.49020583
+credit card	evidence	2	0.00100000	3.70775169
+credit default	swaps	2	0.00100000	8.34893232
+credit markets	evidence	2	0.00100000	3.70775169
+credit risk	market	2	0.00100000	2.74068227
+credit risk	sovereign	2	0.00100000	5.45856056
+credit risk	spreads	2	0.00100000	5.45856056
+crises	currency	7	0.00350000	2.15540195
+crises	developing	2	0.00100000	2.93952090
+crises	developing countries	2	0.00100000	3.75045112
+crises	economic	2	0.00100000	1.10250484
+crises	economies	2	0.00100000	2.09222304
+crises	emerging	6	0.00300000	2.04570303
+crises	emerging market	3	0.00150000	3.67040841
+crises	emerging markets	3	0.00150000	2.90315326
+crises	evidence	2	0.00100000	0.00000000
+crises	experience	2	0.00100000	2.46259683
+crises	external	3	0.00150000	2.86806194
+crises	financial	17	0.00850000	1.63490457
+crises	following	2	0.00100000	3.75045112
+crises	fragility	2	0.00100000	4.44359830
+crises	global	2	0.00100000	1.30810409
+crises	growth	4	0.00200000	1.95869165
+crises	inflation	2	0.00100000	0.67660107
+crises	interest	2	0.00100000	0.06784128
+crises	interest rate	2	0.00100000	1.97974506
+crises	international	2	0.00100000	0.59878405
+crises	latin	2	0.00100000	2.73885021
+crises	lessons	2	0.00100000	2.19230650
+crises	losses	3	0.00150000	4.15591623
+crises	losses following	2	0.00100000	4.44359830
+crises	macroeconomic	2	0.00100000	2.88545368
+crises	market	4	0.00200000	0.50932469
+crises	markets	4	0.00200000	0.71189885
+crises	output	6	0.00300000	3.03668465
+crises	output costs	2	0.00100000	4.03813319
+crises	output losses	3	0.00150000	4.62591986
+crises	output losses following	2	0.00100000	5.13674548
+crises	perspective	3	0.00150000	2.28411405
+crises	policy	5	0.00250000	0.42003392
+crises	policy responses	2	0.00100000	5.13674548
+crises	rate	2	0.00100000	0.00684677
+crises	responses	2	0.00100000	4.03813319
+crises	restructuring	2	0.00100000	3.75045112
+crises	role	2	0.00100000	1.55322654
+crises	shocks	3	0.00150000	1.94489833
+crises	stabilization	3	0.00150000	3.40214443
+crises	stops	2	0.00100000	1.85960075
+crises	sudden	2	0.00100000	1.93807236
+crises	sudden stops	2	0.00100000	2.09222304
+crises	years	2	0.00100000	3.75045112
+crisis	currency	7	0.00350000	2.21770583
+crisis	debt	6	0.00300000	2.17862448
+crisis	default	2	0.00100000	2.36583602
+crisis	developing	2	0.00100000	3.00182479
+crisis	developing countries	2	0.00100000	3.81275500
+crisis	during	4	0.00200000	2.80115409
+crisis	effects	2	0.00100000	0.84234054
+crisis	equity	3	0.00150000	0.77220871
+crisis	evidence	6	0.00300000	0.55786874
+crisis	financial	15	0.00750000	1.57204531
+crisis	global	6	0.00300000	2.46902026
+crisis	global financial	3	0.00150000	4.35175150
+crisis	international	2	0.00100000	0.66108793
+crisis	lessons	2	0.00100000	2.25461039
+crisis	market	3	0.00150000	0.28394650
+crisis	markets	2	0.00100000	0.08105555
+crisis	mexican	2	0.00100000	4.50590218
+crisis	mexican peso	2	0.00100000	5.19904936
+crisis	part	2	0.00100000	3.25313922
+crisis	peso	2	0.00100000	4.50590218
+crisis	policy	4	0.00200000	0.25919425
+crisis	post	2	0.00100000	4.10043708
+crisis	resolution	2	0.00100000	4.10043708
+crisis	risk	3	0.00150000	0.00980309
+crisis	role	2	0.00100000	1.61553043
+crisis	valuation	2	0.00100000	2.52490072
+crisis	view	2	0.00100000	5.19904936
+crisis	vulnerability	3	0.00150000	4.35175150
+crisis	world	2	0.00100000	2.22863490
+crisis evidence	during	2	0.00100000	6.35650215
+crisis part	currency	2	0.00100000	3.60400019
+crisis part	financial	2	0.00100000	2.19619962
+cross	development	2	0.00100000	2.70436920
+cross	equity	2	0.00100000	0.54621209
+cross	evidence	6	0.00300000	0.73733723
+cross	expected	3	0.00150000	2.89361120
+cross	expected returns	3	0.00150000	4.53121999
+cross	factors	2	0.00100000	2.73946052
+cross	financial	2	0.00100000	0.00000000
+cross	financial development	2	0.00100000	3.58675838
+cross	firms	2	0.00100000	1.85215733
+cross	governance	3	0.00150000	2.73946052
+cross	listings	2	0.00100000	3.99222349
+cross	market	2	0.00100000	0.05794988
+cross	pricing	2	0.00100000	0.70102701
+cross	relation	2	0.00100000	3.18129328
+cross	relation between	2	0.00100000	4.68537067
+cross	returns	10	0.00500000	1.97732047
+cross	section	10	0.00500000	4.24711574
+cross	sectional	6	0.00300000	4.68537067
+cross	series	2	0.00100000	4.68537067
+cross	states	2	0.00100000	2.22151743
+cross	stock	5	0.00250000	0.94532293
+cross	stock returns	5	0.00250000	3.15931437
+cross	stocks	3	0.00150000	3.91218078
+cross	time	2	0.00100000	1.27587449
+cross	time series	2	0.00100000	5.37851785
+cross	united	2	0.00100000	2.04631334
+cross	united states	2	0.00100000	2.67046765
+cross country	development	2	0.00100000	5.06864787
+cross country	evidence	3	0.00150000	2.40846871
+cross country	financial	2	0.00100000	2.10088944
+cross country	financial development	2	0.00100000	5.95103705
+cross listings	states	2	0.00100000	5.19193190
+cross listings	united	2	0.00100000	5.01672781
+cross listings	united states	2	0.00100000	5.64088212
+cross section	expected	2	0.00100000	4.20579759
+cross section	expected returns	2	0.00100000	5.84340638
+cross section	factors	2	0.00100000	4.45711202
+cross section	returns	6	0.00300000	3.18414634
+cross section	stock	3	0.00150000	2.15214880
+cross section	stock returns	3	0.00150000	4.36614024
+cross section	stocks	3	0.00150000	5.62983228
+cross sectional	evidence	2	0.00100000	2.60913941
+cross sectional	returns	2	0.00100000	3.33829702
+currencies	east	2	0.00100000	5.75866515
+currencies	east asian	2	0.00100000	7.14495951
+currencies	emerging	2	0.00100000	3.64845195
+currencies	major	2	0.00100000	7.83810669
+currency	digital	2	0.00100000	3.82714374
+currency	dynamic	2	0.00100000	2.14538517
+currency	effects	2	0.00100000	0.85672928
+currency	emerging	2	0.00100000	1.02378336
+currency	exchange	5	0.00250000	0.71585313
+currency	exchange rates	3	0.00150000	1.81224072
+currency	exposures	2	0.00100000	3.60400019
+currency	financial	6	0.00300000	0.67014332
+currency	financial crisis	4	0.00200000	3.70936071
+currency	financial crisis part	2	0.00100000	3.82714374
+currency	foreign	2	0.00100000	1.53713743
+currency	funds	2	0.00100000	1.77945090
+currency	global	3	0.00150000	1.79026181
+currency	global financial	2	0.00100000	3.96067513
+currency	global financial crisis	2	0.00100000	5.21343810
+currency	international	8	0.00400000	2.06177103
+currency	local	2	0.00100000	4.52029092
+currency	managers	2	0.00100000	4.11482581
+currency	market	3	0.00150000	0.29833523
+currency	markets	4	0.00200000	0.78859147
+currency	optimal	4	0.00200000	1.88123359
+currency	output	2	0.00100000	2.01476498
+currency	output costs	2	0.00100000	4.11482581
+currency	part	2	0.00100000	3.26752795
+currency	policy	2	0.00100000	0.00000000
+currency	price	2	0.00100000	0.88270476
+currency	pricing	2	0.00100000	0.53594725
+currency	rate	2	0.00100000	0.08353939
+currency	rates	3	0.00150000	0.31559830
+currency	regimes	2	0.00100000	1.82904784
+currency	returns	2	0.00100000	0.20280281
+currency	risk	2	0.00100000	0.00000000
+currency	role	3	0.00150000	2.03538427
+currency	trade	5	0.00250000	2.64848874
+currency	trade wars	2	0.00100000	4.11482581
+currency	unions	2	0.00100000	5.21343810
+currency	wars	2	0.00100000	3.82714374
+currency	years	2	0.00100000	3.82714374
+currency area	optimal	2	0.00100000	5.42219292
+currency crises	output	2	0.00100000	5.15025920
+currency crises	output costs	2	0.00100000	7.25032003
+currency exposures	financial	2	0.00100000	3.11249036
+currency exposures	international	2	0.00100000	4.21643599
+currency wars	trade	2	0.00100000	4.86769223
+currency wars	trade wars	2	0.00100000	7.25032003
+currency wars	wars	2	0.00100000	6.96263796
+current	debt	2	0.00100000	1.80214691
+current	deficit	2	0.00100000	4.82257179
+current	deficits	3	0.00150000	4.82257179
+current	empirical	2	0.00100000	1.90480106
+current	financial	2	0.00100000	0.27927701
+current	global	2	0.00100000	2.09254269
+current	imbalances	2	0.00100000	4.12942461
+current	industrial	2	0.00100000	5.22803690
+current	model	2	0.00100000	1.64451796
+current	real	2	0.00100000	1.44384727
+current	surpluses	2	0.00100000	4.82257179
+current	sustainability	2	0.00100000	4.53488972
+current	theory	2	0.00100000	1.64451796
+current	world	2	0.00100000	2.95076962
+current account	debt	2	0.00100000	2.76355807
+current account	deficit	2	0.00100000	5.78398296
+current account	deficits	3	0.00150000	5.78398296
+current account	global	2	0.00100000	3.05395385
+current account	imbalances	2	0.00100000	5.09083578
+current account	model	2	0.00100000	2.60592913
+current account	real	2	0.00100000	2.40525843
+current account	surpluses	2	0.00100000	5.78398296
+current account	sustainability	2	0.00100000	5.49630089
+current account	world	3	0.00150000	4.31764589
+curve	phillips	2	0.00100000	9.44754461
+curves	yield	2	0.00100000	7.36810307
+cycle	cycles	2	0.00100000	3.60981416
+cycle	monetary	2	0.00100000	1.34465547
+cycle	money	3	0.00150000	2.93036582
+cycle	over	4	0.00200000	5.01672781
+cycle	policy	2	0.00100000	1.17548498
+cycle	real	2	0.00100000	2.33115046
+cycle	real business	2	0.00100000	5.89219655
+cycles	equilibrium	2	0.00100000	3.11337727
+cycles	financial	2	0.00100000	0.60696442
+cycles	global	2	0.00100000	2.42023009
+cycles	international	2	0.00100000	1.71091005
+cycles	international business	2	0.00100000	6.24887149
+cycles	market	2	0.00100000	0.92830351
+cycles	monetary	2	0.00100000	0.78503968
+cycles	monetary policy	2	0.00100000	1.64370130
+cycles	policy	2	0.00100000	0.61586920
+cycles	political	2	0.00100000	4.54412340
+cycles	real	4	0.00200000	2.46468186
+cycles	real business	3	0.00150000	5.73804587
+cycles	real business cycle	2	0.00100000	6.24887149
+cycles	theory	2	0.00100000	1.97220537
+daily	data	2	0.00100000	4.72904574
+daily	flows	2	0.00100000	4.30296134
+daily	fund	2	0.00100000	4.20579759
+daily	intra	2	0.00100000	6.80848728
+daily	market	2	0.00100000	2.18106648
+daily	volatility	2	0.00100000	2.97984588
+dark	internal	2	0.00100000	4.62928121
+dark	internal capital	2	0.00100000	5.64088212
+dark	internal capital markets	2	0.00100000	6.33402930
+dark	markets	2	0.00100000	2.31464777
+dark	side	3	0.00150000	5.82320367
+dark side	internal	2	0.00100000	4.85242476
+dark side	internal capital	2	0.00100000	5.86402567
+dark side	internal capital markets	2	0.00100000	6.55717285
+dark side	markets	2	0.00100000	2.53779133
+data	evidence	9	0.00450000	2.43924037
+data	factors	2	0.00100000	4.03589856
+data	frequency	3	0.00150000	5.69412663
+data	high	3	0.00150000	5.13451084
+data	high frequency	3	0.00150000	6.67495588
+data	panel	2	0.00100000	4.66005286
+data	policy	2	0.00100000	1.04195359
+data	volatility	2	0.00100000	2.15316731
+debt	dynamic	2	0.00100000	2.26045450
+debt	economic	2	0.00100000	1.29426679
+debt	economic activity	2	0.00100000	3.31360441
+debt	equity	4	0.00200000	1.18934885
+debt	equity returns	2	0.00100000	3.94221307
+debt	evidence	2	0.00100000	0.00000000
+debt	fiscal	2	0.00100000	1.59083781
+debt	interest	2	0.00100000	0.25960323
+debt	interest rates	2	0.00100000	1.09440093
+debt	international	3	0.00150000	1.19601110
+debt	management	2	0.00100000	2.88616040
+debt	markets	3	0.00150000	0.61597873
+debt	maturity	6	0.00300000	4.41221670
+debt	model	2	0.00100000	1.05184131
+debt	obligations	2	0.00100000	4.22989514
+debt	optimal	3	0.00150000	1.70862085
+debt	policies	2	0.00100000	2.10963161
+debt	policy	5	0.00250000	0.61179587
+debt	public	4	0.00200000	2.95360168
+debt	quantitative	2	0.00100000	3.62375934
+debt	rates	4	0.00200000	0.71834970
+debt	returns	2	0.00100000	0.31787214
+debt	short	2	0.00100000	1.91078075
+debt	sovereign	4	0.00200000	3.41896493
+debt	structure	2	0.00100000	0.73338758
+debt	sustainability	2	0.00100000	3.94221307
+debt	tax	3	0.00150000	2.64293009
+debt	taxes	2	0.00100000	3.45670526
+debt	theory	7	0.00350000	2.30460428
+debt	why	2	0.00100000	1.92731005
+debt maturity	theory	3	0.00150000	4.66005286
+decentralized	investment	3	0.00150000	4.53980374
+decentralized	investment management	2	0.00100000	8.19478164
+decentralized	management	2	0.00100000	5.75243460
+decentralized investment	management	2	0.00100000	7.00519757
+decision	making	2	0.00100000	9.44754461
+decisions	financing	2	0.00100000	5.79688637
+decisions	investment	4	0.00200000	4.37550068
+decisions	policy	3	0.00150000	2.51525933
+default	evidence	2	0.00100000	0.87453835
+default	market	2	0.00100000	1.29376329
+default	model	3	0.00150000	2.74313025
+default	risk	5	0.00250000	1.93591062
+default	sovereign	2	0.00100000	4.01164158
+default	spreads	2	0.00100000	4.01164158
+default	swaps	2	0.00100000	5.51571897
+default	yield	2	0.00100000	4.53488972
+default	yield spreads	2	0.00100000	5.51571897
+default risk	spreads	2	0.00100000	5.45856056
+default risk	yield	2	0.00100000	5.98180870
+default risk	yield spreads	2	0.00100000	6.96263796
+deflation	during	2	0.00100000	5.10373919
+deflation	prices	3	0.00150000	3.89976638
+demand	exchange	2	0.00100000	1.06325443
+demand	exchange rate	2	0.00100000	2.26500254
+demand	foreign	2	0.00100000	2.80082947
+demand	functions	2	0.00100000	5.09083578
+demand	inflation	2	0.00100000	2.01698573
+demand	monetary	2	0.00100000	1.01329834
+demand	monetary policy	2	0.00100000	1.87195996
+demand	money	6	0.00300000	3.29215587
+demand	policy	2	0.00100000	0.84412785
+demand	rate	2	0.00100000	1.34723143
+demand	shocks	3	0.00150000	3.28528299
+demand	supply	3	0.00150000	4.63130345
+demand	variability	2	0.00100000	5.09083578
+deposit	federal	2	0.00100000	4.27706061
+deposit	insurance	7	0.00350000	6.42364146
+deposit	markets	2	0.00100000	2.25010925
+deposit	risk	2	0.00100000	1.77339169
+deposit insurance	federal	2	0.00100000	6.35650215
+depression	during	4	0.00200000	5.10373919
+depression	great	8	0.00400000	5.68925570
+depression	lessons	2	0.00100000	4.55719548
+design	security	2	0.00100000	7.94346721
+destabilize	investors	2	0.00100000	5.57634360
+destabilize	stock	2	0.00100000	3.40491177
+destabilize stock	investors	2	0.00100000	6.26949078
+determinants	integration	2	0.00100000	4.41710669
+determinants	japan	2	0.00100000	4.44527756
+determinants	leverage	2	0.00100000	5.51571897
+determinants	market	2	0.00100000	1.98691047
+determinants	real	3	0.00150000	3.23560674
+determinants	term	2	0.00100000	2.91922126
+determination	interest	3	0.00150000	2.83819536
+determination	interest rate	2	0.00100000	4.34463404
+determination	models	2	0.00100000	3.21117502
+determination	rate	3	0.00150000	2.77720085
+determination	structural	2	0.00100000	4.89894477
+determination	structural models	2	0.00100000	5.70987499
+devaluation	exchange rates	2	0.00100000	4.94773494
+devaluation	rates	2	0.00100000	3.45109252
+developing	financial	2	0.00100000	1.60841296
+developing	inflation	2	0.00100000	2.79017562
+developing countries	financial	2	0.00100000	2.41934317
+development	economic	2	0.00100000	2.73915532
+development	financial	9	0.00450000	2.63556628
+development	governance	2	0.00100000	3.72887352
+development	institutions	2	0.00100000	4.28848931
+different	time	2	0.00100000	4.65175406
+different	welfare	2	0.00100000	6.35650215
+differentials	returns	2	0.00100000	4.43690931
+dimensions	monetary	2	0.00100000	3.98371280
+direct	investment	2	0.00100000	5.38710160
+directors	independent	2	0.00100000	8.75439743
+directors	monitoring	2	0.00100000	8.06125025
+disasters	rare	2	0.00100000	9.44754461
+discipline	exchange	2	0.00100000	2.64737454
+discipline	exchange rates	2	0.00100000	4.25458776
+discipline	inflation	2	0.00100000	3.60110583
+discipline	rates	2	0.00100000	2.75794534
+discount	investment	2	0.00100000	4.28848931
+discount	rates	2	0.00100000	3.04562741
+discount	returns	2	0.00100000	3.33829702
+discretion	monetary	2	0.00100000	2.59741844
+discretion	monetary policy	2	0.00100000	3.45608006
+discretion	policy	2	0.00100000	2.42824795
+discretion	rules	2	0.00100000	5.32041022
+disposition	effect	2	0.00100000	7.36810307
+distress	financial	4	0.00200000	3.80563754
+distribution	price	2	0.00100000	5.11681127
+diversification	effects	2	0.00100000	2.64848874
+diversification	firm	3	0.00150000	3.61517349
+diversification	geographic	2	0.00100000	5.90658528
+diversification	international	5	0.00250000	3.38352687
+diversification	international portfolio	2	0.00100000	7.00519757
+diversification	markets	2	0.00100000	1.88720376
+diversification	portfolio	3	0.00150000	4.36614024
+diversified	evidence	2	0.00100000	3.70775169
+dividend	price	2	0.00100000	3.41206317
+dividend	ratio	2	0.00100000	7.04964933
+dividend	returns	2	0.00100000	2.73216122
+dividend	risk	2	0.00100000	2.14808514
+dividend	stock	3	0.00150000	2.79877597
+dividends	prices	3	0.00150000	3.64845195
+dividends	stock	2	0.00100000	2.59398156
+divisional	investment	2	0.00100000	5.38710160
+dollar	exchange	2	0.00100000	2.64737454
+dollar	exchange rate	2	0.00100000	3.84912265
+dollar	rate	2	0.00100000	2.93135153
+dollar	yen	2	0.00100000	6.67495588
+dollarization	stops	2	0.00100000	5.07178759
+dollarization	sudden	2	0.00100000	5.15025920
+dollarization	sudden stops	2	0.00100000	5.30440988
+domestic	effects	3	0.00150000	3.24500909
+domestic	emerging	2	0.00100000	3.00659807
+domestic	exchange	2	0.00100000	1.78237710
+domestic	external	3	0.00150000	4.92756927
+domestic	international	2	0.00100000	2.65829137
+domestic	policies	2	0.00100000	3.97737698
+domestic	shocks	2	0.00100000	3.59894055
+duration	equity	2	0.00100000	3.92209167
+duration	rates	2	0.00100000	3.45109252
+during	estimates	2	0.00100000	5.66335497
+during	evidence	4	0.00200000	1.30985642
+during	financial	2	0.00100000	0.71459508
+during	great	6	0.00300000	4.25644132
+during	great depression	4	0.00200000	6.35650215
+during	market	5	0.00250000	1.95222491
+during	policy	2	0.00100000	0.72349986
+during	prices	2	0.00100000	1.65602179
+during	risk	2	0.00100000	0.76179077
+dynamic	equilibrium	2	0.00100000	3.24399746
+dynamic	financial	2	0.00100000	0.73758460
+dynamic	markets	2	0.00100000	1.26149786
+dynamic	model	5	0.00250000	3.01911628
+dynamic	monetary	2	0.00100000	0.91565987
+dynamic	optimal	3	0.00150000	2.75960509
+dynamic	price	2	0.00100000	2.04875833
+dynamic	properties	2	0.00100000	6.37949167
+dynamic	return	3	0.00150000	3.09607733
+dynamic	structure	2	0.00100000	1.78437182
+dynamic	trading	3	0.00150000	2.92422707
+dynamic	volatility	4	0.00200000	2.55085028
+dynamics	exchange	4	0.00200000	1.95422736
+dynamics	exchange rate	4	0.00200000	3.15597547
+dynamics	firm	2	0.00100000	2.87946670
+dynamics	leverage	2	0.00100000	4.88319642
+dynamics	liquidity	2	0.00100000	2.64960419
+dynamics	price	3	0.00150000	2.74968765
+dynamics	rate	5	0.00250000	2.46134790
+dynamics	risk	3	0.00150000	1.48570961
+dynamics	trade	2	0.00100000	3.19371580
+earnings	premium	2	0.00100000	4.15173037
+earnings	quality	2	0.00100000	5.89219655
+earnings	returns	3	0.00150000	2.89646427
+earnings	stock	2	0.00100000	2.15214880
+easing	quantitative	3	0.00150000	7.74279651
+east	financial	3	0.00150000	2.13166110
+east asian	financial	2	0.00100000	3.11249036
+economic	effects	2	0.00100000	1.05659514
+economic	evidence	2	0.00100000	0.00000000
+economic	financial	7	0.00350000	1.02415987
+economic	financial crises	2	0.00100000	3.27323781
+economic	financial integration	2	0.00100000	3.80386606
+economic	fluctuations	2	0.00100000	4.02700961
+economic	global	4	0.00200000	2.27780975
+economic	governance	2	0.00100000	2.36878153
+economic	growth	8	0.00400000	2.92839732
+economic	income	2	0.00100000	2.77424664
+economic	inflation	2	0.00100000	0.95315955
+economic	integration	2	0.00100000	2.52293221
+economic	latin	2	0.00100000	3.01540870
+economic	macro	2	0.00100000	2.77424664
+economic	market	2	0.00100000	0.09273599
+economic	model	2	0.00100000	1.13663785
+economic	monetary	5	0.00250000	0.86576290
+economic	monetary policy	3	0.00150000	1.21359889
+economic	money	2	0.00100000	1.12971741
+economic	performance	3	0.00150000	2.18118292
+economic	policy	4	0.00200000	0.47344886
+economic	political	2	0.00100000	3.70855588
+economic	prices	2	0.00100000	0.71282360
+economic	real	3	0.00150000	1.34143226
+economic	risk	2	0.00100000	0.00000000
+economic	shocks	4	0.00200000	2.50913889
+economic	stock	3	0.00150000	0.46928342
+economic	uncertainty	3	0.00150000	3.07792905
+economic	why	3	0.00150000	2.41757170
+economic activity	inflation	2	0.00100000	2.97249717
+economic activity	monetary	2	0.00100000	1.96880978
+economic activity	money	2	0.00100000	3.14905502
+economic activity	policy	2	0.00100000	1.79963929
+economic activity	real	3	0.00150000	3.36076988
+economic activity	why	2	0.00100000	4.03144420
+economic growth	financial	2	0.00100000	3.11249036
+economic growth	shocks	2	0.00100000	5.15708517
+economic performance	monetary	2	0.00100000	3.98371280
+economics	financial	2	0.00100000	2.41934317
+economics	supervision	2	0.00100000	6.96263796
+economies	emerging	8	0.00400000	3.59966179
+economies	emerging market	2	0.00100000	4.53121999
+economies	evidence	2	0.00100000	0.66322926
+economies	exchange	3	0.00150000	1.39461157
+economies	financial	2	0.00100000	0.76111510
+economies	fiscal	2	0.00100000	2.66535255
+economies	market	3	0.00150000	1.48791930
+economies	monetary	4	0.00200000	1.63233754
+economies	monetary policy	2	0.00100000	1.79785198
+economies	open	2	0.00100000	3.18414634
+economies	optimal	2	0.00100000	2.37767048
+economies	policy	2	0.00100000	0.77001988
+economies	small	2	0.00100000	3.45858319
+economy	exchange	2	0.00100000	0.55242881
+economy	impacts	2	0.00100000	5.96630452
+economy	inflation	2	0.00100000	1.50616010
+economy	interest	2	0.00100000	0.89740032
+economy	macro	3	0.00150000	3.73271230
+economy	model	3	0.00150000	2.09510351
+economy	models	2	0.00100000	1.67584508
+economy	monetary	2	0.00100000	0.50247271
+economy	new	2	0.00100000	2.70820798
+economy	open	14	0.00700000	4.69333884
+economy	policy	4	0.00200000	1.02644941
+economy	political	5	0.00250000	5.17784716
+economy	price	2	0.00100000	1.63557118
+economy	price setting	2	0.00100000	3.88686298
+economy	rate	2	0.00100000	0.83640580
+economy	revisited	2	0.00100000	2.85278921
+economy	sector	2	0.00100000	3.88686298
+economy	setting	2	0.00100000	3.52395748
+economy	small	2	0.00100000	3.02186554
+economy	small open	2	0.00100000	5.96630452
+economy macro	open	2	0.00100000	6.22866878
+effect	evidence	3	0.00150000	2.03377526
+effect	fisher	2	0.00100000	7.36810307
+effect	news	2	0.00100000	5.42219292
+effect	prices	2	0.00100000	2.66762270
+effect	real	3	0.00150000	3.29623136
+effect	standing	2	0.00100000	7.36810307
+effective	exchange	3	0.00150000	3.52284328
+effective	rates	2	0.00100000	3.22794897
+effects	emerging	2	0.00100000	0.90118104
+effects	evidence	7	0.00350000	0.60380584
+effects	exchange	4	0.00200000	0.37010725
+effects	exchange rates	3	0.00150000	1.68963840
+effects	financial	3	0.00150000	0.00000000
+effects	firm	2	0.00100000	1.29534659
+effects	fiscal	2	0.00100000	1.35316616
+effects	geographic	2	0.00100000	3.99222349
+effects	information	2	0.00100000	1.28417329
+effects	interest	3	0.00150000	0.42739669
+effects	interest rates	3	0.00150000	1.26219438
+effects	international	5	0.00250000	1.46916508
+effects	international evidence	2	0.00100000	5.09083578
+effects	large	2	0.00100000	2.89361120
+effects	linear	2	0.00100000	3.29907631
+effects	macroeconomic	2	0.00100000	2.83954398
+effects	market	3	0.00150000	0.17573291
+effects	markets	2	0.00100000	0.00000000
+effects	modern	2	0.00100000	4.39768860
+effects	monetary	6	0.00300000	0.72561626
+effects	monetary policy	6	0.00300000	1.58427788
+effects	money	3	0.00150000	1.21271433
+effects	multilateral	2	0.00100000	5.09083578
+effects	non	4	0.00200000	3.34163593
+effects	non linear	2	0.00100000	3.48139787
+effects	output	2	0.00100000	1.89216266
+effects	policy	9	0.00450000	0.96191088
+effects	rates	3	0.00150000	0.19299598
+effects	real	2	0.00100000	0.61349897
+effects	relevance	2	0.00100000	2.89361120
+effects	sheet	3	0.00150000	2.93135153
+effects	stops	2	0.00100000	1.81369105
+effects	structure	2	0.00100000	0.49571593
+effects	sudden	2	0.00100000	1.89216266
+effects	sudden stops	2	0.00100000	2.04631334
+effects	tax	4	0.00200000	2.69294051
+effects	tax changes	3	0.00150000	3.48139787
+effects	theory	2	0.00100000	0.81416966
+effects	under	2	0.00100000	1.41453511
+effects	valuation	2	0.00100000	2.41668713
+effects	volatility	2	0.00100000	0.56904720
+efficiency	estimation	2	0.00100000	4.77005376
+efficiency	financial	2	0.00100000	0.73758460
+efficiency	information	2	0.00100000	2.57282918
+efficiency	market	13	0.00650000	2.93072587
+efficiency	mean	2	0.00100000	3.46172094
+efficiency	mean variance	2	0.00100000	4.77005376
+efficiency	returns	2	0.00100000	1.36885638
+efficiency	short	2	0.00100000	2.96176499
+efficiency	stock	3	0.00150000	1.43547113
+efficiency	stock market	3	0.00150000	3.35096958
+efficiency	systems	2	0.00100000	5.68634449
+efficiency	testing	2	0.00100000	4.58773220
+efficiency	variance	2	0.00100000	4.12819987
+emerging	equity	2	0.00100000	0.42558411
+emerging	exchange	4	0.00200000	0.53716134
+emerging	exchange rate	2	0.00100000	1.04576227
+emerging	external	3	0.00150000	2.98920632
+emerging	external factors	2	0.00100000	5.25788986
+emerging	factors	2	0.00100000	2.61883254
+emerging	financial	8	0.00400000	1.00227716
+emerging	financial crises	3	0.00150000	3.52328881
+emerging	flows	2	0.00100000	2.05921675
+emerging	foreign	2	0.00100000	1.58158919
+emerging	investors	2	0.00100000	2.07983603
+emerging	lessons	3	0.00150000	2.71891599
+emerging	market	14	0.00700000	1.88323204
+emerging	market crises	2	0.00100000	5.25788986
+emerging	market economies	2	0.00100000	5.25788986
+emerging	markets	19	0.00950000	2.39118785
+emerging	monetary	5	0.00250000	0.71034879
+emerging	monetary policy	4	0.00200000	1.34586686
+emerging	policy	4	0.00200000	0.31803475
+emerging	rate	2	0.00100000	0.12799115
+emerging	returns	2	0.00100000	0.24725457
+emerging	risk	2	0.00100000	0.00000000
+emerging	shocks	2	0.00100000	1.66057760
+emerging	volatility	2	0.00100000	0.73610129
+emerging economies	exchange	3	0.00150000	3.18637104
+emerging economies	monetary	2	0.00100000	2.73094983
+emerging market	investors	2	0.00100000	4.39768860
+emerging market	monetary	2	0.00100000	2.11191063
+emerging market	monetary policy	2	0.00100000	2.97057224
+emerging market	policy	2	0.00100000	1.94274014
+emerging markets	financial	6	0.00300000	2.26519250
+emerging markets	financial crises	3	0.00150000	5.07388622
+emerging markets	flows	2	0.00100000	3.60981416
+emerging markets	lessons	2	0.00100000	3.86404830
+emerging markets	risk	2	0.00100000	1.21377590
+emerging markets	shocks	2	0.00100000	3.21117502
+empirical	equity	2	0.00100000	0.59885583
+empirical	evaluation	2	0.00100000	3.41625857
+empirical	evidence	9	0.00450000	1.19544607
+empirical	exchange	2	0.00100000	0.01728588
+empirical	exchange rates	2	0.00100000	1.62449910
+empirical	expectations	2	0.00100000	1.80682065
+empirical	financial	2	0.00100000	0.00000000
+empirical	foundations	2	0.00100000	3.48525144
+empirical	inflation	2	0.00100000	0.97101717
+empirical	interest	2	0.00100000	0.36225738
+empirical	market	3	0.00150000	0.51605872
+empirical	models	2	0.00100000	1.14070215
+empirical	option	2	0.00100000	3.17986979
+empirical	prices	2	0.00100000	0.73068122
+empirical	pricing	8	0.00400000	2.13996510
+empirical	pricing models	2	0.00100000	3.41625857
+empirical	pricing theory	2	0.00100000	4.04486723
+empirical	rates	3	0.00150000	0.53332179
+empirical	real	3	0.00150000	1.35928988
+empirical	returns	2	0.00100000	0.42052629
+empirical	risk	3	0.00150000	0.24191531
+empirical	stock	3	0.00150000	0.48714104
+empirical	stock prices	2	0.00100000	3.41625857
+empirical	tests	4	0.00200000	3.63940212
+empirical	theoretical	2	0.00100000	4.73801441
+empirical	theory	5	0.00250000	2.07078620
+empirical	volatility	2	0.00100000	0.90937301
+empirical analysis	financial	2	0.00100000	3.80563754
+empirical asset	pricing	2	0.00100000	4.77005376
+empirical evidence	equity	2	0.00100000	3.51662656
+empirical evidence	market	2	0.00100000	3.02836434
+empirical evidence	real	2	0.00100000	3.87159550
+empirical foundations	pricing	2	0.00100000	2.97829429
+empirical foundations	pricing theory	2	0.00100000	6.26949078
+empirical foundations	theory	2	0.00100000	3.37911902
+empirical tests	theory	2	0.00100000	5.17087849
+emu	evidence	2	0.00100000	3.01460451
+emu	markets	2	0.00100000	3.63640361
+end	fund	3	0.00150000	4.76541338
+end	fund puzzle	2	0.00100000	7.65578514
+end	investor	2	0.00100000	4.25458776
+end	puzzle	2	0.00100000	4.45711202
+end fund	puzzle	2	0.00100000	5.55572431
+endogenous	exchange	2	0.00100000	2.24190943
+endogenous	exchange rate	2	0.00100000	3.44365754
+endogenous	price	2	0.00100000	3.32505180
+endogenous	price setting	2	0.00100000	5.57634360
+endogenous	rate	2	0.00100000	2.52588642
+endogenous	setting	2	0.00100000	5.21343810
+endowment	university	2	0.00100000	9.44754461
+entrepreneurial	public	2	0.00100000	6.37949167
+entry	regulation	2	0.00100000	7.00519757
+equilibrium	excess	2	0.00100000	4.52029092
+equilibrium	excess volatility	2	0.00100000	6.31205039
+equilibrium	exchange	3	0.00150000	1.30363979
+equilibrium	financial	2	0.00100000	0.67014332
+equilibrium	general	5	0.00250000	5.52359303
+equilibrium	market	2	0.00100000	0.99148242
+equilibrium	markets	3	0.00150000	1.59952169
+equilibrium	mean	2	0.00100000	3.39427966
+equilibrium	mean reversion	2	0.00100000	5.05928742
+equilibrium	prices	3	0.00150000	2.01703513
+equilibrium	reversion	2	0.00100000	4.60730230
+equilibrium	volatility	3	0.00150000	2.19572692
+equilibrium asset	prices	3	0.00150000	4.74706424
+equity	evidence	9	0.00450000	0.37952333
+equity	expected	2	0.00100000	1.72486709
+equity	financial	2	0.00100000	0.00000000
+equity	financing	3	0.00150000	3.07479381
+equity	flow	3	0.00150000	2.45575460
+equity	flows	4	0.00200000	2.10971291
+equity	foreign	2	0.00100000	0.93893818
+equity	fundamental	2	0.00100000	3.92209167
+equity	funds	5	0.00250000	2.09754238
+equity	implications	2	0.00100000	0.81974966
+equity	inflation	2	0.00100000	0.15509443
+equity	institutional	3	0.00150000	2.76941216
+equity	interest	2	0.00100000	0.00000000
+equity	interest rates	2	0.00100000	0.38113234
+equity	international	5	0.00250000	0.99356814
+equity	investing	2	0.00100000	3.92209167
+equity	investment	3	0.00150000	0.96026095
+equity	investor	3	0.00150000	1.61950657
+equity	investors	3	0.00150000	1.84265013
+equity	liquidity	2	0.00100000	0.58988716
+equity	long	2	0.00100000	0.50436498
+equity	loss	2	0.00100000	2.47517268
+equity	loss aversion	2	0.00100000	2.66932870
+equity	market	3	0.00150000	0.00000000
+equity	markets	7	0.00350000	0.75000800
+equity	myopic	2	0.00100000	2.41801427
+equity	myopic loss	2	0.00100000	2.66932870
+equity	myopic loss aversion	2	0.00100000	2.82347938
+equity	new	2	0.00100000	1.35714231
+equity	offerings	2	0.00100000	4.61523885
+equity	ownership	2	0.00100000	1.50172354
+equity	performance	2	0.00100000	0.97765269
+equity	persistence	2	0.00100000	2.74343667
+equity	perspective	3	0.00150000	1.76260742
+equity	premium	14	0.00700000	3.21124491
+equity	premium puzzle	5	0.00250000	3.39146342
+equity	price	2	0.00100000	0.28450551
+equity	prices	2	0.00100000	0.00000000
+equity	pricing	2	0.00100000	0.00000000
+equity	private	17	0.00850000	3.40540092
+equity	public	3	0.00150000	1.95265102
+equity	purchases	2	0.00100000	3.92209167
+equity	puzzle	6	0.00300000	2.51517802
+equity	quality	2	0.00100000	3.00580094
+equity	rates	2	0.00100000	0.00000000
+equity	return	3	0.00150000	1.33182450
+equity	returns	14	0.00700000	1.55051370
+equity	risk	10	0.00500000	0.62996538
+equity	role	2	0.00100000	1.03171991
+equity	structural	2	0.00100000	2.01254916
+equity	structure	4	0.00200000	0.71326618
+equity	term	2	0.00100000	0.22698166
+equity	term structure	2	0.00100000	1.45823843
+equity	time	3	0.00150000	0.91806059
+equity	understanding	2	0.00100000	3.92209167
+equity	volatility	4	0.00200000	0.78659745
+equity funds	private	2	0.00100000	6.09764052
+equity markets	investor	2	0.00100000	6.04634723
+equity premium	evidence	2	0.00100000	1.26540466
+equity premium	loss	2	0.00100000	4.86513141
+equity premium	loss aversion	2	0.00100000	5.05928742
+equity premium	myopic	2	0.00100000	4.80797299
+equity premium	myopic loss	2	0.00100000	5.05928742
+equity premium	myopic loss aversion	2	0.00100000	5.21343810
+equity premium	new	2	0.00100000	3.74710103
+equity premium	puzzle	5	0.00250000	4.72281519
+equity premium	risk	2	0.00100000	1.41048619
+equity premium puzzle	loss	2	0.00100000	5.51571897
+equity premium puzzle	loss aversion	2	0.00100000	5.70987499
+equity premium puzzle	myopic	2	0.00100000	5.45856056
+equity premium puzzle	myopic loss	2	0.00100000	5.70987499
+equity premium puzzle	myopic loss aversion	2	0.00100000	5.86402567
+equity returns	interest	2	0.00100000	2.99234604
+equity returns	interest rates	2	0.00100000	3.82714374
+equity returns	rates	2	0.00100000	2.75794534
+estate	information	2	0.00100000	3.84912265
+estate	markets	2	0.00100000	2.53779133
+estate	real	8	0.00400000	4.56474268
+estate markets	real	2	0.00100000	4.97020779
+estimates	rates	2	0.00100000	3.45109252
+estimating	exchange	2	0.00100000	2.16186672
+estimating	model	2	0.00100000	3.29907631
+estimating	pricing	2	0.00100000	2.89825158
+estimating	using	3	0.00150000	6.47713014
+estimation	facto	2	0.00100000	6.45181233
+estimation	truncation	2	0.00100000	7.83810669
+estimation	volatility	2	0.00100000	3.31631812
+euro	international	2	0.00100000	3.65682020
+euro	monetary	2	0.00100000	2.73094983
+europe	evidence	2	0.00100000	3.01460451
+europe	fiscal	2	0.00100000	5.01672781
+european	exchange	2	0.00100000	1.08922992
+european	first	2	0.00100000	5.80995845
+european	markets	2	0.00100000	1.38511182
+european	monetary	5	0.00250000	1.95556455
+european	monetary policy	2	0.00100000	1.89793544
+european	monetary union	3	0.00150000	5.40449334
+european	policy	4	0.00200000	1.56325052
+european	union	6	0.00300000	5.29913282
+european central	monetary	2	0.00100000	2.37427489
+european central	monetary policy	2	0.00100000	3.23293651
+european central	policy	2	0.00100000	2.20510440
+european central bank	monetary	2	0.00100000	2.88510051
+european central bank	monetary policy	2	0.00100000	3.74376213
+european central bank	policy	2	0.00100000	2.71593003
+european monetary	union	3	0.00150000	7.14495951
+evaluation	fund	2	0.00100000	4.13680472
+evaluation	models	2	0.00100000	3.14218215
+evaluation	performance	3	0.00150000	4.20052053
+evaluation	regimes	2	0.00100000	4.04825132
+event	risk	3	0.00150000	3.85283323
+evidence	exchange	6	0.00300000	0.00000000
+evidence	exchange rate	4	0.00200000	0.18877128
+evidence	exchange rates	2	0.00100000	0.00000000
+evidence	executive	2	0.00100000	2.32145733
+evidence	expectations	4	0.00200000	0.77655794
+evidence	external	2	0.00100000	1.03360305
+evidence	factors	2	0.00100000	1.06869437
+evidence	finance	3	0.00150000	0.79903080
+evidence	financial	8	0.00400000	0.00000000
+evidence	financial crises	2	0.00100000	1.56768553
+evidence	firm	5	0.00250000	0.82855324
+evidence	firm level	2	0.00100000	3.01460451
+evidence	firms	2	0.00100000	0.18139117
+evidence	fiscal	2	0.00100000	0.00000000
+evidence	flow	2	0.00100000	1.14280234
+evidence	follow	2	0.00100000	3.70775169
+evidence	funds	4	0.00200000	0.96691167
+evidence	global	2	0.00100000	0.00000000
+evidence	government	3	0.00150000	2.60913941
+evidence	highly	2	0.00100000	2.32145733
+evidence	highly leveraged	2	0.00100000	3.01460451
+evidence	highly leveraged transactions	2	0.00100000	3.70775169
+evidence	household	2	0.00100000	2.09831378
+evidence	impact	2	0.00100000	1.26540466
+evidence	income	3	0.00150000	1.47415947
+evidence	income causality	2	0.00100000	3.01460451
+evidence	inflation	2	0.00100000	0.00000000
+evidence	information	2	0.00100000	0.00000000
+evidence	innovation	2	0.00100000	2.45498873
+evidence	institutional	3	0.00150000	1.86192500
+evidence	institutions	2	0.00100000	1.22284504
+evidence	integration	2	0.00100000	0.81737994
+evidence	interest	7	0.00350000	0.00000000
+evidence	interest rate	4	0.00200000	1.24389845
+evidence	interest rate expectations	2	0.00100000	3.01460451
+evidence	interest rates	2	0.00100000	0.00000000
+evidence	international	8	0.00400000	0.55608462
+evidence	interpreting	2	0.00100000	3.70775169
+evidence	investment	6	0.00300000	0.74592097
+evidence	investors	2	0.00100000	0.52969786
+evidence	japan	3	0.00150000	1.25101592
+evidence	japanese	2	0.00100000	1.10506201
+evidence	know	2	0.00100000	1.76184155
+evidence	labor	2	0.00100000	0.96691167
+evidence	large	2	0.00100000	1.51052712
+evidence	level	2	0.00100000	1.51052712
+evidence	leveraged	2	0.00100000	2.20367430
+evidence	leveraged transactions	2	0.00100000	3.01460451
+evidence	liquidity	5	0.00250000	0.59869074
+evidence	long	2	0.00100000	0.00000000
+evidence	market	14	0.00700000	0.33309387
+evidence	markets	10	0.00500000	0.19919579
+evidence	model	2	0.00100000	0.00000000
+evidence	modern	2	0.00100000	3.01460451
+evidence	monetary	4	0.00200000	0.00000000
+evidence	monetary policy	2	0.00100000	0.00000000
+evidence	money	6	0.00300000	0.52277742
+evidence	money income	2	0.00100000	3.01460451
+evidence	money income causality	2	0.00100000	3.70775169
+evidence	monitoring	2	0.00100000	3.01460451
+evidence	mortgage	4	0.00200000	1.48312814
+evidence	new	4	0.00200000	1.14280234
+evidence	news	2	0.00100000	1.76184155
+evidence	non	2	0.00100000	1.26540466
+evidence	oecd	2	0.00100000	1.76184155
+evidence	oecd countries	2	0.00100000	2.32145733
+evidence	options	2	0.00100000	2.00300360
+evidence	panel	5	0.00250000	2.60913941
+evidence	panel data	2	0.00100000	3.70775169
+evidence	performance	2	0.00100000	0.07016554
+evidence	policy	4	0.00200000	0.00000000
+evidence	poverty	2	0.00100000	3.70775169
+evidence	premium	3	0.00150000	0.76331272
+evidence	price	4	0.00200000	0.07016554
+evidence	prices	8	0.00400000	0.39356569
+evidence	pricing	3	0.00150000	0.00000000
+evidence	private	3	0.00150000	0.76331272
+evidence	private equity	3	0.00150000	1.76184155
+evidence	productivity	3	0.00150000	1.43906815
+evidence	professional	2	0.00100000	3.70775169
+evidence	profitable	2	0.00100000	3.70775169
+evidence	property	2	0.00100000	2.20367430
+evidence	property rights	2	0.00100000	3.01460451
+evidence	public	7	0.00350000	1.89246173
+evidence	puzzle	2	0.00100000	0.50907858
+evidence	rate	8	0.00400000	0.00000000
+evidence	rate expectations	2	0.00100000	2.60913941
+evidence	rates	6	0.00300000	0.00000000
+evidence	real	9	0.00450000	0.73449228
+evidence	real exchange	4	0.00200000	1.83594952
+evidence	real exchange rate	3	0.00150000	2.16730665
+evidence	regulation	2	0.00100000	1.26540466
+evidence	regulatory	2	0.00100000	3.70775169
+evidence	rights	3	0.00150000	2.32145733
+evidence	risk	7	0.00350000	0.00000000
+evidence	safety	2	0.00100000	2.60913941
+evidence	sectional	2	0.00100000	1.91599223
+evidence	securities	3	0.00150000	1.58748816
+evidence	shock	2	0.00100000	3.70775169
+evidence	shocks	2	0.00100000	0.11043943
+evidence	short term	2	0.00100000	1.30985642
+evidence	some	4	0.00200000	1.91599223
+evidence	specification	2	0.00100000	0.90439131
+evidence	speculative	2	0.00100000	3.01460451
+evidence	spreads	2	0.00100000	1.10506201
+evidence	states	3	0.00150000	0.95621638
+evidence	stock	7	0.00350000	0.00000000
+evidence	stock market	2	0.00100000	0.27376449
+evidence	stock markets	2	0.00100000	3.70775169
+evidence	stock prices	3	0.00150000	2.09831378
+evidence	structure	5	0.00250000	0.02892258
+evidence	supply	3	0.00150000	1.86192500
+evidence	survey	3	0.00150000	1.28000346
+evidence	swedish	2	0.00100000	3.70775169
+evidence	term	3	0.00150000	0.00000000
+evidence	theory	9	0.00450000	0.93516297
+evidence	time	4	0.00200000	0.29825551
+evidence	trade	2	0.00100000	0.22651161
+evidence	trade credit	2	0.00100000	3.70775169
+evidence	trading	4	0.00200000	0.54016916
+evidence	transactions	3	0.00150000	2.24141463
+evidence	under	2	0.00100000	0.03145102
+evidence	united	4	0.00200000	1.06869437
+evidence	united states	3	0.00150000	1.40516660
+evidence	value	2	0.00100000	0.81737994
+evidence	venture	5	0.00250000	1.94989378
+evidence	venture capital	4	0.00200000	3.01460451
+evidence	venture capital funds	2	0.00100000	3.70775169
+evidence	vulnerability	2	0.00100000	2.45498873
+evidence	within	2	0.00100000	2.60913941
+excess	market	2	0.00100000	2.33521716
+excess	returns	2	0.00100000	2.64514984
+excess	risk	2	0.00100000	2.06107376
+excess	stock	2	0.00100000	2.30629948
+excess	volatility	2	0.00100000	3.13399656
+exchange	exchange rate	4	0.00200000	0.51468848
+exchange	exchange rate policy	2	0.00100000	4.03366890
+exchange	exchange rates	2	0.00100000	0.22700641
+exchange	expectations	3	0.00150000	0.81479307
+exchange	experience	2	0.00100000	1.35952025
+exchange	export	2	0.00100000	2.93505661
+exchange	exposures	2	0.00100000	2.42423099
+exchange	facto	2	0.00100000	2.64737454
+exchange	factor	4	0.00200000	1.83644432
+exchange	financial	2	0.00100000	0.00000000
+exchange	fiscal	3	0.00150000	0.70146439
+exchange	fixed	4	0.00200000	2.64737454
+exchange	flexibility	2	0.00100000	1.63577363
+exchange	flexible	4	0.00200000	2.58674992
+exchange	flows	2	0.00100000	0.83499578
+exchange	foreign	15	0.00750000	2.37227125
+exchange	global factor	2	0.00100000	2.93505661
+exchange	gold	2	0.00100000	2.78090593
+exchange	growth	2	0.00100000	0.16246789
+exchange	implications	2	0.00100000	0.23817971
+exchange	independence	2	0.00100000	2.08775875
+exchange	inflation	3	0.00150000	0.00000000
+exchange	interest	3	0.00150000	0.00000000
+exchange	interest rates	3	0.00150000	0.20502750
+exchange	international	4	0.00200000	0.18885464
+exchange	intervention	4	0.00200000	3.11737817
+exchange	japanese	2	0.00100000	1.43097921
+exchange	long	2	0.00100000	0.00000000
+exchange	long run	2	0.00100000	1.95422736
+exchange	market	7	0.00350000	0.00000000
+exchange	markets	3	0.00150000	0.00000000
+exchange	model	3	0.00150000	0.16246789
+exchange	models	2	0.00100000	0.00000000
+exchange	monetary	5	0.00250000	0.00000000
+exchange	monetary policy	5	0.00250000	0.34478945
+exchange	money	3	0.00150000	0.15554745
+exchange	news	2	0.00100000	2.08775875
+exchange	nominal	4	0.00200000	2.52959150
+exchange	oecd	2	0.00100000	2.08775875
+exchange	optimal	3	0.00150000	0.41378232
+exchange	optimal choice	2	0.00100000	4.03366890
+exchange	order	2	0.00100000	2.32892081
+exchange	pass	3	0.00150000	2.82969610
+exchange	pass through	3	0.00150000	2.93505661
+exchange	pegged	2	0.00100000	4.03366890
+exchange	policies	2	0.00100000	0.81479307
+exchange	policy	11	0.00550000	0.10541470
+exchange	price	3	0.00150000	0.10840067
+exchange	price setting	2	0.00100000	1.95422736
+exchange	prices	4	0.00200000	0.02633571
+exchange	productivity	3	0.00150000	1.76498536
+exchange	rate	56	0.02800000	2.23597470
+exchange	rate dynamics	4	0.00200000	4.03366890
+exchange	rate policy	4	0.00200000	2.78090593
+exchange	rate regime	4	0.00200000	4.03366890
+exchange	rate regimes	9	0.00450000	3.83299820
+exchange	rates	29	0.01450000	1.40451264
+exchange	real	13	0.00650000	1.42813426
+exchange	real exchange	3	0.00150000	1.87418465
+exchange	real exchange rate	3	0.00150000	2.49322386
+exchange	regime	4	0.00200000	2.32892081
+exchange	regimes	10	0.00500000	2.25871655
+exchange	relative	2	0.00100000	2.78090593
+exchange	returns	2	0.00100000	0.00000000
+exchange	revisited	2	0.00100000	0.92015359
+exchange	risk	5	0.00250000	0.00000000
+exchange	run	3	0.00150000	1.66654529
+exchange	sectoral	2	0.00100000	2.24190943
+exchange	setting	2	0.00100000	1.59132186
+exchange	shocks	2	0.00100000	0.43635664
+exchange	some	2	0.00100000	1.54876225
+exchange	spreads	2	0.00100000	1.43097921
+exchange	stabilization	2	0.00100000	1.89360274
+exchange	stock	3	0.00150000	0.00000000
+exchange	structural	2	0.00100000	1.43097921
+exchange	structure	4	0.00200000	0.13169623
+exchange	survey	2	0.00100000	1.20045556
+exchange	term	3	0.00150000	0.05087682
+exchange	term structure	2	0.00100000	0.87666848
+exchange	through	3	0.00150000	2.64737454
+exchange	time	2	0.00100000	0.00000000
+exchange	trade	5	0.00250000	1.46871954
+exchange	trade flows	2	0.00100000	2.93505661
+exchange	trading	3	0.00150000	0.57840430
+exchange	under	4	0.00200000	1.05051541
+exchange	versus	2	0.00100000	1.78237710
+exchange	volatility	4	0.00200000	0.20502750
+exchange	yen	2	0.00100000	2.64737454
+exchange intervention	foreign	3	0.00150000	5.77124394
+exchange markets	foreign	3	0.00150000	5.26041831
+exchange markets	time	2	0.00100000	4.42861051
+exchange rate	expectations	3	0.00150000	2.01654118
+exchange rate	experience	2	0.00100000	2.56126836
+exchange rate	facto	2	0.00100000	3.84912265
+exchange rate	fiscal	2	0.00100000	1.49774739
+exchange rate	fixed	2	0.00100000	3.15597547
+exchange rate	flexibility	3	0.00150000	3.24298684
+exchange rate	foreign	2	0.00100000	1.55911634
+exchange rate	growth	2	0.00100000	1.36421600
+exchange rate	long	2	0.00100000	1.12454314
+exchange rate	long run	2	0.00100000	3.15597547
+exchange rate	market	3	0.00150000	0.32031414
+exchange rate	models	2	0.00100000	0.94495757
+exchange rate	nominal	3	0.00150000	3.44365754
+exchange rate	policy	5	0.00250000	0.51870545
+exchange rate	price	2	0.00100000	0.90468367
+exchange rate	price setting	2	0.00100000	3.15597547
+exchange rate	prices	2	0.00100000	0.53493664
+exchange rate	productivity	2	0.00100000	2.56126836
+exchange rate	rate	5	0.00250000	1.02180903
+exchange rate	real	9	0.00450000	2.26215759
+exchange rate	real exchange	3	0.00150000	3.07593276
+exchange rate	real exchange rate	3	0.00150000	3.69497197
+exchange rate	regime	4	0.00200000	3.53066892
+exchange rate	regimes	10	0.00500000	3.46046466
+exchange rate	revisited	2	0.00100000	2.12190170
+exchange rate	run	2	0.00100000	2.46282829
+exchange rate	setting	2	0.00100000	2.79306997
+exchange rate	shocks	2	0.00100000	1.63810475
+exchange rate	stabilization	2	0.00100000	3.09535085
+exchange rate	structural	2	0.00100000	2.63272732
+exchange rate	trade	3	0.00150000	2.15964203
+exchange rate	trading	2	0.00100000	1.37468730
+exchange rate	under	2	0.00100000	1.55911634
+exchange rate	volatility	2	0.00100000	0.71362843
+exchange rate	yen	2	0.00100000	3.84912265
+exchange rate regimes	facto	2	0.00100000	7.36810307
+exchange rate regimes	flexibility	2	0.00100000	6.35650215
+exchange rates	export	2	0.00100000	4.54226983
+exchange rates	factor	3	0.00150000	3.15597547
+exchange rates	fixed	2	0.00100000	3.56144058
+exchange rates	flexible	3	0.00150000	3.90628106
+exchange rates	flows	2	0.00100000	2.44220900
+exchange rates	global factor	2	0.00100000	4.54226983
+exchange rates	implications	2	0.00100000	1.84539293
+exchange rates	independence	2	0.00100000	3.69497197
+exchange rates	interest	2	0.00100000	0.57197791
+exchange rates	interest rates	2	0.00100000	1.40677561
+exchange rates	international	3	0.00150000	1.50838579
+exchange rates	monetary	5	0.00250000	1.09334104
+exchange rates	monetary policy	5	0.00250000	1.95200266
+exchange rates	money	2	0.00100000	1.35729556
+exchange rates	optimal	2	0.00100000	1.61553043
+exchange rates	pass	2	0.00100000	4.03144420
+exchange rates	pass through	2	0.00100000	4.13680472
+exchange rates	policy	7	0.00350000	1.26064279
+exchange rates	prices	3	0.00150000	1.34586686
+exchange rates	pricing	2	0.00100000	0.96339127
+exchange rates	rates	3	0.00150000	0.74304232
+exchange rates	real	4	0.00200000	1.85669248
+exchange rates	sectoral	2	0.00100000	3.84912265
+exchange rates	structure	2	0.00100000	1.04576227
+exchange rates	through	2	0.00100000	3.84912265
+exchange rates	trade	2	0.00100000	2.15964203
+exchange rates	trade flows	2	0.00100000	4.54226983
+exchange rates	under	2	0.00100000	1.96458145
+executive	japan	2	0.00100000	5.19904936
+executive	top	2	0.00100000	8.06125025
+exercise	option	2	0.00100000	7.19625281
+expectations	firms	2	0.00100000	2.29684315
+expectations	growth	2	0.00100000	1.95200266
+expectations	hypothesis	2	0.00100000	5.82320367
+expectations	inflation	3	0.00150000	1.76852437
+expectations	interest	3	0.00150000	1.15976458
+expectations	interest rate	3	0.00150000	3.07166836
+expectations	long	2	0.00100000	1.71232981
+expectations	monetary	2	0.00100000	0.35937187
+expectations	monetary policy	2	0.00100000	1.21803349
+expectations	policy	3	0.00150000	0.59566649
+expectations	rate	6	0.00300000	1.79191725
+expectations	rates	2	0.00100000	0.51989877
+expectations	rational	3	0.00150000	4.97590581
+expectations	returns	3	0.00150000	1.21803349
+expectations	risk	2	0.00100000	0.22849229
+expectations	stock	3	0.00150000	0.87918313
+expectations	stock returns	2	0.00100000	2.68770946
+expectations	survey	3	0.00150000	3.39545544
+expectations	treasury	2	0.00100000	3.80830065
+expectations	treasury bill	2	0.00100000	5.82320367
+expectations	under	2	0.00100000	2.14690300
+expectations	volatility	2	0.00100000	1.30141510
+expectations	yields	2	0.00100000	4.57044071
+expected	inflation	2	0.00100000	2.09702844
+expected	international	2	0.00100000	2.01921141
+expected	liquidity	2	0.00100000	2.53182116
+expected	rates	2	0.00100000	1.25386794
+expected	returns	12	0.00600000	3.33829702
+expected	risk	2	0.00100000	0.96246147
+expected	section	2	0.00100000	3.81633283
+expected	stock	3	0.00150000	1.61315230
+expected	stock returns	2	0.00100000	3.42167863
+expected returns	section	2	0.00100000	5.45394161
+expected stock	returns	3	0.00150000	3.92608369
+expected stock	risk	2	0.00100000	2.93654250
+expected stock returns	risk	2	0.00100000	3.85283323
+experience	fiscal	2	0.00100000	3.03572634
+experience	fiscal policy	2	0.00100000	5.06864787
+experience	international	2	0.00100000	2.23543452
+experience	investors	2	0.00100000	3.59534213
+experience	japanese	2	0.00100000	4.17070627
+experience	lessons	2	0.00100000	3.82895698
+experience	policy	3	0.00150000	1.54585877
+experience	rate	2	0.00100000	1.64349724
+experience	rules	2	0.00100000	4.03255593
+experiment	natural	2	0.00100000	8.75439743
+experiment	volatility	2	0.00100000	4.23260885
+explain	puzzle	4	0.00200000	5.55572431
+explaining	stock	2	0.00100000	4.09805895
+explanation	long	2	0.00100000	4.64352356
+export	rates	2	0.00100000	3.04562741
+exposures	financial	2	0.00100000	2.19619962
+exposures	international	2	0.00100000	3.30014526
+exposures	international currency	2	0.00100000	7.14495951
+extensive	margin	3	0.00150000	9.04207950
+external	factors	2	0.00100000	4.13433863
+external	finance	2	0.00100000	3.45920995
+external	imbalances	2	0.00100000	4.98163649
+external	markets	2	0.00100000	1.65540215
+external	perspective	2	0.00100000	3.51529942
+external	returns	2	0.00100000	1.76276066
+external	shocks	2	0.00100000	3.17608370
+factor	global	2	0.00100000	2.72853145
+factor	implications	2	0.00100000	2.76168366
+factor	models	2	0.00100000	2.26671341
+factor	policy	2	0.00100000	0.92417056
+factor	pricing	2	0.00100000	1.87968200
+factor	rates	4	0.00200000	1.94701512
+factor	risk	3	0.00150000	1.36792658
+factor	structure	2	0.00100000	1.96205300
+factors	financial	2	0.00100000	1.16658021
+factors	new	2	0.00100000	3.55039074
+factors	return	2	0.00100000	3.11960782
+factors	risk	3	0.00150000	1.61924101
+factors	section	2	0.00100000	4.06764725
+factors	test	2	0.00100000	5.70987499
+failure	monetary	2	0.00100000	3.98371280
+fair	value	2	0.00100000	5.45856056
+fair	value accounting	2	0.00100000	8.34893232
+fall	rise	4	0.00200000	8.34893232
+family	firm	2	0.00100000	3.86029595
+family	firms	2	0.00100000	4.12942461
+family	groups	2	0.00100000	5.45856056
+family	ownership	2	0.00100000	4.54226983
+fast	slow	2	0.00100000	9.44754461
+fdi	information	2	0.00100000	5.64088212
+federal	financial	3	0.00150000	1.12006019
+federal	financial markets	2	0.00100000	4.65175406
+federal	impact	2	0.00100000	3.91415512
+federal	insurance	2	0.00100000	4.15927758
+federal	interest	2	0.00100000	1.28759795
+federal	markets	2	0.00100000	1.23850834
+federal	policy	3	0.00150000	1.12896497
+federal	rate	2	0.00100000	1.22660344
+federal	reserve	12	0.00600000	4.99126120
+federal	reserve policy	2	0.00100000	6.35650215
+federal	role	2	0.00100000	2.77298322
+federal deposit	insurance	2	0.00100000	7.25032003
+federal reserve	financial	3	0.00150000	2.26519250
+federal reserve	financial markets	2	0.00100000	5.79688637
+federal reserve	interest	2	0.00100000	2.43273026
+federal reserve	markets	2	0.00100000	2.38364065
+federal reserve	policy	3	0.00150000	2.27409727
+federal reserve	role	2	0.00100000	3.91811552
+finance	firm	2	0.00100000	2.33786941
+finance	firms	2	0.00100000	2.60699808
+finance	housing	2	0.00100000	5.21706787
+finance	information	2	0.00100000	2.32669611
+finance	internal	2	0.00100000	3.32999822
+finance	investment	2	0.00100000	2.07291559
+finance	law	2	0.00100000	4.74706424
+finance	markets	2	0.00100000	1.01536479
+finance	property	2	0.00100000	4.62928121
+finance	property rights	2	0.00100000	5.44021142
+finance	public	2	0.00100000	3.06530567
+finance	rights	2	0.00100000	4.34159913
+finance	survey	2	0.00100000	3.30014526
+financial	first	2	0.00100000	3.11249036
+financial	fisherian	2	0.00100000	3.80563754
+financial	flexibility	2	0.00100000	1.40774226
+financial	fragility	2	0.00100000	3.11249036
+financial	frictions	3	0.00150000	3.80563754
+financial	funds	3	0.00150000	0.77711544
+financial	global	11	0.00550000	1.68174423
+financial	global imbalances	2	0.00100000	3.80563754
+financial	globalization	6	0.00300000	3.03244765
+financial	growth	5	0.00250000	0.85072726
+financial	guarantees	2	0.00100000	2.41934317
+financial	hazard	2	0.00100000	1.60841296
+financial	household	2	0.00100000	2.19619962
+financial	imbalances	2	0.00100000	2.01387807
+financial	imperfections	2	0.00100000	2.70702525
+financial	implications	3	0.00150000	0.41561345
+financial	inflation	2	0.00100000	0.00000000
+financial	innovation	5	0.00250000	3.46916530
+financial	institutions	7	0.00350000	2.57349385
+financial	integration	10	0.00500000	2.52470369
+financial	interest	3	0.00150000	0.00000000
+financial	intermediation	2	0.00100000	3.80563754
+financial	international	9	0.00450000	0.77175350
+financial	international currency	2	0.00100000	3.11249036
+financial	international currency exposures	2	0.00100000	3.80563754
+financial	international reserves	2	0.00100000	2.70702525
+financial	investment	5	0.00250000	0.66148526
+financial	labor	2	0.00100000	1.06479751
+financial	labor market	2	0.00100000	3.80563754
+financial	learning	3	0.00150000	2.50635455
+financial	legal	3	0.00150000	3.29481191
+financial	lessons	3	0.00150000	1.26666366
+financial	leverage	2	0.00100000	2.01387807
+financial	liberalization	2	0.00100000	2.01387807
+financial	liquidity	3	0.00150000	0.18575095
+financial	macro	2	0.00100000	1.16658021
+financial	management	2	0.00100000	1.36329050
+financial	market	8	0.00400000	0.00000000
+financial	market imperfections	2	0.00100000	3.80563754
+financial	markets	22	0.01100000	1.08553900
+financial	model	2	0.00100000	0.00000000
+financial	modeling	2	0.00100000	2.41934317
+financial	monetary	10	0.00500000	0.00000000
+financial	monetary policy	6	0.00300000	0.29907964
+financial	moral	2	0.00100000	1.60841296
+financial	moral hazard	2	0.00100000	2.19619962
+financial	new	2	0.00100000	0.54754100
+financial	off	2	0.00100000	2.55287457
+financial	part	2	0.00100000	1.85972739
+financial	perspective	3	0.00150000	0.95300611
+financial	policies	5	0.00250000	1.50305244
+financial	policy	11	0.00550000	0.00000000
+financial	precautionary	2	0.00100000	1.40774226
+financial	precautionary savings	2	0.00100000	3.80563754
+financial	price	2	0.00100000	0.00000000
+financial	prices	2	0.00100000	0.00000000
+financial	pricing	3	0.00150000	0.00000000
+financial	private	2	0.00100000	0.45573345
+financial	private equity	2	0.00100000	1.45426228
+financial	rates	2	0.00100000	0.00000000
+financial	real	2	0.00100000	0.00000000
+financial	regulation	5	0.00250000	2.27958123
+financial	reserve	3	0.00150000	1.05410222
+financial	reserves	2	0.00100000	1.79073452
+financial	returns	2	0.00100000	0.00000000
+financial	risk	9	0.00450000	0.00000000
+financial	role	3	0.00150000	0.62758371
+financial	savings	3	0.00150000	2.13166110
+financial	sector	2	0.00100000	1.72619599
+financial	sheet	2	0.00100000	1.24068818
+financial	sheet effects	2	0.00100000	1.93383536
+financial	shocks	2	0.00100000	0.20832528
+financial	stability	5	0.00250000	2.11923858
+financial	stop	2	0.00100000	2.88934680
+financial	stops	4	0.00200000	1.22163998
+financial	structure	8	0.00400000	0.59681205
+financial	study	2	0.00100000	2.70702525
+financial	sudden	4	0.00200000	1.30011160
+financial	sudden stop	2	0.00100000	3.80563754
+financial	sudden stops	3	0.00150000	1.16658021
+financial	system	5	0.00250000	2.58186210
+financial	tests	3	0.00150000	1.72619599
+financial	trade	3	0.00150000	0.72986255
+financial	traders	3	0.00150000	2.70702525
+financial	transmission	2	0.00100000	2.30156014
+financial	using	2	0.00100000	2.30156014
+financial	volatility	3	0.00150000	0.00000000
+financial	vulnerability	2	0.00100000	2.55287457
+financial	why	2	0.00100000	0.40444015
+financial	within	2	0.00100000	2.70702525
+financial	world	4	0.00200000	1.52837025
+financial constraints	investment	2	0.00100000	4.00080724
+financial crises	lessons	2	0.00100000	4.36303946
+financial crises	markets	3	0.00150000	2.59494974
+financial crises	shocks	2	0.00100000	3.71016618
+financial crisis	global	3	0.00150000	3.82714374
+financial crisis	part	2	0.00100000	5.30440988
+financial crisis	policy	2	0.00100000	1.61731774
+financial development	institutions	2	0.00100000	5.17087849
+financial globalization	markets	2	0.00100000	4.32955079
+financial institutions	interest	2	0.00100000	4.37864040
+financial integration	global	3	0.00150000	4.41493041
+financial integration	international	3	0.00150000	3.70561037
+financial integration	risk	2	0.00100000	2.24339531
+financial market	imperfections	2	0.00100000	8.34893232
+financial markets	global	2	0.00100000	3.91415512
+financial markets	reserve	2	0.00100000	4.58579609
+financial markets	traders	3	0.00150000	6.64418423
+financial policies	monetary	2	0.00100000	3.98371280
+financing	investment	3	0.00150000	3.84665656
+fintech	lending	2	0.00100000	6.42711972
+fire	sales	2	0.00100000	7.83810669
+firm	growth	2	0.00100000	1.78085441
+firm	heterogeneity	2	0.00100000	5.65205542
+firm	inside	2	0.00100000	5.65205542
+firm	internal	2	0.00100000	2.84869504
+firm	internal finance	2	0.00100000	5.65205542
+firm	investment	2	0.00100000	1.59161241
+firm	level	6	0.00300000	4.55344313
+firm	ownership	2	0.00100000	2.53854011
+firm	performance	4	0.00200000	2.70761644
+firm	policy	2	0.00100000	0.01905313
+firm	returns	5	0.00250000	1.55771086
+firm	role	2	0.00100000	2.06853648
+firm	specific	2	0.00100000	4.26576106
+firm	stock	5	0.00250000	1.21886050
+firm	stock returns	4	0.00200000	3.20970838
+firm	structure	2	0.00100000	1.05693557
+firm	theory	5	0.00250000	2.29168003
+firm	towards	2	0.00100000	4.55344313
+firm	value	4	0.00200000	3.45483084
+firm characteristics	returns	2	0.00100000	3.33829702
+firm characteristics	stock	2	0.00100000	2.99944667
+firm characteristics	stock returns	2	0.00100000	5.21343810
+firms	foreign	2	0.00100000	2.24488341
+firms	governance	4	0.00200000	3.56980883
+firms	impact	2	0.00100000	3.47883705
+firms	japanese	2	0.00100000	3.31849440
+firms	less	2	0.00100000	4.41710669
+firms	managerial	2	0.00100000	4.41710669
+firms	managerial ownership	2	0.00100000	5.92118408
+firms	multinational	2	0.00100000	5.92118408
+firms	ownership	2	0.00100000	2.80766877
+firms	performance	2	0.00100000	2.28359792
+firms	private	2	0.00100000	2.57128000
+firms	public	2	0.00100000	2.85313115
+firms	rates	2	0.00100000	0.61787917
+firms	target	2	0.00100000	4.66842111
+firms	why	5	0.00250000	3.43627743
+fiscal	historical	2	0.00100000	4.32358063
+fiscal	implications	3	0.00150000	2.31985091
+fiscal	inflation	2	0.00100000	1.24973057
+fiscal	interest	2	0.00100000	0.64097079
+fiscal	international	2	0.00100000	1.17191355
+fiscal	liquidity	2	0.00100000	1.68452330
+fiscal	liquidity trap	2	0.00100000	5.01672781
+fiscal	market	2	0.00100000	0.38930701
+fiscal	monetary	8	0.00400000	1.63233754
+fiscal	monetary union	2	0.00100000	4.20579759
+fiscal	oecd	2	0.00100000	3.76396484
+fiscal	oecd countries	2	0.00100000	4.32358063
+fiscal	policies	2	0.00100000	2.49099916
+fiscal	policy	12	0.00600000	1.86863217
+fiscal	procyclical	2	0.00100000	4.61126270
+fiscal	rate	3	0.00150000	0.98544138
+fiscal	rates	2	0.00100000	0.40657008
+fiscal	responses	2	0.00100000	4.61126270
+fiscal	rules	2	0.00100000	2.96903496
+fiscal	trap	2	0.00100000	4.32358063
+fiscal	union	2	0.00100000	3.40728990
+fiscal	versus	3	0.00150000	3.86404830
+fiscal adjustments	oecd	2	0.00100000	6.40302217
+fiscal adjustments	oecd countries	2	0.00100000	6.96263796
+fiscal policy	monetary	3	0.00150000	2.68442982
+fiscal policy	monetary union	2	0.00100000	6.23871912
+fiscal policy	procyclical	2	0.00100000	6.64418423
+fiscal policy	union	2	0.00100000	5.44021142
+fixed	flexible	2	0.00100000	5.22803690
+fixed	rate	2	0.00100000	2.23820435
+fixed	rates	2	0.00100000	2.06479816
+fixed	under	2	0.00100000	3.69180239
+fixed exchange	rate	2	0.00100000	4.31764589
+flexibility	price	2	0.00100000	2.71891599
+flexibility	rate	3	0.00150000	2.32521573
+flexibility	rate regimes	2	0.00100000	5.34490124
+flexibility	weights	2	0.00100000	6.35650215
+flexible	prices	2	0.00100000	2.60699808
+flexible	rates	3	0.00150000	2.40963864
+flexible	under	3	0.00150000	4.03664288
+flexible exchange	rates	3	0.00150000	4.14423970
+flight	liquidity	2	0.00100000	5.42219292
+floating	rate	2	0.00100000	4.31764589
+floating rate	rate	2	0.00100000	4.31764589
+flow	investment	3	0.00150000	3.22761735
+flow	investment cash	2	0.00100000	6.88259525
+flow	order	2	0.00100000	5.17784716
+flow	risk	3	0.00150000	1.69334898
+flows	fund	2	0.00100000	2.95303462
+flows	institutional	2	0.00100000	3.99757969
+flows	international	3	0.00150000	2.11637516
+flows	international equity	2	0.00100000	5.55572431
+flows	markets	3	0.00150000	1.53634279
+flows	model	2	0.00100000	1.97220537
+flows	mutual	2	0.00100000	3.41565815
+flows	mutual fund	2	0.00100000	5.15025920
+flows	rates	2	0.00100000	0.94556658
+flows	returns	2	0.00100000	1.23823620
+flows	trade	4	0.00200000	3.46077858
+following	losses	2	0.00100000	6.67495588
+following	output	2	0.00100000	4.86257713
+following	output losses	2	0.00100000	7.14495951
+forecasting	interest	2	0.00100000	2.12734861
+forecasting	model	3	0.00150000	3.32505180
+forecasting	modeling	2	0.00100000	5.80995845
+forecasting	rates	3	0.00150000	2.29841301
+forecasting	risk	2	0.00100000	1.60154143
+forecasting	stock	2	0.00100000	1.84676716
+forecasting	stock market	2	0.00100000	3.76226560
+forecasting	volatility	3	0.00150000	3.07992934
+forecasts	inflation	2	0.00100000	3.60110583
+forecasts	models	2	0.00100000	3.77079080
+forecasts	volatility	2	0.00100000	3.53946167
+foreign	governance	2	0.00100000	2.72672150
+foreign	intervention	3	0.00150000	4.56727113
+foreign	investment	3	0.00150000	2.11626603
+foreign	investors	2	0.00100000	2.59319010
+foreign	japanese	2	0.00100000	3.16855425
+foreign	less	2	0.00100000	4.26716654
+foreign	market	2	0.00100000	0.45067596
+foreign	markets	7	0.00350000	1.90601309
+foreign	precautionary	2	0.00100000	3.37334866
+foreign	rate	2	0.00100000	0.64134522
+foreign	risk	4	0.00200000	0.86967974
+foreign	stock	2	0.00100000	0.42175828
+foreign	time	3	0.00150000	2.07406568
+foreign	volatility	2	0.00100000	1.24945536
+foreign exchange	intervention	3	0.00150000	6.22866878
+foreign exchange	japanese	2	0.00100000	4.82995190
+foreign exchange	markets	3	0.00150000	2.72011288
+foreign exchange	risk	3	0.00150000	2.24339531
+foreign exchange	time	2	0.00100000	3.32999822
+foreign exchange	volatility	2	0.00100000	2.91085301
+foreign exchange markets	time	2	0.00100000	5.34490124
+form	predictability	2	0.00100000	3.96482452
+form	predictability revisited	2	0.00100000	4.31764589
+form	return	2	0.00100000	3.19371580
+form	return predictability	2	0.00100000	4.44024821
+form	return predictability revisited	2	0.00100000	4.58001016
+form	revisited	2	0.00100000	3.76907994
+form	semi	2	0.00100000	4.11000653
+form	semi strong	2	0.00100000	4.31764589
+form	stock	2	0.00100000	1.53310960
+form	stock return	2	0.00100000	4.44024821
+form	stock return predictability	2	0.00100000	4.80315371
+form	strong	2	0.00100000	4.24353792
+form	weak	2	0.00100000	3.99222349
+form stock	predictability	2	0.00100000	4.22718878
+form stock	predictability revisited	2	0.00100000	4.58001016
+form stock	return	2	0.00100000	3.45608006
+form stock	return predictability	2	0.00100000	4.70261248
+form stock	return predictability revisited	2	0.00100000	4.84237442
+form stock	revisited	2	0.00100000	4.03144420
+form stock	semi	2	0.00100000	4.37237079
+form stock	semi strong	2	0.00100000	4.58001016
+form stock	strong	2	0.00100000	4.50590218
+form stock	weak	2	0.00100000	4.25458776
+form stock return	predictability	2	0.00100000	4.58386373
+form stock return	predictability revisited	2	0.00100000	4.93668510
+form stock return	revisited	2	0.00100000	4.38811915
+form stock return	semi	2	0.00100000	4.72904574
+form stock return	semi strong	2	0.00100000	4.93668510
+form stock return	strong	2	0.00100000	4.86257713
+form stock return	weak	2	0.00100000	4.61126270
+forward	looking	2	0.00100000	8.75439743
+forward	rates	2	0.00100000	3.45109252
+foundations	pricing	2	0.00100000	2.82414361
+foundations	pricing theory	2	0.00100000	6.11534010
+foundations	theory	2	0.00100000	3.22496834
+framework	liquidity	2	0.00100000	3.81275500
+framework	prices	2	0.00100000	3.13762633
+free	pricing	2	0.00100000	4.77005376
+frequency	high	5	0.00250000	7.03163083
+frequency data	high	2	0.00100000	7.50163446
+function	reaction	2	0.00100000	7.43264159
+functions	implied	2	0.00100000	7.36810307
+fund	hedge	3	0.00150000	5.45856056
+fund	insurance	2	0.00100000	3.95448316
+fund	investor sentiment	2	0.00100000	6.15170774
+fund	japanese	2	0.00100000	3.54901806
+fund	managers	4	0.00200000	5.74624263
+fund	model	2	0.00100000	1.87504162
+fund	mutual	11	0.00550000	5.02324249
+fund	performance	7	0.00350000	3.76688455
+fund	puzzle	2	0.00100000	2.95303462
+fund	rational	2	0.00100000	4.89894477
+fund	returns	2	0.00100000	1.14107245
+fund	sentiment	2	0.00100000	5.05309545
+fund flows	mutual	2	0.00100000	6.61433126
+fund performance	mutual	3	0.00150000	6.61433126
+fundamental	returns	2	0.00100000	3.74376213
+fundamentals	markets	2	0.00100000	3.23093851
+fundamentals	returns	2	0.00100000	3.33829702
+fundamentals	risk	2	0.00100000	2.75422094
+funds	hedge	3	0.00150000	5.32041022
+funds	investment	6	0.00300000	3.05172668
+funds	investment strategies	2	0.00100000	6.01355740
+funds	mutual	6	0.00300000	4.27895635
+funds	performance	3	0.00150000	2.78143635
+funds	private	3	0.00150000	3.06911842
+funds	private equity	3	0.00150000	4.06764725
+funds	returns	2	0.00100000	1.00292211
+funds	sources	2	0.00100000	6.01355740
+funds	stock	2	0.00100000	0.66407175
+funds	strategies	2	0.00100000	5.09726667
+funds	venture	2	0.00100000	3.33940875
+funds	venture capital	2	0.00100000	4.62726304
+futures	market	2	0.00100000	2.18106648
+futures	returns	2	0.00100000	2.49099916
+futures	risk	4	0.00200000	2.60007026
+futures	trading	2	0.00100000	3.64090475
+futures	treasury	2	0.00100000	5.48673144
+general	model	2	0.00100000	3.46613040
+general	pricing	2	0.00100000	3.06530567
+general	volatility	2	0.00100000	3.22100794
+germany	japan	2	0.00100000	6.58534373
+global	growth	2	0.00100000	1.74770220
+global	imbalances	2	0.00100000	3.82714374
+global	integration	4	0.00200000	3.42167863
+global	international	2	0.00100000	1.08094177
+global	macro	2	0.00100000	2.97984588
+global	markets	6	0.00300000	1.59952169
+global	over	2	0.00100000	3.13399656
+global	over time	2	0.00100000	4.92575603
+global	policy	2	0.00100000	0.00000000
+global	rates	3	0.00150000	0.72106341
+global	risk	4	0.00200000	0.71733901
+global	specific	2	0.00100000	4.23260885
+global	structure	2	0.00100000	1.02378336
+global	time	2	0.00100000	1.51625985
+global factor	rates	2	0.00100000	3.04562741
+global financial	markets	2	0.00100000	3.07678783
+globalization	markets	2	0.00100000	2.45774862
+globalization	tradeoff	2	0.00100000	5.32445063
+glut	world	2	0.00100000	6.47713014
+gold	great	2	0.00100000	4.99610852
+gold	standard	3	0.00150000	7.68395601
+gold standard	great	2	0.00100000	6.24887149
+good	governance	2	0.00100000	5.01672781
+good	other	2	0.00100000	7.36810307
+goods	home	2	0.00100000	6.58534373
+goods	home bias	2	0.00100000	7.83810669
+goods	nontraded	2	0.00100000	7.83810669
+goods	welfare	2	0.00100000	5.44021142
+governance	matter	2	0.00100000	4.79358426
+governance	public	2	0.00100000	3.33496923
+government	rates	2	0.00100000	2.64016230
+great	inflation	3	0.00150000	2.19419218
+great	know	2	0.00100000	4.30296134
+great	monetary	3	0.00150000	1.19050479
+great	monetary policy	2	0.00100000	1.64370130
+great	money	2	0.00100000	1.96528493
+great	policy	3	0.00150000	1.02133430
+great	pyramids	2	0.00100000	6.24887149
+great	really	2	0.00100000	5.55572431
+great	recession	4	0.00200000	6.24887149
+great	standard	2	0.00100000	5.33258076
+groups	ownership	2	0.00100000	4.13680472
+groups	pyramidal	2	0.00100000	6.15170774
+growth	international	2	0.00100000	1.03838216
+growth	long	2	0.00100000	1.46546973
+growth	market	2	0.00100000	0.25577562
+growth	monetary	3	0.00150000	0.51797690
+growth	money	2	0.00100000	1.29275703
+growth	more	2	0.00100000	4.47773131
+growth	other	2	0.00100000	4.88319642
+growth	prices	2	0.00100000	0.87586323
+growth	productivity	3	0.00150000	3.30766005
+growth	rate	3	0.00150000	0.85190999
+growth	reserves	2	0.00100000	3.56144058
+growth	returns	2	0.00100000	0.56570830
+growth	sector	2	0.00100000	3.49690205
+growth	service	2	0.00100000	4.88319642
+growth	service sector	2	0.00100000	5.57634360
+growth	shocks	2	0.00100000	1.97903134
+growth	shocks economic	2	0.00100000	5.57634360
+growth	stock	5	0.00250000	1.14314867
+growth	stock returns	3	0.00150000	2.84631449
+growth	theory	2	0.00100000	1.29967748
+growth	valuation	2	0.00100000	2.90219495
+growth	value	2	0.00100000	2.68597184
+growth	volatility	2	0.00100000	1.05455502
+growth	welfare	2	0.00100000	3.17844832
+growth expectations	stock	2	0.00100000	4.09805895
+guarantees	price	2	0.00100000	3.73051691
+hands	hot	2	0.00100000	9.44754461
+hard	information	2	0.00100000	5.64088212
+hazard	international	2	0.00100000	2.71235859
+hazard	moral	6	0.00300000	6.15170774
+hazard	stops	2	0.00100000	3.97317530
+hazard	sudden	2	0.00100000	4.05164691
+hazard	sudden stops	2	0.00100000	4.20579759
+hazard	tradeoff	2	0.00100000	4.99902823
+hazard tradeoff	moral	2	0.00100000	7.25032003
+held	ownership	2	0.00100000	4.94773494
+held	widely	2	0.00100000	6.96263796
+heterogeneous	information	2	0.00100000	4.25458776
+heterogeneous	pricing	2	0.00100000	3.38375940
+high	leverage	2	0.00100000	5.70987499
+high	puzzle	2	0.00100000	4.30296134
+highly	leveraged	2	0.00100000	6.55717285
+highly	leveraged transactions	2	0.00100000	7.36810307
+highly	transactions	2	0.00100000	6.18944807
+highly leveraged	transactions	2	0.00100000	6.88259525
+historical	monetary	2	0.00100000	2.59741844
+historical	perspective	2	0.00100000	4.80315371
+historical	record	2	0.00100000	8.06125025
+history	ownership	3	0.00150000	5.13005649
+holdings	sovereign	2	0.00100000	6.15170774
+home	markets	2	0.00100000	3.07678783
+horizon	long	6	0.00300000	5.04898867
+horizon	optimal	2	0.00100000	4.03589856
+household	returns	2	0.00100000	2.82747140
+household	savings	2	0.00100000	5.75866515
+housing	market	3	0.00150000	3.61615101
+idiosyncratic	risk	4	0.00200000	3.04190301
+idiosyncratic	volatility	2	0.00100000	3.42167863
+idiosyncratic	why	3	0.00150000	4.94773494
+idiosyncratic risk	why	3	0.00150000	6.04634723
+illiquid	markets	2	0.00100000	4.32955079
+imf	programs	2	0.00100000	7.65578514
+imf	supported	2	0.00100000	8.06125025
+imf supported	programs	2	0.00100000	8.34893232
+impact	market	2	0.00100000	1.68462960
+impact	prices	2	0.00100000	2.30471721
+impact	stock	3	0.00150000	2.06117703
+impact	stock prices	2	0.00100000	4.99029455
+impact	volatility	2	0.00100000	2.48340899
+imperfections	market	2	0.00100000	3.02836434
+implications	information	2	0.00100000	1.84539293
+implications	interest	3	0.00150000	0.98861632
+implications	interest rates	2	0.00100000	1.41794891
+implications	market	2	0.00100000	0.33148744
+implications	model	2	0.00100000	1.37538930
+implications	monetary	7	0.00350000	1.44098658
+implications	monetary policy	5	0.00250000	1.96317596
+implications	policies	2	0.00100000	2.43317959
+implications	policy	9	0.00450000	1.52313052
+implications	prices	4	0.00200000	1.64472223
+implications	pricing	3	0.00150000	1.38002968
+implications	rate	2	0.00100000	0.52215670
+implications	rates	5	0.00250000	1.26504124
+implications	some	2	0.00100000	3.16714877
+implications	theory	3	0.00150000	1.78085441
+implications	under	2	0.00100000	1.97575475
+implications	volatility	2	0.00100000	1.13026684
+implications	welfare	2	0.00100000	3.25416014
+implied	volatility	2	0.00100000	4.23260885
+income	labor	4	0.00200000	4.76079443
+income	long	2	0.00100000	2.69761341
+income	money	3	0.00150000	2.93036582
+income	permanent	2	0.00100000	6.80848728
+income	portfolio choice	2	0.00100000	5.70987499
+income	tax	2	0.00100000	3.71744482
+income causality	money	2	0.00100000	4.47081086
+incorporation	into	2	0.00100000	6.26949078
+incorporation	into stock	2	0.00100000	6.96263796
+incorporation	into stock prices	2	0.00100000	7.65578514
+incorporation	prices	2	0.00100000	2.95530477
+incorporation	stock	2	0.00100000	2.30629948
+incorporation	stock prices	2	0.00100000	5.64088212
+independence	monetary	2	0.00100000	2.03780265
+independence	monetary policy	2	0.00100000	2.89646427
+independence	policy	2	0.00100000	1.86863217
+independence	rates	2	0.00100000	2.19832955
+independence	under	2	0.00100000	3.82533379
+index	inflation	2	0.00100000	2.73610839
+index	investors	2	0.00100000	4.01819898
+index	linked	2	0.00100000	7.19625281
+index	option	2	0.00100000	4.94496101
+index	options	2	0.00100000	5.49150472
+index	pricing	2	0.00100000	2.51876196
+index	returns	2	0.00100000	2.18561751
+index	risk	2	0.00100000	1.60154143
+index	stock	3	0.00150000	2.25223226
+indicators	monetary	2	0.00100000	3.29056562
+indicators	policy	2	0.00100000	3.12139513
+individual	stock	3	0.00150000	3.58723333
+individual	stocks	2	0.00100000	6.65945170
+inefficient	investment	2	0.00100000	5.38710160
+inflation	interest	4	0.00200000	0.61164317
+inflation	interest rates	4	0.00200000	1.44644087
+inflation	international	2	0.00100000	0.44943876
+inflation	international comparison	2	0.00100000	4.98740019
+inflation	know	2	0.00100000	3.04149004
+inflation	market	2	0.00100000	0.00000000
+inflation	measure	2	0.00100000	4.98740019
+inflation	measuring	3	0.00150000	2.82791594
+inflation	monetary	9	0.00450000	1.02764578
+inflation	monetary policy	7	0.00350000	1.63499298
+inflation	money	5	0.00250000	1.62010436
+inflation	output	3	0.00150000	2.19419218
+inflation	policy	9	0.00450000	0.85847530
+inflation	portfolios	2	0.00100000	3.28265210
+inflation	price	3	0.00150000	1.06213196
+inflation	prices	3	0.00150000	0.69238494
+inflation	rate	2	0.00100000	0.00000000
+inflation	rates	5	0.00250000	0.60038602
+inflation	real	2	0.00100000	0.51006338
+inflation	returns	2	0.00100000	0.00000000
+inflation	risk	3	0.00150000	0.00000000
+inflation	states	2	0.00100000	1.83039977
+inflation	stock	3	0.00150000	0.04337965
+inflation	supply	2	0.00100000	2.73610839
+inflation	target	3	0.00150000	4.14010233
+inflation	targeting	8	0.00400000	4.07110946
+inflation	term	2	0.00100000	0.59914301
+inflation	test	2	0.00100000	3.88878790
+inflation	tradeoff	2	0.00100000	2.73610839
+inflation	treatment	2	0.00100000	4.98740019
+inflation	uncertainty	2	0.00100000	2.24656017
+inflation	united	2	0.00100000	1.65519568
+inflation	united states	2	0.00100000	2.27934999
+inflation	variability	2	0.00100000	3.60110583
+inflation	war	2	0.00100000	4.98740019
+inflation	welfare	2	0.00100000	2.58950492
+inflation	world	2	0.00100000	2.01698573
+inflows	recent	2	0.00100000	6.26949078
+information	investment	3	0.00150000	1.98590421
+information	investors	2	0.00100000	2.46282829
+information	lending	2	0.00100000	2.62045723
+information	limits	2	0.00100000	4.13680472
+information	loan	2	0.00100000	3.33829702
+information	markets	5	0.00250000	1.43917904
+information	new	2	0.00100000	2.38278558
+information	persistence	2	0.00100000	3.76907994
+information	portfolio	2	0.00100000	2.59635968
+information	price	2	0.00100000	1.31014878
+information	prices	3	0.00150000	1.34586686
+information	pricing	2	0.00100000	0.96339127
+information	public	2	0.00100000	2.57282918
+information	real	3	0.00150000	1.56901041
+information	real estate	2	0.00100000	4.94773494
+information	security	2	0.00100000	4.13680472
+information	stock	3	0.00150000	0.69686157
+information	testing	2	0.00100000	3.84912265
+information	trade	2	0.00100000	2.15964203
+information	value	2	0.00100000	2.75051036
+informational	prices	2	0.00100000	4.74706424
+informed	trading	2	0.00100000	5.58681490
+initial	public	2	0.00100000	6.37949167
+insider	trading	2	0.00100000	5.58681490
+insolvency	resolution	2	0.00100000	8.34893232
+institutional	investors	5	0.00250000	4.93448971
+institutional	prices	2	0.00100000	2.49577244
+institutional	stock	2	0.00100000	1.84676716
+institutional	trading	2	0.00100000	3.33552310
+institutional investors	prices	2	0.00100000	4.74706424
+institutions	interest	2	0.00100000	1.89373375
+institutions	structure	2	0.00100000	2.36751811
+institutions	world	2	0.00100000	3.99222349
+insurance	risk	2	0.00100000	1.65560865
+insurance	theory	3	0.00150000	3.37911902
+integration	international	4	0.00200000	2.71235859
+integration	international financial	2	0.00100000	6.55717285
+integration	markets	2	0.00100000	1.43917904
+integration	mortgage	2	0.00100000	3.63940212
+integration	risk	2	0.00100000	0.96246147
+integration	world	2	0.00100000	3.58675838
+interest	interest rates	2	0.00100000	0.14453390
+interest	long	7	0.00350000	1.52052951
+interest	long term	5	0.00250000	2.65587381
+interest	lower	2	0.00100000	2.23857424
+interest	lower bound	2	0.00100000	2.50683823
+interest	markets	2	0.00100000	0.00000000
+interest	models	4	0.00200000	0.78132814
+interest	monetary	6	0.00300000	0.01342089
+interest	monetary policy	4	0.00200000	0.46661740
+interest	money	10	0.00500000	1.70449176
+interest	money announcements	2	0.00100000	2.99234604
+interest	money supply	2	0.00100000	4.37864040
+interest	movements	2	0.00100000	3.68549322
+interest	optimal	2	0.00100000	0.35328871
+interest	parity	3	0.00150000	3.53134254
+interest	policies	3	0.00150000	1.56522969
+interest	policy	9	0.00450000	0.24971551
+interest	price	2	0.00100000	0.04790706
+interest	rate	20	0.01000000	1.55132678
+interest	rate determination	2	0.00100000	2.99234604
+interest	rate expectations	2	0.00100000	3.28002812
+interest	rate policy	2	0.00100000	2.43273026
+interest	rate risk	2	0.00100000	4.37864040
+interest	rate volatility	2	0.00100000	3.68549322
+interest	rates	43	0.02150000	2.14338843
+interest	rates evidence	2	0.00100000	3.68549322
+interest	real	3	0.00150000	0.30676870
+interest	regime	3	0.00150000	2.38621024
+interest	reserve	3	0.00150000	1.62710509
+interest	response	2	0.00100000	2.29919886
+interest	returns	2	0.00100000	0.00000000
+interest	risk	3	0.00150000	0.00000000
+interest	role	3	0.00150000	1.20058657
+interest	short	6	0.00300000	2.05952601
+interest	short term	5	0.00250000	2.89703586
+interest	spreads	2	0.00100000	1.77595072
+interest	states	2	0.00100000	1.22163998
+interest	structural	2	0.00100000	1.77595072
+interest	structural models	2	0.00100000	2.58688094
+interest	structure	9	0.00450000	1.28759795
+interest	supply	2	0.00100000	2.12734861
+interest	term	18	0.00900000	2.18760780
+interest	term real	2	0.00100000	4.37864040
+interest	term structure	9	0.00450000	2.72571738
+interest	uncovered	2	0.00100000	3.28002812
+interest	under	3	0.00150000	1.10780484
+interest	united	2	0.00100000	1.04643589
+interest	united states	2	0.00100000	1.67059020
+interest	valuation	2	0.00100000	1.70449176
+interest	volatility	3	0.00150000	0.26231694
+interest parity	uncovered	2	0.00100000	8.34893232
+interest rate	models	2	0.00100000	2.00008474
+interest rate	monetary	2	0.00100000	0.82671238
+interest rate	money	2	0.00100000	2.00695762
+interest rate	optimal	2	0.00100000	2.26519250
+interest rate	policies	2	0.00100000	3.07166836
+interest rate	policy	4	0.00200000	1.35068907
+interest rate	price	2	0.00100000	1.95981085
+interest rate	rates	2	0.00100000	0.98723928
+interest rate	reserve	2	0.00100000	3.13354376
+interest rate	risk	3	0.00150000	1.10129791
+interest rate	spreads	2	0.00100000	3.68785450
+interest rate	structural	2	0.00100000	3.68785450
+interest rate	structural models	2	0.00100000	4.49878472
+interest rate	under	2	0.00100000	2.61424351
+interest rate	volatility	3	0.00150000	2.17422072
+interest rate determination	models	2	0.00100000	4.05847288
+interest rate determination	structural	2	0.00100000	5.74624263
+interest rate determination	structural models	2	0.00100000	6.55717285
+interest rate expectations	survey	2	0.00100000	5.92118408
+interest rate policy	optimal	2	0.00100000	5.42219292
+interest rate volatility	policy	2	0.00100000	3.81454231
+interest rates	long	5	0.00250000	2.01885497
+interest rates	long term	5	0.00250000	3.49067150
+interest rates	lower	2	0.00100000	3.07337194
+interest rates	lower bound	2	0.00100000	3.34163593
+interest rates	models	2	0.00100000	0.92297866
+interest rates	monetary	4	0.00200000	0.44275348
+interest rates	monetary policy	3	0.00150000	1.01373302
+interest rates	money	7	0.00350000	2.18261451
+interest rates	money announcements	2	0.00100000	3.82714374
+interest rates	policy	5	0.00250000	0.49672654
+interest rates	rates	5	0.00250000	0.82642393
+interest rates	real	2	0.00100000	0.73610129
+interest rates	regime	3	0.00150000	3.22100794
+interest rates	response	2	0.00100000	3.13399656
+interest rates	returns	2	0.00100000	0.20280281
+interest rates	role	3	0.00150000	2.03538427
+interest rates	short	4	0.00200000	2.48885860
+interest rates	short term	4	0.00200000	3.50869001
+interest rates	structure	9	0.00450000	2.12239565
+interest rates	term	16	0.00800000	2.90462246
+interest rates	term structure	9	0.00450000	3.56051508
+internal	investment	2	0.00100000	2.58374122
+internal	markets	7	0.00350000	2.77895338
+internal	side	2	0.00100000	4.62928121
+internal capital	markets	6	0.00300000	3.63640361
+internal capital	side	2	0.00100000	5.64088212
+internal capital markets	side	2	0.00100000	6.33402930
+international	last	2	0.00100000	3.65682020
+international	last resort	2	0.00100000	4.21643599
+international	liquidity	2	0.00100000	0.88423148
+international	markets	2	0.00100000	0.00000000
+international	monetary	3	0.00150000	0.00000000
+international	monetary policy	2	0.00100000	0.30441298
+international	moral	2	0.00100000	2.71235859
+international	moral hazard	2	0.00100000	3.30014526
+international	non	2	0.00100000	2.46723614
+international	optimal	3	0.00150000	1.28969659
+international	output	2	0.00100000	1.71091005
+international	policies	2	0.00100000	1.69070735
+international	policy	3	0.00150000	0.00000000
+international	portfolio	2	0.00100000	1.86506073
+international	portfolio diversification	2	0.00100000	4.90958317
+international	preferences	2	0.00100000	4.21643599
+international	rates	3	0.00150000	0.01174337
+international	reserves	6	0.00300000	3.99329244
+international	resort	2	0.00100000	3.65682020
+international	returns	3	0.00150000	0.30441298
+international	risk	2	0.00100000	0.00000000
+international	role	2	0.00100000	1.32606423
+international	shares	2	0.00100000	4.90958317
+international	shocks	2	0.00100000	1.31227091
+international	stability	2	0.00100000	2.30689349
+international	structure	2	0.00100000	0.31446332
+international	tax	2	0.00100000	1.81854072
+international	time	2	0.00100000	0.80693981
+international	under	2	0.00100000	1.23328250
+international reserves	optimal	2	0.00100000	4.32358063
+international reserves	stability	2	0.00100000	5.74624263
+into	prices	2	0.00100000	3.36076988
+into	stock	2	0.00100000	2.71176459
+into	stock prices	2	0.00100000	6.04634723
+into stock	prices	2	0.00100000	4.05391706
+intra	volatility	2	0.00100000	4.23260885
+intra daily	volatility	2	0.00100000	4.92575603
+intraday	volatility	2	0.00100000	4.92575603
+investing	mutual	2	0.00100000	5.92118408
+investment	management	2	0.00100000	2.94475456
+investment	market	2	0.00100000	0.06653362
+investment	markets	2	0.00100000	0.26910778
+investment	optimal	2	0.00100000	1.36174991
+investment	policies	2	0.00100000	2.16822577
+investment	rate	2	0.00100000	0.25720288
+investment	returns	2	0.00100000	0.37646630
+investment	role	2	0.00100000	1.80358266
+investment	stock	3	0.00150000	0.44308105
+investment	stock market	2	0.00100000	1.95311439
+investment	strategies	3	0.00150000	4.87627597
+investment	uncertainty	2	0.00100000	2.64626157
+investment	under	2	0.00100000	1.71080092
+investments	stock	2	0.00100000	3.40491177
+investor	learning	2	0.00100000	4.34159913
+investor	long	2	0.00100000	1.93547336
+investor	market	3	0.00150000	1.13124436
+investor	market crash	2	0.00100000	4.43690931
+investor	markets	2	0.00100000	0.92835341
+investor	october	2	0.00100000	3.84912265
+investor	protection	4	0.00200000	5.13005649
+investor	returns	4	0.00200000	1.72885911
+investor	risk	2	0.00100000	0.45163585
+investor	sentiment	4	0.00200000	5.64088212
+investor	social	2	0.00100000	4.34159913
+investor	stock	3	0.00150000	1.10232668
+investor	stock market	2	0.00100000	2.61236002
+investor	stock market crash	2	0.00100000	4.66005286
+investor behavior	market	2	0.00100000	2.18106648
+investor behavior	market crash	2	0.00100000	5.89219655
+investor behavior	october	2	0.00100000	5.30440988
+investor behavior	stock	2	0.00100000	2.15214880
+investor behavior	stock market	2	0.00100000	4.06764725
+investor behavior	stock market crash	2	0.00100000	6.11534010
+investors	long	2	0.00100000	2.15861691
+investors	market	3	0.00150000	1.35438791
+investors	matter	2	0.00100000	4.66005286
+investors	prices	2	0.00100000	1.56901041
+investors	returns	3	0.00150000	1.66432059
+investors	stock	4	0.00200000	1.61315230
+investors	trading	2	0.00100000	2.40876107
+investors destabilize	stock	2	0.00100000	4.09805895
+israel	venture	2	0.00100000	5.67478367
+israel	venture capital	2	0.00100000	6.96263796
+issues	monetary	2	0.00100000	3.98371280
+japan	market	3	0.00150000	1.67024086
+japan	performance	2	0.00100000	2.94775757
+japan	states	3	0.00150000	3.83380841
+japan	stock	4	0.00200000	1.92900525
+japan	stock market	2	0.00100000	3.15135652
+japan	top executive	2	0.00100000	6.58534373
+japan	united	3	0.00150000	3.65860432
+japan	united states	3	0.00150000	4.28275863
+japanese	policy	2	0.00100000	1.21185263
+jump	modeling	2	0.00100000	7.36810307
+jump	using	2	0.00100000	7.25032003
+jumps	volatility	2	0.00100000	4.92575603
+keynesian	model	2	0.00100000	3.37911902
+keynesian	new	6	0.00300000	5.49630089
+keynesian	perspective	2	0.00100000	4.39768860
+keynesian	policy	2	0.00100000	2.02278285
+keynesian model	new	2	0.00100000	6.18944807
+kingdom	united	2	0.00100000	6.11534010
+know	need	2	0.00100000	7.50163446
+know	really	2	0.00100000	6.80848728
+know	trading	2	0.00100000	3.64090475
+labor	long	2	0.00100000	2.59583072
+labor	market	3	0.00150000	1.79160172
+labor	portfolio	2	0.00100000	3.66218215
+labor	portfolio choice	2	0.00100000	5.60809229
+labor	prices	2	0.00100000	2.00622422
+labor	real	2	0.00100000	2.22936777
+labor	supply	2	0.00100000	4.45541278
+large	lending	2	0.00100000	4.22989514
+large	role	2	0.00100000	3.66680109
+large	shareholders	2	0.00100000	7.25032003
+large	small	3	0.00150000	4.71134616
+last	lender	2	0.00100000	7.09616935
+last	resort	3	0.00150000	7.34748378
+last resort	lender	2	0.00100000	7.65578514
+latin	perspective	2	0.00100000	3.79155280
+latin	rates	2	0.00100000	1.74634443
+latin american	perspective	2	0.00100000	6.18944807
+law	one	2	0.00100000	7.36810307
+law	one price	2	0.00100000	8.06125025
+law	price	2	0.00100000	3.73051691
+leaning	wind	2	0.00100000	7.65578514
+leaning against	wind	2	0.00100000	8.34893232
+learning	stock	3	0.00150000	2.79877597
+legal	protection	2	0.00100000	6.92181596
+lender	resort	2	0.00100000	7.09616935
+lenders	terms	2	0.00100000	8.75439743
+lending	matter	2	0.00100000	4.81768181
+lending	model	2	0.00100000	2.15045360
+lending	small	7	0.00350000	4.73544371
+lending	small business	5	0.00250000	6.09064748
+lending	sovereign	2	0.00100000	3.82443004
+less	long	2	0.00100000	3.83259335
+less	why	3	0.00150000	4.94773494
+lessons	markets	2	0.00100000	1.38511182
+lessons	monetary	2	0.00100000	1.03927382
+lessons	monetary policy	2	0.00100000	1.89793544
+lessons	policy	6	0.00300000	1.96871562
+lessons	returns	2	0.00100000	1.49247033
+level	price	2	0.00100000	2.91958669
+level	returns	2	0.00100000	2.23968474
+level	stock	2	0.00100000	1.90083438
+level	stock returns	2	0.00100000	4.11482581
+levels	productivity	2	0.00100000	6.77339596
+leverage	real	2	0.00100000	3.17844832
+leverage	taxes	2	0.00100000	5.78398296
+leveraged	transactions	2	0.00100000	6.07166503
+limit	order	3	0.00150000	7.74279651
+limits	loan	2	0.00100000	5.64088212
+limits	theory	2	0.00100000	3.66680109
+linear	non	2	0.00100000	5.21343810
+linear	output	2	0.00100000	4.45711202
+linear	tax	2	0.00100000	4.56474268
+linear	tax changes	2	0.00100000	5.64088212
+linear effects	non	2	0.00100000	5.39575966
+linear effects	output	2	0.00100000	4.63943358
+linear effects	tax	2	0.00100000	4.74706424
+linear effects	tax changes	2	0.00100000	5.82320367
+liquidity	management	2	0.00100000	2.97984588
+liquidity	market	5	0.00250000	1.01791567
+liquidity	markets	2	0.00100000	0.30419910
+liquidity	monetary	3	0.00150000	0.36382622
+liquidity	optimal	2	0.00100000	1.39684123
+liquidity	policy	2	0.00100000	0.00000000
+liquidity	prices	3	0.00150000	1.12717766
+liquidity	pricing	3	0.00150000	1.15016718
+liquidity	production	2	0.00100000	3.47628277
+liquidity	provision	3	0.00150000	5.42219292
+liquidity	quality	2	0.00100000	3.81275500
+liquidity	returns	3	0.00150000	0.81702273
+liquidity	risk	10	0.00500000	1.43691945
+liquidity	role	2	0.00100000	1.83867398
+liquidity	shocks	3	0.00150000	2.23034576
+liquidity	stock	3	0.00150000	0.47817237
+liquidity	structure	2	0.00100000	0.82707307
+liquidity	theory	3	0.00150000	1.55099191
+liquidity	trap	4	0.00200000	4.72904574
+liquidity	without	2	0.00100000	4.72904574
+liquidity risk	returns	2	0.00100000	4.43690931
+liquidity trap	monetary	2	0.00100000	3.29056562
+listings	states	2	0.00100000	4.90424982
+listings	united	2	0.00100000	4.72904574
+listings	united states	2	0.00100000	5.35320004
+living	policy	2	0.00100000	3.81454231
+loan	monetary	2	0.00100000	1.68112771
+loan	monetary policy	2	0.00100000	2.53978933
+loan	policy	2	0.00100000	1.51195722
+loan	regulation	2	0.00100000	4.70261248
+loan	savings	2	0.00100000	5.06551797
+loan commitments	monetary	2	0.00100000	2.88510051
+loan commitments	monetary policy	2	0.00100000	3.74376213
+loan commitments	policy	2	0.00100000	2.71593003
+local	markets	2	0.00100000	3.63640361
+long	maturity	2	0.00100000	3.32176772
+long	monetary	2	0.00100000	0.00000000
+long	optimal	2	0.00100000	1.31131905
+long	productivity	2	0.00100000	2.66252209
+long	rate	2	0.00100000	0.20677203
+long	rates	6	0.00300000	1.13197812
+long	real	2	0.00100000	0.85933393
+long	risk	2	0.00100000	0.00000000
+long	run	10	0.00500000	4.17351993
+long	run risk	2	0.00100000	5.33667074
+long	short	7	0.00350000	3.17170703
+long	short run	2	0.00100000	3.95037638
+long	short term	2	0.00100000	2.93877547
+long	structure	4	0.00200000	1.43469807
+long	term	14	0.00700000	2.89432371
+long	term interest	4	0.00200000	3.88975176
+long	term interest rates	4	0.00200000	4.32506983
+long	term structure	3	0.00150000	2.58513543
+long horizon	optimal	2	0.00100000	5.42219292
+long run	productivity	2	0.00100000	4.69395442
+long run	rate	2	0.00100000	2.23820435
+long run	risk	2	0.00100000	1.77339169
+long run	run	2	0.00100000	4.59551434
+long run	short	2	0.00100000	3.95037638
+long run	short run	2	0.00100000	5.98180870
+long term	monetary	2	0.00100000	1.34465547
+long term	rates	6	0.00300000	2.60379466
+long term	short	2	0.00100000	3.39076059
+long term	short term	2	0.00100000	4.41059200
+long term	taxes	2	0.00100000	4.93668510
+long term	term	2	0.00100000	2.42023009
+long term interest	monetary	2	0.00100000	2.88510051
+long term interest	rates	4	0.00200000	3.73877459
+losers	winners	4	0.00200000	8.75439743
+loss	myopic	2	0.00100000	5.11025387
+loss	premium	2	0.00100000	3.95757436
+loss	premium puzzle	2	0.00100000	5.16741228
+loss	puzzle	2	0.00100000	4.10880533
+loss aversion	myopic	2	0.00100000	5.30440988
+loss aversion	premium	2	0.00100000	4.15173037
+loss aversion	premium puzzle	2	0.00100000	5.36156829
+loss aversion	puzzle	2	0.00100000	4.30296134
+losses	output	3	0.00150000	5.26804224
+losses following	output	2	0.00100000	5.55572431
+lotteries	stocks	2	0.00100000	7.57574243
+low	risk	2	0.00100000	3.85283323
+lower	monetary policy	2	0.00100000	2.70230826
+lower	policy	2	0.00100000	1.67447615
+lower	rates	2	0.00100000	2.00417354
+lower	zero	3	0.00150000	5.69804053
+lower bound	monetary policy	2	0.00100000	2.97057224
+lower bound	policy	2	0.00100000	1.94274014
+lower bound	rates	2	0.00100000	2.27243752
+lower bound	zero	3	0.00150000	5.96630452
+macro	micro	3	0.00150000	6.80848728
+macro	model	2	0.00100000	2.53182116
+macro	open	3	0.00150000	3.99507656
+macro	open economy	3	0.00150000	4.50590218
+macro	policies	2	0.00100000	3.58961145
+macro	policy	2	0.00100000	1.17548498
+macro	prudential	2	0.00100000	6.11534010
+macro	prudential policy	2	0.00100000	6.80848728
+macro prudential	policy	2	0.00100000	3.81454231
+macroeconomic	post	2	0.00100000	6.09764052
+macroeconomic	rates	2	0.00100000	1.89294790
+macroeconomic	risk	2	0.00100000	1.60154143
+management	optimal	2	0.00100000	2.97984588
+management	risk	7	0.00350000	2.66324916
+management	taking	2	0.00100000	5.39575966
+manager	money	2	0.00100000	5.16395805
+managerial	ownership	4	0.00200000	5.52309908
+manufacturing	sector	2	0.00100000	5.98180870
+manufacturing	sheet	2	0.00100000	5.49630089
+manufacturing sector	sheet	2	0.00100000	5.78398296
+marginal	precautionary	2	0.00100000	5.44021142
+marginal	precautionary saving	2	0.00100000	6.45181233
+marginal	propensity	2	0.00100000	6.22866878
+marginal	saving	2	0.00100000	5.82320367
+marginal propensity	precautionary	2	0.00100000	5.66335497
+marginal propensity	precautionary saving	2	0.00100000	6.67495588
+marginal propensity	saving	2	0.00100000	6.04634723
+market	mean	3	0.00150000	1.61467101
+market	mean variance	2	0.00100000	2.51753872
+market	mean variance efficiency	2	0.00100000	3.02836434
+market	monetary	2	0.00100000	0.00000000
+market	monetary policy	2	0.00100000	0.00000000
+market	money	3	0.00150000	0.24885518
+market	mortgage	3	0.00150000	1.61467101
+market	new	3	0.00150000	1.27434520
+market	october	2	0.00100000	1.92975205
+market	options	3	0.00150000	2.82769365
+market	persistence	2	0.00100000	2.25517445
+market	perspective	2	0.00100000	0.86888009
+market	policy	5	0.00250000	0.00000000
+market	premium	2	0.00100000	0.77707254
+market	price	5	0.00250000	0.71253402
+market	prices	2	0.00100000	0.00000000
+market	pricing	2	0.00100000	0.00000000
+market	rate	5	0.00250000	0.00000000
+market	reaction	4	0.00200000	2.80522079
+market	real	2	0.00100000	0.00000000
+market	return	3	0.00150000	0.84356229
+market	returns	6	0.00300000	0.21495363
+market	risk	17	0.00850000	0.67233142
+market	risk return	2	0.00100000	3.43382945
+market	securities	2	0.00100000	1.60124799
+market	share	3	0.00150000	4.12697663
+market	shifts	2	0.00100000	3.43382945
+market	short	3	0.00150000	1.11471506
+market	stock	30	0.01500000	1.48554118
+market	structural	2	0.00100000	1.52428695
+market	structure	5	0.00250000	0.44814751
+market	term	2	0.00100000	0.00000000
+market	theory	3	0.00150000	0.25577562
+market	there	2	0.00100000	2.33521716
+market	time	5	0.00250000	0.94062400
+market	time varying	2	0.00100000	2.87421366
+market	timing	3	0.00150000	4.12697663
+market	trading	2	0.00100000	0.26624692
+market	treasury	2	0.00100000	2.11207361
+market	unemployment	2	0.00100000	4.12697663
+market	valuation	3	0.00150000	1.85829309
+market	variance	3	0.00150000	2.28114994
+market	variance efficiency	2	0.00100000	2.74068227
+market	varying	2	0.00100000	2.11207361
+market	volatility	11	0.00550000	1.30993615
+market	why	4	0.00200000	1.41892643
+market	world	3	0.00150000	1.56202727
+market crash	october	2	0.00100000	5.64088212
+market crash	stock	2	0.00100000	2.48862104
+market efficiency	returns	2	0.00100000	3.74376213
+market price	risk	2	0.00100000	3.85283323
+market prices	stock	2	0.00100000	4.09805895
+market returns	stock	2	0.00100000	4.09805895
+market risk	risk	2	0.00100000	3.85283323
+market volatility	stock	3	0.00150000	4.09805895
+markets	monetary	2	0.00100000	0.00000000
+markets	monetary policy	2	0.00100000	0.00000000
+markets	mortgage	3	0.00150000	1.81724517
+markets	news	2	0.00100000	2.38364065
+markets	nominal	2	0.00100000	2.13232622
+markets	over	4	0.00200000	2.53779133
+markets	over time	2	0.00100000	3.63640361
+markets	panel	2	0.00100000	2.31464777
+markets	perspective	4	0.00200000	1.76460144
+markets	policies	2	0.00100000	1.11067497
+markets	policy	3	0.00150000	0.00000000
+markets	portfolio	2	0.00100000	1.28502836
+markets	price	3	0.00150000	0.40428256
+markets	prices	3	0.00150000	0.03453554
+markets	product	3	0.00150000	3.48225293
+markets	protection	2	0.00100000	2.72011288
+markets	public	2	0.00100000	1.26149786
+markets	rates	2	0.00100000	0.00000000
+markets	real	2	0.00100000	0.00000000
+markets	real estate	2	0.00100000	3.63640361
+markets	reserve	2	0.00100000	1.17255037
+markets	risk	7	0.00350000	0.00000000
+markets	sales	2	0.00100000	2.72011288
+markets	shocks	2	0.00100000	0.73223853
+markets	side	2	0.00100000	2.31464777
+markets	sovereign	2	0.00100000	1.72686111
+markets	stock	5	0.00250000	0.00000000
+markets	structure	2	0.00100000	0.00000000
+markets	study	2	0.00100000	3.23093851
+markets	theory	2	0.00100000	0.05288468
+markets	time	2	0.00100000	0.22690743
+markets	traders	3	0.00150000	3.23093851
+markets	trading	2	0.00100000	0.46882108
+markets	versus	3	0.00150000	2.48372410
+markets	volatility	4	0.00200000	0.50090940
+markets	welfare	2	0.00100000	1.93165552
+markets	world	2	0.00100000	1.35913633
+markets evidence	panel	2	0.00100000	7.43264159
+maturity	theory	3	0.00150000	3.56144058
+mean	prices	3	0.00150000	2.23475862
+mean	reversion	4	0.00200000	5.51817296
+mean	stock	5	0.00250000	2.09657895
+mean	stock market	3	0.00150000	3.50125178
+mean	theory	2	0.00100000	2.25310776
+mean	variance	4	0.00200000	4.97162926
+mean	variance efficiency	2	0.00100000	5.14347951
+mean	volatility	2	0.00100000	2.00798530
+mean reversion	prices	3	0.00150000	3.89976638
+mean reversion	stock	2	0.00100000	2.84529599
+mean variance	stock	2	0.00100000	2.48862104
+mean variance	stock market	2	0.00100000	4.40411949
+mean variance efficiency	stock	2	0.00100000	2.99944667
+mean variance efficiency	stock market	2	0.00100000	4.91494511
+measuring	monetary	2	0.00100000	1.41876344
+measuring	monetary policy	2	0.00100000	2.27742506
+measuring	mutual	2	0.00100000	4.04938191
+measuring	policy	2	0.00100000	1.24959296
+measuring	risk	3	0.00150000	1.69334898
+measuring	sovereign	2	0.00100000	4.27990556
+mechanism	monetary	3	0.00150000	2.88510051
+mechanism	monetary transmission	2	0.00100000	7.94346721
+mechanism	transmission	4	0.00200000	7.13253699
+mega	mergers	2	0.00100000	7.65578514
+mergers	theory	2	0.00100000	3.37911902
+mexican	peso	2	0.00100000	8.06125025
+migration	redistribution	2	0.00100000	9.44754461
+mispricing	risk	2	0.00100000	2.75422094
+model	monetary	6	0.00300000	0.80565897
+model	monetary policy	4	0.00200000	1.25885548
+model	new	2	0.00100000	1.91278195
+model	new keynesian	2	0.00100000	4.47773131
+model	open	2	0.00100000	1.95200266
+model	open economy	2	0.00100000	2.46282829
+model	option	2	0.00100000	2.91958669
+model	policy	5	0.00250000	0.45416693
+model	portfolio	2	0.00100000	2.12635605
+model	price	2	0.00100000	0.84014515
+model	pricing	7	0.00350000	1.74615061
+model	rate	2	0.00100000	0.04097977
+model	rates	2	0.00100000	0.00000000
+model	rational	2	0.00100000	3.91811552
+model	return	2	0.00100000	1.48199903
+model	risk	4	0.00200000	0.26931429
+model	simple	2	0.00100000	3.09143695
+model	sovereign	2	0.00100000	2.56818880
+model	stochastic	2	0.00100000	3.29907631
+model	stock	3	0.00150000	0.22685794
+model	structural	2	0.00100000	2.56818880
+model	trade	2	0.00100000	1.68963840
+model	trading	2	0.00100000	1.31014878
+model	uncertainty	2	0.00100000	2.43003846
+model	value	2	0.00100000	2.28050673
+model	volatility	4	0.00200000	1.34223709
+models	multifactor	2	0.00100000	5.15708517
+models	open	2	0.00100000	1.93820934
+models	open economy	2	0.00100000	2.44903496
+models	option	2	0.00100000	2.90579337
+models	option pricing	2	0.00100000	5.15708517
+models	portfolio	2	0.00100000	2.11256273
+models	present	2	0.00100000	3.77079080
+models	present value	2	0.00100000	5.15708517
+models	prices	3	0.00150000	0.86206991
+models	pricing	12	0.00600000	2.27135379
+models	rate	4	0.00200000	0.72033363
+models	rate determination	2	0.00100000	3.77079080
+models	rates	2	0.00100000	0.00000000
+models	solving	3	0.00150000	5.15708517
+models	specification	4	0.00200000	3.04687197
+models	structural	3	0.00150000	2.95986059
+models	structure	5	0.00250000	1.47825605
+models	term	4	0.00200000	1.46197516
+models	term structure	4	0.00200000	2.69323193
+models	testing	2	0.00100000	3.36532570
+models	tests	4	0.00200000	3.36532570
+models	time	3	0.00150000	1.45990691
+models	uncertainty	2	0.00100000	2.41624514
+models	value	2	0.00100000	2.26671341
+models	volatility	4	0.00200000	1.32844377
+momentum	price	2	0.00100000	5.11681127
+monetary	money	5	0.00250000	0.61641697
+monetary	new	2	0.00100000	0.72561626
+monetary	oil	2	0.00100000	3.29056562
+monetary	open	3	0.00150000	1.17030209
+monetary	open economy	2	0.00100000	1.27566260
+monetary	optimal	6	0.00300000	1.05697340
+monetary	performance	3	0.00150000	0.75159175
+monetary	policies	5	0.00250000	1.68112771
+monetary	policy	86	0.04300000	2.11191063
+monetary	policy implications	2	0.00100000	3.98371280
+monetary	policy regimes	2	0.00100000	3.98371280
+monetary	policy rule	2	0.00100000	3.98371280
+monetary	policy rules	4	0.00200000	3.98371280
+monetary	price	4	0.00200000	0.34612664
+monetary	prices	4	0.00200000	0.00000000
+monetary	rate	2	0.00100000	0.00000000
+monetary	rates	8	0.00400000	0.06670225
+monetary	real	4	0.00200000	0.19952317
+monetary	recent	2	0.00100000	2.19195333
+monetary	regimes	4	0.00200000	1.29246972
+monetary	reserve	2	0.00100000	0.82671238
+monetary	risk	2	0.00100000	0.00000000
+monetary	role	3	0.00150000	0.80565897
+monetary	rule	2	0.00100000	2.59741844
+monetary	rules	8	0.00400000	2.62916714
+monetary	shocks	3	0.00150000	0.79186565
+monetary	simple	4	0.00200000	2.59741844
+monetary	small	3	0.00150000	1.44473893
+monetary	some	3	0.00150000	1.90427126
+monetary	stability	2	0.00100000	1.38102312
+monetary	states	3	0.00150000	1.23217749
+monetary	structure	3	0.00150000	0.00000000
+monetary	targeting	4	0.00200000	2.37427489
+monetary	targets	4	0.00200000	3.06742207
+monetary	term	2	0.00100000	0.00000000
+monetary	term interest	2	0.00100000	1.84364664
+monetary	term interest rates	2	0.00100000	2.27896471
+monetary	there	2	0.00100000	2.19195333
+monetary	transmission	3	0.00150000	2.88510051
+monetary	transmission mechanism	3	0.00150000	3.98371280
+monetary	transparency	2	0.00100000	2.88510051
+monetary	trap	2	0.00100000	2.59741844
+monetary	uncertainty	3	0.00150000	1.64833789
+monetary	unconventional	2	0.00100000	2.88510051
+monetary	under	3	0.00150000	0.71287724
+monetary	union	4	0.00200000	2.37427489
+monetary	united	3	0.00150000	1.05697340
+monetary	united states	3	0.00150000	1.68112771
+monetary	zero	2	0.00100000	1.96880978
+monetary	zero lower	2	0.00100000	2.47963541
+monetary	zero lower bound	2	0.00100000	2.88510051
+monetary aggregates	some	2	0.00100000	6.96263796
+monetary policy	money	4	0.00200000	1.25193504
+monetary policy	optimal	4	0.00200000	1.51016991
+monetary policy	policy	3	0.00150000	0.00000000
+monetary policy	price	3	0.00150000	0.91710619
+monetary policy	prices	2	0.00100000	0.14189406
+monetary policy	rates	7	0.00350000	0.79183248
+monetary policy	real	4	0.00200000	1.05818479
+monetary policy	regimes	2	0.00100000	1.45798416
+monetary policy	risk	2	0.00100000	0.00000000
+monetary policy	role	2	0.00100000	1.25885548
+monetary policy	rule	2	0.00100000	3.45608006
+monetary policy	rules	6	0.00300000	3.20014669
+monetary policy	shocks	2	0.00100000	1.24506216
+monetary policy	simple	3	0.00150000	3.16839799
+monetary policy	states	2	0.00100000	1.68537400
+monetary policy	structure	2	0.00100000	0.24725457
+monetary policy	targeting	2	0.00100000	2.53978933
+monetary policy	targets	3	0.00150000	3.63840162
+monetary policy	time	2	0.00100000	0.73973106
+monetary policy	transparency	2	0.00100000	3.74376213
+monetary policy	uncertainty	3	0.00150000	2.50699951
+monetary policy	unconventional	2	0.00100000	3.74376213
+monetary policy	under	3	0.00150000	1.57153886
+monetary policy	united	2	0.00100000	1.51016991
+monetary policy	united states	2	0.00100000	2.13432422
+monetary policy	zero	2	0.00100000	2.82747140
+monetary policy	zero lower	2	0.00100000	3.33829702
+monetary policy	zero lower bound	2	0.00100000	3.74376213
+monetary union	policy	2	0.00100000	2.31046492
+money	output	2	0.00100000	1.96528493
+money	policy	3	0.00150000	0.00000000
+money	prices	2	0.00100000	0.46347768
+money	rate	4	0.00200000	0.72720651
+money	rates	8	0.00400000	1.24694750
+money	real	2	0.00100000	0.68662123
+money	reserve	2	0.00100000	2.00695762
+money	response	2	0.00100000	3.08451650
+money	stability	2	0.00100000	2.56126836
+money	states	2	0.00100000	2.00695762
+money	stock	3	0.00150000	0.21993750
+money	supply	3	0.00150000	3.31813135
+money	unanticipated	2	0.00100000	4.47081086
+money	under	3	0.00150000	1.89312248
+money	united	2	0.00100000	1.83175353
+money	united states	2	0.00100000	2.45590784
+money announcements	rates	2	0.00100000	2.75794534
+money announcements	response	2	0.00100000	5.98180870
+moral	stops	2	0.00100000	3.97317530
+moral	sudden stops	2	0.00100000	4.20579759
+moral	tradeoff	2	0.00100000	4.99902823
+moral hazard	stops	2	0.00100000	4.56096196
+moral hazard	sudden stops	2	0.00100000	4.79358426
+moral hazard	tradeoff	2	0.00100000	5.58681490
+moral hazard tradeoff	stops	2	0.00100000	5.47725269
+moral hazard tradeoff	sudden stops	2	0.00100000	5.70987499
+more	why	2	0.00100000	4.94773494
+mortgage	pricing	2	0.00100000	1.85228303
+mortgage	risk	2	0.00100000	0.93506250
+mortgage	securities	4	0.00200000	4.69719241
+mortgage	terminations	2	0.00100000	6.52977387
+mortgage	valuation	2	0.00100000	3.85562523
+mortgage backed	risk	2	0.00100000	2.46653887
+mortgage backed	securities	4	0.00200000	6.22866878
+mortgage backed	valuation	2	0.00100000	5.38710160
+mortgages	pricing	2	0.00100000	3.38375940
+mortgages	rate	2	0.00100000	2.93135153
+much	why	2	0.00100000	6.04634723
+mutual	performance	6	0.00300000	4.07535739
+mutual fund	performance	4	0.00200000	5.40449334
+mutual funds	performance	2	0.00100000	5.80995845
+myopic	premium	2	0.00100000	3.90041594
+myopic	premium puzzle	2	0.00100000	5.11025387
+myopic	puzzle	2	0.00100000	4.05164691
+myopic loss	premium	2	0.00100000	4.15173037
+myopic loss	premium puzzle	2	0.00100000	5.36156829
+myopic loss	puzzle	2	0.00100000	4.30296134
+myopic loss aversion	premium	2	0.00100000	4.30588105
+myopic loss aversion	premium puzzle	2	0.00100000	5.51571897
+myopic loss aversion	puzzle	2	0.00100000	4.45711202
+net	safety	2	0.00100000	7.65578514
+nets	safety	2	0.00100000	8.34893232
+new	open	2	0.00100000	2.97057224
+new	open economy	2	0.00100000	3.48139787
+new	perspective	3	0.00150000	3.33681664
+new	policy	2	0.00100000	0.55644578
+new	premium	2	0.00100000	2.83954398
+new	prices	2	0.00100000	1.48896770
+new	risk	2	0.00100000	0.59473669
+new	trading	2	0.00100000	2.32871836
+new	zealand	2	0.00100000	6.18944807
+new keynesian	perspective	2	0.00100000	5.49630089
+news	prices	2	0.00100000	2.80115409
+news	reaction	2	0.00100000	5.48673144
+news	stock	2	0.00100000	2.15214880
+nominal	product	2	0.00100000	5.99755706
+nominal	product markets	2	0.00100000	7.25032003
+nominal	rate	3	0.00150000	2.52588642
+nominal	rates	2	0.00100000	1.94701512
+nominal exchange	rate	2	0.00100000	4.31764589
+non	output	2	0.00100000	3.80652445
+non	policy	2	0.00100000	1.37219528
+non	tax	2	0.00100000	3.91415512
+non	tax changes	2	0.00100000	4.99029455
+non linear	output	2	0.00100000	4.63943358
+non linear	tax	2	0.00100000	4.74706424
+non linear	tax changes	2	0.00100000	5.82320367
+non linear effects	output	2	0.00100000	4.86257713
+non linear effects	tax	2	0.00100000	4.97020779
+non linear effects	tax changes	2	0.00100000	6.04634723
+notes	stability	2	0.00100000	6.84485492
+october	stock	2	0.00100000	1.90083438
+october	stock market	2	0.00100000	3.81633283
+october	stock market crash	2	0.00100000	5.86402567
+off	risk	3	0.00150000	3.00553537
+off	trade	2	0.00100000	4.71354155
+oil	price	2	0.00100000	4.42366409
+one	price	2	0.00100000	4.42366409
+open	policy	5	0.00250000	1.51195722
+open	price	2	0.00100000	1.89793544
+open	price setting	2	0.00100000	4.14922724
+open	rate	2	0.00100000	1.09877007
+open	rate policy	2	0.00100000	4.28275863
+open	revisited	2	0.00100000	3.11515347
+open	setting	2	0.00100000	3.78632175
+open	small	3	0.00150000	3.68969491
+open economy	policy	5	0.00250000	2.02278285
+open economy	price	2	0.00100000	2.40876107
+open economy	price setting	2	0.00100000	4.66005286
+open economy	rate	2	0.00100000	1.60959569
+open economy	rate policy	2	0.00100000	4.79358426
+open economy	revisited	2	0.00100000	3.62597910
+open economy	setting	2	0.00100000	4.29714737
+open economy	small	2	0.00100000	3.79505543
+optimal	pass	2	0.00100000	3.81275500
+optimal	pass through	2	0.00100000	3.91811552
+optimal	policy	12	0.00600000	1.58095009
+optimal	portfolio	2	0.00100000	2.37767048
+optimal	portfolios	3	0.00150000	4.12290993
+optimal	pricing	2	0.00100000	0.74470207
+optimal	rate	3	0.00150000	0.69775931
+optimal	rate policy	2	0.00100000	3.47628277
+optimal	rates	2	0.00100000	0.11888801
+optimal	reserves	3	0.00150000	3.81275500
+optimal	risk	2	0.00100000	0.00000000
+optimal	rules	2	0.00100000	2.68135289
+optimal	stabilization	2	0.00100000	3.28212675
+optimal	stabilization policy	2	0.00100000	5.42219292
+optimal	theory	2	0.00100000	1.14552680
+optimal	through	2	0.00100000	3.63043345
+optimal	valuation	2	0.00100000	2.74804427
+optimal construction	portfolios	2	0.00100000	6.64418423
+optimal interest	policy	2	0.00100000	2.71593003
+optimal interest	rate	2	0.00100000	3.21903360
+optimal interest	rate policy	2	0.00100000	6.40302217
+optimal interest rate	policy	2	0.00100000	3.81454231
+optimal monetary	policy	4	0.00200000	3.81454231
+opting	out	2	0.00100000	8.75439743
+option	pricing	5	0.00250000	3.43505269
+option	pricing models	2	0.00100000	5.18134979
+option	stochastic	2	0.00100000	5.32445063
+options	risk	4	0.00200000	2.84123232
+order	risk	2	0.00100000	2.14808514
+order flow	risk	2	0.00100000	3.85283323
+original	sin	2	0.00100000	9.44754461
+out	sample	2	0.00100000	8.75439743
+output	tax	2	0.00100000	3.15782904
+output	tax changes	2	0.00100000	4.23396847
+output	tradeoff	3	0.00150000	4.40304480
+over	time	4	0.00200000	3.55314177
+ownership	performance	2	0.00100000	2.69644314
+ownership	returns	2	0.00100000	1.32339400
+ownership	stock	2	0.00100000	0.98454364
+ownership	stock returns	2	0.00100000	3.19853508
+ownership	structure	5	0.00250000	2.65520018
+ownership	widely held	2	0.00100000	5.23541701
+panel	rate	2	0.00100000	2.30274287
+paper	spread	2	0.00100000	7.25032003
+paper bill	spread	2	0.00100000	8.34893232
+parity	uncovered	2	0.00100000	7.09616935
+parity	uncovered interest	2	0.00100000	8.19478164
+pass	through	3	0.00150000	6.45181233
+pass through	rates	2	0.00100000	2.64016230
+past	returns	2	0.00100000	4.43690931
+patterns	return	2	0.00100000	5.75866515
+perceptions	risk	2	0.00100000	3.85283323
+performance	persistence	3	0.00150000	4.34362138
+performance	perspective	2	0.00100000	2.55186191
+performance	private	2	0.00100000	2.46005436
+performance	private equity	2	0.00100000	3.45858319
+performance	regimes	2	0.00100000	2.42556818
+performance	structure	2	0.00100000	1.21483860
+performance	system	2	0.00100000	3.66989228
+performance	trading	4	0.00200000	2.64237592
+persistence	private	2	0.00100000	4.22583834
+persistence	private equity	2	0.00100000	5.22436717
+perspective	pricing	2	0.00100000	1.51195722
+perspective	puzzle	2	0.00100000	2.99077495
+perspective	returns	2	0.00100000	1.17881277
+perspective	shocks	2	0.00100000	2.59213581
+perspectives	recent	2	0.00100000	7.65578514
+plans	stock	2	0.00100000	4.09805895
+policies	portfolio	2	0.00100000	3.18414634
+policies	rate	3	0.00150000	1.50423518
+policies	rates	2	0.00100000	0.92536387
+policies	risk	2	0.00100000	0.63395740
+policy	politics	2	0.00100000	3.81454231
+policy	price	3	0.00150000	0.00000000
+policy	prices	2	0.00100000	0.00000000
+policy	procyclical	2	0.00100000	2.71593003
+policy	procyclical fiscal	2	0.00100000	3.81454231
+policy	prudential	2	0.00100000	3.12139513
+policy	public	3	0.00150000	1.15195449
+policy	rate	10	0.00500000	0.29408151
+policy	rate volatility	2	0.00100000	3.12139513
+policy	rates	12	0.00600000	0.30299688
+policy	real	4	0.00200000	0.03035268
+policy	recent	2	0.00100000	2.02278285
+policy	regimes	3	0.00150000	0.83561716
+policy	reserve	4	0.00200000	1.35068907
+policy	response	3	0.00150000	2.14056588
+policy	responses	2	0.00100000	2.71593003
+policy	risk	2	0.00100000	0.00000000
+policy	role	2	0.00100000	0.23102338
+policy	rule	2	0.00100000	2.42824795
+policy	rules	7	0.00350000	2.32646526
+policy	run	2	0.00100000	1.04195359
+policy	shocks	2	0.00100000	0.21723005
+policy	short	3	0.00150000	0.80228074
+policy	short run	2	0.00100000	2.42824795
+policy	simple	3	0.00150000	2.14056588
+policy	small	2	0.00100000	0.87010334
+policy	stabilization	6	0.00300000	2.77308844
+policy	states	3	0.00150000	1.06300700
+policy	structure	2	0.00100000	0.00000000
+policy	survey	2	0.00100000	0.98132897
+policy	target	2	0.00100000	2.56177935
+policy	targeting	2	0.00100000	1.51195722
+policy	targets	3	0.00150000	2.61056951
+policy	tax	3	0.00150000	1.12896497
+policy	term	2	0.00100000	0.00000000
+policy	theory	2	0.00100000	0.00000000
+policy	there	2	0.00100000	2.02278285
+policy	time	3	0.00150000	0.11736406
+policy	transparency	2	0.00100000	2.71593003
+policy	trilemma	2	0.00100000	3.81454231
+policy	uncertainty	3	0.00150000	1.47916740
+policy	unconventional	2	0.00100000	2.71593003
+policy	unconventional monetary	2	0.00100000	3.81454231
+policy	under	3	0.00150000	0.54370675
+policy	understanding	2	0.00100000	3.12139513
+policy	union	3	0.00150000	1.91742233
+policy	united	3	0.00150000	0.88780291
+policy	united states	3	0.00150000	1.51195722
+policy	value	2	0.00100000	0.92417056
+policy	volatility	2	0.00100000	0.00000000
+policy	zero	2	0.00100000	1.79963929
+policy	zero lower	2	0.00100000	2.31046492
+policy	zero lower bound	2	0.00100000	2.71593003
+portfolio	rate	2	0.00100000	1.27312345
+portfolio	risk	2	0.00100000	0.80831079
+portfolio	testing	2	0.00100000	4.61126270
+portfolio	theory	2	0.00100000	2.12635605
+power	purchasing	2	0.00100000	9.44754461
+precautionary	propensity	2	0.00100000	5.44021142
+precautionary	saving	5	0.00250000	5.95103705
+precautionary	savings	3	0.00150000	5.37567290
+precautionary saving	propensity	2	0.00100000	6.45181233
+predictability	return	6	0.00300000	3.93950671
+predictability	returns	2	0.00100000	1.51913858
+predictability	revisited	2	0.00100000	3.41625857
+predictability	semi	2	0.00100000	3.75718515
+predictability	semi strong	2	0.00100000	3.96482452
+predictability	semi strong form	2	0.00100000	4.22718878
+predictability	stock	4	0.00200000	1.87343540
+predictability	stock return	3	0.00150000	4.49289195
+predictability	strong	2	0.00100000	3.89071655
+predictability	strong form	2	0.00100000	4.13187860
+predictability	strong form stock	2	0.00100000	4.45033233
+predictability	weak	2	0.00100000	3.63940212
+predictability revisited	return	2	0.00100000	3.19371580
+predictability revisited	semi	2	0.00100000	4.11000653
+predictability revisited	semi strong	2	0.00100000	4.31764589
+predictability revisited	semi strong form	2	0.00100000	4.58001016
+predictability revisited	stock	2	0.00100000	1.53310960
+predictability revisited	stock return	2	0.00100000	4.44024821
+predictability revisited	strong	2	0.00100000	4.24353792
+predictability revisited	strong form	2	0.00100000	4.48469998
+predictability revisited	strong form stock	2	0.00100000	4.80315371
+predictability revisited	weak	2	0.00100000	3.99222349
+predictable	returns	4	0.00200000	4.03144420
+predictive	regressions	2	0.00100000	8.75439743
+predictive	systems	2	0.00100000	8.06125025
+premia	risk	8	0.00400000	3.29321744
+premium	prices	2	0.00100000	1.39716015
+premium	puzzle	5	0.00250000	3.81525813
+premium	rate	3	0.00150000	1.37320691
+premium	rates	2	0.00100000	0.79433561
+premium	risk	3	0.00150000	0.90839425
+premium	treasury	2	0.00100000	4.08273750
+premium	value	3	0.00150000	3.61273387
+present	value	4	0.00200000	5.86402567
+present	value models	2	0.00100000	8.06125025
+price	prices	2	0.00100000	0.41633090
+price	product	2	0.00100000	3.86404830
+price	rate	3	0.00150000	0.39237766
+price	ratio	2	0.00100000	4.42366409
+price	relative	3	0.00150000	4.26951341
+price	risk	5	0.00250000	0.43839062
+price	setting	5	0.00250000	3.59075496
+price	stability	2	0.00100000	2.51412158
+price	staggered	2	0.00100000	4.01819898
+price	stock	6	0.00300000	0.86593790
+price	stops	2	0.00100000	1.83966653
+price	sudden	2	0.00100000	1.91813815
+price	sudden stops	2	0.00100000	2.07228883
+price	time	3	0.00150000	1.41963301
+price	trading	2	0.00100000	1.25608156
+price	volatility	6	0.00300000	1.69363498
+price	without	2	0.00100000	4.42366409
+price setting	rate	2	0.00100000	2.23820435
+price setting	staggered	2	0.00100000	6.26949078
+price volatility	stock	2	0.00100000	4.09805895
+priced	risk	2	0.00100000	3.85283323
+prices	rates	5	0.00250000	0.36005006
+prices	real	2	0.00100000	0.26972743
+prices	relative	2	0.00100000	3.49430127
+prices	reversion	3	0.00150000	3.44778126
+prices	risk	6	0.00300000	0.25096515
+prices	stochastic	2	0.00100000	2.87526206
+prices	stock	18	0.00900000	1.59480317
+prices	stock market	2	0.00100000	1.31307704
+prices	theory	3	0.00150000	0.87586323
+prices	trading	5	0.00250000	1.80262526
+prices	trading volume	2	0.00100000	3.36076988
+prices	uncertainty	3	0.00150000	2.41168933
+prices	under	2	0.00100000	1.07076357
+prices	united	2	0.00100000	1.41485973
+prices	volume	2	0.00100000	2.60699808
+prices evidence	stock	2	0.00100000	3.40491177
+prices evidence	trading	2	0.00100000	4.89366772
+pricing	production	2	0.00100000	2.82414361
+pricing	production based	2	0.00100000	3.67144147
+pricing	production based asset	2	0.00100000	4.77005376
+pricing	rate	3	0.00150000	0.04562015
+pricing	rate mortgages	2	0.00100000	4.07690658
+pricing	rates	2	0.00100000	0.00000000
+pricing	returns	4	0.00200000	0.45256565
+pricing	review	2	0.00100000	4.77005376
+pricing	risk	9	0.00450000	0.67941978
+pricing	specification	2	0.00100000	1.96669338
+pricing	stochastic	2	0.00100000	2.89825158
+pricing	stochastic volatility	2	0.00100000	4.77005376
+pricing	structure	2	0.00100000	0.17493391
+pricing	term	2	0.00100000	0.38179657
+pricing	tests	4	0.00200000	2.97829429
+pricing	theory	3	0.00150000	0.89885275
+pricing	time	3	0.00150000	1.07287550
+pricing	value	3	0.00150000	2.28514711
+pricing	volatility	4	0.00200000	0.94141236
+pricing models	tests	3	0.00150000	5.35320004
+private	public	5	0.00250000	3.94587832
+private	quality	2	0.00100000	4.48820261
+private	returns	4	0.00200000	1.78015241
+private	structure	2	0.00100000	1.50252067
+private	theory	2	0.00100000	1.82097440
+private	why	2	0.00100000	2.69644314
+private equity	returns	3	0.00150000	2.49099916
+private equity	structure	2	0.00100000	2.50104950
+productivity	rate	2	0.00100000	1.64349724
+productivity	real	3	0.00150000	2.70152425
+productivity	real exchange	3	0.00150000	4.61391171
+productivity	real exchange rate	2	0.00100000	4.82748581
+productivity	welfare	2	0.00100000	4.37550068
+programs	supported	2	0.00100000	7.65578514
+propensity	saving	2	0.00100000	5.82320367
+property	rights	5	0.00250000	7.06799847
+prospect	theory	2	0.00100000	5.17087849
+protection	rights	2	0.00100000	6.04634723
+public	securities	2	0.00100000	3.85376303
+puzzle	rate	2	0.00100000	1.11897277
+quality	structure	2	0.00100000	3.24298684
+quantitative	sudden	2	0.00100000	4.54412340
+quantitative	sudden stops	2	0.00100000	4.69827408
+quantitative	theory	2	0.00100000	3.46613040
+rate	rates	3	0.00150000	0.00000000
+rate	real	9	0.00450000	1.34438647
+rate	real exchange	8	0.00400000	3.13899090
+rate	real exchange rate	3	0.00150000	2.77720085
+rate	regime	4	0.00200000	2.61289780
+rate	regimes	10	0.00500000	2.54269354
+rate	reserve	2	0.00100000	1.16064547
+rate	return	2	0.00100000	0.62876644
+rate	returns	2	0.00100000	0.00000000
+rate	revisited	2	0.00100000	1.20413058
+rate	risk	4	0.00200000	0.00000000
+rate	run	2	0.00100000	1.54505717
+rate	setting	2	0.00100000	1.87529886
+rate	shocks	2	0.00100000	0.72033363
+rate	some	2	0.00100000	1.83273924
+rate	spreads	2	0.00100000	1.71495621
+rate	stability	2	0.00100000	1.71495621
+rate	stabilization	2	0.00100000	2.17757973
+rate	stock	3	0.00150000	0.00000000
+rate	structural	4	0.00200000	2.40810339
+rate	structural models	2	0.00100000	2.52588642
+rate	survey	2	0.00100000	1.48443255
+rate	targeting	2	0.00100000	2.01506080
+rate	term	2	0.00100000	0.00000000
+rate	trade	3	0.00150000	1.24187091
+rate	trading	2	0.00100000	0.45691618
+rate	under	4	0.00200000	1.33449240
+rate	variability	2	0.00100000	2.93135153
+rate	versus	2	0.00100000	2.06635409
+rate	volatility	4	0.00200000	0.48900450
+rate	yen	2	0.00100000	2.93135153
+rate determination	structural	2	0.00100000	5.45856056
+rate determination	structural models	2	0.00100000	6.26949078
+rate expectations	survey	2	0.00100000	5.51571897
+rates	real	6	0.00300000	0.76551517
+rates	real exchange	3	0.00150000	1.98475545
+rates	real interest	2	0.00100000	3.45109252
+rates	regime	4	0.00200000	2.43949161
+rates	response	3	0.00150000	2.47026327
+rates	return	2	0.00100000	0.45536024
+rates	returns	2	0.00100000	0.00000000
+rates	role	3	0.00150000	0.96618587
+rates	sectoral	2	0.00100000	2.35248023
+rates	short	5	0.00250000	1.64280375
+rates	short term	5	0.00250000	2.66263516
+rates	short term interest	3	0.00150000	4.14423970
+rates	structure	11	0.00550000	1.25386794
+rates	surprises	2	0.00100000	4.14423970
+rates	survey	2	0.00100000	1.31102635
+rates	tax	4	0.00200000	1.74634443
+rates	tax rates	2	0.00100000	3.45109252
+rates	term	18	0.00900000	1.95320709
+rates	term interest	6	0.00300000	3.10278582
+rates	term structure	9	0.00450000	2.49131667
+rates	through	2	0.00100000	2.35248023
+rates	trade	2	0.00100000	0.66299961
+rates	trade flows	2	0.00100000	3.04562741
+rates	under	4	0.00200000	1.16108621
+rates	versus	2	0.00100000	1.89294790
+reaction	stock	3	0.00150000	2.48862104
+reaction	stock market	2	0.00100000	3.99865438
+real	risk	2	0.00100000	0.00000000
+real	sectoral	2	0.00100000	3.17844832
+real	structure	3	0.00150000	0.78055305
+real	term	2	0.00100000	0.58195061
+real	theory	2	0.00100000	0.69354167
+real	time	3	0.00150000	1.27302954
+real	why	3	0.00150000	1.97447552
+real economic	why	2	0.00100000	5.13005649
+real economic activity	why	2	0.00100000	6.04634723
+real exchange	sectoral	2	0.00100000	5.09083578
+real exchange rates	sectoral	2	0.00100000	7.65578514
+real interest	term	2	0.00100000	4.36614024
+reflect	returns	2	0.00100000	3.74376213
+reflect	risk	2	0.00100000	3.15968605
+reforms	regulation	2	0.00100000	7.00519757
+regimes	stops	2	0.00100000	2.78600961
+regimes	sudden	2	0.00100000	2.86448123
+regimes	sudden stops	2	0.00100000	3.01863191
+regimes	trade	2	0.00100000	2.58191425
+regulation	risk	2	0.00100000	1.41048619
+regulation	theory	2	0.00100000	2.72853145
+relation	return	3	0.00150000	3.96690568
+relation	returns	2	0.00100000	2.23968474
+relation	risk	2	0.00100000	1.65560865
+relation	risk return	2	0.00100000	6.55717285
+relation	stock	2	0.00100000	1.90083438
+relation between	returns	2	0.00100000	3.74376213
+relevance	sheet	2	0.00100000	4.68537067
+relevance	sheet effects	2	0.00100000	5.37851785
+relevance	stops	2	0.00100000	3.97317530
+relevance	sudden	2	0.00100000	4.05164691
+relevance	sudden stops	2	0.00100000	4.20579759
+repurchases	stock	2	0.00100000	4.09805895
+requirement	reserve	2	0.00100000	6.29054419
+reserve	role	2	0.00100000	2.70702525
+reserve	stock	2	0.00100000	0.94105853
+reserve	under	3	0.00150000	3.01970862
+reserves	stability	2	0.00100000	4.82995190
+retirement	savings	2	0.00100000	7.36810307
+return	revisited	2	0.00100000	2.64514984
+return	risk	10	0.00500000	1.77339169
+return	semi	2	0.00100000	2.98607643
+return	semi strong	2	0.00100000	3.19371580
+return	semi strong form	2	0.00100000	3.45608006
+return	stock	8	0.00400000	1.79547386
+return	stock market	2	0.00100000	2.32467795
+return	strong	2	0.00100000	3.11960782
+return	strong form	2	0.00100000	3.36076988
+return	strong form stock	2	0.00100000	3.67922361
+return	time	2	0.00100000	1.65602179
+return	trading	2	0.00100000	1.89793544
+return	volatility	2	0.00100000	1.23687658
+return	volume	2	0.00100000	3.61859899
+return	weak	2	0.00100000	2.86829339
+return predictability	revisited	2	0.00100000	3.89168226
+return predictability	semi	2	0.00100000	4.23260885
+return predictability	semi strong	2	0.00100000	4.44024821
+return predictability	semi strong form	2	0.00100000	4.70261248
+return predictability	stock	3	0.00150000	2.06117703
+return predictability	strong	2	0.00100000	4.36614024
+return predictability	strong form	2	0.00100000	4.60730230
+return predictability	strong form stock	2	0.00100000	4.92575603
+return predictability	weak	2	0.00100000	4.11482581
+return predictability revisited	semi	2	0.00100000	4.37237079
+return predictability revisited	semi strong	2	0.00100000	4.58001016
+return predictability revisited	semi strong form	2	0.00100000	4.84237442
+return predictability revisited	stock	2	0.00100000	1.79547386
+return predictability revisited	strong	2	0.00100000	4.50590218
+return predictability revisited	strong form	2	0.00100000	4.74706424
+return predictability revisited	strong form stock	2	0.00100000	5.06551797
+return predictability revisited	weak	2	0.00100000	4.25458776
+return relation	risk	2	0.00100000	3.85283323
+returns	risk	9	0.00450000	0.34627533
+returns	role	2	0.00100000	0.85339037
+returns	section	6	0.00300000	2.79468158
+returns	sectional	2	0.00100000	2.64514984
+returns	serial	2	0.00100000	3.74376213
+returns	serial correlation	2	0.00100000	4.43690931
+returns	shocks	2	0.00100000	0.83959705
+returns	stock	32	0.01600000	1.86001238
+returns	stock index	2	0.00100000	4.43690931
+returns	stock market	2	0.00100000	1.00292211
+returns	structure	2	0.00100000	0.00000000
+returns	term	2	0.00100000	0.04865213
+returns	term structure	2	0.00100000	1.27990889
+returns	theory	3	0.00150000	0.56570830
+returns	time	3	0.00150000	0.73973106
+returns	trading	4	0.00200000	1.26932678
+returns	variation	2	0.00100000	3.18414634
+returns	volatility	4	0.00200000	0.60826792
+returns	world	2	0.00100000	1.46649485
+returns reflect	risk	2	0.00100000	3.85283323
+reversion	stock	2	0.00100000	2.39331086
+revisited	semi	2	0.00100000	3.56144058
+revisited	semi strong	2	0.00100000	3.76907994
+revisited	semi strong form	2	0.00100000	4.03144420
+revisited	stock	3	0.00150000	1.39000875
+revisited	stock return	2	0.00100000	3.89168226
+revisited	stock return predictability	2	0.00100000	4.25458776
+revisited	strong	2	0.00100000	3.69497197
+revisited	strong form	2	0.00100000	3.93613402
+revisited	strong form stock	2	0.00100000	4.25458776
+revisited	weak	2	0.00100000	3.44365754
+risk	risk management	2	0.00100000	3.15968605
+risk	risky	2	0.00100000	3.15968605
+risk	run	3	0.00150000	1.48570961
+risk	sharing	6	0.00300000	3.56515115
+risk	shifting	2	0.00100000	3.85283323
+risk	short	2	0.00100000	0.43510654
+risk	sovereign	4	0.00200000	1.94329072
+risk	sovereign credit	2	0.00100000	3.85283323
+risk	spreads	4	0.00200000	1.94329072
+risk	stock	10	0.00500000	0.11278549
+risk	stock market	5	0.00250000	1.33513675
+risk	stock returns	4	0.00200000	1.41048619
+risk	structure	2	0.00100000	0.00000000
+risk	systematic	2	0.00100000	3.85283323
+risk	systemic	7	0.00350000	3.60151880
+risk	tail	2	0.00100000	3.85283323
+risk	taking	6	0.00300000	3.34200760
+risk	term	3	0.00150000	0.00000000
+risk	theory	2	0.00100000	0.00000000
+risk	time	7	0.00350000	1.00295283
+risk	time variation	2	0.00100000	3.85283323
+risk	time varying	3	0.00150000	3.00553537
+risk	trade	3	0.00150000	0.77705825
+risk	trading	3	0.00150000	0.39756862
+risk	treasury	2	0.00100000	1.83793021
+risk	uncertainty	2	0.00100000	1.11199320
+risk	valuation	3	0.00150000	1.58414969
+risk	value	2	0.00100000	0.96246147
+risk	variation	3	0.00150000	3.00553537
+risk	varying	3	0.00150000	2.24339531
+risk	volatility	4	0.00200000	0.02419183
+risk	why	6	0.00300000	1.55024813
+risk	yield	3	0.00150000	2.17885679
+risk	yield spreads	2	0.00100000	2.75422094
+risk aversion	stock	2	0.00100000	4.09805895
+risk management	taking	2	0.00100000	7.14495951
+role	shocks	2	0.00100000	2.26671341
+role	stock	2	0.00100000	0.51454002
+role	structure	3	0.00150000	1.67437093
+role	tax	2	0.00100000	2.77298322
+rule	trading	2	0.00100000	4.20052053
+rules	simple	2	0.00100000	4.62726304
+run	short	6	0.00300000	4.35584149
+run	short run	2	0.00100000	5.28866152
+sales	short	2	0.00100000	4.42038001
+sargent	wallace	2	0.00100000	9.44754461
+section	stock	3	0.00150000	1.76268404
+section	stock returns	3	0.00150000	3.97667548
+section	stocks	3	0.00150000	5.24036751
+sector	service	2	0.00100000	6.67495588
+sector	sheet	2	0.00100000	4.80315371
+securities	security	2	0.00100000	5.41773857
+securities	structure	2	0.00100000	2.32669611
+security	social	3	0.00150000	6.64418423
+semi	stock	2	0.00100000	1.32547023
+semi	stock return	2	0.00100000	4.23260885
+semi	stock return predictability	2	0.00100000	4.59551434
+semi	strong	2	0.00100000	4.03589856
+semi	strong form	2	0.00100000	4.27706061
+semi	strong form stock	2	0.00100000	4.59551434
+semi	weak	2	0.00100000	3.78458413
+semi strong	stock	2	0.00100000	1.53310960
+semi strong	stock return	2	0.00100000	4.44024821
+semi strong	stock return predictability	2	0.00100000	4.80315371
+semi strong	weak	2	0.00100000	3.99222349
+semi strong form	stock	2	0.00100000	1.79547386
+semi strong form	stock return	2	0.00100000	4.70261248
+semi strong form	stock return predictability	2	0.00100000	5.06551797
+semi strong form	weak	2	0.00100000	4.25458776
+series	time	2	0.00100000	4.65175406
+setting	staggered	2	0.00100000	5.90658528
+setting	staggered price	2	0.00100000	7.00519757
+sheet	stops	2	0.00100000	3.60545052
+sheet	sudden	2	0.00100000	3.68392213
+sheet	sudden stops	2	0.00100000	3.83807281
+sheet effects	stops	2	0.00100000	4.29859770
+sheet effects	sudden	2	0.00100000	4.37706931
+sheet effects	sudden stops	2	0.00100000	4.53121999
+shocks	specific	2	0.00100000	4.46393799
+shocks	stock	3	0.00150000	0.90621180
+shocks	stock returns	2	0.00100000	2.71473813
+shocks	trade	2	0.00100000	2.36899226
+shocks	years	2	0.00100000	4.46393799
+short	term	9	0.00450000	3.14563814
+short	term interest	3	0.00150000	4.29521687
+short	term interest rates	3	0.00150000	4.73053494
+short term	term	2	0.00100000	2.66139215
+social	welfare	2	0.00100000	5.34490124
+some	under	3	0.00150000	3.69180239
+specific	stock	2	0.00100000	2.71176459
+specific shocks	stock	2	0.00100000	4.09805895
+specification	structure	3	0.00150000	2.45452948
+specification	structure models	2	0.00100000	5.14010683
+specification	term	3	0.00150000	2.66139215
+specification	term structure	3	0.00150000	3.89264891
+specification	term structure models	2	0.00100000	5.95103705
+specification	test	2	0.00100000	5.54557194
+speculative	stock	2	0.00100000	3.40491177
+spreads	swap	2	0.00100000	6.15170774
+spreads	yield	3	0.00150000	5.17087849
+stability	united	2	0.00100000	3.51265041
+stability	united states	2	0.00100000	4.13680472
+state	welfare	2	0.00100000	7.04964933
+states	united	21	0.01050000	5.30971493
+stochastic	volatility	3	0.00150000	3.45941896
+stock	strong	2	0.00100000	1.45900162
+stock	strong form	2	0.00100000	1.70016368
+stock	survey	2	0.00100000	1.26484561
+stock	theory	4	0.00200000	0.51454002
+stock	there	2	0.00100000	2.30629948
+stock	time	5	0.00250000	0.91170632
+stock	trading	9	0.00450000	1.74140664
+stock	trading volume	2	0.00100000	2.71176459
+stock	unanticipated	2	0.00100000	3.40491177
+stock	valuation	2	0.00100000	1.42391030
+stock	variance	3	0.00150000	2.25223226
+stock	variance efficiency	2	0.00100000	2.71176459
+stock	volatility	11	0.00550000	1.28101847
+stock	volume	2	0.00100000	1.95799279
+stock	weak	2	0.00100000	1.20768720
+stock	why	3	0.00150000	1.10232668
+stock	years	2	0.00100000	2.71176459
+stock	yields	2	0.00100000	2.84529599
+stock market	theory	2	0.00100000	1.73689128
+stock market	there	2	0.00100000	4.22179793
+stock market	time	2	0.00100000	1.91091404
+stock market	variance	3	0.00150000	4.16773071
+stock market	variance efficiency	2	0.00100000	4.62726304
+stock market	volatility	5	0.00250000	2.40805956
+stock market	why	3	0.00150000	3.01782513
+stock prices	trading	2	0.00100000	3.57191188
+stock prices evidence	trading	2	0.00100000	5.58681490
+stock return	strong	2	0.00100000	4.36614024
+stock return	strong form	2	0.00100000	4.60730230
+stock return	trading	2	0.00100000	3.14446786
+stock return	weak	2	0.00100000	4.11482581
+stock return predictability	strong	2	0.00100000	4.72904574
+stock return predictability	strong form	2	0.00100000	4.97020779
+stock return predictability	weak	2	0.00100000	4.47773131
+stock returns	theory	2	0.00100000	2.03538427
+stock returns	trading	2	0.00100000	2.45132068
+stock returns	volatility	2	0.00100000	1.79026181
+stop	sudden	3	0.00150000	5.73804587
+stops	sudden	12	0.00600000	4.76348623
+strong	weak	2	0.00100000	3.91811552
+strong form	weak	2	0.00100000	4.15927758
+strong form stock	weak	2	0.00100000	4.47773131
+structure	taxes	2	0.00100000	2.98062258
+structure	term	25	0.01250000	2.98989622
+structure	theory	2	0.00100000	0.57575864
+structure	trade	2	0.00100000	1.37118467
+structure models	term	3	0.00150000	3.96067513
+success	term	2	0.00100000	5.05928742
+supply	variability	2	0.00100000	5.80995845
+system	woods	2	0.00100000	5.60273035
+tale	two	2	0.00100000	9.44754461
+taming	zoo	2	0.00100000	9.44754461
+tax	tax rates	2	0.00100000	5.66335497
+taxes	term	2	0.00100000	3.18748525
+terms	trade	2	0.00100000	5.27315734
+testing	volatility	2	0.00100000	3.13399656
+tests	theory	3	0.00150000	3.09143695
+tests	volatility	3	0.00150000	2.84631449
+theory	towards	4	0.00200000	4.76541338
+theory	tradeoff	2	0.00100000	2.91958669
+theory	world	2	0.00100000	2.20046402
+there	tradeoff	2	0.00100000	5.40449334
+time	uncertainty	2	0.00100000	2.60406122
+time	variation	2	0.00100000	4.09213827
+time	varying	8	0.00400000	4.71629258
+time	varying risk	3	0.00150000	5.34490124
+time	volatility	4	0.00200000	1.51625985
+trade	wars	2	0.00100000	4.58001016
+trade wars	wars	2	0.00100000	6.96263796
+trading	volatility	2	0.00100000	1.06502632
+trading	volume	5	0.00250000	4.36303946
+transactions	value	2	0.00100000	4.68537067
+uncertainty	under	4	0.00200000	3.72355109
+under	woods	2	0.00100000	4.06649584
+under bretton	woods	2	0.00100000	7.74279651
+using	volatility	2	0.00100000	3.42167863
+variance	volatility	2	0.00100000	2.67446423
+volatility	volume	2	0.00100000	2.78568987

@@ -1,0 +1,3351 @@
+left	right	document_frequency	balanced_rate	context_ppmi
+01sc	calculus	2	0.05555556	2.75219150
+01sc	calculus fall	2	0.05555556	4.11743246
+01sc	fall	2	0.05555556	3.99964942
+01sc	single	2	0.05555556	3.14602242
+01sc	single variable	2	0.05555556	3.39351362
+01sc	single variable calculus	2	0.05555556	3.65790013
+01sc	variable	2	0.05555556	3.11343614
+01sc	variable calculus	2	0.05555556	3.52272535
+01sc	variable calculus fall	2	0.05555556	4.25096385
+01sc single	calculus	2	0.05555556	3.15765661
+01sc single	calculus fall	2	0.05555556	4.52289756
+01sc single	fall	2	0.05555556	4.40511453
+01sc single	variable	2	0.05555556	3.51890125
+01sc single	variable calculus	2	0.05555556	3.92819046
+01sc single	variable calculus fall	2	0.05555556	4.65642896
+01sc single variable	calculus	2	0.05555556	3.85080379
+01sc single variable	calculus fall	2	0.05555556	5.21604474
+01sc single variable	fall	2	0.05555556	5.09826171
+2nd	analytic	2	0.05555556	3.31269421
+2nd	analytic geometry	2	0.05555556	3.38168708
+2nd	bookreference curious	2	0.05000000	3.82351983
+2nd	calculus	2	0.05555556	1.47744963
+2nd	curious	2	0.05000000	3.71815932
+2nd	david	2	0.05000000	2.57961432
+2nd	david wells	2	0.05000000	3.13037265
+2nd	edition	2	0.05000000	3.24815569
+2nd	edition prev	2	0.05000000	3.31269421
+2nd	edpage	2	0.05000000	3.27990439
+2nd	edpage second	2	0.05000000	3.62284914
+2nd	edpage second edition	2	0.05000000	3.82351983
+2nd	geometry	2	0.05555556	3.31269421
+2nd	george	2	0.05555556	3.71815932
+2nd	hill	2	0.05555556	3.53583776
+2nd	hill october	2	0.05555556	3.62284914
+2nd	interesting	2	0.05000000	3.24815569
+2nd	interesting numbers	2	0.05000000	3.18753107
+2nd	mcgraw	2	0.05555556	3.45579505
+2nd	mcgraw hill	2	0.05555556	3.62284914
+2nd	mcgraw hill october	2	0.05555556	3.71815932
+2nd	new	2	0.05555556	3.18753107
+2nd	new york	2	0.05555556	3.24815569
+2nd	next	2	0.05000000	3.31269421
+2nd	numbers	2	0.05000000	2.50919897
+2nd	october	2	0.05555556	3.53583776
+2nd	prev	2	0.05000000	3.15854353
+2nd	second	2	0.05000000	3.45579505
+2nd	second edition	2	0.05000000	3.62284914
+2nd	second edition prev	2	0.05000000	3.71815932
+2nd	simmons	2	0.05555556	3.94130287
+2nd	simmons george	2	0.05555556	3.82351983
+2nd	wells	2	0.05000000	3.07630543
+2nd	york	2	0.05555556	3.31269421
+2nd edpage	bookreference curious	2	0.05000000	4.69279660
+2nd edpage	curious	2	0.05000000	4.58743608
+2nd edpage	david	2	0.05000000	3.44889109
+2nd edpage	david wells	2	0.05000000	3.99964942
+2nd edpage	edition	2	0.05000000	4.11743246
+2nd edpage	edition prev	2	0.05000000	4.18197098
+2nd edpage	interesting	2	0.05000000	4.11743246
+2nd edpage	interesting numbers	2	0.05000000	4.05680783
+2nd edpage	next	2	0.05000000	4.18197098
+2nd edpage	numbers	2	0.05000000	3.37847574
+2nd edpage	prev	2	0.05000000	4.02782030
+2nd edpage	second	2	0.05000000	4.32507182
+2nd edpage	second edition	2	0.05000000	4.49212590
+2nd edpage	second edition prev	2	0.05000000	4.58743608
+2nd edpage	wells	2	0.05000000	3.94558220
+2nd edpage second	bookreference curious	2	0.05000000	4.91594015
+2nd edpage second	curious	2	0.05000000	4.81057964
+2nd edpage second	david	2	0.05000000	3.67203464
+2nd edpage second	david wells	2	0.05000000	4.22279297
+2nd edpage second	edition	2	0.05000000	4.34057601
+2nd edpage second	edition prev	2	0.05000000	4.40511453
+2nd edpage second	interesting	2	0.05000000	4.34057601
+2nd edpage second	interesting numbers	2	0.05000000	4.27995138
+2nd edpage second	next	2	0.05000000	4.40511453
+2nd edpage second	numbers	2	0.05000000	3.60161929
+2nd edpage second	prev	2	0.05000000	4.25096385
+2nd edpage second	wells	2	0.05000000	4.16872575
+about	commons	2	0.05555556	2.97725771
+about	commons license	2	0.05555556	3.96765641
+about	commons license see	2	0.05555556	4.04769912
+about	creative	2	0.05555556	2.92168785
+about	creative commons	2	0.05555556	3.00624524
+about	creative commons license	2	0.05555556	3.96765641
+about	information	3	0.08055556	4.32017177
+about	license	2	0.05555556	3.13140839
+about	license see	2	0.05555556	4.04769912
+about	materials	2	0.05555556	1.39975284
+about	more	3	0.30555556	3.92722610
+about	more information	2	0.05555556	4.23002067
+about	proofwiki	3	0.07500000	3.78107045
+about	using	2	0.05555556	2.62358727
+about using	commons	2	0.05555556	3.37241344
+about using	commons license	2	0.05555556	4.36281215
+about using	commons license see	2	0.05555556	4.44285486
+about using	creative	2	0.05555556	3.31684359
+about using	creative commons	2	0.05555556	3.40140098
+about using	creative commons license	2	0.05555556	4.36281215
+about using	information	2	0.05555556	4.34376395
+about using	license	2	0.05555556	3.52656412
+about using	license see	2	0.05555556	4.44285486
+about using	materials	2	0.05555556	1.79490858
+about using	more	2	0.05555556	2.61763375
+about using	more information	2	0.05555556	4.62517641
+about using	see	2	0.05555556	4.00999077
+above	image	2	0.05000000	5.92599904
+above	listen	2	0.05000000	5.30078597
+above	report	2	0.05000000	6.35939293
+above image	listen	2	0.05000000	6.39939826
+above report	listen	2	0.05000000	6.39939826
+account	create	2	0.27500000	7.65216123
+account	request	3	0.07500000	7.65216123
+action	limited	5	0.12500000	5.38594378
+action	requested	5	0.12500000	6.19687400
+action	users	5	0.12500000	5.14566395
+address	before	5	0.12500000	3.54598221
+address	before editing	5	0.12500000	3.84549874
+address	before editing pages	5	0.12500000	3.99964942
+address	confirm	5	0.12500000	3.22645953
+address	editing	5	0.12500000	3.48882380
+address	editing pages	5	0.12500000	3.59418431
+address	email	5	0.12500000	2.73740771
+address	must	5	0.12500000	3.22645953
+address	must confirm	5	0.12500000	3.30650224
+address	pages	5	0.12500000	2.32082365
+address	please	5	0.12500000	3.71196735
+address	please set	5	0.12500000	3.59418431
+address	preferences	5	0.12500000	3.68727473
+address	set	5	0.12500000	3.25947730
+address	through	5	0.12500000	3.48882380
+address	user	5	0.12500000	3.43055489
+address	user preferences	5	0.12500000	3.59418431
+address	validate	5	0.12500000	3.30650224
+address before	confirm	5	0.12500000	4.17092114
+address before	editing	5	0.12500000	4.43328540
+address before	editing pages	5	0.12500000	4.53864592
+address before	email	5	0.12500000	3.68186932
+address before	must	5	0.12500000	4.17092114
+address before	must confirm	5	0.12500000	4.25096385
+address before	pages	5	0.12500000	3.26528526
+address before editing	confirm	5	0.12500000	4.50739338
+address before editing	email	5	0.12500000	4.01834155
+address before editing	must	5	0.12500000	4.50739338
+address before editing	must confirm	5	0.12500000	4.58743608
+address before editing	pages	5	0.12500000	3.60175750
+address through	email	5	0.12500000	3.54833792
+address through	please	5	0.12500000	4.52289756
+address through	please set	5	0.12500000	4.40511453
+address through	preferences	5	0.12500000	4.49820495
+address through	set	5	0.12500000	4.07040752
+address through	user	5	0.12500000	4.24148510
+address through	user preferences	5	0.12500000	4.40511453
+address through	validate	5	0.12500000	4.11743246
+again	don	9	0.25000000	4.29975401
+again	show	9	0.25000000	6.60233911
+algebra	theory	2	0.27777778	6.49697859
+all	categories	3	0.07500000	8.19798370
+all	one	3	0.07777778	4.22904040
+all	page	2	0.05000000	4.44456572
+along	course	8	0.22222222	2.68588150
+along	explore materials	2	0.05555556	3.62907969
+along	find materials	6	0.16666667	3.62907969
+along	left	8	0.22222222	4.08106481
+along	linked	8	0.22222222	3.82975038
+along	materials	8	0.22222222	2.28041639
+along	ocw explore materials	2	0.05555556	3.72438987
+along	ocw find materials	6	0.16666667	3.72438987
+along	pages	8	0.22222222	3.13175387
+along	pages linked	8	0.22222222	3.82975038
+among	connections	2	0.05555556	3.17916282
+among	courses	2	0.05555556	1.38740335
+among	crosslinks	2	0.05555556	3.31892476
+among	highlights	2	0.05555556	3.22361458
+among	highlights connections	2	0.05555556	3.22361458
+among	mit	2	0.05555556	0.88750679
+among	mit crosslinks	2	0.05555556	3.27013459
+among	mit undergraduate	2	0.05555556	3.13660320
+among	mit undergraduate stem	2	0.05555556	3.17916282
+among	recommends	2	0.05555556	2.84892113
+among	recommends specific	2	0.05555556	2.91345965
+among	recommends specific study	2	0.05555556	2.98245252
+among	select	2	0.05555556	3.05656049
+among	select mit	2	0.05555556	3.09578121
+among	select mit undergraduate	2	0.05555556	3.22361458
+among	specific	2	0.05555556	2.94736120
+among	specific study	2	0.05555556	3.01882017
+among	specific study materials	2	0.05555556	3.05656049
+among	stem	2	0.05555556	3.01882017
+among	stem courses	2	0.05555556	3.05656049
+among	undergraduate	2	0.05555556	3.03751230
+among	undergraduate stem	2	0.05555556	3.13660320
+among	undergraduate stem courses	2	0.05555556	3.17916282
+among	website	2	0.05555556	3.09578121
+among select	connections	2	0.05555556	3.22172243
+among select	courses	2	0.05555556	1.42996296
+among select	crosslinks	2	0.05555556	3.36148437
+among select	highlights	2	0.05555556	3.26617419
+among select	highlights connections	2	0.05555556	3.26617419
+among select	mit	2	0.05555556	0.93006641
+among select	mit crosslinks	2	0.05555556	3.31269421
+among select	mit undergraduate	2	0.05555556	3.17916282
+among select	mit undergraduate stem	2	0.05555556	3.22172243
+among select	recommends	2	0.05555556	2.89148074
+among select	recommends specific	2	0.05555556	2.95601927
+among select	recommends specific study	2	0.05555556	3.02501214
+among select	specific	2	0.05555556	2.98992082
+among select	specific study	2	0.05555556	3.06137978
+among select	specific study materials	2	0.05555556	3.09912011
+among select	stem	2	0.05555556	3.06137978
+among select	stem courses	2	0.05555556	3.09912011
+among select	study	2	0.05555556	3.08007191
+among select	study materials	2	0.05555556	3.13834082
+among select	undergraduate	2	0.05555556	3.08007191
+among select	undergraduate stem	2	0.05555556	3.17916282
+among select	undergraduate stem courses	2	0.05555556	3.22172243
+among select	website	2	0.05555556	3.13834082
+among select mit	connections	2	0.05555556	3.26617419
+among select mit	courses	2	0.05555556	1.47441472
+among select mit	crosslinks	2	0.05555556	3.40593614
+among select mit	highlights	2	0.05555556	3.31062596
+among select mit	highlights connections	2	0.05555556	3.31062596
+among select mit	materials	2	0.05555556	1.26881548
+among select mit	mit	2	0.05555556	0.97451817
+among select mit	mit crosslinks	2	0.05555556	3.35714597
+among select mit	recommends	2	0.05555556	2.93593251
+among select mit	recommends specific	2	0.05555556	3.00047103
+among select mit	recommends specific study	2	0.05555556	3.06946390
+among select mit	specific	2	0.05555556	3.03437258
+among select mit	specific study	2	0.05555556	3.10583154
+among select mit	specific study materials	2	0.05555556	3.14357187
+among select mit	stem	2	0.05555556	3.10583154
+among select mit	stem courses	2	0.05555556	3.14357187
+among select mit	study	2	0.05555556	3.12452368
+among select mit	study materials	2	0.05555556	3.18279258
+among select mit	undergraduate	2	0.05555556	3.12452368
+among select mit	undergraduate stem	2	0.05555556	3.22361458
+among select mit	undergraduate stem courses	2	0.05555556	3.26617419
+among select mit	website	2	0.05555556	3.18279258
+analysis	real	2	0.05277778	9.54400416
+analytic	calculus	2	0.05555556	2.24136588
+analytic	geometry	2	0.05555556	4.07661046
+analytic	geometry 2nd	2	0.05555556	4.14560333
+analytic	george	2	0.05555556	4.48207557
+analytic	hill	2	0.05555556	4.29975401
+analytic	hill october	2	0.05555556	4.38676539
+analytic	mcgraw	2	0.05555556	4.21971130
+analytic	mcgraw hill	2	0.05555556	4.38676539
+analytic	mcgraw hill october	2	0.05555556	4.48207557
+analytic	new	2	0.05555556	3.95144732
+analytic	new york	2	0.05555556	4.01207194
+analytic	simmons	2	0.05555556	4.70521912
+analytic	simmons george	2	0.05555556	4.58743608
+analytic	york	2	0.05555556	4.07661046
+analytic geometry	calculus	2	0.05555556	2.31035875
+analytic geometry	george	2	0.05555556	4.55106844
+analytic geometry	hill	2	0.05555556	4.36874688
+analytic geometry	hill october	2	0.05555556	4.45575826
+analytic geometry	mcgraw	2	0.05555556	4.28870418
+analytic geometry	mcgraw hill	2	0.05555556	4.45575826
+analytic geometry	mcgraw hill october	2	0.05555556	4.55106844
+analytic geometry	new	2	0.05555556	4.02044019
+analytic geometry	new york	2	0.05555556	4.08106481
+analytic geometry	october	2	0.05555556	4.36874688
+analytic geometry	simmons	2	0.05555556	4.77421199
+analytic geometry	simmons george	2	0.05555556	4.65642896
+analytic geometry	york	2	0.05555556	4.14560333
+analytic geometry 2nd	calculus	2	0.05555556	2.38446672
+analytic geometry 2nd	george	2	0.05555556	4.62517641
+analytic geometry 2nd	hill	2	0.05555556	4.44285486
+analytic geometry 2nd	hill october	2	0.05555556	4.52986623
+analytic geometry 2nd	mcgraw	2	0.05555556	4.36281215
+analytic geometry 2nd	mcgraw hill	2	0.05555556	4.52986623
+analytic geometry 2nd	mcgraw hill october	2	0.05555556	4.62517641
+analytic geometry 2nd	new	2	0.05555556	4.09454816
+analytic geometry 2nd	new york	2	0.05555556	4.15517278
+analytic geometry 2nd	october	2	0.05555556	4.44285486
+analytic geometry 2nd	simmons	2	0.05555556	4.84831996
+analytic geometry 2nd	simmons george	2	0.05555556	4.73053693
+analytic geometry 2nd	york	2	0.05555556	4.21971130
+any	calculus	2	0.05555556	2.27872167
+any	find	2	0.05555556	3.01757865
+any	function	2	0.05555556	4.11396625
+any	given	3	0.08055556	4.75559027
+any	given point	2	0.05555556	4.62479187
+any	given point image	2	0.05555556	4.74257491
+any	image	2	0.05555556	4.35391692
+any	mit	2	0.05555556	1.39486621
+any	mit opencourseware	2	0.05555556	1.93921453
+any	point	2	0.05555556	4.62479187
+any	point image	2	0.05555556	4.74257491
+any	slope	2	0.05555556	4.18295912
+any	use	2	0.05555556	1.89839253
+any	use calculus	2	0.05555556	5.21257854
+any function	calculus	2	0.05555556	2.31035875
+any function	find	2	0.05555556	3.04921574
+any function	given	2	0.05555556	4.41566380
+any function	given point	2	0.05555556	4.65642896
+any function	given point image	2	0.05555556	4.77421199
+any function	image	2	0.05555556	4.38555400
+any function	mit	2	0.05555556	1.42650329
+any function	mit opencourseware	2	0.05555556	1.97085161
+any function	opencourseware	2	0.05555556	1.88384023
+any function	point	2	0.05555556	4.65642896
+any function	point image	2	0.05555556	4.77421199
+any function	slope	2	0.05555556	4.21459620
+any function	use	2	0.05555556	1.93002962
+any function	use calculus	2	0.05555556	5.24421562
+applications	functions	2	0.05555556	4.53336886
+applications	integration	2	0.05555556	4.43328540
+applications	one	2	0.05555556	3.57785742
+applications	one variable	2	0.05555556	5.39836630
+applications	variable	2	0.05555556	3.70122281
+applied	mathematics	2	0.05277778	4.40018841
+applied	pure	2	0.05277778	8.15770980
+arc	area	2	0.05555556	4.77421199
+arc	coordinates	2	0.05555556	5.62150985
+arc	equations	2	0.05555556	4.70521912
+arc	length	2	0.05555556	5.33382778
+arc	parametric	2	0.05555556	5.90919192
+arc	parametric equations	2	0.05555556	6.31465703
+arc	polar	2	0.05555556	5.01537405
+arc	polar coordinates	2	0.05555556	5.90919192
+arc length	area	2	0.05555556	4.90774338
+arc length	coordinates	2	0.05555556	5.75504124
+arc length	equations	2	0.05555556	4.83875051
+arc length	parametric	2	0.05555556	6.04272332
+arc length	parametric equations	2	0.05555556	6.44818843
+arc length	polar	2	0.05555556	5.14890544
+arc length	polar coordinates	2	0.05555556	6.04272332
+area	coordinate	2	0.05555556	5.24421562
+area	coordinate graphs	2	0.05555556	5.46735917
+area	coordinates	3	0.08333333	5.46735917
+area	graphs	2	0.05555556	5.06189406
+area	length	2	0.05555556	4.77421199
+area	polar	3	0.08333333	4.86122337
+area	polar coordinate	2	0.05555556	5.46735917
+area	polar coordinate graphs	2	0.05555556	5.75504124
+area	polar coordinates	3	0.08333333	5.75504124
+area	surface	3	0.08333333	5.24421562
+areas	between	2	0.05555556	5.01992986
+areas	between curves	2	0.05555556	6.02697496
+areas	between curves volumes	2	0.05555556	6.31465703
+areas	curves	2	0.05555556	5.62150985
+areas	curves volumes	2	0.05555556	5.80383141
+areas	revolutions	2	0.05555556	5.11068423
+areas	slicing	2	0.05555556	5.11068423
+areas	volumes	2	0.05555556	4.88754068
+areas between	curves	2	0.05555556	6.09151348
+areas between	curves volumes	2	0.05555556	6.27383504
+areas between	revolutions	2	0.05555556	5.58068786
+areas between	slicing	2	0.05555556	5.58068786
+areas between	volumes	2	0.05555556	5.35754431
+areas between curves	revolutions	2	0.05555556	6.09151348
+areas between curves	slicing	2	0.05555556	6.09151348
+areas between curves	volumes	2	0.05555556	5.86836993
+arrive	plac	2	0.05000000	8.90492420
+arrive	top	2	0.05000000	8.21177702
+articles	proofread	3	0.07500000	8.09399398
+articles	stub	3	0.07500000	8.09399398
+articles	tidy	3	0.07500000	8.09399398
+assigned	problem	2	0.05555556	7.05036383
+assignments	solutions	2	0.05555556	8.57642013
+authorlist	source	3	0.07500000	3.62680954
+authorlist	template	3	0.07500000	4.51047504
+authorlist	view	3	0.07500000	4.57419086
+authorlist	view source	3	0.07500000	4.93463228
+authorlist view	source	3	0.07500000	4.31995672
+authorlist view	template	3	0.07500000	5.20362222
+authorlist view source	template	3	0.07500000	5.89676940
+authorref	protected	4	0.10000000	3.96328178
+authorref	source	4	0.10000000	3.06719375
+authorref	source protected	4	0.10000000	4.28486540
+authorref	template	4	0.10000000	3.95085926
+authorref	view	4	0.10000000	4.01457507
+authorref	view source	4	0.10000000	4.37501650
+authorref	view source protected	4	0.10000000	4.97801258
+authorref view	protected	4	0.10000000	4.52289756
+authorref view	source	4	0.10000000	3.62680954
+authorref view	source protected	4	0.10000000	4.84448119
+authorref view	template	4	0.10000000	4.51047504
+authorref view source	protected	4	0.10000000	5.21604474
+authorref view source	template	4	0.10000000	5.20362222
+average	shells	3	0.08333333	7.03597509
+average	values	2	0.05555556	6.87897134
+average	volumes	2	0.05555556	5.71421925
+average values	shells	2	0.05555556	7.19012577
+average values	volumes	2	0.05555556	6.27383504
+axiom	index	3	0.07500000	7.80631191
+background	listen	3	0.07500000	5.10011528
+background	news	2	0.05000000	5.21917464
+background	news page	2	0.05000000	6.28388537
+background	news report	2	0.05000000	5.94741314
+background	report	2	0.05000000	5.75325712
+before	confirm	5	0.12500000	3.87140461
+before	editing	5	0.12500000	4.13376887
+before	editing pages	5	0.12500000	4.23912939
+before	email	5	0.12500000	3.38235279
+before	email address	5	0.12500000	3.60314062
+before	must	5	0.12500000	3.87140461
+before	must confirm	5	0.12500000	3.95144732
+before	pages	5	0.12500000	2.96576873
+before	read	2	0.05555556	5.74320679
+before editing	confirm	5	0.12500000	4.17092114
+before editing	email	5	0.12500000	3.68186932
+before editing	email address	5	0.12500000	3.90265715
+before editing	must	5	0.12500000	4.17092114
+before editing	must confirm	5	0.12500000	4.25096385
+before editing	pages	5	0.12500000	3.26528526
+before editing pages	confirm	5	0.12500000	4.32507182
+before editing pages	email	5	0.12500000	3.83602000
+before editing pages	email address	5	0.12500000	4.05680783
+before editing pages	must	5	0.12500000	4.32507182
+before editing pages	must confirm	5	0.12500000	4.40511453
+between	curves	2	0.05555556	5.30761194
+between	curves volumes	2	0.05555556	5.48993349
+between	revolutions	2	0.05555556	4.79678631
+between	slicing	2	0.05555556	4.79678631
+between	two	2	0.27500000	6.10350428
+between	volumes	2	0.05555556	4.57364276
+between curves	revolutions	2	0.05555556	5.80383141
+between curves	slicing	2	0.05555556	5.80383141
+between curves	volumes	2	0.05555556	5.58068786
+between curves volumes	revolutions	2	0.05555556	6.09151348
+between curves volumes	slicing	2	0.05555556	6.09151348
+bit	listen	2	0.05000000	6.39939826
+book	source	2	0.05000000	3.91449161
+book	view	2	0.05000000	4.86187293
+book	view source	2	0.05000000	5.22231436
+bookreference	curious	2	0.05000000	4.43328540
+bookreference	david	2	0.05000000	3.29474041
+bookreference	david wells	2	0.05000000	3.84549874
+bookreference	interesting	2	0.05000000	3.96328178
+bookreference	interesting numbers	2	0.05000000	3.90265715
+bookreference	numbers	2	0.05000000	3.22432506
+bookreference	protected	3	0.07500000	3.45245615
+bookreference	source	3	0.07500000	2.55636813
+bookreference	source protected	3	0.07500000	3.77403978
+bookreference	template	3	0.07500000	3.44003363
+bookreference	view	3	0.07500000	3.50374945
+bookreference	view source	3	0.07500000	3.86419087
+bookreference	view source protected	3	0.07500000	4.46718696
+bookreference	wells	2	0.05000000	3.79143152
+bookreference curious	david	2	0.05000000	3.95971671
+bookreference curious	david wells	2	0.05000000	4.51047504
+bookreference curious	interesting	2	0.05000000	4.62825808
+bookreference curious	interesting numbers	2	0.05000000	4.56763346
+bookreference curious	numbers	2	0.05000000	3.88930136
+bookreference curious	wells	2	0.05000000	4.45640782
+bookreference view	protected	3	0.07500000	4.52289756
+bookreference view	source	3	0.07500000	3.62680954
+bookreference view	source protected	3	0.07500000	4.84448119
+bookreference view	template	3	0.07500000	4.51047504
+bookreference view source	protected	3	0.07500000	5.21604474
+bookreference view source	template	3	0.07500000	5.20362222
+bounded	bounded sequence	2	0.05000000	6.89002118
+bounded	definition	2	0.05000000	5.63725821
+bounded	definition bounded	2	0.05000000	6.60233911
+bounded	sequence	2	0.05000000	4.75213604
+bounded	sequence bounded	2	0.05000000	6.60233911
+bounded sequence	definition	2	0.05000000	6.14808383
+bounded sequence	sequence	2	0.05000000	5.26296166
+browse	enrollment	9	0.25000000	2.79567662
+browse	freely	9	0.25000000	2.79567662
+browse	materials	9	0.25000000	1.65180773
+browse	ocw	9	0.25000000	1.08087819
+browse	ocw materials	9	0.25000000	2.57253306
+browse	own	9	0.25000000	1.90641456
+browse	own pace	9	0.25000000	2.64152594
+browse	own pace there	9	0.25000000	2.57253306
+browse	pace	9	0.25000000	2.71563391
+browse	pace there	9	0.25000000	2.64152594
+browse	registration	9	0.25000000	2.97799817
+browse	registration freely	9	0.25000000	2.88268799
+browse	use	9	0.25000000	1.86103674
+browse	use ocw	9	0.25000000	2.06170744
+browse	use ocw materials	9	0.25000000	2.64152594
+calculus	continues	2	0.05555556	2.55152081
+calculus	course	4	0.11111111	0.91517544
+calculus	course covers	2	0.05555556	2.75219150
+calculus	course covers differentiation	2	0.05555556	2.86997454
+calculus	course sequence	2	0.05555556	2.55152081
+calculus	covers	2	0.05555556	2.46450943
+calculus	covers differentiation	2	0.05555556	2.55152081
+calculus	david	2	0.05555556	1.61364650
+calculus	david jerison	2	0.05555556	2.46450943
+calculus	differentiation	2	0.05555556	1.81392186
+calculus	fall	2	0.05555556	1.65357921
+calculus	find	2	0.05555556	1.14497829
+calculus	function	2	0.05555556	2.24136588
+calculus	functions	2	0.05555556	1.59951199
+calculus	fundamental	3	0.08333333	4.25626890
+calculus	fundamental theorem	3	0.08333333	4.94941608
+calculus	geometry	2	0.05555556	2.24136588
+calculus	geometry 2nd	2	0.05555556	2.31035875
+calculus	george	2	0.05555556	2.64683099
+calculus	institute	2	0.05555556	1.54821870
+calculus	integration	2	0.05555556	1.49942853
+calculus	introductory	2	0.05555556	2.55152081
+calculus	jerison	3	0.08333333	2.61404116
+calculus	massachusetts	2	0.05555556	1.58212025
+calculus	massachusetts institute	2	0.05555556	1.51542888
+calculus	mathematics	8	0.22222222	1.93633517
+calculus	mathematics mit	8	0.22222222	2.88572290
+calculus	mathematics mit opencourseware	8	0.22222222	3.03987358
+calculus	mit	8	0.22222222	0.90856020
+calculus	mit opencourseware	8	0.22222222	1.45290852
+calculus	mit opencourseware https	2	0.05555556	1.65357921
+calculus	multivariable	3	0.08333333	3.21481503
+calculus	new	2	0.05555556	2.11620274
+calculus	new york	2	0.05555556	2.17682736
+calculus	opencourseware	8	0.22222222	1.36589714
+calculus	opencourseware https	2	0.05555556	1.69131954
+calculus	opencourseware https ocw	2	0.05555556	1.81392186
+calculus	problem	2	0.05555556	2.50706905
+calculus	sequence	2	0.05555556	1.81827917
+calculus	sequence continues	2	0.05555556	2.46450943
+calculus	simmons	2	0.05555556	2.86997454
+calculus	simmons george	2	0.05555556	2.75219150
+calculus	single	9	0.25000000	2.30402962
+calculus	single variable	9	0.25000000	2.55152081
+calculus	slope	2	0.05555556	2.31035875
+calculus	technology	2	0.05555556	1.42305556
+calculus	technology mit	2	0.05555556	1.45290852
+calculus	technology mit opencourseware	2	0.05555556	1.54821870
+calculus	theorem	3	0.08333333	3.33997817
+calculus	two course sequence	2	0.05555556	2.64683099
+calculus	use	2	0.05555556	0.02579216
+calculus	variable	9	0.25000000	2.27144333
+calculus	york	2	0.05555556	2.24136588
+calculus course	covers	2	0.05555556	4.92836267
+calculus course	covers differentiation	2	0.05555556	5.01537405
+calculus course	differentiation	2	0.05555556	4.27777511
+calculus course	functions	2	0.05555556	4.06336523
+calculus course	integration	2	0.05555556	3.96328178
+calculus course	introductory	2	0.05555556	5.01537405
+calculus course	one	2	0.05555556	3.10785379
+calculus course	one variable	2	0.05555556	4.92836267
+calculus course covers	differentiation	2	0.05555556	4.41130650
+calculus course covers	functions	2	0.05555556	4.19689663
+calculus course covers	integration	2	0.05555556	4.09681317
+calculus course covers	introductory	2	0.05555556	5.14890544
+calculus course covers	one	2	0.05555556	3.24138518
+calculus course covers	one variable	2	0.05555556	5.06189406
+calculus course covers	variable	2	0.05555556	3.36475057
+calculus fall	david	2	0.05555556	2.97888746
+calculus fall	david jerison	2	0.05555556	3.82975038
+calculus fall	https	2	0.05555556	2.47091287
+calculus fall	https ocw	2	0.05555556	3.17916282
+calculus fall	https ocw mit	2	0.05555556	3.27013459
+calculus fall	institute	2	0.05555556	2.91345965
+calculus fall	jerison	2	0.05555556	3.57381701
+calculus fall	massachusetts	2	0.05555556	2.94736120
+calculus fall	massachusetts institute	2	0.05555556	2.88066983
+calculus fall	mit	2	0.05555556	0.88750679
+calculus fall	mit opencourseware	2	0.05555556	1.43185511
+calculus fall	mit opencourseware https	2	0.05555556	3.01882017
+calculus fall	opencourseware	2	0.05555556	1.34484373
+calculus fall	opencourseware https	2	0.05555556	3.05656049
+calculus fall	opencourseware https ocw	2	0.05555556	3.17916282
+calculus fall	single	2	0.05555556	2.16519317
+calculus fall	single variable	2	0.05555556	2.41268436
+calculus fall	technology	2	0.05555556	2.78829651
+calculus fall	technology mit	2	0.05555556	2.81814947
+calculus fall	technology mit opencourseware	2	0.05555556	2.91345965
+calculus fall	variable	2	0.05555556	2.13260689
+calculus mathematics	mit	8	0.22222222	2.27380116
+calculus mathematics	mit opencourseware	8	0.22222222	2.81814947
+calculus mathematics	opencourseware	8	0.22222222	2.73113809
+calculus mathematics	single	8	0.22222222	3.55148753
+calculus mathematics	single variable	8	0.22222222	3.79897872
+calculus mathematics	variable	8	0.22222222	3.51890125
+calculus mathematics mit	opencourseware	8	0.22222222	3.13660320
+calculus mathematics mit	single	8	0.22222222	3.95695264
+calculus mathematics mit	single variable	8	0.22222222	4.20444383
+calculus mathematics mit	variable	8	0.22222222	3.92436636
+cat	cat2	2	0.05000000	7.80631191
+cat	name2	2	0.05000000	7.40084680
+cat	namedfor	2	0.05000000	5.97373045
+cat2	name2	2	0.05000000	7.80631191
+category	sequences	2	0.05000000	8.85085698
+certification	credit	9	0.25000000	3.48882380
+certification	don	9	0.25000000	2.69031610
+certification	ocw	9	0.25000000	1.48634330
+certification	offer	9	0.25000000	3.20114172
+certification	offer credit	9	0.25000000	3.28815310
+certification	others	9	0.25000000	2.80186859
+certification	teach	9	0.25000000	2.91345965
+certification	teach others	9	0.25000000	2.97799817
+certification	using	9	0.25000000	3.28110727
+certification	using ocw	9	0.25000000	4.07661046
+chain	differentiation	2	0.05555556	4.85313925
+chain	implicit	2	0.05555556	6.48455607
+chain	implicit differentiation	2	0.05555556	6.89002118
+chain	rule	3	0.08333333	6.09151348
+chain rule	differentiation	2	0.05555556	5.25860436
+chain rule	implicit	2	0.05555556	6.89002118
+chain rule	implicit differentiation	2	0.05555556	7.29548629
+change	rates	2	0.05555556	7.32365716
+change	velocity	3	0.08333333	8.06559451
+changes	recent	4	0.10000000	8.34530841
+changes	related	3	0.07500000	6.46499554
+cite	colleagues	9	0.25000000	2.33809551
+cite	colleagues modify	9	0.25000000	2.38938880
+cite	colleagues modify remix	9	0.25000000	2.44345602
+cite	course	2	0.05555556	0.60643996
+cite	just	9	0.25000000	2.76887842
+cite	just remember	9	0.25000000	2.84892113
+cite	modify	9	0.25000000	2.44345602
+cite	modify remix	9	0.25000000	2.50061444
+cite	ocw	9	0.25000000	1.13412270
+cite	remember	9	0.25000000	2.69477045
+cite	remix	9	0.25000000	2.56123906
+cite	reuse	9	0.25000000	2.56123906
+cite	reuse just	9	0.25000000	2.69477045
+cite	reuse just remember	9	0.25000000	2.76887842
+cite	source	9	0.25000000	2.35829821
+cite ocw	colleagues	9	0.25000000	2.42795184
+cite ocw	colleagues modify	9	0.25000000	2.47924513
+cite ocw	colleagues modify remix	9	0.25000000	2.53331235
+cite ocw	just	9	0.25000000	2.85873475
+cite ocw	just remember	9	0.25000000	2.93877746
+cite ocw	modify	9	0.25000000	2.53331235
+cite ocw	modify remix	9	0.25000000	2.59047076
+cite ocw	remember	9	0.25000000	2.78462678
+cite ocw	remix	9	0.25000000	2.65109539
+cite ocw	reuse	9	0.25000000	2.65109539
+cite ocw	reuse just	9	0.25000000	2.78462678
+cite ocw	reuse just remember	9	0.25000000	2.85873475
+cite ocw	source	9	0.25000000	2.44815454
+class	each	2	0.05555556	8.79956368
+codes	error	2	0.05277778	9.54400416
+colleagues	download	9	0.25000000	2.69031610
+colleagues	download files	9	0.25000000	2.59500592
+colleagues	files	9	0.25000000	2.42795184
+colleagues	friends	9	0.25000000	1.94837875
+colleagues	just	9	0.25000000	2.42795184
+colleagues	just remember	9	0.25000000	2.50799454
+colleagues	later	9	0.25000000	2.28485099
+colleagues	later send	9	0.25000000	2.15968785
+colleagues	modify	9	0.25000000	2.10252943
+colleagues	modify remix	9	0.25000000	2.15968785
+colleagues	remember	9	0.25000000	2.35384386
+colleagues	remix	9	0.25000000	2.22031247
+colleagues	reuse	9	0.25000000	2.22031247
+colleagues	reuse just	9	0.25000000	2.35384386
+colleagues	reuse just remember	9	0.25000000	2.42795184
+colleagues	send	9	0.25000000	2.10252943
+colleagues	sharing download	9	0.25000000	2.79567662
+colleagues	sharing download files	9	0.25000000	2.69031610
+colleagues modify	download	9	0.25000000	2.74160939
+colleagues modify	download files	9	0.25000000	2.64629921
+colleagues modify	files	9	0.25000000	2.47924513
+colleagues modify	friends	9	0.25000000	1.99967205
+colleagues modify	just	9	0.25000000	2.47924513
+colleagues modify	just remember	9	0.25000000	2.55928784
+colleagues modify	later	9	0.25000000	2.33614429
+colleagues modify	later send	9	0.25000000	2.21098114
+colleagues modify	ocw	9	0.25000000	0.84448941
+colleagues modify	remember	9	0.25000000	2.40513716
+colleagues modify	remix	9	0.25000000	2.27160576
+colleagues modify	reuse	9	0.25000000	2.27160576
+colleagues modify	reuse just	9	0.25000000	2.40513716
+colleagues modify	reuse just remember	9	0.25000000	2.47924513
+colleagues modify	send	9	0.25000000	2.15382273
+colleagues modify	sharing download	9	0.25000000	2.84696991
+colleagues modify	sharing download files	9	0.25000000	2.74160939
+colleagues modify remix	download	9	0.25000000	2.79567662
+colleagues modify remix	download files	9	0.25000000	2.70036644
+colleagues modify remix	files	9	0.25000000	2.53331235
+colleagues modify remix	friends	9	0.25000000	2.05373927
+colleagues modify remix	just	9	0.25000000	2.53331235
+colleagues modify remix	just remember	9	0.25000000	2.61335506
+colleagues modify remix	later	9	0.25000000	2.39021151
+colleagues modify remix	later send	9	0.25000000	2.26504836
+colleagues modify remix	ocw	9	0.25000000	0.89855663
+colleagues modify remix	remember	9	0.25000000	2.45920438
+colleagues modify remix	reuse	9	0.25000000	2.32567299
+colleagues modify remix	reuse just	9	0.25000000	2.45920438
+colleagues modify remix	reuse just remember	9	0.25000000	2.53331235
+colleagues modify remix	send	9	0.25000000	2.20788995
+colleagues modify remix	sharing download	9	0.25000000	2.90103713
+colleagues modify remix	sharing download files	9	0.25000000	2.79567662
+collections	course	2	0.05555556	2.68588150
+collections	courses	2	0.05555556	2.48601564
+collections	following	2	0.05555556	4.58595570
+collections	related	2	0.05555556	5.23285186
+collections	related courses	2	0.05555556	6.02697496
+collections	see	2	0.05555556	4.49549859
+collections	see related	2	0.05555556	6.02697496
+collections	see related courses	2	0.05555556	6.31465703
+commons	creative	2	0.05555556	2.32644489
+commons	edu	2	0.05555556	2.84632035
+commons	edu license	2	0.05555556	2.99292382
+commons	edu license creative	2	0.05555556	3.10414946
+commons	https	2	0.05555556	2.09361864
+commons	https ocw	2	0.05555556	2.80186859
+commons	https ocw mit	2	0.05555556	2.89284036
+commons	information	2	0.05555556	3.35336525
+commons	information about	2	0.05555556	3.53946753
+commons	information about using	2	0.05555556	3.53946753
+commons	license	2	0.05555556	2.53616542
+commons	license creative	2	0.05555556	3.04699104
+commons	license see	2	0.05555556	3.45245615
+commons	materials	2	0.05555556	0.80450987
+commons	mit	2	0.05555556	0.51021256
+commons	mit edu	2	0.05555556	2.89284036
+commons	mit edu license	2	0.05555556	3.04699104
+commons	mit opencourseware	2	0.05555556	1.05456088
+commons	mit opencourseware https	2	0.05555556	2.64152594
+commons	more information	2	0.05555556	3.63477771
+commons	more information about	2	0.05555556	3.63477771
+commons	ocw	2	0.05555556	0.23358033
+commons	ocw mit	2	0.05555556	2.89284036
+commons	ocw mit edu	2	0.05555556	3.04699104
+commons	opencourseware	2	0.05555556	0.96754950
+commons	opencourseware https	2	0.05555556	2.67926626
+commons	opencourseware https ocw	2	0.05555556	2.80186859
+commons	see	2	0.05555556	3.01959207
+commons	technology mit	2	0.05555556	2.44085524
+commons	technology mit opencourseware	2	0.05555556	2.53616542
+commons	terms	2	0.05555556	3.53946753
+commons	use	2	0.05555556	1.01373888
+commons	using	2	0.05555556	2.02834431
+commons license	creative	2	0.05555556	3.31684359
+commons license	information	2	0.05555556	4.34376395
+commons license	information about	2	0.05555556	4.52986623
+commons license	information about using	2	0.05555556	4.52986623
+commons license	materials	2	0.05555556	1.79490858
+commons license	more information	2	0.05555556	4.62517641
+commons license	more information about	2	0.05555556	4.62517641
+commons license	see	2	0.05555556	4.00999077
+commons license	terms	2	0.05555556	4.52986623
+commons license	use	2	0.05555556	2.00413759
+commons license	using	2	0.05555556	3.01874301
+commons license see	creative	2	0.05555556	3.39688630
+commons license see	information	2	0.05555556	4.42380666
+commons license see	information about	2	0.05555556	4.60990894
+commons license see	information about using	2	0.05555556	4.60990894
+commons license see	materials	2	0.05555556	1.87495129
+commons license see	more information	2	0.05555556	4.70521912
+commons license see	more information about	2	0.05555556	4.70521912
+commons license see	terms	2	0.05555556	4.60990894
+commons license see	use	2	0.05555556	2.08418030
+commons license see	using	2	0.05555556	3.09878572
+community	discussion	3	0.07500000	8.49945909
+community	portal	3	0.07500000	8.49945909
+confirm	editing	5	0.12500000	3.81424620
+confirm	editing pages	5	0.12500000	3.91960671
+confirm	email	5	0.12500000	3.06283011
+confirm	email address	5	0.12500000	3.28361795
+confirm	email address before	5	0.12500000	4.32507182
+confirm	must	5	0.12500000	3.55188193
+confirm	pages	5	0.12500000	2.64624605
+connections	course	2	0.05555556	1.62982883
+connections	courses	2	0.05555556	1.42996296
+connections	crosslinks	2	0.05555556	3.36148437
+connections	highlights	2	0.05555556	3.26617419
+connections	mit	2	0.05555556	0.93006641
+connections	mit crosslinks	2	0.05555556	3.31269421
+connections	mit undergraduate	2	0.05555556	3.17916282
+connections	mit undergraduate stem	2	0.05555556	3.22172243
+connections	recommends	2	0.05555556	2.89148074
+connections	recommends specific	2	0.05555556	2.95601927
+connections	recommends specific study	2	0.05555556	3.02501214
+connections	select	2	0.05555556	3.09912011
+connections	select mit	2	0.05555556	3.13834082
+connections	select mit undergraduate	2	0.05555556	3.26617419
+connections	stem	2	0.05555556	3.06137978
+connections	stem courses	2	0.05555556	3.09912011
+connections	undergraduate	2	0.05555556	3.08007191
+connections	undergraduate stem	2	0.05555556	3.17916282
+connections	undergraduate stem courses	2	0.05555556	3.22172243
+connections	website	2	0.05555556	3.13834082
+connections among	course	2	0.05555556	1.62982883
+connections among	courses	2	0.05555556	1.42996296
+connections among	crosslinks	2	0.05555556	3.36148437
+connections among	highlights	2	0.05555556	3.26617419
+connections among	mit	2	0.05555556	0.93006641
+connections among	mit crosslinks	2	0.05555556	3.31269421
+connections among	mit undergraduate	2	0.05555556	3.17916282
+connections among	mit undergraduate stem	2	0.05555556	3.22172243
+connections among	recommends	2	0.05555556	2.89148074
+connections among	recommends specific	2	0.05555556	2.95601927
+connections among	recommends specific study	2	0.05555556	3.02501214
+connections among	select	2	0.05555556	3.09912011
+connections among	select mit	2	0.05555556	3.13834082
+connections among	select mit undergraduate	2	0.05555556	3.26617419
+connections among	specific	2	0.05555556	2.98992082
+connections among	specific study	2	0.05555556	3.06137978
+connections among	specific study materials	2	0.05555556	3.09912011
+connections among	stem	2	0.05555556	3.06137978
+connections among	stem courses	2	0.05555556	3.09912011
+connections among	undergraduate	2	0.05555556	3.08007191
+connections among	undergraduate stem	2	0.05555556	3.17916282
+connections among	undergraduate stem courses	2	0.05555556	3.22172243
+connections among	website	2	0.05555556	3.13834082
+connections among select	course	2	0.05555556	1.67428059
+connections among select	courses	2	0.05555556	1.47441472
+connections among select	crosslinks	2	0.05555556	3.40593614
+connections among select	highlights	2	0.05555556	3.31062596
+connections among select	mit	2	0.05555556	0.97451817
+connections among select	mit crosslinks	2	0.05555556	3.35714597
+connections among select	mit undergraduate	2	0.05555556	3.22361458
+connections among select	mit undergraduate stem	2	0.05555556	3.26617419
+connections among select	recommends	2	0.05555556	2.93593251
+connections among select	recommends specific	2	0.05555556	3.00047103
+connections among select	recommends specific study	2	0.05555556	3.06946390
+connections among select	specific	2	0.05555556	3.03437258
+connections among select	specific study	2	0.05555556	3.10583154
+connections among select	specific study materials	2	0.05555556	3.14357187
+connections among select	stem	2	0.05555556	3.10583154
+connections among select	stem courses	2	0.05555556	3.14357187
+connections among select	study	2	0.05555556	3.12452368
+connections among select	study materials	2	0.05555556	3.18279258
+connections among select	undergraduate	2	0.05555556	3.12452368
+connections among select	undergraduate stem	2	0.05555556	3.22361458
+connections among select	undergraduate stem courses	2	0.05555556	3.26617419
+connections among select	website	2	0.05555556	3.18279258
+content	questionable	2	0.05000000	8.44539187
+content	related	2	0.05555556	6.26497441
+content	same	2	0.05277778	8.44539187
+continues	course	2	0.05555556	2.36742777
+continues	course sequence	2	0.05555556	4.69692032
+continues	first part	2	0.05555556	5.01537405
+continues	multivariable	2	0.05555556	4.95474943
+continues	multivariable calculus	2	0.05555556	5.14890544
+continues	part	2	0.05555556	4.55715837
+continues	sequence	2	0.05555556	3.96367868
+continues	two	2	0.05555556	4.49956088
+continues	two course	2	0.05555556	4.89759101
+continues	two course sequence	2	0.05555556	4.79223050
+continuity	limits	3	0.08333333	9.08724575
+coordinate	graphs	2	0.05555556	6.09151348
+coordinate	polar	2	0.05555556	5.48537768
+coordinate	surface	2	0.05555556	5.86836993
+coordinate	surface area	2	0.05555556	6.09151348
+coordinate graphs	polar	2	0.05555556	5.70852123
+coordinate graphs	surface	2	0.05555556	6.09151348
+coordinate graphs	surface area	2	0.05555556	6.31465703
+coordinates	length	2	0.05555556	5.62150985
+coordinates	polar	3	0.08333333	5.70852123
+copy	page	5	0.12500000	4.74604111
+copy	source	5	0.12500000	3.91449161
+copy	view	5	0.12500000	4.86187293
+course	course sequence	2	0.05555556	2.36742777
+course	courses	9	0.25000000	1.34214676
+course	covered	2	0.05555556	2.81941290
+course	covers	2	0.05555556	2.28041639
+course	covers differentiation	2	0.05555556	2.36742777
+course	crosslinks	2	0.05555556	1.76959077
+course	description	2	0.05555556	3.84903231
+course	differentiation	2	0.05555556	1.62982883
+course	explore	4	0.11111111	2.16263336
+course	explore materials	2	0.05555556	2.36742777
+course	features	2	0.05555556	4.76532304
+course	find	6	0.16666667	2.05949754
+course	find materials	6	0.16666667	2.36742777
+course	first	2	0.05555556	2.68588150
+course	first part	2	0.05555556	2.68588150
+course	functions	2	0.05555556	1.41541896
+course	highlights	2	0.05555556	1.67428059
+course	highlights connections	2	0.05555556	1.67428059
+course	highlights connections among	2	0.05555556	1.67428059
+course	integration	2	0.05555556	1.31533550
+course	introductory	2	0.05555556	2.36742777
+course	introductory calculus	2	0.05555556	2.68588150
+course	left	8	0.22222222	2.81941290
+course	linked	8	0.22222222	2.56809847
+course	linked along	8	0.22222222	2.68588150
+course	materials	9	0.25000000	1.13654751
+course	mathematics	2	0.05555556	0.36594777
+course	mathematics mit	2	0.05555556	1.31533550
+course	mathematics mit opencourseware	2	0.05555556	1.46948618
+course	mit	4	0.11111111	0.03131999
+course	mit crosslinks	2	0.05555556	1.72080061
+course	mit opencourseware	2	0.05555556	0.00000000
+course	multivariable	2	0.05555556	2.62525688
+course	multivariable calculus	2	0.05555556	2.81941290
+course	notes	3	0.08333333	2.86820306
+course	number	3	0.08333333	2.71548197
+course	ocw	8	0.22222222	0.44783493
+course	ocw explore	2	0.05555556	2.46273795
+course	ocw explore materials	2	0.05555556	2.46273795
+course	ocw find	6	0.16666667	2.46273795
+course	ocw find materials	6	0.16666667	2.46273795
+course	one	2	0.05555556	0.45990751
+course	one variable	2	0.05555556	2.28041639
+course	online	2	0.05555556	4.76532304
+course	opencourseware	2	0.05555556	0.00000000
+course	pages	8	0.22222222	1.87010195
+course	pages linked	8	0.22222222	2.56809847
+course	pages linked along	8	0.22222222	2.68588150
+course	part	3	0.08333333	2.63313094
+course	read	2	0.05555556	4.07217586
+course	reader	2	0.05555556	4.07217586
+course	sequence	2	0.05555556	1.63418613
+course	sequence continues	2	0.05555556	2.28041639
+course	sequences	2	0.05555556	4.12346916
+course	textbook	2	0.05555556	4.76532304
+course	topics	3	0.08333333	3.29898598
+course	topics covered	2	0.05555556	2.97356357
+course	two	2	0.05555556	2.17006834
+course	two course	2	0.05555556	2.56809847
+course	two course sequence	2	0.05555556	2.46273795
+course	website	2	0.05555556	1.54644722
+course covers	differentiation	2	0.05555556	4.15999207
+course covers	functions	2	0.05555556	3.94558220
+course covers	integration	2	0.05555556	3.84549874
+course covers	introductory	2	0.05555556	4.89759101
+course covers	introductory calculus	2	0.05555556	5.21604474
+course covers	one	2	0.05555556	2.99007075
+course covers	one variable	2	0.05555556	4.81057964
+course covers	variable	2	0.05555556	3.11343614
+course covers differentiation	functions	2	0.05555556	4.06336523
+course covers differentiation	integration	2	0.05555556	3.96328178
+course covers differentiation	introductory	2	0.05555556	5.01537405
+course covers differentiation	introductory calculus	2	0.05555556	5.33382778
+course covers differentiation	one	2	0.05555556	3.10785379
+course covers differentiation	one variable	2	0.05555556	4.92836267
+course covers differentiation	variable	2	0.05555556	3.23121918
+course materials	mathematics	2	0.05555556	3.30157612
+course materials	mathematics mit	2	0.05555556	4.25096385
+course materials	mathematics mit opencourseware	2	0.05555556	4.40511453
+course materials	mit	2	0.05555556	2.27380116
+course materials	mit opencourseware	2	0.05555556	2.81814947
+course materials	opencourseware	2	0.05555556	2.73113809
+course number	mit	2	0.05555556	4.06556062
+course reader	notes	2	0.05555556	7.19012577
+course sequence	first	2	0.05555556	5.01537405
+course sequence	first part	2	0.05555556	5.01537405
+course sequence	multivariable	2	0.05555556	4.95474943
+course sequence	multivariable calculus	2	0.05555556	5.14890544
+course sequence	part	2	0.05555556	4.55715837
+course sequence	sequence	2	0.05555556	3.96367868
+course sequence	sequence continues	2	0.05555556	4.60990894
+course sequence	two	2	0.05555556	4.49956088
+courses	covering	9	0.25000000	2.00050782
+courses	curriculum	9	0.25000000	2.36823260
+courses	entire	9	0.25000000	2.26287208
+courses	entire mit	9	0.25000000	2.36823260
+courses	entire mit curriculum	9	0.25000000	2.48601564
+courses	explore	2	0.05555556	1.26962031
+courses	explore materials	2	0.05555556	2.16756190
+courses	featured	2	0.27777778	4.56545718
+courses	find	6	0.16666667	1.85963167
+courses	find materials	6	0.16666667	2.16756190
+courses	following	2	0.05555556	1.73814356
+courses	following collections	2	0.05555556	2.77369771
+courses	free open	9	0.25000000	2.26287208
+courses	free open publication	9	0.25000000	2.26287208
+courses	highlights	2	0.05555556	1.47441472
+courses	highlights connections	2	0.05555556	1.47441472
+courses	highlights connections among	2	0.05555556	1.47441472
+courses	material	9	0.25000000	1.66281533
+courses	materials	8	0.22222222	0.81889861
+courses	mit	9	0.25000000	0.64238434
+courses	mit curriculum	9	0.25000000	2.48601564
+courses	mit undergraduate	2	0.05555556	1.38740335
+courses	mit undergraduate stem	2	0.05555556	1.42996296
+courses	ocw	9	0.25000000	0.36575210
+courses	ocw explore	2	0.05555556	2.26287208
+courses	ocw explore materials	2	0.05555556	2.26287208
+courses	ocw find	6	0.16666667	2.26287208
+courses	ocw find materials	6	0.16666667	2.26287208
+courses	one	9	0.25000000	1.76411904
+courses	open	9	0.25000000	2.16756190
+courses	open publication	9	0.25000000	2.16756190
+courses	over	9	0.25000000	2.53002558
+courses	publication	9	0.25000000	2.00050782
+courses	recommends	2	0.05555556	1.09972127
+courses	recommends specific	2	0.05555556	1.16425980
+courses	recommends specific study	2	0.05555556	1.23325267
+courses	related	2	0.05555556	2.38503972
+courses	see	2	0.05555556	1.64768645
+courses	see related	2	0.05555556	3.17916282
+courses	select	2	0.05555556	1.30736064
+courses	select mit	2	0.05555556	1.34658135
+courses	select mit undergraduate	2	0.05555556	1.47441472
+courses	specific	2	0.05555556	1.19816135
+courses	specific study	2	0.05555556	1.26962031
+courses	specific study materials	2	0.05555556	1.30736064
+courses	stem	2	0.05555556	1.26962031
+courses	study	2	0.05555556	1.28831244
+courses	study materials	2	0.05555556	1.34658135
+courses	thousands	9	0.25000000	1.67508542
+courses	topic	2	0.05555556	3.46684489
+courses	undergraduate	2	0.05555556	1.28831244
+courses	undergraduate stem	2	0.05555556	1.38740335
+courses covering	curriculum	9	0.25000000	3.22645953
+courses covering	entire	9	0.25000000	3.12109902
+courses covering	entire mit	9	0.25000000	3.22645953
+courses covering	entire mit curriculum	9	0.25000000	3.34424257
+courses covering	free open	9	0.25000000	3.12109902
+courses covering	free open publication	9	0.25000000	3.12109902
+courses covering	material	9	0.25000000	2.52104226
+courses covering	mit	9	0.25000000	1.50061127
+courses covering	mit curriculum	9	0.25000000	3.34424257
+courses covering	open	9	0.25000000	3.02578884
+courses covering	open publication	9	0.25000000	3.02578884
+courses covering	publication	9	0.25000000	2.85873475
+courses covering	thousands	9	0.25000000	2.53331235
+covered	crosslinks	2	0.05555556	4.55106844
+covered	explore	2	0.05555556	4.25096385
+covered	mit	2	0.05555556	2.11965048
+covered	mit crosslinks	2	0.05555556	4.50227828
+covered	topics	2	0.05555556	5.67499854
+covered	website	2	0.05555556	4.32792489
+covering	curriculum	9	0.25000000	3.22645953
+covering	entire	9	0.25000000	3.12109902
+covering	entire mit	9	0.25000000	3.22645953
+covering	entire mit curriculum	9	0.25000000	3.34424257
+covering	free open publication	9	0.25000000	3.12109902
+covering	material	9	0.25000000	2.52104226
+covering	mit	9	0.25000000	1.50061127
+covering	mit courses	9	0.25000000	2.71563391
+covering	mit curriculum	9	0.25000000	3.34424257
+covering	open publication	9	0.25000000	3.02578884
+covering	publication	9	0.25000000	2.85873475
+covering	thousands	9	0.25000000	2.53331235
+covers	differentiation	2	0.05555556	3.87231000
+covers	functions	2	0.05555556	3.65790013
+covers	integration	2	0.05555556	3.55781667
+covers	introductory	2	0.05555556	4.60990894
+covers	introductory calculus	2	0.05555556	4.92836267
+covers	introductory calculus course	2	0.05555556	5.06189406
+covers	one	2	0.05555556	2.70238868
+covers	one variable	2	0.05555556	4.52289756
+covers	variable	2	0.05555556	2.82575407
+covers differentiation	functions	2	0.05555556	3.74491150
+covers differentiation	integration	2	0.05555556	3.64482804
+covers differentiation	introductory	2	0.05555556	4.69692032
+covers differentiation	introductory calculus	2	0.05555556	5.01537405
+covers differentiation	introductory calculus course	2	0.05555556	5.14890544
+covers differentiation	one	2	0.05555556	2.78940006
+covers differentiation	one variable	2	0.05555556	4.60990894
+covers differentiation	variable	2	0.05555556	2.91276545
+creative	edu	2	0.05555556	2.79075050
+creative	edu license	2	0.05555556	2.93735397
+creative	https	2	0.05555556	2.03804879
+creative	https ocw	2	0.05555556	2.74629873
+creative	https ocw mit	2	0.05555556	2.83727051
+creative	information	2	0.05555556	3.29779540
+creative	information about	2	0.05555556	3.48389768
+creative	information about using	2	0.05555556	3.48389768
+creative	license	2	0.05555556	2.48059557
+creative	license see	2	0.05555556	3.39688630
+creative	materials	2	0.05555556	0.74894002
+creative	mit	2	0.05555556	0.45464271
+creative	mit edu	2	0.05555556	2.83727051
+creative	mit edu license	2	0.05555556	2.99142119
+creative	mit opencourseware	2	0.05555556	0.99899103
+creative	mit opencourseware https	2	0.05555556	2.58595608
+creative	more	2	0.05555556	1.57166519
+creative	more information	2	0.05555556	3.57920786
+creative	more information about	2	0.05555556	3.57920786
+creative	ocw	2	0.05555556	0.17801048
+creative	ocw mit	2	0.05555556	2.83727051
+creative	ocw mit edu	2	0.05555556	2.99142119
+creative	opencourseware	2	0.05555556	0.91197965
+creative	opencourseware https	2	0.05555556	2.62369641
+creative	opencourseware https ocw	2	0.05555556	2.74629873
+creative	see	2	0.05555556	2.96402222
+creative	technology	2	0.05555556	2.35543243
+creative	technology mit	2	0.05555556	2.38528539
+creative	technology mit opencourseware	2	0.05555556	2.48059557
+creative	terms	2	0.05555556	3.48389768
+creative	use	2	0.05555556	0.95816903
+creative	using	2	0.05555556	1.97277445
+creative commons	edu	2	0.05555556	2.87530788
+creative commons	edu license	2	0.05555556	3.02191136
+creative commons	https	2	0.05555556	2.12260617
+creative commons	https ocw	2	0.05555556	2.83085612
+creative commons	https ocw mit	2	0.05555556	2.92182790
+creative commons	information	2	0.05555556	3.38235279
+creative commons	information about	2	0.05555556	3.56845507
+creative commons	information about using	2	0.05555556	3.56845507
+creative commons	license	2	0.05555556	2.56515296
+creative commons	license see	2	0.05555556	3.48144369
+creative commons	materials	2	0.05555556	0.83349741
+creative commons	mit	2	0.05555556	0.53920010
+creative commons	mit edu	2	0.05555556	2.92182790
+creative commons	mit edu license	2	0.05555556	3.07597858
+creative commons	mit opencourseware	2	0.05555556	1.08354842
+creative commons	mit opencourseware https	2	0.05555556	2.67051347
+creative commons	more	2	0.05555556	1.65622258
+creative commons	more information	2	0.05555556	3.66376525
+creative commons	more information about	2	0.05555556	3.66376525
+creative commons	ocw	2	0.05555556	0.26256786
+creative commons	ocw mit	2	0.05555556	2.92182790
+creative commons	ocw mit edu	2	0.05555556	3.07597858
+creative commons	opencourseware	2	0.05555556	0.99653704
+creative commons	opencourseware https	2	0.05555556	2.70825380
+creative commons	opencourseware https ocw	2	0.05555556	2.83085612
+creative commons	see	2	0.05555556	3.04857961
+creative commons	technology	2	0.05555556	2.43998981
+creative commons	technology mit	2	0.05555556	2.46984278
+creative commons	technology mit opencourseware	2	0.05555556	2.56515296
+creative commons	terms	2	0.05555556	3.56845507
+creative commons	use	2	0.05555556	1.04272642
+creative commons	using	2	0.05555556	2.05733184
+creative commons license	information	2	0.05555556	4.34376395
+creative commons license	information about	2	0.05555556	4.52986623
+creative commons license	information about using	2	0.05555556	4.52986623
+creative commons license	materials	2	0.05555556	1.79490858
+creative commons license	more	2	0.05555556	2.61763375
+creative commons license	more information	2	0.05555556	4.62517641
+creative commons license	more information about	2	0.05555556	4.62517641
+creative commons license	see	2	0.05555556	4.00999077
+creative commons license	terms	2	0.05555556	4.52986623
+creative commons license	use	2	0.05555556	2.00413759
+creative commons license	using	2	0.05555556	3.01874301
+credit	don	9	0.25000000	2.79567662
+credit	ocw	9	0.25000000	1.59170381
+credit	offer	9	0.25000000	3.30650224
+credit	others	9	0.25000000	2.90722910
+credit	teach	9	0.25000000	3.01882017
+credit	teach others	9	0.25000000	3.08335869
+credit	using	9	0.25000000	3.38646779
+credit	using ocw	9	0.25000000	4.18197098
+crosslinks	highlights	2	0.05555556	3.40593614
+crosslinks	highlights connections	2	0.05555556	3.40593614
+crosslinks	highlights connections among	2	0.05555556	3.40593614
+crosslinks	mit	2	0.05555556	1.06982835
+crosslinks	mit undergraduate	2	0.05555556	3.31892476
+crosslinks	mit undergraduate stem	2	0.05555556	3.36148437
+crosslinks	select	2	0.05555556	3.23888205
+crosslinks	select mit	2	0.05555556	3.27810276
+crosslinks	select mit undergraduate	2	0.05555556	3.40593614
+crosslinks	topics	2	0.05555556	4.62517641
+crosslinks	topics covered	2	0.05555556	4.70521912
+crosslinks	website	2	0.05555556	3.27810276
+curious	david	2	0.05000000	3.85435619
+curious	david wells	2	0.05000000	4.40511453
+curious	interesting	2	0.05000000	4.52289756
+curious	interesting numbers	2	0.05000000	4.46227294
+curious	numbers	2	0.05000000	3.78394085
+curious	wells	2	0.05000000	4.35104731
+curriculum	entire	9	0.25000000	3.48882380
+curriculum	entire mit	9	0.25000000	3.59418431
+curriculum	mit	9	0.25000000	1.86833605
+curriculum	mit courses	9	0.25000000	3.08335869
+curriculum	mit courses covering	9	0.25000000	3.15235156
+curriculum	thousands	9	0.25000000	2.90103713
+curve	sketching	3	0.08333333	9.08724575
+curves	revolutions	2	0.05555556	5.39836630
+curves	slicing	2	0.05555556	5.39836630
+curves	volumes	2	0.05555556	5.17522275
+curves volumes	revolutions	2	0.05555556	5.58068786
+curves volumes	slicing	2	0.05555556	5.58068786
+data	mathematics	2	0.27777778	4.40018841
+data	science	2	0.27777778	6.09151348
+data science	mathematics	2	0.27777778	5.09333559
+dates	end	9	0.25000000	5.09826171
+dates	signup	9	0.25000000	4.32507182
+dates	start	9	0.25000000	4.58743608
+david	edition	2	0.05000000	3.38435256
+david	edition prev	2	0.05000000	3.44889109
+david	edpage	2	0.05000000	3.41610126
+david	edpage second	2	0.05000000	3.75904601
+david	edpage second edition	2	0.05000000	3.95971671
+david	fall	2	0.05555556	2.86110442
+david	interesting	2	0.05000000	3.38435256
+david	interesting numbers	2	0.05000000	3.32372794
+david	jerison	2	0.05555556	3.41610126
+david	numbers	2	0.05000000	2.64539585
+david	prev	2	0.05000000	3.29474041
+david	prof	2	0.05555556	5.05832900
+david	second	2	0.05000000	3.59199193
+david	second edition	2	0.05000000	3.75904601
+david	second edition prev	2	0.05000000	3.85435619
+david	single	2	0.05555556	2.00747743
+david	single variable	2	0.05555556	2.25496862
+david	single variable calculus	2	0.05555556	2.51935513
+david	variable	2	0.05555556	1.97489114
+david	variable calculus	2	0.05555556	2.38418035
+david	variable calculus fall	2	0.05555556	3.11241885
+david	wells	2	0.05000000	3.21250231
+david jerison	fall	2	0.05555556	3.71196735
+david jerison	massachusetts	2	0.05555556	3.64050838
+david jerison	massachusetts institute	2	0.05555556	3.57381701
+david jerison	prof	2	0.05555556	5.90919192
+david jerison	single	2	0.05555556	2.85834035
+david jerison	single variable	2	0.05555556	3.10583154
+david jerison	single variable calculus	2	0.05555556	3.37021805
+david jerison	variable	2	0.05555556	2.82575407
+david jerison	variable calculus	2	0.05555556	3.23504328
+david jerison	variable calculus fall	2	0.05555556	3.96328178
+david wells	edition	2	0.05000000	3.93511090
+david wells	edition prev	2	0.05000000	3.99964942
+david wells	edpage	2	0.05000000	3.96685960
+david wells	edpage second	2	0.05000000	4.30980435
+david wells	edpage second edition	2	0.05000000	4.51047504
+david wells	interesting	2	0.05000000	3.93511090
+david wells	interesting numbers	2	0.05000000	3.87448628
+david wells	numbers	2	0.05000000	3.19615418
+david wells	prev	2	0.05000000	3.84549874
+david wells	second	2	0.05000000	4.14275026
+david wells	second edition	2	0.05000000	4.30980435
+david wells	second edition prev	2	0.05000000	4.40511453
+definite	integrals	3	0.08333333	7.19012577
+definite	properties	2	0.05555556	7.47780784
+definite integrals	properties	2	0.05555556	8.39409857
+definition	definition bounded	2	0.05000000	5.86040176
+definition	index	3	0.07500000	5.86040176
+definition	number	3	0.07500000	5.09149453
+definition	numbers	3	0.07500000	4.14061579
+definition	one	2	0.05000000	2.83592007
+definition	sequence	2	0.05000000	4.01019870
+definition	sequence bounded	2	0.05000000	5.86040176
+definition bounded	sequence	2	0.05000000	4.97527959
+definition bounded	sequence bounded	2	0.05000000	6.82548266
+deletions	proposed	3	0.07500000	8.49945909
+derivative	slope	2	0.05555556	6.85365353
+derivatives	exponential	2	0.05555556	6.31465703
+derivatives	functions	2	0.05555556	4.35104731
+derivatives	logarithm	2	0.05555556	6.60233911
+derivatives	logarithm functions	2	0.05555556	7.00780421
+derivatives	trigonometric	2	0.05555556	6.09151348
+derivatives	trigonometric functions	2	0.05555556	6.09151348
+description	some	3	0.08333333	8.57642013
+despite	part	2	0.05000000	6.26190647
+despite	part despite	2	0.05000000	8.90492420
+differential	equations	7	0.41666667	6.44818843
+differential	separation	3	0.08333333	5.75504124
+differential	variables	3	0.08333333	5.75504124
+differential equations	separation	3	0.08333333	7.00780421
+differential equations	variables	3	0.08333333	7.00780421
+differentials	indefinite	2	0.05555556	7.70095139
+differentials	indefinite integrals	2	0.05555556	8.39409857
+differentials	integrals	2	0.05555556	6.60233911
+differentiation	formulas	2	0.05555556	5.25860436
+differentiation	formulas products	2	0.05555556	5.66406947
+differentiation	functions	3	0.08333333	3.41277767
+differentiation	implicit	3	0.08333333	5.25860436
+differentiation	integration	2	0.05555556	2.90722910
+differentiation	introductory	2	0.05555556	3.95932137
+differentiation	introductory calculus	2	0.05555556	4.27777511
+differentiation	introductory calculus course	2	0.05555556	4.41130650
+differentiation	one	2	0.05555556	2.05180111
+differentiation	one variable	2	0.05555556	3.87231000
+differentiation	products	2	0.05555556	4.85313925
+differentiation	quotients	2	0.05555556	4.48541447
+differentiation	rule	2	0.05555556	4.05463155
+differentiation	variable	2	0.05555556	2.17516650
+differentiation formulas	products	2	0.05555556	7.29548629
+differentiation formulas	quotients	2	0.05555556	6.92776151
+differentiation formulas products	quotients	2	0.05555556	7.62090869
+divisors	sum	2	0.05000000	9.59807138
+don	learning	9	0.25000000	2.04263129
+don	life	9	0.25000000	2.15968785
+don	life long	9	0.25000000	2.42795184
+don	life long learning	9	0.25000000	2.35384386
+don	long	9	0.25000000	2.28485099
+don	long learning	9	0.25000000	2.22031247
+don	ocw	9	0.25000000	0.79319611
+don	offer	9	0.25000000	2.50799454
+don	offer credit	9	0.25000000	2.59500592
+don	others	9	0.25000000	2.10872140
+don	own life	9	0.25000000	2.35384386
+don	own life long	9	0.25000000	2.50799454
+don	show	9	0.25000000	4.29975401
+don	teach	9	0.25000000	2.22031247
+don	teach others	9	0.25000000	2.28485099
+don	using	9	0.25000000	2.58796009
+don	using ocw	9	0.25000000	3.38346328
+download	files	9	0.25000000	3.12109902
+download	friends	9	0.25000000	2.64152594
+download	later	9	0.25000000	2.97799817
+download	later send	9	0.25000000	2.85283503
+download	made	9	0.25000000	3.48882380
+download	send	9	0.25000000	2.79567662
+download	sharing	9	0.25000000	3.60660683
+download files	friends	9	0.25000000	2.54621576
+download files	later	9	0.25000000	2.88268799
+download files	later send	9	0.25000000	2.75752485
+download files	made	9	0.25000000	3.39351362
+download files	modify	9	0.25000000	2.70036644
+download files	modify remix	9	0.25000000	2.75752485
+download files	send	9	0.25000000	2.70036644
+download files	sharing	9	0.25000000	3.51129665
+each	session	2	0.05555556	8.79956368
+edit	following	5	0.12500000	5.01673862
+edit	following reasons	5	0.12500000	5.93450973
+edit	page	6	0.15000000	4.37831633
+edit	permission	5	0.12500000	5.42368411
+edit	reasons	5	0.12500000	5.64682766
+editing	email	5	0.12500000	3.32519437
+editing	email address	5	0.12500000	3.54598221
+editing	email address before	5	0.12500000	4.58743608
+editing	must	5	0.12500000	3.81424620
+editing	must confirm	5	0.12500000	3.89428890
+editing	pages	5	0.12500000	2.90861032
+editing pages	email	5	0.12500000	3.43055489
+editing pages	email address	5	0.12500000	3.65134273
+editing pages	email address before	5	0.12500000	4.69279660
+editing pages	must	5	0.12500000	3.91960671
+editing pages	must confirm	5	0.12500000	3.99964942
+edition	edpage	3	0.07500000	4.49010774
+edition	edpage second	2	0.05000000	4.42758738
+edition	interesting numbers	2	0.05000000	3.99226931
+edition	next	2	0.05000000	4.11743246
+edition	numbers	2	0.05000000	3.31393722
+edition	prev	3	0.07500000	4.36874688
+edition	second	2	0.05000000	4.26053330
+edition	sequence	2	0.05000000	3.58898523
+edition	sequence next	2	0.05000000	5.72687037
+edition	wells	2	0.05000000	3.88104368
+edition prev	edpage	3	0.07500000	4.55464626
+edition prev	edpage second	2	0.05000000	4.49212590
+edition prev	interesting numbers	2	0.05000000	4.05680783
+edition prev	next	3	0.07500000	4.58743608
+edition prev	numbers	2	0.05000000	3.37847574
+edition prev	second	2	0.05000000	4.32507182
+edition prev	sequence	2	0.05000000	3.65352375
+edition prev	sequence next	2	0.05000000	5.79140889
+edition prev	wells	2	0.05000000	3.94558220
+edpage	interesting	2	0.05000000	4.08464263
+edpage	interesting numbers	2	0.05000000	4.02401801
+edpage	next	2	0.05000000	4.14918115
+edpage	numbers	2	0.05000000	3.34568592
+edpage	prev	3	0.07500000	4.40049558
+edpage	second	2	0.05000000	4.29228200
+edpage	second edition	2	0.05000000	4.45933608
+edpage	second edition prev	2	0.05000000	4.55464626
+edpage	wells	2	0.05000000	3.91279238
+edpage second	interesting	2	0.05000000	4.42758738
+edpage second	interesting numbers	2	0.05000000	4.36696276
+edpage second	next	2	0.05000000	4.49212590
+edpage second	numbers	2	0.05000000	3.68863067
+edpage second	prev	2	0.05000000	4.33797522
+edpage second	wells	2	0.05000000	4.25573713
+edpage second edition	interesting	2	0.05000000	4.62825808
+edpage second edition	interesting numbers	2	0.05000000	4.56763346
+edpage second edition	next	2	0.05000000	4.69279660
+edpage second edition	numbers	2	0.05000000	3.88930136
+edpage second edition	prev	2	0.05000000	4.53864592
+edpage second edition	wells	2	0.05000000	4.45640782
+edu	https	2	0.05555556	2.55792424
+edu	https ocw	2	0.05555556	3.26617419
+edu	https ocw mit	2	0.05555556	3.35714597
+edu	institute	2	0.05555556	3.00047103
+edu	license	2	0.05555556	3.00047103
+edu	license creative	2	0.05555556	3.51129665
+edu	license creative commons	2	0.05555556	3.56845507
+edu	massachusetts institute	2	0.05555556	2.96768121
+edu	mit	2	0.05555556	0.97451817
+edu	mit opencourseware	2	0.05555556	1.51886649
+edu	mit opencourseware https	2	0.05555556	3.10583154
+edu	ocw	2	0.05555556	0.69788593
+edu	ocw mit	2	0.05555556	3.35714597
+edu	opencourseware	2	0.05555556	1.43185511
+edu	opencourseware https	2	0.05555556	3.14357187
+edu	opencourseware https ocw	2	0.05555556	3.26617419
+edu	technology	2	0.05555556	2.87530788
+edu	technology mit	2	0.05555556	2.90516085
+edu	technology mit opencourseware	2	0.05555556	3.00047103
+edu license	https	2	0.05555556	2.70452772
+edu license	https ocw	2	0.05555556	3.41277767
+edu license	https ocw mit	2	0.05555556	3.50374945
+edu license	institute	2	0.05555556	3.14707450
+edu license	massachusetts institute	2	0.05555556	3.11428468
+edu license	mit	2	0.05555556	1.12112165
+edu license	mit opencourseware	2	0.05555556	1.66546996
+edu license	mit opencourseware https	2	0.05555556	3.25243502
+edu license	ocw	2	0.05555556	0.84448941
+edu license	ocw mit	2	0.05555556	3.50374945
+edu license	opencourseware	2	0.05555556	1.57845858
+edu license	opencourseware https	2	0.05555556	3.29017535
+edu license	opencourseware https ocw	2	0.05555556	3.41277767
+edu license	technology	2	0.05555556	3.02191136
+edu license	technology mit	2	0.05555556	3.05176432
+edu license	technology mit opencourseware	2	0.05555556	3.14707450
+edu license creative	https	2	0.05555556	2.81575335
+edu license creative	https ocw	2	0.05555556	3.52400330
+edu license creative	https ocw mit	2	0.05555556	3.61497508
+edu license creative	institute	2	0.05555556	3.25830014
+edu license creative	massachusetts institute	2	0.05555556	3.22551031
+edu license creative	mit	2	0.05555556	1.23234728
+edu license creative	mit opencourseware	2	0.05555556	1.77669560
+edu license creative	mit opencourseware https	2	0.05555556	3.36366065
+edu license creative	ocw	2	0.05555556	0.95571504
+edu license creative	ocw mit	2	0.05555556	3.61497508
+edu license creative	opencourseware	2	0.05555556	1.68968422
+edu license creative	opencourseware https	2	0.05555556	3.40140098
+edu license creative	opencourseware https ocw	2	0.05555556	3.52400330
+edu license creative	technology	2	0.05555556	3.13313699
+edu license creative	technology mit	2	0.05555556	3.16298996
+edu license creative	technology mit opencourseware	2	0.05555556	3.25830014
+email	must	5	0.12500000	3.06283011
+email	must confirm	5	0.12500000	3.14287282
+email	pages	5	0.12500000	2.15719423
+email	please	5	0.12500000	3.54833792
+email	please set	5	0.12500000	3.43055489
+email	preferences	5	0.12500000	3.52364531
+email	set	5	0.12500000	3.09584788
+email	through	5	0.12500000	3.32519437
+email	user	6	0.15000000	3.44924702
+email	user preferences	5	0.12500000	3.43055489
+email	validate	5	0.12500000	3.14287282
+email address	must	5	0.12500000	3.28361795
+email address	must confirm	5	0.12500000	3.36366065
+email address	pages	5	0.12500000	2.37798207
+email address	please	5	0.12500000	3.76912576
+email address	please set	5	0.12500000	3.65134273
+email address	preferences	5	0.12500000	3.74443315
+email address	set	5	0.12500000	3.31663571
+email address	through	5	0.12500000	3.54598221
+email address	user	5	0.12500000	3.48771330
+email address	user preferences	5	0.12500000	3.65134273
+email address	validate	5	0.12500000	3.36366065
+email address before	must	5	0.12500000	4.32507182
+email address before	must confirm	5	0.12500000	4.40511453
+email address before	pages	5	0.12500000	3.41943594
+email address through	please	5	0.12500000	4.65642896
+email address through	please set	5	0.12500000	4.53864592
+email address through	preferences	5	0.12500000	4.63173634
+email address through	set	5	0.12500000	4.20393891
+email address through	user	5	0.12500000	4.37501650
+email address through	user preferences	5	0.12500000	4.53864592
+email address through	validate	5	0.12500000	4.25096385
+end	own pace there	9	0.25000000	3.48882380
+end	pace there	9	0.25000000	3.55781667
+end	signup	9	0.25000000	3.63192464
+end	start	9	0.25000000	3.89428890
+end	there	9	0.25000000	3.63192464
+end dates	own pace there	9	0.25000000	3.67114535
+end dates	pace there	9	0.25000000	3.74013822
+end dates	signup	9	0.25000000	3.81424620
+end dates	start	9	0.25000000	4.07661046
+end dates	there	9	0.25000000	3.81424620
+energy	interaction	2	0.05555556	4.99290119
+energy	ocean	2	0.05555556	4.99290119
+energy	ocean wave	2	0.05555556	5.21604474
+energy	ocean wave interaction	2	0.05555556	5.34957614
+energy	offshore	2	0.05555556	4.99290119
+energy	ships	2	0.05555556	4.81057964
+energy	systems	2	0.05555556	4.99290119
+energy	wave	2	0.05555556	5.09826171
+energy	wave interaction	2	0.05555556	5.21604474
+energy systems	interaction	2	0.05555556	5.11068423
+energy systems	ocean	2	0.05555556	5.11068423
+energy systems	ocean wave	2	0.05555556	5.33382778
+energy systems	ocean wave interaction	2	0.05555556	5.46735917
+energy systems	offshore	2	0.05555556	5.11068423
+energy systems	ships	2	0.05555556	4.92836267
+energy systems	wave	2	0.05555556	5.21604474
+energy systems	wave interaction	2	0.05555556	5.33382778
+enrollment	freely	9	0.25000000	3.01882017
+enrollment	freely browse	9	0.25000000	2.93877746
+enrollment	materials	9	0.25000000	1.87495129
+enrollment	ocw	9	0.25000000	1.30402174
+enrollment	ocw materials	9	0.25000000	2.79567662
+enrollment	registration	9	0.25000000	3.20114172
+enrollment	registration freely	9	0.25000000	3.10583154
+enrollment	registration freely browse	9	0.25000000	3.01882017
+enrollment	use	9	0.25000000	2.08418030
+enrollment	use ocw	9	0.25000000	2.28485099
+enrollment	use ocw materials	9	0.25000000	2.86466949
+entire	material	9	0.25000000	2.78340652
+entire	mit	9	0.25000000	1.76297553
+entire	mit courses	9	0.25000000	2.97799817
+entire	mit courses covering	9	0.25000000	3.04699104
+entire	mit curriculum	9	0.25000000	3.60660683
+entire	thousands	9	0.25000000	2.79567662
+entire mit	material	9	0.25000000	2.88876704
+entire mit	mit	9	0.25000000	1.86833605
+entire mit	mit courses	9	0.25000000	3.08335869
+entire mit	mit courses covering	9	0.25000000	3.15235156
+entire mit	thousands	9	0.25000000	2.90103713
+entire mit curriculum	material	9	0.25000000	3.00655007
+entire mit curriculum	mit	9	0.25000000	1.98611908
+entire mit curriculum	mit courses	9	0.25000000	3.20114172
+entire mit curriculum	mit courses covering	9	0.25000000	3.27013459
+entire mit curriculum	thousands	9	0.25000000	3.01882017
+equations	length	2	0.05555556	4.70521912
+equations	parametric	3	0.08333333	5.68604837
+equations	separation	3	0.08333333	5.39836630
+equations	variables	3	0.08333333	5.39836630
+exam	final	2	0.05555556	6.98718493
+exam	pdf	2	0.05555556	7.54680071
+exam	review	3	0.08333333	6.50534684
+exams	solutions	3	0.08333333	8.57642013
+explore	linked	2	0.05555556	2.61335506
+explore	linked along	2	0.05555556	2.73113809
+explore	materials	2	0.05555556	1.06402107
+explore	mathematics	2	0.27777778	3.40693664
+explore	mit	2	0.05555556	0.76972376
+explore	mit crosslinks	2	0.05555556	3.15235156
+explore	ocw	2	0.05555556	0.49309152
+explore	one	2	0.05555556	1.89145846
+explore	over	2	0.05555556	2.65736500
+explore	pages	2	0.05555556	1.91535854
+explore	pages linked	2	0.05555556	2.61335506
+explore	pages linked along	2	0.05555556	2.73113809
+explore	students	2	0.27777778	6.19687400
+explore	topics	2	0.05555556	4.32507182
+explore	topics covered	2	0.05555556	4.40511453
+explore materials	linked	2	0.05555556	3.51129665
+explore materials	linked along	2	0.05555556	3.62907969
+explore materials	ocw	2	0.05555556	1.39103312
+explore materials	one	2	0.05555556	2.78940006
+explore materials	over	2	0.05555556	3.55530659
+explore materials	pages	2	0.05555556	2.81330014
+explore materials	pages linked	2	0.05555556	3.51129665
+explore materials	pages linked along	2	0.05555556	3.62907969
+exponential	functions	2	0.05555556	4.75651241
+exponential	logarithm	2	0.05555556	7.00780421
+exponential	logarithm functions	2	0.05555556	7.41326932
+fall	https	2	0.05555556	2.35312983
+fall	https ocw	2	0.05555556	3.06137978
+fall	https ocw mit	2	0.05555556	3.15235156
+fall	institute	2	0.05555556	2.79567662
+fall	jerison	2	0.05555556	3.45603397
+fall	massachusetts	2	0.05555556	2.82957817
+fall	massachusetts institute	2	0.05555556	2.76288679
+fall	mit	2	0.05555556	0.76972376
+fall	mit opencourseware	2	0.05555556	1.31407207
+fall	mit opencourseware https	2	0.05555556	2.90103713
+fall	opencourseware	2	0.05555556	1.22706070
+fall	opencourseware https	2	0.05555556	2.93877746
+fall	opencourseware https ocw	2	0.05555556	3.06137978
+fall	single	2	0.05555556	2.04741014
+fall	single variable	2	0.05555556	2.29490133
+fall	single variable calculus	2	0.05555556	2.55928784
+fall	technology	2	0.05555556	2.67051347
+fall	technology mit	2	0.05555556	2.70036644
+fall	technology mit opencourseware	2	0.05555556	2.79567662
+fall	variable	2	0.05555556	2.01482385
+fall	variable calculus	2	0.05555556	2.42411306
+files	friends	9	0.25000000	2.37916167
+files	later	9	0.25000000	2.71563391
+files	later send	9	0.25000000	2.59047076
+files	made	9	0.25000000	3.22645953
+files	modify	9	0.25000000	2.53331235
+files	modify remix	9	0.25000000	2.59047076
+files	send	9	0.25000000	2.53331235
+files	sharing	9	0.25000000	3.34424257
+files	sharing download	9	0.25000000	3.22645953
+final	pdf	2	0.05555556	7.54680071
+final	review	3	0.08333333	6.50534684
+find	function	2	0.05555556	2.98022287
+find	given	2	0.05555556	3.25028334
+find	given point	2	0.05555556	3.49104849
+find	given point image	2	0.05555556	3.60883153
+find	linked	6	0.16666667	3.20336642
+find	linked along	6	0.16666667	3.32114945
+find	materials	6	0.16666667	1.65403243
+find	ocw	6	0.16666667	1.08310288
+find	one	6	0.16666667	2.48146982
+find	over	6	0.16666667	3.24737636
+find	pages	6	0.16666667	2.50536990
+find	pages linked	6	0.16666667	3.20336642
+find	pages linked along	6	0.16666667	3.32114945
+find	single	2	0.05000000	1.43344869
+find	slope	2	0.05555556	3.04921574
+find	topic	2	0.05555556	4.58966078
+find	use	2	0.05555556	0.76464915
+find	use calculus	2	0.05555556	4.07883516
+find courses	topic	2	0.05555556	8.39409857
+find materials	linked	6	0.16666667	3.51129665
+find materials	linked along	6	0.16666667	3.62907969
+find materials	ocw	6	0.16666667	1.39103312
+find materials	one	6	0.16666667	2.78940006
+find materials	over	6	0.16666667	3.55530659
+find materials	pages	6	0.16666667	2.81330014
+find materials	pages linked	6	0.16666667	3.51129665
+find materials	pages linked along	6	0.16666667	3.62907969
+first	part	2	0.05555556	4.87561211
+first	sequence	2	0.05555556	4.28213241
+first	sequence continues	2	0.05555556	4.92836267
+first	two	2	0.05555556	4.81801461
+first	two course	2	0.05555556	5.21604474
+first	two course sequence	2	0.05555556	5.11068423
+first part	sequence	2	0.05555556	4.28213241
+first part	sequence continues	2	0.05555556	4.92836267
+first part	two	2	0.05555556	4.81801461
+first part	two course	2	0.05555556	5.21604474
+first part	two course sequence	2	0.05555556	5.11068423
+following	one	2	0.05000000	2.25462119
+following	page	5	0.12500000	3.82827000
+following	permission	5	0.12500000	5.05595933
+following	reasons	5	0.12500000	5.27910288
+following	related	2	0.05555556	4.48497978
+following	related courses	2	0.05555556	5.27910288
+following	see	2	0.05555556	3.74762651
+following	see related	2	0.05555556	5.27910288
+following	see related courses	2	0.05555556	5.56678495
+following collections	related	2	0.05555556	5.52053393
+following collections	related courses	2	0.05555556	6.31465703
+following collections	see	2	0.05555556	4.78318066
+following collections	see related	2	0.05555556	6.31465703
+following collections	see related courses	2	0.05555556	6.60233911
+following reasons	page	5	0.12500000	4.74604111
+following reasons	permission	5	0.12500000	5.97373045
+forms	hospital	2	0.05555556	6.72012214
+forms	indeterminate	3	0.08333333	7.12558725
+forms	rule	3	0.08333333	6.20929652
+formulas	products	2	0.05555556	6.89002118
+formulas	quotients	2	0.05555556	6.52229640
+formulas products	quotients	2	0.05555556	6.92776151
+fractions	integration	3	0.08333333	5.34957614
+fractions	partial	3	0.08333333	7.70095139
+free	material	9	0.25000000	2.78340652
+free	mit	9	0.25000000	1.76297553
+free	mit courses	9	0.25000000	2.97799817
+free	mit courses covering	9	0.25000000	3.04699104
+free	mit opencourseware	9	0.25000000	2.30732385
+free	open	9	0.25000000	3.28815310
+free	open publication	9	0.25000000	3.28815310
+free	opencourseware	9	0.25000000	2.22031247
+free	publication	9	0.25000000	3.12109902
+free	thousands	9	0.25000000	2.79567662
+free open	material	9	0.25000000	2.78340652
+free open	mit	9	0.25000000	1.76297553
+free open	mit courses	9	0.25000000	2.97799817
+free open	mit courses covering	9	0.25000000	3.04699104
+free open	mit opencourseware	9	0.25000000	2.30732385
+free open	opencourseware	9	0.25000000	2.22031247
+free open	publication	9	0.25000000	3.12109902
+free open	thousands	9	0.25000000	2.79567662
+free open publication	material	9	0.25000000	2.78340652
+free open publication	mit	9	0.25000000	1.76297553
+free open publication	mit courses	9	0.25000000	2.97799817
+free open publication	mit courses covering	9	0.25000000	3.04699104
+free open publication	mit opencourseware	9	0.25000000	2.30732385
+free open publication	opencourseware	9	0.25000000	2.22031247
+free open publication	thousands	9	0.25000000	2.79567662
+freely	materials	9	0.25000000	1.87495129
+freely	ocw	9	0.25000000	1.30402174
+freely	ocw materials	9	0.25000000	2.79567662
+freely	own	9	0.25000000	2.12955811
+freely	own pace	9	0.25000000	2.86466949
+freely	own pace there	9	0.25000000	2.79567662
+freely	registration	9	0.25000000	3.20114172
+freely	use	9	0.25000000	2.08418030
+freely	use ocw	9	0.25000000	2.28485099
+freely	use ocw materials	9	0.25000000	2.86466949
+freely browse	materials	9	0.25000000	1.79490858
+freely browse	ocw	9	0.25000000	1.22397903
+freely browse	ocw materials	9	0.25000000	2.71563391
+freely browse	own	9	0.25000000	2.04951540
+freely browse	own pace	9	0.25000000	2.78462678
+freely browse	own pace there	9	0.25000000	2.71563391
+freely browse	pace	9	0.25000000	2.85873475
+freely browse	pace there	9	0.25000000	2.78462678
+freely browse	registration	9	0.25000000	3.12109902
+freely browse	use	9	0.25000000	2.00413759
+freely browse	use ocw	9	0.25000000	2.20480828
+freely browse	use ocw materials	9	0.25000000	2.78462678
+friends	just	9	0.25000000	2.37916167
+friends	just remember	9	0.25000000	2.45920438
+friends	later	9	0.25000000	2.23606083
+friends	later send	9	0.25000000	2.11089768
+friends	modify	9	0.25000000	2.05373927
+friends	modify remix	9	0.25000000	2.11089768
+friends	remember	9	0.25000000	2.30505370
+friends	remix	9	0.25000000	2.17152231
+friends	reuse	9	0.25000000	2.17152231
+friends	reuse just	9	0.25000000	2.30505370
+friends	reuse just remember	9	0.25000000	2.37916167
+friends	send	9	0.25000000	2.05373927
+friends	sharing	9	0.25000000	2.86466949
+friends	sharing download	9	0.25000000	2.74688645
+friends	sharing download files	9	0.25000000	2.64152594
+function	given	2	0.05555556	4.34667093
+function	given point	2	0.05555556	4.58743608
+function	given point image	2	0.05555556	4.70521912
+function	image	2	0.05555556	4.31656113
+function	mit	2	0.05555556	1.35751042
+function	mit opencourseware	2	0.05555556	1.90185874
+function	opencourseware	2	0.05555556	1.81484736
+function	point	2	0.05555556	4.58743608
+function	point image	2	0.05555556	4.70521912
+function	slope	2	0.05555556	4.14560333
+function	use	2	0.05555556	1.86103674
+function	use calculus	2	0.05555556	5.17522275
+functions	hyperbolic	3	0.08333333	4.67646971
+functions	hyperbolic functions	2	0.05555556	4.35104731
+functions	integration	2	0.05555556	2.69281923
+functions	introductory	2	0.05555556	3.74491150
+functions	introductory calculus	2	0.05555556	4.06336523
+functions	introductory calculus course	2	0.05555556	4.19689663
+functions	inverse	2	0.05555556	4.06336523
+functions	inverse trigonometric	2	0.05555556	5.04419449
+functions	inverse trigonometric functions	2	0.05555556	5.04419449
+functions	logarithm	2	0.05555556	5.04419449
+functions	one	2	0.05555556	1.83739124
+functions	one variable	2	0.05555556	3.65790013
+functions	trigonometric	2	0.05555556	4.53336886
+functions	trigonometric functions	2	0.05555556	4.53336886
+functions	variable	3	0.08333333	2.36622174
+fundamental	theorem	3	0.08333333	6.78466066
+geometry	george	2	0.05555556	4.48207557
+geometry	hill	2	0.05555556	4.29975401
+geometry	hill october	2	0.05555556	4.38676539
+geometry	mcgraw	2	0.05555556	4.21971130
+geometry	mcgraw hill	2	0.05555556	4.38676539
+geometry	mcgraw hill october	2	0.05555556	4.48207557
+geometry	new	2	0.05555556	3.95144732
+geometry	new york	2	0.05555556	4.01207194
+geometry	october	2	0.05555556	4.29975401
+geometry	simmons	2	0.05555556	4.70521912
+geometry	simmons george	2	0.05555556	4.58743608
+geometry	york	2	0.05555556	4.07661046
+geometry 2nd	george	2	0.05555556	4.55106844
+geometry 2nd	hill	2	0.05555556	4.36874688
+geometry 2nd	hill october	2	0.05555556	4.45575826
+geometry 2nd	mcgraw	2	0.05555556	4.28870418
+geometry 2nd	mcgraw hill	2	0.05555556	4.45575826
+geometry 2nd	mcgraw hill october	2	0.05555556	4.55106844
+geometry 2nd	new	2	0.05555556	4.02044019
+geometry 2nd	new york	2	0.05555556	4.08106481
+geometry 2nd	october	2	0.05555556	4.36874688
+geometry 2nd	simmons	2	0.05555556	4.77421199
+geometry 2nd	simmons george	2	0.05555556	4.65642896
+geometry 2nd	york	2	0.05555556	4.14560333
+george	new	2	0.05555556	4.35691243
+george	new york	2	0.05555556	4.41753705
+george	simmons	2	0.05555556	5.11068423
+get	learn	9	0.25000000	3.69665311
+get	learn more	9	0.25000000	3.90921455
+get	mit	9	0.25000000	2.11965048
+get	mit opencourseware	9	0.25000000	2.66399879
+get	more	9	0.25000000	3.23667295
+get	opencourseware	9	0.25000000	2.57698741
+get	started	9	0.25000000	3.47777396
+get started	learn	9	0.25000000	3.85080379
+get started	learn more	9	0.25000000	4.06336523
+get started	mit	9	0.25000000	2.27380116
+get started	mit opencourseware	9	0.25000000	2.81814947
+get started	more	9	0.25000000	3.39082363
+get started	opencourseware	9	0.25000000	2.73113809
+getting	help	9	0.25000000	5.14372408
+getting	need	9	0.25000000	4.81057964
+getting	need help	9	0.25000000	5.50372682
+getting	started	9	0.25000000	4.03738975
+getting started	help	9	0.25000000	5.43140615
+getting started	need	9	0.25000000	5.09826171
+getting started	need help	9	0.25000000	5.79140889
+given	image	2	0.05555556	4.58662160
+given	mit	2	0.05555556	1.62757089
+given	mit opencourseware	2	0.05555556	2.17191921
+given	opencourseware	2	0.05555556	2.08490783
+given	point	2	0.05555556	4.85749656
+given	point image	2	0.05555556	4.97527959
+given	slope	2	0.05555556	4.41566380
+given point	image	2	0.05555556	4.82738675
+given point	mit	2	0.05555556	1.86833605
+given point	mit opencourseware	2	0.05555556	2.41268436
+given point	opencourseware	2	0.05555556	2.32567299
+given point	slope	2	0.05555556	4.65642896
+given point image	mit	2	0.05555556	1.98611908
+given point image	mit opencourseware	2	0.05555556	2.53046740
+given point image	opencourseware	2	0.05555556	2.44345602
+given point image	slope	2	0.05555556	4.77421199
+graduate	undergraduate	3	0.08333333	6.21556613
+graph	theory	2	0.27777778	6.49697859
+graphs	polar	2	0.05555556	5.30305612
+graphs	polar coordinate	2	0.05555556	6.31465703
+graphs	surface	2	0.05555556	5.68604837
+graphs	surface area	2	0.05555556	5.90919192
+ground	listen	3	0.07500000	5.19542546
+ground	news	3	0.07500000	5.71994992
+ground	news report	2	0.05000000	6.04272332
+ground	report	2	0.05000000	5.84856730
+ground listen	listen	2	0.05000000	5.01310390
+ground listen	news	2	0.05000000	5.53762837
+ground listen	news report	2	0.05000000	6.26586687
+ground listen	report	2	0.05000000	6.07171085
+groups	limited	5	0.12500000	4.53864592
+groups	one	5	0.12500000	3.24138518
+groups	trusted	5	0.12500000	5.34957614
+groups	trusted users	5	0.12500000	5.34957614
+groups	users	5	0.12500000	4.29836609
+groups	users trusted	5	0.12500000	5.34957614
+groups	users trusted users	5	0.12500000	5.34957614
+groups users	limited	5	0.12500000	4.87511816
+groups users	one	5	0.12500000	3.57785742
+groups users	trusted	5	0.12500000	5.68604837
+groups users	trusted users	5	0.12500000	5.68604837
+groups users	users	5	0.12500000	4.63483832
+groups users trusted	limited	5	0.12500000	5.38594378
+groups users trusted	one	5	0.12500000	4.08868304
+groups users trusted	users	5	0.12500000	5.14566395
+guide	knowledge	9	0.25000000	3.15235156
+guide	learning	9	0.25000000	2.14799181
+guide	life	9	0.25000000	2.26504836
+guide	life long	9	0.25000000	2.53331235
+guide	life long learning	9	0.25000000	2.45920438
+guide	long	9	0.25000000	2.39021151
+guide	long learning	9	0.25000000	2.32567299
+guide	ocw	9	0.25000000	0.89855663
+guide	own	9	0.25000000	1.72409300
+guide	own life	9	0.25000000	2.45920438
+guide	own life long	9	0.25000000	2.61335506
+guide	reward	9	0.25000000	2.53331235
+guide	reward use	9	0.25000000	2.61335506
+guide	reward use ocw	9	0.25000000	2.70036644
+guide	teach	9	0.25000000	2.32567299
+guide	teach others	9	0.25000000	2.39021151
+guide	use	9	0.25000000	1.67871519
+guide	use ocw	9	0.25000000	1.87938588
+help	need	9	0.25000000	4.73825897
+help	needed	3	0.07500000	6.01919282
+help	started	9	0.25000000	3.96506909
+help getting	need	9	0.25000000	5.50372682
+help getting	started	9	0.25000000	4.73053693
+help getting started	need	9	0.25000000	6.19687400
+here	links	3	0.07500000	8.49945909
+highlights	mit	2	0.05555556	0.97451817
+highlights	mit crosslinks	2	0.05555556	3.35714597
+highlights	mit undergraduate	2	0.05555556	3.22361458
+highlights	mit undergraduate stem	2	0.05555556	3.26617419
+highlights	select	2	0.05555556	3.14357187
+highlights	select mit	2	0.05555556	3.18279258
+highlights	select mit undergraduate	2	0.05555556	3.31062596
+highlights	stem	2	0.05555556	3.10583154
+highlights	stem courses	2	0.05555556	3.14357187
+highlights	undergraduate	2	0.05555556	3.12452368
+highlights	undergraduate stem	2	0.05555556	3.22361458
+highlights	undergraduate stem courses	2	0.05555556	3.26617419
+highlights	website	2	0.05555556	3.18279258
+highlights connections	mit	2	0.05555556	0.97451817
+highlights connections	mit crosslinks	2	0.05555556	3.35714597
+highlights connections	mit undergraduate	2	0.05555556	3.22361458
+highlights connections	mit undergraduate stem	2	0.05555556	3.26617419
+highlights connections	recommends	2	0.05555556	2.93593251
+highlights connections	recommends specific	2	0.05555556	3.00047103
+highlights connections	recommends specific study	2	0.05555556	3.06946390
+highlights connections	select	2	0.05555556	3.14357187
+highlights connections	select mit	2	0.05555556	3.18279258
+highlights connections	select mit undergraduate	2	0.05555556	3.31062596
+highlights connections	stem	2	0.05555556	3.10583154
+highlights connections	stem courses	2	0.05555556	3.14357187
+highlights connections	undergraduate	2	0.05555556	3.12452368
+highlights connections	undergraduate stem	2	0.05555556	3.22361458
+highlights connections	undergraduate stem courses	2	0.05555556	3.26617419
+highlights connections	website	2	0.05555556	3.18279258
+highlights connections among	mit	2	0.05555556	0.97451817
+highlights connections among	mit crosslinks	2	0.05555556	3.35714597
+highlights connections among	mit undergraduate	2	0.05555556	3.22361458
+highlights connections among	mit undergraduate stem	2	0.05555556	3.26617419
+highlights connections among	recommends	2	0.05555556	2.93593251
+highlights connections among	recommends specific	2	0.05555556	3.00047103
+highlights connections among	recommends specific study	2	0.05555556	3.06946390
+highlights connections among	select	2	0.05555556	3.14357187
+highlights connections among	select mit	2	0.05555556	3.18279258
+highlights connections among	select mit undergraduate	2	0.05555556	3.31062596
+highlights connections among	specific	2	0.05555556	3.03437258
+highlights connections among	specific study	2	0.05555556	3.10583154
+highlights connections among	specific study materials	2	0.05555556	3.14357187
+highlights connections among	stem	2	0.05555556	3.10583154
+highlights connections among	stem courses	2	0.05555556	3.14357187
+highlights connections among	undergraduate	2	0.05555556	3.12452368
+highlights connections among	undergraduate stem	2	0.05555556	3.22361458
+highlights connections among	undergraduate stem courses	2	0.05555556	3.26617419
+highlights connections among	website	2	0.05555556	3.18279258
+hill	isbn	2	0.05555556	4.81057964
+hill	mcgraw	2	0.05555556	4.44285486
+hill	new	2	0.05555556	4.17459087
+hill	new york	2	0.05555556	4.23521549
+hill	october	2	0.05555556	4.52289756
+hill	york	2	0.05555556	4.29975401
+hill october	isbn	2	0.05555556	4.89759101
+hill october	mcgraw	2	0.05555556	4.52986623
+hill october	new	2	0.05555556	4.26160225
+hill october	new york	2	0.05555556	4.32222687
+hill october	york	2	0.05555556	4.38676539
+historical	historical note	2	0.05000000	5.79140889
+historical	note	2	0.05000000	5.45493665
+historical	note historical	2	0.05000000	6.70769962
+historical	note historical note	2	0.05000000	7.40084680
+historical	note view	2	0.05000000	6.70769962
+historical	note view source	2	0.05000000	7.40084680
+historical	source	2	0.05000000	2.81587932
+historical	view	2	0.05000000	3.76326064
+historical	view source	2	0.05000000	4.12370207
+historical note	note	2	0.05000000	6.04272332
+historical note	source	2	0.05000000	3.40366599
+historical note	view	2	0.05000000	4.35104731
+historical note	view source	2	0.05000000	4.71148873
+historical note historical	note	2	0.05000000	7.65216123
+historical note view	source	2	0.05000000	5.01310390
+history	view	3	0.07500000	5.96048522
+hospital	indeterminate	2	0.05555556	6.72012214
+hospital	indeterminate forms	2	0.05555556	7.19012577
+hospital	rule	2	0.05555556	5.80383141
+https	institute	2	0.05555556	2.24776932
+https	license	2	0.05555556	2.24776932
+https	license creative	2	0.05555556	2.75859494
+https	license creative commons	2	0.05555556	2.81575335
+https	massachusetts	2	0.05555556	2.28167087
+https	massachusetts institute	2	0.05555556	2.21497949
+https	mit	2	0.05555556	0.22181646
+https	mit edu	2	0.05555556	2.60444426
+https	mit edu license	2	0.05555556	2.75859494
+https	mit opencourseware	2	0.05555556	0.76616478
+https	ocw	2	0.05555556	0.00000000
+https	ocw mit	2	0.05555556	2.60444426
+https	ocw mit edu	2	0.05555556	2.75859494
+https	opencourseware	2	0.05555556	0.67915340
+https	org	7	0.17500000	3.42048958
+https	org wiki	6	0.15000000	4.26267234
+https	proofwiki	7	0.17500000	3.74472925
+https	proofwiki org	7	0.17500000	4.59914457
+https	proofwiki org wiki	6	0.15000000	4.95581952
+https	retrieved	7	0.17500000	3.50053229
+https	technology	2	0.05555556	2.12260617
+https	technology mit	2	0.05555556	2.15245914
+https	technology mit opencourseware	2	0.05555556	2.24776932
+https	variable calculus fall	2	0.05555556	2.60444426
+https	wiki	6	0.15000000	3.70305655
+https ocw	institute	2	0.05555556	2.95601927
+https ocw	license	2	0.05555556	2.95601927
+https ocw	license creative	2	0.05555556	3.46684489
+https ocw	license creative commons	2	0.05555556	3.52400330
+https ocw	massachusetts	2	0.05555556	2.98992082
+https ocw	massachusetts institute	2	0.05555556	2.92322944
+https ocw	mit	2	0.05555556	0.93006641
+https ocw	mit edu	2	0.05555556	3.31269421
+https ocw	mit edu license	2	0.05555556	3.46684489
+https ocw	mit opencourseware	2	0.05555556	1.47441472
+https ocw	opencourseware	2	0.05555556	1.38740335
+https ocw	technology	2	0.05555556	2.83085612
+https ocw	technology mit	2	0.05555556	2.86070909
+https ocw	technology mit opencourseware	2	0.05555556	2.95601927
+https ocw	variable calculus fall	2	0.05555556	3.31269421
+https ocw mit	institute	2	0.05555556	3.04699104
+https ocw mit	license	2	0.05555556	3.04699104
+https ocw mit	license creative	2	0.05555556	3.55781667
+https ocw mit	license creative commons	2	0.05555556	3.61497508
+https ocw mit	massachusetts	2	0.05555556	3.08089260
+https ocw mit	massachusetts institute	2	0.05555556	3.01420122
+https ocw mit	mit	2	0.05555556	1.02103819
+https ocw mit	mit opencourseware	2	0.05555556	1.56538650
+https ocw mit	opencourseware	2	0.05555556	1.47837513
+https ocw mit	technology	2	0.05555556	2.92182790
+https ocw mit	technology mit	2	0.05555556	2.95168086
+https ocw mit	technology mit opencourseware	2	0.05555556	3.04699104
+https ocw mit	variable calculus fall	2	0.05555556	3.40366599
+https proofwiki	org	7	0.17500000	4.80464490
+https proofwiki	org wiki	6	0.15000000	5.64682766
+https proofwiki	retrieved	7	0.17500000	4.88468761
+https proofwiki	wiki	6	0.15000000	5.08721187
+https proofwiki org	retrieved	7	0.17500000	5.57783479
+https proofwiki org	wiki	6	0.15000000	5.78035905
+hyperbolic	inverse	2	0.05555556	5.54146714
+hyperbolic	inverse trigonometric	2	0.05555556	6.52229640
+hyperbolic	inverse trigonometric functions	2	0.05555556	6.52229640
+hyperbolic	trigonometric	2	0.05555556	6.01147077
+hyperbolic	trigonometric functions	2	0.05555556	6.01147077
+hyperbolic functions	inverse	2	0.05555556	5.62150985
+hyperbolic functions	inverse trigonometric	2	0.05555556	6.60233911
+hyperbolic functions	inverse trigonometric functions	2	0.05555556	6.60233911
+hyperbolic functions	trigonometric	2	0.05555556	6.09151348
+hyperbolic functions	trigonometric functions	2	0.05555556	6.09151348
+image	listen	2	0.05000000	3.82593821
+image	mit	2	0.05555556	1.59746109
+image	mit opencourseware	2	0.05555556	2.14180941
+image	opencourseware	2	0.05555556	2.05479803
+image	point	2	0.05555556	4.82738675
+image	slope	2	0.05555556	4.38555400
+implicit	rule	2	0.05555556	5.68604837
+implicit differentiation	rule	2	0.05555556	6.09151348
+improper	integrals	3	0.08333333	7.70095139
+improvements	invited	3	0.07500000	9.19260627
+indefinite	integrals	2	0.05555556	7.00780421
+indeterminate	rule	3	0.08333333	6.20929652
+indeterminate forms	rule	3	0.08333333	6.67930015
+index	proof	3	0.07500000	7.11316473
+index	symbol	3	0.07500000	7.80631191
+inequalities	method	2	0.05555556	6.89002118
+inequalities	newton	2	0.05555556	6.89002118
+inequalities	zeros	2	0.05555556	7.29548629
+inequalities zeros	method	2	0.05555556	7.29548629
+inequalities zeros	newton	2	0.05555556	7.29548629
+infinite	series	4	0.11111111	8.39409857
+information	materials	2	0.05555556	1.77586038
+information	more	3	0.08055556	2.97014911
+information	page	3	0.07500000	3.56076044
+information	using	2	0.05555556	2.99969481
+information about	license	2	0.05555556	3.69361821
+information about	license see	2	0.05555556	4.60990894
+information about	materials	2	0.05555556	1.96196266
+information about	more	2	0.05555556	2.78468783
+information about	using	2	0.05555556	3.18579709
+information about using	license	2	0.05555556	3.69361821
+information about using	license see	2	0.05555556	4.60990894
+information about using	materials	2	0.05555556	1.96196266
+information about using	more	2	0.05555556	2.78468783
+information about using	see	2	0.05555556	4.17704486
+institute	massachusetts	2	0.05555556	2.72421765
+institute	mit	2	0.05555556	0.66436324
+institute	mit edu	2	0.05555556	3.04699104
+institute	mit edu license	2	0.05555556	3.20114172
+institute	mit opencourseware	2	0.05555556	1.20871156
+institute	mit opencourseware https	2	0.05555556	2.79567662
+institute	ocw	2	0.05555556	0.38773101
+institute	ocw mit	2	0.05555556	3.04699104
+institute	ocw mit edu	2	0.05555556	3.20114172
+institute	opencourseware	2	0.05555556	1.12170018
+institute	opencourseware https	2	0.05555556	2.83341694
+institute	opencourseware https ocw	2	0.05555556	2.95601927
+institute	single	2	0.05555556	1.94204962
+institute	single variable	2	0.05555556	2.18954081
+institute	single variable calculus	2	0.05555556	2.45392732
+institute	technology	2	0.05555556	2.56515296
+institute	technology mit	2	0.05555556	2.59500592
+institute	technology mit opencourseware	2	0.05555556	2.69031610
+institute	variable	2	0.05555556	1.90946334
+institute	variable calculus	2	0.05555556	2.31875254
+institute	variable calculus fall	2	0.05555556	3.04699104
+integrals	properties	2	0.05555556	6.60233911
+integration	introductory	2	0.05555556	3.64482804
+integration	introductory calculus	2	0.05555556	3.96328178
+integration	introductory calculus course	2	0.05555556	4.09681317
+integration	inverse	3	0.08333333	4.36874688
+integration	inverse substitution	3	0.08333333	6.04272332
+integration	numerical	3	0.08333333	5.06189406
+integration	one	2	0.05555556	1.73730778
+integration	one variable	2	0.05555556	3.55781667
+integration	partial	3	0.08333333	5.34957614
+integration	partial fractions	3	0.08333333	6.04272332
+integration	parts	3	0.08333333	5.53189769
+integration	review	3	0.08333333	4.30812226
+integration	substitution	3	0.08333333	5.34957614
+integration	unit	2	0.05555556	4.65642896
+integration	variable	2	0.05555556	1.86067317
+interaction	ocean	2	0.05555556	4.88754068
+interaction	ocean wave	2	0.05555556	5.11068423
+interaction	offshore	2	0.05555556	4.88754068
+interaction	offshore energy	2	0.05555556	5.11068423
+interaction	offshore energy systems	2	0.05555556	5.24421562
+interaction	ships	2	0.05555556	4.70521912
+interaction	systems	2	0.05555556	4.88754068
+interaction	wave	2	0.05555556	4.99290119
+interesting	numbers	2	0.05000000	3.31393722
+interesting	second	2	0.05000000	4.26053330
+interesting	second edition	2	0.05000000	4.42758738
+interesting	second edition prev	2	0.05000000	4.52289756
+interesting	wells	2	0.05000000	3.88104368
+interesting numbers	second	2	0.05000000	4.19990868
+interesting numbers	second edition	2	0.05000000	4.36696276
+interesting numbers	second edition prev	2	0.05000000	4.46227294
+interesting numbers	wells	2	0.05000000	3.82041906
+internet	listen	3	0.07500000	5.70625108
+internet	news	3	0.07500000	6.23077555
+introduction	topology	2	0.05277778	9.54400416
+introductory calculus course	one	2	0.05555556	3.24138518
+introductory calculus course	one variable	2	0.05555556	5.06189406
+inverse	substitution	3	0.08333333	6.72012214
+inverse	trigonometric	2	0.05555556	5.80383141
+inverse	trigonometric functions	2	0.05555556	5.80383141
+isbn	mcgraw	2	0.05555556	4.73053693
+isbn	mcgraw hill	2	0.05555556	4.89759101
+isbn	mcgraw hill october	2	0.05555556	4.99290119
+isbn	new	2	0.05555556	4.46227294
+isbn	new york	2	0.05555556	4.52289756
+isbn	october	2	0.05555556	4.81057964
+isbn	york	2	0.05555556	4.58743608
+jerison	massachusetts	2	0.05555556	3.38457501
+jerison	massachusetts institute	2	0.05555556	3.31788363
+jerison	mattuck	2	0.05555556	6.75187084
+jerison	prof	2	0.05555556	5.65325855
+jerison	prof david	2	0.05555556	6.75187084
+jerison	single	2	0.05555556	2.60240698
+jerison	single variable	2	0.05555556	2.84989817
+jerison	single variable calculus	2	0.05555556	3.11428468
+jerison	variable	2	0.05555556	2.56982070
+jerison	variable calculus	2	0.05555556	2.97910990
+jerison	variable calculus fall	2	0.05555556	3.70734840
+jump	navigation	6	0.15000000	6.80486337
+jump	navigation search	2	0.05000000	7.65216123
+jump	search	6	0.15000000	7.36447916
+just	modify	9	0.25000000	2.53331235
+just	modify remix	9	0.25000000	2.59047076
+just	ocw	9	0.25000000	1.22397903
+just	remember	9	0.25000000	2.78462678
+just	remix	9	0.25000000	2.65109539
+just	reuse	9	0.25000000	2.65109539
+just	source	9	0.25000000	2.44815454
+just remember	modify	9	0.25000000	2.61335506
+just remember	modify remix	9	0.25000000	2.67051347
+just remember	ocw	9	0.25000000	1.30402174
+just remember	remix	9	0.25000000	2.73113809
+just remember	reuse	9	0.25000000	2.73113809
+just remember	source	9	0.25000000	2.52819725
+knowledge	ocw	9	0.25000000	1.84301824
+knowledge	reward	9	0.25000000	3.47777396
+knowledge	reward use	9	0.25000000	3.55781667
+knowledge	reward use ocw	9	0.25000000	3.64482804
+knowledge	use	9	0.25000000	2.62317680
+knowledge	use ocw	9	0.25000000	2.82384749
+language	own	2	0.05000000	4.61446476
+later	made	9	0.25000000	3.08335869
+later	modify	9	0.25000000	2.39021151
+later	modify remix	9	0.25000000	2.44736992
+later	remix	9	0.25000000	2.50799454
+later	send	9	0.25000000	2.39021151
+later	sharing	9	0.25000000	3.20114172
+later	sharing download	9	0.25000000	3.08335869
+later	sharing download files	9	0.25000000	2.97799817
+later send	made	9	0.25000000	2.95819554
+later send	modify	9	0.25000000	2.26504836
+later send	modify remix	9	0.25000000	2.32220678
+later send	remix	9	0.25000000	2.38283140
+later send	reuse	9	0.25000000	2.38283140
+later send	reuse just	9	0.25000000	2.51636279
+later send	reuse just remember	9	0.25000000	2.59047076
+later send	sharing	9	0.25000000	3.07597858
+later send	sharing download	9	0.25000000	2.95819554
+later send	sharing download files	9	0.25000000	2.85283503
+learn	materials	2	0.05555556	0.50971033
+learn	mit	9	0.25000000	1.71949042
+learn	mit opencourseware	9	0.25000000	2.26383874
+learn	more	10	0.50000000	3.52966008
+learn	ocw	2	0.05555556	0.00000000
+learn	opencourseware	9	0.25000000	2.17682736
+learn	others	2	0.05555556	1.25430608
+learn	recommends	2	0.05555556	2.17682736
+learn	recommends specific	2	0.05555556	2.24136588
+learn	recommends specific study	2	0.05555556	2.31035875
+learn	specific	2	0.05555556	2.27526743
+learn	specific study	2	0.05555556	2.34672640
+learn	specific study materials	2	0.05555556	2.38446672
+learn	started	9	0.25000000	3.07761390
+learn	study	2	0.05555556	2.36541853
+learn	study materials	2	0.05555556	2.42368744
+learn more	materials	2	0.05555556	0.72227178
+learn more	mit	9	0.25000000	1.93205186
+learn more	mit opencourseware	9	0.25000000	2.47640018
+learn more	ocw	2	0.05555556	0.15134223
+learn more	opencourseware	9	0.25000000	2.38938880
+learn more	others	2	0.05555556	1.46686752
+learn more	recommends	2	0.05555556	2.38938880
+learn more	recommends specific	2	0.05555556	2.45392732
+learn more	recommends specific study	2	0.05555556	2.52292019
+learn more	specific	2	0.05555556	2.48782887
+learn more	specific study	2	0.05555556	2.55928784
+learn more	specific study materials	2	0.05555556	2.59702817
+learn more	started	9	0.25000000	3.29017535
+learn more	study	2	0.05555556	2.57797997
+learn more	study materials	2	0.05555556	2.63624888
+learning	life	9	0.25000000	2.20515022
+learning	life long	9	0.25000000	2.47341421
+learning	long	9	0.25000000	2.33031337
+learning	machine	2	0.27777778	5.03836357
+learning	ocw	9	0.25000000	0.83865849
+learning	offer	9	0.25000000	2.55345692
+learning	offer credit	9	0.25000000	2.64046829
+learning	others	9	0.25000000	2.15418378
+learning	own	9	0.25000000	1.66419486
+learning	own life	9	0.25000000	2.39930624
+learning	own life long	9	0.25000000	2.55345692
+learning	reward use	9	0.25000000	2.55345692
+learning	reward use ocw	9	0.25000000	2.64046829
+learning	teach	9	0.25000000	2.26577484
+learning	teach others	9	0.25000000	2.33031337
+learning	use	9	0.25000000	1.61881705
+learning	use ocw	9	0.25000000	1.81948774
+lecture	material	2	0.05555556	2.73461636
+lecture	notes	4	0.11111111	5.53189769
+lecture	notes student	3	0.08333333	6.44818843
+lecture	notes student work	3	0.08333333	7.14133561
+lecture	student	3	0.08333333	5.75504124
+lecture	student work	3	0.08333333	6.04272332
+lecture	work	3	0.08333333	4.60236173
+lecture notes	student	3	0.08333333	6.60233911
+lecture notes	student work	3	0.08333333	6.89002118
+lecture notes	work	3	0.08333333	5.44965960
+lecture notes student	work	3	0.08333333	6.54827188
+lectures	video	2	0.05555556	9.49271086
+left	linked	8	0.22222222	3.96328178
+left	linked along	8	0.22222222	4.08106481
+left	pages	8	0.22222222	3.26528526
+left	pages linked	8	0.22222222	3.96328178
+left	pages linked along	8	0.22222222	4.08106481
+length	parametric	2	0.05555556	5.90919192
+length	parametric equations	2	0.05555556	6.31465703
+length	polar	2	0.05555556	5.01537405
+length	polar coordinates	2	0.05555556	5.90919192
+license	materials	2	0.05555556	0.95866055
+license	mit	2	0.05555556	0.66436324
+license	mit edu	2	0.05555556	3.04699104
+license	mit opencourseware	2	0.05555556	1.20871156
+license	mit opencourseware https	2	0.05555556	2.79567662
+license	more information about	2	0.05555556	3.78892839
+license	ocw	2	0.05555556	0.38773101
+license	ocw mit	2	0.05555556	3.04699104
+license	ocw mit edu	2	0.05555556	3.20114172
+license	opencourseware	2	0.05555556	1.12170018
+license	opencourseware https	2	0.05555556	2.83341694
+license	opencourseware https ocw	2	0.05555556	2.95601927
+license	see	2	0.05555556	3.17374275
+license	technology	2	0.05555556	2.56515296
+license	technology mit	2	0.05555556	2.59500592
+license	technology mit opencourseware	2	0.05555556	2.69031610
+license	terms	2	0.05555556	3.69361821
+license	use	2	0.05555556	1.16788956
+license	using	2	0.05555556	2.18249498
+license creative	mit	2	0.05555556	1.17518887
+license creative	mit edu	2	0.05555556	3.55781667
+license creative	mit opencourseware	2	0.05555556	1.71953718
+license creative	mit opencourseware https	2	0.05555556	3.30650224
+license creative	ocw	2	0.05555556	0.89855663
+license creative	ocw mit	2	0.05555556	3.55781667
+license creative	ocw mit edu	2	0.05555556	3.71196735
+license creative	opencourseware	2	0.05555556	1.63252581
+license creative	opencourseware https	2	0.05555556	3.34424257
+license creative	opencourseware https ocw	2	0.05555556	3.46684489
+license creative	technology	2	0.05555556	3.07597858
+license creative	technology mit	2	0.05555556	3.10583154
+license creative	technology mit opencourseware	2	0.05555556	3.20114172
+license creative commons	mit	2	0.05555556	1.23234728
+license creative commons	mit edu	2	0.05555556	3.61497508
+license creative commons	mit opencourseware	2	0.05555556	1.77669560
+license creative commons	mit opencourseware https	2	0.05555556	3.36366065
+license creative commons	ocw	2	0.05555556	0.95571504
+license creative commons	ocw mit	2	0.05555556	3.61497508
+license creative commons	ocw mit edu	2	0.05555556	3.76912576
+license creative commons	opencourseware	2	0.05555556	1.68968422
+license creative commons	opencourseware https	2	0.05555556	3.40140098
+license creative commons	opencourseware https ocw	2	0.05555556	3.52400330
+license creative commons	technology	2	0.05555556	3.13313699
+license creative commons	technology mit	2	0.05555556	3.16298996
+license creative commons	technology mit opencourseware	2	0.05555556	3.25830014
+license see	materials	2	0.05555556	1.87495129
+license see	more information about	2	0.05555556	4.70521912
+license see	terms	2	0.05555556	4.60990894
+license see	use	2	0.05555556	2.08418030
+license see	using	2	0.05555556	3.09878572
+life	long	9	0.25000000	2.44736992
+life	long learning	9	0.25000000	2.38283140
+life	maths	2	0.50000000	5.15542012
+life	ocw	9	0.25000000	0.95571504
+life	others	9	0.25000000	2.27124033
+life	own	9	0.25000000	1.78125141
+life	reward	9	0.25000000	2.59047076
+life	reward use	9	0.25000000	2.67051347
+life	reward use ocw	9	0.25000000	2.75752485
+life	teach	9	0.25000000	2.38283140
+life	teach others	9	0.25000000	2.44736992
+life	use	9	0.25000000	1.73587360
+life	use ocw	9	0.25000000	1.93654430
+life long	ocw	9	0.25000000	1.22397903
+life long	others	9	0.25000000	2.53950432
+life long	own	9	0.25000000	2.04951540
+life long	reward	9	0.25000000	2.85873475
+life long	reward use	9	0.25000000	2.93877746
+life long	reward use ocw	9	0.25000000	3.02578884
+life long	teach	9	0.25000000	2.65109539
+life long	teach others	9	0.25000000	2.71563391
+life long	use	9	0.25000000	2.00413759
+life long	use ocw	9	0.25000000	2.20480828
+life long learning	ocw	9	0.25000000	1.14987106
+life long learning	offer	9	0.25000000	2.86466949
+life long learning	offer credit	9	0.25000000	2.95168086
+life long learning	others	9	0.25000000	2.46539635
+life long learning	own	9	0.25000000	1.97540743
+life long learning	reward	9	0.25000000	2.78462678
+life long learning	reward use	9	0.25000000	2.86466949
+life long learning	reward use ocw	9	0.25000000	2.95168086
+life long learning	teach	9	0.25000000	2.57698741
+life long learning	teach others	9	0.25000000	2.64152594
+life long learning	use	9	0.25000000	1.93002962
+life long learning	use ocw	9	0.25000000	2.13070031
+limited	one	5	0.12500000	2.99007075
+limited	requested	5	0.12500000	5.09826171
+limited	users	5	0.12500000	4.04705166
+limited	users trusted	5	0.12500000	5.09826171
+limited	users trusted users	5	0.12500000	5.09826171
+linked	materials	8	0.22222222	2.16263336
+linked	ocw explore	2	0.05555556	3.60660683
+linked	ocw explore materials	2	0.05555556	3.60660683
+linked	ocw find	6	0.16666667	3.60660683
+linked	ocw find materials	6	0.16666667	3.60660683
+linked	pages	8	0.22222222	3.01397083
+linked along	materials	8	0.22222222	2.28041639
+linked along	ocw explore	2	0.05555556	3.72438987
+linked along	ocw explore materials	2	0.05555556	3.72438987
+linked along	ocw find	6	0.16666667	3.72438987
+linked along	ocw find materials	6	0.16666667	3.72438987
+linked along	pages	8	0.22222222	3.13175387
+linking	listen	2	0.05000000	5.70625108
+linking	news	2	0.05000000	6.23077555
+links	missing	3	0.07500000	8.49945909
+listed	ocw	2	0.05555556	3.78892839
+listen	listen listen	2	0.05000000	6.39939826
+listen	news	3	0.07500000	4.13071472
+listen	news page	2	0.05000000	4.78996035
+listen	news report	2	0.05000000	4.45348811
+listen	org	3	0.07500000	3.32362328
+listen	page	2	0.05000000	2.64598029
+listen	plz	2	0.05000000	5.70625108
+listen	report	3	0.07500000	4.66479721
+listen	top	2	0.05000000	5.70625108
+listen	wives	2	0.05000000	6.39939826
+listen	www	3	0.07500000	4.50227828
+long	ocw	9	0.25000000	1.08087819
+long	others	9	0.25000000	2.39640348
+long	own	9	0.25000000	1.90641456
+long	own life	9	0.25000000	2.64152594
+long	reward	9	0.25000000	2.71563391
+long	reward use	9	0.25000000	2.79567662
+long	reward use ocw	9	0.25000000	2.88268799
+long	teach	9	0.25000000	2.50799454
+long	teach others	9	0.25000000	2.57253306
+long	use	9	0.25000000	1.86103674
+long	use ocw	9	0.25000000	2.06170744
+long learning	ocw	9	0.25000000	1.01633967
+long learning	offer	9	0.25000000	2.73113809
+long learning	offer credit	9	0.25000000	2.81814947
+long learning	others	9	0.25000000	2.33186496
+long learning	own	9	0.25000000	1.84187603
+long learning	own life	9	0.25000000	2.57698741
+long learning	reward	9	0.25000000	2.65109539
+long learning	reward use	9	0.25000000	2.73113809
+long learning	reward use ocw	9	0.25000000	2.81814947
+long learning	teach	9	0.25000000	2.44345602
+long learning	teach others	9	0.25000000	2.50799454
+long learning	use	9	0.25000000	1.79649822
+long learning	use ocw	9	0.25000000	1.99716892
+made	send	9	0.25000000	2.90103713
+made	sharing	9	0.25000000	3.71196735
+made	sharing download	9	0.25000000	3.59418431
+made	sharing download files	9	0.25000000	3.48882380
+main	page	3	0.07500000	5.84465340
+maintenance	needed	2	0.05000000	8.68178065
+massachusetts	mit	2	0.05555556	0.69826479
+massachusetts	mit edu	2	0.05555556	3.08089260
+massachusetts	mit edu license	2	0.05555556	3.23504328
+massachusetts	mit opencourseware	2	0.05555556	1.24261311
+massachusetts	mit opencourseware https	2	0.05555556	2.82957817
+massachusetts	ocw	2	0.05555556	0.42163256
+massachusetts	ocw mit	2	0.05555556	3.08089260
+massachusetts	ocw mit edu	2	0.05555556	3.23504328
+massachusetts	opencourseware	2	0.05555556	1.15560173
+massachusetts	opencourseware https	2	0.05555556	2.86731849
+massachusetts	opencourseware https ocw	2	0.05555556	2.98992082
+massachusetts	single	2	0.05555556	1.97595117
+massachusetts	single variable	2	0.05555556	2.22344236
+massachusetts	single variable calculus	2	0.05555556	2.48782887
+massachusetts	technology	2	0.05555556	2.59905451
+massachusetts	technology mit	2	0.05555556	2.62890747
+massachusetts	technology mit opencourseware	2	0.05555556	2.72421765
+massachusetts	variable	2	0.05555556	1.94336489
+massachusetts	variable calculus	2	0.05555556	2.35265409
+massachusetts	variable calculus fall	2	0.05555556	3.08089260
+massachusetts institute	mit	2	0.05555556	0.63157342
+massachusetts institute	mit edu	2	0.05555556	3.01420122
+massachusetts institute	mit edu license	2	0.05555556	3.16835190
+massachusetts institute	mit opencourseware	2	0.05555556	1.17592174
+massachusetts institute	mit opencourseware https	2	0.05555556	2.76288679
+massachusetts institute	ocw	2	0.05555556	0.35494118
+massachusetts institute	ocw mit	2	0.05555556	3.01420122
+massachusetts institute	ocw mit edu	2	0.05555556	3.16835190
+massachusetts institute	opencourseware	2	0.05555556	1.08891036
+massachusetts institute	opencourseware https	2	0.05555556	2.80062712
+massachusetts institute	opencourseware https ocw	2	0.05555556	2.92322944
+massachusetts institute	single	2	0.05555556	1.90925980
+massachusetts institute	single variable	2	0.05555556	2.15675099
+massachusetts institute	single variable calculus	2	0.05555556	2.42113750
+massachusetts institute	technology	2	0.05555556	2.53236313
+massachusetts institute	technology mit	2	0.05555556	2.56221610
+massachusetts institute	technology mit opencourseware	2	0.05555556	2.65752628
+massachusetts institute	variable	2	0.05555556	1.87667352
+massachusetts institute	variable calculus	2	0.05555556	2.28596272
+massachusetts institute	variable calculus fall	2	0.05555556	3.01420122
+material	mit	9	0.25000000	1.16291877
+material	mit courses	9	0.25000000	2.37794141
+material	mit courses covering	9	0.25000000	2.44693429
+material	mit opencourseware	9	0.25000000	1.70726709
+material	open	9	0.25000000	2.68809634
+material	open publication	9	0.25000000	2.68809634
+material	opencourseware	9	0.25000000	1.62025571
+material	publication	9	0.25000000	2.52104226
+material	thousands	9	0.25000000	2.19561986
+materials	mathematics	2	0.05555556	0.00000000
+materials	mathematics mit	2	0.05555556	0.90987039
+materials	mathematics mit opencourseware	2	0.05555556	1.06402107
+materials	mit	4	0.11111111	0.00000000
+materials	mit opencourseware	2	0.05555556	0.00000000
+materials	mit undergraduate	2	0.05555556	1.18180411
+materials	mit undergraduate stem	2	0.05555556	1.22436372
+materials	more	2	0.05555556	0.04973018
+materials	more information	2	0.05555556	2.05727284
+materials	more information about	2	0.05555556	2.05727284
+materials	ocw	9	0.25000000	0.16015286
+materials	ocw explore	2	0.05555556	2.05727284
+materials	ocw find	6	0.16666667	2.05727284
+materials	opencourseware	2	0.05555556	0.00000000
+materials	others	2	0.05555556	0.00000000
+materials	others learn	2	0.05555556	1.96196266
+materials	others learn more	2	0.05555556	2.05727284
+materials	over	8	0.22222222	2.20664330
+materials	own	9	0.25000000	0.98568923
+materials	own pace	9	0.25000000	1.72080061
+materials	own pace there	9	0.25000000	1.65180773
+materials	pace	9	0.25000000	1.79490858
+materials	pace there	9	0.25000000	1.72080061
+materials	pages	8	0.22222222	1.46463684
+materials	pages linked	8	0.22222222	2.16263336
+materials	pages linked along	8	0.22222222	2.28041639
+materials	recommends	2	0.05555556	0.89412203
+materials	recommends specific	2	0.05555556	0.95866055
+materials	recommends specific study	2	0.05555556	1.02765343
+materials	registration	9	0.25000000	2.05727284
+materials	registration freely	9	0.25000000	1.96196266
+materials	registration freely browse	9	0.25000000	1.87495129
+materials	see	3	0.08333333	1.84755231
+materials	select mit	2	0.05555556	1.14098211
+materials	select mit undergraduate	2	0.05555556	1.26881548
+materials	signup	9	0.25000000	1.79490858
+materials	specific	2	0.05555556	0.99256211
+materials	specific study	2	0.05555556	1.06402107
+materials	stem	2	0.05555556	1.06402107
+materials	stem courses	2	0.05555556	1.10176140
+materials	study	3	0.08333333	1.48817831
+materials	terms	2	0.05555556	1.96196266
+materials	there	9	0.25000000	1.79490858
+materials	undergraduate	2	0.05555556	1.08271320
+materials	undergraduate stem	2	0.05555556	1.18180411
+materials	undergraduate stem courses	2	0.05555556	1.22436372
+materials	use	9	0.25000000	0.94031142
+materials	use ocw	9	0.25000000	1.14098211
+materials	using	3	0.08333333	0.85630455
+mathematics	mit	9	0.25000000	1.17026275
+mathematics	mit opencourseware	9	0.25000000	1.71461106
+mathematics	more	2	0.50000000	2.98043241
+mathematics	opencourseware	9	0.25000000	1.62759969
+mathematics	page	2	0.27777778	3.05471604
+mathematics	pure	2	0.05277778	4.40018841
+mathematics	science	2	0.27777778	3.99472330
+mathematics	single	8	0.22222222	2.33016609
+mathematics	single variable	8	0.22222222	2.57765728
+mathematics	single variable calculus	8	0.22222222	2.84204379
+mathematics	variable	8	0.22222222	2.29757981
+mathematics	variable calculus	8	0.22222222	2.70686901
+mathematics	work	2	0.27777778	3.75833452
+mathematics mit	opencourseware	9	0.25000000	2.57698741
+mathematics mit	single	8	0.22222222	3.27955382
+mathematics mit	single variable	8	0.22222222	3.52704501
+mathematics mit	single variable calculus	8	0.22222222	3.79143152
+mathematics mit	variable	8	0.22222222	3.24696754
+mathematics mit	variable calculus	8	0.22222222	3.65625674
+mathematics mit opencourseware	single	8	0.22222222	3.43370450
+mathematics mit opencourseware	single variable	8	0.22222222	3.68119569
+mathematics mit opencourseware	single variable calculus	8	0.22222222	3.94558220
+mathematics mit opencourseware	variable	8	0.22222222	3.40111822
+mathematics mit opencourseware	variable calculus	8	0.22222222	3.81040742
+max	min	3	0.08333333	7.10394807
+max	min problems	3	0.08333333	7.79709525
+max	problems	3	0.08333333	6.18765734
+max	set	2	0.05277778	4.40294016
+max min	problems	3	0.08333333	7.47780784
+mcgraw	new	2	0.05555556	4.09454816
+mcgraw	new york	2	0.05555556	4.15517278
+mcgraw	october	2	0.05555556	4.44285486
+mcgraw	york	2	0.05555556	4.21971130
+mcgraw hill	new	2	0.05555556	4.26160225
+mcgraw hill	new york	2	0.05555556	4.32222687
+mcgraw hill	october	2	0.05555556	4.60990894
+mcgraw hill	york	2	0.05555556	4.38676539
+mcgraw hill october	new	2	0.05555556	4.35691243
+mcgraw hill october	new york	2	0.05555556	4.41753705
+mcgraw hill october	york	2	0.05555556	4.48207557
+mean	theorem	3	0.08333333	6.37919555
+mean	value	3	0.08333333	7.02038300
+mean	value theorem	3	0.08333333	7.98863347
+mean value	theorem	3	0.08333333	7.47780784
+menu	navigation	6	0.15000000	7.65216123
+mergers	proposed	3	0.07500000	8.49945909
+message	part	2	0.05000000	6.95505365
+method	newton	3	0.08333333	6.89002118
+method	zeros	2	0.05555556	6.89002118
+min	problems	3	0.08333333	6.78466066
+mit	mit courses	9	0.25000000	1.35751042
+mit	mit courses covering	9	0.25000000	1.42650329
+mit	mit crosslinks	2	0.05555556	1.02103819
+mit	mit curriculum	9	0.25000000	1.98611908
+mit	mit edu	2	0.05555556	1.02103819
+mit	mit edu license	2	0.05555556	1.17518887
+mit	mit opencourseware	2	0.05555556	0.00000000
+mit	mit opencourseware https	2	0.05555556	0.76972376
+mit	more	9	0.25000000	1.25951026
+mit	number	2	0.05555556	1.61025444
+mit	ocw	3	0.08333333	0.00000000
+mit	ocw mit	2	0.05555556	1.02103819
+mit	ocw mit edu	2	0.05555556	1.17518887
+mit	open	9	0.25000000	1.66766535
+mit	open publication	9	0.25000000	1.66766535
+mit	opencourseware	9	0.25000000	0.59982472
+mit	opencourseware https	2	0.05555556	0.80746409
+mit	opencourseware https ocw	2	0.05555556	0.93006641
+mit	point	2	0.05555556	1.86833605
+mit	point image	2	0.05555556	1.98611908
+mit	publication	9	0.25000000	1.50061127
+mit	recommends	2	0.05555556	0.59982472
+mit	recommends specific	2	0.05555556	0.66436324
+mit	recommends specific study	2	0.05555556	0.73335611
+mit	select	2	0.05555556	0.80746409
+mit	select mit	2	0.05555556	0.84668480
+mit	select mit undergraduate	2	0.05555556	0.97451817
+mit	single	8	0.22222222	1.30239112
+mit	single variable	8	0.22222222	1.54988232
+mit	single variable calculus	8	0.22222222	1.81426883
+mit	specific	2	0.05555556	0.69826479
+mit	specific study	2	0.05555556	0.76972376
+mit	specific study materials	2	0.05555556	0.80746409
+mit	started	9	0.25000000	1.50061127
+mit	stem	2	0.05555556	0.76972376
+mit	stem courses	2	0.05555556	0.80746409
+mit	study	2	0.05555556	0.78841589
+mit	study materials	2	0.05555556	0.84668480
+mit	technology	2	0.05555556	0.53920010
+mit	technology mit	2	0.05555556	0.56905306
+mit	technology mit opencourseware	2	0.05555556	0.66436324
+mit	thousands	9	0.25000000	1.17518887
+mit	topics	2	0.05555556	2.19375845
+mit	topics covered	2	0.05555556	2.27380116
+mit	undergraduate	2	0.05555556	0.78841589
+mit	undergraduate stem	2	0.05555556	0.88750679
+mit	undergraduate stem courses	2	0.05555556	0.93006641
+mit	variable	8	0.22222222	1.26980484
+mit	variable calculus	8	0.22222222	1.67909405
+mit	variable calculus fall	2	0.05555556	1.02103819
+mit	variable calculus mathematics	8	0.22222222	2.67926626
+mit	website	2	0.05555556	0.84668480
+mit course	number	2	0.05555556	7.03740468
+mit courses	mit curriculum	9	0.25000000	3.20114172
+mit courses	open	9	0.25000000	2.88268799
+mit courses	open publication	9	0.25000000	2.88268799
+mit courses	publication	9	0.25000000	2.71563391
+mit courses	thousands	9	0.25000000	2.39021151
+mit courses covering	mit curriculum	9	0.25000000	3.27013459
+mit courses covering	open	9	0.25000000	2.95168086
+mit courses covering	open publication	9	0.25000000	2.95168086
+mit courses covering	publication	9	0.25000000	2.78462678
+mit courses covering	thousands	9	0.25000000	2.45920438
+mit crosslinks	mit undergraduate	2	0.05555556	3.27013459
+mit crosslinks	mit undergraduate stem	2	0.05555556	3.31269421
+mit crosslinks	select	2	0.05555556	3.19009189
+mit crosslinks	select mit	2	0.05555556	3.22931260
+mit crosslinks	select mit undergraduate	2	0.05555556	3.35714597
+mit crosslinks	topics	2	0.05555556	4.57638625
+mit crosslinks	topics covered	2	0.05555556	4.65642896
+mit crosslinks	website	2	0.05555556	3.22931260
+mit curriculum	thousands	9	0.25000000	3.01882017
+mit edu	mit opencourseware	2	0.05555556	1.56538650
+mit edu	mit opencourseware https	2	0.05555556	3.15235156
+mit edu	ocw	2	0.05555556	0.74440595
+mit edu	opencourseware	2	0.05555556	1.47837513
+mit edu	opencourseware https	2	0.05555556	3.19009189
+mit edu	opencourseware https ocw	2	0.05555556	3.31269421
+mit edu	technology	2	0.05555556	2.92182790
+mit edu	technology mit	2	0.05555556	2.95168086
+mit edu	technology mit opencourseware	2	0.05555556	3.04699104
+mit edu license	mit opencourseware	2	0.05555556	1.71953718
+mit edu license	mit opencourseware https	2	0.05555556	3.30650224
+mit edu license	ocw	2	0.05555556	0.89855663
+mit edu license	opencourseware	2	0.05555556	1.63252581
+mit edu license	opencourseware https	2	0.05555556	3.34424257
+mit edu license	opencourseware https ocw	2	0.05555556	3.46684489
+mit edu license	technology	2	0.05555556	3.07597858
+mit edu license	technology mit	2	0.05555556	3.10583154
+mit edu license	technology mit opencourseware	2	0.05555556	3.20114172
+mit opencourseware	more	9	0.25000000	1.80385858
+mit opencourseware	ocw	2	0.05555556	0.00000000
+mit opencourseware	ocw mit	2	0.05555556	1.56538650
+mit opencourseware	ocw mit edu	2	0.05555556	1.71953718
+mit opencourseware	open	9	0.25000000	2.21201367
+mit opencourseware	open publication	9	0.25000000	2.21201367
+mit opencourseware	point	2	0.05555556	2.41268436
+mit opencourseware	point image	2	0.05555556	2.53046740
+mit opencourseware	publication	9	0.25000000	2.04495958
+mit opencourseware	single	8	0.22222222	1.84673944
+mit opencourseware	single variable	8	0.22222222	2.09423063
+mit opencourseware	single variable calculus	8	0.22222222	2.35861714
+mit opencourseware	started	9	0.25000000	2.04495958
+mit opencourseware	technology	2	0.05555556	1.08354842
+mit opencourseware	variable	8	0.22222222	1.81415316
+mit opencourseware	variable calculus	8	0.22222222	2.22344236
+mit opencourseware	variable calculus fall	2	0.05555556	1.56538650
+mit opencourseware	variable calculus mathematics	8	0.22222222	3.22361458
+mit opencourseware https	ocw	2	0.05555556	0.49309152
+mit opencourseware https	ocw mit	2	0.05555556	3.15235156
+mit opencourseware https	ocw mit edu	2	0.05555556	3.30650224
+mit opencourseware https	single variable	2	0.05555556	2.29490133
+mit opencourseware https	single variable calculus	2	0.05555556	2.55928784
+mit opencourseware https	technology	2	0.05555556	2.67051347
+mit opencourseware https	variable	2	0.05555556	2.01482385
+mit opencourseware https	variable calculus	2	0.05555556	2.42411306
+mit opencourseware https	variable calculus fall	2	0.05555556	3.15235156
+mit undergraduate	recommends	2	0.05555556	2.84892113
+mit undergraduate	recommends specific	2	0.05555556	2.91345965
+mit undergraduate	recommends specific study	2	0.05555556	2.98245252
+mit undergraduate	select	2	0.05555556	3.05656049
+mit undergraduate	specific	2	0.05555556	2.94736120
+mit undergraduate	specific study	2	0.05555556	3.01882017
+mit undergraduate	specific study materials	2	0.05555556	3.05656049
+mit undergraduate	stem	2	0.05555556	3.01882017
+mit undergraduate	stem courses	2	0.05555556	3.05656049
+mit undergraduate	study	2	0.05555556	3.03751230
+mit undergraduate	study materials	2	0.05555556	3.09578121
+mit undergraduate	website	2	0.05555556	3.09578121
+mit undergraduate stem	ocw	2	0.05555556	0.65343417
+mit undergraduate stem	recommends	2	0.05555556	2.89148074
+mit undergraduate stem	recommends specific	2	0.05555556	2.95601927
+mit undergraduate stem	recommends specific study	2	0.05555556	3.02501214
+mit undergraduate stem	select	2	0.05555556	3.09912011
+mit undergraduate stem	specific	2	0.05555556	2.98992082
+mit undergraduate stem	specific study	2	0.05555556	3.06137978
+mit undergraduate stem	specific study materials	2	0.05555556	3.09912011
+mit undergraduate stem	study	2	0.05555556	3.08007191
+mit undergraduate stem	study materials	2	0.05555556	3.13834082
+mit undergraduate stem	website	2	0.05555556	3.13834082
+modify	ocw	9	0.25000000	0.89855663
+modify	remember	9	0.25000000	2.45920438
+modify	remix	9	0.25000000	2.32567299
+modify	reuse	9	0.25000000	2.32567299
+modify	reuse just	9	0.25000000	2.45920438
+modify	reuse just remember	9	0.25000000	2.53331235
+modify	send	9	0.25000000	2.20788995
+modify	sharing download files	9	0.25000000	2.79567662
+modify remix	ocw	9	0.25000000	0.95571504
+modify remix	remember	9	0.25000000	2.51636279
+modify remix	reuse	9	0.25000000	2.38283140
+modify remix	reuse just	9	0.25000000	2.51636279
+modify remix	reuse just remember	9	0.25000000	2.59047076
+modify remix	send	9	0.25000000	2.26504836
+modify remix	sharing download files	9	0.25000000	2.85283503
+more	ocw	2	0.05555556	0.00000000
+more	opencourseware	9	0.25000000	1.71684720
+more	others	2	0.05555556	0.79432592
+more	others learn	2	0.05555556	2.78468783
+more	recommends specific	2	0.05555556	1.78138572
+more	recommends specific study	2	0.05555556	1.85037859
+more	specific	2	0.05555556	1.81528727
+more	specific study	2	0.05555556	1.88674624
+more	specific study materials	2	0.05555556	1.92448657
+more	started	9	0.25000000	2.61763375
+more	study	2	0.05555556	1.90543837
+more	study materials	2	0.05555556	1.96370728
+more	using	3	0.30555556	2.97831270
+more information	using	2	0.05555556	3.28110727
+more information about	using	2	0.05555556	3.28110727
+most	one	2	0.27500000	5.18729533
+multiple	ocw	2	0.05555556	2.40263403
+multiple	published	2	0.05555556	6.49697859
+multiple	subject	2	0.05555556	6.16050635
+multiple	versions	2	0.05555556	6.09151348
+multiple versions	ocw	2	0.05555556	2.69031610
+multiple versions	published	2	0.05555556	6.78466066
+multiple versions	subject	2	0.05555556	6.44818843
+multivariable	sequence	2	0.05555556	4.22150779
+multivariable	sequence continues	2	0.05555556	4.86773805
+multivariable	two course	2	0.05555556	5.15542012
+multivariable	two course sequence	2	0.05555556	5.05005961
+multivariable calculus	sequence	2	0.05555556	4.41566380
+multivariable calculus	sequence continues	2	0.05555556	5.06189406
+multivariable calculus	two course	2	0.05555556	5.34957614
+multivariable calculus	two course sequence	2	0.05555556	5.24421562
+must	pages	5	0.12500000	2.64624605
+must confirm	pages	5	0.12500000	2.72628876
+name2	namedfor	2	0.05000000	5.97373045
+namedfor	protected	3	0.07500000	3.78892839
+namedfor	source	3	0.07500000	2.89284036
+namedfor	source protected	3	0.07500000	4.11051201
+namedfor	template	3	0.07500000	3.77650587
+namedfor	view	3	0.07500000	3.84022168
+namedfor	view source	3	0.07500000	4.20066311
+namedfor	view source protected	3	0.07500000	4.80365919
+namedfor view	protected	3	0.07500000	4.52289756
+namedfor view	source	3	0.07500000	3.62680954
+namedfor view	source protected	3	0.07500000	4.84448119
+namedfor view	template	3	0.07500000	4.51047504
+namedfor view source	protected	3	0.07500000	5.21604474
+namedfor view source	template	3	0.07500000	5.20362222
+navigation	search	2	0.05000000	6.26586687
+need	started	9	0.25000000	3.63192464
+need help	started	9	0.25000000	4.32507182
+need help getting	started	9	0.25000000	5.42368411
+new	october	2	0.05555556	4.17459087
+new	simmons george	2	0.05555556	4.46227294
+new	york	2	0.05555556	3.95144732
+new york	october	2	0.05555556	4.23521549
+new york	simmons george	2	0.05555556	4.52289756
+news	news page	2	0.05000000	5.31448482
+news	news report	2	0.05000000	4.97801258
+news	org	3	0.07500000	3.84814775
+news	page	2	0.05000000	3.17050475
+news	report	2	0.05000000	4.78385657
+news	www	3	0.07500000	5.02680274
+news page	news report	2	0.05000000	6.04272332
+news page	report	2	0.05000000	5.84856730
+news report	page	2	0.05000000	3.89874325
+newton	zeros	2	0.05555556	6.89002118
+next	numbers	2	0.05000000	3.37847574
+next	prev	3	0.07500000	4.43328540
+next	second	2	0.05000000	4.32507182
+next	second edition	2	0.05000000	4.49212590
+next	second edition prev	2	0.05000000	4.58743608
+next	sequence	2	0.05000000	3.65352375
+note	note historical	2	0.05000000	6.95901405
+note	source	2	0.05000000	3.06719375
+note	view	2	0.05000000	4.01457507
+note	view source	2	0.05000000	4.37501650
+note view	source	2	0.05000000	4.31995672
+notes	reader	2	0.05555556	6.49697859
+notes	student	3	0.08333333	5.80383141
+notes	student work	3	0.08333333	6.09151348
+notes	work	3	0.08333333	4.65115190
+notes student	work	3	0.08333333	5.85512470
+number	numbers	2	0.05000000	3.52585924
+number	sequence	2	0.05000000	3.80090726
+number	theory	2	0.27777778	5.65111032
+numbers	prev	2	0.05000000	3.22432506
+numbers	prime	2	0.50000000	6.08652594
+numbers	second	2	0.05000000	3.52157658
+numbers	second edition	2	0.05000000	3.68863067
+numbers	second edition prev	2	0.05000000	3.78394085
+numbers	sequence	2	0.05000000	2.85002851
+numbers	wells	2	0.05000000	3.14208696
+numerical	review	3	0.08333333	6.37181545
+numerical	unit	2	0.05555556	6.72012214
+numerical integration	review	3	0.08333333	6.84181908
+numerical integration	unit	2	0.05555556	7.19012577
+ocean	offshore	2	0.05555556	4.88754068
+ocean	offshore energy	2	0.05555556	5.11068423
+ocean	offshore energy systems	2	0.05555556	5.24421562
+ocean	ships	2	0.05555556	4.70521912
+ocean	systems	2	0.05555556	4.88754068
+ocean	wave	2	0.05555556	4.99290119
+ocean	wave interaction	2	0.05555556	5.11068423
+ocean wave	offshore	2	0.05555556	5.11068423
+ocean wave	offshore energy	2	0.05555556	5.33382778
+ocean wave	offshore energy systems	2	0.05555556	5.46735917
+ocean wave	ships	2	0.05555556	4.92836267
+ocean wave	systems	2	0.05555556	5.11068423
+ocean wave interaction	offshore	2	0.05555556	5.24421562
+ocean wave interaction	offshore energy	2	0.05555556	5.46735917
+ocean wave interaction	offshore energy systems	2	0.05555556	5.60089056
+ocean wave interaction	ships	2	0.05555556	5.06189406
+ocean wave interaction	systems	2	0.05555556	5.24421562
+october	york	2	0.05555556	4.29975401
+ocw	offer	9	0.25000000	1.30402174
+ocw	offer credit	9	0.25000000	1.39103312
+ocw	one	9	0.25000000	0.98759025
+ocw	opencourseware	2	0.05555556	0.00000000
+ocw	opencourseware https	2	0.05555556	0.53083185
+ocw	other	2	0.05555556	2.53616542
+ocw	others	2	0.05555556	0.00000000
+ocw	others learn	2	0.05555556	1.39103312
+ocw	others learn more	2	0.05555556	1.48634330
+ocw	over	9	0.25000000	1.75349679
+ocw	own	9	0.25000000	0.41475968
+ocw	own life	9	0.25000000	1.14987106
+ocw	own life long	9	0.25000000	1.30402174
+ocw	own pace	9	0.25000000	1.14987106
+ocw	own pace there	9	0.25000000	1.08087819
+ocw	pace	9	0.25000000	1.22397903
+ocw	pace there	9	0.25000000	1.14987106
+ocw	pages	8	0.22222222	0.89370730
+ocw	pages linked	8	0.22222222	1.59170381
+ocw	pages linked along	8	0.22222222	1.70948685
+ocw	published	2	0.05555556	2.17949048
+ocw	published multiple	2	0.05555556	2.69031610
+ocw	published multiple versions	2	0.05555556	3.09578121
+ocw	recommends	2	0.05555556	0.32319249
+ocw	recommends specific	2	0.05555556	0.38773101
+ocw	recommends specific study	2	0.05555556	0.45672388
+ocw	registration	9	0.25000000	1.48634330
+ocw	registration freely	9	0.25000000	1.39103312
+ocw	registration freely browse	9	0.25000000	1.30402174
+ocw	remember	9	0.25000000	1.14987106
+ocw	remix	9	0.25000000	1.01633967
+ocw	reuse	9	0.25000000	1.01633967
+ocw	reuse just	9	0.25000000	1.14987106
+ocw	reuse just remember	9	0.25000000	1.22397903
+ocw	reward	9	0.25000000	1.22397903
+ocw	reward use	9	0.25000000	1.30402174
+ocw	scholar	2	0.05555556	3.09578121
+ocw	scholar version	2	0.05555556	3.78892839
+ocw	source	9	0.25000000	0.81339882
+ocw	specific	2	0.05555556	0.42163256
+ocw	specific study	2	0.05555556	0.49309152
+ocw	specific study materials	2	0.05555556	0.53083185
+ocw	stem	2	0.05555556	0.49309152
+ocw	stem courses	2	0.05555556	0.53083185
+ocw	study	2	0.05555556	0.51178366
+ocw	study materials	2	0.05555556	0.57005256
+ocw	subject	2	0.05555556	1.84301824
+ocw	technology	2	0.05555556	0.26256786
+ocw	technology mit	2	0.05555556	0.29242083
+ocw	technology mit opencourseware	2	0.05555556	0.38773101
+ocw	there	9	0.25000000	1.22397903
+ocw	undergraduate stem	2	0.05555556	0.61087456
+ocw	undergraduate stem courses	2	0.05555556	0.65343417
+ocw	use	9	0.25000000	0.36938187
+ocw	users	2	0.05555556	0.54049376
+ocw	using	9	0.25000000	1.38398729
+ocw	version	2	0.05555556	2.69031610
+ocw	versions	2	0.05555556	1.77402537
+ocw explore	one	2	0.05555556	2.88471024
+ocw explore	over	2	0.05555556	3.65061677
+ocw explore	pages	2	0.05555556	2.90861032
+ocw explore	pages linked	2	0.05555556	3.60660683
+ocw explore	pages linked along	2	0.05555556	3.72438987
+ocw explore materials	one	2	0.05555556	2.88471024
+ocw explore materials	over	2	0.05555556	3.65061677
+ocw explore materials	pages	2	0.05555556	2.90861032
+ocw explore materials	pages linked	2	0.05555556	3.60660683
+ocw explore materials	pages linked along	2	0.05555556	3.72438987
+ocw find	one	6	0.16666667	2.88471024
+ocw find	over	6	0.16666667	3.65061677
+ocw find	pages	6	0.16666667	2.90861032
+ocw find	pages linked	6	0.16666667	3.60660683
+ocw find	pages linked along	6	0.16666667	3.72438987
+ocw find materials	one	6	0.16666667	2.88471024
+ocw find materials	over	6	0.16666667	3.65061677
+ocw find materials	pages	6	0.16666667	2.90861032
+ocw find materials	pages linked	6	0.16666667	3.60660683
+ocw find materials	pages linked along	6	0.16666667	3.72438987
+ocw materials	own	9	0.25000000	1.90641456
+ocw materials	own pace	9	0.25000000	2.64152594
+ocw materials	own pace there	9	0.25000000	2.57253306
+ocw materials	pace	9	0.25000000	2.71563391
+ocw materials	pace there	9	0.25000000	2.64152594
+ocw materials	registration	9	0.25000000	2.97799817
+ocw materials	registration freely	9	0.25000000	2.88268799
+ocw materials	registration freely browse	9	0.25000000	2.79567662
+ocw materials	signup	9	0.25000000	2.71563391
+ocw materials	there	9	0.25000000	2.71563391
+ocw materials	use	9	0.25000000	1.86103674
+ocw mit	opencourseware	2	0.05555556	1.47837513
+ocw mit	opencourseware https	2	0.05555556	3.19009189
+ocw mit	technology	2	0.05555556	2.92182790
+ocw mit	technology mit	2	0.05555556	2.95168086
+ocw mit	technology mit opencourseware	2	0.05555556	3.04699104
+ocw mit edu	opencourseware	2	0.05555556	1.63252581
+ocw mit edu	opencourseware https	2	0.05555556	3.34424257
+ocw mit edu	technology	2	0.05555556	3.07597858
+ocw mit edu	technology mit	2	0.05555556	3.10583154
+ocw mit edu	technology mit opencourseware	2	0.05555556	3.20114172
+ocw scholar	version	2	0.05555556	8.39409857
+ocw versions	other	2	0.05555556	8.23994789
+offer	others	9	0.25000000	2.61954703
+offer	teach	9	0.25000000	2.73113809
+offer	teach others	9	0.25000000	2.79567662
+offer	using	9	0.25000000	3.09878572
+offer	using ocw	9	0.25000000	3.89428890
+offer credit	others	9	0.25000000	2.70655841
+offer credit	teach	9	0.25000000	2.81814947
+offer credit	teach others	9	0.25000000	2.88268799
+offer credit	using	9	0.25000000	3.18579709
+offer credit	using ocw	9	0.25000000	3.98130028
+offshore	ships	2	0.05555556	4.70521912
+offshore	systems	2	0.05555556	4.88754068
+offshore	wave	2	0.05555556	4.99290119
+offshore	wave interaction	2	0.05555556	5.11068423
+offshore energy	ships	2	0.05555556	4.92836267
+offshore energy	systems	2	0.05555556	5.11068423
+offshore energy	wave	2	0.05555556	5.21604474
+offshore energy	wave interaction	2	0.05555556	5.33382778
+offshore energy systems	ships	2	0.05555556	5.06189406
+offshore energy systems	wave	2	0.05555556	5.34957614
+offshore energy systems	wave interaction	2	0.05555556	5.46735917
+one	over	9	0.25000000	3.15186373
+one	page	2	0.05277778	1.48794458
+one	requested	5	0.12500000	3.80100097
+one	trusted	5	0.12500000	3.80100097
+one	trusted users	5	0.12500000	3.80100097
+one	users	5	0.12500000	2.74979092
+one	users trusted	5	0.12500000	3.80100097
+one	users trusted users	5	0.12500000	3.80100097
+one	variable	2	0.05555556	1.00524519
+open	opencourseware	9	0.25000000	2.12500229
+open	publication	9	0.25000000	3.02578884
+open	thousands	9	0.25000000	2.70036644
+open publication	opencourseware	9	0.25000000	2.12500229
+open publication	thousands	9	0.25000000	2.70036644
+opencourseware	point	2	0.05555556	2.32567299
+opencourseware	point image	2	0.05555556	2.44345602
+opencourseware	publication	9	0.25000000	1.95794821
+opencourseware	single	8	0.22222222	1.75972806
+opencourseware	single variable	8	0.22222222	2.00721925
+opencourseware	single variable calculus	8	0.22222222	2.27160576
+opencourseware	started	9	0.25000000	1.95794821
+opencourseware	technology	2	0.05555556	0.99653704
+opencourseware	technology mit	2	0.05555556	1.02639000
+opencourseware	variable	8	0.22222222	1.72714178
+opencourseware	variable calculus	8	0.22222222	2.13643099
+opencourseware	variable calculus fall	2	0.05555556	1.47837513
+opencourseware	variable calculus mathematics	8	0.22222222	3.13660320
+opencourseware https	single variable calculus	2	0.05555556	2.59702817
+opencourseware https	technology	2	0.05555556	2.70825380
+opencourseware https	technology mit	2	0.05555556	2.73810676
+opencourseware https	variable calculus	2	0.05555556	2.46185339
+opencourseware https	variable calculus fall	2	0.05555556	3.19009189
+opencourseware https ocw	single variable calculus	2	0.05555556	2.71963049
+opencourseware https ocw	technology	2	0.05555556	2.83085612
+opencourseware https ocw	technology mit	2	0.05555556	2.86070909
+opencourseware https ocw	variable calculus	2	0.05555556	2.58445571
+opencourseware https ocw	variable calculus fall	2	0.05555556	3.31269421
+org	php	2	0.27500000	6.11683129
+org	proofwiki	7	0.17500000	4.21259384
+org	retrieved	7	0.17500000	3.96839688
+org	wiki	6	0.15000000	4.17092114
+org	www	5	0.35000000	5.76015635
+org wiki	proofwiki	6	0.15000000	5.05477660
+org wiki	retrieved	6	0.15000000	4.81057964
+other	versions	3	0.08333333	6.63050998
+other ocw	versions	2	0.05555556	7.47780784
+others	own	9	0.25000000	1.73028497
+others	own life	9	0.25000000	2.46539635
+others	own life long	9	0.25000000	2.61954703
+others	recommends	2	0.05555556	1.63871778
+others	recommends specific	2	0.05555556	1.70325630
+others	recommends specific study	2	0.05555556	1.77224917
+others	specific	2	0.05555556	1.73715785
+others	specific study	2	0.05555556	1.80861681
+others	specific study materials	2	0.05555556	1.84635714
+others	study	2	0.05555556	1.82730895
+others	study materials	2	0.05555556	1.88557785
+others	teach	9	0.25000000	2.33186496
+others learn	recommends	2	0.05555556	3.62907969
+others learn	recommends specific	2	0.05555556	3.69361821
+others learn	recommends specific study	2	0.05555556	3.76261108
+others learn	specific	2	0.05555556	3.72751976
+others learn	specific study	2	0.05555556	3.79897872
+others learn	specific study materials	2	0.05555556	3.83671905
+others learn	study	2	0.05555556	3.81767086
+others learn	study materials	2	0.05555556	3.87593977
+others learn more	recommends	2	0.05555556	3.72438987
+others learn more	recommends specific	2	0.05555556	3.78892839
+others learn more	recommends specific study	2	0.05555556	3.85792126
+others learn more	specific	2	0.05555556	3.82282994
+others learn more	specific study	2	0.05555556	3.89428890
+others learn more	specific study materials	2	0.05555556	3.93202923
+others learn more	study	2	0.05555556	3.91298104
+others learn more	study materials	2	0.05555556	3.97124995
+over	page	2	0.05277778	2.25385111
+own	pace	9	0.25000000	2.04951540
+own	pace there	9	0.25000000	1.97540743
+own	registration freely	9	0.25000000	2.21656948
+own	registration freely browse	9	0.25000000	2.12955811
+own	reward	9	0.25000000	2.04951540
+own	reward use	9	0.25000000	2.12955811
+own	reward use ocw	9	0.25000000	2.21656948
+own	signup	9	0.25000000	2.04951540
+own	start	9	0.25000000	2.31187966
+own	teach	9	0.25000000	1.84187603
+own	teach others	9	0.25000000	1.90641456
+own	there	9	0.25000000	2.04951540
+own	use	9	0.25000000	1.19491824
+own	use ocw	9	0.25000000	1.39558893
+own	use ocw materials	9	0.25000000	1.97540743
+own life	reward	9	0.25000000	2.78462678
+own life	reward use	9	0.25000000	2.86466949
+own life	reward use ocw	9	0.25000000	2.95168086
+own life	teach	9	0.25000000	2.57698741
+own life	teach others	9	0.25000000	2.64152594
+own life	use	9	0.25000000	1.93002962
+own life	use ocw	9	0.25000000	2.13070031
+own life long	reward	9	0.25000000	2.93877746
+own life long	reward use	9	0.25000000	3.01882017
+own life long	reward use ocw	9	0.25000000	3.10583154
+own life long	teach	9	0.25000000	2.73113809
+own life long	teach others	9	0.25000000	2.79567662
+own life long	use	9	0.25000000	2.08418030
+own life long	use ocw	9	0.25000000	2.28485099
+own pace	registration freely	9	0.25000000	2.95168086
+own pace	registration freely browse	9	0.25000000	2.86466949
+own pace	signup	9	0.25000000	2.78462678
+own pace	start	9	0.25000000	3.04699104
+own pace	there	9	0.25000000	2.78462678
+own pace	use	9	0.25000000	1.93002962
+own pace	use ocw	9	0.25000000	2.13070031
+own pace	use ocw materials	9	0.25000000	2.71051881
+own pace there	registration freely	9	0.25000000	2.88268799
+own pace there	registration freely browse	9	0.25000000	2.79567662
+own pace there	signup	9	0.25000000	2.71563391
+own pace there	start	9	0.25000000	2.97799817
+own pace there	use	9	0.25000000	1.86103674
+own pace there	use ocw	9	0.25000000	2.06170744
+own pace there	use ocw materials	9	0.25000000	2.64152594
+pace	registration freely browse	9	0.25000000	2.93877746
+pace	signup	9	0.25000000	2.85873475
+pace	start	9	0.25000000	3.12109902
+pace	there	9	0.25000000	2.85873475
+pace	use	9	0.25000000	2.00413759
+pace	use ocw	9	0.25000000	2.20480828
+pace	use ocw materials	9	0.25000000	2.78462678
+pace there	registration freely browse	9	0.25000000	2.86466949
+pace there	signup	9	0.25000000	2.78462678
+pace there	start	9	0.25000000	3.04699104
+pace there	use	9	0.25000000	1.93002962
+pace there	use ocw	9	0.25000000	2.13070031
+pace there	use ocw materials	9	0.25000000	2.71051881
+page	permission	5	0.12500000	4.23521549
+page	reasons	5	0.12500000	4.45835904
+page	report	2	0.05000000	3.70458724
+page	source	5	0.12500000	2.17597666
+page	templates	4	0.10000000	5.15150622
+page	templates used	4	0.10000000	5.84465340
+page	used	5	0.12500000	5.25686674
+page	view	5	0.12500000	3.12335798
+pages	special	3	0.07500000	5.21119541
+part	plz	2	0.05000000	6.26190647
+part	sequence	2	0.05555556	3.82391674
+part	sequence continues	2	0.05555556	4.47014700
+part	two	3	0.08055556	4.73136250
+part	two course	2	0.05555556	4.75782907
+part	two course sequence	2	0.05555556	4.65246855
+parts	problem	2	0.05555556	6.13407310
+permission	reasons	5	0.12500000	5.68604837
+personal	tools	3	0.07500000	9.19260627
+please	set	5	0.12500000	4.07040752
+please	through	5	0.12500000	4.29975401
+please	validate	5	0.12500000	4.11743246
+please set	through	5	0.12500000	4.18197098
+please set	user	5	0.12500000	4.12370207
+please set	user preferences	5	0.12500000	4.28733149
+please set	validate	5	0.12500000	3.99964942
+point	slope	2	0.05555556	4.65642896
+point image	slope	2	0.05555556	4.77421199
+polar	surface	2	0.05555556	5.07991257
+polar	surface area	2	0.05555556	5.30305612
+polar coordinate	surface	2	0.05555556	6.09151348
+polar coordinate	surface area	2	0.05555556	6.31465703
+polar coordinate graphs	surface	2	0.05555556	6.37919555
+polar coordinate graphs	surface area	2	0.05555556	6.60233911
+policy	privacy	3	0.07500000	9.19260627
+power	series	2	0.05555556	8.39409857
+preferences	through	5	0.12500000	4.27506140
+preferences	user	6	0.15000000	4.39911405
+preferences	validate	5	0.12500000	4.09273984
+prev	second	2	0.05000000	4.17092114
+prev	second edition	2	0.05000000	4.33797522
+prev	sequence	2	0.05000000	3.49937307
+prev	sequence next	2	0.05000000	5.63725821
+prev	wells	2	0.05000000	3.79143152
+problem	problems	2	0.05555556	5.03546081
+problem	set	3	0.08333333	4.11296713
+problem	sets	2	0.05555556	7.05036383
+problem	solving	2	0.27777778	7.05036383
+problem set	problems	2	0.05555556	7.47780784
+problems	set	2	0.05555556	4.13494604
+products	quotients	3	0.08333333	6.52229640
+proof	random	3	0.07500000	8.49945909
+proofs	wanted	3	0.07500000	9.19260627
+proofwiki	retrieved	7	0.17500000	4.29263654
+proofwiki	source	3	0.07500000	2.26156859
+proofwiki	template	2	0.05000000	2.73976898
+proofwiki	view	3	0.07500000	3.20894991
+proofwiki	view source	3	0.07500000	3.56939133
+proofwiki	wiki	6	0.15000000	4.49516081
+proofwiki org	retrieved	7	0.17500000	5.14705187
+proofwiki org	wiki	6	0.15000000	5.34957614
+proofwiki org wiki	retrieved	6	0.15000000	5.50372682
+proofwiki view	source	2	0.05000000	4.31995672
+proofwiki view	template	2	0.05000000	5.20362222
+proofwiki view source	template	2	0.05000000	5.89676940
+protected	qed	2	0.05000000	3.96328178
+protected	qed view	2	0.05000000	4.52289756
+protected	qed view source	2	0.05000000	5.21604474
+protected	source	5	0.12500000	2.24051518
+protected	template	5	0.12500000	3.12418068
+protected	template authorref	4	0.10000000	4.11743246
+protected	template authorref view	4	0.10000000	4.81057964
+protected	template bookreference	3	0.07500000	4.11743246
+protected	template bookreference view	3	0.07500000	4.81057964
+protected	template namedfor	3	0.07500000	4.11743246
+protected	template namedfor view	3	0.07500000	4.81057964
+protected	template qed	2	0.05000000	4.11743246
+protected	template qed view	2	0.05000000	4.81057964
+protected	view	5	0.12500000	3.18789650
+protected	view source	5	0.12500000	3.54833792
+publication	thousands	9	0.25000000	2.53331235
+published	subject	2	0.05555556	5.93736280
+published	versions	2	0.05555556	5.86836993
+published multiple	subject	2	0.05555556	6.44818843
+published multiple	versions	2	0.05555556	6.37919555
+published multiple versions	subject	2	0.05555556	6.85365353
+qed	source	2	0.05000000	3.06719375
+qed	source protected	2	0.05000000	4.28486540
+qed	template	2	0.05000000	3.95085926
+qed	view	2	0.05000000	4.01457507
+qed	view source	2	0.05000000	4.37501650
+qed	view source protected	2	0.05000000	4.97801258
+qed view	source	2	0.05000000	3.62680954
+qed view	source protected	2	0.05000000	4.84448119
+qed view	template	2	0.05000000	4.51047504
+qed view source	template	2	0.05000000	5.20362222
+quantum	theory	2	0.27777778	6.49697859
+rates	related	3	0.08333333	6.46499554
+rates	velocity	2	0.05555556	7.32365716
+recommends	select	2	0.05555556	2.76887842
+recommends	select mit	2	0.05555556	2.80809914
+recommends	select mit undergraduate	2	0.05555556	2.93593251
+recommends	specific	2	0.05555556	2.65967913
+recommends	specific study	2	0.05555556	2.73113809
+recommends	specific study materials	2	0.05555556	2.76887842
+recommends	stem	2	0.05555556	2.73113809
+recommends	stem courses	2	0.05555556	2.76887842
+recommends	study	2	0.05555556	2.74983023
+recommends	study materials	2	0.05555556	2.80809914
+recommends	undergraduate	2	0.05555556	2.74983023
+recommends	undergraduate stem	2	0.05555556	2.84892113
+recommends	undergraduate stem courses	2	0.05555556	2.89148074
+recommends specific	select	2	0.05555556	2.83341694
+recommends specific	select mit	2	0.05555556	2.87263766
+recommends specific	select mit undergraduate	2	0.05555556	3.00047103
+recommends specific	stem	2	0.05555556	2.79567662
+recommends specific	stem courses	2	0.05555556	2.83341694
+recommends specific	study	2	0.05555556	2.81436875
+recommends specific	study materials	2	0.05555556	2.87263766
+recommends specific	undergraduate	2	0.05555556	2.81436875
+recommends specific	undergraduate stem	2	0.05555556	2.91345965
+recommends specific	undergraduate stem courses	2	0.05555556	2.95601927
+recommends specific study	select	2	0.05555556	2.90240981
+recommends specific study	select mit	2	0.05555556	2.94163053
+recommends specific study	select mit undergraduate	2	0.05555556	3.06946390
+recommends specific study	stem	2	0.05555556	2.86466949
+recommends specific study	stem courses	2	0.05555556	2.90240981
+recommends specific study	undergraduate	2	0.05555556	2.88336162
+recommends specific study	undergraduate stem	2	0.05555556	2.98245252
+recommends specific study	undergraduate stem courses	2	0.05555556	3.02501214
+registration	use	9	0.25000000	2.26650185
+registration	use ocw	9	0.25000000	2.46717255
+registration	use ocw materials	9	0.25000000	3.04699104
+registration freely	use	9	0.25000000	2.17119167
+registration freely	use ocw	9	0.25000000	2.37186237
+registration freely	use ocw materials	9	0.25000000	2.95168086
+registration freely browse	use	9	0.25000000	2.08418030
+registration freely browse	use ocw	9	0.25000000	2.28485099
+registration freely browse	use ocw materials	9	0.25000000	2.86466949
+related	see	2	0.05555556	4.39452267
+related courses	see	2	0.05555556	5.18864577
+remember	remix	9	0.25000000	2.57698741
+remember	reuse	9	0.25000000	2.57698741
+remember	reuse just	9	0.25000000	2.71051881
+remember	source	9	0.25000000	2.37404657
+remix	reuse	9	0.25000000	2.44345602
+remix	reuse just	9	0.25000000	2.57698741
+remix	reuse just remember	9	0.25000000	2.65109539
+remix	send	9	0.25000000	2.32567299
+requested	users	5	0.12500000	4.85798187
+retrieved	wiki	6	0.15000000	4.25096385
+reuse	send	9	0.25000000	2.32567299
+reuse	source	9	0.25000000	2.24051518
+reuse just	send	9	0.25000000	2.45920438
+reuse just	source	9	0.25000000	2.37404657
+reuse just remember	send	9	0.25000000	2.53331235
+reuse just remember	source	9	0.25000000	2.44815454
+review	unit	2	0.05555556	5.96635034
+revolutions	slicing	2	0.05555556	4.88754068
+revolutions	volumes	2	0.05555556	4.66439713
+reward	use	9	0.25000000	2.00413759
+reward	use ocw	9	0.25000000	2.20480828
+scholar	version	2	0.05555556	7.70095139
+science	work	2	0.27777778	5.44965960
+second	wells	2	0.05000000	4.08868304
+second edition	wells	2	0.05000000	4.25573713
+second edition prev	wells	2	0.05000000	4.35104731
+see	terms	2	0.05555556	4.17704486
+see	use	2	0.05555556	1.65131621
+see	using	2	0.05555556	2.66592163
+select	specific	2	0.05555556	2.86731849
+select	specific study	2	0.05555556	2.93877746
+select	specific study materials	2	0.05555556	2.97651779
+select	stem	2	0.05555556	2.93877746
+select	stem courses	2	0.05555556	2.97651779
+select	study	2	0.05555556	2.95746959
+select	study materials	2	0.05555556	3.01573850
+select	undergraduate	2	0.05555556	2.95746959
+select	undergraduate stem	2	0.05555556	3.05656049
+select	undergraduate stem courses	2	0.05555556	3.09912011
+select	website	2	0.05555556	3.01573850
+select mit	specific	2	0.05555556	2.90653921
+select mit	specific study	2	0.05555556	2.97799817
+select mit	specific study materials	2	0.05555556	3.01573850
+select mit	stem	2	0.05555556	2.97799817
+select mit	stem courses	2	0.05555556	3.01573850
+select mit	study	2	0.05555556	2.99669031
+select mit	study materials	2	0.05555556	3.05495921
+select mit	undergraduate	2	0.05555556	2.99669031
+select mit	undergraduate stem	2	0.05555556	3.09578121
+select mit	undergraduate stem courses	2	0.05555556	3.13834082
+select mit	website	2	0.05555556	3.05495921
+select mit undergraduate	specific	2	0.05555556	3.03437258
+select mit undergraduate	specific study	2	0.05555556	3.10583154
+select mit undergraduate	specific study materials	2	0.05555556	3.14357187
+select mit undergraduate	stem	2	0.05555556	3.10583154
+select mit undergraduate	stem courses	2	0.05555556	3.14357187
+select mit undergraduate	study	2	0.05555556	3.12452368
+select mit undergraduate	study materials	2	0.05555556	3.18279258
+select mit undergraduate	website	2	0.05555556	3.18279258
+send	sharing	9	0.25000000	3.01882017
+send	sharing download	9	0.25000000	2.90103713
+send	sharing download files	9	0.25000000	2.79567662
+separation	variables	3	0.08333333	6.31465703
+sequence	sequence bounded	2	0.05000000	4.97527959
+sequence	sequence continues	2	0.05555556	3.87666730
+sequence	two	2	0.05555556	3.76631925
+sequence	two course	2	0.05555556	4.16434938
+sequence	two course sequence	2	0.05555556	4.05898886
+sequence continues	two	2	0.05555556	4.41254951
+sequence continues	two course	2	0.05555556	4.81057964
+sequence continues	two course sequence	2	0.05555556	4.70521912
+set	through	5	0.12500000	3.84726397
+set	user	6	0.15000000	3.97131661
+set	user preferences	5	0.12500000	3.95262448
+set	using	2	0.05277778	2.18953727
+set	validate	5	0.12500000	3.66494241
+set	value	2	0.05277778	4.72484018
+shells	values	2	0.05555556	6.52229640
+shells	volumes	3	0.08333333	5.76300941
+ships	systems	2	0.05555556	4.70521912
+ships	wave	2	0.05555556	4.81057964
+ships	wave interaction	2	0.05555556	4.92836267
+signup	start	9	0.25000000	3.12109902
+signup	there	9	0.25000000	2.85873475
+signup	use ocw materials	9	0.25000000	2.78462678
+single	technology	2	0.05555556	1.81688648
+single	technology mit	2	0.05555556	1.84673944
+single	technology mit opencourseware	2	0.05555556	1.94204962
+single	variable	9	0.25000000	2.66527426
+single	variable calculus	9	0.25000000	3.07456346
+single	variable calculus fall	2	0.05555556	2.29872456
+single	variable calculus mathematics	8	0.22222222	3.95695264
+single variable	technology	2	0.05555556	2.06437767
+single variable	technology mit	2	0.05555556	2.09423063
+single variable	technology mit opencourseware	2	0.05555556	2.18954081
+single variable calculus	technology	2	0.05555556	2.32876418
+single variable calculus	technology mit	2	0.05555556	2.35861714
+single variable calculus	technology mit opencourseware	2	0.05555556	2.45392732
+slicing	volumes	2	0.05555556	4.66439713
+slope	use	2	0.05555556	1.93002962
+slope	use calculus	2	0.05555556	5.24421562
+source	template	5	0.12500000	2.22809266
+source	template authorlist	3	0.07500000	3.91449161
+source	template authorlist view	3	0.07500000	5.01310390
+source	template authorref	4	0.10000000	3.22134443
+source	template authorref view	4	0.10000000	3.91449161
+source	template bookreference	3	0.07500000	3.22134443
+source	template bookreference view	3	0.07500000	3.91449161
+source	template namedfor	3	0.07500000	3.22134443
+source	template namedfor view	3	0.07500000	3.91449161
+source	template proofwiki	2	0.05000000	3.91449161
+source	template proofwiki view	2	0.05000000	5.01310390
+source	template qed	2	0.05000000	3.22134443
+source	template qed view	2	0.05000000	3.91449161
+source	view	5	0.12500000	2.29180847
+source protected	template	5	0.12500000	3.44576431
+source protected	template authorref	4	0.10000000	4.43901608
+source protected	template authorref view	4	0.10000000	5.13216326
+source protected	template bookreference	3	0.07500000	4.43901608
+source protected	template bookreference view	3	0.07500000	5.13216326
+source protected	template namedfor	3	0.07500000	4.43901608
+source protected	template namedfor view	3	0.07500000	5.13216326
+source protected	template qed	2	0.05000000	4.43901608
+source protected	template qed view	2	0.05000000	5.13216326
+source protected	view	5	0.12500000	3.50948012
+specific	stem	2	0.05555556	2.82957817
+specific	stem courses	2	0.05555556	2.86731849
+specific	study	2	0.05555556	2.84827030
+specific	study materials	2	0.05555556	2.90653921
+specific	undergraduate	2	0.05555556	2.84827030
+specific	undergraduate stem	2	0.05555556	2.94736120
+specific	undergraduate stem courses	2	0.05555556	2.98992082
+specific study	stem	2	0.05555556	2.90103713
+specific study	stem courses	2	0.05555556	2.93877746
+specific study	undergraduate	2	0.05555556	2.91972926
+specific study	undergraduate stem	2	0.05555556	3.01882017
+specific study	undergraduate stem courses	2	0.05555556	3.06137978
+specific study materials	stem	2	0.05555556	2.93877746
+specific study materials	stem courses	2	0.05555556	2.97651779
+specific study materials	undergraduate	2	0.05555556	2.95746959
+specific study materials	undergraduate stem	2	0.05555556	3.05656049
+specific study materials	undergraduate stem courses	2	0.05555556	3.09912011
+start	there	9	0.25000000	3.12109902
+stem	study	2	0.05555556	2.91972926
+stem	study materials	2	0.05555556	2.97799817
+stem	undergraduate	2	0.05555556	2.91972926
+stem	website	2	0.05555556	2.97799817
+stem courses	study	2	0.05555556	2.95746959
+stem courses	study materials	2	0.05555556	3.01573850
+stem courses	undergraduate	2	0.05555556	2.95746959
+stem courses	website	2	0.05555556	3.01573850
+student	work	3	0.08333333	5.16197752
+study	undergraduate	2	0.05555556	2.93842140
+study	undergraduate stem	2	0.05555556	3.03751230
+study	undergraduate stem courses	2	0.05555556	3.08007191
+study materials	undergraduate	2	0.05555556	2.99669031
+study materials	undergraduate stem	2	0.05555556	3.09578121
+study materials	undergraduate stem courses	2	0.05555556	3.13834082
+subject	versions	2	0.05555556	5.53189769
+systems	wave	2	0.05555556	4.99290119
+systems	wave interaction	2	0.05555556	5.11068423
+technology	variable	2	0.05555556	1.78430020
+technology	variable calculus	2	0.05555556	2.19358940
+technology	variable calculus fall	2	0.05555556	2.92182790
+technology mit	variable	2	0.05555556	1.81415316
+technology mit	variable calculus	2	0.05555556	2.22344236
+technology mit	variable calculus fall	2	0.05555556	2.95168086
+technology mit opencourseware	variable	2	0.05555556	1.90946334
+technology mit opencourseware	variable calculus	2	0.05555556	2.31875254
+technology mit opencourseware	variable calculus fall	2	0.05555556	3.04699104
+template	view	5	0.12500000	3.17547398
+template	view source	5	0.12500000	3.53591540
+template	view source protected	5	0.12500000	4.13891149
+template authorlist	view	3	0.07500000	4.86187293
+template authorlist	view source	3	0.07500000	5.22231436
+template authorref	view	4	0.10000000	4.16872575
+template authorref	view source	4	0.10000000	4.52916718
+template authorref	view source protected	4	0.10000000	5.13216326
+template bookreference	view	3	0.07500000	4.16872575
+template bookreference	view source	3	0.07500000	4.52916718
+template bookreference	view source protected	3	0.07500000	5.13216326
+template namedfor	view	3	0.07500000	4.16872575
+template namedfor	view source	3	0.07500000	4.52916718
+template namedfor	view source protected	3	0.07500000	5.13216326
+template proofwiki	view	2	0.05000000	4.86187293
+template proofwiki	view source	2	0.05000000	5.22231436
+template qed	view	2	0.05000000	4.16872575
+template qed	view source	2	0.05000000	4.52916718
+template qed	view source protected	2	0.05000000	5.13216326
+templates	used	4	0.10000000	7.40084680
+terms	use	2	0.05555556	2.17119167
+theorem	value	3	0.08333333	6.50955737
+there	use	9	0.25000000	2.00413759
+there	use ocw	9	0.25000000	2.20480828
+there	use ocw materials	9	0.25000000	2.78462678
+through	user	5	0.12500000	4.01834155
+through	user preferences	5	0.12500000	4.18197098
+through	validate	5	0.12500000	3.89428890
+topics covered	website	2	0.05555556	4.48207557
+trusted	users	5	0.12500000	4.85798187
+trusted users	users	5	0.12500000	4.85798187
+undergraduate	website	2	0.05555556	2.99669031
+undergraduate stem	website	2	0.05555556	3.09578121
+undergraduate stem courses	website	2	0.05555556	3.13834082
+user	validate	5	0.12500000	3.83602000
+user preferences	validate	5	0.12500000	3.99964942
+users	users trusted	5	0.12500000	4.85798187
+users	users trusted users	5	0.12500000	4.85798187
+using	values	2	0.05000000	4.11735530
+values	volumes	2	0.05555556	5.60600567

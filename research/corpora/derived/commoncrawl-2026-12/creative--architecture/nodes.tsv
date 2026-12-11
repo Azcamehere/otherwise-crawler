@@ -1,0 +1,1824 @@
+term	document_frequency	balanced_rate
+1director	6	0.50000000
+1e3	11	0.50000000
+1senior	6	0.50000000
+1senior designer	6	0.50000000
+1senior designer design	6	0.50000000
+2ff	6	0.50000000
+2part	6	0.50000000
+3director	6	0.50000000
+3project	6	0.50000000
+3project architect	6	0.50000000
+4project	6	0.50000000
+4project architect	6	0.50000000
+4senior	6	0.50000000
+4senior architect	6	0.50000000
+5communication	6	0.50000000
+5communication manager	6	0.50000000
+5junior	6	0.50000000
+5junior lighting	6	0.50000000
+5junior lighting designer	6	0.50000000
+about	17	1.00000000
+about stories	6	0.50000000
+about stories plus	6	0.50000000
+acceptconsent	11	0.50000000
+acceptconsent callback	11	0.50000000
+accepted	12	0.58333333
+access	11	0.50000000
+access document	11	0.50000000
+access document dispatchevent	11	0.50000000
+access function	11	0.50000000
+access token	11	0.50000000
+account	11	0.50000000
+account msg	11	0.50000000
+account msg var	11	0.50000000
+acordeon	11	0.50000000
+acordeon category	11	0.50000000
+acordeon category sales	11	0.50000000
+action	11	0.50000000
+action site	11	0.50000000
+activate	11	0.50000000
+add	11	0.50000000
+add afd	11	0.50000000
+add afd desktop	11	0.50000000
+add afd modal	11	0.50000000
+add afd nav	11	0.50000000
+add hidden	11	0.50000000
+add hidden document	11	0.50000000
+add hidden var	11	0.50000000
+add kenneth	11	0.50000000
+add kenneth modal	11	0.50000000
+add kenneth validation	11	0.50000000
+add kth	11	0.50000000
+add kth confirm	11	0.50000000
+add kth toast	11	0.50000000
+add kth user	11	0.50000000
+add kth validation	11	0.50000000
+addclass	11	0.50000000
+addclass attempt	11	0.50000000
+addeventlistener	11	0.50000000
+addeventlistener click	11	0.50000000
+addeventlistener click function	11	0.50000000
+addeventlistener kenneth	11	0.50000000
+addeventlistener kenneth anonymous	11	0.50000000
+addeventlistener kenneth rendered	11	0.50000000
+addeventlistener kenneth successful	11	0.50000000
+addeventlistener submit	11	0.50000000
+addeventlistener submit function	11	0.50000000
+addeventlistener swiped	11	0.50000000
+addeventlistener swiped down	11	0.50000000
+address	7	0.54545455
+adinsights	11	0.50000000
+adinsights document	11	0.50000000
+adinsights document queryselectorall	11	0.50000000
+advertise	16	0.95454545
+advertise architonic	10	0.45454545
+advertised	6	0.50000000
+afd	11	0.50000000
+afd avatar	11	0.50000000
+afd desktop	11	0.50000000
+afd header	11	0.50000000
+afd header main	11	0.50000000
+afd hide	11	0.50000000
+afd hide try	11	0.50000000
+afd modal	11	0.50000000
+afd modal wrap	11	0.50000000
+afd nav	11	0.50000000
+afd nav mobile	11	0.50000000
+afd nav user	11	0.50000000
+afd user	11	0.50000000
+afd user avatar	11	0.50000000
+after	6	0.42424242
+afterlogin	11	0.50000000
+afterlogin function	11	0.50000000
+agenda	6	0.50000000
+all	15	0.83333333
+all images	10	0.45454545
+all rights	10	0.45454545
+all rights reserved	10	0.45454545
+allure	5	0.41666667
+alphabetically	9	0.40909091
+angell	6	0.50000000
+angell design	6	0.50000000
+angell design international	6	0.50000000
+animation	11	0.50000000
+animation fadein	11	0.50000000
+announcements	6	0.50000000
+announcements plus	6	0.50000000
+announcements plus occasional	6	0.50000000
+anonymous	11	0.50000000
+anonymous access	11	0.50000000
+anonymous access document	11	0.50000000
+anonymous access function	11	0.50000000
+answer	12	0.58333333
+answer potentialtoken	11	0.50000000
+answered	11	0.50000000
+any	14	0.86363636
+any bookmarks	7	0.31818182
+any time	6	0.50000000
+anyone	6	0.50000000
+anyone else	6	0.50000000
+anyone else without	6	0.50000000
+apartment	6	0.50000000
+api	11	0.50000000
+append	11	0.50000000
+appendchild	11	0.50000000
+application	11	0.50000000
+application json	11	0.50000000
+applications	10	0.45454545
+archdaily	11	0.50000000
+archdaily account	11	0.50000000
+arches	5	0.41666667
+architect	7	0.54545455
+architects	16	0.95454545
+architectural	6	0.50000000
+architectural designer	6	0.50000000
+architecture	17	1.00000000
+architecture biennale	10	0.45454545
+architecture biennial	10	0.45454545
+architecture offices	10	0.45454545
+architecture says	5	0.41666667
+architecture says ludwig	5	0.41666667
+architecture vacancies	6	0.50000000
+architecture vacancies advertised	6	0.50000000
+architonic	10	0.45454545
+around	6	0.50000000
+arquitectos	6	0.50000000
+arquitectos references	5	0.41666667
+arquitectos references pathways	5	0.41666667
+art	13	0.70454545
+art biennale	10	0.45454545
+articles	16	0.95454545
+articles interviews	6	0.50000000
+associates	6	0.50000000
+attempt	11	0.50000000
+austin	5	0.41666667
+austin jewellery	5	0.41666667
+austin jewellery store	5	0.41666667
+authorization	11	0.50000000
+authorization bearer	11	0.50000000
+authorization email	11	0.50000000
+authorization email campaign	11	0.50000000
+authors	8	0.36363636
+authors offices	8	0.36363636
+auto	11	0.50000000
+auto open	11	0.50000000
+auto open document	11	0.50000000
+avatar	11	0.50000000
+avatar clonenode	11	0.50000000
+avatar confirmed	11	0.50000000
+avatar country	11	0.50000000
+award	12	0.62121212
+awards	16	0.95454545
+awards china	6	0.50000000
+awards china programme	6	0.50000000
+awards programme	6	0.50000000
+awards programme including	6	0.50000000
+back	12	0.58333333
+backdrop	11	0.50000000
+banner	11	0.50000000
+banner home	11	0.50000000
+banner input	11	0.50000000
+banner input value	11	0.50000000
+based	11	0.53787879
+bearer	11	0.50000000
+beef	5	0.41666667
+beef rice	5	0.41666667
+beer	5	0.41666667
+beer glass	5	0.41666667
+ben	6	0.50000000
+ben thompson	6	0.50000000
+best	17	1.00000000
+best reader	6	0.50000000
+best reader comments	6	0.50000000
+biennale	10	0.45454545
+biennial	10	0.45454545
+bim	10	0.45454545
+bim professionals	10	0.45454545
+bim professionals news	10	0.45454545
+bind	11	0.50000000
+bind promise	11	0.50000000
+bio	5	0.41666667
+bio prefix	5	0.41666667
+bio prefix must	5	0.41666667
+birth	11	0.50000000
+birth date	11	0.50000000
+birth date confirmed	11	0.50000000
+block	14	0.75000000
+block document	11	0.50000000
+block document queryselector	11	0.50000000
+blockbodyscroll	11	0.50000000
+body	11	0.50000000
+body classlist	11	0.50000000
+body classlist add	11	0.50000000
+body classlist remove	11	0.50000000
+body document	11	0.50000000
+body document queryselectorall	11	0.50000000
+body firstchild	11	0.50000000
+body firstchild none	11	0.50000000
+body insertbefore	11	0.50000000
+body json	11	0.50000000
+body json stringify	11	0.50000000
+body queryselector	11	0.50000000
+body queryselector kth	11	0.50000000
+body var	11	0.50000000
+bookmark	11	0.50000000
+bookmarks	11	0.50000000
+bottom	8	0.59090909
+brasil	10	0.45454545
+breaking	6	0.50000000
+breaking news	6	0.50000000
+brick	5	0.41666667
+brutalism	5	0.41666667
+btn	11	0.50000000
+btn document	11	0.50000000
+btn document queryselectorall	11	0.50000000
+btn zoom	11	0.50000000
+btn zoom foreach	11	0.50000000
+btn zoom length	11	0.50000000
+building	16	0.95454545
+built	6	0.42424242
+burning	5	0.41666667
+burning man	5	0.41666667
+burning man temple	5	0.41666667
+business	6	0.50000000
+business development	6	0.50000000
+button	11	0.50000000
+button addeventlistener	11	0.50000000
+button addeventlistener click	11	0.50000000
+button document	11	0.50000000
+button document queryselector	11	0.50000000
+button var	11	0.50000000
+callback	11	0.50000000
+callback void	11	0.50000000
+campaign	12	0.58333333
+campaign querystring	11	0.50000000
+campaign querystring campaign	11	0.50000000
+capital	11	0.53787879
+capital valencia	10	0.45454545
+carousel	6	0.50000000
+carousel title	6	0.50000000
+catch	12	0.58333333
+catch function	11	0.50000000
+category	17	1.00000000
+category kth	11	0.50000000
+category kth signup	11	0.50000000
+category sales	11	0.50000000
+category sales foreach	11	0.50000000
+category sales length	11	0.50000000
+cats	6	0.50000000
+center	11	0.50000000
+change	12	0.62121212
+change country	10	0.45454545
+charat	11	0.50000000
+charging	5	0.41666667
+charging station	5	0.41666667
+check	17	1.00000000
+check image	11	0.50000000
+check image function	11	0.50000000
+check out	8	0.36363636
+check user	11	0.50000000
+check user email	11	0.50000000
+checkconsent	11	0.50000000
+checkconsent menuusermobile	11	0.50000000
+checking	11	0.50000000
+chicago	10	0.45454545
+chicago architecture	10	0.45454545
+chicago architecture biennial	10	0.45454545
+child	11	0.50000000
+china	6	0.50000000
+china programme	6	0.50000000
+china programme including	6	0.50000000
+city	14	0.78787879
+city guides	10	0.45454545
+classlist	11	0.50000000
+classlist add	11	0.50000000
+classlist add afd	11	0.50000000
+classlist add hidden	11	0.50000000
+classlist add kenneth	11	0.50000000
+classlist add kth	11	0.50000000
+classlist remove	11	0.50000000
+classlist remove afd	11	0.50000000
+classlist remove kenneth	11	0.50000000
+classlist remove kth	11	0.50000000
+cleanstorage	11	0.50000000
+clear	6	0.50000000
+clever	6	0.50000000
+clever use	6	0.50000000
+click	11	0.50000000
+click function	11	0.50000000
+click nrd	11	0.50000000
+click nrd gallery	11	0.50000000
+clicking	6	0.50000000
+clonenode	11	0.50000000
+closemodalafteraction	11	0.50000000
+closemodalafteraction null	11	0.50000000
+colourful	5	0.41666667
+colourful renovations	5	0.41666667
+comment	6	0.50000000
+comments	6	0.50000000
+comments page	6	0.50000000
+comments page read	6	0.50000000
+comments policy	6	0.50000000
+commercial	11	0.53787879
+commercial offices	10	0.45454545
+companies	10	0.45454545
+competitions	10	0.45454545
+completed	5	0.41666667
+confirm	11	0.50000000
+confirm account	11	0.50000000
+confirm account msg	11	0.50000000
+confirmation	11	0.50000000
+confirmation email	11	0.50000000
+confirmation email function	11	0.50000000
+confirmation email uri	11	0.50000000
+confirmed	11	0.50000000
+confirmed account	11	0.50000000
+confirmed updated	11	0.50000000
+consent	17	1.00000000
+console	11	0.50000000
+console log	11	0.50000000
+construction	10	0.45454545
+construction companies	10	0.45454545
+construction materials	10	0.45454545
+consultants	10	0.45454545
+contact	17	1.00000000
+contact var	11	0.50000000
+container	11	0.50000000
+container addclass	11	0.50000000
+container addclass attempt	11	0.50000000
+container hide	11	0.50000000
+containing	6	0.50000000
+content	11	0.50000000
+content type	11	0.50000000
+content type application	11	0.50000000
+cookie	11	0.50000000
+cookie policy	11	0.50000000
+cookie policy var	11	0.50000000
+council	10	0.45454545
+country	13	0.66666667
+country ocupation	11	0.50000000
+courses	6	0.50000000
+covering	6	0.50000000
+create	16	0.91666667
+create modal	11	0.50000000
+create modal content	11	0.50000000
+createelement	11	0.50000000
+createelement div	11	0.50000000
+creative	6	0.50000000
+creative machines	6	0.50000000
+csrf	11	0.50000000
+csrf token	11	0.50000000
+cultural	13	0.70454545
+cultural architecture	10	0.45454545
+currentuser	11	0.50000000
+currentuser email	11	0.50000000
+currentuser email headers	11	0.50000000
+currentuser notified	11	0.50000000
+currentuser notified document	11	0.50000000
+currentuser undefined	11	0.50000000
+currentuser updated	11	0.50000000
+daily	8	0.59090909
+daily newsletter	6	0.50000000
+daily newsletter containing	6	0.50000000
+daily updates	6	0.50000000
+data	11	0.50000000
+data insights	11	0.50000000
+data insights category	11	0.50000000
+data insights label	11	0.50000000
+data insights value	11	0.50000000
+data name	11	0.50000000
+dataset	11	0.50000000
+dataset insightslabel	11	0.50000000
+date	11	0.50000000
+date confirmed	11	0.50000000
+date gettime	11	0.50000000
+date gettime gettime	11	0.50000000
+deadlines	6	0.50000000
+debate	6	0.50000000
+deeper	6	0.50000000
+deeper into	6	0.50000000
+delve	6	0.50000000
+delve deeper	6	0.50000000
+delve deeper into	6	0.50000000
+depth	6	0.50000000
+depth features	6	0.50000000
+depth features original	6	0.50000000
+der	12	0.62121212
+der rohe	12	0.62121212
+der rohe award	12	0.62121212
+design	16	0.95454545
+design associates	6	0.50000000
+design capital	10	0.45454545
+design capital valencia	10	0.45454545
+design council	10	0.45454545
+design international	6	0.50000000
+design lead	6	0.50000000
+design related	6	0.50000000
+design related events	6	0.50000000
+designed	5	0.41666667
+designer	6	0.50000000
+designer design	6	0.50000000
+designer design lead	6	0.50000000
+designers	12	0.62121212
+designs	6	0.46212121
+designs beer	5	0.41666667
+designs beer glass	5	0.41666667
+desktop	11	0.50000000
+destroy	11	0.50000000
+destroy function	11	0.50000000
+details	7	0.54545455
+details please	6	0.50000000
+details please see	6	0.50000000
+development	6	0.50000000
+dezeen	6	0.50000000
+dezeen agenda	6	0.50000000
+dezeen awards	6	0.50000000
+dezeen awards china	6	0.50000000
+dezeen awards programme	6	0.50000000
+dezeen daily	6	0.50000000
+dezeen debate	6	0.50000000
+dezeen events	6	0.50000000
+dezeen events guide	6	0.50000000
+dezeen jobs	6	0.50000000
+dezeen jobs plus	6	0.50000000
+dezeen jobs weekly	6	0.50000000
+dezeen logo	5	0.41666667
+dezeen logo dezeen	5	0.41666667
+dezeen magazine	5	0.41666667
+dezeen magazine dezeen	5	0.41666667
+dezeen weekly	6	0.50000000
+dezeen weekly sent	6	0.50000000
+different	6	0.50000000
+different mouthfeels	5	0.41666667
+dispatchevent	11	0.50000000
+dispatchevent new	11	0.50000000
+dispatchevent new event	11	0.50000000
+display	13	0.66666667
+display block	11	0.50000000
+display block document	11	0.50000000
+display document	11	0.50000000
+display document getelementsbytagname	11	0.50000000
+display none	11	0.50000000
+div	11	0.50000000
+document	11	0.50000000
+document addeventlistener	11	0.50000000
+document addeventlistener click	11	0.50000000
+document addeventlistener kenneth	11	0.50000000
+document addeventlistener submit	11	0.50000000
+document body	11	0.50000000
+document body classlist	11	0.50000000
+document body firstchild	11	0.50000000
+document body insertbefore	11	0.50000000
+document createelement	11	0.50000000
+document createelement div	11	0.50000000
+document dispatchevent	11	0.50000000
+document dispatchevent new	11	0.50000000
+document getelementbyid	11	0.50000000
+document getelementbyid kenneth	11	0.50000000
+document getelementbyid nav	11	0.50000000
+document getelementsbytagname	11	0.50000000
+document getelementsbytagname body	11	0.50000000
+document queryselector	11	0.50000000
+document queryselector body	11	0.50000000
+document queryselector kenneth	11	0.50000000
+document queryselector kth	11	0.50000000
+document queryselector messages	11	0.50000000
+document queryselector new	11	0.50000000
+document queryselectorall	11	0.50000000
+document queryselectorall acordeon	11	0.50000000
+document queryselectorall myarchdaily	11	0.50000000
+doesn	7	0.31818182
+domain	11	0.50000000
+domparser	11	0.50000000
+domparser parsefromstring	11	0.50000000
+done	11	0.50000000
+done all	11	0.50000000
+dot	11	0.50000000
+dot mobile	11	0.50000000
+dot mobile style	11	0.50000000
+dot style	11	0.50000000
+dot style display	11	0.50000000
+down	13	0.66666667
+dropdown	11	0.50000000
+dropdown item	11	0.50000000
+dropdown item name	11	0.50000000
+dropdown mobile	11	0.50000000
+dropdown mobile backdrop	11	0.50000000
+dropdown mobile item	11	0.50000000
+dropdown mobile kth	11	0.50000000
+dropdown mobile show	11	0.50000000
+each	11	0.53787879
+each office	10	0.45454545
+each office photographer	10	0.45454545
+educational	11	0.53787879
+educational architecture	10	0.45454545
+eight	6	0.50000000
+eight colourful	5	0.41666667
+eight colourful renovations	5	0.41666667
+else	17	1.00000000
+else var	11	0.50000000
+else without	6	0.50000000
+email	17	1.00000000
+email address	7	0.54545455
+email campaign	11	0.50000000
+email function	11	0.50000000
+email headers	11	0.50000000
+email headers content	11	0.50000000
+email jwt	11	0.50000000
+email jwt token	11	0.50000000
+email modal	11	0.50000000
+email modal document	11	0.50000000
+email modal kth	11	0.50000000
+email modal show	11	0.50000000
+email password	11	0.50000000
+email protected	6	0.50000000
+email subject	11	0.50000000
+email subject activate	11	0.50000000
+email uri	11	0.50000000
+email uri method	11	0.50000000
+email value	11	0.50000000
+emailing	6	0.50000000
+embedded	11	0.50000000
+embedded window	11	0.50000000
+embedded window adinsights	11	0.50000000
+embedwelcome	11	0.50000000
+embedwelcome document	11	0.50000000
+embedwelcome document queryselector	11	0.50000000
+engineers	10	0.45454545
+engineers consultants	10	0.45454545
+entry	6	0.50000000
+entry deadlines	6	0.50000000
+equipment	10	0.45454545
+era	5	0.41666667
+era paris	5	0.41666667
+era paris apartment	5	0.41666667
+err	11	0.50000000
+err return	11	0.50000000
+err return replaceimage	11	0.50000000
+error	11	0.50000000
+error something	11	0.50000000
+error something went	11	0.50000000
+error var	11	0.50000000
+errors	11	0.50000000
+errors var	11	0.50000000
+event	12	0.58333333
+event kenneth	11	0.50000000
+event kenneth anonymous	11	0.50000000
+event kenneth rendered	11	0.50000000
+event kenneth successful	11	0.50000000
+event register	11	0.50000000
+event register click	11	0.50000000
+events	16	0.95454545
+events guide	6	0.50000000
+events taking	6	0.50000000
+events taking place	6	0.50000000
+every	6	0.50000000
+every email	6	0.50000000
+every month	6	0.50000000
+every month dezeen	6	0.50000000
+every newsletter	6	0.50000000
+every thursday	6	0.50000000
+every tuesday	6	0.50000000
+exhibitions	11	0.53787879
+experience	11	0.50000000
+facebook	11	0.50000000
+facebook twitter	11	0.50000000
+fadein	11	0.50000000
+fav	11	0.50000000
+favorite	8	0.36363636
+favorite authors	8	0.36363636
+favorite authors offices	8	0.36363636
+feature	6	0.50000000
+feature articles	6	0.50000000
+feature articles interviews	6	0.50000000
+featured	6	0.50000000
+features	6	0.50000000
+features original	6	0.50000000
+features original feature	6	0.50000000
+featuring	6	0.50000000
+feed	11	0.50000000
+fetch	11	0.50000000
+find	14	0.75000000
+finishes	10	0.45454545
+firm	5	0.34090909
+first	15	0.83333333
+first account	8	0.36363636
+firstchild	11	0.50000000
+firstchild none	11	0.50000000
+firstchild none window	11	0.50000000
+flickr	10	0.45454545
+folders	11	0.50000000
+follow	14	0.86363636
+follow personalize	8	0.36363636
+followers	11	0.50000000
+following	9	0.44696970
+followings	11	0.50000000
+football	5	0.41666667
+foreach	11	0.50000000
+foreach function	11	0.50000000
+forgot	12	0.58333333
+forgot messages	11	0.50000000
+form	13	0.66666667
+form forgot	11	0.50000000
+formdata	11	0.50000000
+former	5	0.41666667
+former glory	5	0.41666667
+formerly	6	0.50000000
+formerly known	6	0.50000000
+fran	5	0.41666667
+fran silvestre	5	0.41666667
+fran silvestre arquitectos	5	0.41666667
+friday	6	0.50000000
+full	12	0.58333333
+full name	11	0.50000000
+full name about	11	0.50000000
+full name avatar	11	0.50000000
+function	12	0.58333333
+function document	11	0.50000000
+function document body	11	0.50000000
+function function	11	0.50000000
+function var	11	0.50000000
+furniture	15	0.87121212
+gallery	11	0.50000000
+gallery zoom	11	0.50000000
+gallery zoom btn	11	0.50000000
+gdpr	11	0.50000000
+gdpr consent	11	0.50000000
+german	10	0.45454545
+german design	10	0.45454545
+german design council	10	0.45454545
+get	13	0.66666667
+get email	11	0.50000000
+get email headers	11	0.50000000
+getaccesstoken	11	0.50000000
+getattribute	11	0.50000000
+getattribute action	11	0.50000000
+getattribute action site	11	0.50000000
+getcomputedstyle	11	0.50000000
+getelementbyid	11	0.50000000
+getelementbyid kenneth	11	0.50000000
+getelementbyid kenneth root	11	0.50000000
+getelementbyid nav	11	0.50000000
+getelementbyid nav mobile	11	0.50000000
+getelementsbytagname	11	0.50000000
+getelementsbytagname body	11	0.50000000
+gettime	11	0.50000000
+gettime 1e3	11	0.50000000
+gettime gettime	11	0.50000000
+gettime gettime 1e3	11	0.50000000
+getuser	11	0.50000000
+getuser function	11	0.50000000
+getuser function var	11	0.50000000
+gharib	5	0.41666667
+gharib studio	5	0.41666667
+gharib studio outfits	5	0.41666667
+give	6	0.50000000
+glass	5	0.41666667
+global	9	0.44696970
+global architecture	8	0.36363636
+glory	5	0.41666667
+godefroy	5	0.41666667
+good	10	0.45454545
+good architecture	10	0.45454545
+gravity	6	0.50000000
+gravity design	6	0.50000000
+gravity design associates	6	0.50000000
+guide	6	0.50000000
+guide covering	6	0.50000000
+guides	10	0.45454545
+harper	6	0.50000000
+harper latter	6	0.50000000
+harper latter architects	6	0.50000000
+hasconsent	11	0.50000000
+hasownproperty	11	0.50000000
+hasownproperty error	11	0.50000000
+hasownproperty error var	11	0.50000000
+hasownproperty errors	11	0.50000000
+hasownproperty errors var	11	0.50000000
+haussmann	6	0.50000000
+haussmann era	5	0.41666667
+haussmann era paris	5	0.41666667
+hauvette	5	0.41666667
+hauvette madani	5	0.41666667
+hauvette madani restores	5	0.41666667
+header	11	0.50000000
+header afd	11	0.50000000
+header afd header	11	0.50000000
+header main	11	0.50000000
+header main container	11	0.50000000
+headers	11	0.50000000
+headers content	11	0.50000000
+headers content type	11	0.50000000
+healthy	5	0.41666667
+healthy scrutiny	5	0.41666667
+hetta	6	0.50000000
+hidden	11	0.50000000
+hidden document	11	0.50000000
+hidden document addeventlistener	11	0.50000000
+hidden var	11	0.50000000
+hide	11	0.50000000
+hide try	11	0.50000000
+hideconsentbanner	11	0.50000000
+hideconsentbanner function	11	0.50000000
+hideconsentbanner function document	11	0.50000000
+highlights	6	0.50000000
+highlights plus	6	0.50000000
+highlights plus occasional	6	0.50000000
+hispanoam	10	0.45454545
+hispanoam rica	10	0.45454545
+holcim	10	0.45454545
+holcim awards	10	0.45454545
+home	16	0.91666667
+honest	5	0.41666667
+honest architecture	5	0.41666667
+honest architecture says	5	0.41666667
+hospitality	10	0.45454545
+hospitality architecture	10	0.45454545
+hotels	5	0.37878788
+house	7	0.54545455
+href	11	0.50000000
+href https	11	0.50000000
+html	11	0.50000000
+html var	11	0.50000000
+http	11	0.50000000
+http https	11	0.50000000
+http https maxseconds	11	0.50000000
+https	11	0.50000000
+https maxseconds	11	0.50000000
+hvac	10	0.45454545
+hybrid	5	0.41666667
+hybrid beef	5	0.41666667
+hybrid beef rice	5	0.41666667
+image	17	1.00000000
+image function	11	0.50000000
+image retina	6	0.50000000
+images	12	0.62121212
+images products	10	0.45454545
+images products bim	10	0.45454545
+important	6	0.50000000
+important news	6	0.50000000
+important news highlights	6	0.50000000
+inbox	17	1.00000000
+includes	11	0.50000000
+includes kth	11	0.50000000
+includes kth user	11	0.50000000
+including	6	0.50000000
+including entry	6	0.50000000
+including entry deadlines	6	0.50000000
+infrastructure	5	0.41666667
+init	11	0.50000000
+init document	11	0.50000000
+init document addeventlistener	11	0.50000000
+initialized	11	0.50000000
+innerhtml	11	0.50000000
+innerhtml account	11	0.50000000
+innerhtml email	11	0.50000000
+innerhtml email password	11	0.50000000
+innerhtml followers	11	0.50000000
+innerhtml followings	11	0.50000000
+innerhtml newsletter	11	0.50000000
+innerhtml notifications	11	0.50000000
+innerhtml privacy	11	0.50000000
+innerhtml window	11	0.50000000
+innerhtml window localstorage	11	0.50000000
+input	11	0.50000000
+input value	11	0.50000000
+input value document	11	0.50000000
+insertbefore	11	0.50000000
+insights	11	0.50000000
+insights category	11	0.50000000
+insights category kth	11	0.50000000
+insights label	11	0.50000000
+insights label nft	11	0.50000000
+insights label nrd	11	0.50000000
+insights value	11	0.50000000
+insightslabel	11	0.50000000
+instagram	13	0.66666667
+instagram pinterest	11	0.50000000
+interior	15	0.87121212
+interior design	12	0.62121212
+interior designers	10	0.45454545
+interiors	6	0.50000000
+international	6	0.50000000
+interviews	16	0.95454545
+into	6	0.50000000
+isloggedin	11	0.50000000
+isloggedin settimeout	11	0.50000000
+isloggedin settimeout function	11	0.50000000
+isready	11	0.50000000
+isready function	11	0.50000000
+issn	10	0.45454545
+item	11	0.50000000
+item afd	11	0.50000000
+item afd nav	11	0.50000000
+item name	11	0.50000000
+item var	11	0.50000000
+jewellery	5	0.41666667
+jewellery store	5	0.41666667
+jobs	6	0.50000000
+jobs plus	6	0.50000000
+jobs plus occasional	6	0.50000000
+jobs weekly	6	0.50000000
+json	11	0.50000000
+json parse	11	0.50000000
+json return	11	0.50000000
+json stringify	11	0.50000000
+json stringify email	11	0.50000000
+json throw	11	0.50000000
+json throw new	11	0.50000000
+jwt	11	0.50000000
+jwt token	11	0.50000000
+jwt token subscription	11	0.50000000
+kenneth	11	0.50000000
+kenneth anonymous	11	0.50000000
+kenneth anonymous access	11	0.50000000
+kenneth embedded	11	0.50000000
+kenneth modal	11	0.50000000
+kenneth modal error	11	0.50000000
+kenneth modal success	11	0.50000000
+kenneth rendered	11	0.50000000
+kenneth rendered catch	11	0.50000000
+kenneth rendered else	11	0.50000000
+kenneth rendered function	11	0.50000000
+kenneth rendered var	11	0.50000000
+kenneth root	11	0.50000000
+kenneth root mobile	11	0.50000000
+kenneth root simple	11	0.50000000
+kenneth successful	11	0.50000000
+kenneth successful login	11	0.50000000
+kenneth updated	11	0.50000000
+kenneth validation	11	0.50000000
+kenneth validation item	11	0.50000000
+know	9	0.40909091
+known	6	0.50000000
+kth	11	0.50000000
+kth access	11	0.50000000
+kth access token	11	0.50000000
+kth avatar	11	0.50000000
+kth banner	11	0.50000000
+kth banner input	11	0.50000000
+kth confirm	11	0.50000000
+kth confirm account	11	0.50000000
+kth forgot	11	0.50000000
+kth notification	11	0.50000000
+kth notification dot	11	0.50000000
+kth signup	11	0.50000000
+kth signup form	11	0.50000000
+kth subscribe	11	0.50000000
+kth subscribe button	11	0.50000000
+kth subscription	11	0.50000000
+kth subscription banner	11	0.50000000
+kth toast	11	0.50000000
+kth toast padding	11	0.50000000
+kth user	11	0.50000000
+kth user avatar	11	0.50000000
+kth user dropdown	11	0.50000000
+kth user mobile	11	0.50000000
+kth user name	11	0.50000000
+kth user signup	11	0.50000000
+kth validation	11	0.50000000
+kth validation email	11	0.50000000
+label	11	0.50000000
+label nft	11	0.50000000
+label nft local	11	0.50000000
+label nrd	11	0.50000000
+label nrd save	11	0.50000000
+labels	11	0.50000000
+landscape	13	0.70454545
+landscape architects	11	0.53787879
+landscape urbanism	10	0.45454545
+last	6	0.50000000
+last friday	6	0.50000000
+latest	15	0.90909091
+latest design	6	0.50000000
+latest stories	6	0.50000000
+latter	6	0.50000000
+latter architects	6	0.50000000
+lead	6	0.50000000
+leading	6	0.50000000
+leading design	6	0.50000000
+leading design related	6	0.50000000
+learn	11	0.50000000
+learn moreresend	11	0.50000000
+leave	6	0.50000000
+legacy	11	0.50000000
+legacy confirmed	11	0.50000000
+legacy confirmed updated	11	0.50000000
+legacycompatibility	11	0.50000000
+legacycompatibility var	11	0.50000000
+length	11	0.50000000
+length document	11	0.50000000
+length document queryselectorall	11	0.50000000
+length return	11	0.50000000
+lighting	6	0.50000000
+lighting designer	6	0.50000000
+link	9	0.63636364
+list	11	0.50000000
+list kth	11	0.50000000
+list kth user	11	0.50000000
+list var	11	0.50000000
+listings	6	0.50000000
+listings guide	6	0.50000000
+listings guide covering	6	0.50000000
+living	5	0.37878788
+load	11	0.50000000
+load menu	11	0.50000000
+load menu function	11	0.50000000
+load menu var	11	0.50000000
+load upper	11	0.50000000
+load upper menu	11	0.50000000
+loadimg	11	0.50000000
+loadimg src	11	0.50000000
+loading	8	0.36363636
+loadwelcome	11	0.50000000
+loadwelcome undefined	11	0.50000000
+loadwelcome undefined undefined	11	0.50000000
+local	13	0.66666667
+local sales	11	0.50000000
+local sales contact	11	0.50000000
+localstorage	11	0.50000000
+localstorage kenneth	11	0.50000000
+localstorage kenneth updated	11	0.50000000
+localstorage kth	11	0.50000000
+localstorage kth access	11	0.50000000
+localstorageavailable	11	0.50000000
+localstorageavailable localstorage	11	0.50000000
+localstorageavailable localstorage kenneth	11	0.50000000
+localstorageavailable window	11	0.50000000
+localstorageavailable window localstorage	11	0.50000000
+location	12	0.58333333
+location href	11	0.50000000
+location reload	11	0.50000000
+log	11	0.50000000
+log out	10	0.45454545
+login	11	0.50000000
+login document	11	0.50000000
+login document dispatchevent	11	0.50000000
+login function	11	0.50000000
+login window	11	0.50000000
+login window location	11	0.50000000
+logo	5	0.41666667
+logo dezeen	5	0.41666667
+logo dezeen logo	5	0.41666667
+london	6	0.50000000
+lookbooks	6	0.50000000
+ludwig	5	0.41666667
+ludwig godefroy	5	0.41666667
+machines	6	0.50000000
+madani	5	0.41666667
+madani restores	5	0.41666667
+madani restores haussmann	5	0.41666667
+magazine	6	0.50000000
+magazine dezeen	5	0.41666667
+magazine dezeen logo	5	0.41666667
+main	13	0.66666667
+main container	11	0.50000000
+main menu	11	0.50000000
+major	6	0.50000000
+major stories	6	0.50000000
+major stories shaping	6	0.50000000
+make	17	1.00000000
+make clever	6	0.50000000
+make clever use	6	0.50000000
+man	5	0.41666667
+man temple	5	0.41666667
+manager	6	0.50000000
+managers	10	0.45454545
+manufacturers	10	0.45454545
+matches	11	0.50000000
+matches form	11	0.50000000
+matches form forgot	11	0.50000000
+matches gdpr	11	0.50000000
+matches gdpr consent	11	0.50000000
+matches kth	11	0.50000000
+matches kth user	11	0.50000000
+materials	12	0.62121212
+maxseconds	11	0.50000000
+mentioned	10	0.45454545
+menu	11	0.50000000
+menu function	11	0.50000000
+menu function var	11	0.50000000
+menu null	11	0.50000000
+menu settings	11	0.50000000
+menu settings sub	11	0.50000000
+menu var	11	0.50000000
+menuusermobile	11	0.50000000
+menuusermobile function	11	0.50000000
+menuusermobile function function	11	0.50000000
+mep	10	0.45454545
+mep hvac	10	0.45454545
+message	12	0.58333333
+message catch	11	0.50000000
+message catch function	11	0.50000000
+message document	11	0.50000000
+message document queryselector	11	0.50000000
+messages	11	0.50000000
+messages classlist	11	0.50000000
+messages classlist remove	11	0.50000000
+metaverse	10	0.45454545
+method	12	0.58333333
+method post	11	0.50000000
+method post body	11	0.50000000
+method post headers	11	0.50000000
+mies	11	0.53787879
+mies van	11	0.53787879
+mies van der	11	0.53787879
+minimal	11	0.50000000
+minimal true	11	0.50000000
+minimal true fetch	11	0.50000000
+minutes	11	0.50000000
+mobile	12	0.58333333
+mobile backdrop	11	0.50000000
+mobile innerhtml	11	0.50000000
+mobile item	11	0.50000000
+mobile item afd	11	0.50000000
+mobile item var	11	0.50000000
+mobile kth	11	0.50000000
+mobile kth user	11	0.50000000
+mobile label	11	0.50000000
+mobile list	11	0.50000000
+mobile list kth	11	0.50000000
+mobile list var	11	0.50000000
+mobile menu	11	0.50000000
+mobile menu settings	11	0.50000000
+mobile show	11	0.50000000
+mobile style	11	0.50000000
+mobile style display	11	0.50000000
+modal	11	0.50000000
+modal content	11	0.50000000
+modal document	11	0.50000000
+modal document body	11	0.50000000
+modal error	11	0.50000000
+modal kth	11	0.50000000
+modal kth validation	11	0.50000000
+modal show	11	0.50000000
+modal show else	11	0.50000000
+modal success	11	0.50000000
+modal wrap	11	0.50000000
+modal wrap afd	11	0.50000000
+modal wrap center	11	0.50000000
+modalopened	11	0.50000000
+month	6	0.50000000
+month dezeen	6	0.50000000
+monthly	10	0.45454545
+monthly topics	10	0.45454545
+more	8	0.59090909
+more details	6	0.50000000
+more details please	6	0.50000000
+moreresend	11	0.50000000
+most	6	0.50000000
+most important	6	0.50000000
+most important news	6	0.50000000
+most popular	6	0.50000000
+most popular newsletter	6	0.50000000
+most sustainable	5	0.41666667
+most sustainable neighbourhood	5	0.41666667
+most talked	6	0.50000000
+most talked about	6	0.50000000
+mouthfeels	5	0.41666667
+msg	11	0.50000000
+msg var	11	0.50000000
+multiple	11	0.50000000
+multiple fav	11	0.50000000
+must	8	0.55303030
+myarchdaily	11	0.50000000
+myarchdaily multiple	11	0.50000000
+myarchdaily multiple fav	11	0.50000000
+name	11	0.50000000
+name about	11	0.50000000
+name avatar	11	0.50000000
+name clonenode	11	0.50000000
+name main	11	0.50000000
+name main menu	11	0.50000000
+nav	11	0.50000000
+nav mobile	11	0.50000000
+nav mobile item	11	0.50000000
+nav mobile label	11	0.50000000
+nav mobile list	11	0.50000000
+nav mobile menu	11	0.50000000
+nav user	11	0.50000000
+neighbourhood	5	0.41666667
+nendo	5	0.41666667
+nendo designs	5	0.41666667
+nendo designs beer	5	0.41666667
+never	6	0.50000000
+never give	6	0.50000000
+new	17	1.00000000
+new date	11	0.50000000
+new date gettime	11	0.50000000
+new dezeen	6	0.50000000
+new domparser	11	0.50000000
+new domparser parsefromstring	11	0.50000000
+new error	11	0.50000000
+new error something	11	0.50000000
+new event	11	0.50000000
+new event kenneth	11	0.50000000
+new formdata	11	0.50000000
+new user	11	0.50000000
+new user email	11	0.50000000
+news	16	0.95454545
+news about	6	0.50000000
+news highlights	6	0.50000000
+news highlights plus	6	0.50000000
+news topics	10	0.45454545
+newsletter	17	1.00000000
+newsletter containing	6	0.50000000
+newsletter formerly	6	0.50000000
+newsletter formerly known	6	0.50000000
+newsletters	14	0.86363636
+next	7	0.54545455
+next story	6	0.50000000
+nft	11	0.50000000
+nft local	11	0.50000000
+nft local sales	11	0.50000000
+none	11	0.50000000
+none window	11	0.50000000
+none window getcomputedstyle	11	0.50000000
+notice	6	0.50000000
+notification	11	0.50000000
+notification dot	11	0.50000000
+notification dot mobile	11	0.50000000
+notification dot style	11	0.50000000
+notifications	11	0.50000000
+notified	11	0.50000000
+notified document	11	0.50000000
+notified document queryselector	11	0.50000000
+notifyuser	11	0.50000000
+notifyuser function	11	0.50000000
+now	8	0.36363636
+now receive	8	0.36363636
+now receive updates	8	0.36363636
+nrd	11	0.50000000
+nrd gallery	11	0.50000000
+nrd gallery zoom	11	0.50000000
+nrd save	11	0.50000000
+nterms	11	0.50000000
+null	11	0.50000000
+null display	11	0.50000000
+null display document	11	0.50000000
+null occupation	11	0.50000000
+null occupation popup	11	0.50000000
+null return	11	0.50000000
+object	11	0.50000000
+object typeof	11	0.50000000
+object typeof json	11	0.50000000
+occasional	6	0.50000000
+occasional news	6	0.50000000
+occasional updates	6	0.50000000
+occupation	11	0.50000000
+occupation email	11	0.50000000
+occupation popup	11	0.50000000
+occupation popup shown	11	0.50000000
+occupation popup shows	11	0.50000000
+ocupation	11	0.50000000
+ocupation website	11	0.50000000
+office	14	0.75000000
+office photographer	10	0.45454545
+office photographer mentioned	10	0.45454545
+offices	10	0.45454545
+oldest	9	0.40909091
+one	7	0.54545455
+only	6	0.50000000
+only use	6	0.50000000
+open	13	0.66666667
+open document	11	0.50000000
+open document addeventlistener	11	0.50000000
+openwelcome	11	0.50000000
+opinion	6	0.50000000
+opinion pieces	6	0.50000000
+original	6	0.50000000
+original feature	6	0.50000000
+original feature articles	6	0.50000000
+out	13	0.66666667
+outerhtml	11	0.50000000
+outerhtml var	11	0.50000000
+outfits	5	0.41666667
+outfits austin	5	0.41666667
+outfits austin jewellery	5	0.41666667
+padding	11	0.50000000
+padding body	11	0.50000000
+padding body document	11	0.50000000
+padding body var	11	0.50000000
+page	6	0.50000000
+page read	6	0.50000000
+parentnode	11	0.50000000
+parentnode removechild	11	0.50000000
+paris	5	0.41666667
+paris apartment	5	0.41666667
+parse	11	0.50000000
+parsefromstring	11	0.50000000
+parseint	11	0.50000000
+password	11	0.50000000
+pathways	5	0.41666667
+pavilions	6	0.50000000
+personalize	8	0.36363636
+photographer	11	0.53787879
+photographer mentioned	10	0.45454545
+pieces	6	0.50000000
+pink	6	0.50000000
+pink walls	5	0.41666667
+pinterest	11	0.50000000
+pinterest birth	11	0.50000000
+pinterest birth date	11	0.50000000
+place	6	0.50000000
+place around	6	0.50000000
+planners	10	0.45454545
+please	8	0.59090909
+please check	6	0.50000000
+please see	6	0.50000000
+plus	6	0.50000000
+plus occasional	6	0.50000000
+plus occasional news	6	0.50000000
+plus occasional updates	6	0.50000000
+podcasts	6	0.50000000
+policy	17	1.00000000
+policy var	11	0.50000000
+popular	6	0.50000000
+popular newsletter	6	0.50000000
+popular newsletter formerly	6	0.50000000
+populatemobilemenu	11	0.50000000
+populatemobilemenu function	11	0.50000000
+popup	11	0.50000000
+popup shown	11	0.50000000
+popup shows	11	0.50000000
+popup shows new	11	0.50000000
+popup shows null	11	0.50000000
+post	12	0.58333333
+post body	11	0.50000000
+post body json	11	0.50000000
+post headers	11	0.50000000
+potentialanswer	11	0.50000000
+potentialtoken	11	0.50000000
+preferences	6	0.50000000
+prefix	5	0.41666667
+prefix must	5	0.41666667
+prepend	11	0.50000000
+prepend api	11	0.50000000
+preventdefault	11	0.50000000
+preventdefault var	11	0.50000000
+pritzker	10	0.45454545
+pritzker prize	10	0.45454545
+privacy	17	1.00000000
+privacy notice	6	0.50000000
+privacy policy	11	0.50000000
+prize	10	0.45454545
+products	11	0.53787879
+products bim	10	0.45454545
+products bim professionals	10	0.45454545
+professional	11	0.50000000
+professional user	11	0.50000000
+professionals	11	0.50000000
+professionals news	10	0.45454545
+profile	12	0.58333333
+profile type	11	0.50000000
+profile uri	11	0.50000000
+profile uri minimal	11	0.50000000
+programme	6	0.50000000
+programme including	6	0.50000000
+programme including entry	6	0.50000000
+project	17	1.00000000
+project advertise	10	0.45454545
+project advertise architonic	10	0.45454545
+project images	10	0.45454545
+project london	6	0.50000000
+project managers	10	0.45454545
+projects	14	0.75000000
+projects images	10	0.45454545
+projects images products	10	0.45454545
+promise	11	0.50000000
+promise reject	11	0.50000000
+promise reject bind	11	0.50000000
+protected	6	0.50000000
+provides	6	0.50000000
+provides three	5	0.41666667
+provides three different	5	0.41666667
+public	10	0.45454545
+public architecture	10	0.45454545
+publications	10	0.45454545
+queryselector	11	0.50000000
+queryselector body	11	0.50000000
+queryselector kenneth	11	0.50000000
+queryselector kenneth embedded	11	0.50000000
+queryselector kenneth root	11	0.50000000
+queryselector kth	11	0.50000000
+queryselector kth banner	11	0.50000000
+queryselector kth notification	11	0.50000000
+queryselector kth subscribe	11	0.50000000
+queryselector kth subscription	11	0.50000000
+queryselector kth toast	11	0.50000000
+queryselector kth user	11	0.50000000
+queryselector messages	11	0.50000000
+queryselector messages classlist	11	0.50000000
+queryselector new	11	0.50000000
+queryselector new user	11	0.50000000
+queryselectorall	11	0.50000000
+queryselectorall acordeon	11	0.50000000
+queryselectorall acordeon category	11	0.50000000
+queryselectorall myarchdaily	11	0.50000000
+queryselectorall myarchdaily multiple	11	0.50000000
+querystring	11	0.50000000
+querystring campaign	11	0.50000000
+querystring token	11	0.50000000
+querystring token campaign	11	0.50000000
+quick	11	0.50000000
+quick reminder	11	0.50000000
+reach	11	0.50000000
+read	6	0.50000000
+read more	6	0.50000000
+reader	6	0.50000000
+reader comments	6	0.50000000
+receive	14	0.86363636
+receive updates	8	0.36363636
+receive updates based	8	0.36363636
+recent	6	0.50000000
+red	6	0.50000000
+red theory	6	0.50000000
+redirect	11	0.50000000
+redirect uri	11	0.50000000
+redirect uri window	11	0.50000000
+references	5	0.41666667
+references pathways	5	0.41666667
+refine	6	0.50000000
+refurbishment	11	0.53787879
+register	11	0.50000000
+register click	11	0.50000000
+reject	11	0.50000000
+reject bind	11	0.50000000
+reject bind promise	11	0.50000000
+related	6	0.50000000
+related events	6	0.50000000
+related events taking	6	0.50000000
+reload	11	0.50000000
+reminder	11	0.50000000
+remove	11	0.50000000
+remove afd	11	0.50000000
+remove afd hide	11	0.50000000
+remove kenneth	11	0.50000000
+remove kenneth modal	11	0.50000000
+remove kth	11	0.50000000
+remove kth toast	11	0.50000000
+remove kth user	11	0.50000000
+removechild	11	0.50000000
+removeconsentelements	11	0.50000000
+removeconsentelements function	11	0.50000000
+removeconsentelements function var	11	0.50000000
+removeeventlistener	11	0.50000000
+removeeventlistener swiped	11	0.50000000
+removeeventlistener swiped down	11	0.50000000
+rendered	11	0.50000000
+rendered catch	11	0.50000000
+rendered catch function	11	0.50000000
+rendered else	11	0.50000000
+rendered else var	11	0.50000000
+rendered function	11	0.50000000
+rendered var	11	0.50000000
+rendered var menuusermobile	11	0.50000000
+renovations	6	0.46212121
+replace	11	0.50000000
+replace http	11	0.50000000
+replace http https	11	0.50000000
+replaceimage	11	0.50000000
+replaceimage tofallback	11	0.50000000
+replaceimage tofallback afd	11	0.50000000
+replaceimage tofallback kth	11	0.50000000
+requested	6	0.50000000
+resend	11	0.50000000
+resend confirmation	11	0.50000000
+resend confirmation email	11	0.50000000
+resend validation	11	0.50000000
+resend validation email	11	0.50000000
+reserved	10	0.45454545
+reserved archdaily	10	0.45454545
+reset	9	0.40909091
+residential	16	0.95454545
+residential architecture	16	0.95454545
+resource	11	0.50000000
+restoration	5	0.41666667
+restores	5	0.41666667
+restores haussmann	5	0.41666667
+restores haussmann era	5	0.41666667
+results	6	0.50000000
+retina	6	0.50000000
+return	11	0.50000000
+return replaceimage	11	0.50000000
+return replaceimage tofallback	11	0.50000000
+rhs	6	0.50000000
+rhs image	6	0.50000000
+rhs image retina	6	0.50000000
+rica	10	0.45454545
+rice	5	0.41666667
+rights	10	0.45454545
+rights reserved	10	0.45454545
+rights reserved archdaily	10	0.45454545
+robert	6	0.50000000
+robert angell	6	0.50000000
+robert angell design	6	0.50000000
+rohe	12	0.62121212
+rohe award	12	0.62121212
+rooms	6	0.50000000
+root	11	0.50000000
+root mobile	11	0.50000000
+root mobile innerhtml	11	0.50000000
+root simple	11	0.50000000
+root simple document	11	0.50000000
+root simple innerhtml	11	0.50000000
+rss	10	0.45454545
+sabater	5	0.41666667
+sabater house	5	0.41666667
+said	6	0.50000000
+sales	11	0.50000000
+sales contact	11	0.50000000
+sales contact var	11	0.50000000
+sales foreach	11	0.50000000
+sales foreach function	11	0.50000000
+sales length	11	0.50000000
+sales length document	11	0.50000000
+save	11	0.50000000
+says	6	0.50000000
+says ludwig	5	0.41666667
+says ludwig godefroy	5	0.41666667
+school	6	0.50000000
+school shows	6	0.50000000
+scrutiny	5	0.41666667
+search	6	0.50000000
+search results	6	0.50000000
+second	12	0.58333333
+see	6	0.50000000
+selection	6	0.50000000
+selector	11	0.50000000
+send	17	1.00000000
+send event	11	0.50000000
+send event register	11	0.50000000
+sent	7	0.54545455
+sent every	6	0.50000000
+sent every thursday	6	0.50000000
+sent every tuesday	6	0.50000000
+services	6	0.50000000
+setattribute	11	0.50000000
+setattribute data	11	0.50000000
+setattribute data insights	11	0.50000000
+setcurrentuser	11	0.50000000
+setcurrentuser function	11	0.50000000
+setkennethrootwidth	11	0.50000000
+setkennethrootwidth catch	11	0.50000000
+setkennethrootwidth catch function	11	0.50000000
+setpageviewsstorage	11	0.50000000
+setpageviewsstorage document	11	0.50000000
+setpageviewsstorage document queryselector	11	0.50000000
+settimeout	11	0.50000000
+settimeout function	11	0.50000000
+settings	11	0.50000000
+settings mobile	11	0.50000000
+settings mobile menu	11	0.50000000
+settings sub	11	0.50000000
+settings sub first	11	0.50000000
+settings sub second	11	0.50000000
+shades	5	0.41666667
+shaping	6	0.50000000
+shaping architecture	6	0.50000000
+share	10	0.68181818
+shortly	6	0.50000000
+shortly receive	6	0.50000000
+show	12	0.58333333
+show else	11	0.50000000
+show else var	11	0.50000000
+show nrd	11	0.50000000
+show nrd gallery	11	0.50000000
+showconfirmationalert	11	0.50000000
+showconfirmationalert document	11	0.50000000
+showconfirmationalert document queryselector	11	0.50000000
+showmessage	11	0.50000000
+showmessage forgot	11	0.50000000
+showmessage forgot messages	11	0.50000000
+showmessage function	11	0.50000000
+showmodal	11	0.50000000
+shown	11	0.50000000
+showroom	6	0.50000000
+shows	17	1.00000000
+shows new	11	0.50000000
+shows new date	11	0.50000000
+shows null	11	0.50000000
+sign	11	0.50000000
+signup	11	0.50000000
+signup form	11	0.50000000
+signup return	11	0.50000000
+signup src	11	0.50000000
+signup src auto	11	0.50000000
+signup src embedded	11	0.50000000
+signup src nft	11	0.50000000
+signup src nrd	11	0.50000000
+silvestre	5	0.41666667
+silvestre arquitectos	5	0.41666667
+silvestre arquitectos references	5	0.41666667
+simple	16	0.91666667
+simple document	11	0.50000000
+simple document queryselector	11	0.50000000
+simple innerhtml	11	0.50000000
+simple innerhtml window	11	0.50000000
+site	12	0.58333333
+site fetch	11	0.50000000
+site return	11	0.50000000
+site sign	11	0.50000000
+site split	11	0.50000000
+site undefined	11	0.50000000
+site undefined return	11	0.50000000
+skyscraper	5	0.41666667
+skyscrapers	6	0.50000000
+slice	11	0.50000000
+social	5	0.34090909
+some	5	0.41666667
+some healthy	5	0.41666667
+some healthy scrutiny	5	0.41666667
+something	13	0.66666667
+something went	11	0.50000000
+something went wrong	11	0.50000000
+sort	9	0.40909091
+space	5	0.41666667
+spain	5	0.41666667
+spam	11	0.50000000
+spam email	11	0.50000000
+spam email subject	11	0.50000000
+split	11	0.50000000
+src	11	0.50000000
+src auto	11	0.50000000
+src auto open	11	0.50000000
+src embedded	11	0.50000000
+src embedded window	11	0.50000000
+src nft	11	0.50000000
+src nft local	11	0.50000000
+src nrd	11	0.50000000
+src nrd gallery	11	0.50000000
+src nrd save	11	0.50000000
+start	9	0.44696970
+start following	8	0.36363636
+started	10	0.53030303
+started following	8	0.36363636
+station	5	0.41666667
+stay	9	0.44696970
+steps	11	0.50000000
+steps data	11	0.50000000
+steps data name	11	0.50000000
+still	13	0.66666667
+store	15	0.87121212
+stories	6	0.50000000
+stories plus	6	0.50000000
+stories plus occasional	6	0.50000000
+stories shaping	6	0.50000000
+stories shaping architecture	6	0.50000000
+story	6	0.50000000
+stream	8	0.36363636
+stringify	11	0.50000000
+stringify email	11	0.50000000
+studio	6	0.50000000
+studio outfits	5	0.41666667
+studio outfits austin	5	0.41666667
+style	12	0.58333333
+style animation	11	0.50000000
+style animation fadein	11	0.50000000
+style display	11	0.50000000
+style display block	11	0.50000000
+style display none	11	0.50000000
+sub	12	0.58333333
+sub first	11	0.50000000
+sub second	11	0.50000000
+subject	12	0.58333333
+subject activate	11	0.50000000
+submit	17	1.00000000
+submit function	11	0.50000000
+subscribe	17	1.00000000
+subscribe button	11	0.50000000
+subscribe button addeventlistener	11	0.50000000
+subscribe button document	11	0.50000000
+subscribe button var	11	0.50000000
+subscription	11	0.50000000
+subscription banner	11	0.50000000
+subscription banner home	11	0.50000000
+subscription full	11	0.50000000
+subscription full name	11	0.50000000
+success	12	0.58333333
+successful	11	0.50000000
+successful login	11	0.50000000
+successful login document	11	0.50000000
+successful login function	11	0.50000000
+sure	11	0.50000000
+survey	12	0.58333333
+survey function	11	0.50000000
+sustainability	11	0.53787879
+sustainable	5	0.41666667
+sustainable neighbourhood	5	0.41666667
+swiped	11	0.50000000
+swiped down	11	0.50000000
+take	11	0.50000000
+taken	5	0.41666667
+taking	6	0.50000000
+taking place	6	0.50000000
+taking place around	6	0.50000000
+talked	6	0.50000000
+talked about	6	0.50000000
+talked about stories	6	0.50000000
+talks	6	0.50000000
+target	11	0.50000000
+target matches	11	0.50000000
+target matches form	11	0.50000000
+target matches gdpr	11	0.50000000
+target matches kth	11	0.50000000
+tdo	6	0.50000000
+technology	11	0.53787879
+template	11	0.50000000
+temple	5	0.41666667
+ten	6	0.50000000
+ten rooms	6	0.50000000
+terms	11	0.50000000
+text	11	0.50000000
+text html	11	0.50000000
+text html var	11	0.50000000
+textcontent	11	0.50000000
+textcontent bookmarks	11	0.50000000
+textcontent folders	11	0.50000000
+thank	7	0.54545455
+theory	6	0.50000000
+thompson	6	0.50000000
+three	6	0.50000000
+three different	5	0.41666667
+three different mouthfeels	5	0.41666667
+throw	11	0.50000000
+throw new	11	0.50000000
+throw new error	11	0.50000000
+thursday	6	0.50000000
+timber	6	0.50000000
+time	6	0.50000000
+title	6	0.50000000
+toast	11	0.50000000
+toast padding	11	0.50000000
+toast padding body	11	0.50000000
+tofallback	11	0.50000000
+tofallback afd	11	0.50000000
+tofallback afd avatar	11	0.50000000
+tofallback afd user	11	0.50000000
+tofallback kth	11	0.50000000
+tofallback kth user	11	0.50000000
+token	11	0.50000000
+token campaign	11	0.50000000
+token campaign querystring	11	0.50000000
+token null	11	0.50000000
+token potentialanswer	11	0.50000000
+token querystring	11	0.50000000
+token querystring token	11	0.50000000
+token subscription	11	0.50000000
+top	16	0.95454545
+topics	10	0.45454545
+touppercase	11	0.50000000
+trackformevent	11	0.50000000
+trackformevent click	11	0.50000000
+trackformevent click nrd	11	0.50000000
+trackformevent show	11	0.50000000
+trackformevent show nrd	11	0.50000000
+transform	5	0.41666667
+true	12	0.58333333
+true fetch	11	0.50000000
+try	11	0.50000000
+tuesday	6	0.50000000
+twitter	11	0.50000000
+twitter instagram	11	0.50000000
+type	11	0.50000000
+type application	11	0.50000000
+type application json	11	0.50000000
+typeof	11	0.50000000
+typeof json	11	0.50000000
+typeof json parse	11	0.50000000
+u2715	11	0.50000000
+undefined	11	0.50000000
+undefined fetch	11	0.50000000
+undefined function	11	0.50000000
+undefined function var	11	0.50000000
+undefined return	11	0.50000000
+undefined undefined	11	0.50000000
+undefined undefined function	11	0.50000000
+unexpected	6	0.50000000
+unexpected red	6	0.50000000
+unexpected red theory	6	0.50000000
+unsubscribe	6	0.50000000
+unsubscribe link	6	0.50000000
+updated	11	0.50000000
+updates	14	0.86363636
+updates based	8	0.36363636
+upper	11	0.50000000
+upper menu	11	0.50000000
+upper menu function	11	0.50000000
+upper menu null	11	0.50000000
+upper menu var	11	0.50000000
+urban	11	0.53787879
+urban planners	10	0.45454545
+urbanism	12	0.62121212
+uri	11	0.50000000
+uri method	11	0.50000000
+uri method post	11	0.50000000
+uri minimal	11	0.50000000
+uri site	11	0.50000000
+uri window	11	0.50000000
+uri window location	11	0.50000000
+use	17	1.00000000
+use cookie	11	0.50000000
+use privacy	11	0.50000000
+use privacy policy	11	0.50000000
+use vibrant	5	0.41666667
+use vibrant shades	5	0.41666667
+user	11	0.50000000
+user avatar	11	0.50000000
+user avatar clonenode	11	0.50000000
+user doesn	7	0.31818182
+user dropdown	11	0.50000000
+user dropdown item	11	0.50000000
+user dropdown mobile	11	0.50000000
+user email	11	0.50000000
+user email function	11	0.50000000
+user email value	11	0.50000000
+user mobile	11	0.50000000
+user mobile list	11	0.50000000
+user name	11	0.50000000
+user name clonenode	11	0.50000000
+user signup	11	0.50000000
+user signup return	11	0.50000000
+users	10	0.45454545
+vacancies	6	0.50000000
+vacancies advertised	6	0.50000000
+valencia	10	0.45454545
+validation	11	0.50000000
+validation email	11	0.50000000
+validation email modal	11	0.50000000
+validation item	11	0.50000000
+value	11	0.50000000
+value document	11	0.50000000
+value document queryselector	11	0.50000000
+van	14	0.78787879
+van der	12	0.62121212
+van der rohe	12	0.62121212
+var	11	0.50000000
+var menuusermobile	11	0.50000000
+var menuusermobile function	11	0.50000000
+var survey	11	0.50000000
+var survey function	11	0.50000000
+venice	10	0.45454545
+venice architecture	10	0.45454545
+venice architecture biennale	10	0.45454545
+venice art	10	0.45454545
+venice art biennale	10	0.45454545
+very	6	0.50000000
+very simple	5	0.41666667
+vibrant	5	0.41666667
+vibrant shades	5	0.41666667
+videos	16	0.95454545
+vimeo	10	0.45454545
+visit	6	0.50000000
+void	11	0.50000000
+void document	11	0.50000000
+void document queryselector	11	0.50000000
+void replaceimage	11	0.50000000
+void replaceimage tofallback	11	0.50000000
+walls	6	0.50000000
+want	14	0.75000000
+website	11	0.50000000
+website facebook	11	0.50000000
+weekly	6	0.50000000
+weekly sent	6	0.50000000
+weekly sent every	6	0.50000000
+weekly updates	6	0.50000000
+welcome	6	0.50000000
+welcome email	6	0.50000000
+went	11	0.50000000
+went wrong	11	0.50000000
+winding	5	0.41666667
+winding sabater	5	0.41666667
+winding sabater house	5	0.41666667
+window	12	0.58333333
+window adinsights	11	0.50000000
+window adinsights document	11	0.50000000
+window getcomputedstyle	11	0.50000000
+window localstorage	11	0.50000000
+window localstorage kenneth	11	0.50000000
+window localstorage kth	11	0.50000000
+window location	11	0.50000000
+window location href	11	0.50000000
+window location reload	11	0.50000000
+without	6	0.50000000
+work	15	0.83333333
+world	16	0.95454545
+world design	10	0.45454545
+world design capital	10	0.45454545
+world plus	6	0.50000000
+world plus occasional	6	0.50000000
+wrap	11	0.50000000
+wrap afd	11	0.50000000
+wrap afd modal	11	0.50000000
+wrap center	11	0.50000000
+wrong	11	0.50000000
+xico	10	0.45454545
+year	13	0.70454545
+youtube	10	0.45454545
+zoom	11	0.50000000
+zoom btn	11	0.50000000
+zoom btn document	11	0.50000000
+zoom foreach	11	0.50000000
+zoom foreach function	11	0.50000000
+zoom length	11	0.50000000

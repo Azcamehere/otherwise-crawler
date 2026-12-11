@@ -1,0 +1,36 @@
+{
+  "documents": 7940,
+  "fields": [
+    {
+      "sector": "business",
+      "field": "economics",
+      "documents": 5440,
+      "nodes": 5485,
+      "edges": 13067,
+      "nonempty_vectors": 3057
+    },
+    {
+      "sector": "business",
+      "field": "finance",
+      "documents": 2000,
+      "nodes": 2147,
+      "edges": 4520,
+      "nonempty_vectors": 1234
+    },
+    {
+      "sector": "business",
+      "field": "innovation_and_entrepreneurship",
+      "documents": 500,
+      "nodes": 630,
+      "edges": 783,
+      "nonempty_vectors": 347
+    }
+  ],
+  "min_df": 2,
+  "window": 8,
+  "vector_method": "L2-normalized sparse positive-PMI weighted context adjacency",
+  "raw_text_retained": false,
+  "record_kind": "title",
+  "method": "corpus_graph.py local-context count; exact-text deduplication; equal subfield rates; sparse PPMI",
+  "source_revision": "167f6b267236683d3857537c187c7424075c17c6"
+}

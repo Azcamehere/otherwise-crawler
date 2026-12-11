@@ -1,0 +1,794 @@
+left	right	document_frequency	balanced_rate	context_ppmi
+about	imf	5	0.50000000	3.10358967
+access	financial	5	0.50000000	3.79673685
+access	survey	5	0.50000000	5.58849632
+access survey	financial	5	0.50000000	4.48988403
+additional	data	5	0.50000000	3.88374823
+additional	data sources	5	0.50000000	6.28164350
+additional	sources	5	0.50000000	5.18303121
+additional data	sources	5	0.50000000	6.28164350
+advanced	publications	5	0.50000000	4.38452351
+advanced	search	5	0.50000000	5.58849632
+advanced search	publications	5	0.50000000	5.07767070
+ais	fran	6	0.75000000	6.97479068
+alert	scam	5	0.50000000	7.38025579
+all	fund	5	0.50000000	2.34981787
+all	international	5	0.50000000	1.83899224
+all	international monetary	5	0.50000000	2.34981787
+all	international monetary fund	5	0.50000000	2.75528298
+all	monetary	5	0.50000000	2.24445735
+all	monetary fund	5	0.50000000	2.60113230
+all	news	5	0.50000000	4.54704244
+all	notes	5	0.50000000	2.14914717
+all	notes series	5	0.50000000	3.44843016
+all	reserved	5	0.50000000	2.06213579
+all	rights	5	0.50000000	2.24445735
+all	rights reserved	5	0.50000000	2.34981787
+all	series	5	0.50000000	2.60113230
+all	staff	5	0.50000000	2.46760090
+all	staff notes	5	0.50000000	3.85389526
+all	staff notes series	5	0.50000000	4.54704244
+all	topics	5	0.50000000	4.54704244
+all rights	fund	5	0.50000000	3.23712106
+all rights	international	5	0.50000000	2.72629544
+all rights	international monetary	5	0.50000000	3.23712106
+all rights	international monetary fund	5	0.50000000	3.64258617
+all rights	monetary	5	0.50000000	3.13176055
+all rights	monetary fund	5	0.50000000	3.48843549
+all rights	reserved	5	0.50000000	2.94943899
+all rights reserved	fund	5	0.50000000	3.39127174
+all rights reserved	international	5	0.50000000	2.88044612
+all rights reserved	international monetary	5	0.50000000	3.39127174
+all rights reserved	international monetary fund	5	0.50000000	3.79673685
+all rights reserved	monetary	5	0.50000000	3.28591123
+all rights reserved	monetary fund	5	0.50000000	3.64258617
+all staff	notes	5	0.50000000	3.88374823
+all staff	notes series	5	0.50000000	5.18303121
+all staff	series	5	0.50000000	4.33573335
+all staff notes	series	5	0.50000000	5.43434564
+america	central	5	0.50000000	2.14914717
+america	dominican	5	0.50000000	2.41741116
+america	dominican republic	5	0.50000000	2.58446524
+america	imf	5	0.50000000	0.70569440
+america	imf regional	5	0.50000000	2.49745387
+america	imf regional office	5	0.50000000	2.58446524
+america	office	5	0.50000000	1.63245643
+america	panama	5	0.50000000	2.49745387
+america	regional	5	0.50000000	2.20977179
+america	regional office	5	0.50000000	2.49745387
+america	republic	5	0.50000000	2.45663187
+america panama	central	5	0.50000000	2.24445735
+america panama	dominican	5	0.50000000	2.51272134
+america panama	dominican republic	5	0.50000000	2.67977542
+america panama	imf	5	0.50000000	0.80100458
+america panama	imf regional	5	0.50000000	2.59276405
+america panama	imf regional office	5	0.50000000	2.67977542
+america panama	office	5	0.50000000	1.72776661
+america panama	regional	5	0.50000000	2.30508197
+america panama	regional office	5	0.50000000	2.59276405
+america panama	republic	5	0.50000000	2.55194205
+analytical	notes	5	0.50000000	4.98236052
+annual	conference	5	0.50000000	4.33573335
+annual	meetings	5	0.50000000	4.04805128
+annual	report	5	0.50000000	3.13176055
+annual	research	5	0.50000000	4.04805128
+annual	research conference	5	0.50000000	5.43434564
+annual	spring	5	0.50000000	4.74119846
+annual	spring meetings	5	0.50000000	5.43434564
+annual research	conference	5	0.50000000	6.28164350
+archives	imf	5	0.50000000	3.10358967
+article	consultations	5	0.50000000	7.38025579
+asia	central	5	0.50000000	2.14914717
+asia	east	5	0.50000000	3.59606615
+asia	imf	5	0.50000000	0.70569440
+asia	imf regional	5	0.50000000	2.49745387
+asia	imf regional office	5	0.50000000	2.58446524
+asia	middle	5	0.50000000	3.59606615
+asia	middle east	5	0.50000000	3.88374823
+asia	office	5	0.50000000	1.63245643
+asia	pacific	5	0.50000000	2.78513594
+asia	regional	5	0.50000000	2.20977179
+asia	regional office	5	0.50000000	2.49745387
+assessment	financial	5	0.50000000	2.69812456
+assessment	financial sector	5	0.50000000	3.79673685
+assessment	fsap	5	0.50000000	3.39127174
+assessment	program	5	0.50000000	3.64258617
+assessment	program fsap	5	0.50000000	3.79673685
+assessment	sector	5	0.50000000	3.39127174
+assessment program	financial	5	0.50000000	3.10358967
+assessment program	financial sector	5	0.50000000	4.20220196
+assessment program	fsap	5	0.50000000	3.79673685
+assessment program	sector	5	0.50000000	3.79673685
+assessment program fsap	financial	5	0.50000000	3.39127174
+assessment program fsap	financial sector	5	0.50000000	4.48988403
+assessment program fsap	sector	5	0.50000000	4.08441892
+assistance	high	5	0.50000000	2.51272134
+assistance	high level	5	0.50000000	2.88044612
+assistance	high level summary	5	0.50000000	3.28591123
+assistance	level	5	0.50000000	2.67977542
+assistance	level summary	5	0.50000000	3.13176055
+assistance	level summary technical	5	0.50000000	3.69137633
+assistance	reports	5	0.50000000	2.13323172
+assistance	summary	5	0.50000000	2.88044612
+assistance	summary technical	5	0.50000000	3.28591123
+assistance	technical	5	0.50000000	2.88044612
+assistance reports	high	5	0.50000000	2.61808185
+assistance reports	high level	5	0.50000000	2.98580663
+assistance reports	high level summary	5	0.50000000	3.39127174
+assistance reports	level	5	0.50000000	2.78513594
+assistance reports	level summary	5	0.50000000	3.23712106
+assistance reports	level summary technical	5	0.50000000	3.79673685
+assistance reports	summary	5	0.50000000	2.98580663
+assistance reports	summary technical	5	0.50000000	3.39127174
+assistance reports	technical	5	0.50000000	2.98580663
+board	governors	5	0.50000000	2.88044612
+board	imf	5	0.50000000	0.80100458
+board	imf members	5	0.50000000	3.28591123
+board	imf members quotas	5	0.50000000	3.46823278
+board	members	5	0.50000000	3.13176055
+board	members quotas	5	0.50000000	3.28591123
+board	power	5	0.50000000	2.88044612
+board	quotas	5	0.50000000	2.99822915
+board	voting	5	0.50000000	2.88044612
+board	voting power	5	0.50000000	2.99822915
+bookstore	imf	5	0.50000000	3.10358967
+brand	imf	5	0.50000000	3.10358967
+briefings	press	5	0.50000000	4.89534914
+brussels	europe	5	0.50000000	4.04805128
+brussels	europe office	5	0.50000000	4.33573335
+brussels	imf	5	0.50000000	1.15767952
+brussels	imf europe	5	0.50000000	4.33573335
+brussels	imf europe office	5	0.50000000	4.74119846
+brussels	office	5	0.50000000	2.08444155
+brussels	paris	5	0.50000000	3.48843549
+capacity	cdot	5	0.50000000	3.06276767
+capacity	development	6	0.75000000	3.75591486
+capacity	development office	5	0.50000000	3.57359330
+capacity	imf	5	0.50000000	1.08868665
+capacity	office	5	0.50000000	2.01544868
+capacity	thailand	5	0.50000000	3.06276767
+capacity	thailand cdot	5	0.50000000	3.16812819
+capacity development	cdot	5	0.50000000	3.46823278
+capacity development	imf	5	0.50000000	1.49415176
+capacity development	office	5	0.50000000	2.42091379
+capacity development	thailand	5	0.50000000	3.46823278
+capacity development	thailand cdot	5	0.50000000	3.57359330
+capacity development office	cdot	5	0.50000000	3.69137633
+capacity development office	imf	5	0.50000000	1.71729531
+capacity development office	thailand	5	0.50000000	3.69137633
+capacity development office	thailand cdot	5	0.50000000	3.79673685
+caribbean	currency	5	0.50000000	2.66175692
+caribbean	currency union	5	0.50000000	4.04805128
+caribbean	currency union eccu	5	0.50000000	4.33573335
+caribbean	eastern	5	0.50000000	3.23712106
+caribbean	eccu	5	0.50000000	3.23712106
+caribbean	union	5	0.50000000	3.48843549
+caribbean	union eccu	5	0.50000000	3.64258617
+caribbean currency	eastern	5	0.50000000	3.79673685
+caribbean currency	eccu	5	0.50000000	3.79673685
+caribbean currency	union	5	0.50000000	4.04805128
+caribbean currency	union eccu	5	0.50000000	4.20220196
+caribbean currency union	eastern	5	0.50000000	4.48988403
+caribbean currency union	eccu	5	0.50000000	4.48988403
+catalog	digital	5	0.50000000	5.18303121
+catalog	digital training	5	0.50000000	6.28164350
+catalog	training	5	0.50000000	5.18303121
+cdot	development	5	0.50000000	3.06276767
+cdot	development office	5	0.50000000	3.28591123
+cdot	imf	5	0.50000000	0.80100458
+cdot	imf capacity	5	0.50000000	3.28591123
+cdot	imf capacity development	5	0.50000000	3.69137633
+cdot	office	5	0.50000000	1.72776661
+cdot	thailand	5	0.50000000	2.77508560
+center	imf	5	0.50000000	0.61868302
+center	imf press	5	0.50000000	2.69812456
+center	journalists	5	0.50000000	2.59276405
+center	password	5	0.50000000	2.41044249
+center	password protected	5	0.50000000	2.59276405
+center	password protected site	5	0.50000000	2.69812456
+center	press	5	0.50000000	2.41044249
+center	protected	5	0.50000000	2.49745387
+center	protected site	5	0.50000000	2.59276405
+center	site	5	0.50000000	2.41044249
+center	working	5	0.50000000	2.33039978
+center	working journalists	5	0.50000000	2.49745387
+central	dominican	5	0.50000000	1.98209309
+central	dominican republic	5	0.50000000	2.14914717
+central	east	5	0.50000000	3.16074808
+central	imf	5	0.50000000	0.27037633
+central	imf regional	5	0.50000000	2.06213579
+central	imf regional office	5	0.50000000	2.14914717
+central	middle	5	0.50000000	3.16074808
+central	middle east	5	0.50000000	3.44843016
+central	office	5	0.50000000	1.19713836
+central	panama	5	0.50000000	2.06213579
+central	regional	5	0.50000000	1.77445372
+central	regional office	5	0.50000000	2.06213579
+central	republic	7	1.00000000	2.71446098
+central america	dominican	5	0.50000000	2.51272134
+central america	dominican republic	5	0.50000000	2.67977542
+central america	imf	5	0.50000000	0.80100458
+central america	imf regional	5	0.50000000	2.59276405
+central america	imf regional office	5	0.50000000	2.67977542
+central america	office	5	0.50000000	1.72776661
+central america	panama	5	0.50000000	2.59276405
+central america	regional	5	0.50000000	2.30508197
+central america	regional office	5	0.50000000	2.59276405
+central america	republic	5	0.50000000	2.55194205
+central america panama	dominican	5	0.50000000	2.61808185
+central america panama	dominican republic	5	0.50000000	2.78513594
+central america panama	imf	5	0.50000000	0.90636509
+central america panama	imf regional	5	0.50000000	2.69812456
+central america panama	imf regional office	5	0.50000000	2.78513594
+central america panama	office	5	0.50000000	1.83312712
+central america panama	regional	5	0.50000000	2.41044249
+central america panama	regional office	5	0.50000000	2.69812456
+central america panama	republic	5	0.50000000	2.65730257
+central asia	east	5	0.50000000	4.89534914
+central asia	middle	5	0.50000000	4.89534914
+central asia	middle east	5	0.50000000	5.18303121
+change	climate	6	0.75000000	4.14157734
+change	dashboard	5	0.50000000	4.08441892
+change	indicators	5	0.50000000	4.48988403
+change	indicators dashboard	5	0.50000000	4.77756610
+change indicators	climate	5	0.50000000	4.54704244
+change indicators	dashboard	5	0.50000000	4.89534914
+change indicators dashboard	climate	5	0.50000000	5.24018962
+chart	week	5	0.50000000	7.38025579
+climate	dashboard	5	0.50000000	3.44843016
+climate	indicators	5	0.50000000	3.85389526
+climate	indicators dashboard	5	0.50000000	4.14157734
+climate	notes	5	0.50000000	2.84229435
+climate	staff	5	0.50000000	3.16074808
+climate change	dashboard	5	0.50000000	4.48988403
+climate change	indicators	5	0.50000000	4.89534914
+climate change	indicators dashboard	5	0.50000000	5.18303121
+climate change indicators	dashboard	5	0.50000000	5.58849632
+climate notes	staff	5	0.50000000	5.30081425
+commentaries	views	5	0.50000000	7.38025579
+commodities	data	5	0.50000000	3.88374823
+commodities	data portal	5	0.50000000	6.28164350
+commodities	portal	5	0.50000000	5.18303121
+commodities data	portal	5	0.50000000	6.28164350
+commodity	prices	5	0.50000000	7.38025579
+composition	currency	5	0.50000000	2.30508197
+composition	exchange	5	0.50000000	3.13176055
+composition	exchange reserves	5	0.50000000	3.28591123
+composition	foreign	5	0.50000000	3.13176055
+composition	foreign exchange	5	0.50000000	3.46823278
+composition	foreign exchange reserves	5	0.50000000	3.69137633
+composition	official	5	0.50000000	2.88044612
+composition	official foreign	5	0.50000000	3.28591123
+composition	official foreign exchange	5	0.50000000	3.69137633
+composition	reserves	5	0.50000000	2.88044612
+concluding	mission	5	0.50000000	5.58849632
+concluding	statements	5	0.50000000	4.89534914
+concluding statements	mission	5	0.50000000	6.28164350
+conference	research	5	0.50000000	4.89534914
+conferences	events	5	0.50000000	3.79673685
+conferences	other	5	0.50000000	3.91451989
+conferences	other events	5	0.50000000	4.74119846
+conferences	seminars	5	0.50000000	3.97905841
+conferences other	events	5	0.50000000	4.48988403
+conferences other	seminars	5	0.50000000	4.67220559
+conferences other events	seminars	5	0.50000000	5.36535277
+copyright	usage	5	0.50000000	7.38025579
+country	focus	5	0.50000000	5.58849632
+country	imf	5	0.50000000	1.31183020
+country	imf reports	5	0.50000000	4.89534914
+country	publications	5	0.50000000	3.28591123
+country	reports	5	0.50000000	2.64405734
+country	stories	5	0.50000000	5.58849632
+currency	eastern	5	0.50000000	2.41044249
+currency	eastern caribbean	5	0.50000000	2.81590760
+currency	eccu	5	0.50000000	2.41044249
+currency	exchange	5	0.50000000	2.66175692
+currency	exchange reserves	5	0.50000000	2.81590760
+currency	foreign	5	0.50000000	2.66175692
+currency	foreign exchange	5	0.50000000	2.99822915
+currency	foreign exchange reserves	5	0.50000000	3.22137271
+currency	official	5	0.50000000	2.41044249
+currency	official foreign	5	0.50000000	2.81590760
+currency	official foreign exchange	5	0.50000000	3.22137271
+currency	reserves	5	0.50000000	2.41044249
+currency	union	5	0.50000000	2.66175692
+currency	union eccu	5	0.50000000	2.81590760
+currency composition	exchange	5	0.50000000	3.23712106
+currency composition	exchange reserves	5	0.50000000	3.39127174
+currency composition	foreign	5	0.50000000	3.23712106
+currency composition	foreign exchange	5	0.50000000	3.57359330
+currency composition	foreign exchange reserves	5	0.50000000	3.79673685
+currency composition	official	5	0.50000000	2.98580663
+currency composition	official foreign	5	0.50000000	3.39127174
+currency composition	official foreign exchange	5	0.50000000	3.79673685
+currency composition	reserves	5	0.50000000	2.98580663
+currency union	eastern	5	0.50000000	3.79673685
+currency union	eastern caribbean	5	0.50000000	4.20220196
+currency union	eccu	5	0.50000000	3.79673685
+currency union eccu	eastern	5	0.50000000	4.08441892
+currency union eccu	eastern caribbean	5	0.50000000	4.48988403
+dashboard	indicators	5	0.50000000	4.20220196
+data	elibrary	5	0.50000000	4.28921334
+data	g20	5	0.50000000	3.19060105
+data	gaps	5	0.50000000	3.59606615
+data	gaps initiative	5	0.50000000	3.88374823
+data	imf	5	0.50000000	0.70569440
+data	imf elibrary	5	0.50000000	4.98236052
+data	initiative	5	0.50000000	3.19060105
+data	portal	5	0.50000000	3.88374823
+data	sources	5	0.50000000	3.88374823
+data gaps	g20	5	0.50000000	4.89534914
+data gaps	initiative	5	0.50000000	4.89534914
+data gaps initiative	g20	5	0.50000000	5.58849632
+databases	economic	5	0.50000000	3.64258617
+databases	economic outlook	5	0.50000000	4.89534914
+databases	outlook	5	0.50000000	4.20220196
+databases	world	5	0.50000000	3.79673685
+databases	world economic	5	0.50000000	4.48988403
+databases	world economic outlook	5	0.50000000	5.58849632
+departmental	papers	5	0.50000000	5.58849632
+development	imf	5	0.50000000	1.08868665
+development	imf capacity	5	0.50000000	3.57359330
+development	office	5	0.50000000	2.01544868
+development	thailand	5	0.50000000	3.06276767
+development	thailand cdot	5	0.50000000	3.16812819
+development office	imf	5	0.50000000	1.31183020
+development office	imf capacity	5	0.50000000	3.79673685
+development office	thailand	5	0.50000000	3.28591123
+development office	thailand cdot	5	0.50000000	3.39127174
+digital	training	5	0.50000000	5.18303121
+digital	training catalog	5	0.50000000	6.28164350
+discussion	notes	5	0.50000000	4.28921334
+discussion	staff	5	0.50000000	4.60766707
+discussion notes	staff	5	0.50000000	5.30081425
+dominican	imf regional	5	0.50000000	2.33039978
+dominican	imf regional office	5	0.50000000	2.41741116
+dominican	office	5	0.50000000	1.46540234
+dominican	panama	5	0.50000000	2.33039978
+dominican	regional	5	0.50000000	2.04271771
+dominican	regional office	5	0.50000000	2.33039978
+dominican	republic	7	1.00000000	2.98272497
+dominican republic	imf regional	5	0.50000000	2.49745387
+dominican republic	imf regional office	5	0.50000000	2.58446524
+dominican republic	office	5	0.50000000	1.63245643
+dominican republic	panama	5	0.50000000	2.49745387
+dominican republic	regional	5	0.50000000	2.20977179
+dominican republic	regional office	5	0.50000000	2.49745387
+donor	meetings	5	0.50000000	5.30081425
+donor	statements	5	0.50000000	4.89534914
+donor meetings	statements	5	0.50000000	5.58849632
+east	middle	5	0.50000000	4.60766707
+eastern	eccu	5	0.50000000	2.98580663
+eastern	union	5	0.50000000	3.23712106
+eastern	union eccu	5	0.50000000	3.39127174
+eastern caribbean	eccu	5	0.50000000	3.39127174
+eastern caribbean	union	5	0.50000000	3.64258617
+eastern caribbean	union eccu	5	0.50000000	3.79673685
+eastern caribbean currency	eccu	5	0.50000000	4.08441892
+eastern caribbean currency	union	5	0.50000000	4.33573335
+eastern caribbean currency	union eccu	5	0.50000000	4.48988403
+eccu	union	5	0.50000000	3.23712106
+economic	outlook	5	0.50000000	4.04805128
+economic	outlook databases	5	0.50000000	4.33573335
+economic	regional	5	0.50000000	2.66175692
+economic	reports	5	0.50000000	2.48990666
+economic	review	5	0.50000000	5.43434564
+economic	world	5	0.50000000	3.64258617
+economic outlook	world	5	0.50000000	4.89534914
+economic outlook databases	world	5	0.50000000	5.58849632
+economic reports	regional	5	0.50000000	4.60766707
+elibrary	imf	5	0.50000000	2.41044249
+elibrary data	imf	5	0.50000000	3.10358967
+essential	guides	5	0.50000000	5.18303121
+essential	reading	5	0.50000000	5.58849632
+essential	reading guides	5	0.50000000	6.28164350
+essential reading	guides	5	0.50000000	6.28164350
+europe	imf	5	0.50000000	1.71729531
+europe	office	5	0.50000000	2.64405734
+europe	paris	5	0.50000000	4.04805128
+europe office	imf	5	0.50000000	2.00497738
+europe office	paris	5	0.50000000	4.33573335
+events	imf	5	0.50000000	0.90636509
+events	other	6	0.75000000	3.50905478
+events	other imf	5	0.50000000	5.18303121
+events	seminars	6	0.75000000	3.57359330
+events	seminars conferences	5	0.50000000	4.08441892
+events	seminars conferences other	5	0.50000000	5.18303121
+exchange	foreign	5	0.50000000	3.48843549
+exchange	official	5	0.50000000	3.23712106
+exchange	official foreign	5	0.50000000	3.64258617
+exchange	reserves	5	0.50000000	3.23712106
+exchange reserves	foreign	5	0.50000000	3.64258617
+exchange reserves	official	5	0.50000000	3.39127174
+exchange reserves	official foreign	5	0.50000000	3.79673685
+external	report	5	0.50000000	3.97905841
+external	sector	5	0.50000000	4.08441892
+external	sector report	5	0.50000000	6.28164350
+external sector	report	5	0.50000000	5.07767070
+factsheets	imf	5	0.50000000	2.41044249
+factsheets	list	5	0.50000000	5.58849632
+factsheets list	imf	5	0.50000000	3.10358967
+features	special	5	0.50000000	7.38025579
+finance	government	5	0.50000000	5.58849632
+finance	statistics	5	0.50000000	4.89534914
+finance statistics	government	5	0.50000000	6.28164350
+finances	imf	5	0.50000000	3.10358967
+financial	fsap	5	0.50000000	2.29265945
+financial	global	5	0.50000000	2.29265945
+financial	international	5	0.50000000	1.78183383
+financial	program	5	0.50000000	2.54397388
+financial	program fsap	5	0.50000000	2.69812456
+financial	report	5	0.50000000	2.18729894
+financial	sector	5	0.50000000	2.29265945
+financial	sector assessment	5	0.50000000	3.10358967
+financial	sector assessment program	5	0.50000000	3.79673685
+financial	stability	5	0.50000000	3.10358967
+financial	stability report	5	0.50000000	3.39127174
+financial	statistics	5	0.50000000	2.69812456
+financial	survey	5	0.50000000	3.39127174
+financial access	survey	5	0.50000000	6.28164350
+financial sector	fsap	5	0.50000000	3.39127174
+financial sector	program	5	0.50000000	3.64258617
+financial sector	program fsap	5	0.50000000	3.79673685
+financial sector assessment	fsap	5	0.50000000	4.08441892
+financial sector assessment	program	5	0.50000000	4.33573335
+financial sector assessment	program fsap	5	0.50000000	4.48988403
+financial stability	global	5	0.50000000	4.48988403
+financial stability	report	5	0.50000000	4.38452351
+financial stability report	global	5	0.50000000	5.18303121
+financial statistics	international	5	0.50000000	4.67220559
+fintech	notes	5	0.50000000	4.98236052
+fiscal	monitor	5	0.50000000	6.68710861
+fiscal	policies	5	0.50000000	5.99396143
+flagship	publications	5	0.50000000	5.07767070
+foreign	official	5	0.50000000	3.23712106
+foreign	reserves	5	0.50000000	3.23712106
+foreign exchange	official	5	0.50000000	3.57359330
+foreign exchange	reserves	5	0.50000000	3.57359330
+foreign exchange reserves	official	5	0.50000000	3.79673685
+fsap	program	5	0.50000000	3.23712106
+fsap	sector	5	0.50000000	2.98580663
+fsap	sector assessment	5	0.50000000	3.79673685
+fsap	sector assessment program	5	0.50000000	4.48988403
+full	text	5	0.50000000	7.38025579
+fund	international	5	0.50000000	2.47498101
+fund	international monetary	5	0.50000000	2.98580663
+fund	monetary	5	0.50000000	2.88044612
+fund	reserved	5	0.50000000	2.69812456
+fund	rights	5	0.50000000	2.88044612
+fund	rights reserved	5	0.50000000	2.98580663
+fund all	international	5	0.50000000	2.88044612
+fund all	international monetary	5	0.50000000	3.39127174
+fund all	monetary	5	0.50000000	3.28591123
+fund all	reserved	5	0.50000000	3.10358967
+fund all	rights	5	0.50000000	3.28591123
+fund all	rights reserved	5	0.50000000	3.39127174
+fund all rights	international	5	0.50000000	3.28591123
+fund all rights	international monetary	5	0.50000000	3.79673685
+fund all rights	monetary	5	0.50000000	3.69137633
+fund all rights	reserved	5	0.50000000	3.50905478
+g20	gaps	5	0.50000000	4.20220196
+g20	gaps initiative	5	0.50000000	4.48988403
+g20	initiative	5	0.50000000	3.79673685
+g20 data	gaps	5	0.50000000	4.89534914
+g20 data	gaps initiative	5	0.50000000	5.18303121
+g20 data	initiative	5	0.50000000	4.48988403
+g20 data gaps	initiative	5	0.50000000	5.58849632
+gaps	initiative	5	0.50000000	4.20220196
+glance	imf	5	0.50000000	3.10358967
+global	housing	5	0.50000000	4.48988403
+global	housing watch	5	0.50000000	5.18303121
+global	report	5	0.50000000	2.88044612
+global	stability	5	0.50000000	3.79673685
+global	stability report	5	0.50000000	4.08441892
+global	watch	5	0.50000000	4.08441892
+global financial	report	5	0.50000000	3.97905841
+global financial	stability	5	0.50000000	4.89534914
+global financial	stability report	5	0.50000000	5.18303121
+global financial stability	report	5	0.50000000	5.07767070
+global housing	watch	5	0.50000000	6.28164350
+government	statistics	5	0.50000000	4.48988403
+government finance	statistics	5	0.50000000	5.58849632
+governors	imf members	5	0.50000000	3.39127174
+governors	imf members quotas	5	0.50000000	3.57359330
+governors	members	5	0.50000000	3.23712106
+governors	members quotas	5	0.50000000	3.39127174
+governors	power	5	0.50000000	2.98580663
+governors	quotas	5	0.50000000	3.10358967
+governors	voting	5	0.50000000	2.98580663
+governors	voting power	5	0.50000000	3.10358967
+guides	reading	5	0.50000000	5.58849632
+high	level	7	1.00000000	3.11055834
+high	level summary	5	0.50000000	2.86939628
+high	level summary technical	5	0.50000000	3.42901207
+high	reports	5	0.50000000	1.87086745
+high	summary	5	0.50000000	2.61808185
+high	summary technical	5	0.50000000	3.02354696
+high	summary technical assistance	5	0.50000000	3.42901207
+high	technical	5	0.50000000	2.61808185
+high	technical assistance	5	0.50000000	2.86939628
+high	technical assistance reports	5	0.50000000	3.02354696
+high level	reports	5	0.50000000	2.23859223
+high level	summary	5	0.50000000	2.98580663
+high level	summary technical	5	0.50000000	3.39127174
+high level	summary technical assistance	5	0.50000000	3.79673685
+high level	technical	5	0.50000000	2.98580663
+high level	technical assistance	5	0.50000000	3.23712106
+high level	technical assistance reports	5	0.50000000	3.39127174
+high level summary	reports	5	0.50000000	2.64405734
+high level summary	technical	5	0.50000000	3.39127174
+high level summary	technical assistance	5	0.50000000	3.64258617
+high level summary	technical assistance reports	5	0.50000000	3.79673685
+housing	watch	5	0.50000000	5.58849632
+hub	media	5	0.50000000	5.18303121
+hub	social	5	0.50000000	4.89534914
+hub	social media	5	0.50000000	6.28164350
+imf	islands	5	0.50000000	1.71729531
+imf	list	5	0.50000000	2.00497738
+imf	members	5	0.50000000	1.15767952
+imf	members quotas	5	0.50000000	1.31183020
+imf	notes	5	0.50000000	0.70569440
+imf	office	5	0.50000000	0.00000000
+imf	offices	5	0.50000000	1.15767952
+imf	other	5	0.50000000	1.02414813
+imf	pacific	5	0.50000000	0.90636509
+imf	pacific islands	5	0.50000000	2.00497738
+imf	panama	5	0.50000000	0.61868302
+imf	paris	5	0.50000000	1.15767952
+imf	password	5	0.50000000	0.61868302
+imf	password protected	5	0.50000000	0.80100458
+imf	password protected site	5	0.50000000	0.90636509
+imf	perspectives	5	0.50000000	2.00497738
+imf	power	5	0.50000000	0.90636509
+imf	press	5	0.50000000	0.61868302
+imf	press center	5	0.50000000	0.80100458
+imf	protected	5	0.50000000	0.70569440
+imf	protected site	5	0.50000000	0.80100458
+imf	publications	5	0.50000000	0.80100458
+imf	quotas	5	0.50000000	1.02414813
+imf	regional	5	0.50000000	0.33100095
+imf	regional office	5	0.50000000	0.61868302
+imf	regional reports	5	0.50000000	3.10358967
+imf	reports	5	0.50000000	0.15915069
+imf	representative	5	0.50000000	1.71729531
+imf	representative offices	5	0.50000000	2.00497738
+imf	research	5	0.50000000	1.71729531
+imf	research perspectives	5	0.50000000	3.10358967
+imf	researchers	5	0.50000000	3.10358967
+imf	resident	5	0.50000000	1.71729531
+imf	resident representative	5	0.50000000	2.41044249
+imf	resident representative offices	5	0.50000000	3.10358967
+imf	site	5	0.50000000	0.61868302
+imf	thailand	5	0.50000000	0.80100458
+imf	thailand cdot	5	0.50000000	0.90636509
+imf	timeline	5	0.50000000	3.10358967
+imf	training	5	0.50000000	2.00497738
+imf	voting	5	0.50000000	0.90636509
+imf	voting power	5	0.50000000	1.02414813
+imf capacity	office	5	0.50000000	2.23859223
+imf capacity	thailand	5	0.50000000	3.28591123
+imf capacity	thailand cdot	5	0.50000000	3.39127174
+imf capacity development	office	5	0.50000000	2.64405734
+imf capacity development	thailand	5	0.50000000	3.69137633
+imf capacity development	thailand cdot	5	0.50000000	3.79673685
+imf europe	office	5	0.50000000	2.93173941
+imf europe	paris	5	0.50000000	4.33573335
+imf europe office	paris	5	0.50000000	4.74119846
+imf events	other	5	0.50000000	5.30081425
+imf factsheets	list	5	0.50000000	6.28164350
+imf members	power	5	0.50000000	3.39127174
+imf members	quotas	5	0.50000000	3.50905478
+imf members	voting	5	0.50000000	3.39127174
+imf members	voting power	5	0.50000000	3.50905478
+imf members quotas	power	5	0.50000000	3.57359330
+imf members quotas	voting	5	0.50000000	3.57359330
+imf members quotas	voting power	5	0.50000000	3.69137633
+imf office	islands	5	0.50000000	4.89534914
+imf office	pacific	5	0.50000000	4.08441892
+imf office	pacific islands	5	0.50000000	5.18303121
+imf press	password	5	0.50000000	2.69812456
+imf press	password protected	5	0.50000000	2.88044612
+imf press	password protected site	5	0.50000000	2.98580663
+imf press	protected	5	0.50000000	2.78513594
+imf press	protected site	5	0.50000000	2.88044612
+imf press	site	5	0.50000000	2.69812456
+imf press	working	5	0.50000000	2.61808185
+imf press	working journalists	5	0.50000000	2.78513594
+imf press center	journalists	5	0.50000000	2.88044612
+imf press center	password	5	0.50000000	2.69812456
+imf press center	password protected	5	0.50000000	2.88044612
+imf press center	password protected site	5	0.50000000	2.98580663
+imf press center	protected	5	0.50000000	2.78513594
+imf press center	protected site	5	0.50000000	2.88044612
+imf press center	site	5	0.50000000	2.69812456
+imf press center	working	5	0.50000000	2.61808185
+imf press center	working journalists	5	0.50000000	2.78513594
+imf regional	office	5	0.50000000	1.54544505
+imf regional	pacific	5	0.50000000	2.69812456
+imf regional	panama	5	0.50000000	2.41044249
+imf regional	reports	5	0.50000000	1.95091016
+imf regional office	pacific	5	0.50000000	2.78513594
+imf regional office	panama	5	0.50000000	2.49745387
+imf regional office	republic	5	0.50000000	2.45663187
+imf reports	publications	5	0.50000000	4.38452351
+imf research	perspectives	5	0.50000000	6.28164350
+imf resident	offices	5	0.50000000	4.33573335
+imf resident	representative	5	0.50000000	4.89534914
+imf resident	representative offices	5	0.50000000	5.18303121
+imf resident representative	offices	5	0.50000000	5.43434564
+income	inequality	5	0.50000000	7.38025579
+information	interest	5	0.50000000	7.38025579
+international	monetary	5	0.50000000	2.36962049
+international	monetary fund	5	0.50000000	2.72629544
+international	monetary fund all	5	0.50000000	3.28591123
+international	reserved	5	0.50000000	2.18729894
+international	rights	5	0.50000000	2.36962049
+international	rights reserved	5	0.50000000	2.47498101
+international	statistics	5	0.50000000	2.88044612
+international financial	statistics	5	0.50000000	5.58849632
+international monetary	reserved	5	0.50000000	2.69812456
+international monetary	rights	5	0.50000000	2.88044612
+international monetary	rights reserved	5	0.50000000	2.98580663
+international monetary fund	reserved	5	0.50000000	3.10358967
+international monetary fund	rights	5	0.50000000	3.28591123
+international monetary fund	rights reserved	5	0.50000000	3.39127174
+islands	office	5	0.50000000	2.64405734
+islands	pacific	5	0.50000000	3.79673685
+issues	papers	5	0.50000000	4.89534914
+issues	selected	5	0.50000000	5.58849632
+issues papers	selected	5	0.50000000	6.28164350
+job	opportunities	5	0.50000000	7.38025579
+journalists	password	5	0.50000000	2.59276405
+journalists	password protected	5	0.50000000	2.77508560
+journalists	password protected site	5	0.50000000	2.88044612
+journalists	press center	5	0.50000000	2.77508560
+journalists	protected	5	0.50000000	2.67977542
+journalists	protected site	5	0.50000000	2.77508560
+journalists	site	5	0.50000000	2.59276405
+journalists	working	5	0.50000000	2.51272134
+key	series	5	0.50000000	5.43434564
+learning	online	5	0.50000000	7.38025579
+level	reports	5	0.50000000	2.03792154
+level	summary	5	0.50000000	2.78513594
+level	summary technical	5	0.50000000	3.19060105
+level	summary technical assistance	5	0.50000000	3.59606615
+level	technical	5	0.50000000	2.78513594
+level	technical assistance	5	0.50000000	3.03645037
+level	technical assistance reports	5	0.50000000	3.19060105
+level summary	reports	5	0.50000000	2.48990666
+level summary	technical	5	0.50000000	3.23712106
+level summary	technical assistance	5	0.50000000	3.48843549
+level summary	technical assistance reports	5	0.50000000	3.64258617
+level summary technical	reports	5	0.50000000	3.04952245
+login	register	5	0.50000000	7.38025579
+mail	notification	5	0.50000000	7.38025579
+media	social	7	1.00000000	5.58849632
+media hub	social	5	0.50000000	5.99396143
+meetings	spring	5	0.50000000	5.30081425
+meetings	statements	5	0.50000000	4.20220196
+members	power	5	0.50000000	3.23712106
+members	quotas	5	0.50000000	3.35490410
+members	voting	5	0.50000000	3.23712106
+members	voting power	5	0.50000000	3.35490410
+members quotas	power	5	0.50000000	3.39127174
+members quotas	voting	5	0.50000000	3.39127174
+members quotas	voting power	5	0.50000000	3.50905478
+mission	statements	5	0.50000000	4.48988403
+mission concluding	statements	5	0.50000000	5.58849632
+monetary	reserved	5	0.50000000	2.59276405
+monetary	rights	5	0.50000000	2.77508560
+monetary	rights reserved	5	0.50000000	2.88044612
+monetary fund	reserved	5	0.50000000	2.94943899
+monetary fund	rights	5	0.50000000	3.13176055
+monetary fund	rights reserved	5	0.50000000	3.23712106
+monetary fund all	reserved	5	0.50000000	3.50905478
+monetary fund all	rights	5	0.50000000	3.69137633
+monetary fund all	rights reserved	5	0.50000000	3.79673685
+most	popular	5	0.50000000	6.68710861
+most	recent	5	0.50000000	6.68710861
+newsletter	publications	5	0.50000000	5.07767070
+notes	series	5	0.50000000	3.03645037
+notes	staff	5	0.50000000	2.90291897
+notes	staff climate	5	0.50000000	4.98236052
+notes	staff discussion	5	0.50000000	4.98236052
+notes series	staff	5	0.50000000	4.20220196
+office	pacific	5	0.50000000	1.83312712
+office	pacific islands	5	0.50000000	2.93173941
+office	panama	5	0.50000000	1.54544505
+office	paris	5	0.50000000	2.08444155
+office	regional	5	0.50000000	1.25776298
+office	republic	6	0.75000000	1.91008816
+office	thailand	5	0.50000000	1.72776661
+office	thailand cdot	5	0.50000000	1.83312712
+offices	regional	5	0.50000000	2.66175692
+offices	representative	5	0.50000000	4.04805128
+offices	resident	5	0.50000000	4.04805128
+offices	resident representative	5	0.50000000	4.74119846
+official	reserves	5	0.50000000	2.98580663
+official foreign	reserves	5	0.50000000	3.39127174
+official foreign exchange	reserves	5	0.50000000	3.79673685
+officials	senior	5	0.50000000	7.38025579
+other	publications	5	0.50000000	2.99822915
+other	seminars	6	0.75000000	3.69137633
+other	seminars conferences	5	0.50000000	4.20220196
+other events	seminars	6	0.75000000	4.51805491
+other events	seminars conferences	5	0.50000000	5.02888053
+outlook	world	5	0.50000000	4.20220196
+outlook	world economic	5	0.50000000	4.89534914
+outlook databases	world	5	0.50000000	4.48988403
+outlook databases	world economic	5	0.50000000	5.18303121
+pacific	regional	5	0.50000000	2.41044249
+pacific	regional office	5	0.50000000	2.69812456
+panama	regional	5	0.50000000	2.12276042
+panama	regional office	5	0.50000000	2.41044249
+panama	republic	5	0.50000000	2.36962049
+papers	policy	5	0.50000000	4.48988403
+papers	selected	5	0.50000000	4.48988403
+papers	selected issues	5	0.50000000	5.58849632
+papers	working	5	0.50000000	3.02354696
+password	press	5	0.50000000	2.41044249
+password	press center	5	0.50000000	2.59276405
+password	protected	5	0.50000000	2.49745387
+password	protected site	5	0.50000000	2.59276405
+password	site	5	0.50000000	2.41044249
+password	working	5	0.50000000	2.33039978
+password	working journalists	5	0.50000000	2.49745387
+password protected	press	5	0.50000000	2.59276405
+password protected	press center	5	0.50000000	2.77508560
+password protected	site	5	0.50000000	2.59276405
+password protected	working	5	0.50000000	2.51272134
+password protected	working journalists	5	0.50000000	2.67977542
+password protected site	press	5	0.50000000	2.69812456
+password protected site	press center	5	0.50000000	2.88044612
+password protected site	working	5	0.50000000	2.61808185
+password protected site	working journalists	5	0.50000000	2.78513594
+perspectives	research	5	0.50000000	4.89534914
+policies	strategy	5	0.50000000	6.68710861
+policy	privacy	7	1.00000000	6.28164350
+power	quotas	5	0.50000000	3.10358967
+power	voting	5	0.50000000	2.98580663
+press	protected	5	0.50000000	2.49745387
+press	protected site	5	0.50000000	2.59276405
+press	releases	5	0.50000000	4.89534914
+press	site	5	0.50000000	2.41044249
+press	working	5	0.50000000	2.33039978
+press	working journalists	5	0.50000000	2.49745387
+press center	protected	5	0.50000000	2.67977542
+press center	protected site	5	0.50000000	2.77508560
+press center	site	5	0.50000000	2.59276405
+press center	working	5	0.50000000	2.51272134
+press center	working journalists	5	0.50000000	2.67977542
+program	sector	5	0.50000000	3.23712106
+program	sector assessment	5	0.50000000	4.04805128
+program fsap	sector	5	0.50000000	3.39127174
+program fsap	sector assessment	5	0.50000000	4.20220196
+protected	site	5	0.50000000	2.49745387
+protected	working	5	0.50000000	2.41741116
+protected	working journalists	5	0.50000000	2.58446524
+protected site	working	5	0.50000000	2.51272134
+protected site	working journalists	5	0.50000000	2.67977542
+publications	reports	5	0.50000000	2.13323172
+publications	search	5	0.50000000	3.97905841
+publications advanced	search	5	0.50000000	6.28164350
+quotas	voting	5	0.50000000	3.10358967
+quotas	voting power	5	0.50000000	3.22137271
+regional	reports	5	0.50000000	1.66322809
+regional economic	reports	5	0.50000000	4.43581681
+regional office	republic	5	0.50000000	2.36962049
+report	sector	5	0.50000000	2.88044612
+report	stability	5	0.50000000	3.69137633
+reports	summary	5	0.50000000	2.23859223
+reports	summary technical	5	0.50000000	2.64405734
+reports	summary technical assistance	5	0.50000000	3.04952245
+reports	technical	5	0.50000000	2.23859223
+reports	technical assistance	5	0.50000000	2.48990666
+representative	resident	5	0.50000000	4.60766707
+representative offices	resident	5	0.50000000	4.89534914
+reserved	rights	5	0.50000000	2.59276405
+series	staff	5	0.50000000	3.35490410
+series	staff notes	5	0.50000000	4.74119846
+site	working	5	0.50000000	2.33039978
+site	working journalists	5	0.50000000	2.49745387
+summary	technical	5	0.50000000	2.98580663
+summary	technical assistance	5	0.50000000	3.23712106
+summary	technical assistance reports	5	0.50000000	3.39127174

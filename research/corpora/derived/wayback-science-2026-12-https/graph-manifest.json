@@ -1,0 +1,87 @@
+{
+  "documents": 140,
+  "fields": [
+    {
+      "sector": "science",
+      "field": "biology",
+      "documents": 19,
+      "nodes": 1853,
+      "edges": 3832,
+      "nonempty_vectors": 1257
+    },
+    {
+      "sector": "science",
+      "field": "chemistry",
+      "documents": 10,
+      "nodes": 627,
+      "edges": 2791,
+      "nonempty_vectors": 452
+    },
+    {
+      "sector": "science",
+      "field": "earth_science",
+      "documents": 12,
+      "nodes": 1558,
+      "edges": 3887,
+      "nonempty_vectors": 941
+    },
+    {
+      "sector": "science",
+      "field": "engineering",
+      "documents": 18,
+      "nodes": 1324,
+      "edges": 6827,
+      "nonempty_vectors": 1020
+    },
+    {
+      "sector": "science",
+      "field": "genetics",
+      "documents": 26,
+      "nodes": 9160,
+      "edges": 73185,
+      "nonempty_vectors": 8993
+    },
+    {
+      "sector": "science",
+      "field": "mathematics",
+      "documents": 23,
+      "nodes": 902,
+      "edges": 3009,
+      "nonempty_vectors": 595
+    },
+    {
+      "sector": "science",
+      "field": "medicine",
+      "documents": 11,
+      "nodes": 989,
+      "edges": 3731,
+      "nonempty_vectors": 768
+    },
+    {
+      "sector": "science",
+      "field": "physics",
+      "documents": 21,
+      "nodes": 8319,
+      "edges": 94829,
+      "nonempty_vectors": 7919
+    }
+  ],
+  "min_df": 2,
+  "window": 8,
+  "vector_method": "L2-normalized sparse positive-PMI weighted context adjacency",
+  "raw_text_retained": false,
+  "shards": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "shard_total": 8,
+  "topic": "science",
+  "cross_shard_duplicates": 0,
+  "method": "merge_shards.py exact count merge of sharded crawler runs"
+}

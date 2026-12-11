@@ -1,0 +1,784 @@
+left	right	document_frequency	balanced_rate	context_ppmi
+abatement	pollution	2	0.00400000	6.20405258
+abatement	productivity	2	0.00400000	1.89325346
+academic	commercialization	2	0.00400000	4.59461467
+academic	driving	2	0.00400000	3.90146749
+academic	evidence	4	0.00800000	1.59888240
+academic	industrial	2	0.00400000	3.03647005
+academic	life	2	0.00400000	3.20832031
+academic	science	3	0.00600000	3.98847887
+academic	science driving	2	0.00400000	5.28776185
+academic	scientific	3	0.00600000	3.49600238
+academic science	driving	2	0.00400000	5.51090540
+academic science	evidence	2	0.00400000	2.51517313
+access	internet	3	0.00600000	6.67405621
+accounting	firm	2	0.00400000	2.18541984
+accounting	firm level	2	0.00400000	3.41595968
+accounting	growth	4	0.00800000	2.69437456
+accounting	level	2	0.00400000	2.57971165
+across	countries	3	0.00600000	3.87271808
+across	european	2	0.00400000	4.01379668
+across	european countries	2	0.00400000	5.71854477
+across	evidence	2	0.00400000	1.33651813
+across	knowledge	2	0.00400000	2.36864068
+across	time	2	0.00400000	4.61993248
+activity	inventive	2	0.00400000	7.59034695
+adoption	change	2	0.00400000	3.72961723
+adoption	technology	3	0.00600000	3.94402711
+advanced	joint	2	0.00400000	3.43537776
+advanced	joint ventures	2	0.00400000	3.65852131
+advanced	program	3	0.00600000	3.71567973
+advanced	success	2	0.00400000	3.65852131
+advanced	technology	3	0.00600000	2.72025167
+advanced	technology program	3	0.00600000	4.15099780
+advanced	ventures	2	0.00400000	3.43537776
+advanced technology	joint	2	0.00400000	3.87069583
+advanced technology	joint ventures	2	0.00400000	4.09383938
+advanced technology	program	3	0.00600000	4.15099780
+advanced technology	success	2	0.00400000	4.09383938
+advanced technology	ventures	2	0.00400000	3.87069583
+advanced technology program	joint	2	0.00400000	4.18914956
+advanced technology program	joint ventures	2	0.00400000	4.41229312
+advanced technology program	success	2	0.00400000	4.41229312
+advanced technology program	ventures	2	0.00400000	4.18914956
+age	growth	3	0.00600000	3.09983967
+age	internet	2	0.00400000	5.75776548
+agricultural	evidence	2	0.00400000	3.20832031
+allocation	theory	2	0.00400000	4.88229674
+analysis	empirical	2	0.00400000	3.62953378
+analysis	innovations	2	0.00400000	5.98090903
+analysis	level	2	0.00400000	2.57971165
+analysis	patent	2	0.00400000	2.27960706
+analysis	using	2	0.00400000	3.45518039
+application	canadian	2	0.00400000	3.19898898
+application	data	2	0.00400000	1.77398011
+application	dynamic	2	0.00400000	2.88533142
+application	empirical	2	0.00400000	3.09890552
+application	margins	2	0.00400000	4.35166849
+application	patent	2	0.00400000	1.74897881
+application	spillovers	2	0.00400000	2.21160233
+application	theory	3	0.00600000	3.14769569
+artificial	decision	2	0.00400000	4.69997519
+artificial	impact	3	0.00600000	3.31368083
+artificial	intelligence	7	0.01400000	5.10544030
+artificial intelligence	decision	2	0.00400000	5.23897169
+artificial intelligence	impact	3	0.00600000	3.85267733
+artificial intelligence	prediction	2	0.00400000	4.95128962
+assessing	productivity	2	0.00400000	2.58640064
+automobile	industry	2	0.00400000	4.00682801
+automobile	prices	2	0.00400000	5.39312237
+automobile	quality	2	0.00400000	4.35166849
+based	data	3	0.00600000	3.40322065
+based	firm	2	0.00400000	2.87856702
+basic	research	2	0.00400000	3.77263462
+behavior	firm	2	0.00400000	3.10171058
+behavior	markup	2	0.00400000	6.89719977
+bell	productivity	2	0.00400000	1.67010991
+bell	system	3	0.00600000	5.82675835
+bell system	productivity	2	0.00400000	2.58640064
+biotechnology	enterprises	3	0.00600000	6.08626955
+biotechnology	firms	2	0.00400000	3.09053728
+biotechnology	japanese	2	0.00400000	3.25305620
+biotechnology	organizational	2	0.00400000	4.98765726
+black	gap	2	0.00400000	6.20405258
+black	pink	2	0.00400000	6.20405258
+burden	knowledge	2	0.00400000	4.24044286
+canada	comparison	2	0.00400000	5.57544393
+canadian	growth	2	0.00400000	1.35937349
+canadian	industries	2	0.00400000	3.46725297
+canadian	insurance	2	0.00400000	4.24044286
+canadian	life	2	0.00400000	3.25961361
+canadian	life insurance	2	0.00400000	5.33905515
+canadian	margins	2	0.00400000	4.24044286
+canadian	productivity	3	0.00600000	0.74057395
+canadian	productivity growth	2	0.00400000	2.63100495
+canadian life	insurance	2	0.00400000	6.49173466
+capacity	economic	2	0.00400000	3.74553269
+capacity	measurement	2	0.00400000	2.77208354
+capacity	productivity	3	0.00600000	1.28711766
+capacity	utilization	4	0.00800000	4.38152146
+capacity utilization	economic	2	0.00400000	4.35166849
+capacity utilization	measurement	2	0.00400000	3.37821935
+capacity utilization	productivity	2	0.00400000	1.48778835
+capital	change	2	0.00400000	1.04859571
+capital	depreciation	3	0.00600000	3.48220906
+capital	economic	2	0.00400000	1.85296852
+capital	endogenous	2	0.00400000	3.29988750
+capital	evidence	4	0.00800000	0.30415523
+capital	firms	2	0.00400000	0.99730241
+capital	growth	5	0.01000000	0.92964376
+capital	high	3	0.00600000	2.09591470
+capital	high tech	2	0.00400000	3.99303469
+capital	human	4	0.00800000	3.07674395
+capital	intellectual	3	0.00600000	2.69375170
+capital	investment	3	0.00600000	2.09591470
+capital	level	2	0.00400000	0.59183730
+capital	manufacturing	4	0.00800000	0.99730241
+capital	manufacturing industries	2	0.00400000	2.74027172
+capital	market	2	0.00400000	1.10266293
+capital	measurement	3	0.00600000	1.28498448
+capital	physical	3	0.00600000	3.99303469
+capital	price	2	0.00400000	0.94851225
+capital	production	2	0.00400000	0.90199223
+capital	productivity	4	0.00800000	0.00000000
+capital	productivity measurement	2	0.00400000	1.50812804
+capital	public	2	0.00400000	1.74174289
+capital	retirement	2	0.00400000	3.99303469
+capital	structure	2	0.00400000	1.59513941
+capital	tech	2	0.00400000	2.60674032
+capital	utilization	4	0.00800000	2.48895729
+century	twentieth	2	0.00400000	7.59034695
+change	efficiency	2	0.00400000	3.54729568
+change	embodied	2	0.00400000	3.54729568
+change	germany	2	0.00400000	4.64590797
+change	growth	2	0.00400000	0.66622631
+change	impact	2	0.00400000	1.75553621
+change	model	2	0.00400000	3.25961361
+change	organizational	2	0.00400000	3.54729568
+change	production	2	0.00400000	1.55486551
+change	productivity	4	0.00800000	0.33510884
+change	quality	2	0.00400000	2.50584180
+change	structure	2	0.00400000	2.24801269
+change	system	2	0.00400000	3.39314500
+change	technical	6	0.01200000	3.79861011
+change	technological	2	0.00400000	2.69999782
+chinese	productivity	2	0.00400000	2.58640064
+citations	evidence	2	0.00400000	0.53417166
+citations	flow	2	0.00400000	3.52990394
+citations	flows	2	0.00400000	3.41212090
+citations	international	2	0.00400000	3.21145020
+citations	international knowledge	2	0.00400000	3.81758601
+citations	knowledge	5	0.01000000	2.48258494
+citations	knowledge flows	2	0.00400000	3.81758601
+citations	knowledge spillovers	2	0.00400000	3.81758601
+citations	localization	2	0.00400000	3.41212090
+citations	patent	6	0.01200000	2.31350861
+citations	spillovers	2	0.00400000	1.67751984
+clusters	innovation	2	0.00400000	3.81758601
+commercialization	evidence	2	0.00400000	2.51517313
+comparing	growth	2	0.00400000	2.51205300
+comparing	productivity	2	0.00400000	1.48778835
+comparing	productivity growth	2	0.00400000	3.78368446
+comparison	growth	2	0.00400000	1.59576227
+comparison	investment	2	0.00400000	3.27285883
+comparison	korean	2	0.00400000	5.57544393
+comparison	manufacturing	2	0.00400000	1.88656447
+comparison	productivity	3	0.00600000	0.97696273
+comparison	productivity growth	2	0.00400000	2.86739372
+competition	dynamic	2	0.00400000	3.32064950
+competition	effects	2	0.00400000	3.58301376
+competition	evidence	2	0.00400000	1.50357222
+competition	innovation	3	0.00600000	2.51830302
+competition	model	2	0.00400000	4.49930449
+computer	productivity	2	0.00400000	2.58640064
+computers	mainframe	2	0.00400000	7.59034695
+constraints	financing	2	0.00400000	7.59034695
+contracts	role	2	0.00400000	5.28776185
+contracts	university	2	0.00400000	4.37147112
+contribution	growth	2	0.00400000	3.61066529
+corporate	research	2	0.00400000	3.77263462
+cost	evidence	2	0.00400000	2.51517313
+cost	price	2	0.00400000	3.85267733
+costs	effects	2	0.00400000	5.28776185
+countries	developing	2	0.00400000	5.33905515
+countries	european	3	0.00600000	4.03977216
+countries	evidence	2	0.00400000	0.95702851
+countries	oecd	2	0.00400000	4.64590797
+countries	panel	2	0.00400000	3.08776335
+countries	patent	2	0.00400000	1.63775317
+countries	productivity	3	0.00600000	0.74057395
+creative	destruction	2	0.00400000	7.59034695
+cycle	life	3	0.00600000	5.51090540
+data	estimates	2	0.00400000	2.40996888
+data	evidence	4	0.00800000	0.22516682
+data	exploration	2	0.00400000	1.66275448
+data	firm	6	0.01200000	1.21716937
+data	firm level	4	0.00800000	2.04224410
+data	french	6	0.01200000	1.94460563
+data	french manufacturing	2	0.00400000	2.12228680
+data	innovation	3	0.00600000	0.54675044
+data	level	6	0.01200000	1.61146118
+data	manufacturing	4	0.00800000	0.91831400
+data	missing	2	0.00400000	3.91404627
+data	panel	5	0.01000000	2.57904521
+data	patent	6	0.01200000	1.31135659
+data	patent renewal	2	0.00400000	3.91404627
+data	productivity	4	0.00800000	0.00000000
+data	renewal	2	0.00400000	3.22089909
+data	research	2	0.00400000	0.09633395
+data	technology	2	0.00400000	0.77855206
+data	using	8	0.01600000	2.77461199
+data	using patent	2	0.00400000	3.91404627
+data evidence	panel	2	0.00400000	4.64590797
+data evidence	productivity	2	0.00400000	1.89325346
+decision	intelligence	2	0.00400000	4.54582451
+deflators	errors	2	0.00400000	5.79858748
+deflators	output	2	0.00400000	5.51090540
+demand	dynamic	2	0.00400000	2.46044823
+demand	dynamic factor	2	0.00400000	3.23363812
+demand	estimation	2	0.00400000	5.02539759
+demand	factor	3	0.00600000	2.86591334
+demand	measurement	2	0.00400000	1.91188228
+demand	models	2	0.00400000	2.25280887
+demand	production	2	0.00400000	1.93435513
+demand	productivity	3	0.00600000	0.42691639
+demand	productivity measurement	2	0.00400000	2.54049094
+demand	rates	2	0.00400000	4.10910686
+demand	spillovers	2	0.00400000	1.78671914
+demand	theory	2	0.00400000	2.31734739
+demand models	dynamic	2	0.00400000	3.07948744
+demand models	dynamic factor	2	0.00400000	3.85267733
+demand models	factor	2	0.00400000	3.07948744
+demand models	measurement	2	0.00400000	2.53092149
+demand models	productivity	2	0.00400000	0.64049049
+demand models	productivity measurement	2	0.00400000	3.15953015
+demand models	theory	2	0.00400000	2.93638660
+depreciation	rate	2	0.00400000	5.16997882
+determinants	research	2	0.00400000	3.77263462
+development	evidence	2	0.00400000	1.33651813
+development	impact	2	0.00400000	2.82817301
+development	productivity	2	0.00400000	0.71459846
+development	research	5	0.01000000	2.81712317
+development	technology	2	0.00400000	2.58305055
+differentiation	product	2	0.00400000	4.98765726
+diffusion	knowledge	2	0.00400000	4.24044286
+digital	innovation	2	0.00400000	3.81758601
+disclosure	evidence	2	0.00400000	1.41656084
+disclosure	knowledge	2	0.00400000	2.44868339
+disclosure	patent	2	0.00400000	2.09728550
+disclosure	scientific	2	0.00400000	3.60136290
+disclosure	scientific knowledge	2	0.00400000	5.79858748
+disclosure	university	2	0.00400000	3.27285883
+distribution	wealth	2	0.00400000	7.59034695
+doing	learning	2	0.00400000	6.89719977
+driven	innovation	2	0.00400000	3.81758601
+driving	innovation	2	0.00400000	2.43129165
+driving	science	2	0.00400000	4.49930449
+dynamic	factor	2	0.00400000	2.46044823
+dynamic	factor demand	2	0.00400000	3.15359541
+dynamic	factor demand models	2	0.00400000	3.41595968
+dynamic	measurement	2	0.00400000	1.91188228
+dynamic	models	3	0.00600000	2.65827397
+dynamic	productivity	5	0.01000000	0.93774201
+dynamic	productivity measurement	2	0.00400000	2.54049094
+dynamic factor	measurement	2	0.00400000	2.68507217
+dynamic factor	models	2	0.00400000	3.02599875
+dynamic factor	productivity	2	0.00400000	0.79464117
+dynamic factor	productivity measurement	2	0.00400000	3.31368083
+dynamic factor demand	measurement	2	0.00400000	2.86739372
+dynamic factor demand	models	2	0.00400000	3.20832031
+dynamic factor demand	productivity	2	0.00400000	0.97696273
+dynamic factor demand	productivity measurement	2	0.00400000	3.49600238
+dynamic factor demand	theory	2	0.00400000	3.27285883
+econometric	firm	2	0.00400000	2.40856340
+econometric	firm level	2	0.00400000	3.63910323
+econometric	level	2	0.00400000	2.80285520
+econometric	using	2	0.00400000	3.67832394
+economic	growth	3	0.00600000	1.87606424
+economic	impact	2	0.00400000	2.55990902
+economic	measurement	2	0.00400000	2.33676547
+economic	performance	2	0.00400000	4.75713360
+economic	utilization	2	0.00400000	3.25305620
+effects	estimating	3	0.00600000	4.44046399
+effects	evidence	2	0.00400000	0.90573522
+effects	industry	2	0.00400000	2.80285520
+effects	innovation	2	0.00400000	1.51500091
+effects	licensing	2	0.00400000	3.78368446
+effects	productivity	3	0.00600000	0.68928065
+effects	welfare	2	0.00400000	4.18914956
+efficiency	technical	2	0.00400000	4.54582451
+efficiency	technical change	2	0.00400000	5.39312237
+elasticities	models	2	0.00400000	4.12461104
+elasticities	price	2	0.00400000	3.85267733
+embodied	technical	2	0.00400000	4.54582451
+embodied	technical change	2	0.00400000	5.39312237
+empirical	evidence	3	0.00600000	1.26241016
+empirical	firm	2	0.00400000	1.44348250
+empirical	innovation	2	0.00400000	1.46621075
+empirical	investment	2	0.00400000	2.93638660
+empirical	models	2	0.00400000	2.46638297
+empirical	patents	2	0.00400000	2.56482304
+empirical	survey	2	0.00400000	4.54582451
+empirical	theory	2	0.00400000	2.53092149
+empirical evidence	patents	2	0.00400000	4.91619830
+employee	firm	2	0.00400000	2.69624547
+employee	social	2	0.00400000	5.79858748
+employee	spinoffs	2	0.00400000	6.49173466
+endogenous	productivity	2	0.00400000	1.89325346
+entrepreneurial	evidence	2	0.00400000	2.51517313
+entrepreneurial	strategy	2	0.00400000	6.89719977
+entrepreneurship	evidence	3	0.00600000	1.59888240
+entrepreneurship	growth	3	0.00600000	2.00122738
+entrepreneurship	high	2	0.00400000	3.27285883
+entrepreneurship	high growth	2	0.00400000	5.57544393
+entrepreneurship	innovation	5	0.01000000	2.71897372
+entry	firm	3	0.00600000	2.69624547
+entry	scientists	2	0.00400000	4.58219215
+entry	star	2	0.00400000	4.83350658
+entry	star scientists	2	0.00400000	5.39312237
+errors	output	2	0.00400000	5.10544030
+errors	output deflators	2	0.00400000	6.49173466
+estimates	european	2	0.00400000	4.38152146
+estimates	patent	3	0.00600000	2.79043268
+estimates	value	2	0.00400000	3.78368446
+estimating	welfare	2	0.00400000	5.23897169
+estimating	welfare effects	2	0.00400000	6.33758398
+ethnic	inventors	2	0.00400000	7.59034695
+european	patent	2	0.00400000	2.18429688
+european	value	2	0.00400000	3.58301376
+evidence	experiment	2	0.00400000	3.20832031
+evidence	experimental	2	0.00400000	3.20832031
+evidence	firms	2	0.00400000	0.21258804
+evidence	funds	2	0.00400000	3.20832031
+evidence	growth	2	0.00400000	0.00000000
+evidence	human	2	0.00400000	1.59888240
+evidence	human capital	2	0.00400000	2.10970802
+evidence	impact	2	0.00400000	0.31794855
+evidence	industry	2	0.00400000	0.72341366
+evidence	information	2	0.00400000	1.41656084
+evidence	innovation	10	0.02000000	1.04499729
+evidence	inventions	2	0.00400000	2.51517313
+evidence	japanese	2	0.00400000	0.37510697
+evidence	knowledge	4	0.00800000	0.55156340
+evidence	life	3	0.00600000	1.53434388
+evidence	manufacturing	2	0.00400000	0.00000000
+evidence	market	5	0.01000000	1.23423928
+evidence	market value	3	0.00600000	2.69749469
+evidence	micro	3	0.00600000	3.20832031
+evidence	new	2	0.00400000	1.59888240
+evidence	oil	2	0.00400000	3.20832031
+evidence	opportunity	4	0.00800000	2.29202958
+evidence	panel	3	0.00600000	1.36249362
+evidence	panel data	3	0.00600000	2.69749469
+evidence	patent	6	0.01200000	0.60563063
+evidence	patent citations	2	0.00400000	1.01109573
+evidence	patents	6	0.01200000	1.63278395
+evidence	price	2	0.00400000	0.16379787
+evidence	production	2	0.00400000	0.11727786
+evidence	productivity	4	0.00800000	0.00000000
+evidence	products	2	0.00400000	3.20832031
+evidence	quality	2	0.00400000	1.06825415
+evidence	research	2	0.00400000	0.00000000
+evidence	science	2	0.00400000	1.50357222
+evidence	scientists	2	0.00400000	1.70424291
+evidence	spillovers	3	0.00600000	0.37510697
+evidence	startup	2	0.00400000	2.51517313
+evidence	technological	3	0.00600000	1.66787527
+evidence	technological opportunity	3	0.00600000	2.69749469
+evidence	technology	2	0.00400000	0.07282609
+evidence	time	2	0.00400000	2.10970802
+evidence	value	3	0.00600000	1.31120033
+evolution	firm	2	0.00400000	3.79485776
+examination	spillovers	2	0.00400000	4.35166849
+exploration	firm	2	0.00400000	1.54356596
+exploration	french	3	0.00600000	2.67646732
+exploration	manufacturing	2	0.00400000	1.65017569
+exploration	productivity	4	0.00800000	1.02825602
+exploration	research	2	0.00400000	1.52134282
+exploration	united	2	0.00400000	3.39314500
+exploration	united states	2	0.00400000	4.24044286
+externalities	network	2	0.00400000	7.59034695
+factor	growth	3	0.00600000	1.45118104
+factor	measurement	2	0.00400000	1.91188228
+factor	models	2	0.00400000	2.25280887
+factor	productivity	6	0.01200000	1.12006357
+factor	productivity measurement	2	0.00400000	2.54049094
+factor	theory	2	0.00400000	2.31734739
+factor	total	2	0.00400000	3.63910323
+factor demand	measurement	2	0.00400000	2.60502946
+factor demand	models	2	0.00400000	2.94595605
+factor demand	productivity	3	0.00600000	1.12006357
+factor demand	productivity measurement	2	0.00400000	3.23363812
+factor demand	theory	2	0.00400000	3.01049457
+factor demand models	measurement	2	0.00400000	2.86739372
+factor demand models	productivity	2	0.00400000	0.97696273
+factor demand models	productivity measurement	2	0.00400000	3.49600238
+factor demand models	theory	2	0.00400000	3.27285883
+factor productivity	growth	3	0.00600000	3.09983967
+factor productivity	total	2	0.00400000	5.28776185
+firm	french	7	0.01400000	1.97956779
+firm	french manufacturing	3	0.00600000	2.40856340
+firm	growth	3	0.00600000	0.22064121
+firm	innovation	3	0.00600000	0.42756193
+firm	intensity	2	0.00400000	2.87856702
+firm	investment	3	0.00600000	1.89773777
+firm	knowledge	3	0.00600000	0.85041878
+firm	large	2	0.00400000	3.79485776
+firm	level	12	0.02400000	2.18541984
+firm	level data	2	0.00400000	3.79485776
+firm	management	2	0.00400000	2.40856340
+firm	manufacturing	4	0.00800000	0.79912548
+firm	pharmaceutical	2	0.00400000	2.18541984
+firm	productivity	9	0.01800000	0.29498885
+firm	research	2	0.00400000	0.00000000
+firm	size	3	0.00600000	3.79485776
+firm	technical	2	0.00400000	1.84894761
+firm level	french	4	0.00800000	2.65049183
+firm level	french manufacturing	2	0.00400000	3.23363812
+firm level	investment	2	0.00400000	2.72281250
+firm level	manufacturing	3	0.00600000	1.74198324
+firm level	productivity	7	0.01400000	1.27421425
+firms	french	2	0.00400000	1.52656174
+firms	innovation	2	0.00400000	0.82185373
+firms	japanese	3	0.00600000	2.16686644
+firms	manufacturing	6	0.01200000	2.00434751
+firms	market	2	0.00400000	1.70424291
+firms	multi	2	0.00400000	3.49600238
+firms	multi product	2	0.00400000	4.59461467
+firms	new	2	0.00400000	2.98517676
+firms	patent	2	0.00400000	0.89331270
+firms	patents	2	0.00400000	1.92046602
+firms	product	2	0.00400000	1.99192499
+firms	productivity	3	0.00600000	0.00000000
+firms	research	2	0.00400000	0.77690235
+firms	why	2	0.00400000	3.90146749
+flow	knowledge	2	0.00400000	2.85414850
+flow	patent	2	0.00400000	2.50275061
+flow	patent citations	2	0.00400000	4.00682801
+flows	knowledge	3	0.00600000	3.14183057
+flows	patent	2	0.00400000	2.38496757
+flows	patent citations	2	0.00400000	3.88904497
+france	states	2	0.00400000	4.88229674
+france	united	2	0.00400000	4.54582451
+france	united states	2	0.00400000	5.39312237
+french	level	4	0.00800000	1.81424381
+french	manufacturing	7	0.01400000	2.08617752
+french	manufacturing firms	2	0.00400000	3.01821661
+french	productivity	6	0.01200000	0.61695999
+french	using	2	0.00400000	1.99656537
+french manufacturing	level	2	0.00400000	2.39739009
+french manufacturing	productivity	3	0.00600000	1.20010628
+functions	production	3	0.00600000	4.49930449
+funding	private	2	0.00400000	4.47683164
+funding	public	3	0.00600000	4.13508234
+funding	public private	2	0.00400000	5.98090903
+funding	research	3	0.00600000	2.56866182
+gap	pink	2	0.00400000	6.20405258
+general	purpose	2	0.00400000	5.79858748
+general	purpose technologies	2	0.00400000	6.49173466
+general	technologies	2	0.00400000	5.39312237
+general purpose	technologies	2	0.00400000	6.49173466
+geographic	patent	2	0.00400000	3.19589779
+geographic	patent citations	2	0.00400000	4.69997519
+german	manufacturing	2	0.00400000	3.90146749
+growth	high	3	0.00600000	1.71354531
+growth	industries	2	0.00400000	1.73886311
+growth	industry	3	0.00600000	1.53122375
+growth	japanese	3	0.00600000	1.18291706
+growth	level	3	0.00600000	0.61493302
+growth	levels	2	0.00400000	3.61066529
+growth	manufacturing	7	0.01400000	1.17454881
+growth	manufacturing firms	2	0.00400000	2.10658789
+growth	manufacturing industries	2	0.00400000	2.35790232
+growth	panel	2	0.00400000	1.35937349
+growth	production	4	0.00800000	1.21277002
+growth	production structure	2	0.00400000	2.51205300
+growth	productivity	19	0.03800000	0.85801078
+growth	public	2	0.00400000	1.35937349
+growth	spillovers	2	0.00400000	0.37198684
+growth	structure	4	0.00800000	1.90591720
+growth	total	2	0.00400000	2.22437093
+growth	total factor	2	0.00400000	2.91751811
+growth	total factor productivity	2	0.00400000	3.61066529
+growth entrepreneurship	high	2	0.00400000	5.28776185
+hedonic	indexes	3	0.00600000	4.18914956
+hedonic	price	3	0.00600000	3.44721222
+hedonic	price indexes	3	0.00600000	5.23897169
+hedonic price	indexes	3	0.00600000	4.77693623
+hedonic price	productivity	2	0.00400000	1.67010991
+hedonic price indexes	productivity	2	0.00400000	2.58640064
+high	human	2	0.00400000	3.67832394
+high	human capital	2	0.00400000	4.18914956
+high	tech	6	0.01200000	5.00007978
+human	level	2	0.00400000	2.57971165
+human capital	level	2	0.00400000	3.09053728
+impact	innovation	5	0.01000000	1.84350498
+impact	intelligence	3	0.00600000	3.15953015
+impact	investment	2	0.00400000	2.39739009
+impact	nanobank	2	0.00400000	4.69997519
+impact	prediction	2	0.00400000	3.31368083
+impact	productivity	3	0.00600000	0.10149399
+impact	quality	3	0.00600000	2.96537413
+impact	research	2	0.00400000	0.88226286
+incentives	research	2	0.00400000	3.77263462
+index	price	2	0.00400000	4.54582451
+indexes	measurement	2	0.00400000	2.17424654
+indexes	personal	2	0.00400000	5.28776185
+indexes	price	8	0.01600000	3.62953378
+indexes	productivity	2	0.00400000	0.28381555
+indicators	innovation	2	0.00400000	3.12443883
+indicators	multiple	2	0.00400000	6.20405258
+industrial	influence	2	0.00400000	4.64590797
+industrial	innovation	2	0.00400000	1.56629421
+industrial	productivity	3	0.00600000	0.74057395
+industrial	research	4	0.00800000	2.21449000
+industrial	spillovers	4	0.00800000	2.79352388
+industrial	university	2	0.00400000	2.81332650
+industries	manufacturing	6	0.01200000	3.12827760
+industries	productivity	3	0.00600000	1.12006357
+industry	information	2	0.00400000	3.31368083
+industry	innovation	2	0.00400000	1.33267936
+industry	life	2	0.00400000	3.02599875
+industry	productivity	5	0.01000000	1.01778472
+industry	productivity growth	2	0.00400000	2.39739009
+industry	university	2	0.00400000	2.57971165
+influence	research	2	0.00400000	3.07948744
+information	productivity	2	0.00400000	0.79464117
+information	scale	2	0.00400000	5.10544030
+information	technology	4	0.00800000	3.35624044
+information technology	productivity	2	0.00400000	2.58640064
+infrastructure	public	2	0.00400000	5.33905515
+innovation	inventions	2	0.00400000	3.12443883
+innovation	joint	2	0.00400000	1.80268299
+innovation	knowledge	3	0.00600000	0.87314703
+innovation	measuring	2	0.00400000	2.71897372
+innovation	multiple	2	0.00400000	3.12443883
+innovation	multiple indicators	2	0.00400000	3.81758601
+innovation	patent	5	0.01000000	1.03257477
+innovation	policy	2	0.00400000	3.81758601
+innovation	production	2	0.00400000	0.72654355
+innovation	productivity	4	0.00800000	0.00000000
+innovation	research	3	0.00600000	0.40533879
+innovation	survey	2	0.00400000	3.12443883
+innovation	university	2	0.00400000	1.29185736
+innovation	using	3	0.00600000	1.69732247
+innovation	welfare	2	0.00400000	2.71897372
+innovation evidence	patent	2	0.00400000	3.88904497
+inside	public	2	0.00400000	5.33905515
+insurance	life	2	0.00400000	4.41229312
+intellectual	property	4	0.00800000	5.48013375
+intellectual	property rights	2	0.00400000	5.88559885
+intellectual	rights	2	0.00400000	4.78698656
+intellectual property	rights	2	0.00400000	6.49173466
+intelligence	prediction	2	0.00400000	4.25814244
+intensity	research	3	0.00600000	3.26180900
+international	knowledge	2	0.00400000	2.53569477
+international	patent	2	0.00400000	2.18429688
+international	patent citations	2	0.00400000	3.68837428
+international	spillovers	3	0.00600000	3.05238551
+international knowledge	patent	2	0.00400000	2.79043268
+international knowledge	patent citations	2	0.00400000	4.29451008
+investment	level	2	0.00400000	1.88656447
+investment	model	2	0.00400000	3.90146749
+investment	productivity	2	0.00400000	0.28381555
+japan	japanese	2	0.00400000	3.37083924
+japan	states	2	0.00400000	4.59461467
+japan	united	2	0.00400000	4.25814244
+japan	united states	2	0.00400000	5.10544030
+japanese	manufacturing	4	0.00800000	1.76140133
+japanese	manufacturing sectors	2	0.00400000	4.75713360
+japanese	productivity	4	0.00800000	0.44633448
+japanese	productivity growth	3	0.00600000	2.45454851
+japanese	scientists	2	0.00400000	3.25305620
+japanese	sectors	3	0.00600000	4.24630798
+japanese	star	2	0.00400000	3.50437063
+japanese	star scientists	2	0.00400000	4.06398642
+joint	technology	2	0.00400000	2.43994971
+joint	technology program	2	0.00400000	3.87069583
+joint	ventures	3	0.00600000	3.96600601
+joint ventures	program	2	0.00400000	3.65852131
+joint ventures	technology	2	0.00400000	2.66309326
+joint ventures	technology program	2	0.00400000	4.09383938
+judgment	prediction	2	0.00400000	6.20405258
+knowledge	localization	2	0.00400000	2.73636546
+knowledge	management	2	0.00400000	2.85414850
+knowledge	patent	5	0.01000000	1.45543162
+knowledge	patent citations	4	0.00800000	2.73636546
+knowledge	private	2	0.00400000	2.73636546
+knowledge	public	2	0.00400000	1.98915106
+knowledge	research	2	0.00400000	0.42273053
+knowledge	scientific	4	0.00800000	2.73636546
+knowledge	spillovers	4	0.00800000	1.69491159
+knowledge flows	patent	2	0.00400000	2.79043268
+knowledge flows	patent citations	2	0.00400000	4.29451008
+knowledge spillovers	localization	2	0.00400000	4.98765726
+knowledge spillovers	patent	2	0.00400000	2.79043268
+labor	market	3	0.00600000	4.18914956
+labor	product	2	0.00400000	4.07136653
+labor market	product	2	0.00400000	4.98765726
+laboratory	research	2	0.00400000	3.77263462
+law	moore	2	0.00400000	7.59034695
+learning	technology	2	0.00400000	3.76170555
+level	manufacturing	4	0.00800000	1.19341729
+level	plant	3	0.00600000	3.34185170
+level	productivity	8	0.01600000	0.57149762
+level	productivity growth	2	0.00400000	1.48109936
+level	research	2	0.00400000	0.37143724
+level productivity	plant	2	0.00400000	6.33758398
+licensing	life	2	0.00400000	4.00682801
+licensing	role	2	0.00400000	4.47683164
+licensing	university	3	0.00600000	3.96600601
+localization	spillovers	3	0.00600000	3.25305620
+long	run	3	0.00600000	7.18488184
+management	practices	2	0.00400000	6.20405258
+management	productivity	2	0.00400000	1.20010628
+manufacturing	panel	2	0.00400000	1.65017569
+manufacturing	production	2	0.00400000	0.81042504
+manufacturing	productivity	12	0.02400000	0.68928065
+manufacturing	productivity growth	5	0.01000000	2.10970802
+manufacturing	sectors	2	0.00400000	2.98517676
+manufacturing firms	productivity	3	0.00600000	1.48778835
+manufacturing firms	productivity growth	2	0.00400000	3.37821935
+manufacturing industries	productivity	3	0.00600000	1.73910278
+margins	price	2	0.00400000	3.44721222
+market	patents	4	0.00800000	2.71897372
+market	product	5	0.01000000	3.01357623
+market	productivity	3	0.00600000	0.10149399
+market	regulations	3	0.00600000	3.40069220
+market	research	2	0.00400000	0.88226286
+market	technology	2	0.00400000	1.56448097
+market	upstream	2	0.00400000	2.75406504
+market	value	3	0.00600000	2.80285520
+market regulations	product	2	0.00400000	3.88904497
+market regulations	productivity	2	0.00400000	1.48778835
+market regulations	upstream	2	0.00400000	4.54582451
+market value	patents	2	0.00400000	3.99990756
+markets	scientific	2	0.00400000	5.39312237
+measurement	models	2	0.00400000	1.70424291
+measurement	price	2	0.00400000	1.43230920
+measurement	price indexes	2	0.00400000	3.22406867
+measurement	productivity	7	0.01400000	0.72564830
+measurement	theory	2	0.00400000	1.76878144
+measurement	utilization	3	0.00600000	2.68507217
+measures	new	2	0.00400000	5.98090903
+measuring	output	2	0.00400000	5.10544030
+measuring	using	2	0.00400000	3.96600601
+media	news	2	0.00400000	7.59034695
+model	research	2	0.00400000	2.38634026
+models	price	2	0.00400000	1.77323579
+models	price elasticities	2	0.00400000	4.81775822
+models	productivity	4	0.00800000	0.50695910
+models	productivity measurement	2	0.00400000	2.33285157
+models	theory	3	0.00600000	2.51517313
+multi	product	2	0.00400000	3.88904497
+multi	product firms	2	0.00400000	6.49173466
+networks	social	2	0.00400000	6.89719977
+new	productivity	2	0.00400000	0.97696273
+new	technology	2	0.00400000	2.84541482
+oecd	productivity	2	0.00400000	1.89325346
+oecd countries	productivity	2	0.00400000	2.58640064
+operating	systems	2	0.00400000	7.59034695
+opportunity	spillovers	2	0.00400000	2.74223058
+opportunity	technological	4	0.00800000	4.72814606
+organizational	production	2	0.00400000	3.40069220
+output	prices	2	0.00400000	5.10544030
+panel	productivity	3	0.00600000	0.74057395
+panel data	productivity	2	0.00400000	1.67010991
+panel data evidence	productivity	2	0.00400000	2.58640064
+patent	patents	3	0.00600000	1.62036143
+patent	protection	4	0.00800000	3.88904497
+patent	quality	2	0.00400000	1.74897881
+patent	renewal	2	0.00400000	3.19589779
+patent	research	3	0.00600000	0.47679775
+patent	spillovers	2	0.00400000	0.65036652
+patent	using	2	0.00400000	1.36331633
+patent	value	4	0.00800000	2.27960706
+patenting	university	2	0.00400000	5.06461830
+patents	stock	2	0.00400000	4.91619830
+patents	value	6	0.01200000	3.71222549
+performance	startup	2	0.00400000	6.20405258
+pharmaceutical	preparations	2	0.00400000	4.59461467
+pharmaceutical	price	2	0.00400000	2.93638660
+pharmaceutical	producer	2	0.00400000	4.59461467
+pharmaceutical	producer price	2	0.00400000	4.88229674
+pharmaceutical preparations	price	2	0.00400000	3.44721222
+pharmaceutical preparations	producer	2	0.00400000	5.10544030
+pharmaceutical preparations	producer price	2	0.00400000	5.39312237
+plant	productivity	2	0.00400000	1.33363767
+plant level	productivity	2	0.00400000	2.58640064
+pollution	productivity	2	0.00400000	1.89325346
+pollution abatement	productivity	2	0.00400000	2.58640064
+preparations	price	2	0.00400000	3.15953015
+preparations	producer	2	0.00400000	4.81775822
+preparations	producer price	2	0.00400000	5.10544030
+price	producer	2	0.00400000	3.15953015
+price	productivity	3	0.00600000	0.00000000
+price	quality	2	0.00400000	2.40575834
+price	research	2	0.00400000	0.72811218
+price indexes	productivity	2	0.00400000	1.33363767
+prices	quality	2	0.00400000	4.35166849
+private	public	3	0.00600000	4.24044286
+private	research	2	0.00400000	2.26855722
+product	production	2	0.00400000	1.89661481
+product	productivity	4	0.00800000	0.67685813
+product	regulations	2	0.00400000	3.28290917
+product	upstream	2	0.00400000	3.04174711
+product market	productivity	2	0.00400000	1.48778835
+product market	regulations	2	0.00400000	4.78698656
+product market	upstream	2	0.00400000	4.54582451
+product market regulations	productivity	2	0.00400000	1.89325346
+product market regulations	upstream	2	0.00400000	4.95128962
+production	productivity	3	0.00600000	0.00000000
+production	productivity growth	3	0.00600000	2.19671940
+production	rate	2	0.00400000	2.99522710
+production	return	2	0.00400000	2.88986658
+production	spillovers	3	0.00600000	1.66609115
+production	structure	6	0.01200000	3.20002151
+production	theory	2	0.00400000	1.79125429
+production structure	productivity	2	0.00400000	1.48778835
+production structure	productivity growth	2	0.00400000	3.78368446
+productivity	regulation	2	0.00400000	2.58640064
+productivity	regulations	2	0.00400000	0.88165255
+productivity	research	7	0.01400000	0.02145128
+productivity	slowdown	2	0.00400000	2.58640064
+productivity	some	2	0.00400000	2.58640064
+productivity	spillovers	5	0.01000000	0.26401292
+productivity	structure	3	0.00600000	0.59397047
+productivity	study	3	0.00600000	2.58640064
+productivity	system	2	0.00400000	1.33363767
+productivity	technical	2	0.00400000	0.64049049
+productivity	technical change	2	0.00400000	1.48778835
+productivity	technology	3	0.00600000	0.00000000
+productivity	theory	2	0.00400000	0.00000000
+productivity	total	2	0.00400000	1.20010628
+productivity	total factor	2	0.00400000	1.89325346
+productivity	united	2	0.00400000	0.64049049
+productivity	university	2	0.00400000	0.06067200
+productivity	upstream	2	0.00400000	0.64049049
+productivity	using	2	0.00400000	0.06067200
+productivity	utilization	3	0.00600000	0.79464117
+productivity growth	spillovers	2	0.00400000	1.64361829
+productivity growth	structure	3	0.00600000	2.88986658
+productivity measurement	theory	2	0.00400000	2.39739009
+productivity measurement	utilization	2	0.00400000	2.90821572
+program	sbir	2	0.00400000	5.45028078
+program	success	2	0.00400000	3.65852131
+program	technology	3	0.00600000	2.72025167
+program	ventures	2	0.00400000	3.43537776
+promotion	scientific	2	0.00400000	5.39312237
+property	rights	2	0.00400000	5.39312237
+public	research	3	0.00600000	1.92680793
+publication	scientific	2	0.00400000	5.39312237
+purpose	technologies	2	0.00400000	5.79858748
+quality	research	2	0.00400000	1.63256846
+rate	research	2	0.00400000	2.26855722
+rate	return	3	0.00600000	4.88229674
+rates	return	3	0.00600000	5.47008341
+regulations	upstream	2	0.00400000	3.93968870
+rent	sharing	2	0.00400000	7.59034695
+research	restructuring	2	0.00400000	3.77263462
+research	science	2	0.00400000	2.06788653
+research	scientific	3	0.00600000	1.98087515
+research	spillovers	3	0.00600000	0.93942128
+research	structure	2	0.00400000	1.37473935
+research	technological	2	0.00400000	1.82672447
+research	technology	2	0.00400000	0.63714040
+research	university	2	0.00400000	1.24690598
+research	why	2	0.00400000	3.07948744
+return	spillovers	2	0.00400000	2.74223058
+role	science	2	0.00400000	4.27616094
+role	university	4	0.00800000	4.14832757
+scale	scope	2	0.00400000	6.89719977
+scientists	star	3	0.00600000	5.23897169
+series	time	2	0.00400000	6.49173466
+spillovers	technological	3	0.00600000	2.81122345
+spillovers	technological opportunity	2	0.00400000	3.43537776
+states	united	6	0.01200000	5.13361117
+success	technology	2	0.00400000	2.66309326
+success	technology program	2	0.00400000	4.09383938
+technology	universities	2	0.00400000	4.45485273
+technology	university	2	0.00400000	1.92912409
+technology	use	2	0.00400000	4.45485273
+technology	using	2	0.00400000	1.92912409
+technology	ventures	2	0.00400000	2.43994971
+technology program	ventures	2	0.00400000	3.87069583

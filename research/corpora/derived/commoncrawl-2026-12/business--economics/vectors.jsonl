@@ -1,0 +1,429 @@
+{"term": "about", "context": {"imf": 1.0}}
+{"term": "access", "context": {"financial": 0.56196174, "survey": 0.82716323}}
+{"term": "access survey", "context": {"financial": 1.0}}
+{"term": "additional", "context": {"data": 0.4304492, "data sources": 0.6962162, "sources": 0.57445321}}
+{"term": "additional data", "context": {"sources": 1.0}}
+{"term": "additional data sources", "context": {}}
+{"term": "advanced", "context": {"publications": 0.61726101, "search": 0.78675844}}
+{"term": "advanced search", "context": {"publications": 1.0}}
+{"term": "africa", "context": {}}
+{"term": "ais", "context": {"fran": 1.0}}
+{"term": "alert", "context": {"scam": 1.0}}
+{"term": "all", "context": {"fund": 0.18881708, "international": 0.14777024, "international monetary": 0.18881708, "international monetary fund": 0.22139779, "monetary": 0.18035095, "monetary fund": 0.20901118, "news": 0.36537268, "notes": 0.1726924, "notes series": 0.27709488, "reserved": 0.16570069, "rights": 0.18035095, "rights reserved": 0.18881708, "series": 0.20901118, "staff": 0.19828141, "staff notes": 0.30967559, "staff notes series": 0.36537268, "topics": 0.36537268}}
+{"term": "all news", "context": {}}
+{"term": "all rights", "context": {"fund": 0.3806131, "international": 0.32055142, "international monetary": 0.3806131, "international monetary fund": 0.42828673, "monetary": 0.36822506, "monetary fund": 0.41016206, "reserved": 0.34678811}}
+{"term": "all rights reserved", "context": {"fund": 0.40597507, "international": 0.34482324, "international monetary": 0.40597507, "international monetary fund": 0.45451401, "monetary": 0.39336218, "monetary fund": 0.43606036}}
+{"term": "all staff", "context": {"notes": 0.49830196, "notes series": 0.66500567, "series": 0.55629364}}
+{"term": "all staff notes", "context": {"series": 1.0}}
+{"term": "all topics", "context": {}}
+{"term": "america", "context": {"central": 0.28562899, "dominican": 0.32128219, "dominican republic": 0.34348425, "imf": 0.09378919, "imf regional": 0.33192014, "imf regional office": 0.34348425, "office": 0.21695903, "panama": 0.33192014, "regional": 0.29368621, "regional office": 0.33192014, "republic": 0.32649476}}
+{"term": "america panama", "context": {"central": 0.30371798, "dominican": 0.34001923, "dominican republic": 0.36262484, "imf": 0.10839123, "imf regional": 0.35085054, "imf regional office": 0.36262484, "office": 0.23379985, "regional": 0.31192165, "regional office": 0.35085054, "republic": 0.34532654}}
+{"term": "americas", "context": {}}
+{"term": "analytical", "context": {"notes": 1.0}}
+{"term": "analytical notes", "context": {}}
+{"term": "annual", "context": {"conference": 0.36266972, "meetings": 0.33860607, "report": 0.26196139, "research": 0.33860607, "research conference": 0.454565, "spring": 0.39658553, "spring meetings": 0.454565}}
+{"term": "annual report", "context": {}}
+{"term": "annual research", "context": {"conference": 1.0}}
+{"term": "annual research conference", "context": {}}
+{"term": "archives", "context": {"imf": 1.0}}
+{"term": "article", "context": {"consultations": 1.0}}
+{"term": "asia", "context": {"central": 0.23950078, "east": 0.40074531, "imf": 0.07864252, "imf regional": 0.27831605, "imf regional office": 0.28801259, "middle": 0.40074531, "middle east": 0.43280458, "office": 0.18192081, "pacific": 0.31037532, "regional": 0.24625678, "regional office": 0.27831605}}
+{"term": "assessment", "context": {"financial": 0.31714084, "financial sector": 0.44627306, "fsap": 0.3986142, "program": 0.428154, "program fsap": 0.44627306, "sector": 0.3986142}}
+{"term": "assessment program", "context": {"financial": 0.41428657, "financial sector": 0.56093621, "fsap": 0.50681219, "sector": 0.50681219}}
+{"term": "assessment program fsap", "context": {"financial": 0.48775206, "financial sector": 0.64576075, "sector": 0.58744445}}
+{"term": "assistance", "context": {"high": 0.26791003, "high level": 0.30711739, "high level summary": 0.35034867, "level": 0.28572158, "level summary": 0.3339129, "level summary technical": 0.39357996, "reports": 0.22744829, "summary": 0.30711739, "summary technical": 0.35034867, "technical": 0.30711739}}
+{"term": "assistance reports", "context": {"high": 0.27712396, "high level": 0.31604762, "high level summary": 0.3589661, "level": 0.29480663, "level summary": 0.34264926, "level summary technical": 0.40188459, "summary": 0.31604762, "summary technical": 0.3589661, "technical": 0.31604762}}
+{"term": "board", "context": {"governors": 0.30891876, "imf": 0.08590522, "imf members": 0.35240362, "imf members quotas": 0.37195703, "members": 0.33587144, "members quotas": 0.35240362, "power": 0.30891876, "quotas": 0.32155062, "voting": 0.30891876, "voting power": 0.32155062}}
+{"term": "bookstore", "context": {"imf": 1.0}}
+{"term": "brand", "context": {"imf": 1.0}}
+{"term": "briefings", "context": {"press": 1.0}}
+{"term": "brussels", "context": {"europe": 0.41682204, "europe office": 0.44644425, "imf": 0.1192046, "imf europe": 0.44644425, "imf europe office": 0.48819441, "office": 0.21463196, "paris": 0.3591992}}
+{"term": "capacity", "context": {"cdot": 0.39239539, "development": 0.48119995, "development office": 0.4578413, "imf": 0.13948026, "office": 0.25821507, "thailand": 0.39239539, "thailand cdot": 0.40589396}}
+{"term": "capacity development", "context": {"cdot": 0.51746712, "imf": 0.22293037, "office": 0.36120508, "thailand": 0.51746712, "thailand cdot": 0.53318712}}
+{"term": "capacity development office", "context": {"cdot": 0.55263573, "imf": 0.25709618, "thailand": 0.55263573, "thailand cdot": 0.56840924}}
+{"term": "careers", "context": {}}
+{"term": "caribbean", "context": {"currency": 0.28267694, "currency union": 0.42990055, "currency union eccu": 0.46045221, "eastern": 0.34378026, "eccu": 0.34378026, "union": 0.3704697, "union eccu": 0.3868404}}
+{"term": "caribbean currency", "context": {"eastern": 0.47881669, "eccu": 0.47881669, "union": 0.51051063, "union eccu": 0.52995099}}
+{"term": "caribbean currency union", "context": {"eastern": 0.70710678, "eccu": 0.70710678}}
+{"term": "catalog", "context": {"digital": 0.53691672, "digital training": 0.65072335, "training": 0.53691672}}
+{"term": "cdot", "context": {"capacity": 0.32112783, "capacity development": 0.3636404, "capacity development office": 0.38703676, "development": 0.32112783, "development office": 0.34452419, "imf": 0.08398445, "imf capacity": 0.34452419, "imf capacity development": 0.38703676, "office": 0.18115443, "thailand": 0.29096468}}
+{"term": "center", "context": {"imf": 0.07371241, "imf press": 0.32146553, "journalists": 0.30891245, "password": 0.28718992, "password protected": 0.30891245, "password protected site": 0.32146553, "press": 0.28718992, "protected": 0.29755681, "protected site": 0.30891245, "site": 0.28718992, "working": 0.2776533, "working journalists": 0.29755681}}
+{"term": "central", "context": {"america": 0.23435955, "america panama": 0.24475291, "asia": 0.23435955, "dominican": 0.21614269, "dominican republic": 0.23435955, "east": 0.3446723, "imf": 0.02948392, "imf regional": 0.22487116, "imf regional office": 0.23435955, "middle": 0.3446723, "middle east": 0.37604337, "office": 0.13054518, "panama": 0.22487116, "regional": 0.19350009, "regional office": 0.22487116, "republic": 0.29600572}}
+{"term": "central america", "context": {"dominican": 0.3348925, "dominican republic": 0.35715727, "imf": 0.10675693, "imf regional": 0.3455605, "imf regional office": 0.35715727, "office": 0.23027467, "panama": 0.3455605, "regional": 0.30721858, "regional office": 0.3455605, "republic": 0.34011979}}
+{"term": "central america panama", "context": {"dominican": 0.35633715, "dominican republic": 0.37907424, "imf": 0.1233619, "imf regional": 0.36723146, "imf regional office": 0.37907424, "office": 0.24949995, "regional": 0.32807615, "regional office": 0.36723146, "republic": 0.36167533}}
+{"term": "central asia", "context": {"east": 0.56604905, "middle": 0.56604905, "middle east": 0.59931372}}
+{"term": "change", "context": {"climate": 0.47253121, "dashboard": 0.46600975, "indicators": 0.51227109, "indicators dashboard": 0.54509403}}
+{"term": "change indicators", "context": {"climate": 0.68056049, "dashboard": 0.7326919}}
+{"term": "change indicators dashboard", "context": {"climate": 1.0}}
+{"term": "chart", "context": {"week": 1.0}}
+{"term": "climate", "context": {"change": 0.36713911, "change indicators": 0.40308244, "change indicators dashboard": 0.46452798, "dashboard": 0.30569357, "indicators": 0.34163691, "indicators dashboard": 0.36713911, "notes": 0.25196135, "staff": 0.28019137}}
+{"term": "climate change", "context": {"dashboard": 0.53289881, "indicators": 0.58102297, "indicators dashboard": 0.6151676}}
+{"term": "climate change indicators", "context": {"dashboard": 1.0}}
+{"term": "climate notes", "context": {"staff": 1.0}}
+{"term": "commentaries", "context": {"views": 1.0}}
+{"term": "commodities", "context": {"data": 0.4304492, "data portal": 0.6962162, "portal": 0.57445321}}
+{"term": "commodities data", "context": {"portal": 1.0}}
+{"term": "commodities data portal", "context": {}}
+{"term": "commodity", "context": {"prices": 1.0}}
+{"term": "commodity prices", "context": {}}
+{"term": "communiqu", "context": {}}
+{"term": "composition", "context": {"currency": 0.22779228, "exchange": 0.30948612, "exchange reserves": 0.32471956, "foreign": 0.30948612, "foreign exchange": 0.3427369, "foreign exchange reserves": 0.36478834, "official": 0.28465078, "official foreign": 0.32471956, "official foreign exchange": 0.36478834, "reserves": 0.28465078}}
+{"term": "concluding", "context": {"mission": 0.75221538, "statements": 0.65891731}}
+{"term": "concluding statements", "context": {"mission": 1.0}}
+{"term": "conference", "context": {"annual": 0.47815462, "annual research": 0.69275406, "research": 0.53987033}}
+{"term": "conferences", "context": {"events": 0.46025095, "other": 0.47452893, "other events": 0.5747412, "seminars": 0.48235247}}
+{"term": "conferences other", "context": {"events": 0.69289849, "seminars": 0.72103515}}
+{"term": "conferences other events", "context": {"seminars": 1.0}}
+{"term": "consultations", "context": {"article": 1.0}}
+{"term": "contact", "context": {}}
+{"term": "copyright", "context": {"usage": 1.0}}
+{"term": "countries", "context": {}}
+{"term": "country", "context": {"focus": 0.54296624, "imf": 0.12745459, "imf reports": 0.47562155, "publications": 0.31925204, "reports": 0.2568909, "stories": 0.54296624}}
+{"term": "country focus", "context": {}}
+{"term": "country reports", "context": {}}
+{"term": "country stories", "context": {}}
+{"term": "currency", "context": {"caribbean": 0.24466647, "composition": 0.21188121, "eastern": 0.22156586, "eastern caribbean": 0.25883588, "eccu": 0.22156586, "exchange": 0.24466647, "exchange reserves": 0.25883588, "foreign": 0.24466647, "foreign exchange": 0.27559472, "foreign exchange reserves": 0.29610589, "official": 0.22156586, "official foreign": 0.25883588, "official foreign exchange": 0.29610589, "reserves": 0.22156586, "union": 0.24466647, "union eccu": 0.25883588}}
+{"term": "currency composition", "context": {"exchange": 0.31836021, "exchange reserves": 0.33352042, "foreign": 0.31836021, "foreign exchange": 0.35145114, "foreign exchange reserves": 0.37339658, "official": 0.29364426, "official foreign": 0.33352042, "official foreign exchange": 0.37339658, "reserves": 0.29364426}}
+{"term": "currency union", "context": {"caribbean": 0.51051063, "eastern": 0.47881669, "eastern caribbean": 0.52995099, "eccu": 0.47881669}}
+{"term": "currency union eccu", "context": {"caribbean": 0.58125745, "eastern": 0.54756572, "eastern caribbean": 0.60192322}}
+{"term": "dashboard", "context": {"change": 0.37041274, "change indicators": 0.44395537, "climate": 0.31273542, "climate change": 0.40718405, "climate change indicators": 0.50681634, "indicators": 0.38109439}}
+{"term": "data", "context": {"additional": 0.31457066, "commodities": 0.31457066, "elibrary": 0.34741198, "g20": 0.25842805, "gaps": 0.29126937, "gaps initiative": 0.31457066, "imf": 0.05715889, "imf elibrary": 0.40355459, "initiative": 0.25842805, "portal": 0.31457066, "sources": 0.31457066}}
+{"term": "data gaps", "context": {"g20": 0.70710678, "initiative": 0.70710678}}
+{"term": "data gaps initiative", "context": {"g20": 1.0}}
+{"term": "data portal", "context": {"commodities": 1.0}}
+{"term": "data sources", "context": {"additional": 1.0}}
+{"term": "databases", "context": {"economic": 0.33155968, "economic outlook": 0.44559011, "outlook": 0.38249767, "world": 0.34559096, "world economic": 0.4086834, "world economic outlook": 0.50868255}}
+{"term": "date", "context": {}}
+{"term": "departmental", "context": {"papers": 1.0}}
+{"term": "departmental papers", "context": {}}
+{"term": "development", "context": {"capacity": 0.48119995, "cdot": 0.39239539, "imf": 0.13948026, "imf capacity": 0.4578413, "office": 0.25821507, "thailand": 0.39239539, "thailand cdot": 0.40589396}}
+{"term": "development office", "context": {"capacity": 0.45384011, "cdot": 0.41730499, "imf": 0.16660015, "imf capacity": 0.48217896, "thailand": 0.41730499, "thailand cdot": 0.43068559}}
+{"term": "digital", "context": {"catalog": 0.53691672, "training": 0.53691672, "training catalog": 0.65072335}}
+{"term": "digital training", "context": {"catalog": 1.0}}
+{"term": "digital training catalog", "context": {}}
+{"term": "discussion", "context": {"notes": 0.68136036, "staff": 0.73194813}}
+{"term": "discussion notes", "context": {"staff": 1.0}}
+{"term": "dominican", "context": {"america": 0.29620294, "america panama": 0.3078812, "central": 0.24286386, "central america": 0.3078812, "central america panama": 0.32079092, "imf regional": 0.28554153, "imf regional office": 0.29620294, "office": 0.17955427, "panama": 0.28554153, "regional": 0.25029213, "regional office": 0.28554153, "republic": 0.36547027}}
+{"term": "dominican republic", "context": {"america": 0.31726886, "america panama": 0.32896913, "central": 0.26382923, "central america": 0.32896913, "central america panama": 0.34190319, "imf regional": 0.30658735, "imf regional office": 0.31726886, "office": 0.20040029, "panama": 0.30658735, "regional": 0.27127151, "regional office": 0.30658735}}
+{"term": "donor", "context": {"meetings": 0.73464526, "statements": 0.67845143}}
+{"term": "donor meetings", "context": {"statements": 1.0}}
+{"term": "east", "context": {"asia": 0.43571221, "central": 0.38296752, "central asia": 0.59313797, "middle": 0.55828138}}
+{"term": "eastern", "context": {"caribbean": 0.30471714, "caribbean currency": 0.35739497, "caribbean currency union": 0.4226424, "currency": 0.22690011, "currency union": 0.35739497, "currency union eccu": 0.3844751, "eccu": 0.28106037, "union": 0.30471714, "union eccu": 0.31922767}}
+{"term": "eastern caribbean", "context": {"currency": 0.30555163, "currency union": 0.4559772, "currency union eccu": 0.48719332, "eccu": 0.36798388, "union": 0.39525379, "union eccu": 0.41198054}}
+{"term": "eastern caribbean currency", "context": {"eccu": 0.54756572, "union": 0.58125745, "union eccu": 0.60192322}}
+{"term": "eccu", "context": {"caribbean": 0.30471714, "caribbean currency": 0.35739497, "caribbean currency union": 0.4226424, "currency": 0.22690011, "currency union": 0.35739497, "eastern": 0.28106037, "eastern caribbean": 0.31922767, "eastern caribbean currency": 0.3844751, "union": 0.30471714}}
+{"term": "economic", "context": {"databases": 0.35626318, "outlook": 0.3959197, "outlook databases": 0.42405644, "regional": 0.26033316, "reports": 0.24352535, "review": 0.53150623, "world": 0.35626318}}
+{"term": "economic outlook", "context": {"databases": 0.70710678, "world": 0.70710678}}
+{"term": "economic outlook databases", "context": {"world": 1.0}}
+{"term": "economic reports", "context": {"regional": 1.0}}
+{"term": "economic review", "context": {}}
+{"term": "elibrary", "context": {"data": 0.87177001, "imf": 0.48991535}}
+{"term": "elibrary data", "context": {"imf": 1.0}}
+{"term": "english", "context": {}}
+{"term": "espa", "context": {}}
+{"term": "essential", "context": {"guides": 0.52476028, "reading": 0.56581193, "reading guides": 0.63599019}}
+{"term": "essential reading", "context": {"guides": 1.0}}
+{"term": "essential reading guides", "context": {}}
+{"term": "europe", "context": {"brussels": 0.61938833, "imf": 0.26276166, "office": 0.4045646, "paris": 0.61938833}}
+{"term": "europe office", "context": {"brussels": 0.67208879, "imf": 0.31079467, "paris": 0.67208879}}
+{"term": "events", "context": {"conferences": 0.33186192, "conferences other": 0.39244794, "imf": 0.07922278, "other": 0.30671645, "other imf": 0.45303395, "seminars": 0.31235758, "seminars conferences": 0.35700739, "seminars conferences other": 0.45303395}}
+{"term": "exchange", "context": {"composition": 0.36463341, "currency": 0.30991051, "currency composition": 0.37690062, "foreign": 0.40616136, "official": 0.37690062, "official foreign": 0.42410925, "reserves": 0.37690062}}
+{"term": "exchange reserves", "context": {"composition": 0.39440251, "currency": 0.33798875, "currency composition": 0.40704876, "foreign": 0.43721362, "official": 0.40704876, "official foreign": 0.45571607}}
+{"term": "external", "context": {"report": 0.46901983, "sector": 0.48143889, "sector report": 0.74043028}}
+{"term": "external sector", "context": {"report": 1.0}}
+{"term": "external sector report", "context": {}}
+{"term": "factsheets", "context": {"imf": 0.39605213, "list": 0.91822803}}
+{"term": "factsheets list", "context": {"imf": 1.0}}
+{"term": "features", "context": {"special": 1.0}}
+{"term": "finance", "context": {"government": 0.75221538, "statistics": 0.65891731}}
+{"term": "finance statistics", "context": {"government": 1.0}}
+{"term": "finances", "context": {"imf": 1.0}}
+{"term": "financial", "context": {"access": 0.29608927, "access survey": 0.35014448, "assessment": 0.21041377, "assessment program": 0.24203405, "assessment program fsap": 0.26446899, "fsap": 0.1787935, "global": 0.1787935, "international": 0.13895666, "program": 0.1983923, "program fsap": 0.21041377, "report": 0.17057694, "sector": 0.1787935, "sector assessment": 0.24203405, "sector assessment program": 0.29608927, "stability": 0.24203405, "stability report": 0.26446899, "statistics": 0.21041377, "survey": 0.26446899}}
+{"term": "financial access", "context": {"survey": 1.0}}
+{"term": "financial access survey", "context": {}}
+{"term": "financial sector", "context": {"assessment": 0.39709707, "assessment program": 0.43950428, "assessment program fsap": 0.46959267, "fsap": 0.35468986, "program": 0.3809746, "program fsap": 0.39709707}}
+{"term": "financial sector assessment", "context": {"fsap": 0.54756572, "program": 0.58125745, "program fsap": 0.60192322}}
+{"term": "financial stability", "context": {"global": 0.71545141, "report": 0.69866249}}
+{"term": "financial stability report", "context": {"global": 1.0}}
+{"term": "financial statistics", "context": {"international": 1.0}}
+{"term": "fintech", "context": {"notes": 1.0}}
+{"term": "fintech notes", "context": {}}
+{"term": "fiscal", "context": {"monitor": 0.74464567, "policies": 0.66745998}}
+{"term": "fiscal monitor", "context": {}}
+{"term": "fiscal policies", "context": {}}
+{"term": "flagship", "context": {"publications": 1.0}}
+{"term": "flagship publications", "context": {}}
+{"term": "flagships", "context": {}}
+{"term": "focus", "context": {"country": 1.0}}
+{"term": "foreign", "context": {"composition": 0.36463341, "currency": 0.30991051, "currency composition": 0.37690062, "exchange": 0.40616136, "exchange reserves": 0.42410925, "official": 0.37690062, "reserves": 0.37690062}}
+{"term": "foreign exchange", "context": {"composition": 0.45026903, "currency": 0.38925003, "currency composition": 0.46394763, "official": 0.46394763, "reserves": 0.46394763}}
+{"term": "foreign exchange reserves", "context": {"composition": 0.50784584, "currency": 0.44318448, "currency composition": 0.52234094, "official": 0.52234094}}
+{"term": "fran", "context": {"ais": 1.0}}
+{"term": "fran ais", "context": {}}
+{"term": "fsap", "context": {"assessment": 0.31856807, "assessment program": 0.3566565, "financial": 0.21536702, "financial sector": 0.31856807, "financial sector assessment": 0.38368068, "program": 0.30408752, "sector": 0.28047963, "sector assessment": 0.3566565, "sector assessment program": 0.42176912}}
+{"term": "full", "context": {"text": 1.0}}
+{"term": "full text", "context": {}}
+{"term": "fund", "context": {"all": 0.27073728, "all rights": 0.37296905, "all rights reserved": 0.39072972, "international": 0.28515811, "international monetary": 0.34401354, "monetary": 0.33187429, "reserved": 0.31086788, "rights": 0.33187429, "rights reserved": 0.34401354}}
+{"term": "fund all", "context": {"international": 0.36427764, "international monetary": 0.42887956, "monetary": 0.41555507, "reserved": 0.39249765, "rights": 0.41555507, "rights reserved": 0.42887956}}
+{"term": "fund all rights", "context": {"international": 0.4594348, "international monetary": 0.53085824, "monetary": 0.51612677, "reserved": 0.49063464}}
+{"term": "g20", "context": {"data": 0.29420717, "data gaps": 0.45140299, "data gaps initiative": 0.51531849, "gaps": 0.38748748, "gaps initiative": 0.41401481, "initiative": 0.35009931}}
+{"term": "g20 data", "context": {"gaps": 0.58102297, "gaps initiative": 0.6151676, "initiative": 0.53289881}}
+{"term": "g20 data gaps", "context": {"initiative": 1.0}}
+{"term": "gaps", "context": {"data": 0.42317457, "g20": 0.49450287, "g20 data": 0.5760704, "initiative": 0.49450287}}
+{"term": "gaps initiative", "context": {"data": 0.49281395, "g20": 0.56972732, "g20 data": 0.65768168}}
+{"term": "glance", "context": {"imf": 1.0}}
+{"term": "global", "context": {"financial": 0.18392601, "financial stability": 0.36019587, "financial stability report": 0.41580282, "housing": 0.36019587, "housing watch": 0.41580282, "report": 0.23108053, "stability": 0.30458892, "stability report": 0.32766789, "watch": 0.32766789}}
+{"term": "global financial", "context": {"report": 0.48735326, "stability": 0.59958013, "stability report": 0.6348153}}
+{"term": "global financial stability", "context": {"report": 1.0}}
+{"term": "global housing", "context": {"watch": 1.0}}
+{"term": "global housing watch", "context": {}}
+{"term": "glossary", "context": {}}
+{"term": "government", "context": {"finance": 0.58631898, "finance statistics": 0.65904075, "statistics": 0.4710577}}
+{"term": "government finance", "context": {"statistics": 1.0}}
+{"term": "government finance statistics", "context": {}}
+{"term": "governors", "context": {"board": 0.30089235, "imf members": 0.35425337, "imf members quotas": 0.37329874, "members": 0.33815073, "members quotas": 0.35425337, "power": 0.31189835, "quotas": 0.324202, "voting": 0.31189835, "voting power": 0.324202}}
+{"term": "guides", "context": {"essential": 0.52476028, "essential reading": 0.63599019, "reading": 0.56581193}}
+{"term": "high", "context": {"assistance": 0.25341065, "assistance reports": 0.26403637, "level": 0.31370315, "level summary": 0.2893817, "level summary technical": 0.34581956, "reports": 0.18867899, "summary": 0.26403637, "summary technical": 0.30492796, "summary technical assistance": 0.34581956, "technical": 0.26403637, "technical assistance": 0.2893817, "technical assistance reports": 0.30492796}}
+{"term": "high level", "context": {"assistance": 0.3071456, "assistance reports": 0.31838033, "reports": 0.23870391, "summary": 0.31838033, "summary technical": 0.36161558, "summary technical assistance": 0.40485084, "technical": 0.31838033, "technical assistance": 0.3451783, "technical assistance reports": 0.36161558}}
+{"term": "high level summary", "context": {"assistance": 0.39709558, "assistance reports": 0.40982818, "reports": 0.31952887, "technical": 0.40982818, "technical assistance": 0.44019901, "technical assistance reports": 0.4588278}}
+{"term": "housing", "context": {"global": 0.6263172, "watch": 0.77956832}}
+{"term": "housing watch", "context": {"global": 1.0}}
+{"term": "hub", "context": {"media": 0.54546952, "social": 0.51519345, "social media": 0.66108903}}
+{"term": "imf", "context": {"about": 0.20959811, "america": 0.04765843, "america panama": 0.05409512, "archives": 0.20959811, "asia": 0.04765843, "board": 0.05409512, "bookstore": 0.20959811, "brand": 0.20959811, "brussels": 0.07818284, "capacity": 0.07352347, "capacity development": 0.10090618, "capacity development office": 0.11597598, "cdot": 0.05409512, "center": 0.0417822, "central": 0.01825962, "central america": 0.05409512, "central america panama": 0.06121054, "country": 0.08859326, "data": 0.04765843, "development": 0.07352347, "development office": 0.08859326, "elibrary": 0.16278705, "elibrary data": 0.20959811, "europe": 0.11597598, "europe office": 0.13540433, "events": 0.06121054, "factsheets": 0.16278705, "factsheets list": 0.20959811, "finances": 0.20959811, "glance": 0.20959811, "islands": 0.11597598, "list": 0.13540433, "members": 0.07818284, "members quotas": 0.08859326, "notes": 0.04765843, "offices": 0.07818284, "other": 0.06916492, "pacific": 0.06121054, "pacific islands": 0.13540433, "panama": 0.0417822, "paris": 0.07818284, "password": 0.0417822, "password protected": 0.05409512, "password protected site": 0.06121054, "perspectives": 0.13540433, "power": 0.06121054, "press": 0.0417822, "press center": 0.05409512, "protected": 0.04765843, "protected site": 0.05409512, "publications": 0.05409512, "quotas": 0.06916492, "regional": 0.02235385, "regional office": 0.0417822, "regional reports": 0.20959811, "reports": 0.0107481, "representative": 0.11597598, "representative offices": 0.13540433, "research": 0.11597598, "research perspectives": 0.20959811, "researchers": 0.20959811, "resident": 0.11597598, "resident representative": 0.16278705, "resident representative offices": 0.20959811, "site": 0.0417822, "thailand": 0.05409512, "thailand cdot": 0.06121054, "timeline": 0.20959811, "training": 0.13540433, "voting": 0.06121054, "voting power": 0.06916492}}
+{"term": "imf bookstore", "context": {}}
+{"term": "imf brand", "context": {}}
+{"term": "imf capacity", "context": {"cdot": 0.40665404, "development": 0.44225667, "development office": 0.46987222, "office": 0.27704114, "thailand": 0.40665404, "thailand cdot": 0.41969313}}
+{"term": "imf capacity development", "context": {"cdot": 0.52918529, "office": 0.3790446, "thailand": 0.52918529, "thailand cdot": 0.54428948}}
+{"term": "imf elibrary", "context": {"data": 1.0}}
+{"term": "imf elibrary data", "context": {}}
+{"term": "imf europe", "context": {"brussels": 0.63793722, "office": 0.43136087, "paris": 0.63793722}}
+{"term": "imf europe office", "context": {"brussels": 0.70710678, "paris": 0.70710678}}
+{"term": "imf events", "context": {"other": 1.0}}
+{"term": "imf factsheets", "context": {"list": 1.0}}
+{"term": "imf factsheets list", "context": {}}
+{"term": "imf finances", "context": {}}
+{"term": "imf members", "context": {"board": 0.39294838, "governors": 0.405548, "power": 0.405548, "quotas": 0.41963318, "voting": 0.405548, "voting power": 0.41963318}}
+{"term": "imf members quotas", "context": {"board": 0.43364225, "governors": 0.44681575, "power": 0.44681575, "voting": 0.44681575, "voting power": 0.46154247}}
+{"term": "imf notes", "context": {}}
+{"term": "imf office", "context": {"islands": 0.59579555, "pacific": 0.49710012, "pacific islands": 0.63080832}}
+{"term": "imf press", "context": {"center": 0.32314161, "password": 0.32314161, "password protected": 0.3449774, "password protected site": 0.35759593, "protected": 0.33356255, "protected site": 0.3449774, "site": 0.32314161, "working": 0.31355527, "working journalists": 0.33356255}}
+{"term": "imf press center", "context": {"journalists": 0.34248818, "password": 0.32080995, "password protected": 0.34248818, "password protected site": 0.35501566, "protected": 0.33115569, "protected site": 0.34248818, "site": 0.32080995, "working": 0.31129278, "working journalists": 0.33115569}}
+{"term": "imf regional", "context": {"america": 0.30196446, "america panama": 0.31348831, "asia": 0.30196446, "central": 0.24933062, "central america": 0.31348831, "central america panama": 0.32622734, "dominican": 0.28176613, "dominican republic": 0.30196446, "office": 0.1868581, "pacific": 0.32622734, "panama": 0.29144401, "reports": 0.23588245}}
+{"term": "imf regional office", "context": {"america": 0.30321703, "america panama": 0.3143991, "asia": 0.30321703, "central": 0.25214424, "central america": 0.3143991, "central america panama": 0.3267603, "dominican": 0.28361776, "dominican republic": 0.30321703, "pacific": 0.3267603, "panama": 0.2930086, "republic": 0.28821924}}
+{"term": "imf regional reports", "context": {}}
+{"term": "imf reports", "context": {"country": 0.7449029, "publications": 0.6671729}}
+{"term": "imf research", "context": {"perspectives": 1.0}}
+{"term": "imf research perspectives", "context": {}}
+{"term": "imf researchers", "context": {}}
+{"term": "imf resident", "context": {"offices": 0.51960608, "representative": 0.58667196, "representative offices": 0.62114856}}
+{"term": "imf resident representative", "context": {"offices": 1.0}}
+{"term": "imf timeline", "context": {}}
+{"term": "imf training", "context": {}}
+{"term": "imfblog", "context": {}}
+{"term": "income", "context": {"inequality": 1.0}}
+{"term": "income inequality", "context": {}}
+{"term": "indicators", "context": {"change": 0.51288846, "climate": 0.44023819, "climate change": 0.55920555, "dashboard": 0.48002596}}
+{"term": "indicators dashboard", "context": {"change": 0.58436372, "climate": 0.50657332, "climate change": 0.63395782}}
+{"term": "inequality", "context": {"income": 1.0}}
+{"term": "information", "context": {"interest": 1.0}}
+{"term": "initiative", "context": {"data": 0.29420717, "data gaps": 0.45140299, "g20": 0.35009931, "g20 data": 0.41401481, "g20 data gaps": 0.51531849, "gaps": 0.38748748}}
+{"term": "interest", "context": {"information": 1.0}}
+{"term": "international", "context": {"all": 0.16929111, "all rights": 0.2509731, "all rights reserved": 0.26516366, "financial": 0.16402931, "financial statistics": 0.43010669, "fund": 0.22783798, "fund all": 0.26516366, "fund all rights": 0.30248934, "monetary": 0.21813886, "monetary fund": 0.2509731, "monetary fund all": 0.30248934, "reserved": 0.20135499, "rights": 0.21813886, "rights reserved": 0.22783798, "statistics": 0.26516366}}
+{"term": "international financial", "context": {"statistics": 1.0}}
+{"term": "international financial statistics", "context": {}}
+{"term": "international monetary", "context": {"all": 0.25218186, "all rights": 0.34740702, "all rights reserved": 0.36395043, "fund": 0.32043602, "fund all": 0.36395043, "fund all rights": 0.40746484, "reserved": 0.28956205, "rights": 0.30912875, "rights reserved": 0.32043602}}
+{"term": "international monetary fund", "context": {"all": 0.33609652, "all rights": 0.44433205, "all rights reserved": 0.46313574, "reserved": 0.37858387, "rights": 0.40082392, "rights reserved": 0.41367607}}
+{"term": "investment", "context": {}}
+{"term": "islands", "context": {"imf": 0.24704862, "imf office": 0.70424071, "office": 0.38037181, "pacific": 0.54619529}}
+{"term": "issues", "context": {"papers": 0.65891731, "selected": 0.75221538}}
+{"term": "issues papers", "context": {"selected": 1.0}}
+{"term": "job", "context": {"opportunities": 1.0}}
+{"term": "job opportunities", "context": {}}
+{"term": "journalists", "context": {"center": 0.30271565, "imf press center": 0.33630369, "password": 0.30271565, "password protected": 0.32400242, "password protected site": 0.33630369, "press center": 0.32400242, "protected": 0.31287458, "protected site": 0.32400242, "site": 0.30271565, "working": 0.29337034}}
+{"term": "key", "context": {"series": 1.0}}
+{"term": "key series", "context": {}}
+{"term": "learning", "context": {"online": 1.0}}
+{"term": "lending", "context": {}}
+{"term": "level", "context": {"assistance": 0.28764542, "assistance reports": 0.29895476, "high": 0.33388539, "reports": 0.21874923, "summary": 0.29895476, "summary technical": 0.34247713, "summary technical assistance": 0.3859995, "technical": 0.29895476, "technical assistance": 0.32593069, "technical assistance reports": 0.34247713}}
+{"term": "level summary", "context": {"assistance": 0.37262665, "assistance reports": 0.38516277, "high": 0.34140973, "reports": 0.29625687, "technical": 0.38516277, "technical assistance": 0.41506495, "technical assistance reports": 0.43340628}}
+{"term": "level summary technical", "context": {"assistance": 0.52680659, "assistance reports": 0.54184288, "high": 0.48936386, "reports": 0.43520584}}
+{"term": "list", "context": {"factsheets": 0.64655402, "imf": 0.23196332, "imf factsheets": 0.7267468}}
+{"term": "login", "context": {"register": 1.0}}
+{"term": "mail", "context": {"notification": 1.0}}
+{"term": "mail notification", "context": {}}
+{"term": "media", "context": {"hub": 0.68000806, "social": 0.73320464}}
+{"term": "media hub", "context": {"social": 1.0}}
+{"term": "meetings", "context": {"annual": 0.42612841, "donor": 0.55800368, "spring": 0.55800368, "statements": 0.44235547}}
+{"term": "members", "context": {"board": 0.38816125, "governors": 0.40121999, "imf": 0.14348681, "power": 0.40121999, "quotas": 0.41581843, "voting": 0.40121999, "voting power": 0.41581843}}
+{"term": "members quotas", "context": {"board": 0.42658436, "governors": 0.4402625, "imf": 0.17030474, "power": 0.4402625, "voting": 0.4402625, "voting power": 0.45555336}}
+{"term": "middle", "context": {"asia": 0.43571221, "central": 0.38296752, "central asia": 0.59313797, "east": 0.55828138}}
+{"term": "middle east", "context": {"asia": 0.52930091, "central": 0.46997311, "central asia": 0.70637513}}
+{"term": "mission", "context": {"concluding": 0.58631898, "concluding statements": 0.65904075, "statements": 0.4710577}}
+{"term": "mission concluding", "context": {"statements": 1.0}}
+{"term": "mission concluding statements", "context": {}}
+{"term": "monetary", "context": {"all": 0.24104876, "all rights": 0.33634277, "all rights reserved": 0.35289814, "fund": 0.30935227, "fund all": 0.35289814, "fund all rights": 0.39644402, "international": 0.25449095, "reserved": 0.27845598, "rights": 0.29803683, "rights reserved": 0.30935227}}
+{"term": "monetary fund", "context": {"all": 0.31400021, "all rights": 0.42111255, "all rights reserved": 0.43972112, "international": 0.32910949, "reserved": 0.35604666, "rights": 0.37805592, "rights reserved": 0.3907747}}
+{"term": "monetary fund all", "context": {"international": 0.4594348, "reserved": 0.49063464, "rights": 0.51612677, "rights reserved": 0.53085824}}
+{"term": "monitor", "context": {"fiscal": 1.0}}
+{"term": "most", "context": {"popular": 0.70710678, "recent": 0.70710678}}
+{"term": "most popular", "context": {}}
+{"term": "most recent", "context": {}}
+{"term": "new", "context": {}}
+{"term": "news", "context": {"all": 1.0}}
+{"term": "newsletter", "context": {"publications": 1.0}}
+{"term": "notes", "context": {"all": 0.1680155, "all staff": 0.30362271, "analytical": 0.38950975, "climate": 0.22220419, "discussion": 0.33532106, "fintech": 0.38950975, "imf": 0.0551696, "series": 0.23738287, "staff": 0.22694368, "staff climate": 0.38950975, "staff discussion": 0.38950975}}
+{"term": "notes series", "context": {"all": 0.45912194, "all staff": 0.69006569, "staff": 0.55947867}}
+{"term": "notification", "context": {"mail": 1.0}}
+{"term": "office", "context": {"america": 0.15603667, "america panama": 0.16514679, "asia": 0.15603667, "brussels": 0.1992392, "capacity": 0.19264459, "capacity development": 0.23140055, "cdot": 0.16514679, "central": 0.11442724, "central america": 0.16514679, "central america panama": 0.17521757, "development": 0.19264459, "dominican": 0.14006897, "dominican republic": 0.15603667, "europe": 0.2527295, "imf capacity": 0.21397353, "imf capacity development": 0.2527295, "imf europe": 0.28022729, "imf regional": 0.14771977, "islands": 0.2527295, "pacific": 0.17521757, "pacific islands": 0.28022729, "panama": 0.14771977, "paris": 0.1992392, "regional": 0.12022198, "republic": 0.18257381, "thailand": 0.16514679, "thailand cdot": 0.17521757}}
+{"term": "offices", "context": {"imf": 0.10938639, "imf resident": 0.40967317, "imf resident representative": 0.51347844, "regional": 0.2515031, "representative": 0.38249077, "resident": 0.38249077, "resident representative": 0.44798461}}
+{"term": "official", "context": {"composition": 0.30099232, "currency": 0.25187928, "currency composition": 0.31200197, "exchange": 0.33826308, "exchange reserves": 0.35437106, "foreign": 0.33826308, "foreign exchange": 0.37342276, "foreign exchange reserves": 0.39674016, "reserves": 0.31200197}}
+{"term": "official foreign", "context": {"composition": 0.39440251, "currency": 0.33798875, "currency composition": 0.40704876, "exchange": 0.43721362, "exchange reserves": 0.45571607, "reserves": 0.40704876}}
+{"term": "official foreign exchange", "context": {"composition": 0.50784584, "currency": 0.44318448, "currency composition": 0.52234094, "reserves": 0.52234094}}
+{"term": "officials", "context": {"senior": 1.0}}
+{"term": "online", "context": {"learning": 1.0}}
+{"term": "online learning", "context": {}}
+{"term": "opportunities", "context": {"job": 1.0}}
+{"term": "org", "context": {}}
+{"term": "other", "context": {"conferences": 0.39733931, "events": 0.35618299, "imf": 0.1039551, "imf events": 0.53805369, "publications": 0.30433216, "seminars": 0.37468935, "seminars conferences": 0.42654018}}
+{"term": "other events", "context": {"conferences": 0.57418931, "seminars": 0.54716521, "seminars conferences": 0.60902944}}
+{"term": "other imf", "context": {"events": 1.0}}
+{"term": "other imf events", "context": {}}
+{"term": "other publications", "context": {}}
+{"term": "outlook", "context": {"databases": 0.4830814, "economic": 0.46536038, "world": 0.4830814, "world economic": 0.56276499}}
+{"term": "outlook databases", "context": {"economic": 0.53441523, "world": 0.55341558, "world economic": 0.63885175}}
+{"term": "pacific", "context": {"asia": 0.33015492, "imf": 0.10744211, "imf office": 0.48417421, "imf regional": 0.31984044, "imf regional office": 0.33015492, "islands": 0.45007188, "office": 0.21730212, "regional": 0.2857381, "regional office": 0.31984044}}
+{"term": "pacific islands", "context": {"imf": 0.31910034, "imf office": 0.8249006, "office": 0.46659831}}
+{"term": "panama", "context": {"america": 0.32341793, "central": 0.26704465, "central america": 0.33576051, "dominican": 0.30178458, "dominican republic": 0.32341793, "imf": 0.08011887, "imf regional": 0.31215004, "imf regional office": 0.32341793, "office": 0.20013368, "regional": 0.27489548, "regional office": 0.31215004, "republic": 0.30686363}}
+{"term": "papers", "context": {"departmental": 0.47940885, "issues": 0.41994726, "policy": 0.38516446, "selected": 0.38516446, "selected issues": 0.47940885, "working": 0.25937481}}
+{"term": "paris", "context": {"brussels": 0.3591992, "europe": 0.41682204, "europe office": 0.44644425, "imf": 0.1192046, "imf europe": 0.44644425, "imf europe office": 0.48819441, "office": 0.21463196}}
+{"term": "partners", "context": {}}
+{"term": "password", "context": {"center": 0.28718992, "imf": 0.07371241, "imf press": 0.32146553, "imf press center": 0.32146553, "journalists": 0.30891245, "press": 0.28718992, "press center": 0.30891245, "protected": 0.29755681, "protected site": 0.30891245, "site": 0.28718992, "working": 0.2776533, "working journalists": 0.29755681}}
+{"term": "password protected", "context": {"center": 0.31842435, "imf": 0.09837353, "imf press": 0.35375536, "imf press center": 0.35375536, "journalists": 0.34081575, "press": 0.31842435, "press center": 0.34081575, "site": 0.31842435, "working": 0.30859409, "working journalists": 0.32911045}}
+{"term": "password protected site", "context": {"center": 0.33617319, "imf": 0.11292868, "imf press": 0.37201697, "imf press center": 0.37201697, "journalists": 0.35888957, "press": 0.33617319, "press center": 0.35888957, "working": 0.32620026, "working journalists": 0.34701438}}
+{"term": "perspectives", "context": {"imf": 0.24414041, "imf research": 0.76489793, "research": 0.59609279}}
+{"term": "policies", "context": {"fiscal": 0.66745998, "strategy": 0.74464567}}
+{"term": "policy", "context": {"papers": 0.58149508, "privacy": 0.81354992}}
+{"term": "policy papers", "context": {}}
+{"term": "popular", "context": {"most": 1.0}}
+{"term": "portal", "context": {"commodities": 0.57445321, "commodities data": 0.6962162, "data": 0.4304492}}
+{"term": "power", "context": {"board": 0.31649091, "governors": 0.32806746, "imf": 0.09958746, "imf members": 0.37261821, "imf members quotas": 0.39265091, "members": 0.3556808, "members quotas": 0.37261821, "quotas": 0.34100895, "voting": 0.32806746}}
+{"term": "press", "context": {"briefings": 0.47917135, "center": 0.23594129, "imf": 0.06055854, "password": 0.23594129, "password protected": 0.25378747, "password protected site": 0.26410047, "protected": 0.24445822, "protected site": 0.25378747, "releases": 0.47917135, "site": 0.23594129, "working": 0.22810647, "working journalists": 0.24445822}}
+{"term": "press briefings", "context": {}}
+{"term": "press center", "context": {"imf": 0.0984754, "journalists": 0.34116868, "password": 0.31875409, "password protected": 0.34116868, "password protected site": 0.35412168, "protected": 0.32945125, "protected site": 0.34116868, "site": 0.31875409, "working": 0.30891365, "working journalists": 0.32945125}}
+{"term": "press releases", "context": {}}
+{"term": "prices", "context": {"commodity": 1.0}}
+{"term": "privacy", "context": {"policy": 1.0}}
+{"term": "privacy policy", "context": {}}
+{"term": "program", "context": {"assessment": 0.38578433, "financial": 0.2694309, "financial sector": 0.38578433, "financial sector assessment": 0.45919517, "fsap": 0.34284174, "sector": 0.34284174, "sector assessment": 0.42872692}}
+{"term": "program fsap", "context": {"assessment": 0.41077963, "financial": 0.29191768, "financial sector": 0.41077963, "financial sector assessment": 0.48577317, "sector": 0.36691122, "sector assessment": 0.45464804}}
+{"term": "protected", "context": {"center": 0.3032025, "imf": 0.08567458, "imf press": 0.33812844, "imf press center": 0.33812844, "journalists": 0.32533719, "password": 0.3032025, "press": 0.3032025, "press center": 0.32533719, "site": 0.3032025, "working": 0.29348495, "working journalists": 0.31376609}}
+{"term": "protected site", "context": {"center": 0.31842435, "imf": 0.09837353, "imf press": 0.35375536, "imf press center": 0.35375536, "journalists": 0.34081575, "password": 0.31842435, "press": 0.31842435, "press center": 0.34081575, "working": 0.30859409, "working journalists": 0.32911045}}
+{"term": "publications", "context": {"advanced": 0.35036063, "advanced search": 0.40574897, "country": 0.26257219, "flagship": 0.40574897, "imf": 0.06400706, "imf reports": 0.35036063, "newsletter": 0.40574897, "other": 0.23958395, "reports": 0.17046331, "search": 0.31796053}}
+{"term": "publications advanced", "context": {"search": 1.0}}
+{"term": "publications advanced search", "context": {}}
+{"term": "publications newsletter", "context": {}}
+{"term": "quotas", "context": {"board": 0.35120218, "governors": 0.36354375, "imf": 0.11996517, "imf members": 0.41103853, "members": 0.39298185, "power": 0.36354375, "voting": 0.36354375, "voting power": 0.37734044}}
+{"term": "reading", "context": {"essential": 0.70710678, "guides": 0.70710678}}
+{"term": "reading guides", "context": {"essential": 1.0}}
+{"term": "recent", "context": {"most": 1.0}}
+{"term": "regional", "context": {"america": 0.23478683, "america panama": 0.24491347, "asia": 0.23478683, "central": 0.18853456, "central america": 0.24491347, "central america panama": 0.25610796, "dominican": 0.21703744, "dominican republic": 0.23478683, "economic": 0.28280995, "economic reports": 0.48956165, "imf": 0.03516864, "office": 0.1336365, "offices": 0.28280995, "pacific": 0.25610796, "panama": 0.22554192, "reports": 0.17671691}}
+{"term": "regional economic", "context": {"reports": 1.0}}
+{"term": "regional economic reports", "context": {}}
+{"term": "regional office", "context": {"america": 0.30239929, "america panama": 0.31393974, "asia": 0.30239929, "central": 0.24968966, "central america": 0.31393974, "central america panama": 0.32669711, "dominican": 0.28217188, "dominican republic": 0.30239929, "imf": 0.07491202, "pacific": 0.32669711, "panama": 0.29186369, "republic": 0.28692084}}
+{"term": "regional offices", "context": {}}
+{"term": "regional reports", "context": {"imf": 1.0}}
+{"term": "register", "context": {"login": 1.0}}
+{"term": "releases", "context": {"press": 1.0}}
+{"term": "report", "context": {"annual": 0.25806835, "external": 0.32788874, "external sector": 0.41841835, "financial": 0.18024131, "financial stability": 0.36130053, "global": 0.23735913, "global financial": 0.32788874, "global financial stability": 0.41841835, "sector": 0.23735913, "stability": 0.3041827}}
+{"term": "reports", "context": {"assistance": 0.19786622, "country": 0.24524745, "economic": 0.23094932, "high": 0.17353083, "high level": 0.20763885, "high level summary": 0.24524745, "imf": 0.0147619, "imf regional": 0.18095513, "level": 0.1890258, "level summary": 0.23094932, "level summary technical": 0.28285604, "publications": 0.19786622, "regional": 0.1542714, "regional economic": 0.41144068, "summary": 0.20763885, "summary technical": 0.24524745, "summary technical assistance": 0.28285604, "technical": 0.20763885, "technical assistance": 0.23094932}}
+{"term": "representative", "context": {"imf": 0.21377714, "imf resident": 0.60939648, "offices": 0.50392079, "resident": 0.57358444}}
+{"term": "representative offices", "context": {"imf": 0.27072498, "imf resident": 0.6998463, "resident": 0.66100162}}
+{"term": "republic", "context": {"america": 0.30877286, "america panama": 0.32075235, "central": 0.34117927, "central america": 0.32075235, "central america panama": 0.33399506, "dominican": 0.37489724, "imf regional office": 0.30877286, "office": 0.24007805, "panama": 0.29783644, "regional office": 0.29783644}}
+{"term": "research", "context": {"annual": 0.49357411, "conference": 0.59688414, "imf": 0.20938779, "perspectives": 0.59688414}}
+{"term": "research conference", "context": {"annual": 1.0}}
+{"term": "research perspectives", "context": {"imf": 1.0}}
+{"term": "researchers", "context": {"imf": 1.0}}
+{"term": "reserved", "context": {"all": 0.20795614, "all rights": 0.29743625, "fund": 0.27209244, "fund all": 0.31298158, "fund all rights": 0.35387072, "international": 0.22057822, "international monetary": 0.27209244, "international monetary fund": 0.31298158, "monetary": 0.26146736, "monetary fund": 0.29743625, "monetary fund all": 0.35387072, "rights": 0.26146736}}
+{"term": "reserves", "context": {"composition": 0.30099232, "currency": 0.25187928, "currency composition": 0.31200197, "exchange": 0.33826308, "foreign": 0.33826308, "foreign exchange": 0.37342276, "official": 0.31200197, "official foreign": 0.35437106, "official foreign exchange": 0.39674016}}
+{"term": "resident", "context": {"imf": 0.21377714, "offices": 0.50392079, "representative": 0.57358444, "representative offices": 0.60939648}}
+{"term": "resident representative", "context": {"imf": 0.45319642, "offices": 0.89141068}}
+{"term": "resident representative offices", "context": {"imf": 1.0}}
+{"term": "resources", "context": {}}
+{"term": "review", "context": {"economic": 1.0}}
+{"term": "rights", "context": {"all": 0.24104876, "fund": 0.30935227, "fund all": 0.35289814, "international": 0.25449095, "international monetary": 0.30935227, "international monetary fund": 0.35289814, "monetary": 0.29803683, "monetary fund": 0.33634277, "monetary fund all": 0.39644402, "reserved": 0.27845598}}
+{"term": "rights reserved", "context": {"all": 0.25387517, "fund": 0.32258763, "fund all": 0.36639422, "international": 0.26739784, "international monetary": 0.32258763, "international monetary fund": 0.36639422, "monetary": 0.31120444, "monetary fund": 0.34973973, "monetary fund all": 0.41020082}}
+{"term": "scam", "context": {"alert": 1.0}}
+{"term": "scam alert", "context": {}}
+{"term": "search", "context": {"advanced": 0.60079814, "publications": 0.42777354, "publications advanced": 0.67531577}}
+{"term": "sector", "context": {"assessment": 0.33297588, "assessment program": 0.37278693, "assessment program fsap": 0.40103333, "external": 0.40103333, "financial": 0.22510738, "fsap": 0.29316483, "program": 0.31784042, "program fsap": 0.33297588, "report": 0.28281988}}
+{"term": "sector assessment", "context": {"financial": 0.40719601, "fsap": 0.49813805, "program": 0.53111091, "program fsap": 0.55133573}}
+{"term": "sector assessment program", "context": {"financial": 0.64570477, "fsap": 0.76358716}}
+{"term": "sector report", "context": {"external": 1.0}}
+{"term": "see", "context": {}}
+{"term": "selected", "context": {"issues": 0.58631898, "issues papers": 0.65904075, "papers": 0.4710577}}
+{"term": "selected issues", "context": {"papers": 1.0}}
+{"term": "selected issues papers", "context": {}}
+{"term": "seminars", "context": {"conferences": 0.37388997, "conferences other": 0.43902116, "conferences other events": 0.50415234, "events": 0.33579067, "other": 0.34685809, "other events": 0.42453648}}
+{"term": "seminars conferences", "context": {"events": 0.52892686, "other": 0.54417961, "other events": 0.65123339}}
+{"term": "seminars conferences other", "context": {"events": 1.0}}
+{"term": "senior", "context": {"officials": 1.0}}
+{"term": "senior officials", "context": {}}
+{"term": "series", "context": {"all": 0.23028514, "all staff": 0.38385397, "all staff notes": 0.48111703, "key": 0.48111703, "notes": 0.268825, "staff": 0.29701855, "staff notes": 0.41975087}}
+{"term": "site", "context": {"center": 0.28718992, "imf": 0.07371241, "imf press": 0.32146553, "imf press center": 0.32146553, "journalists": 0.30891245, "password": 0.28718992, "password protected": 0.30891245, "press": 0.28718992, "press center": 0.30891245, "protected": 0.29755681, "working": 0.2776533, "working journalists": 0.29755681}}
+{"term": "social", "context": {"hub": 0.5128247, "media": 0.58543709, "media hub": 0.62791261}}
+{"term": "social media", "context": {"hub": 1.0}}
+{"term": "social media hub", "context": {}}
+{"term": "sources", "context": {"additional": 0.57445321, "additional data": 0.6962162, "data": 0.4304492}}
+{"term": "special", "context": {"features": 1.0}}
+{"term": "special features", "context": {}}
+{"term": "speeches", "context": {}}
+{"term": "spring", "context": {"annual": 0.66666714, "meetings": 0.74535557}}
+{"term": "spring meetings", "context": {"annual": 1.0}}
+{"term": "stability", "context": {"financial": 0.39531144, "global": 0.48359921, "global financial": 0.62353202, "report": 0.4701792}}
+{"term": "stability report", "context": {"financial": 0.45708367, "global": 0.5505077, "global financial": 0.69858127}}
+{"term": "staff", "context": {"all": 0.21572043, "climate": 0.27631613, "climate notes": 0.4634031, "discussion": 0.4028074, "discussion notes": 0.4634031, "notes": 0.25377642, "notes series": 0.36736119, "series": 0.29328946}}
+{"term": "staff climate", "context": {"notes": 1.0}}
+{"term": "staff climate notes", "context": {}}
+{"term": "staff discussion", "context": {"notes": 1.0}}
+{"term": "staff discussion notes", "context": {}}
+{"term": "staff notes", "context": {"all": 0.6307574, "series": 0.77598009}}
+{"term": "staff notes series", "context": {"all": 1.0}}
+{"term": "statements", "context": {"concluding": 0.40211136, "donor": 0.40211136, "donor meetings": 0.45904751, "meetings": 0.3451752, "mission": 0.36880584, "mission concluding": 0.45904751}}
+{"term": "statistics", "context": {"finance": 0.44290843, "financial": 0.24411377, "government": 0.40622384, "government finance": 0.50562117, "international": 0.26060938, "international financial": 0.50562117}}
+{"term": "stories", "context": {"country": 1.0}}
+{"term": "strategy", "context": {"policies": 1.0}}
+{"term": "subject", "context": {}}
+{"term": "summary", "context": {"assistance": 0.32901791, "assistance reports": 0.34105268, "high": 0.29904945, "high level": 0.34105268, "level": 0.31813114, "reports": 0.25570238, "technical": 0.34105268, "technical assistance": 0.36975898, "technical assistance reports": 0.38736678}}
+{"term": "summary technical", "context": {"assistance": 0.4238158, "assistance reports": 0.43740517, "high": 0.38997614, "high level": 0.43740517, "level": 0.41152273, "reports": 0.34102969}}
+{"term": "summary technical assistance", "context": {"high": 0.49286234, "high level": 0.54571654, "level": 0.51687353, "reports": 0.43831714}}
+{"term": "surveillance", "context": {}}
+{"term": "survey", "context": {"access": 0.61642845, "financial": 0.37406778, "financial access": 0.69288474}}
+{"term": "technical", "context": {"assistance": 0.32901791, "assistance reports": 0.34105268, "high": 0.29904945, "high level": 0.34105268, "high level summary": 0.38736678, "level": 0.31813114, "level summary": 0.36975898, "reports": 0.25570238, "summary": 0.34105268}}
+{"term": "technical assistance", "context": {"high": 0.3428394, "high level": 0.38677566, "high level summary": 0.43522119, "level": 0.36279925, "level summary": 0.41680306, "reports": 0.29749746, "summary": 0.38677566}}
+{"term": "technical assistance reports", "context": {"high": 0.36136527, "high level": 0.40531463, "high level summary": 0.4537746, "level": 0.38133107, "level summary": 0.43535098, "summary": 0.40531463}}
+{"term": "text", "context": {"full": 1.0}}
+{"term": "thailand", "context": {"capacity": 0.32112783, "capacity development": 0.3636404, "capacity development office": 0.38703676, "cdot": 0.29096468, "development": 0.32112783, "development office": 0.34452419, "imf": 0.08398445, "imf capacity": 0.34452419, "imf capacity development": 0.38703676, "office": 0.18115443}}
+{"term": "thailand cdot", "context": {"capacity": 0.33608845, "capacity development": 0.37910191, "capacity development office": 0.40277392, "development": 0.33608845, "development office": 0.35976046, "imf": 0.09615105, "imf capacity": 0.35976046, "imf capacity development": 0.40277392, "office": 0.19446589}}
+{"term": "timeline", "context": {"imf": 1.0}}
+{"term": "title", "context": {}}
+{"term": "topics", "context": {"all": 1.0}}
+{"term": "training", "context": {"catalog": 0.68205125, "digital": 0.68205125, "imf": 0.26384123}}
+{"term": "training catalog", "context": {"digital": 1.0}}
+{"term": "transcripts", "context": {}}
+{"term": "union", "context": {"caribbean": 0.3704697, "caribbean currency": 0.42990055, "currency": 0.28267694, "eastern": 0.34378026, "eastern caribbean": 0.3868404, "eastern caribbean currency": 0.46045221, "eccu": 0.34378026}}
+{"term": "union eccu", "context": {"caribbean": 0.39525379, "caribbean currency": 0.4559772, "currency": 0.30555163, "eastern": 0.36798388, "eastern caribbean": 0.41198054, "eastern caribbean currency": 0.48719332}}
+{"term": "usage", "context": {"copyright": 1.0}}
+{"term": "videos", "context": {}}
+{"term": "views", "context": {"commentaries": 1.0}}
+{"term": "views commentaries", "context": {}}
+{"term": "voting", "context": {"board": 0.31649091, "governors": 0.32806746, "imf": 0.09958746, "imf members": 0.37261821, "imf members quotas": 0.39265091, "members": 0.3556808, "members quotas": 0.37261821, "power": 0.32806746, "quotas": 0.34100895}}
+{"term": "voting power", "context": {"board": 0.3361456, "governors": 0.34795806, "imf": 0.11482207, "imf members": 0.39341666, "imf members quotas": 0.41385759, "members": 0.3761341, "members quotas": 0.39341666, "quotas": 0.36116327}}
+{"term": "watch", "context": {"global": 0.43696044, "global housing": 0.67202453, "housing": 0.59787006}}
+{"term": "week", "context": {"chart": 1.0}}
+{"term": "work", "context": {}}
+{"term": "working", "context": {"center": 0.25652676, "imf press": 0.28819435, "imf press center": 0.28819435, "journalists": 0.27659643, "papers": 0.33282731, "password": 0.25652676, "password protected": 0.27659643, "password protected site": 0.28819435, "press": 0.25652676, "press center": 0.27659643, "protected": 0.26610483, "protected site": 0.27659643, "site": 0.25652676}}
+{"term": "working journalists", "context": {"center": 0.28564612, "imf press": 0.31854974, "imf press center": 0.31854974, "password": 0.28564612, "password protected": 0.30649914, "password protected site": 0.31854974, "press": 0.28564612, "press center": 0.30649914, "protected": 0.29559804, "protected site": 0.30649914, "site": 0.28564612}}
+{"term": "working papers", "context": {}}
+{"term": "world", "context": {"databases": 0.34559096, "economic": 0.33155968, "economic outlook": 0.44559011, "economic outlook databases": 0.50868255, "outlook": 0.38249767, "outlook databases": 0.4086834}}
+{"term": "world economic", "context": {"databases": 0.53289881, "outlook": 0.58102297, "outlook databases": 0.6151676}}
+{"term": "world economic outlook", "context": {"databases": 1.0}}

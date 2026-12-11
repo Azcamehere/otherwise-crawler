@@ -1,0 +1,310 @@
+left	right	document_frequency	balanced_rate	context_ppmi
+actes	acts	3	0.00445104	2.98455127
+actes	machine	2	0.00296736	4.37084563
+actes	play	4	0.00593472	2.76140772
+actes	roi	2	0.00296736	3.67769845
+actes	three	2	0.00296736	2.57908616
+actes	three acts	2	0.00296736	2.86676823
+actes	trois	3	0.00445104	3.16687282
+actes	ubu	2	0.00296736	3.67769845
+actes	ubu roi	2	0.00296736	4.37084563
+acts	play	4	0.00593472	3.36754352
+acts	three	3	0.00445104	3.59068707
+acts	trois actes	2	0.00296736	3.47290404
+advertising	fotografie	2	0.00296736	4.41736564
+advertising	photography	2	0.00296736	4.41736564
+advertising	reklame	2	0.00296736	4.57151632
+album	photograph	2	0.00431034	5.29678305
+alfred	papers	3	0.00646552	3.65455532
+alisme	surr	2	0.00296736	6.07559372
+aliste	surr	2	0.00296736	6.07559372
+allen	collection	2	0.00431034	2.13271547
+architects	records	2	0.00431034	4.69064725
+architectural	records	2	0.00431034	4.69064725
+architecture	architektura	2	0.00296736	3.26494544
+architecture	arkhitektura	2	0.00296736	3.95809262
+architecture	art	2	0.00363885	1.99155806
+architecture	collection	2	0.00431034	0.00000000
+architecture	contemporary	2	0.00296736	3.26494544
+architecture	historic	2	0.00431034	1.87865108
+architecture	image	2	0.00431034	2.34865471
+architecture	image collection	2	0.00431034	2.57179826
+architecture	landscape	2	0.00431034	2.16633315
+architecture	landscape image	2	0.00431034	2.57179826
+architecture	landscape image collection	2	0.00431034	2.85948033
+architecture	modern	2	0.00363885	2.84667457
+architecture	msa	2	0.00296736	3.26494544
+architektura	msa	2	0.00296736	5.38244654
+art	collection	2	0.00431034	0.33553058
+art	federal	2	0.00431034	3.49959817
+art	new	3	0.00579402	3.37553939
+art	photographs	2	0.00363885	4.59821046
+art	project	2	0.00431034	3.49959817
+art project	federal	2	0.00431034	5.29678305
+arthur	collection	4	0.00862069	2.13271547
+associates	records	3	0.00646552	4.69064725
+aventina	rozpravy	2	0.00296736	6.76874090
+bank	national	2	0.00431034	5.70224816
+bauhaus	bauhaus magazine	2	0.00296736	2.16357072
+bauhaus	bauhaus zeitschrift	3	0.00445104	2.34589227
+bauhaus	design	3	0.00445104	1.73842507
+bauhaus	gestaltung	4	0.00593472	2.49381240
+bauhaus	gestaltung bauhaus	2	0.00296736	2.63357435
+bauhaus	gestaltung bauhaus magazine	2	0.00296736	2.85671790
+bauhaus	magazine	3	0.00445104	2.45125279
+bauhaus	volume	2	0.00296736	2.22810924
+bauhaus	zeitschrift	4	0.00593472	2.58478418
+bauhaus magazine	bauhaus zeitschrift	3	0.00445104	2.79217938
+bauhaus magazine	design	3	0.00445104	2.18471217
+bauhaus magazine	gestaltung	3	0.00445104	2.65241743
+bauhaus magazine	volume	2	0.00296736	2.67439634
+bauhaus magazine	zeitschrift	3	0.00445104	2.74338921
+bauhaus zeitschrift	design	2	0.00296736	1.55610351
+bauhaus zeitschrift	gestaltung	4	0.00593472	2.71695595
+bauhaus zeitschrift	gestaltung bauhaus	2	0.00296736	2.85671790
+bauhaus zeitschrift	gestaltung bauhaus magazine	2	0.00296736	3.07986145
+bauhaus zeitschrift	magazine	2	0.00296736	2.26893123
+bauhaus zeitschrift	volume	2	0.00296736	2.45125279
+brenner	papers	2	0.00431034	3.65455532
+brewster	paris	2	0.00296736	4.90425989
+brewster	portrait	2	0.00296736	4.49879478
+brewster	walter	2	0.00363885	4.81600441
+brewster paris	portrait	2	0.00296736	5.67012861
+brigada	brigade	2	0.00296736	4.97698143
+brigada	khudozhnikov	2	0.00296736	5.38244654
+brigada khudozhnikov	brigade	2	0.00296736	5.67012861
+brigade	khudozhnikov	2	0.00296736	4.97698143
+building	collection	7	0.01508621	2.13271547
+burnham	daniel	2	0.00431034	5.70224816
+cable	dutch	2	0.00296736	3.36754352
+cable	factory	2	0.00296736	3.36754352
+cable	kabelfabriek	2	0.00296736	3.21339284
+cable	nederlandsche	2	0.00296736	3.21339284
+cable	nederlandsche kabelfabriek	2	0.00296736	3.36754352
+cable factory	dutch	2	0.00296736	3.59068707
+cable factory	kabelfabriek	2	0.00296736	3.43653639
+cable factory	nederlandsche	2	0.00296736	3.43653639
+cable factory	nederlandsche kabelfabriek	2	0.00296736	3.59068707
+card	new	2	0.00296736	3.77830279
+card	new year	2	0.00296736	5.67012861
+card	year	2	0.00296736	4.97698143
+century	collection	3	0.00646552	1.62188984
+century	twentieth	2	0.00431034	4.78595743
+charles	papers	2	0.00431034	3.65455532
+chicago	collection	4	0.00862069	1.21642473
+chicago	competition	2	0.00431034	3.86966670
+chicago	competition collection	2	0.00431034	4.78595743
+chicago	records	2	0.00431034	3.08120934
+chicagoland	collection	2	0.00431034	2.13271547
+city	mesto	2	0.00296736	6.76874090
+collection	company	3	0.00646552	2.13271547
+collection	competition	3	0.00646552	1.62188984
+collection	david	2	0.00431034	2.13271547
+collection	der	2	0.00431034	0.00000000
+collection	der rohe	2	0.00431034	0.18680532
+collection	design	4	0.00862069	0.28915591
+collection	edward	3	0.00646552	2.13271547
+collection	exposition	2	0.00431034	0.87995250
+collection	fair	2	0.00431034	1.43956829
+collection	historic	4	0.00862069	0.74642111
+collection	historic architecture	2	0.00431034	0.34095600
+collection	house	2	0.00431034	2.13271547
+collection	image	2	0.00431034	0.52327755
+collection	institute	2	0.00431034	1.03410318
+collection	johnson	4	0.00862069	1.32178525
+collection	landscape	2	0.00431034	0.34095600
+collection	landscape image	2	0.00431034	0.74642111
+collection	louis	3	0.00646552	2.13271547
+collection	ludwig	2	0.00431034	0.00000000
+collection	ludwig mies	2	0.00431034	0.18680532
+collection	ludwig mies van	2	0.00431034	0.74642111
+collection	mary	2	0.00431034	2.13271547
+collection	michigan	2	0.00431034	2.13271547
+collection	mies	2	0.00431034	0.05327392
+collection	mies van	2	0.00431034	0.52327755
+collection	mies van der	2	0.00431034	1.03410318
+collection	national	2	0.00431034	1.43956829
+collection	new	2	0.00431034	0.61423520
+collection	paul	2	0.00431034	2.13271547
+collection	photograph	4	0.00862069	1.72725036
+collection	ray	4	0.00862069	1.32178525
+collection	ray johnson	4	0.00862069	2.13271547
+collection	research	4	0.00862069	2.13271547
+collection	rohe	2	0.00431034	0.00000000
+collection	taylor	2	0.00431034	2.13271547
+collection	thomas	3	0.00646552	2.13271547
+collection	tribune	2	0.00431034	1.43956829
+collection	twentieth	2	0.00431034	1.43956829
+collection	twentieth century	2	0.00431034	2.13271547
+collection	van	4	0.00862069	0.68579648
+collection	van der	2	0.00431034	0.52327755
+collection	van der rohe	2	0.00431034	0.74642111
+collection	walter	2	0.00431034	1.52066249
+collection	william	3	0.00646552	2.13271547
+collection	wilson	2	0.00431034	2.13271547
+collection	world	4	0.00862069	0.72314079
+columbian	exposition	2	0.00431034	4.44948519
+columbian	world	2	0.00431034	3.59952631
+columbian exposition	world	2	0.00431034	4.29267349
+construction	stavba	2	0.00296736	6.76874090
+contemporary	international	2	0.00296736	6.07559372
+cooperative	work	2	0.00296736	5.67012861
+czechoslovakia	modern	3	0.00445104	5.45332697
+danforth	papers	2	0.00431034	3.65455532
+daniel	papers	2	0.00431034	2.96140814
+das	der	3	0.00445104	3.82045272
+days	world	2	0.00296736	4.29267349
+deluxe	edition	6	0.00890208	5.67012861
+der	geschichte	2	0.00296736	3.12730554
+der	illustrierte	2	0.00296736	2.72184043
+der	illustrierte geschichte	2	0.00296736	3.82045272
+der	john	2	0.00363885	2.44387146
+der	kunst	2	0.00296736	3.82045272
+der	ludwig	2	0.00431034	1.51786762
+der	ludwig mies	2	0.00431034	1.87454257
+der	ludwig mies van	2	0.00431034	2.43415836
+der	mies	2	0.00431034	1.74101117
+der	mies van	2	0.00431034	2.21101480
+der	rohe	2	0.00431034	1.51786762
+der	van	3	0.00646552	2.08585166
+der rohe	ludwig	2	0.00431034	2.14690010
+der rohe	ludwig mies	2	0.00431034	2.50357505
+der rohe	ludwig mies van	2	0.00431034	3.06319083
+der rohe	mies	2	0.00431034	2.37004365
+der rohe	mies van	2	0.00431034	2.84004728
+der rohe	van	2	0.00431034	2.30941903
+des	les	2	0.00296736	5.15930299
+design	gestaltung	3	0.00445104	1.82180668
+design	gestaltung bauhaus	2	0.00296736	2.24925069
+design	gestaltung bauhaus magazine	2	0.00296736	2.47239424
+design	institute	2	0.00431034	2.76007632
+design	ladislav	2	0.00296736	2.85574575
+design	ladislav sutnar	2	0.00296736	3.85868860
+design	magazine	3	0.00445104	2.06692913
+design	sutnar	2	0.00296736	2.85574575
+design	volume	2	0.00296736	1.84378558
+design	zeitschrift	2	0.00296736	1.50731335
+design collection	institute	2	0.00431034	5.29678305
+doll	poup	2	0.00296736	6.76874090
+duchamp	marcel	4	0.00593472	6.07559372
+dutch	factory	2	0.00296736	3.18522196
+dutch	kabelfabriek	2	0.00296736	3.03107128
+dutch	nederlandsche	2	0.00296736	3.03107128
+dutch	nederlandsche kabelfabriek	2	0.00296736	3.18522196
+dutch cable	factory	2	0.00296736	3.59068707
+dutch cable	kabelfabriek	2	0.00296736	3.43653639
+dutch cable	nederlandsche	2	0.00296736	3.43653639
+dutch cable	nederlandsche kabelfabriek	2	0.00296736	3.59068707
+dutch cable factory	kabelfabriek	2	0.00296736	3.72421846
+dutch cable factory	nederlandsche	2	0.00296736	3.72421846
+dutch cable factory	nederlandsche kabelfabriek	2	0.00296736	3.87836914
+exhibition	union	2	0.00296736	6.76874090
+exposition	world	3	0.00646552	3.44537563
+exposition collection	world	2	0.00431034	4.29267349
+factory	kabelfabriek	2	0.00296736	3.03107128
+factory	nederlandsche	2	0.00296736	3.03107128
+factory	nederlandsche kabelfabriek	2	0.00296736	3.18522196
+fair	world	2	0.00431034	3.59952631
+federal	project	2	0.00431034	4.19817077
+federal art	project	2	0.00431034	5.29678305
+fork	knife	2	0.00296736	6.76874090
+fotografie	photography	3	0.00445104	4.66868007
+fotografie	reklame	2	0.00296736	4.41736564
+frank	lloyd	2	0.00431034	4.60363587
+frank	lloyd wright	2	0.00431034	5.29678305
+frank	wright	2	0.00431034	4.19817077
+frank lloyd	wright	2	0.00431034	5.29678305
+geschichte	illustrierte	2	0.00296736	4.97698143
+geschichte der	illustrierte	2	0.00296736	5.67012861
+gestaltung	magazine	3	0.00445104	2.53463440
+gestaltung	volume	2	0.00296736	2.31149085
+gestaltung	zeitschrift	4	0.00593472	2.66816579
+gestaltung bauhaus	magazine	2	0.00296736	2.96207841
+gestaltung bauhaus	zeitschrift	2	0.00296736	2.80792773
+gestaltung bauhaus magazine	zeitschrift	2	0.00296736	3.03107128
+gueule	pierre	3	0.00445104	5.00515231
+gueule	temps	2	0.00296736	4.75383788
+hammond	papers	2	0.00431034	3.65455532
+harry	papers	2	0.00431034	3.65455532
+historic	image	2	0.00431034	2.70651589
+historic	image collection	2	0.00431034	2.92965944
+historic	landscape	2	0.00431034	2.52419433
+historic	landscape image	2	0.00431034	2.92965944
+historic	landscape image collection	2	0.00431034	3.21734151
+historic architecture	image	2	0.00431034	2.99419796
+historic architecture	image collection	2	0.00431034	3.21734151
+historic architecture	landscape	2	0.00431034	2.81187640
+historic architecture	landscape image	2	0.00431034	3.21734151
+historic architecture	landscape image collection	2	0.00431034	3.50502359
+illinois	records	2	0.00431034	4.69064725
+image	landscape	2	0.00431034	2.99419796
+image collection	landscape	2	0.00431034	3.21734151
+james	papers	2	0.00431034	3.65455532
+john	papers	5	0.01077586	3.36361447
+johnson	ray	5	0.01077586	4.30353128
+kabelfabriek	nederlandsche	2	0.00296736	2.87692060
+ladislav	sutnar	3	0.00512253	5.30883160
+lavy	rrose	2	0.00296736	6.76874090
+les	mots	2	0.00296736	5.15930299
+les	novel	2	0.00296736	4.06069070
+les	par	2	0.00296736	5.15930299
+les	roman	2	0.00296736	3.54986508
+list	practical	2	0.00296736	4.57151632
+list	practical work	2	0.00296736	5.67012861
+list	work	2	0.00296736	4.57151632
+lloyd	wright	2	0.00431034	4.60363587
+ludwig	mies	2	0.00431034	2.01336871
+ludwig	mies van	2	0.00431034	2.48337234
+ludwig	mies van der	2	0.00431034	2.99419796
+ludwig	rohe	2	0.00431034	1.79022516
+ludwig	van	2	0.00431034	1.95274409
+ludwig	van der	2	0.00431034	2.48337234
+ludwig	van der rohe	2	0.00431034	2.70651589
+ludwig mies	rohe	2	0.00431034	2.14690010
+ludwig mies	van	2	0.00431034	2.30941903
+ludwig mies	van der	2	0.00431034	2.84004728
+ludwig mies	van der rohe	2	0.00431034	3.06319083
+ludwig mies van	rohe	2	0.00431034	2.70651589
+magazine	volume	3	0.00445104	2.96207841
+magazine	zeitschrift	2	0.00296736	2.22014107
+mies	rohe	2	0.00431034	2.01336871
+mies	van	2	0.00431034	2.17588764
+mies	van der	2	0.00431034	2.70651589
+mies	van der rohe	2	0.00431034	2.92965944
+mies van	rohe	2	0.00431034	2.48337234
+mies van der	rohe	2	0.00431034	2.99419796
+modern	moderne	2	0.00296736	5.45332697
+money	writes	2	0.00296736	6.76874090
+new	year	2	0.00296736	4.18376790
+new	york	2	0.00363885	4.87691508
+novel	roman	4	0.00593472	4.75383788
+papers	peter	2	0.00431034	3.65455532
+papers	richard	3	0.00646552	3.65455532
+papers	shaw	2	0.00431034	3.65455532
+papers	weese	2	0.00431034	3.65455532
+paris	portrait	2	0.00296736	4.97698143
+photography	reklame	2	0.00296736	4.41736564
+pierre	roman	2	0.00296736	3.90654002
+pierre	temps	2	0.00296736	4.41736564
+piet	zwart	2	0.00296736	6.76874090
+play	three	3	0.00445104	3.07986145
+play	three acts	3	0.00445104	3.36754352
+play	trois	3	0.00445104	3.26218300
+play	trois actes	3	0.00445104	3.36754352
+practical	work	2	0.00296736	4.57151632
+practical	work list	2	0.00296736	5.67012861
+rohe	van	2	0.00431034	1.95274409
+rohe	van der	2	0.00431034	2.48337234
+roi	ubu	2	0.00296736	5.38244654
+roman	temps	2	0.00296736	4.06069070
+snahy	vytvarn	2	0.00296736	6.76874090
+sssr	ussr	2	0.00296736	6.76874090
+surrealism	surrealismus	3	0.00445104	6.36327579
+taoist	untitled	2	0.00431034	6.39539534
+three	trois	2	0.00296736	3.36754352
+three	trois actes	2	0.00296736	3.47290404
+three acts	trois	2	0.00296736	3.65522559
+three acts	trois actes	2	0.00296736	3.76058611
+tower	tribune	2	0.00431034	5.70224816
+volume	zeitschrift	2	0.00296736	2.40246262
+woman	zena	4	0.00593472	6.07559372

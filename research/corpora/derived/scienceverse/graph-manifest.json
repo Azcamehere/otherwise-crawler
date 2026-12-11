@@ -1,0 +1,44 @@
+{
+  "documents": 8446,
+  "fields": [
+    {
+      "sector": "science",
+      "field": "biology",
+      "documents": 2510,
+      "nodes": 4401,
+      "edges": 6270,
+      "nonempty_vectors": 2160
+    },
+    {
+      "sector": "science",
+      "field": "medicine",
+      "documents": 4161,
+      "nodes": 8366,
+      "edges": 35990,
+      "nonempty_vectors": 5893
+    },
+    {
+      "sector": "science",
+      "field": "neuroscience",
+      "documents": 831,
+      "nodes": 1585,
+      "edges": 3646,
+      "nonempty_vectors": 1024
+    },
+    {
+      "sector": "science",
+      "field": "psychology",
+      "documents": 944,
+      "nodes": 1489,
+      "edges": 1821,
+      "nonempty_vectors": 770
+    }
+  ],
+  "min_df": 2,
+  "window": 8,
+  "vector_method": "L2-normalized sparse positive-PMI weighted context adjacency",
+  "raw_text_retained": false,
+  "record_kind": "title",
+  "method": "corpus_graph.py local-context count; exact-text deduplication; equal subfield rates; sparse PPMI",
+  "source_revision": "167f6b267236683d3857537c187c7424075c17c6"
+}
