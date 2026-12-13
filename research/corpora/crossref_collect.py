@@ -23,7 +23,7 @@ import shard as sharding
 HERE = pathlib.Path(__file__).resolve().parent
 API = "https://api.crossref.org/works"
 USER_AGENT = "otherwise-research-crawler (research corpus; github.com/azcamehere/otherwise-crawler)"
-SELECT = "DOI,title,issued,subject,container-title,type,language"
+SELECT = "DOI,title,issued,subject,container-title,type"
 ROWS = 100
 MAX_PAGES = 50
 
