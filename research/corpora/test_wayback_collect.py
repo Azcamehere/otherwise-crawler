@@ -19,7 +19,7 @@ class WaybackTests(unittest.TestCase):
     def test_cdx_scope_and_filters(self):
         url = cdx_url(SOURCE, 50, "2010")
         for part in ("url=example.org%2Fscience%2F", "matchType=prefix", "statuscode%3A200",
-                     "mimetype%3Atext%2Fhtml", "collapse=digest", "limit=50", "from=2010"):
+                     "mimetype%3Atext%2Fhtml", "collapse=urlkey", "limit=50", "from=2010"):
             self.assertIn(part, url)
         self.assertEqual(parse_cdx(""), [])
 
@@ -204,6 +204,14 @@ class DefaultWindowTests(unittest.TestCase):
                     wayback_collect.main()
                 urls = [c.args[0] for c in archive.return_value.get.call_args_list]
                 self.assertTrue(any(expected in u for u in urls), (expected, urls))
+
+class CollapseTests(unittest.TestCase):
+    """Regression: collapse=digest returned hundreds of versions of one page; one row per URL is what sampling needs."""
+
+    def test_query_collapses_on_url_not_digest(self):
+        url = cdx_url({"host": "example.org", "path": "/"}, 500)
+        self.assertIn("collapse=urlkey", url)
+        self.assertNotIn("collapse=digest", url)
 
 
 if __name__ == "__main__":

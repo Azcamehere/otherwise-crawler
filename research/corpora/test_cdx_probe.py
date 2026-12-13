@@ -12,7 +12,7 @@ class ProbeTests(unittest.TestCase):
         def get(url):
             if "matchType=domain" in url:
                 raise HTTPError(url, 503, "busy", {}, None)
-            if "collapse=digest" in url and "from=" not in url:
+            if "collapse=urlkey" in url and "from=" not in url:
                 return "application/json", ""
             return "application/json", json.dumps([["timestamp", "original"], ["2015", "http://x/"]])
         results = cp.probe(["nasa.gov/"], get)

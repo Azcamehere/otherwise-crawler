@@ -75,11 +75,15 @@ class Archive:
 
 
 def cdx_url(source, limit, start=None, end=None):
-    """CDX query for one registered scope: successful HTML only, one row per content digest."""
+    """CDX query for one registered scope: successful HTML only, one row per URL.
+
+    collapse=urlkey, not digest: results are ordered by URL, so collapsing on digest spends the whole row limit on
+    the many content versions of the first URL or two (a prefix query on a host returned 500 rows for 1-2 pages),
+    and sampling then keeps one row per URL. Collapsing on the URL makes the limit count distinct pages."""
     params = [("url", source["host"] + source["path"]), ("matchType", "prefix"), ("output", "json"),
               ("fl", "timestamp,original,mimetype,statuscode,digest"),
               ("filter", "statuscode:200"), ("filter", "mimetype:text/html"),
-              ("collapse", "digest"), ("limit", str(limit))]
+              ("collapse", "urlkey"), ("limit", str(limit))]
     if start:
         params.append(("from", start))
     if end:
