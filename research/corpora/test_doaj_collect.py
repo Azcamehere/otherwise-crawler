@@ -61,6 +61,21 @@ class DoajTests(unittest.TestCase):
             with self.assertRaises(FileExistsError):
                 dc.run(out, "music", 2, 1, fetch=None)
 
+class LiveShapeTests(unittest.TestCase):
+    """Pins request shapes learned from the live API: language is stored as the code EN, and sort=id is rejected."""
+
+    def test_query_uses_language_code(self):
+        self.assertEqual(dc.build_query("Physics"),
+                         'bibjson.subject.term:"Physics" AND bibjson.journal.language:"EN"')
+
+    def test_sort_is_newest_first(self):
+        seen = []
+        def fetch(query, params):
+            seen.append(params)
+            return {"results": []}
+        dc.sample_subject("Physics", 5, 1, fetch)
+        self.assertEqual(seen[0]["sort"], "created_date:desc")
+
 
 if __name__ == "__main__":
     unittest.main()

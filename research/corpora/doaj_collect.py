@@ -24,7 +24,7 @@ import shard as sharding
 HERE = pathlib.Path(__file__).resolve().parent
 API = "https://doaj.org/api/search/articles/"
 USER_AGENT = "otherwise-research-crawler (research corpus; github.com/azcamehere/otherwise-crawler)"
-PAGE_SIZE = 100
+PAGE_SIZE = 50  # DOAJ caps pageSize at 50; a shorter page marks the last one
 MAX_PAGES = 50
 
 # Our sector/field (archive-sources.tsv taxonomy) -> DOAJ subject terms (LCC class names).
@@ -73,7 +73,7 @@ def clean_doi(doi):
 
 def build_query(subject):
     term = subject.replace("\\", "\\\\").replace('"', '\\"')
-    return f'bibjson.subject.term:"{term}" AND bibjson.journal.language:"English"'
+    return f'bibjson.subject.term:"{term}" AND bibjson.journal.language:"EN"'
 
 
 def to_record(item, collection):
@@ -102,7 +102,7 @@ def sample_subject(subject, quota, seed, fetch, collection=None, delay=0.0, slee
     """Page DOAJ articles for one subject until `quota` distinct DOIs are kept or results run out."""
     result = {}
     for page in range(1, MAX_PAGES + 1):
-        data = fetch(build_query(subject), {"page": page, "pageSize": PAGE_SIZE, "sort": "id"})
+        data = fetch(build_query(subject), {"page": page, "pageSize": PAGE_SIZE, "sort": "created_date:desc"})
         items = data.get("results") or []
         for item in items:
             rec = to_record(item, collection or {})
