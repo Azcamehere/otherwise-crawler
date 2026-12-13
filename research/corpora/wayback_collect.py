@@ -12,6 +12,7 @@ import argparse
 import csv
 import datetime
 import hashlib
+import http.client
 import json
 import sys
 import time
@@ -66,10 +67,14 @@ class Archive:
                     self.last = time.monotonic() + float(exc.headers.get("Retry-After", 30) or 30)
                     continue
                 raise
-            except (URLError, TimeoutError):
+            except (URLError, TimeoutError, http.client.HTTPException) as exc:
+                # IncompleteRead and its kin (a response cut off mid-body) are HTTPException, not OSError, so they
+                # escaped every caller's handler and killed a whole shard; treat them as transient like a timeout.
                 if attempt < retries:
                     self.last = time.monotonic() + self.backoff * 2 ** attempt
                     continue
+                if isinstance(exc, http.client.HTTPException):
+                    raise URLError(exc) from exc
                 raise
         raise ValueError("retries exhausted")
 

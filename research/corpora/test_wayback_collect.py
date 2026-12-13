@@ -117,6 +117,24 @@ class WaybackTests(unittest.TestCase):
             client.get("https://web.archive.org/x")
         self.assertEqual(len(calls), 5)
 
+    def test_truncated_responses_are_retried_then_become_url_errors(self):
+        """Regression: a chunked response cut off mid-body raised IncompleteRead, which no caller handled."""
+        import http.client
+        client = Archive(delay=1.0)
+        client.delay = 0
+        client.backoff = 0
+        calls = []
+
+        class Opener:
+            def open(self, request, timeout):
+                calls.append(1)
+                raise http.client.IncompleteRead(b"")
+
+        client.opener = Opener()
+        with self.assertRaises(URLError):
+            client.get("https://web.archive.org/x")
+        self.assertEqual(len(calls), 5)
+
 
     def test_untagged_and_foreign_pages_are_detected_and_translated(self):
         body = json.dumps([HEADER, row("20050101000000", "https://example.org/science/a"),
