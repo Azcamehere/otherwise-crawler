@@ -1,6 +1,7 @@
 # Research acquisition on GitHub Actions (ported from .gitlab-ci.yml). Runs only when a person dispatches it.
 # The script comes from this repository at the run's commit. ci/run_acquisition.py runs it without a shell, with a
 # scrubbed environment and a hard timeout, and fails unless the output holds only .tsv, .json and .jsonl files.
+# Shard output may reach 95 MiB, the runner's ceiling (the 50 MiB default was too low: a humanities shard reached 62 MB).
 # Output is a 7-day artifact: never committed or published automatically. No third-party actions are used.
 name: Acquire
 on:
@@ -50,7 +51,7 @@ jobs:
       - id: args
         run: echo "args=$(python3 -I ci/pipeline_arguments.py shard)" >> "$GITHUB_OUTPUT"
         env: { ARGUMENTS_JSON: "${{ inputs.arguments_json }}", CI_NODE_INDEX: "${{ matrix.node }}", CI_NODE_TOTAL: "8" }
-      - run: python3 -I ci/run_acquisition.py --root . --script "$SCRIPT" --prefix research/ --arguments-json "$ARGS" --timeout-minutes "$TIMEOUT_MINUTES" --output "$GITHUB_WORKSPACE/shards/${{ matrix.node }}"
+      - run: python3 -I ci/run_acquisition.py --root . --script "$SCRIPT" --prefix research/ --arguments-json "$ARGS" --timeout-minutes "$TIMEOUT_MINUTES" --max-mib 95 --output "$GITHUB_WORKSPACE/shards/${{ matrix.node }}"
         env: { SCRIPT: "${{ inputs.script }}", ARGS: "${{ steps.args.outputs.args }}", TIMEOUT_MINUTES: "${{ inputs.timeout_minutes }}" }
       - uses: actions/upload-artifact@v4
         with: { name: "shard-${{ matrix.node }}", path: "shards/${{ matrix.node }}/", retention-days: 7 }
