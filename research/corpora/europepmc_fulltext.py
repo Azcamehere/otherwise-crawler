@@ -60,7 +60,7 @@ def search_query(field):
 class Client:
     """Polite Europe PMC client: fixed delay, Retry-After aware backoff on 429/5xx, bounded bodies."""
 
-    def __init__(self, delay=0.5, retries=4, sleep=time.sleep, opener=urllib.request.urlopen):
+    def __init__(self, delay=0.5, retries=6, sleep=time.sleep, opener=urllib.request.urlopen):
         self.delay, self.retries, self.sleep, self.opener = max(0.0, delay), retries, sleep, opener
 
     def get(self, path, params=None, limit=MAX_SEARCH_BYTES):
@@ -81,13 +81,13 @@ class Client:
                         wait = float(exc.headers.get("Retry-After", 0) or 0)
                     except (TypeError, ValueError):
                         wait = 0.0
-                    self.sleep(max(wait, 2.0 * 2 ** attempt))
+                    self.sleep(min(120.0, max(wait, 5.0 * 2 ** attempt)))
                     continue
                 raise
             except (URLError, TimeoutError, http.client.HTTPException):
                 # IncompleteRead (a body cut off mid-download) is an HTTPException, not an OSError.
                 if attempt < self.retries:
-                    self.sleep(2.0 * 2 ** attempt)
+                    self.sleep(min(120.0, 5.0 * 2 ** attempt))
                     continue
                 raise
         raise ValueError("retries exhausted")
@@ -169,6 +169,16 @@ def article_url(pmcid):
     return "https://europepmc.org/article/PMC/" + pmcid.removeprefix("PMC")
 
 
+def guarded(records, field, failures):
+    """Pass records through; a search that keeps failing ends that field and is recorded, not fatal to the shard.
+
+    A 503 from the search endpoint (after the client's own retries) killed a whole shard four minutes in."""
+    try:
+        yield from records
+    except (HTTPError, URLError, OSError, ValueError, http.client.HTTPException) as exc:
+        failures.append({"field": field, "error": "search: " + str(exc)})
+
+
 def collect(fields, get_page, get_xml, per_field, shard=None, stats=None, failures=None, owned_ids=None, page_size=100):
     """Yield one document per owned qualifying article; text is only ever held in memory.
 
@@ -183,7 +193,7 @@ def collect(fields, get_page, get_xml, per_field, shard=None, stats=None, failur
     seen = set()
     for field in fields:
         candidates = 0
-        for record in search_records(get_page, field, page_size):
+        for record in guarded(search_records(get_page, field, page_size), field, failures):
             if candidates >= per_field:
                 break
             pmcid = record.get("pmcid") or ""
