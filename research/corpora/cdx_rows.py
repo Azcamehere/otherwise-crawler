@@ -3,6 +3,7 @@
 how many rows survive sample_captures, and a few sample rows (timestamp, original, mimetype).
 No page text is fetched or written."""
 import argparse
+import csv
 import json
 from collections import Counter
 from pathlib import Path
@@ -23,16 +24,24 @@ def inspect(scope, get, per_source=5, start=None):
             "sample": [{k: r[k] for k in ("timestamp", "original", "mimetype")} for r in rows[:per_source]]}
 
 
+def read_scopes(path):
+    """Scopes (host/path) from a TSV with host and path columns; a path of / becomes host/."""
+    with Path(path).open(encoding="utf-8", newline="") as f:
+        return [r["host"] + (r["path"] if r["path"] != "/" else "/") for r in csv.DictReader(f, delimiter="\t")]
+
+
 def main(argv=None):
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("--output", type=Path, required=True)
     p.add_argument("--scope", action="append")
+    p.add_argument("--scopes-file", type=Path, help="TSV with host and path columns (the runner accepts at most 64 arguments)")
     p.add_argument("--delay", type=float, default=2.0)
     p.add_argument("--from", dest="start", default=None)
     args = p.parse_args(argv)
     archive = Archive(args.delay)
     results = []
-    for scope in args.scope or DEFAULT_SCOPES:
+    scopes = list(args.scope or []) + (read_scopes(args.scopes_file if args.scopes_file.exists() else Path(__file__).resolve().parent / args.scopes_file) if args.scopes_file else [])
+    for scope in scopes or DEFAULT_SCOPES:
         try:
             results.append(inspect(scope, lambda u: archive.get(u, retries=1), start=args.start))
         except Exception as exc:
