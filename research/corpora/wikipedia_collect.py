@@ -9,6 +9,7 @@ Content is CC BY-SA; derived graphs/vectors only, no redistribution of source te
 """
 import argparse
 import datetime
+import http.client
 import json
 import pathlib
 import re
@@ -154,6 +155,12 @@ def make_fetch(delay=1.0, sleep=time.sleep, urlopen=urllib.request.urlopen):
                 except (ValueError, AttributeError, TypeError):
                     pause = 2 ** attempt
                 sleep(min(60, max(1, pause)))
+                continue
+            except (urllib.error.URLError, TimeoutError, http.client.HTTPException, json.JSONDecodeError):
+                # a timeout, refused connection or response cut off mid-body is transient, like a 5xx
+                if attempt == 4:
+                    raise
+                sleep(min(60, 2 ** (attempt + 1)))
                 continue
             if (data.get("error") or {}).get("code") == "maxlag":
                 if attempt == 4:
