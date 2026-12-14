@@ -13,6 +13,7 @@ unsharded run, and ``merge_shards.py`` can combine them.
 """
 import argparse
 import hashlib
+import http.client
 import json
 import re
 import sys
@@ -83,7 +84,8 @@ class Client:
                     self.sleep(max(wait, 2.0 * 2 ** attempt))
                     continue
                 raise
-            except (URLError, TimeoutError):
+            except (URLError, TimeoutError, http.client.HTTPException):
+                # IncompleteRead (a body cut off mid-download) is an HTTPException, not an OSError.
                 if attempt < self.retries:
                     self.sleep(2.0 * 2 ** attempt)
                     continue
@@ -202,7 +204,7 @@ def collect(fields, get_page, get_xml, per_field, shard=None, stats=None, failur
             owned_ids.add(pmcid)
             try:
                 text = extract_text(get_xml(pmcid))
-            except (HTTPError, URLError, OSError, ValueError) as exc:
+            except (HTTPError, URLError, OSError, ValueError, http.client.HTTPException) as exc:
                 failures.append({"id": pmcid, "error": str(exc)})
                 continue
             if len(text.split()) < 20:

@@ -117,5 +117,28 @@ class WikipediaTests(unittest.TestCase):
         self.assertIn(3.0, sleeps)
         self.assertIn("otherwise-research-crawler", attempts[0])
 
+class TransientNetworkTests(unittest.TestCase):
+    """Regression: only HTTPError was retried, so a timeout or truncated response aborted the whole run."""
+
+    def test_timeout_and_truncated_body_are_retried(self):
+        import http.client
+        import io
+        import json as _json
+        import urllib.error
+        calls = []
+
+        def urlopen(request, timeout):
+            calls.append(1)
+            if len(calls) == 1:
+                raise urllib.error.URLError("timed out")
+            if len(calls) == 2:
+                raise http.client.IncompleteRead(b"")
+            return io.BytesIO(_json.dumps({"query": {}}).encode())
+
+        fetch = wc.make_fetch(delay=0, sleep=lambda s: None, urlopen=urlopen)
+        self.assertEqual(fetch({"action": "query"}), {"query": {}})
+        self.assertEqual(len(calls), 3)
+
+
 if __name__ == "__main__":
     unittest.main()

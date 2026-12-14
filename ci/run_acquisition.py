@@ -20,7 +20,7 @@ ALLOWED_SUFFIXES = {".tsv", ".json", ".jsonl"}
 MAX_TIMEOUT_MINUTES = 180
 MAX_ARGUMENTS = 64
 MAX_OUTPUT_BYTES = 50 * 1024 * 1024
-CEILING_MIB = 95  # GitLab.com artifacts stop at 100 MB
+CEILING_MIB = 1024  # GitHub Actions artifacts allow far more than GitLab.com's 100 MB; merged output is still capped at 95 so it can be committed
 
 
 def validate_script(script, prefix, root):

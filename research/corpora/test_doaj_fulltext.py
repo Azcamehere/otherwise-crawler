@@ -208,6 +208,19 @@ class RunTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             self.run_it(shard="4/3")
 
+class BadLinkTests(unittest.TestCase):
+    """Regression: a publisher link containing a space raised http.client.InvalidURL and killed a whole shard."""
+
+    def test_http_client_errors_fall_back_instead_of_raising(self):
+        import http.client
+        for exc in (http.client.InvalidURL("URL can't contain control characters"), http.client.IncompleteRead(b"")):
+            class Opener:
+                def __call__(self, request, timeout):
+                    raise exc
+            pf = f.PageFetcher(delay=0, opener=Opener(), sleep=lambda s: None)
+            self.assertIsNone(pf("https://example.org/a b.pdf".replace(" ", "/")))
+            self.assertEqual(pf.reason, "fetch_error:" + type(exc).__name__)
+
 
 if __name__ == "__main__":
     unittest.main()

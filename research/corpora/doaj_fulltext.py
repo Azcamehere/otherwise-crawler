@@ -13,6 +13,7 @@ license before redistributing derived evidence.
 import argparse
 import datetime
 import hashlib
+import http.client
 import json
 import pathlib
 import re
@@ -115,7 +116,9 @@ class PageFetcher:
                     return None
                 body = response.read(MAX_BYTES + 1)
                 charset = response.headers.get_content_charset() or "utf-8"
-        except (urllib.error.URLError, OSError, ValueError) as exc:
+        except (urllib.error.URLError, OSError, ValueError, http.client.HTTPException) as exc:
+            # HTTPException covers InvalidURL (a publisher link with a space killed a whole shard) and IncompleteRead;
+            # neither is an OSError or ValueError, and a bad link must fall back to the abstract, not abort the run.
             self.reason = "fetch_error:" + type(exc).__name__
             return None
         if len(body) > MAX_BYTES:

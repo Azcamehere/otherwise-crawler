@@ -27,7 +27,7 @@ class RunAcquisitionTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             check_output(out, 1024 * 1024)
         self.assertEqual(check_output(out, 3 * 1024 * 1024), 2 * 1024 * 1024)
-        for bad in (0, 96):
+        for bad in (0, 1025):
             with self.assertRaises(ValueError):
                 run("research/collect.py", "research/", "[]", 1, self.root / "o2", self.root, bad)
 

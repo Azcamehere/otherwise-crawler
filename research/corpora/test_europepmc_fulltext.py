@@ -202,6 +202,33 @@ class OutputTests(unittest.TestCase):
             self.assertNotEqual(r.returncode, 0)
             self.assertIn("exist", r.stderr.lower())
 
+class TruncatedBodyTests(unittest.TestCase):
+    """Regression: IncompleteRead (a body cut off mid-download) is an HTTPException and escaped retries and handlers."""
+
+    def test_truncated_body_is_retried_then_succeeds(self):
+        import http.client
+        calls = []
+
+        class Resp:
+            def __init__(self, fail):
+                self.fail = fail
+            def __enter__(self):
+                return self
+            def __exit__(self, *a):
+                return False
+            def read(self, n):
+                if self.fail:
+                    raise http.client.IncompleteRead(b"par")
+                return b"<ok/>"
+
+        def opener(req, timeout):
+            calls.append(1)
+            return Resp(len(calls) < 3)
+
+        client = ep.Client(delay=0, sleep=lambda s: None, opener=opener)
+        self.assertEqual(client.get("x"), b"<ok/>")
+        self.assertEqual(len(calls), 3)
+
 
 if __name__ == "__main__":
     unittest.main()
