@@ -231,6 +231,40 @@ class CollapseTests(unittest.TestCase):
         self.assertIn("collapse=urlkey", url)
         self.assertNotIn("collapse=digest", url)
 
+class SecondPassTests(unittest.TestCase):
+    """Regression: sources whose CDX query timed out were lost for the whole run (5 of 18 creative sources)."""
+
+    PAGE = '<html lang="en"><p>' + "quantum wave " * 100 + "</p></html>"
+
+    def test_failed_index_query_is_retried_after_the_other_sources(self):
+        other = dict(SOURCE, host="other.org", path="/")
+        body = json.dumps([HEADER, row("20050101000000", "https://example.org/science/a")])
+        order = []
+
+        def query(url):
+            order.append("example" if "example.org" in url else "other")
+            if "example.org" in url and order.count("example") == 1:
+                raise URLError("timed out")
+            return body
+
+        failures, stats = [], {}
+        records = captures([SOURCE, other], "science", query, lambda u: ("text/html", self.PAGE), 5, failures,
+                           stats=stats, second_pass_pause=0)
+        self.assertEqual(len(list(records)), 2)
+        self.assertEqual(order, ["example", "other", "example"])
+        self.assertEqual((stats["cdx_deferred"], stats["cdx_recovered"]), (1, 1))
+        self.assertEqual(failures, [])
+
+    def test_a_source_that_fails_twice_is_recorded_once(self):
+        failures = []
+
+        def query(url):
+            raise URLError("timed out")
+
+        records = captures([SOURCE], "physics", query, lambda u: None, 5, failures, second_pass_pause=0)
+        self.assertEqual(list(records), [])
+        self.assertEqual([f["source"] for f in failures], ["example.org/science/"])
+
 
 if __name__ == "__main__":
     unittest.main()

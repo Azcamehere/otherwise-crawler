@@ -145,26 +145,28 @@ def capture_date(timestamp):
 
 
 def captures(registry, topic, query, fetch, per_source, failures, limit=500, start=None, end=None, stats=None, translator=None,
-             empty_retries=2, pause=0.0):
-    """Yield (headers, text) records in the archive collector's schema; `stats` counts each stage for diagnosis."""
+             empty_retries=2, pause=0.0, second_pass_pause=60.0):
+    """Yield (headers, text) records in the archive collector's schema; `stats` counts each stage for diagnosis.
+
+    A source whose CDX query raises is not given up on: it is queued and asked again once every other source is done
+    (after `second_pass_pause` seconds), because an overloaded archive that refused it at the start has usually recovered
+    by then. A run lost 5 of 18 creative sources to index timeouts that a later probe answered with 500 rows each."""
     stats = {} if stats is None else stats
     count = lambda key, n=1: stats.__setitem__(key, stats.get(key, 0) + n)
     selected = [r for r in registry if topic in (r["sector"], r["field"], r["subfield"])]
     if not selected:
         raise ValueError("No registered sources for topic: " + topic)
-    for source in selected:
-        try:
-            # The CDX server answers an overloaded query with success and no rows (probe, 2026-12-07: the collector's own query
-            # returned 500 rows for hosts that came back empty in a run), so an empty answer is asked again before it is believed.
-            for attempt in range(empty_retries + 1):
-                rows = sample_captures(parse_cdx(query(cdx_url(source, limit, start, end))), per_source)
-                if rows or attempt == empty_retries:
-                    break
-                count("cdx_empty_retried")
-                time.sleep(pause)
-        except (HTTPError, URLError, OSError, ValueError) as exc:
-            failures.append({"source": source["host"] + source["path"], "error": str(exc)})
-            continue
+    def sample_source(source):
+        # The CDX server answers an overloaded query with success and no rows (probe, 2026-12-07: the collector's own query
+        # returned 500 rows for hosts that came back empty in a run), so an empty answer is asked again before it is believed.
+        for attempt in range(empty_retries + 1):
+            rows = sample_captures(parse_cdx(query(cdx_url(source, limit, start, end))), per_source)
+            if rows or attempt == empty_retries:
+                return rows
+            count("cdx_empty_retried")
+            time.sleep(pause)
+
+    def replay_source(source, rows):
         count("sources_queried")
         count("captures_selected", len(rows))
         if not rows:
@@ -206,6 +208,25 @@ def captures(registry, topic, query, fetch, per_source, failures, limit=500, sta
             yield {"warc-target-uri": archived_key(row["original"]), "warc-date": capture_date(row["timestamp"]),
                    "warc-identified-content-language": "eng",
                    "warc-record-id": f"wayback:{row['timestamp']}:{row['digest']}{origin}"}, text
+
+    deferred = []
+    for source in selected:
+        try:
+            rows = sample_source(source)
+        except (HTTPError, URLError, OSError, ValueError):
+            deferred.append(source)
+            count("cdx_deferred")
+            continue
+        yield from replay_source(source, rows)
+    for source in deferred:
+        time.sleep(second_pass_pause)
+        try:
+            rows = sample_source(source)
+        except (HTTPError, URLError, OSError, ValueError) as exc:
+            failures.append({"source": source["host"] + source["path"], "error": str(exc)})
+            continue
+        count("cdx_recovered")
+        yield from replay_source(source, rows)
 
 
 def source_key(source):
