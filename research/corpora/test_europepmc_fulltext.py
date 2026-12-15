@@ -139,7 +139,7 @@ class ClientTests(unittest.TestCase):
             return self.Resp(b"ok")
         client = ep.Client(delay=0, sleep=sleeps.append, opener=opener)
         self.assertEqual(client.get("search"), b"ok")
-        self.assertEqual(sleeps, [7.0, 4.0])
+        self.assertEqual(sleeps, [7.0, 10.0])  # Retry-After 7, then 5 * 2 s: patient backoff, capped at 120 s
         self.assertTrue(all(a == ep.AGENT for a in agents))
         self.assertIn("github.com/azcamehere/otherwise-crawler", ep.AGENT)
 
@@ -228,6 +228,20 @@ class TruncatedBodyTests(unittest.TestCase):
         client = ep.Client(delay=0, sleep=lambda s: None, opener=opener)
         self.assertEqual(client.get("x"), b"<ok/>")
         self.assertEqual(len(calls), 3)
+
+class SearchFailureTests(unittest.TestCase):
+    """Regression: a 503 from the search endpoint, after retries, killed a whole shard four minutes into the run."""
+
+    def test_persistent_search_failure_is_recorded_not_fatal(self):
+        failures, stats = [], {}
+
+        def get_page(field, cursor, page_size):
+            raise HTTPError("https://example.org", 503, "Service Unavailable", {}, None)
+
+        docs = list(ep.collect(["genetics", "physics"], get_page, lambda pmcid: b"", per_field=5, failures=failures, stats=stats))
+        self.assertEqual(docs, [])
+        self.assertEqual([f["field"] for f in failures], ["genetics", "physics"])
+        self.assertTrue(all(f["error"].startswith("search:") for f in failures))
 
 
 if __name__ == "__main__":
