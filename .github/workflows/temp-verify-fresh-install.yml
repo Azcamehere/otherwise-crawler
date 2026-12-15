@@ -1,0 +1,34 @@
+# TEMPORARY: runs HereLiesAz/otherwise's pre-release checks (scripts/verify-fresh-install.sh and the test suites) on a GitHub runner
+# because Az does not run that script locally. It lives only on the branch claude/temp-verify-fresh-install and is deleted with it;
+# it is never merged. Read-only: it needs no repository secrets, uses no third-party actions, and publishes, tags and pushes nothing.
+name: Temp verify fresh install
+on:
+  push:
+    branches: ['claude/temp-verify-fresh-install']
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - name: Clone HereLiesAz/otherwise at its default branch
+        run: |
+          git clone --depth 1 https://github.com/HereLiesAz/otherwise "$RUNNER_TEMP/otherwise"
+          git -C "$RUNNER_TEMP/otherwise" log --oneline -1
+          java -version 2>&1 | head -1; node --version; python3 --version
+      - name: Kotlin check (JVM tests, JS and Wasm compile)
+        run: scripts/kotlin-check.sh
+        working-directory: ${{ runner.temp }}/otherwise
+      - name: Python suite
+        if: always()
+        run: python3 -m unittest discover -s python/tests
+        working-directory: ${{ runner.temp }}/otherwise
+      - name: JS suite (against the engine just built)
+        if: always()
+        run: node scripts/build-engine.mjs && (cd js && npm test)
+        working-directory: ${{ runner.temp }}/otherwise
+      - name: Fresh-install check (npm and PyPI distributions installed into empty projects)
+        if: always()
+        run: pip install --quiet build && scripts/verify-fresh-install.sh
+        working-directory: ${{ runner.temp }}/otherwise
