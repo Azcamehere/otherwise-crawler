@@ -11,10 +11,27 @@ import hashlib
 import json
 import math
 import re
+import time
 from collections import Counter, defaultdict
 from itertools import combinations
 from pathlib import Path
 
+
+
+def budgeted(docs, minutes, stats=None, clock=time.monotonic):
+    """Yield from ``docs`` until ``minutes`` have elapsed, then stop cleanly so the caller writes a partial graph
+    instead of losing the run to a hard timeout. The deadline is checked between documents (a single slow fetch can
+    still overrun it), and ``stats["budget_exhausted"]`` is set when the budget cut the run short. No budget: pass through."""
+    if not minutes:
+        yield from docs
+        return
+    deadline = clock() + minutes * 60
+    for doc in docs:
+        yield doc
+        if clock() >= deadline:
+            if stats is not None:
+                stats["budget_exhausted"] = True
+            return
 
 def document_features(text, stop, window=8):
     """Return unique nodes and edges per document; never cross line boundaries."""

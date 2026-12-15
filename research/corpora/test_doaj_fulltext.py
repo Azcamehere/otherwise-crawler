@@ -162,6 +162,15 @@ class RunTests(unittest.TestCase):
         self.assertFalse(manifest["raw_text_retained"])
         self.assertEqual(manifest["status"], "complete")
 
+    def test_budget_writes_a_partial_graph(self):
+        pf = f.PageFetcher(delay=0, opener=opener_for({"https://pub.example/a1": PAGE.encode(), "https://pub.example/a2": PAGE.encode()}),
+                           sleep=lambda s: None)
+        m = f.run(self.root / "b", "biology", 5, fetch=self.api([item(1), item(2)]), pages=pf, delay=0, sleep=lambda s: None,
+                  min_df=1, budget_minutes=1e-9)
+        self.assertEqual(m["documents"], 1)
+        self.assertEqual(m["status"], "partial")
+        self.assertTrue(m["budget_exhausted"])
+
     def test_no_text_on_disk(self):
         self.run_it()
         names = set()

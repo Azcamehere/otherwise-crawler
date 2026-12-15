@@ -54,7 +54,11 @@ def registry_sha256():
 
 
 def search_query(field):
-    return f"OPEN_ACCESS:Y AND LICENSE:cc* AND ({FIELD_TERMS[field]})"
+    """Each OR term is parenthesised: a quoted heading containing "and" or a comma (MESH:"Oceans and Seas",
+    MESH:"Earth, Planet") otherwise binds to its neighbours and shrinks the whole union (earth_science returned
+    34 hits instead of thousands)."""
+    terms = " OR ".join(f"({t})" for t in FIELD_TERMS[field].split(" OR "))
+    return f"OPEN_ACCESS:Y AND LICENSE:cc* AND ({terms})"
 
 
 class Client:
@@ -240,7 +244,7 @@ def select_fields(topic):
 
 def main():
     from archive_collect import STOP
-    from corpus_graph import write_graph, write_shard
+    from corpus_graph import budgeted, write_graph, write_shard
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("topic", nargs="?", default="science", help="'science' or one of: " + ", ".join(sorted(FIELD_TERMS)))
     p.add_argument("--output", required=True, type=Path)
@@ -248,6 +252,8 @@ def main():
     p.add_argument("--page-size", type=int, default=100)
     p.add_argument("--delay", type=float, default=0.5)
     p.add_argument("--min-df", type=int, default=2)
+    p.add_argument("--budget-minutes", type=float, default=0, help="stop collecting after this long and write what was gathered "
+                   "(status partial); 0 = no budget")
     p.add_argument("--shard", metavar="I/N", help="work on shard I of N (articles partitioned by PMCID); writes "
                    "counts.jsonl and shard.json for merge_shards.py instead of a graph")
     args = p.parse_args()
@@ -270,11 +276,12 @@ def main():
     docs = collect(fields, lambda f, c, n: search_page(client, f, c, n),
                    lambda pmcid: client.get(f"{pmcid}/fullTextXML", limit=MAX_BYTES),
                    args.per_field, args.shard, stats, failures, owned, args.page_size)
+    docs = budgeted(docs, args.budget_minutes, stats)
     if args.shard:
         count = write_shard(docs, args.output, STOP, args.shard, args.topic, manifest["registry_sha256"], owned)
     else:
         count = write_graph(docs, args.output, STOP, args.min_df)["documents"]
-    manifest.update(status="complete" if count and not failures else "partial", documents=count,
+    manifest.update(status="complete" if count and not failures and not stats.get("budget_exhausted") else "partial", documents=count,
                     failures=failures, stages=stats)
     path.write_text(json.dumps(manifest, indent=2), encoding="utf-8")
     print(f"europepmc: stages {stats}, documents {count}, failures {len(failures)}", file=sys.stderr)

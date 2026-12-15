@@ -153,6 +153,14 @@ class ClientTests(unittest.TestCase):
         q = ep.search_query("genetics")
         self.assertTrue(q.startswith("OPEN_ACCESS:Y AND LICENSE:cc* AND ("))
 
+    def test_every_or_term_is_parenthesised(self):
+        # Regression: unparenthesised MESH:"Oceans and Seas" / MESH:"Earth, Planet" collapsed the OR union.
+        for field, terms in ep.FIELD_TERMS.items():
+            q = ep.search_query(field)
+            for term in terms.split(" OR "):
+                self.assertIn("(" + term + ")", q, field)
+            self.assertEqual(q.count(" OR "), terms.count(" OR "))
+
 
 class OutputTests(unittest.TestCase):
     def write(self, out, shard=None):

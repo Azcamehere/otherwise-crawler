@@ -49,5 +49,27 @@ class CorpusGraphTests(unittest.TestCase):
             self.assertTrue(docs[0]["text"].startswith('"Hadron'))
 
 
+class BudgetTests(unittest.TestCase):
+    def test_stops_after_deadline_and_flags_it(self):
+        from corpus_graph import budgeted
+        ticks = iter(range(0, 1000, 30))  # each clock read advances 30 s
+        stats = {}
+        out = list(budgeted(iter("abcdef"), 1, stats, clock=lambda: next(ticks)))
+        self.assertEqual(out, ["a", "b"])  # clock reads 0 (start), 30 after "a", 60 after "b" = deadline
+        self.assertTrue(stats["budget_exhausted"])
+
+    def test_no_budget_passes_everything_through(self):
+        from corpus_graph import budgeted
+        stats = {}
+        self.assertEqual(list(budgeted(iter("abc"), 0, stats)), ["a", "b", "c"])
+        self.assertNotIn("budget_exhausted", stats)
+
+    def test_finishing_inside_the_budget_is_not_flagged(self):
+        from corpus_graph import budgeted
+        stats = {}
+        self.assertEqual(list(budgeted(iter("ab"), 60, stats, clock=lambda: 0)), ["a", "b"])
+        self.assertNotIn("budget_exhausted", stats)
+
+
 if __name__ == "__main__":
     unittest.main()

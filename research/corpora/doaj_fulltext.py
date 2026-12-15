@@ -205,9 +205,9 @@ def documents(selected, per_subject, fetch, pages, stats, delay, sleep, seen):
         sleep(delay)
 
 
-def run(output, topic, per_subject, shard=None, fetch=get_json, pages=None, delay=1.0, sleep=time.sleep, min_df=2):
+def run(output, topic, per_subject, shard=None, fetch=get_json, pages=None, delay=1.0, sleep=time.sleep, min_df=2, budget_minutes=0):
     from archive_collect import STOP
-    from corpus_graph import write_graph, write_shard
+    from corpus_graph import budgeted, write_graph, write_shard
     selected = [u for u in units() if topic in (u[0], u[1], "all")]
     if not selected:
         raise ValueError("Unknown topic; use a sector, field or 'all'")
@@ -226,13 +226,13 @@ def run(output, topic, per_subject, shard=None, fetch=get_json, pages=None, dela
     path = output / "manifest.json"
     save = lambda: path.write_text(json.dumps(manifest, indent=2) + "\n", encoding="utf-8")
     save()
-    docs = documents(selected, per_subject, fetch, pages, stats, delay, sleep, set())
+    docs = budgeted(documents(selected, per_subject, fetch, pages, stats, delay, sleep, set()), budget_minutes, stats)
     if shard:
         count = write_shard(docs, output, STOP, shard, topic, hashlib.sha256(registry.encode()).hexdigest(),
                             ["|".join(u) for u in selected])
     else:
         count = write_graph(docs, output, STOP, min_df)["documents"]
-    manifest.update(stats, documents=count, status="complete" if count else "empty")
+    manifest.update(stats, documents=count, status=("partial" if stats.get("budget_exhausted") else "complete") if count else "empty")
     save()
     return manifest
 
@@ -245,11 +245,12 @@ def main():
     p.add_argument("--delay", type=float, default=2.0, help="polite delay between requests to one host, seconds")
     p.add_argument("--min-df", type=int, default=2)
     p.add_argument("--output", type=pathlib.Path, required=True, help="New output directory; refuses an existing one")
+    p.add_argument("--budget-minutes", type=float, default=0, help="stop collecting after this long and write what was gathered (status partial); 0 = no budget")
     a = p.parse_args()
     if not 1 <= a.per_subject <= 5000:
         p.error("per-subject must be between 1 and 5000")
     try:
-        manifest = run(a.output, a.topic, a.per_subject, a.shard, delay=a.delay, min_df=a.min_df)
+        manifest = run(a.output, a.topic, a.per_subject, a.shard, delay=a.delay, min_df=a.min_df, budget_minutes=a.budget_minutes)
     except (ValueError, FileExistsError) as exc:
         p.error(str(exc))
     print(f"doaj_fulltext: {manifest['documents']} documents, {manifest['used_fulltext']} with full text, "
