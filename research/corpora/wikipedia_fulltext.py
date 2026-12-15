@@ -93,7 +93,7 @@ def registry_digest():
 
 
 def run(args, fetch, stop=None):
-    from corpus_graph import write_graph, write_shard
+    from corpus_graph import budgeted, write_graph, write_shard
     if stop is None:
         from archive_collect import STOP as stop
     args.output.mkdir(parents=True, exist_ok=False)
@@ -112,12 +112,12 @@ def run(args, fetch, stop=None):
         owned = set(sharding.select([article_key(r) for r in records], args.shard))
         records = [r for r in records if article_key(r) in owned]
     stats, failures = {}, []
-    docs = documents(records, fetch, args.max_chars, stats, failures)
+    docs = budgeted(documents(records, fetch, args.max_chars, stats, failures), getattr(args, "budget_minutes", 0), stats)
     if args.shard:
         count = write_shard(docs, args.output, stop, args.shard, args.topic, digest, [article_key(r) for r in records])
     else:
         count = write_graph(docs, args.output, stop, args.min_df)["documents"]
-    manifest.update(status="complete" if count and not failures else "partial", documents=count, enumerated=len(records),
+    manifest.update(status="complete" if count and not failures and not stats.get("budget_exhausted") else "partial", documents=count, enumerated=len(records),
                     stages=stats, failures=failures)
     save()
     print(f"wikipedia_fulltext: {len(records)} articles, stages {stats}, documents {count}, failures {len(failures)}", file=sys.stderr)
@@ -134,6 +134,7 @@ def main(argv=None):
     p.add_argument("--max-chars", type=int, default=MAX_CHARS, help="per-article text cap in characters")
     p.add_argument("--delay", type=float, default=1.0)
     p.add_argument("--min-df", type=int, default=2)
+    p.add_argument("--budget-minutes", type=float, default=0, help="stop collecting after this long and write what was gathered (status partial); 0 = no budget")
     p.add_argument("--shard", metavar="I/N", help="work on shard I of N articles; writes counts.jsonl and shard.json for merge_shards.py")
     args = p.parse_args(argv)
     if not 1 <= args.per_category <= 5000:
