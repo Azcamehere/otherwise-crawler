@@ -72,7 +72,7 @@ SEEDS = [
     _t("ai", "safety_alignment", "encyclopedia", "AI safety", "Existential risk from artificial intelligence"),
     _t("ai", "hypothetical", "encyclopedia", "Philosophy of artificial intelligence", "Technological singularity"),
     _t("ai", "research_experimental", "encyclopedia", "Machine learning", "Artificial intelligence benchmarks"),
-    _t("ai", "models_available", "encyclopedia", "Generative pre-trained transformers", "Text-to-image generation"),
+    _t("ai", "models_available", "encyclopedia", "OpenAI", "Anthropic", "Google DeepMind", "Text-to-image generation", "Generative pre-trained transformers"),
     _t("ai", "robotics", "encyclopedia", "Robotics", "Industrial robots", "Autonomous robots"),
     _t("ai", "automation", "encyclopedia", "Automation", "Industrial automation", "Control engineering", "Unmanned vehicles"),
     _t("ai", "fiction", "encyclopedia", "Artificial intelligence in fiction", "Fictional robots", "Fictional artificial intelligences", "Robots in literature"),
