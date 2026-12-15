@@ -11,6 +11,7 @@ import time
 from pathlib import Path
 from urllib.error import HTTPError
 
+from cdx_rows import read_scopes
 from wayback_collect import Archive, CDX, cdx_url, parse_cdx
 from urllib.parse import urlencode
 
@@ -52,10 +53,12 @@ def main(argv=None):
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("--output", type=Path, required=True)
     p.add_argument("--scope", action="append", help="host/path scope (repeatable); default: the scopes seen empty")
+    p.add_argument("--scopes-file", type=Path, help="TSV with host and path columns (the runner accepts at most 64 arguments)")
     p.add_argument("--delay", type=float, default=2.0)
     args = p.parse_args(argv)
     archive = Archive(args.delay)
-    results = probe(args.scope or DEFAULT_SCOPES, lambda url: archive.get(url, retries=1))
+    scopes = (args.scope or []) + (read_scopes(args.scopes_file) if args.scopes_file else [])
+    results = probe(scopes or DEFAULT_SCOPES, lambda url: archive.get(url, retries=1))
     args.output.mkdir(parents=True, exist_ok=False)
     (args.output / "probe.json").write_text(json.dumps(results, indent=1), encoding="utf-8")
     for r in results:

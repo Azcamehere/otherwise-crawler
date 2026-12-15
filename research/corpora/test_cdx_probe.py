@@ -31,6 +31,16 @@ class ProbeTests(unittest.TestCase):
             self.assertEqual(len(data), 6)
             self.assertTrue(all("rows" in r for r in data))
 
+    def test_scopes_file_supplies_scopes(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            tsv = Path(tmp) / "s.tsv"
+            tsv.write_text("host\tpath\ta.org\t/\nb.org\t/x/\n", encoding="utf-8")
+            out = Path(tmp) / "o"
+            cp.Archive = lambda delay: type("A", (), {"get": lambda self, url, retries=1: ("t", "")})()
+            cp.main(["--output", str(out), "--scopes-file", str(tsv)])
+            data = json.loads((out / "probe.json").read_text())
+            self.assertEqual({r["scope"] for r in data}, {"a.org/", "b.org/x/"})
+
 
 if __name__ == "__main__":
     unittest.main()
