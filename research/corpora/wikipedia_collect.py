@@ -63,6 +63,21 @@ SEEDS = [
     _t("invention", "crowdfunding", "stories", "Crowdfunding"),
     _t("society", "politics", "policy_analysis", "Politics", "Political science", "Public policy"),
     _t("society", "current_events", "news", "Sociology", "Human rights", "Social issues"),
+    # AI sector. Category names are checked live by a validation run (tasks/todo.md); an absent category yields nothing.
+    _t("ai", "llm", "encyclopedia", "Large language models", "Natural language processing", "Generative artificial intelligence"),
+    _t("ai", "neural_nets", "encyclopedia", "Artificial neural networks", "Deep learning", "Machine learning algorithms"),
+    _t("ai", "computer_vision", "encyclopedia", "Computer vision"),
+    _t("ai", "agents_orchestration", "encyclopedia", "Multi-agent systems", "Software agents"),
+    _t("ai", "prompting", "encyclopedia", "Chatbots", "Virtual assistants"),
+    _t("ai", "safety_alignment", "encyclopedia", "AI safety", "Existential risk from artificial intelligence"),
+    _t("ai", "hypothetical", "encyclopedia", "Philosophy of artificial intelligence", "Technological singularity"),
+    _t("ai", "research_experimental", "encyclopedia", "Machine learning", "Artificial intelligence benchmarks"),
+    _t("ai", "models_available", "encyclopedia", "OpenAI", "Anthropic", "Google DeepMind", "Text-to-image generation", "Generative pre-trained transformers"),
+    _t("ai", "robotics", "encyclopedia", "Robotics", "Industrial robots", "Autonomous robots"),
+    _t("ai", "automation", "encyclopedia", "Automation", "Industrial automation", "Control engineering", "Unmanned vehicles"),
+    _t("ai", "fiction", "encyclopedia", "Artificial intelligence in fiction", "Fictional robots", "Fictional artificial intelligences", "Robots in literature"),
+    _t("ai", "nonfiction", "encyclopedia", "Books about artificial intelligence", "Artificial intelligence researchers"),
+
 ]
 
 def select_seeds(topic, table=SEEDS):

@@ -140,5 +140,14 @@ class TransientNetworkTests(unittest.TestCase):
         self.assertEqual(len(calls), 3)
 
 
+class AiSeedTests(unittest.TestCase):
+    def test_ai_sector_covers_every_field(self):
+        fields = {s["field"] for s in wc.select_seeds("ai")}
+        self.assertEqual(fields, {"llm", "neural_nets", "computer_vision", "agents_orchestration", "prompting", "safety_alignment",
+                                  "hypothetical", "research_experimental", "models_available", "robotics", "automation",
+                                  "fiction", "nonfiction"})
+        self.assertTrue(all(s["categories"] for s in wc.select_seeds("ai")))
+
+
 if __name__ == "__main__":
     unittest.main()
