@@ -54,7 +54,11 @@ def registry_sha256():
 
 
 def search_query(field):
-    return f"OPEN_ACCESS:Y AND LICENSE:cc* AND ({FIELD_TERMS[field]})"
+    """Each OR term is parenthesised: a quoted heading containing "and" or a comma (MESH:"Oceans and Seas",
+    MESH:"Earth, Planet") otherwise binds to its neighbours and shrinks the whole union (earth_science returned
+    34 hits instead of thousands)."""
+    terms = " OR ".join(f"({t})" for t in FIELD_TERMS[field].split(" OR "))
+    return f"OPEN_ACCESS:Y AND LICENSE:cc* AND ({terms})"
 
 
 class Client:
