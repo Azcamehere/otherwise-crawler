@@ -34,7 +34,7 @@ class ProbeTests(unittest.TestCase):
     def test_scopes_file_supplies_scopes(self):
         with tempfile.TemporaryDirectory() as tmp:
             tsv = Path(tmp) / "s.tsv"
-            tsv.write_text("host\tpath\ta.org\t/\nb.org\t/x/\n", encoding="utf-8")
+            tsv.write_text("host\tpath\na.org\t/\nb.org\t/x/\n", encoding="utf-8")
             out = Path(tmp) / "o"
             cp.Archive = lambda delay: type("A", (), {"get": lambda self, url, retries=1: ("t", "")})()
             cp.main(["--output", str(out), "--scopes-file", str(tsv)])
