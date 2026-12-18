@@ -1,12 +1,4 @@
 host	path	sector	field	subfield	rights
-sciencedaily.com	/releases	science	biology	general_biology	review_required
-pitchfork.com	/reviews	creative	music	reviews	review_required
-reuters.com	/science	society	current_events	general_news	review_required
-aljazeera.com	/news	society	current_events	general_news	review_required
-sciencenews.org	/	science	physics	news	review_required
-statnews.com	/	science	medicine	general_medicine	review_required
 medscape.com	/	science	medicine	clinical	review_required
 thelancet.com	/	science	medicine	journals	review_required
-bloomberg.com	/technology	business	finance	general_finance	review_required
 wsj.com	/	business	finance	general_finance	review_required
-washingtonpost.com	/technology	society	current_events	general_news	review_required
